@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/data.json",
+  "title": "Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia — CryptoCasinoMedia",
+  "description": "British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia",
+        "description": "British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules...",
+        "datePublished": "2026-12-08T14:00:00Z",
+        "dateModified": "2026-12-08T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026.jpg?v=3",
+          "caption": "Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "WINDSOR, England, Dec. 8, 2026 /PRNewswire/ -- British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules encyclopedia and game-night toolkit dedicated to classic card, dice, and family board games. Designed to eliminate casino clutter and conflicting online rulesets, the platform offers step-by-step guides, regional house rules, and offline-ready tools in nine languages. Settling a mid-game rules debate often means wading through ad-heavy pages or real-money gambling websites. PlayParlor.org&nbsp;solves this problem by creating a distraction-free resource strictly focused on social, living-room play—with zero casino or wagering content. The library covers more than 60 traditional favorites, ranging from UNO, Yatzy, and Crazy Eights to Chess, Ludo, and Briscola, organized into curated collections based on player count, age, and travel portability. Drawing on historical rulebooks and regional traditions across Europe and North America, Whitmore structures every entry to clarify both standard tournament rules and beloved local variations. Beyond written guides, PlayParlor.org equips hosts with built-in, offline-capable game-night utilities—including a lockable dice roller, live Yatzy scorecard, chess clock, and printable A4 reference cards—as well as 10 free browser-based solo and two-player games against the site's virtual host, Pip. \"Good rules disappear into the background once play begins; they give everyone at the table the freedom to focus on clever choices and good company,\" said Edward Whitmore, Founder and Lead Games Editor at PlayParlor.org. \"PlayParlor.org was built so families and friends can settle a rule question in seconds, put their phones down, and enjoy the evening together.\" All rules, printable sheets, and digital tabletop tools are available immediately at no cost in English, Danish, Dutch, German, Italian, Norwegian, Spanish, and Swedish at https://playparlor.org. About PlayParlor.orgFounded by British games analyst and writer Edward Whitmore, PlayParlor.org is an independent tabletop rules encyclopedia and game-night companion. Featuring over 60 classic card, dice, and board game rulebooks alongside offline scorekeepers, printable reference cards, and ad-free solo browser games, PlayParlor.org helps households around the world learn, teach, and play traditional games without gambling distractions.",
+        "dateline": "NEW YORK, Dec. 08, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WINDSOR, England, Dec. 8, 2026 /PRNewswire/ -- British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules encyclopedia and game-night toolkit dedicated to classic card, dice, and family board games. Designed to eliminate casino clutter and conflicting online rulesets, the platform offers step-by-step guides, regional house rules, and offline-ready tools in nine languages."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Settling a mid-game rules debate often means wading through ad-heavy pages or real-money gambling websites. PlayParlor.org&nbsp;solves this problem by creating a distraction-free resource strictly focused on social, living-room play—with zero casino or wagering content. The library covers more than 60 traditional favorites, ranging from UNO, Yatzy, and Crazy Eights to Chess, Ludo, and Briscola, organized into curated collections based on player count, age, and travel portability."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia",
+            "item": "https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-307-launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026",
+    "slug": "launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026",
+    "title": "Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia",
+    "publishedAt": "2026-12-08T14:00:00Z",
+    "modifiedAt": "2026-12-08T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 08, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclopedia-302960163.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026.jpg?v=3",
+    "excerpt": "British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules...",
+    "lede": "WINDSOR, England, Dec. 8, 2026 /PRNewswire/ -- British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules encyclopedia and game-night toolkit dedicated to classic card, dice, and family board games. Designed to eliminate casino clutter and conflicting online rulesets, the platform offers step-by-step guides, regional house rules, and offline-ready tools in nine languages.",
+    "body": [
+      "WINDSOR, England, Dec. 8, 2026 /PRNewswire/ -- British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules encyclopedia and game-night toolkit dedicated to classic card, dice, and family board games. Designed to eliminate casino clutter and conflicting online rulesets, the platform offers step-by-step guides, regional house rules, and offline-ready tools in nine languages.",
+      "Settling a mid-game rules debate often means wading through ad-heavy pages or real-money gambling websites. PlayParlor.org&nbsp;solves this problem by creating a distraction-free resource strictly focused on social, living-room play—with zero casino or wagering content. The library covers more than 60 traditional favorites, ranging from UNO, Yatzy, and Crazy Eights to Chess, Ludo, and Briscola, organized into curated collections based on player count, age, and travel portability.",
+      "Drawing on historical rulebooks and regional traditions across Europe and North America, Whitmore structures every entry to clarify both standard tournament rules and beloved local variations. Beyond written guides, PlayParlor.org equips hosts with built-in, offline-capable game-night utilities—including a lockable dice roller, live Yatzy scorecard, chess clock, and printable A4 reference cards—as well as 10 free browser-based solo and two-player games against the site's virtual host, Pip.",
+      "\"Good rules disappear into the background once play begins; they give everyone at the table the freedom to focus on clever choices and good company,\" said Edward Whitmore, Founder and Lead Games Editor at PlayParlor.org. \"PlayParlor.org was built so families and friends can settle a rule question in seconds, put their phones down, and enjoy the evening together.\"",
+      "All rules, printable sheets, and digital tabletop tools are available immediately at no cost in English, Danish, Dutch, German, Italian, Norwegian, Spanish, and Swedish at https://playparlor.org.",
+      "About PlayParlor.orgFounded by British games analyst and writer Edward Whitmore, PlayParlor.org is an independent tabletop rules encyclopedia and game-night companion. Featuring over 60 classic card, dice, and board game rulebooks alongside offline scorekeepers, printable reference cards, and ad-free solo browser games, PlayParlor.org helps households around the world learn, teach, and play traditional games without gambling distractions."
+    ]
+  }
+}
