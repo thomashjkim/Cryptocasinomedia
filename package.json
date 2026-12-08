@@ -11,7 +11,10 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@opentelemetry/api": "^1.9.1",
+    "@opentelemetry/api-logs": "^0.223.2",
     "@tailwindcss/cli": "^4.3.0",
+    "@vercel/otel": "^2.3.0",
     "tailwindcss": "^4.3.0"
   }
 }

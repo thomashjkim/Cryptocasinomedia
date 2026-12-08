@@ -1,5 +1,15 @@
+require("../instrumentation");
 const fs = require("fs");
 const path = require("path");
+const {
+  context,
+  propagation,
+  trace,
+  SpanKind,
+  SpanStatusCode,
+} = require("@opentelemetry/api");
+
+const mcpTracer = trace.getTracer("com.cryptocasinomedia/newsroom", "1.1.0");
 
 const DATA_DIR = path.join(process.cwd(), "data");
 let cachedArticles = null;
@@ -464,7 +474,119 @@ function handleResourceRead(uri) {
   return null;
 }
 
-function processRpcMessage(msg) {
+const REGISTERED_TOOLS = new Set(TOOLS.map((t) => t.name));
+const REGISTERED_PROMPTS = new Set(PROMPTS.map((p) => p.name));
+
+const KNOWN_MCP_METHODS = new Set([
+  "initialize",
+  "ping",
+  "tools/list",
+  "tools/call",
+  "prompts/list",
+  "prompts/get",
+  "resources/list",
+  "resources/read",
+  "completion/complete",
+  "logging/setLevel",
+  "roots/list",
+  "resources/subscribe",
+  "resources/unsubscribe",
+  "resources/templates/list",
+  "sampling/createMessage",
+  "elicitation/create",
+  "notifications/initialized",
+  "notifications/cancelled",
+  "notifications/progress",
+  "notifications/message",
+  "notifications/roots/list_changed",
+  "notifications/tools/list_changed",
+  "notifications/prompts/list_changed",
+  "notifications/resources/list_changed",
+  "notifications/resources/updated",
+]);
+
+const KNOWN_PROTOCOL_VERSIONS = new Set([
+  "2024-11-05",
+  "2025-03-26",
+  "2025-06-18",
+  "2025-11-25",
+]);
+
+const CLIENT_NAME_RULES = [
+  [/\bclaude[-_ ]?code\b/i, "claude-code"],
+  [/^Claude-User\b|\bclaude\b/i, "claude"],
+  [/\bcursor\b/i, "cursor"],
+  [/\bcodex\b/i, "codex"],
+  [/^openai-mcp\b|\bchatgpt\b/i, "chatgpt"],
+  [/\bgemini\b|\bantigravity\b/i, "gemini"],
+  [/Visual Studio Code|\bvscode\b|\bcopilot\b/i, "vscode"],
+  [/windsurf|codeium/i, "windsurf"],
+  [/\bopencode\b/i, "opencode"],
+  [/\bperplexity\b/i, "perplexity"],
+  [/mcp-inspector|modelcontextprotocol\/inspector/i, "mcp-inspector"],
+  [/^ai-sdk\b/i, "ai-sdk"],
+  [/^(node|undici|node-fetch|axios)\b/i, "node"],
+  [/^(python-httpx2?|python-requests|python-urllib|aiohttp)\b|\bpython\b/i, "python"],
+  [/^Go-http-client\b/i, "go"],
+  [/^Bun\b/i, "bun"],
+  [/^Deno\b/i, "deno"],
+  [/^curl\b/i, "curl"],
+];
+
+const TRACEPARENT_RE = /^([0-9a-f]{2})-([0-9a-f]{32})-([0-9a-f]{16})-([0-9a-f]{2})$/;
+
+function normalizeMcpMethod(method) {
+  return typeof method === "string" && KNOWN_MCP_METHODS.has(method)
+    ? method
+    : "other";
+}
+
+/** Maps caller headers/clientInfo to a fixed client vocabulary; never returns raw caller strings. */
+function detectClientName(userAgent, clientInfoName) {
+  for (const candidate of [clientInfoName, userAgent]) {
+    if (typeof candidate !== "string" || !candidate) continue;
+    const bounded = candidate.slice(0, 256);
+    for (const [pattern, fixedName] of CLIENT_NAME_RULES) {
+      if (pattern.test(bounded)) return fixedName;
+    }
+  }
+  return "other";
+}
+
+function extractClientTraceLinks(meta) {
+  if (!meta || typeof meta.traceparent !== "string") return [];
+  const match = TRACEPARENT_RE.exec(meta.traceparent.trim());
+  if (!match) return [];
+  const [, version, traceId, spanId, flags] = match;
+  if (version === "ff" || /^0+$/.test(traceId) || /^0+$/.test(spanId)) {
+    return [];
+  }
+  return [
+    {
+      context: {
+        traceId,
+        spanId,
+        traceFlags: parseInt(flags, 16),
+        isRemote: true,
+      },
+    },
+  ];
+}
+
+function classifyToolFailure(toolName) {
+  if (!REGISTERED_TOOLS.has(toolName)) {
+    return { errorType: "unknown_tool", outcome: "request_error" };
+  }
+  if (toolName === "get_article_details") {
+    return { errorType: "not_found", outcome: "request_error" };
+  }
+  if (toolName === "submit_press_release") {
+    return { errorType: "invalid_params", outcome: "request_error" };
+  }
+  return { errorType: "tool_error", outcome: "tool_error" };
+}
+
+function executeRpcMessage(msg) {
   if (!msg || typeof msg !== "object" || msg.jsonrpc !== "2.0") {
     return {
       jsonrpc: "2.0",
@@ -477,11 +599,15 @@ function processRpcMessage(msg) {
   if (id === undefined || id === null) return null;
 
   if (method === "initialize") {
+    const requestedVersion =
+      params && KNOWN_PROTOCOL_VERSIONS.has(params.protocolVersion)
+        ? params.protocolVersion
+        : "2025-03-26";
     return {
       jsonrpc: "2.0",
       id,
       result: {
-        protocolVersion: (params && params.protocolVersion) || "2025-03-26",
+        protocolVersion: requestedVersion,
         capabilities: {
           tools: { listChanged: false },
           prompts: { listChanged: false },
@@ -524,6 +650,116 @@ function processRpcMessage(msg) {
   };
 }
 
+/**
+ * Processes one JSON-RPC request or notification and records exactly one
+ * OTel SERVER span following the MCP semantic conventions.
+ */
+function processRpcMessage(msg, req) {
+  const isObject = Boolean(msg && typeof msg === "object" && !Array.isArray(msg));
+  const isClientResponse = isObject && !("method" in msg) && ("result" in msg || "error" in msg);
+  if (isClientResponse) {
+    return null;
+  }
+
+  const params = isObject && msg.params && typeof msg.params === "object" ? msg.params : undefined;
+  const methodName = normalizeMcpMethod(isObject ? msg.method : undefined);
+  const registeredTool =
+    methodName === "tools/call" && params && REGISTERED_TOOLS.has(params.name)
+      ? params.name
+      : undefined;
+  const registeredPrompt =
+    methodName === "prompts/get" && params && REGISTERED_PROMPTS.has(params.name)
+      ? params.name
+      : undefined;
+
+  let spanName = methodName;
+  if (registeredTool) {
+    spanName = `${methodName} ${registeredTool}`;
+  } else if (registeredPrompt) {
+    spanName = `${methodName} ${registeredPrompt}`;
+  }
+
+  const userAgent = req && req.headers ? req.headers["user-agent"] : undefined;
+  const clientInfoName = params && params.clientInfo ? params.clientInfo.name : undefined;
+  const attributes = {
+    "mcp.method.name": methodName,
+    "vercel.rpc.client.name": detectClientName(userAgent, clientInfoName),
+    "vercel.rpc.route": "mcp",
+  };
+  if (methodName === "tools/call") {
+    attributes["gen_ai.operation.name"] = "execute_tool";
+  }
+  if (registeredTool) {
+    attributes["gen_ai.tool.name"] = registeredTool;
+  }
+  if (registeredPrompt) {
+    attributes["gen_ai.prompt.name"] = registeredPrompt;
+  }
+
+  const links = extractClientTraceLinks(params && params._meta);
+  const span = mcpTracer.startSpan(
+    spanName,
+    { kind: SpanKind.SERVER, attributes, links },
+    context.active()
+  );
+
+  try {
+    const response = executeRpcMessage(msg);
+
+    if (response && response.error) {
+      const code = response.error.code;
+      let errorType = "invalid_request";
+      let statusCode = "-32600";
+      if (code === -32601) {
+        errorType = "method_not_found";
+        statusCode = "-32601";
+      } else if (code === -32602) {
+        errorType = "invalid_params";
+        statusCode = "-32602";
+      }
+      span.setAttributes({
+        "error.type": errorType,
+        "rpc.response.status_code": statusCode,
+        "vercel.rpc.outcome": "request_error",
+      });
+      span.setStatus({ code: SpanStatusCode.ERROR });
+    } else if (
+      methodName === "tools/call" &&
+      response &&
+      response.result &&
+      response.result.isError === true
+    ) {
+      const { errorType, outcome } = classifyToolFailure(params && params.name);
+      span.setAttributes({
+        "error.type": errorType,
+        "vercel.rpc.outcome": outcome,
+      });
+      span.setStatus({ code: SpanStatusCode.ERROR });
+    } else {
+      if (
+        methodName === "initialize" &&
+        response &&
+        response.result &&
+        KNOWN_PROTOCOL_VERSIONS.has(response.result.protocolVersion)
+      ) {
+        span.setAttribute("mcp.protocol.version", response.result.protocolVersion);
+      }
+      span.setAttribute("vercel.rpc.outcome", "success");
+    }
+
+    return response;
+  } catch (err) {
+    span.setAttributes({
+      "error.type": "internal_error",
+      "vercel.rpc.outcome": "execution_failure",
+    });
+    span.setStatus({ code: SpanStatusCode.ERROR });
+    throw err;
+  } finally {
+    span.end();
+  }
+}
+
 module.exports = (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
@@ -549,21 +785,24 @@ module.exports = (req, res) => {
 
   if (req.method !== "POST") return res.status(405).json({ error: "Method Not Allowed" });
 
-  try {
-    const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
-    if (Array.isArray(body)) {
-      const responses = body.map(processRpcMessage).filter(Boolean);
-      if (responses.length === 0) return res.status(202).end();
-      return res.status(200).json(responses);
+  const inboundContext = propagation.extract(context.active(), req.headers || {});
+  return context.with(inboundContext, () => {
+    try {
+      const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
+      if (Array.isArray(body)) {
+        const responses = body.map((item) => processRpcMessage(item, req)).filter(Boolean);
+        if (responses.length === 0) return res.status(202).end();
+        return res.status(200).json(responses);
+      }
+      const response = processRpcMessage(body, req);
+      if (!response) return res.status(202).end();
+      return res.status(200).json(response);
+    } catch (err) {
+      return res.status(400).json({
+        jsonrpc: "2.0",
+        id: null,
+        error: { code: -32700, message: `Parse error: ${err.message}` },
+      });
     }
-    const response = processRpcMessage(body);
-    if (!response) return res.status(202).end();
-    return res.status(200).json(response);
-  } catch (err) {
-    return res.status(400).json({
-      jsonrpc: "2.0",
-      id: null,
-      error: { code: -32700, message: `Parse error: ${err.message}` },
-    });
-  }
+  });
 };
