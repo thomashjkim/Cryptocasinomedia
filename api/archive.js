@@ -205,7 +205,7 @@ function renderHtml(a) {
             <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-4">${escHtml(a.title)}</h1>
             <p class="text-lg text-gray-600 leading-relaxed mb-6">${escHtml(desc)}</p>
             <figure class="mb-8 border border-gray-200 bg-gray-50 p-1">
-                <img src="${escHtml(imgUrl)}" alt="${escHtml(a.title)}" width="1200" height="675" fetchpriority="high" class="w-full h-auto object-cover max-h-[450px]" />
+                <img src="${escHtml(imgUrl)}" alt="${escHtml(a.title)}" fetchpriority="high" class="h-auto mx-auto" style="display:block;width:auto;max-width:100%;height:auto;max-height:540px;" />
                 <figcaption class="text-[12px] text-gray-500 mt-2 px-2 pb-1 flex flex-col sm:flex-row sm:justify-between gap-1 border-t border-gray-100 pt-2">
                     <span><strong>Caption:</strong> ${escHtml(a.title)}</span>
                     <span class="text-gray-400 shrink-0">Source: ${escHtml(sourceName)}</span>
@@ -299,9 +299,14 @@ module.exports = (req, res) => {
   const canonicalUrl = `https://cryptocasinomedia.com/press-releases/${slug}/`;
   const jsonUrl = `${canonicalUrl}data.json`;
 
-  // Edge CDN Cache: 24h fresh + 7d stale-while-revalidate, split by Accept header
-  res.setHeader("Cache-Control", "public, s-maxage=86400, stale-while-revalidate=604800");
-  res.setHeader("Vary", "Accept");
+  // Edge CDN Cache: 24h fresh + 7d stale-while-revalidate (bypass vercel.json browser max-age=0 override)
+  const cdnPolicy = "public, s-maxage=86400, stale-while-revalidate=604800";
+  res.setHeader("Cache-Control", cdnPolicy);
+  res.setHeader("CDN-Cache-Control", cdnPolicy);
+  res.setHeader("Vercel-CDN-Cache-Control", cdnPolicy);
+  if (!explicitFormat || explicitFormat === "html") {
+    res.setHeader("Vary", "Accept");
+  }
   res.setHeader("Access-Control-Allow-Origin", "*");
 
   if (format === "md" || format === "markdown") {

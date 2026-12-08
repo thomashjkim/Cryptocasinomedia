@@ -259,6 +259,30 @@
       "destination": "/_vercel/insights/:match*"
     },
     {
+      "source": "/.well-known/agent-card.json",
+      "destination": "/.well-known/agent.json"
+    },
+    {
+      "source": "/.well-known/mcp.json",
+      "destination": "/.well-known/mcp/server-card.json"
+    },
+    {
+      "source": "/api/mcp/server-card/",
+      "destination": "/.well-known/mcp/server-card.json"
+    },
+    {
+      "source": "/api/mcp/server-card",
+      "destination": "/.well-known/mcp/server-card.json"
+    },
+    {
+      "source": "/.well-known/oauth-protected-resource/api/mcp/",
+      "destination": "/.well-known/oauth-protected-resource"
+    },
+    {
+      "source": "/.well-known/oauth-protected-resource/api/mcp",
+      "destination": "/.well-known/oauth-protected-resource"
+    },
+    {
       "source": "/press-releases/:slug/data.json",
       "destination": "/api/archive?slug=:slug&format=json"
     },
