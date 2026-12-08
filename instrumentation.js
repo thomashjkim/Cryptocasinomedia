@@ -1,9 +1,9 @@
 "use strict";
 
-const { registerOTel } = require("@vercel/otel");
-
 const OTEL_REGISTERED_SYMBOL = Symbol.for("cryptocasinomedia.otel.registered");
 const REDACTED_REQUEST_ATTRIBUTES = ["http.user_agent", "http.referer"];
+
+let registrationPromise = null;
 
 /**
  * Strips unbounded request header attributes that @vercel/otel attaches to root spans.
@@ -30,23 +30,34 @@ class RedactRequestHeadersSpanProcessor {
 }
 
 /**
- * Registers OpenTelemetry once per runtime using @vercel/otel and AlwaysOn sampling
- * so Vercel Observability collects every sampled MCP span.
+ * Registers OpenTelemetry once per runtime using dynamic import of @vercel/otel
+ * (which is ESM-only) and AlwaysOn sampling so Vercel collects every MCP span.
  */
-function register() {
+async function register() {
   if (globalThis[OTEL_REGISTERED_SYMBOL]) {
     return;
   }
-  globalThis[OTEL_REGISTERED_SYMBOL] = true;
-
-  registerOTel({
-    serviceName: process.env.VERCEL_PROJECT_NAME || "cryptocasinomedia",
-    traceSampler: "always_on",
-    spanProcessors: [new RedactRequestHeadersSpanProcessor(), "auto"],
-  });
+  if (!registrationPromise) {
+    registrationPromise = (async () => {
+      if (globalThis[OTEL_REGISTERED_SYMBOL]) {
+        return;
+      }
+      const { registerOTel } = await import("@vercel/otel");
+      globalThis[OTEL_REGISTERED_SYMBOL] = true;
+      registerOTel({
+        serviceName: process.env.VERCEL_PROJECT_NAME || "cryptocasinomedia",
+        traceSampler: "always_on",
+        spanProcessors: [new RedactRequestHeadersSpanProcessor(), "auto"],
+      });
+    })().catch((err) => {
+      registrationPromise = null;
+      throw err;
+    });
+  }
+  return registrationPromise;
 }
 
-register();
+register().catch(() => {});
 
 module.exports = {
   register,

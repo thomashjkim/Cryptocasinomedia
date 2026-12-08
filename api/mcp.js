@@ -1,4 +1,4 @@
-require("../instrumentation");
+const { register: registerTelemetry } = require("../instrumentation");
 const fs = require("fs");
 const path = require("path");
 const {
@@ -10,6 +10,9 @@ const {
 } = require("@opentelemetry/api");
 
 const mcpTracer = trace.getTracer("com.cryptocasinomedia/newsroom", "1.1.0");
+const telemetryReady = registerTelemetry().catch((err) => {
+  console.error("[mcp-otel] Failed to register OpenTelemetry:", err && err.message ? err.message : err);
+});
 
 const DATA_DIR = path.join(process.cwd(), "data");
 let cachedArticles = null;
@@ -760,7 +763,7 @@ function processRpcMessage(msg, req) {
   }
 }
 
-module.exports = (req, res) => {
+module.exports = async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type, Accept, Mcp-Session-Id");
@@ -785,6 +788,7 @@ module.exports = (req, res) => {
 
   if (req.method !== "POST") return res.status(405).json({ error: "Method Not Allowed" });
 
+  await telemetryReady;
   const inboundContext = propagation.extract(context.active(), req.headers || {});
   return context.with(inboundContext, () => {
     try {
