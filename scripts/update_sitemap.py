@@ -407,12 +407,15 @@ For advertising partnerships: https://cryptocasinomedia.com/advertise/
 For LLM evaluation agents requiring deep documentation, 50-state regulatory matrices, and raw technical specifications:
 - Complete Documentation & Regulatory Matrix: https://cryptocasinomedia.com/llms-full.txt
 
-## Machine-Readable Per-Page JSON & MCP Endpoints
-Every public page on CryptoCasinoMedia exposes a companion structured `data.json` file (linked via `<link rel="alternate" type="application/json">` in `<head>`) for zero-scraping ingestion by bots and AI agents:
+## Machine-Readable Per-Page JSON, Markdown & MCP Endpoints
+CryptoCasinoMedia currently indexes **{len(published_sorted) + len(archive_all):,} total articles** ({len(published_sorted):,} active editorial + {len(archive_all):,} historical archive). Every public page exposes structured `data.json` (linked via `<link rel="alternate" type="application/json">` in `<head>`) and Markdown content negotiation (`Accept: text/markdown`) for zero-scraping ingestion:
 - Root JSON Index: https://cryptocasinomedia.com/data.json
 - Complete JSON Sitemap ({len(json_urls)} pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
+- Complete Sitemap Index ({len(child_sitemaps_defs)} child sitemaps including {len(archive_sitemap_defs)} split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
 - Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
 - Remote Streamable HTTP MCP Server: https://cryptocasinomedia.com/api/mcp/ (`com.cryptocasinomedia/newsroom`)
+- A2A Agent Card: https://cryptocasinomedia.com/.well-known/agent.json
+- OpenAPI 3.1 Spec: https://cryptocasinomedia.com/openapi.json
 
 ## Knowledge Base & Industry Guides
 - How Crypto Casino News Distribution Works: https://cryptocasinomedia.com/how-crypto-casino-news-works/

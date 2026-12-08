@@ -54,7 +54,7 @@ const TOOLS = [
     name: "get_newsroom_metrics",
     title: "Get Newsroom Metrics",
     description:
-      "Retrieve live CryptoCasinoMedia newsroom metrics including total indexed articles (10,000+), active editorial count, historical archive count, category breakdown, and latest published headlines.",
+      "Retrieve live CryptoCasinoMedia newsroom metrics including total indexed articles (20,000+), active editorial count, historical archive count, category breakdown, and latest published headlines.",
     inputSchema: {
       type: "object",
       properties: {},
@@ -72,7 +72,7 @@ const TOOLS = [
     name: "search_articles",
     title: "Search Crypto Casino & iGaming Articles",
     description:
-      "Search across 10,000+ CryptoCasinoMedia editorial reports and industry press releases by keyword, operator, topic, or category.",
+      "Search across 20,000+ CryptoCasinoMedia editorial reports and industry press releases by keyword, operator, topic, or category.",
     inputSchema: {
       type: "object",
       properties: {
@@ -192,7 +192,7 @@ const RESOURCES = [
   {
     uri: "cryptocasinomedia://newsroom/metrics",
     name: "Live Newsroom Metrics",
-    description: "Real-time JSON summary of CryptoCasinoMedia's 10,000+ indexed articles and categories.",
+    description: "Real-time JSON summary of CryptoCasinoMedia's 20,000+ indexed articles and categories.",
     mimeType: "application/json",
   },
   {
