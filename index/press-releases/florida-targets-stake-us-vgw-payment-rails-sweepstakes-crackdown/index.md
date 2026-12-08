@@ -1,0 +1,25 @@
+# Florida Targets Stake.us, VGW and Their Payment Rails in Sweepstakes Casino Crackdown
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/index.md
+- **Published**: 2026-08-28T20:00:00Z
+- **Category**: payments
+- **Source**: Florida Gaming Control Commission (https://flgaming.gov/)
+- **Topics**: Crypto Casinos, iGaming, Payments, Stablecoins
+- **Image**: https://cryptocasinomedia.com/images/florida_stake_vgw_payment_lawsuits_desk.jpg?v=3
+
+> Florida Attorney General lawsuits against Stake.us and VGW name payment processors Trustly, Worldpay, and Yodlee, targeting financial rails. Full analysis.
+
+By naming major payment facilitators and banking API providers alongside sweepstakes operators, Florida enforcement shifts legal exposure directly onto financial infrastructure rails.
+
+State regulatory challenges against social and sweepstakes gaming platforms have historically targeted the consumer-facing operating entities. However, civil enforcement complaints filed by Florida Attorney General James Uthmeier in the Hillsborough County Circuit Court represent a strategic pivot: state regulators are now directly suing the payment processing networks, open-banking API aggregators, and fintech facilitators that power the industry’s daily deposit and redemption infrastructure.
+
+Naming payment processors creates direct legal exposure for mainstream fintech rails, threatening to sever the banking and card payment infrastructure that enables sweepstakes casinos to process fiat purchases and redemptions.
+
+The Florida Attorney General has filed an enforcement complaint alleging Stake.us operates in violation of state gambling laws. Stake.us maintains that its dual-currency sweepstakes model complies with promotional sweepstakes law. The matter is currently under active litigation in Florida circuit court.
+
+The state alleges that payment processors knowingly provided transaction, banking, and redemption rails that facilitated unlawful gambling activity, attempting to hold intermediaries liable under state consumer protection statutes.
+
+Social casinos utilize Gold Coins (purchased for entertainment with no monetary value) and Sweeps Coins (obtained as bonuses or via alternative free entry, redeemable for cash prizes upon meeting playthrough requirements).

@@ -1,0 +1,67 @@
+# Davenport-Rock Island-Moline Crypto Gambling Regulatory Framework (2026) — CryptoCasinoMedia
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/regulation/us/iowa/davenport/
+- **JSON Endpoint**: https://cryptocasinomedia.com/regulation/us/iowa/davenport/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/regulation/us/iowa/davenport/index.md
+
+> DMA regulatory overview, gambling legal status, crypto compliance, and official statutory authority directory for Davenport-Rock Island-Moline, Iowa.
+
+DMA REGULATORY OVERVIEW
+
+## Davenport-Rock Island-Moline Crypto Gambling Regulatory Framework (2026)
+
+Compliance, consumer protection, advertising disclosures, and digital asset regulatory analysis for businesses and publishers operating in Davenport-Rock Island-Moline, Iowa.
+
+[Explore Davenport-Rock Island-Moline Local Hub →](https://cryptocasinomedia.com/local/iowa/davenport/) [Market Data Report →](https://cryptocasinomedia.com/local/iowa/davenport/how-crypto-gaming-search-trends-changed-davenport-last-week/) [Full Legal & Regulatory Guide →](https://cryptocasinomedia.com/local/iowa/davenport/crypto-gambling-and-advertising-legal-regulatory-guide-davenport-2026/) [Iowa State Reg Hub →](https://cryptocasinomedia.com/regulation/us/iowa/)
+
+### 1. Davenport-Rock Island-Moline Regulatory Overview
+
+The **Davenport-Rock Island-Moline Nielsen DMA**operates under the statutory regulatory framework of **Iowa**. General advertising and consumer protection standards are enforced by the **Iowa Attorney General**under Iowa Consumer Fraud Act (Iowa Code § 714.16)..
+
+Compliance, consumer protection, advertising disclosures, and digital asset regulatory analysis for businesses and publishers operating in Davenport-Rock Island-Moline, Iowa.
+
+### 2. Gambling, iGaming & Sports Betting Status
+
+Mobile sports wagering is legal under Iowa Code Chapter 99F. Online casino gambling is prohibited.
+
+**Commercial Online Casino:** Not authorized in Iowa. Iowa does not license commercial online casino operators.
+**Sports Betting Status:** Authorized and regulated by Iowa Racing and Gaming Commission (IRGC).
+**Primary Gaming Regulator:** Iowa Racing and Gaming Commission (IRGC)
+
+### 3. Crypto Gambling & Digital Asset Regulations
+
+Money transmitters regulated under Iowa Code Chapter 533C by the Division of Banking.
+
+Financial institutions and digital asset transmitters facilitating transactions within Davenport-Rock Island-Moline are subject to US-IA money transmitter statutes and regulatory licensing.
+
+### 4. Advertising & Consumer Protection Standards
+
+Digital advertising and promotional publishing targeting audiences in Davenport-Rock Island-Moline, Iowa are subject to general consumer protection standards under Iowa Consumer Fraud Act (Iowa Code § 714.16) (prohibiting false or deceptive marketing) as well as FTC endorsement principles requiring clear disclosure of commercial or affiliate relationships. Where authorized, licensed gambling advertising must comply with statutory responsible gaming disclosure rules enforced by Iowa Racing and Gaming Commission (IRGC).
+
+General commercial advertising in Davenport-Rock Island-Moline is subject to truth-in-advertising standards under Iowa Consumer Fraud Act (Iowa Code § 714.16).. Covered gambling promotions are separately subject to statutory responsible gaming disclosures under state gaming regulations (Iowa Racing and Gaming Commission (IRGC)).
+
+### 5. Sweepstakes, Social Casino & Prediction Markets
+
+Promotional sweepstakes and social gaming in Iowa are subject to state promotional contest rules and consumer protection standards under Iowa Consumer Fraud Act (Iowa Code § 714.16).
+
+**Dual-Currency & Simulated Gambling:** Subject to Iowa consumer protection statutes (Iowa Consumer Fraud Act (Iowa Code § 714.16)) and statutory gambling definitions.
+**Statutory Code:** Iowa Consumer Fraud Act (Iowa Code § 714.16)
+**Prediction Markets:** Event-contract prediction markets may fall under CFTC federal oversight, while state gambling and consumer-protection laws can also create separate legal or enforcement issues.
+
+### 6. Municipal & DMA Local Context
+
+No local municipal ordinances in Davenport-Rock Island-Moline materially alter Iowa state-level legal and regulatory standards. State law applies across all municipalities within this market.
+
+Note: Municipalities within the Davenport-Rock Island-Moline DMA inherit the overarching Iowa regulatory framework; local city ordinances do not independently alter commercial gambling law unless explicitly delegated by state statute.
+
+### 7 & 8. Official Regulatory Authorities & Key Statutes
+
+Authoritative statutory titles, regulatory commission links, and statutory section verification URLs for Davenport-Rock Island-Moline:
+
+Iowa Racing and Gaming Commission [Verify Official Statute →](https://irgc.iowa.gov)
+Iowa Attorney General [Verify Official Statute →](https://www.iowaattorneygeneral.gov)
+
+### 10. Related Regulatory Markets in Iowa
+
+[Des Moines-Ames Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/iowa/des-moines-ames/) [Cedar Rapids-Waterloo-Iowacity-Dubuque Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/iowa/cedar-rapids/) [Sioux City Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/iowa/sioux-city/) [Ottumwa-Kirksville Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/iowa/ottumwa-kirksville/) [Omaha Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/nebraska/omaha/) [Sioux Falls-Mitchell Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/south-dakota/sioux-falls-mitchell/)

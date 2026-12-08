@@ -1,0 +1,21 @@
+# Coordinated Regulatory Taskforce Targets Unlicensed World Cup Crypto Gambling Sites
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/world-cup-2026-crypto-gambling-compliance-taskforce/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/world-cup-2026-crypto-gambling-compliance-taskforce/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/world-cup-2026-crypto-gambling-compliance-taskforce/index.md
+- **Published**: 2026-06-29T11:45:00-04:00
+- **Category**: regulation
+- **Source**: International Gaming Compliance Taskforce (https://gamingcontrolcuracao.org/)
+- **Topics**: Regulation, Compliance, Licensing
+- **Image**: https://cryptocasinomedia.com/images/regulatory_taskforce.png?v=3
+
+> Regulators launch an aggressive enforcement campaign targeting unlicensed crypto sportsbooks during the World Cup.
+
+The unprecedented surge in crypto sports betting volume during the World Cup has triggered a swift response from global gaming regulators. A newly established joint task force has begun issuing immediate cease-and-desist notices to offshore crypto betting platforms targeting users in restricted jurisdictions.
+
+The enforcement actions are focused on platforms operating without valid licenses or those using lax age-verification and anti-money laundering (AML) controls. Regulators argue that the ease of deposit and withdrawal on these sites poses significant risks to consumers.
+
+“We cannot allow the enthusiasm of the World Cup to be exploited by unregulated operators,” declared a representative of the European Gaming and Betting Association. “Platforms that accept anonymous crypto wagers without standard consumer protection audits will face domain blocking and legal prosecution.”
+
+In contrast, licensed crypto-native casinos that comply with Curacao’s updated regulatory guidelines are distancing themselves from unregulated actors, actively implementing geo-blocking and strict AML controls to secure their operations during the tournament's high-stakes knockout phase.

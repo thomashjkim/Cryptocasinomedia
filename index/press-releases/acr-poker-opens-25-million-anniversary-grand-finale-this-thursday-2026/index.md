@@ -1,0 +1,25 @@
+# ACR Poker Opens $2.5 Million Anniversary Grand Finale This Thursday
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/index.md
+- **Published**: 2026-11-27T14:00:00Z
+- **Category**: sportsbook
+- **Source**: PR Newswire / Industry Newsroom (https://www.prnewswire.com/news-releases/acr-poker-opens-2-5-million-anniversary-grand-finale-this-thursday-302950762.html)
+- **Topics**: Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming
+- **Image**: https://cryptocasinomedia.com/images/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026.jpg?v=3
+
+> ACR Poker will open its 25th Anniversary Grand Finale on Thursday, November 26. The $250 buy-in Mystery PKO tournament guarantees $2.5 million...
+
+Bounties go live December 28, and the final table starts December 29.
+
+SAN JOSE, Costa Rica, Nov. 27, 2026 /PRNewswire/ -- ACR Poker&nbsp;will open its 25th Anniversary Grand Finale on Thursday, November 26. The $250 buy-in Mystery PKO tournament guarantees $2.5 million and features a $250,000 top mystery bounty.
+
+The schedule includes 155 Day 1 flights, running through the morning of Monday, December 28, before Day 2 begins. Most individual flights last about two hours and 20 minutes. Players can advance from more than one starting flight and carry the combined total of their eligible stacks into Day 2.
+
+The featured Day 1 flight runs Sundays at 4:30 p.m. ET, with two $33 Sunday Mega satellites each guaranteeing 100 seats into featured flights.
+
+Day 2 starts Monday, December 28, at 1:05 p.m. ET, when bounties go live. Day 2 plays down to the final table, which starts Tuesday, December 29, at 2:05 p.m. ET.
+
+On an eligible knockout, the player who scores it receives half of the mystery prize immediately. The other half is added to that player's visible progressive bounty. Any progressive bounty already on the eliminated player is split the same way.

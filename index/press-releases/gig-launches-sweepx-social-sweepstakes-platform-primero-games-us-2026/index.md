@@ -1,0 +1,25 @@
+# Gaming Innovation Group Launches SweepX Platform with Primero Games U.S. Rollout
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/gig-launches-sweepx-social-sweepstakes-platform-primero-games-us-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/gig-launches-sweepx-social-sweepstakes-platform-primero-games-us-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/gig-launches-sweepx-social-sweepstakes-platform-primero-games-us-2026/index.md
+- **Published**: 2026-10-21T11:00:00Z
+- **Category**: sweepstakes
+- **Source**: PR Newswire / Gaming Innovation Group (https://www.prnewswire.com/news-releases/gig-launches-sweepx-social-sweepstakes-solution-302148901.html)
+- **Topics**: Sweepstakes, GiG, Primero Games, Social Gaming, iGaming Software, United States
+- **Image**: https://cryptocasinomedia.com/images/gig-launches-sweepx-social-sweepstakes-platform-primero-games-us-2026.jpg?v=3
+
+> Gaming Innovation Group has officially unveiled SweepX, a custom-engineered social sweepstakes casino platform, executing a landmark commercial rollout agreement with land-based manufacturing leader Primero Games across North American jurisdictions.
+
+The partnership pairs GiG's proprietary back-end iGaming engine—featuring dual-currency wallet management, automated geofencing verification, and anti-fraud AML analytics—with Primero Games' massive operational footprint across retail route operations and commercial amusement venues throughout the United States.
+
+SweepX was engineered specifically to solve institutional compliance hurdles in the North American dual-currency market. The engine provides automated separation between complimentary Gold Coins (virtual entertainment currency) and Sweepstakes Coins (promotional tokens redeemable for fiat or digital prizes), incorporating real-time geofencing safeguards designed to immediately enforce state-by-state statutory boundaries.
+
+Under the terms of the agreement, Primero Games will leverage SweepX to transition its extensive portfolio of land-based players and proprietary electronic gaming titles onto a unified social sweepstakes digital platform, targeting immediate expansion across more than 40 eligible U.S. states.
+
+Industry analysts estimate that the U.S. social and sweepstakes casino market expanded beyond $4.8 billion in annual gross gaming revenue in 2026, driven by high smartphone penetration, frictionless digital payment rails, and widespread consumer demand in states lacking state-licensed real-money online casino frameworks.
+
+The turnkey architecture features a comprehensive API integration suite, allowing operators to deploy thousands of certified HTML5 sweepstakes slots, live social dealer feeds, and proprietary crash games alongside instant cryptocurrency and ACH redemption cashier rails.
+
+GiG confirmed that the SweepX platform has completed independent regulatory audits and technical certifications with major testing laboratories, ensuring algorithmic randomness, provably fair mechanics, and rigorous consumer protection safeguards across all active deployment territories.

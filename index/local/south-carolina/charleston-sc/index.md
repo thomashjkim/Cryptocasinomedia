@@ -1,0 +1,91 @@
+# Charleston SC Crypto Casino Search Trends & Market Data (2026) — CryptoCasinoMedia
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/local/south-carolina/charleston-sc/
+- **JSON Endpoint**: https://cryptocasinomedia.com/local/south-carolina/charleston-sc/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/local/south-carolina/charleston-sc/index.md
+
+> 2026 crypto casino search trends, market demand index, and regulatory compliance intelligence for Charleston SC, South Carolina.
+
+SOUTH CAROLINA • CHARLESTON SC
+
+## Charleston SC Crypto Casino Market & Search Trends (2026)
+
+Metropolitan search-trend, legal regulatory analysis, and weekly data stories for Charleston SC.
+
+### Category Overview & Metro Market Scope
+
+Welcome to the CryptoCasinoMedia coverage hub for **Charleston SC (Charleston SC)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **59/100**with primary search focus on **"prediction market"**.
+
+[View Charleston SC Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/south-carolina/charleston-sc/)
+Local Intelligence
+
+### Charleston SC Market Profile & Regulatory Landscape
+
+2026 Metropolitan Audit
+
+#### Regional Gaming Landscape & Venue Proximity
+
+Strict statutory ban on all commercial, tribal, and online casino gaming under S.C. Code § 16-19-40; legal physical gaming is restricted to two offshore-bound international day-cruise vessels.
+
+Jurisdictional Status: State law strictly distinguishes authorized physical/tribal facilities from unlicensed digital wagering platforms.
+
+#### Statutory Oversight & Media Compliance
+
+**Regulatory Authority:**South Carolina Attorney General
+**Governing Statute:** S.C. Code Ann. § 16-19-10 et seq.; S.C. Code Ann. § 39-5-10
+
+Digital asset transmissions and payment solutions within the Charleston SC metro are monitored under state financial and money transmission codes.
+
+**Responsible Gaming & Local Crisis Support:** If you or a household member in Charleston SC or South Carolina is experiencing gaming-related concerns, free and confidential support is available 24/7 via **South Carolina Problem Gambling Support: 1-800-522-4700**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
+[Confidential Help 24/7 →](https://www.ncpgambling.org)
+- [Charleston SC DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Charleston SC this week Search-trend analysis for Charleston SC recorded a relative attention index of 59/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/south-carolina/charleston-sc/how-crypto-gaming-search-trends-changed-charleston-sc-last-week/)
+- [Charleston SC LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Charleston SC (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Charleston SC. Read legal guide →](https://cryptocasinomedia.com/local/south-carolina/charleston-sc/crypto-gambling-and-advertising-legal-regulatory-guide-charleston-sc-2026/)
+
+#### 12-Week Search Attention Trend — Charleston SC
+
+#### 12-Week Search Attention Trend
+
+Market Score
+U.S. Avg
+
+##### 12-Week Search Index Breakdown
+
+| Week | Observation Window | Market Score | U.S. Benchmark | Spread |
+| --- | --- | --- | --- | --- |
+| W1 | Jun 21 – Jun 27, 2026 | 45 | 45 | 0 |
+| W2 | Jun 28 – Jul 4, 2026 | 48 | 48 | 0 |
+| W3 | Jul 5 – Jul 11, 2026 | 54 | 50 | +4 |
+| W4 | Jul 12 – Jul 18, 2026 | 53 | 49 | +4 |
+| W5 | Jul 19 – Jul 25, 2026 | 53 | 52 | +1 |
+| W6 | Jul 26 – Aug 1, 2026 | 51 | 51 | 0 |
+| W7 | Aug 2 – Aug 8, 2026 | 56 | 53 | +3 |
+| W8 | Aug 9 – Aug 15, 2026 | 56 | 54 | +2 |
+| W9 | Aug 16 – Aug 22, 2026 | 54 | 52 | +2 |
+| W10 | Aug 23 – Aug 29, 2026 | 59 | 55 | +4 |
+| W11 | Aug 30 – Sep 5, 2026 | 59 | 54 | +5 |
+| W12 | Sep 6 – Sep 12, 2026 | 59 | 56 | +3 |
+
+Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Charleston SC, South Carolina**increased from 45/100 in W1 to 59/100 in W12, averaging 53.9/100 (12-week high: 59, low: 45) against the national baseline (which moved from 45 to 56).
+
+Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+
+### Explore More South Carolina Markets
+
+[Augusta-Aiken →](https://cryptocasinomedia.com/local/georgia/augusta/) [Greenville-Spartanburg-Anderson-Asheville →](https://cryptocasinomedia.com/local/south-carolina/greenville-spartanburg-anderson-asheville/) [Columbia SC →](https://cryptocasinomedia.com/local/south-carolina/columbia-sc/) [Charleston SC →](https://cryptocasinomedia.com/local/south-carolina/charleston-sc/) [Myrtle Beach-Florence →](https://cryptocasinomedia.com/local/south-carolina/myrtle-beach-florence/)
+
+##### Methodology & Source Disclosure
+
+CryptoCasinoMedia Local metrics for Charleston SC are compiled weekly from the Google Trends public dataset on BigQuery across all Nielsen Designated Market Areas (DMAs) in South Carolina. Index scores measure relative local attention on a 0-100 scale.
+
+#### Latest Updates
+
+- [Crypto Casinos Dominator Play Partners with GameWorkz to Expand Social Gaming Aug 19, 2026](https://cryptocasinomedia.com/press-releases/dominator-play-gameworkz-social-gaming-partnership-2026/)
+- [Telegram Mini-Apps Telegram Mini-App Casino Wager Volume Crosses $500M Milestone Aug 12, 2026](https://cryptocasinomedia.com/press-releases/telegram-mini-app-crypto-casino-wager-volume-500m-ton-solana-2026/)
+- [Prediction Markets Roobet Becomes First Major Crypto Casino to Integrate Native Prediction Market Jul 28, 2026](https://cryptocasinomedia.com/press-releases/roobet-launches-native-prediction-market-crypto-casino-interface-2026/)
+
+#### B2B Press Release Submission
+
+Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
+
+[Submit Release →](https://cryptocasinomedia.com/submit/)

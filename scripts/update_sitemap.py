@@ -270,6 +270,35 @@ with open(json_sitemap_path, "w", encoding="utf-8") as f:
     f.write("\n".join(json_xml_lines))
 print(f"SUCCESS: sitemaps/json-feeds.xml successfully updated with {len(json_urls)} machine-readable per-page JSON URLs!")
 
+# 3c-2. Generate Machine-Readable Per-Page Markdown Sitemap (sitemaps/markdown-feeds.xml)
+# Includes all static index.md files PLUS all Edge-cached archive article index.md endpoints
+md_sitemap_path = os.path.join(PROJECT_ROOT, "index/sitemaps/markdown-feeds.xml")
+md_url_set = set()
+for root, dirs, files in os.walk(index_root):
+    if "index.md" in files:
+        rel_dir = os.path.relpath(root, index_root)
+        if rel_dir in ["admin", "amplifier"]:
+            continue
+        if rel_dir == ".":
+            md_url_set.add("https://cryptocasinomedia.com/index.md")
+        else:
+            md_url_set.add(f"https://cryptocasinomedia.com/{rel_dir.replace(os.sep, '/')}/index.md")
+
+for item in archive_all:
+    md_url_set.add(f"https://cryptocasinomedia.com/press-releases/{item['slug']}/index.md")
+
+md_urls = sorted(md_url_set)
+md_xml_lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+]
+for m_loc in md_urls:
+    md_xml_lines.append(f'  <url><loc>{m_loc}</loc><lastmod>{latest_date}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>')
+md_xml_lines.append('</urlset>\n')
+with open(md_sitemap_path, "w", encoding="utf-8") as f:
+    f.write("\n".join(md_xml_lines))
+print(f"SUCCESS: sitemaps/markdown-feeds.xml successfully updated with {len(md_urls)} machine-readable per-page Markdown URLs!")
+
 # 3d. Generate Split 500-URL Archive Sitemaps (sitemap-archive-1.xml .. sitemap-archive-N.xml)
 archive_sitemap_defs = []
 chunk_size = 500
@@ -303,6 +332,7 @@ child_sitemaps_defs = [
     ("https://cryptocasinomedia.com/sitemaps/topics.xml", os.path.join(PROJECT_ROOT, "index/sitemaps/topics.xml")),
     ("https://cryptocasinomedia.com/local-sitemap.xml", os.path.join(PROJECT_ROOT, "index/local-sitemap.xml")),
     ("https://cryptocasinomedia.com/sitemaps/json-feeds.xml", json_sitemap_path),
+    ("https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml", md_sitemap_path),
 ] + archive_sitemap_defs
 
 # Only include news sitemap in index when there are active news articles published within 48h
@@ -408,11 +438,14 @@ For LLM evaluation agents requiring deep documentation, 50-state regulatory matr
 - Complete Documentation & Regulatory Matrix: https://cryptocasinomedia.com/llms-full.txt
 
 ## Machine-Readable Per-Page JSON, Markdown & MCP Endpoints
-CryptoCasinoMedia currently indexes **{len(published_sorted) + len(archive_all):,} total articles** ({len(published_sorted):,} active editorial + {len(archive_all):,} historical archive). Every public page exposes structured `data.json` (linked via `<link rel="alternate" type="application/json">` in `<head>`) and Markdown content negotiation (`Accept: text/markdown`) for zero-scraping ingestion:
+CryptoCasinoMedia currently indexes **{len(published_sorted) + len(archive_all):,} total articles** ({len(published_sorted):,} active editorial + {len(archive_all):,} historical archive). Every public page exposes both structured `data.json` (`<link rel="alternate" type="application/json">`) and clean Markdown `index.md` (`<link rel="alternate" type="text/markdown">`, plus `/*.md` rewrites and `Accept: text/markdown`) for zero-scraping ingestion:
 - Root JSON Index: https://cryptocasinomedia.com/data.json
+- Root Markdown Index: https://cryptocasinomedia.com/index.md
 - Complete JSON Sitemap ({len(json_urls)} pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
+- Complete Markdown Sitemap ({len(md_urls)} pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
 - Complete Sitemap Index ({len(child_sitemaps_defs)} child sitemaps including {len(archive_sitemap_defs)} split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
-- Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
+- JSON Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
+- Markdown Pattern: Append `index.md` or `.md` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/index.md` or `https://cryptocasinomedia.com/press-releases/<slug>.md`)
 - Remote Streamable HTTP MCP Server: https://cryptocasinomedia.com/api/mcp/ (`com.cryptocasinomedia/newsroom`)
 - A2A Agent Card: https://cryptocasinomedia.com/.well-known/agent.json
 - OpenAPI 3.1 Spec: https://cryptocasinomedia.com/openapi.json

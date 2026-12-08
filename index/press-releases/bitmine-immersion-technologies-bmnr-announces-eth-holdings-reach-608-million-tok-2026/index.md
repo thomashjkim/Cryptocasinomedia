@@ -1,0 +1,23 @@
+# Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.08 Million Tokens Valued Over $1.4 Billion
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026/index.md
+- **Published**: 2026-11-16T15:30:00Z
+- **Category**: press-releases
+- **Source**: PR Newswire / Bitmine Immersion Technologies (https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tokens-14-billion-balance-sheet-302940380.html)
+- **Topics**: Ethereum, Crypto Mining, Bitmine, ETH Treasury, Proof-of-Stake Yield
+- **Image**: https://cryptocasinomedia.com/images/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026.jpg?v=3
+
+> Bitmine Immersion Technologies announced its corporate Ethereum balance sheet has surpassed 6.08 million tokens, generating tens of millions in annual staking yield.
+
+Digital asset mining and immersion technology leader Bitmine Immersion Technologies confirmed today that its verified corporate reserves now hold 6,082,140 ETH tokens.
+
+The company noted that the position reflects strategic dollar-cost averaging, low-cost mining operations, and validator node staking compounding throughout fiscal 2026.
+
+Bitmine currently operates proprietary liquid-immersion data centers across North America, achieving exceptional energy efficiency and continuous hardware uptime.
+
+Management reaffirmed that all held digital assets are stored in multi-signature institutional custody with qualified trust custodians.
+
+The corporate treasury yields continuous passive cash flow through staking rewards, funding further data center expansions and next-generation ASIC deployments.

@@ -349,11 +349,14 @@ For LLM evaluation agents requiring deep documentation, 50-state regulatory matr
 - Complete Documentation & Regulatory Matrix: https://cryptocasinomedia.com/llms-full.txt
 
 ## Machine-Readable Per-Page JSON, Markdown & MCP Endpoints
-CryptoCasinoMedia currently indexes **20,004 total articles** (308 active editorial + 19,696 historical archive). Every public page exposes structured `data.json` (linked via `<link rel="alternate" type="application/json">` in `<head>`) and Markdown content negotiation (`Accept: text/markdown`) for zero-scraping ingestion:
+CryptoCasinoMedia currently indexes **20,004 total articles** (308 active editorial + 19,696 historical archive). Every public page exposes both structured `data.json` (`<link rel="alternate" type="application/json">`) and clean Markdown `index.md` (`<link rel="alternate" type="text/markdown">`, plus `/*.md` rewrites and `Accept: text/markdown`) for zero-scraping ingestion:
 - Root JSON Index: https://cryptocasinomedia.com/data.json
+- Root Markdown Index: https://cryptocasinomedia.com/index.md
 - Complete JSON Sitemap (21297 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
-- Complete Sitemap Index (49 child sitemaps including 40 split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
-- Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
+- Complete Markdown Sitemap (21297 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
+- Complete Sitemap Index (50 child sitemaps including 40 split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
+- JSON Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
+- Markdown Pattern: Append `index.md` or `.md` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/index.md` or `https://cryptocasinomedia.com/press-releases/<slug>.md`)
 - Remote Streamable HTTP MCP Server: https://cryptocasinomedia.com/api/mcp/ (`com.cryptocasinomedia/newsroom`)
 - A2A Agent Card: https://cryptocasinomedia.com/.well-known/agent.json
 - OpenAPI 3.1 Spec: https://cryptocasinomedia.com/openapi.json

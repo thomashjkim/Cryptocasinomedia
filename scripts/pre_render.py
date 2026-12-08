@@ -2581,9 +2581,10 @@ def build_static_page(template_content, path, title, description, body_content, 
         content = re.sub(r'<meta name="googlebot" content=".*?">', '<meta name="googlebot" content="noindex, nofollow">', content)
         content = re.sub(r'<meta name="bingbot" content=".*?">', '<meta name="bingbot" content="noindex, nofollow">', content)
     
-    # Per-page machine-readable JSON alternate link (invisible in UI, for bots/AI crawlers)
+    # Per-page machine-readable JSON & Markdown alternate links (invisible in UI, for bots/AI crawlers)
     json_url = "https://cryptocasinomedia.com/data.json" if path == "/" else f"https://cryptocasinomedia.com{path}data.json"
-    json_alternate_tag = "" if is_private_page else f'\n    <link rel="alternate" type="application/json" href="{json_url}">'
+    md_url = "https://cryptocasinomedia.com/index.md" if path == "/" else f"https://cryptocasinomedia.com{path}index.md"
+    json_alternate_tag = "" if is_private_page else f'\n    <link rel="alternate" type="application/json" href="{json_url}">\n    <link rel="alternate" type="text/markdown" href="{md_url}">'
 
     # Inject og:image + Twitter Card tags + additional AEO meta tags
     extra_meta = f"""{json_alternate_tag}
@@ -3525,4 +3526,7 @@ for root, dirs, files in os.walk(output_base_dir):
             json.dump(payload, jf, indent=2, ensure_ascii=False)
         extra_json_generated += 1
 
-print(f"SUCCESS: Pre-rendering complete! Generated {pages_generated} optimized static HTML pages and synced {extra_json_generated} additional per-page data.json files under {output_base_dir}!")
+from generate_markdown import generate_all_markdown
+md_count, md_link_count = generate_all_markdown(output_base_dir)
+
+print(f"SUCCESS: Pre-rendering complete! Generated {pages_generated} optimized static HTML pages, synced {extra_json_generated} additional per-page data.json files, and wrote {md_count} index.md files under {output_base_dir}!")

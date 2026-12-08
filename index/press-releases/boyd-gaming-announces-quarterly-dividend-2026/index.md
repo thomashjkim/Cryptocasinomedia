@@ -1,0 +1,21 @@
+# BOYD GAMING ANNOUNCES QUARTERLY DIVIDEND
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/boyd-gaming-announces-quarterly-dividend-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/boyd-gaming-announces-quarterly-dividend-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/boyd-gaming-announces-quarterly-dividend-2026/index.md
+- **Published**: 2026-12-04T14:00:00Z
+- **Category**: crypto-casinos
+- **Source**: PR Newswire / Industry Newsroom (https://www.prnewswire.com/news-releases/boyd-gaming-announces-quarterly-dividend-302957361.html)
+- **Topics**: Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming
+- **Image**: https://cryptocasinomedia.com/images/boyd-gaming-announces-quarterly-dividend-2026.jpg?v=3
+
+> Boyd Gaming Corporation (NYSE: BYD) announced that its Board of Directors has declared a quarterly cash dividend of $0.20 per share, payable...
+
+LAS VEGAS, Dec. 3, 2026 /PRNewswire/ -- Boyd Gaming Corporation (NYSE: BYD)&nbsp;announced that its Board of Directors has declared a quarterly cash dividend of $0.20 per share, payable January 15, 2027, to shareholders of record at the close of business on December 15, 2026.
+
+About Boyd GamingFounded in 1975, Boyd Gaming Corporation (NYSE: BYD)&nbsp;is a leading geographically diversified operator of 26 gaming entertainment properties in 11 states. The Company also manages a tribal casino in northern California, and owns and operates Boyd Interactive, a B2B and B2C online casino gaming business. Boyd Gaming's nationwide portfolio is connected through Boyd Rewards, recognized as the nation's favorite casino loyalty program by readers of both USA Today and Newsweek. Named by Forbes magazine as one of "America's Best Companies," and led by one of the most experienced teams in the industry, Boyd Gaming is dedicated to delivering an outstanding entertainment experience and memorable guest service. For additional Company information and press releases, visit&nbsp;https://www.boydgaming.com.
+
+Boyd Gaming Corporation (NYSE: BYD) today reported financial results for the third quarter ended September 30, 2026. Keith Smith, President and Chief ...
+
+Boyd Gaming Corporation (NYSE: BYD) announced that the conference call to review the Company&#39;s third-quarter 2026 results will take place on...

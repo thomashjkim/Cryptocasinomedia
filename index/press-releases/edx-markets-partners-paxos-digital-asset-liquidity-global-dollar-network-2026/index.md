@@ -1,0 +1,23 @@
+# EDX Markets Partners with Paxos to Serve as Digital Asset Liquidity Venue and Expand Stablecoin Settlements in Global Dollar Network
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026/index.md
+- **Published**: 2026-11-17T14:00:00Z
+- **Category**: payments
+- **Source**: PR Newswire / EDX Markets (https://www.prnewswire.com/news-releases/edx-markets-partners-with-paxos-to-serve-as-a-digital-asset-liquidity-venue-and-expand-stablecoin-settlement-capabilities-joins-global-dollar-network-302942317.html)
+- **Topics**: Stablecoins, EDX Markets, Paxos, Global Dollar Network, Institutional Liquidity
+- **Image**: https://cryptocasinomedia.com/images/edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026.jpg?v=3
+
+> Institutional digital asset exchange EDX Markets has formed a landmark partnership with regulated trust provider Paxos to provide institutional liquidity rails and join the Global Dollar Network (USDG).
+
+EDX Markets, a premier digital asset venue designed to meet the rigorous compliance standards of traditional financial institutions, has partnered with regulated blockchain infrastructure provider Paxos.
+
+Under the technical agreement, EDX Markets will provide deep spot order book liquidity for Paxos-issued assets and participate directly in the Global Dollar Network, an open coalition dedicated to accelerating global adoption of the USDG stablecoin.
+
+The integration equips institutional traders, corporate treasuries, and high-volume crypto cashier systems with bankruptcy-remote clearing and instant multi-asset conversion.
+
+Paxos oversees regulatory compliance and asset-backing for USDG, while EDX delivers non-custodial exchange matching that eliminates conflict of interest between exchange operators and proprietary desks.
+
+Industry participants anticipate that institutional liquidity pooling across tier-one venues will significantly tighten bid-ask spreads for cross-border stablecoin remittance.

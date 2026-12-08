@@ -1,0 +1,23 @@
+# IGT and MGM Springfield Launch Massachusetts' First Wide-Area Progressive Jackpot Slot Network
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/igt-and-mgm-springfield-launch-first-wide-area-progressive-jackpots-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/igt-and-mgm-springfield-launch-first-wide-area-progressive-jackpots-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/igt-and-mgm-springfield-launch-first-wide-area-progressive-jackpots-2026/index.md
+- **Published**: 2026-11-04T16:00:00Z
+- **Category**: crypto-casinos
+- **Source**: PR Newswire / IGT Newsroom (https://www.prnewswire.com/news-releases/igt-and-mgm-springfield-launch-first-wide-area-progressive-jackpot-games-in-massachusetts-302927041.html)
+- **Topics**: IGT, MGM Springfield, Progressive Jackpots, Wheel of Fortune, Massachusetts Gaming Commission, Casino Floor
+- **Image**: https://cryptocasinomedia.com/images/igt-and-mgm-springfield-launch-first-wide-area-progressive-jackpots-2026.jpg?v=3
+
+> IGT and MGM Springfield have made history by deploying the first Wide-Area Progressive (WAP) jackpot gaming network in Massachusetts, anchored by a 20-machine Wheel of Fortune Slots Zone with jackpots topping $1.125 million.
+
+SPRINGFIELD, Mass., Nov. 4, 2026 /PRNewswire/ — International Game Technology PLC (IGT) and MGM Springfield have officially launched the first Wide-Area Progressive (WAP) jackpot gaming system in Massachusetts.
+
+WAP games connect distributed slot cabinets into a unified liquidity pool, enabling progressive jackpots to surge to transformative values. To celebrate the regulatory milestone, MGM Springfield unveiled a dedicated Wheel of Fortune Slots Zone with 20 premium connected terminals.
+
+"MGM Springfield is thrilled to continue our tradition of regional firsts by offering players the opportunity to win life-changing progressive jackpots," said Ariam Aponte, Vice President of Casino Operations at MGM Springfield.
+
+The initial installation features progressive reset values ranging from $200,000 to $1.125 million across IGT's latest DiamondRS, MegaTower, and CrystalWheel cabinet designs.
+
+"Launching the first wide-area progressives in Massachusetts with MGM Springfield marks an exciting milestone as Wheel of Fortune Slots celebrates its 30th anniversary," noted Hector Fernandez, IGT Gaming CEO. "This installation underscores our commitment to delivering top-tier performance for our casino partners."

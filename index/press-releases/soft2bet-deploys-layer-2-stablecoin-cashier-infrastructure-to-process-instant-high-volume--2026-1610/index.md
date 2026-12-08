@@ -1,0 +1,25 @@
+# Soft2Bet Deploys Layer-2 Stablecoin Cashier Infrastructure to Process Instant High-Volume B2B Settlements
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610/index.md
+- **Published**: 2026-10-30T16:10:24Z
+- **Category**: payments
+- **Source**: PR Newswire / Soft2Bet Newsroom (https://www.prnewswire.com/news-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-302294111.html)
+- **Topics**: Layer-2, Stablecoin Cashier, B2B Settlements, Crypto Casinos, Payment Infrastructure
+- **Image**: https://cryptocasinomedia.com/images/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610.jpg?v=3
+
+> Soft2Bet has rolled out an advanced Layer-2 stablecoin settlement engine designed to slash cross-border transaction fees and deliver instant payouts for its tier-one crypto casino partners. The proprietary infrastructure integrates directly with major EVM-compatible rollups to process multi-million dollar daily cashier volumes.
+
+The newly deployed infrastructure natively supports Arbitrum, Optimism, and Base networks, allowing operators to route player deposits and withdrawals through ultra-low-fee channels without sacrificing security or liquidity depth.
+
+According to internal testing metrics released by Soft2Bet, the Layer-2 architecture successfully reduces gas fees by up to 98% compared to Layer-1 Ethereum transactions, directly improving operator margins on micro-transactions and high-frequency player sessions.
+
+The system incorporates automated compliance screening tools, including real-time chain analysis APIs that screen inbound transactions against OFAC sanctions lists and suspicious mixing protocols before funds ever hit the operational ledger.
+
+"As transaction volumes continue to migrate toward digital assets, our B2B partners require institutional-grade payment infrastructure that scales seamlessly," said Chief Technology Officer Uri Levy. "Our new Layer-2 cashier engine bridges the gap between decentralized rails and enterprise-level financial reporting."
+
+The payment gateway also features an automated fiat-to-stablecoin conversion module, enabling traditional players to onboard via open banking APIs while settling the backend ledger entirely in pegged digital currencies.
+
+Soft2Bet confirmed that the upgrade is being rolled out across all proprietary white-label brands immediately, with external API licensing scheduled to open to third-party operators in the first quarter of 2027.

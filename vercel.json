@@ -283,8 +283,28 @@
       "destination": "/.well-known/oauth-protected-resource"
     },
     {
+      "source": "/press-releases/topic.md",
+      "destination": "/topic/index.md"
+    },
+    {
+      "source": "/press-releases/topic/:sub.md",
+      "destination": "/topic/:sub/index.md"
+    },
+    {
       "source": "/press-releases/:slug/data.json",
       "destination": "/api/archive?slug=:slug&format=json"
+    },
+    {
+      "source": "/press-releases/:slug/index.md",
+      "destination": "/api/archive?slug=:slug&format=md"
+    },
+    {
+      "source": "/press-releases/:slug.md",
+      "destination": "/api/archive?slug=:slug&format=md"
+    },
+    {
+      "source": "/:path((?!.*(?:^|/)index$).+)\\.md",
+      "destination": "/:path/index.md"
     },
     {
       "source": "/press-releases/:slug/",
@@ -302,6 +322,23 @@
         {
           "key": "Content-Type",
           "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
         },
         {
           "key": "Access-Control-Allow-Origin",

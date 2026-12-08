@@ -1,0 +1,23 @@
+# ICE and Abra Partner to Deliver Qualified Custody for Institutional Digital Asset Loans and Yield Strategies
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026/index.md
+- **Published**: 2026-11-16T14:30:00Z
+- **Category**: payments
+- **Source**: PR Newswire / Abra (https://www.prnewswire.com/news-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-asset-loans-and-investment-strategies-302940730.html)
+- **Topics**: Digital Assets, Institutional Custody, ICE, Abra, Crypto Treasury
+- **Image**: https://cryptocasinomedia.com/images/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026.jpg?v=3
+
+> Intercontinental Exchange (ICE) and Abra have joined forces to deliver qualified institutional custody and lending infrastructure for digital asset treasuries and corporate balance sheets.
+
+Intercontinental Exchange (NYSE: ICE), a leading operator of global exchanges and clearing houses, has partnered with wealth and prime services platform Abra to deploy qualified custody rails for institutional digital asset portfolios.
+
+The combined architecture enables corporate treasuries, asset managers, and licensed crypto enterprises to secure collateral within bankruptcy-remote, state-chartered trust structures.
+
+Abra Prime will integrate ICE's custody settlement systems to offer institutional credit lines, collateral management, and real-time on-chain risk modeling.
+
+The alliance directly addresses regulatory mandates for segregated client funds, providing verifiable proof-of-reserves and automated daily audit feeds for corporate participants.
+
+By marrying Wall Street exchange safeguards with agile digital asset rails, the partnership provides a trusted blueprint for corporate cryptocurrency management.

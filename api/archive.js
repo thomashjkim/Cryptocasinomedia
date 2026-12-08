@@ -118,6 +118,7 @@ function renderHtml(a) {
   const slug = a.slug;
   const canonicalUrl = `https://cryptocasinomedia.com/press-releases/${slug}/`;
   const jsonUrl = `${canonicalUrl}data.json`;
+  const mdUrl = `${canonicalUrl}index.md`;
   const title = `${a.title} — CryptoCasinoMedia`;
   const desc = a.excerpt || a.lede || a.title;
   const imgUrl = a.imageUrl || a.thumbnailUrl || "https://cryptocasinomedia.com/og-image.jpg";
@@ -153,6 +154,7 @@ function renderHtml(a) {
     <meta name="google-site-verification" content="jT0u-wjF0hK6kYAO7URMjigaG2SEwGZLDJUat1LOPB0">
     <link rel="canonical" href="${canonicalUrl}">
     <link rel="alternate" type="application/json" href="${jsonUrl}">
+    <link rel="alternate" type="text/markdown" href="${mdUrl}">
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <meta property="og:type" content="article">
     <meta property="og:title" content="${escHtml(title)}">
@@ -241,7 +243,7 @@ function renderHtml(a) {
 </html>`;
 }
 
-function renderMarkdown(a, canonicalUrl, jsonUrl) {
+function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl) {
   const imgUrl = a.imageUrl || a.thumbnailUrl || "";
   const sourceName = a.sourceName || a.company || "CryptoCasinoMedia";
   const pubDate = a.publishedAt || "";
@@ -254,6 +256,7 @@ function renderMarkdown(a, canonicalUrl, jsonUrl) {
     `- **Publisher**: CryptoCasinoMedia`,
     `- **Canonical URL**: ${canonicalUrl}`,
     `- **JSON Endpoint**: ${jsonUrl}`,
+    `- **Markdown Endpoint**: ${mdUrl}`,
     `- **Published**: ${pubDate}`,
     `- **Category**: ${cat}`,
     `- **Source**: ${sourceName}${a.sourceUrl ? ` (${a.sourceUrl})` : ""}`,
@@ -298,6 +301,7 @@ module.exports = (req, res) => {
 
   const canonicalUrl = `https://cryptocasinomedia.com/press-releases/${slug}/`;
   const jsonUrl = `${canonicalUrl}data.json`;
+  const mdUrl = `${canonicalUrl}index.md`;
 
   // Edge CDN Cache: 24h fresh + 7d stale-while-revalidate (bypass vercel.json browser max-age=0 override)
   const cdnPolicy = "public, s-maxage=86400, stale-while-revalidate=604800";
@@ -312,15 +316,16 @@ module.exports = (req, res) => {
   if (format === "md" || format === "markdown") {
     res.setHeader("Content-Type", "text/markdown; charset=utf-8");
     res.setHeader("Link", `<${canonicalUrl}>; rel="canonical", <${jsonUrl}>; rel="alternate"; type="application/json"`);
-    return res.status(200).send(renderMarkdown(article, canonicalUrl, jsonUrl));
+    return res.status(200).send(renderMarkdown(article, canonicalUrl, jsonUrl, mdUrl));
   }
 
   if (format === "json") {
     res.setHeader("Content-Type", "application/json; charset=utf-8");
-    res.setHeader("Link", `<${canonicalUrl}>; rel="canonical"`);
+    res.setHeader("Link", `<${canonicalUrl}>; rel="canonical", <${mdUrl}>; rel="alternate"; type="text/markdown"`);
     return res.status(200).json({
       url: canonicalUrl,
       jsonUrl,
+      mdUrl,
       title: `${article.title} — CryptoCasinoMedia`,
       description: article.excerpt || article.lede || article.title,
       type: "article",
@@ -349,6 +354,6 @@ module.exports = (req, res) => {
   }
 
   res.setHeader("Content-Type", "text/html; charset=utf-8");
-  res.setHeader("Link", `<${jsonUrl}>; rel="alternate"; type="application/json"`);
+  res.setHeader("Link", `<${jsonUrl}>; rel="alternate"; type="application/json", <${mdUrl}>; rel="alternate"; type="text/markdown"`);
   return res.status(200).send(renderHtml(article));
 };

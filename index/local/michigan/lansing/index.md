@@ -1,0 +1,91 @@
+# Lansing Crypto Casino Search Trends & Market Data (2026) — CryptoCasinoMedia
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/local/michigan/lansing/
+- **JSON Endpoint**: https://cryptocasinomedia.com/local/michigan/lansing/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/local/michigan/lansing/index.md
+
+> 2026 crypto casino search trends, market demand index, and regulatory compliance intelligence for Lansing, Michigan.
+
+MICHIGAN • LANSING
+
+## Lansing Crypto Casino Market & Search Trends (2026)
+
+Metropolitan search-trend, legal regulatory analysis, and weekly data stories for Lansing MI.
+
+### Category Overview & Metro Market Scope
+
+Welcome to the CryptoCasinoMedia coverage hub for **Lansing (Lansing MI)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **22/100**with primary search focus on **"sports betting"**.
+
+[View Lansing Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/michigan/lansing/)
+Local Intelligence
+
+### Lansing Market Profile & Regulatory Landscape
+
+2026 Metropolitan Audit
+
+#### Regional Gaming Landscape & Venue Proximity
+
+Three commercial casino resorts in downtown Detroit (MGM Grand Detroit, MotorCity Casino, Hollywood Casino Greektown) and 23 tribal casinos; comprehensive state-regulated online casinos and sportsbooks under MGCB.
+
+Jurisdictional Status: State law strictly distinguishes authorized physical/tribal facilities from unlicensed digital wagering platforms.
+
+#### Statutory Oversight & Media Compliance
+
+**Regulatory Authority:**Michigan Gaming Control Board (MGCB)
+**Governing Statute:** MCL 432.301 et seq. (iGaming); MCL 432.401 et seq. (Sports); MCL § 750.372
+
+Digital asset transmissions and payment solutions within the Lansing metro are monitored under state financial and money transmission codes.
+
+**Responsible Gaming & Local Crisis Support:** If you or a household member in Lansing or Michigan is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Michigan Department of Health & Human Services Gambling Helpline: 1-800-270-7117**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
+[Confidential Help 24/7 →](https://www.ncpgambling.org)
+- [Lansing DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Lansing this week Search-trend analysis for Lansing recorded a relative attention index of 22/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/michigan/lansing/how-crypto-gaming-search-trends-changed-lansing-last-week/)
+- [Lansing LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Lansing (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Lansing. Read legal guide →](https://cryptocasinomedia.com/local/michigan/lansing/crypto-gambling-and-advertising-legal-regulatory-guide-lansing-2026/)
+
+#### 12-Week Search Attention Trend — Lansing
+
+#### 12-Week Search Attention Trend
+
+Market Score
+U.S. Avg
+
+##### 12-Week Search Index Breakdown
+
+| Week | Observation Window | Market Score | U.S. Benchmark | Spread |
+| --- | --- | --- | --- | --- |
+| W1 | Jun 21 – Jun 27, 2026 | 11 | 45 | -34 |
+| W2 | Jun 28 – Jul 4, 2026 | 10 | 48 | -38 |
+| W3 | Jul 5 – Jul 11, 2026 | 12 | 50 | -38 |
+| W4 | Jul 12 – Jul 18, 2026 | 14 | 49 | -35 |
+| W5 | Jul 19 – Jul 25, 2026 | 19 | 52 | -33 |
+| W6 | Jul 26 – Aug 1, 2026 | 13 | 51 | -38 |
+| W7 | Aug 2 – Aug 8, 2026 | 17 | 53 | -36 |
+| W8 | Aug 9 – Aug 15, 2026 | 22 | 54 | -32 |
+| W9 | Aug 16 – Aug 22, 2026 | 16 | 52 | -36 |
+| W10 | Aug 23 – Aug 29, 2026 | 20 | 55 | -35 |
+| W11 | Aug 30 – Sep 5, 2026 | 21 | 54 | -33 |
+| W12 | Sep 6 – Sep 12, 2026 | 22 | 56 | -34 |
+
+Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Lansing, Michigan**increased from 11/100 in W1 to 22/100 in W12, averaging 16.4/100 (12-week high: 22, low: 10) against the national baseline (which moved from 45 to 56).
+
+Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+
+### Explore More Michigan Markets
+
+[Detroit →](https://cryptocasinomedia.com/local/michigan/detroit/) [Grand Rapids-Kalamazoo-Battle Creek →](https://cryptocasinomedia.com/local/michigan/grand-rapids-kalamazoo-battle-creek/) [Flint-Saginaw-Bay City →](https://cryptocasinomedia.com/local/michigan/flint-saginaw-bay-city/) [Lansing →](https://cryptocasinomedia.com/local/michigan/lansing/) [Traverse City-Cadillac →](https://cryptocasinomedia.com/local/michigan/traverse-city-cadillac/) [Marquette →](https://cryptocasinomedia.com/local/michigan/marquette/) [Alpena →](https://cryptocasinomedia.com/local/michigan/alpena/)
+
+##### Methodology & Source Disclosure
+
+CryptoCasinoMedia Local metrics for Lansing are compiled weekly from the Google Trends public dataset on BigQuery across all Nielsen Designated Market Areas (DMAs) in Michigan. Index scores measure relative local attention on a 0-100 scale.
+
+#### Latest Updates
+
+- [Crypto Casinos Dominator Play Partners with GameWorkz to Expand Social Gaming Aug 19, 2026](https://cryptocasinomedia.com/press-releases/dominator-play-gameworkz-social-gaming-partnership-2026/)
+- [Telegram Mini-Apps Telegram Mini-App Casino Wager Volume Crosses $500M Milestone Aug 12, 2026](https://cryptocasinomedia.com/press-releases/telegram-mini-app-crypto-casino-wager-volume-500m-ton-solana-2026/)
+- [Prediction Markets Roobet Becomes First Major Crypto Casino to Integrate Native Prediction Market Jul 28, 2026](https://cryptocasinomedia.com/press-releases/roobet-launches-native-prediction-market-crypto-casino-interface-2026/)
+
+#### B2B Press Release Submission
+
+Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
+
+[Submit Release →](https://cryptocasinomedia.com/submit/)

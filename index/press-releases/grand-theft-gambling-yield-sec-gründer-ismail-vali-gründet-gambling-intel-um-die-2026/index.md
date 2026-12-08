@@ -1,0 +1,25 @@
+# GRAND THEFT GAMBLING: YIELD SEC-Gründer ISMAIL VALI gründet GAMBLING INTEL, um die unregulierte Online-Glücksspielwirtschaft mit einem Volumen von 5,9 Billionen US-Dollar anzugehen.
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/grand-theft-gambling-yield-sec-gründer-ismail-vali-gründet-gambling-intel-um-die-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/grand-theft-gambling-yield-sec-gründer-ismail-vali-gründet-gambling-intel-um-die-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/grand-theft-gambling-yield-sec-gründer-ismail-vali-gründet-gambling-intel-um-die-2026/index.md
+- **Published**: 2026-12-01T14:00:00Z
+- **Category**: press-releases
+- **Source**: PR Newswire / Industry Newsroom (https://www.prnewswire.com/news-releases/grand-theft-gambling-yield-sec-grunder-ismail-vali-grundet-gambling-intel-um-die-unregulierte-online-glucksspielwirtschaft-mit-einem-volumen-von-5-9-billionen-us-dollar-anzugehen-302953201.html)
+- **Topics**: Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming
+- **Image**: https://cryptocasinomedia.com/images/grand-theft-gambling-yield-sec-gründer-ismail-vali-gründet-gambling-intel-um-die-2026.jpg?v=3
+
+> Ismail Vali, Gründer und ehemaliger CEO von Yield Sec, gab heute die Einführung von Gambling Intel bekannt, einem Unternehmen, das...
+
+Mit 16,2 Milliarden US-Dollar pro Tag übersteigt der Umsatz mit unregulierten Online-Glücksspielen das Vierfache des Rekordumsatzes am Verkaufsstart von Grand Theft Auto VI.
+
+NEW YORK, 1. Dezember 2026 /PRNewswire/ -- Ismail Vali, Gründer und ehemaliger CEO von Yield Sec, gab heute die Einführung von Gambling Intel bekannt, einem Unternehmen, das Informationen, Interessenvertretung und Optimierung für den gesamten Online-Glücksspielmarkt bietet.
+
+Nachdem Vali mit Yield Sec Pionierarbeit bei der Überwachung und Messung des gesamten Online-Glücksspielmarktes geleistet hat, wird sich das neue Geschäft darauf konzentrieren, die Ergebnisse für alle rechtlichen Beteiligten zu optimieren.
+
+Die Markteinführung erfolgt im Anschluss an Valis Verkauf von Yield Sec an Gaming Compliance International (GCI) im November 2025 und den Abschluss seiner vereinbarten einjährigen Verpflichtung nach der Übernahme.
+
+Grand Theft GamblingGrand Theft Auto VI erzielte laut Rockstar Games am ersten Verkaufstag weltweit einen geschätzten Umsatz von 3,79 Milliarden US-Dollar und stellte damit einen neuen Rekord auf.
+
+Der weltweite unregulierte Online-Glücksspielmarkt wird im Jahr 2025 schätzungsweise 5,9 Billionen US-Dollar an Wetteinsätzen umfassen – das entspricht 16,2 Milliarden US-Dollar pro Tag.

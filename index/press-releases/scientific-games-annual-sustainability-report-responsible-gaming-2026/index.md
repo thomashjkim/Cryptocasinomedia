@@ -1,0 +1,23 @@
+# Scientific Games Releases Annual Sustainability Report Highlighting Responsible Gaming Progress and Sustainable Operations
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/scientific-games-annual-sustainability-report-responsible-gaming-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/scientific-games-annual-sustainability-report-responsible-gaming-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/scientific-games-annual-sustainability-report-responsible-gaming-2026/index.md
+- **Published**: 2026-11-10T12:00:00Z
+- **Category**: press-releases
+- **Source**: PR Newswire / Scientific Games Newsroom (https://www.prnewswire.com/news-releases/scientific-games-announces-annual-sustainability-report-highlighting-progress-in-responsible-gaming-and-environmental-stewardship-302933470.html)
+- **Topics**: Scientific Games, Sustainability Report, Responsible Gaming, Healthy Play, Lottery Technology, ESG
+- **Image**: https://cryptocasinomedia.com/images/scientific-games-annual-sustainability-report-responsible-gaming-2026.jpg?v=3
+
+> Scientific Games published its 2025-2026 Sustainability Report, documenting expanded 'Healthy Play' player protection tools, 100% renewable electricity transitions at major manufacturing plants, and community contributions.
+
+ATLANTA, Nov. 10, 2026 /PRNewswire/ — Scientific Games today unveiled its annual Sustainability Report, outlining advancements in sustainable gaming technology, responsible player tools, and environmental conservation.
+
+A core pillar of the report is the global expansion of the company's proprietary "Healthy Play" responsible gaming initiative, which equips lottery and gaming operators with automated player education, behavioral alerts, and voluntary self-exclusion controls.
+
+On environmental benchmarks, Scientific Games reported that its primary North American instant game production facility now operates on 100% renewable electricity, reducing overall carbon intensity across supply chain logistics.
+
+The company also highlighted corporate governance and social contributions, including educational scholarships and employee volunteer partnerships across facilities in the Americas, Europe, and Asia-Pacific.
+
+"Operating with integrity and prioritizing player well-being are foundational to everything we build at Scientific Games," said Dan Flynn, CEO of Scientific Games. "Our sustainability commitments ensure that as our global gaming ecosystem grows, we continue to generate positive, enduring benefits for society."

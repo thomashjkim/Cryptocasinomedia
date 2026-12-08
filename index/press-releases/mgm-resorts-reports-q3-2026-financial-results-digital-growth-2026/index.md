@@ -1,0 +1,23 @@
+# MGM Resorts Reports Q3 2026 Results Driven by Record Las Vegas Strip ADR and Expanding Digital iGaming Ventures
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026/index.md
+- **Published**: 2026-11-04T15:30:00Z
+- **Category**: crypto-casinos
+- **Source**: PR Newswire / MGM Resorts Newsroom (https://www.prnewswire.com/news-releases/mgm-resorts-international-reports-third-quarter-2026-financial-and-operating-results-302922584.html)
+- **Topics**: MGM Resorts, Earnings, Las Vegas Strip, BetMGM, Digital iGaming, Q3 2026 Financials
+- **Image**: https://cryptocasinomedia.com/images/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026.jpg?v=3
+
+> MGM Resorts International reported strong Q3 2026 financial performance, highlighted by all-time record average daily rates (ADR) on the Las Vegas Strip and continued double-digit growth in international digital gaming operations.
+
+LAS VEGAS, Nov. 4, 2026 /PRNewswire/ — MGM Resorts International (NYSE: MGM) today announced its financial results for the quarter ended September 30, 2026.
+
+Consolidated net revenues reached $4.2 billion, driven by sustained demand for luxury accommodations and record event programming across Las Vegas Strip properties.
+
+"Our third-quarter performance reflects the enduring appeal of our destination resorts and the strength of our hospitality and gaming offerings," stated Bill Hornbuckle, Chief Executive Officer and President of MGM Resorts.
+
+The company's digital business, including BetMGM and LeoVegas international operations, generated significant margin expansion as proprietary sports betting engines and automated payments drove higher player lifetime values.
+
+MGM continued its disciplined capital allocation policy, repurchasing approximately 12 million shares of common stock during the quarter while advancing construction on MGM Osaka in Japan.

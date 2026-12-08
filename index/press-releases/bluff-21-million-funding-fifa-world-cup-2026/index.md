@@ -1,0 +1,21 @@
+# GambleFi Platform Bluff Raises $21 Million Led by 1kx, Eyes FIFA World Cup Launch
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/bluff-21-million-funding-fifa-world-cup-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/bluff-21-million-funding-fifa-world-cup-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/bluff-21-million-funding-fifa-world-cup-2026/index.md
+- **Published**: 2026-05-03T10:00:00Z
+- **Category**: crypto-casinos
+- **Source**: Bluff.bet (https://bluff.bet/)
+- **Topics**: New Launches, Expansion, Technology
+- **Image**: https://cryptocasinomedia.com/images/ccm_070.jpg?v=3
+
+> GambleFi platform Bluff closes $21M round backed by 1kx and NBA star Tristan Thompson, targeting the FIFA World Cup as its global launch window.
+
+Bluff completed a $21 million strategic funding round led by 1kx with participation from Makers Fund and NBA champion Tristan Thompson. The team includes former executives from Stake, Bet365, William Hill, and Bodog.
+
+“We are building the future of social betting, and our backing from 1kx and industry legends validates that vision,” stated Bluff's CEO. “The 2026 FIFA World Cup will be the largest sporting event in history, and it is the perfect stage to introduce Bluff's community prediction markets to the world.”
+
+During beta, Bluff attracted over 600,000 signups, tens of thousands of daily active users, and processed over 125 million bets in three months.
+
+The platform blends real-time prediction markets, sports betting, and creator-led community events into a single social entertainment experience.

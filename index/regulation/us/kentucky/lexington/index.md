@@ -1,0 +1,67 @@
+# Lexington Crypto Gambling Regulatory Framework (2026) — CryptoCasinoMedia
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/regulation/us/kentucky/lexington/
+- **JSON Endpoint**: https://cryptocasinomedia.com/regulation/us/kentucky/lexington/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/regulation/us/kentucky/lexington/index.md
+
+> DMA regulatory overview, gambling legal status, crypto compliance, and official statutory authority directory for Lexington, Kentucky.
+
+DMA REGULATORY OVERVIEW
+
+## Lexington Crypto Gambling Regulatory Framework (2026)
+
+Compliance, consumer protection, advertising disclosures, and digital asset regulatory analysis for businesses and publishers operating in Lexington, Kentucky.
+
+[Explore Lexington Local Hub →](https://cryptocasinomedia.com/local/kentucky/lexington/) [Market Data Report →](https://cryptocasinomedia.com/local/kentucky/lexington/how-crypto-gaming-search-trends-changed-lexington-last-week/) [Full Legal & Regulatory Guide →](https://cryptocasinomedia.com/local/kentucky/lexington/crypto-gambling-and-advertising-legal-regulatory-guide-lexington-2026/) [Kentucky State Reg Hub →](https://cryptocasinomedia.com/regulation/us/kentucky/)
+
+### 1. Lexington Regulatory Overview
+
+The **Lexington Nielsen DMA**operates under the statutory regulatory framework of **Kentucky**. General advertising and consumer protection standards are enforced by the **Kentucky Attorney General**under Kentucky Consumer Protection Act (KRS 367.170)..
+
+Compliance, consumer protection, advertising disclosures, and digital asset regulatory analysis for businesses and publishers operating in Lexington, Kentucky.
+
+### 2. Gambling, iGaming & Sports Betting Status
+
+Online sports wagering is legal under KRS 230. Online casino games remain prohibited.
+
+**Commercial Online Casino:** Not authorized in Kentucky. Kentucky does not license commercial online casino operators.
+**Sports Betting Status:** Authorized and regulated by Kentucky Horse Racing and Gaming Corporation (KHRGC).
+**Primary Gaming Regulator:** Kentucky Horse Racing and Gaming Corporation (KHRGC)
+
+### 3. Crypto Gambling & Digital Asset Regulations
+
+Crypto money transmitters licensed under KRS 286.11 by the Department of Financial Institutions.
+
+Financial institutions and digital asset transmitters facilitating transactions within Lexington are subject to US-KY money transmitter statutes and regulatory licensing.
+
+### 4. Advertising & Consumer Protection Standards
+
+Digital advertising and promotional publishing targeting audiences in Lexington, Kentucky are subject to general consumer protection standards under Kentucky Consumer Protection Act (KRS 367.170) (prohibiting false or deceptive marketing) as well as FTC endorsement principles requiring clear disclosure of commercial or affiliate relationships. Where authorized, licensed gambling advertising must comply with statutory responsible gaming disclosure rules enforced by Kentucky Horse Racing and Gaming Corporation (KHRGC).
+
+General commercial advertising in Lexington is subject to truth-in-advertising standards under Kentucky Consumer Protection Act (KRS 367.170).. Covered gambling promotions are separately subject to statutory responsible gaming disclosures under state gaming regulations (Kentucky Horse Racing and Gaming Corporation (KHRGC)).
+
+### 5. Sweepstakes, Social Casino & Prediction Markets
+
+Promotional sweepstakes and social gaming in Kentucky are subject to state promotional contest rules and consumer protection standards under Kentucky Consumer Protection Act (KRS 367.170).
+
+**Dual-Currency & Simulated Gambling:** Subject to Kentucky consumer protection statutes (Kentucky Consumer Protection Act (KRS 367.170)) and statutory gambling definitions.
+**Statutory Code:** Kentucky Consumer Protection Act (KRS 367.170)
+**Prediction Markets:** Event-contract prediction markets may fall under CFTC federal oversight, while state gambling and consumer-protection laws can also create separate legal or enforcement issues.
+
+### 6. Municipal & DMA Local Context
+
+No local municipal ordinances in Lexington materially alter Kentucky state-level legal and regulatory standards. State law applies across all municipalities within this market.
+
+Note: Municipalities within the Lexington DMA inherit the overarching Kentucky regulatory framework; local city ordinances do not independently alter commercial gambling law unless explicitly delegated by state statute.
+
+### 7 & 8. Official Regulatory Authorities & Key Statutes
+
+Authoritative statutory titles, regulatory commission links, and statutory section verification URLs for Lexington:
+
+Kentucky Horse Racing and Gaming Corporation [Verify Official Statute →](https://khrgc.ky.gov)
+Kentucky Attorney General [Verify Official Statute →](https://ag.ky.gov)
+
+### 10. Related Regulatory Markets in Kentucky
+
+[Evansville Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/indiana/evansville/) [Louisville Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/kentucky/louisville/) [Paducah-Cape Girardeau-Harrisburg Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/kentucky/paducah-cape-girardeau/) [Bowling Green Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/kentucky/bowling-green/) [Cincinnati Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/ohio/cincinnati/)
