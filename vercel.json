@@ -453,7 +453,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </about/>; rel=\"service-doc\", </llms.txt>; rel=\"describedby\""
+          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </about/>; rel=\"service-doc\", </llms.txt>; rel=\"describedby\", </api/agent-feedback/>; rel=\"feedback\""
         },
         {
           "key": "X-Content-Type-Options",
@@ -478,7 +478,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </llms.txt>; rel=\"describedby\", </llms-full.txt>; rel=\"documentation\""
+          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </llms.txt>; rel=\"describedby\", </llms-full.txt>; rel=\"documentation\", </api/agent-feedback/>; rel=\"feedback\""
         },
         {
           "key": "Cache-Control",

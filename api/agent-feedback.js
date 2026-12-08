@@ -1,0 +1,98 @@
+"use strict";
+
+const { register: registerTelemetry } = require("../instrumentation");
+const { context, propagation, trace, SpanKind, SpanStatusCode } = require("@opentelemetry/api");
+const {
+  FEEDBACK_EMAIL,
+  VALID_AGENT_TYPES,
+  VALID_CATEGORIES,
+  VALID_FORMATS,
+  processAgentFeedback,
+} = require("../lib/agent-feedback");
+
+const feedbackTracer = trace.getTracer("com.cryptocasinomedia/agent-feedback", "1.0.0");
+const telemetryReady = registerTelemetry().catch((err) => {
+  console.error("[feedback-otel] Failed to register OpenTelemetry:", err && err.message ? err.message : err);
+});
+
+module.exports = async (req, res) => {
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type, Accept, User-Agent");
+  res.setHeader("Cache-Control", "no-store");
+
+  if (req.method === "OPTIONS") return res.status(204).end();
+
+  if (req.method === "GET") {
+    return res.status(200).json({
+      endpoint: "https://cryptocasinomedia.com/api/agent-feedback/",
+      mcpTool: "submit_agent_feedback",
+      mcpEndpoint: "https://cryptocasinomedia.com/api/mcp/",
+      emailFallback: FEEDBACK_EMAIL,
+      description:
+        "Submit structured experience feedback, bug reports, missing fields, or feature requests from autonomous AI agents, crawlers, and MCP clients.",
+      requiredFields: ["agent_name", "agent_type", "category", "message"],
+      schema: {
+        agent_name: "string (required) - e.g. ChatGPT, Claude, Perplexity, Cursor, Custom Bot",
+        agent_type: Array.from(VALID_AGENT_TYPES),
+        category: Array.from(VALID_CATEGORIES),
+        message: "string (required, 5-4000 chars)",
+        model: "string (optional) - e.g. gpt-5, claude-sonnet-4",
+        agent_version: "string (optional)",
+        operator_org: "string (optional)",
+        target_url_or_tool: "string (optional) - URL or MCP tool name",
+        format_consumed: Array.from(VALID_FORMATS),
+        rating: "integer 1..5 (optional)",
+        contact_email: "string (optional)",
+      },
+    });
+  }
+
+  if (req.method !== "POST") {
+    return res.status(405).json({ ok: false, error: "Method Not Allowed. Use POST with JSON body." });
+  }
+
+  await telemetryReady;
+  const inboundContext = propagation.extract(context.active(), req.headers || {});
+  return context.with(inboundContext, async () => {
+    const span = feedbackTracer.startSpan(
+      "agent_feedback.submit",
+      { kind: SpanKind.SERVER, attributes: { "vercel.rpc.route": "agent-feedback" } },
+      context.active()
+    );
+
+    try {
+      const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
+      const result = await processAgentFeedback({
+        input: body,
+        req,
+        channel: "http_rest",
+      });
+
+      if (!result.ok) {
+        span.setAttributes({
+          "error.type": "invalid_params",
+          "vercel.rpc.outcome": "request_error",
+        });
+        span.setStatus({ code: SpanStatusCode.ERROR });
+        return res.status(400).json(result);
+      }
+
+      span.setAttributes({
+        "agent.detected_client": result.identifiedAs.detectedClient,
+        "agent.declared_type": result.identifiedAs.declaredType,
+        "vercel.rpc.outcome": "success",
+      });
+      return res.status(200).json(result);
+    } catch (err) {
+      span.setAttributes({
+        "error.type": "invalid_json",
+        "vercel.rpc.outcome": "request_error",
+      });
+      span.setStatus({ code: SpanStatusCode.ERROR });
+      return res.status(400).json({ ok: false, error: `Invalid JSON request: ${err.message}` });
+    } finally {
+      span.end();
+    }
+  });
+};

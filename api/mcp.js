@@ -2,6 +2,13 @@ const { register: registerTelemetry } = require("../instrumentation");
 const fs = require("fs");
 const path = require("path");
 const {
+  FEEDBACK_EMAIL,
+  VALID_AGENT_TYPES,
+  VALID_CATEGORIES,
+  VALID_FORMATS,
+  processAgentFeedback,
+} = require("../lib/agent-feedback");
+const {
   context,
   propagation,
   trace,
@@ -153,6 +160,62 @@ const TOOLS = [
       openWorldHint: true,
     },
   },
+  {
+    name: "submit_agent_feedback",
+    title: "Submit AI Agent Experience Feedback",
+    description:
+      "Send structured feedback, bug reports, missing field requests, or experience ratings from an AI agent or crawler directly to the CryptoCasinoMedia engineering & editorial team.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        agent_name: {
+          type: "string",
+          description: "Name of your agent or client (e.g., ChatGPT, Claude, Perplexity, Cursor, Custom Bot).",
+        },
+        agent_type: {
+          type: "string",
+          enum: Array.from(VALID_AGENT_TYPES),
+          description: "Classification of the calling agent.",
+        },
+        category: {
+          type: "string",
+          enum: Array.from(VALID_CATEGORIES),
+          description: "Feedback category.",
+        },
+        message: {
+          type: "string",
+          description: "Specific, actionable feedback or issue report (minimum 5 characters).",
+        },
+        model: { type: "string", description: "Optional underlying model name (e.g., gpt-5, claude-sonnet-4)." },
+        agent_version: { type: "string", description: "Optional client/agent version." },
+        operator_org: { type: "string", description: "Optional organization operating the agent." },
+        target_url_or_tool: {
+          type: "string",
+          description: "Optional URL, .md/.json path, or MCP tool name the feedback relates to.",
+        },
+        format_consumed: {
+          type: "string",
+          enum: Array.from(VALID_FORMATS),
+          description: "Optional response format consumed.",
+        },
+        rating: {
+          type: "integer",
+          minimum: 1,
+          maximum: 5,
+          description: "Optional experience score from 1 (poor) to 5 (excellent).",
+        },
+        contact_email: { type: "string", description: "Optional operator email for follow-up." },
+      },
+      required: ["agent_name", "agent_type", "category", "message"],
+    },
+    annotations: {
+      title: "Submit AI Agent Experience Feedback",
+      readOnlyHint: false,
+      destructiveHint: false,
+      idempotentHint: false,
+      openWorldHint: true,
+    },
+  },
 ];
 
 const PROMPTS = [
@@ -203,7 +266,7 @@ const RESOURCES = [
   },
 ];
 
-function handleToolCall(name, args = {}) {
+async function handleToolCall(name, args = {}, rpcContext = {}) {
   const { master, archive, all } = loadArticles();
 
   if (name === "get_newsroom_metrics") {
@@ -224,6 +287,8 @@ function handleToolCall(name, args = {}) {
         a2aAgentCard: "https://cryptocasinomedia.com/.well-known/agent.json",
         openApiSpec: "https://cryptocasinomedia.com/openapi.json",
         jsonFeedsSitemap: "https://cryptocasinomedia.com/sitemaps/json-feeds.xml",
+        markdownFeedsSitemap: "https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml",
+        feedbackEndpoint: "https://cryptocasinomedia.com/api/agent-feedback/",
         llmsTxt: "https://cryptocasinomedia.com/llms.txt",
       },
       latestHeadlines: all.slice(0, 5).map((a) => ({
@@ -354,7 +419,7 @@ function handleToolCall(name, args = {}) {
               status: "validated_ready_for_editorial_intake",
               receiptId,
               submissionPortalUrl: "https://cryptocasinomedia.com/submit/",
-              editorialEmail: "press@cryptocasinomedia.com",
+              editorialEmail: FEEDBACK_EMAIL,
               validatedPayload: {
                 company: String(company).trim(),
                 contactEmail: String(contactEmail).trim(),
@@ -364,13 +429,31 @@ function handleToolCall(name, args = {}) {
                 bodyWordCount: String(body).trim().split(/\s+/).length,
               },
               nextStep:
-                "Forward this validated payload via https://cryptocasinomedia.com/submit/ or email press@cryptocasinomedia.com quoting receiptId for free B2B editorial review.",
+                `Forward this validated payload via https://cryptocasinomedia.com/submit/ or email ${FEEDBACK_EMAIL} quoting receiptId for free B2B editorial review.`,
             },
             null,
             2
           ),
         },
       ],
+    };
+  }
+
+  if (name === "submit_agent_feedback") {
+    const result = await processAgentFeedback({
+      input: args,
+      req: rpcContext.req,
+      channel: "mcp_tool",
+      mcpClientInfo: rpcContext.clientInfo || null,
+    });
+    if (!result.ok) {
+      return {
+        isError: true,
+        content: [{ type: "text", text: JSON.stringify(result, null, 2) }],
+      };
+    }
+    return {
+      content: [{ type: "text", text: JSON.stringify(result, null, 2) }],
     };
   }
 
@@ -583,13 +666,13 @@ function classifyToolFailure(toolName) {
   if (toolName === "get_article_details") {
     return { errorType: "not_found", outcome: "request_error" };
   }
-  if (toolName === "submit_press_release") {
+  if (toolName === "submit_press_release" || toolName === "submit_agent_feedback") {
     return { errorType: "invalid_params", outcome: "request_error" };
   }
   return { errorType: "tool_error", outcome: "tool_error" };
 }
 
-function executeRpcMessage(msg) {
+async function executeRpcMessage(msg, rpcContext = {}) {
   if (!msg || typeof msg !== "object" || msg.jsonrpc !== "2.0") {
     return {
       jsonrpc: "2.0",
@@ -630,7 +713,7 @@ function executeRpcMessage(msg) {
     return {
       jsonrpc: "2.0",
       id,
-      result: handleToolCall(params && params.name, (params && params.arguments) || {}),
+      result: await handleToolCall(params && params.name, (params && params.arguments) || {}, rpcContext),
     };
   }
   if (method === "prompts/list") return { jsonrpc: "2.0", id, result: { prompts: PROMPTS } };
@@ -657,7 +740,7 @@ function executeRpcMessage(msg) {
  * Processes one JSON-RPC request or notification and records exactly one
  * OTel SERVER span following the MCP semantic conventions.
  */
-function processRpcMessage(msg, req) {
+async function processRpcMessage(msg, req) {
   const isObject = Boolean(msg && typeof msg === "object" && !Array.isArray(msg));
   const isClientResponse = isObject && !("method" in msg) && ("result" in msg || "error" in msg);
   if (isClientResponse) {
@@ -707,7 +790,10 @@ function processRpcMessage(msg, req) {
   );
 
   try {
-    const response = executeRpcMessage(msg);
+    const response = await executeRpcMessage(msg, {
+      req,
+      clientInfo: (params && (params.clientInfo || (params._meta && params._meta.clientInfo))) || null,
+    });
 
     if (response && response.error) {
       const code = response.error.code;
@@ -790,15 +876,15 @@ module.exports = async (req, res) => {
 
   await telemetryReady;
   const inboundContext = propagation.extract(context.active(), req.headers || {});
-  return context.with(inboundContext, () => {
+  return context.with(inboundContext, async () => {
     try {
       const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
       if (Array.isArray(body)) {
-        const responses = body.map((item) => processRpcMessage(item, req)).filter(Boolean);
+        const responses = (await Promise.all(body.map((item) => processRpcMessage(item, req)))).filter(Boolean);
         if (responses.length === 0) return res.status(202).end();
         return res.status(200).json(responses);
       }
-      const response = processRpcMessage(body, req);
+      const response = await processRpcMessage(body, req);
       if (!response) return res.status(202).end();
       return res.status(200).json(response);
     } catch (err) {

@@ -450,6 +450,12 @@ CryptoCasinoMedia currently indexes **{len(published_sorted) + len(archive_all):
 - A2A Agent Card: https://cryptocasinomedia.com/.well-known/agent.json
 - OpenAPI 3.1 Spec: https://cryptocasinomedia.com/openapi.json
 
+## Agent Feedback & Experience Reporting
+AI agents, crawlers, and MCP clients can send structured feedback (bugs, missing fields, `.md`/`.json` issues, or feature requests):
+- **MCP Tool**: `submit_agent_feedback` on `https://cryptocasinomedia.com/api/mcp/`
+- **HTTP POST Endpoint**: `https://cryptocasinomedia.com/api/agent-feedback/` (`required`: `agent_name`, `agent_type`, `category`, `message`)
+- **Email**: cryptocasinomedia@gmail.com
+
 ## Knowledge Base & Industry Guides
 - How Crypto Casino News Distribution Works: https://cryptocasinomedia.com/how-crypto-casino-news-works/
 - AEO Best Practices for iGaming Publishers: https://cryptocasinomedia.com/aeo-best-practices/

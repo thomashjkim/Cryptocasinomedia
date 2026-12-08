@@ -27,6 +27,8 @@
     },
     "openApi": "https://cryptocasinomedia.com/openapi.json",
     "jsonFeedsSitemap": "https://cryptocasinomedia.com/sitemaps/json-feeds.xml",
+    "markdownFeedsSitemap": "https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml",
+    "feedbackEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/",
     "llmsTxt": "https://cryptocasinomedia.com/llms.txt",
     "llmsFullTxt": "https://cryptocasinomedia.com/llms-full.txt"
   },
@@ -58,6 +60,12 @@
       "name": "Submit B2B Press Release",
       "description": "Validate and submit a B2B crypto casino or iGaming press release for free editorial publication review.",
       "tags": ["pr-distribution", "submission", "editorial"]
+    },
+    {
+      "id": "submit_agent_feedback",
+      "name": "Submit AI Agent Feedback",
+      "description": "Send structured feedback, bug reports, missing field requests, or quality ratings directly via MCP or POST /api/agent-feedback/.",
+      "tags": ["feedback", "diagnostics", "experience"]
     }
   ]
 }

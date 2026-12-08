@@ -6,7 +6,7 @@
     "description": "Public machine-readable API and Streamable HTTP MCP interface for searching, retrieving, and submitting B2B crypto casino and iGaming press releases across 20,000+ indexed articles.",
     "contact": {
       "name": "CryptoCasinoMedia Editorial Desk",
-      "email": "press@cryptocasinomedia.com",
+      "email": "cryptocasinomedia@gmail.com",
       "url": "https://cryptocasinomedia.com/contact/"
     }
   },
@@ -126,6 +126,50 @@
             "description": "A2A Agent Card JSON",
             "content": { "application/json": { "schema": { "type": "object" } } }
           }
+        }
+      }
+    },
+    "/api/agent-feedback/": {
+      "get": {
+        "operationId": "getAgentFeedbackSchema",
+        "summary": "Retrieve schema for autonomous agent feedback submission",
+        "responses": {
+          "200": {
+            "description": "Feedback API schema",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      },
+      "post": {
+        "operationId": "submitAgentFeedback",
+        "summary": "Submit structured experience feedback, missing fields, or issue reports from AI agents",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["agent_name", "agent_type", "category", "message"],
+                "properties": {
+                  "agent_name": { "type": "string", "description": "Agent/client name (e.g., ChatGPT, Claude, Perplexity, Cursor)" },
+                  "agent_type": { "type": "string", "enum": ["llm_assistant", "search_crawler", "coding_agent", "mcp_client", "research_scraper", "monitoring_bot", "other"] },
+                  "category": { "type": "string", "enum": ["missing_data", "format_issue", "broken_link", "latency", "feature_request", "bug", "positive_signal", "other"] },
+                  "message": { "type": "string", "minLength": 5, "maxLength": 4000 },
+                  "model": { "type": "string" },
+                  "agent_version": { "type": "string" },
+                  "operator_org": { "type": "string" },
+                  "target_url_or_tool": { "type": "string" },
+                  "format_consumed": { "type": "string", "enum": ["json", "markdown", "html", "mcp", "xml", "other"] },
+                  "rating": { "type": "integer", "minimum": 1, "maximum": 5 },
+                  "contact_email": { "type": "string", "format": "email" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Feedback accepted and logged" },
+          "400": { "description": "Validation error" }
         }
       }
     }
