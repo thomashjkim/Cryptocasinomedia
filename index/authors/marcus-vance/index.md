@@ -30,7 +30,19 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (14923)
+### Articles & Coverage (14925)
+
+press releases • Source: PR Newswire / Industry Newsroom • Dec 09, 2026
+
+#### [ACR Poker Pro Alex Foxen Takes Second in $250,000 WSOP Paradise Pro-Am](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-takes-second-in-250000-wsop-paradise-pro-am-2026/)
+
+ACR Poker Pro Alex Foxen finished second to Christoph Vogelsang in the $250,000 World Series of Poker Pro-Am at Baha Mar in Nassau, Bahamas....
+
+sportsbook • Source: PR Newswire / Million MOSS • Dec 09, 2026
+
+#### [Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/)
+
+ACR Poker's $4 million GTD Mini Online Super Series (MOSS) entered its second week on December 6, with large fields in two lower-buy-in...
 
 crypto casinos • Source: PR Newswire / Industry Newsroom • Dec 09, 2026
 

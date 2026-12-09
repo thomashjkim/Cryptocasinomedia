@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/data.json",
+  "title": "Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two — CryptoCasinoMedia",
+  "description": "ACR Poker's $4 million GTD Mini Online Super Series (MOSS) entered its second week on December 6, with large fields in two lower-buy-in...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two",
+        "description": "ACR Poker's $4 million GTD Mini Online Super Series (MOSS) entered its second week on December 6, with large fields in two lower-buy-in...",
+        "datePublished": "2026-12-09T14:00:00Z",
+        "dateModified": "2026-12-09T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026.jpg?v=3",
+          "caption": "Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "The $500,000 GTD MOSS Main Event draws 2,274 entries across its first six starting flights. SAN JOSÉ PROVINCE, Costa Rica, Dec. 9, 2026 /PRNewswire/ -- ACR Poker's $4 million GTD Mini Online Super Series (MOSS) entered its second week on December 6, with large fields in two lower-buy-in tournaments and five-figure payouts across the site's signature Sunday events. Poker4Rent won $8,506.68 in the $75,000 GTD Sunday Splash, a $16.50 tournament with 3,683 entries. The $33 Sunday Smash drew 3,064 entries against its $100,000 guarantee, with fivpointpalm earning $11,643.10 for first place. As of December 7, the $66 MOSS Main Event had 225 players qualified for Day 2. Approximately the top 10% of each starting field advances. Seven of the 13 starting flights remain: three each on December 13 and 20 at 11:05am, 2:05pm and 5:05pm ET, and one on December 27 at 8:30am ET. Day 2 begins December 27 at 1:05pm ET. In the $300,000 GTD Sunday High Roller, cmon_gasquet topped 483 entries in the $630 tournament to earn $64,733.40. Runner-up RaiseUpBlind collected $47,158.80. EquiLag won $42,246 in the $250,000 GTD Sunday Moneymaker, which drew 2,378 entries at a $109 buy-in. ACR Pro Chris Moorman placed fifth in the $150,000 GTD Sunday Banana for $11,365.05, while campana17 won $31,498.51 following a final table deal. Aggro_Aram took the $100,000 GTD Sunday Special for $21,577.80. DanDeL10n won $13,094.46 in prize money and bounties in the $100,000 GTD Quattro Mystery PKO.",
+        "dateline": "NEW YORK, Dec. 09, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Million MOSS introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The $500,000 GTD MOSS Main Event draws 2,274 entries across its first six starting flights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAN JOSÉ PROVINCE, Costa Rica, Dec. 9, 2026 /PRNewswire/ -- ACR Poker's $4 million GTD Mini Online Super Series (MOSS) entered its second week on December 6, with large fields in two lower-buy-in tournaments and five-figure payouts across the site's signature Sunday events."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two",
+            "item": "https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-312-sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026",
+    "slug": "sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026",
+    "title": "Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two",
+    "publishedAt": "2026-12-09T14:00:00Z",
+    "modifiedAt": "2026-12-09T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 09, 2026 /PRNewswire/",
+    "company": "Million MOSS",
+    "sourceName": "PR Newswire / Million MOSS",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-302961448.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026.jpg?v=3",
+    "excerpt": "ACR Poker's $4 million GTD Mini Online Super Series (MOSS) entered its second week on December 6, with large fields in two lower-buy-in...",
+    "lede": "The $500,000 GTD MOSS Main Event draws 2,274 entries across its first six starting flights.",
+    "body": [
+      "The $500,000 GTD MOSS Main Event draws 2,274 entries across its first six starting flights.",
+      "SAN JOSÉ PROVINCE, Costa Rica, Dec. 9, 2026 /PRNewswire/ -- ACR Poker's $4 million GTD Mini Online Super Series (MOSS) entered its second week on December 6, with large fields in two lower-buy-in tournaments and five-figure payouts across the site's signature Sunday events.",
+      "Poker4Rent won $8,506.68 in the $75,000 GTD Sunday Splash, a $16.50 tournament with 3,683 entries. The $33 Sunday Smash drew 3,064 entries against its $100,000 guarantee, with fivpointpalm earning $11,643.10 for first place.",
+      "As of December 7, the $66 MOSS Main Event had 225 players qualified for Day 2. Approximately the top 10% of each starting field advances. Seven of the 13 starting flights remain: three each on December 13 and 20 at 11:05am, 2:05pm and 5:05pm ET, and one on December 27 at 8:30am ET. Day 2 begins December 27 at 1:05pm ET.",
+      "In the $300,000 GTD Sunday High Roller, cmon_gasquet topped 483 entries in the $630 tournament to earn $64,733.40. Runner-up RaiseUpBlind collected $47,158.80. EquiLag won $42,246 in the $250,000 GTD Sunday Moneymaker, which drew 2,378 entries at a $109 buy-in.",
+      "ACR Pro Chris Moorman placed fifth in the $150,000 GTD Sunday Banana for $11,365.05, while campana17 won $31,498.51 following a final table deal. Aggro_Aram took the $100,000 GTD Sunday Special for $21,577.80. DanDeL10n won $13,094.46 in prize money and bounties in the $100,000 GTD Quattro Mystery PKO."
+    ]
+  }
+}

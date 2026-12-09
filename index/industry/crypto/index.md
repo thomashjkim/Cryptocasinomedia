@@ -39,11 +39,11 @@ Decentralized finance protocols integrated with gambling mechanics, enabling on-
 
 ### Latest Coverage
 
+- [press-releases — ACR Poker Pro Alex Foxen Takes Second in $250,000 WSOP Paradise Pro-Am](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-takes-second-in-250000-wsop-paradise-pro-am-2026/)
+- [sportsbook — Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/)
 - [crypto-casinos — IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino](https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/)
 - [crypto-casinos — EZ Pooling Lottery Pools Drive More Wins for Arizona Players](https://cryptocasinomedia.com/press-releases/ez-pooling-lottery-pools-drive-more-wins-for-arizona-players-2026/)
 - [crypto-casinos — Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia](https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/)
-- [sportsbook — ACR Poker Pro Alex Foxen Takes Chip Lead Into WSOP Paradise Pro-Am Final Day](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-takes-chip-lead-into-wsop-paradise-pro-am-final-day-2026/)
-- [payments — Cockroach Labs brings Cockroach Connect to Mumbai and Bengaluru as Indian banks and tech companies ready their databases for AI agents](https://cryptocasinomedia.com/press-releases/cockroach-labs-brings-cockroach-connect-to-mumbai-and-bengaluru-as-indian-banks-2026/)
 
 #### Industry Facts
 
