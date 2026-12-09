@@ -30,7 +30,19 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (14922)
+### Articles & Coverage (14923)
+
+crypto casinos • Source: PR Newswire / Industry Newsroom • Dec 09, 2026
+
+#### [IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino](https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/)
+
+IGT and Everi announced today a multi-year games, systems and FinTech agreement with BlueWater Resort and Casino in Parker, Ariz. The agreement...
+
+crypto casinos • Source: PR Newswire / Industry Newsroom • Dec 09, 2026
+
+#### [EZ Pooling Lottery Pools Drive More Wins for Arizona Players](https://cryptocasinomedia.com/press-releases/ez-pooling-lottery-pools-drive-more-wins-for-arizona-players-2026/)
+
+Arizona players who pool through EZ Pooling, a service of PowerPick, Inc., experience significantly more large wins, including one-number-away...
 
 crypto casinos • Source: PR Newswire / Industry Newsroom • Dec 08, 2026
 
@@ -4999,12 +5011,6 @@ payments • Source: PR Newswire • Nov 24, 2026
 #### [Century Casinos, Inc. Closes Previously Announced Sale of Century Mile and Century Downs Racetracks in Alberta, Canada](https://cryptocasinomedia.com/press-releases/century-casinos-inc-closes-previously-announced-sale-of-century-mile-and-century-2026/)
 
 Century Casinos, Inc. (Nasdaq Capital Market®: CNTY) ("Century Casinos" or the "Company") announced today that it has closed on the sale of its...
-
-crypto casinos • Source: PR Newswire • Nov 24, 2026
-
-#### [EZ Pooling Lottery Pools Drive More Wins for Arizona Players](https://cryptocasinomedia.com/press-releases/ez-pooling-lottery-pools-drive-more-wins-for-arizona-players-2026/)
-
-Arizona players who pool through EZ Pooling, a service of PowerPick, Inc., experience significantly more large wins, including one-number-away...
 
 crypto casinos • Source: PR Newswire • Nov 24, 2026
 

@@ -15,6 +15,8 @@ Latest updates, compliance standards, and game launches in the crypto casino sec
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [crypto casinos | Dec 09, 2026• PR Newswire / Industry Newsroom IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino IGT and Everi announced today a multi-year games, systems and FinTech agreement with BlueWater Resort and Casino in Parker, Ariz. The agreement...](https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/)
+- [crypto casinos | Dec 09, 2026• PR Newswire / Industry Newsroom EZ Pooling Lottery Pools Drive More Wins for Arizona Players Arizona players who pool through EZ Pooling, a service of PowerPick, Inc., experience significantly more large wins, including one-number-away...](https://cryptocasinomedia.com/press-releases/ez-pooling-lottery-pools-drive-more-wins-for-arizona-players-2026/)
 - [crypto casinos | Dec 08, 2026• PR Newswire / Industry Newsroom Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules...](https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/)
 - [crypto casinos | Dec 07, 2026• Formula Spin / Alea Formula Spin Signs Partnership with Alea Operators who are already integrated with Alea can now add the full Formula Spin portfolio, along with the provider's promo tools.](https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/)
 - [crypto casinos | Dec 07, 2026• PR Newswire / Industry Newsroom BOYD GAMING CORPORATION ANNOUNCES PRIVATE OFFERING OF $500.0 MILLION SENIOR NOTES DUE 2034 AND CONDITIONAL REDEMPTION OF 4.750% SENIOR NOTES DUE 2027 Boyd Gaming Corporation (NYSE: BYD) (the "Company") today announced that it is offering $500.0 million aggregate principal amount of senior...](https://cryptocasinomedia.com/press-releases/boyd-gaming-corporation-announces-private-offering-of-5000-million-senior-notes-2026/)
@@ -34,9 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This a
 - [crypto casinos | Nov 25, 2026• PR Newswire / Industry Newsroom Europe's €225 Billion Illegal Online Gambling Heist Revealed in New EU27 Report Illegal online gambling operators extracted an estimated €224.8 billion in gross gaming revenue (GGR) from consumers across the European...](https://cryptocasinomedia.com/press-releases/europes-225-billion-illegal-online-gambling-heist-revealed-in-new-eu27-report-2026/)
 - [crypto casinos | Nov 25, 2026• PR Newswire / Industry Newsroom CASINO ARIZONA AND TALKING STICK RESORT PARTNER WITH LOCAL PIE SHOP FOR PLAYERS THIS THANKSGIVING A little local flavor is coming to Casino Arizona and Talking Stick Resort just in time for Thanksgiving. The properties, owned and operated by...](https://cryptocasinomedia.com/press-releases/casino-arizona-and-talking-stick-resort-partner-with-local-pie-shop-for-players-2026/)
 - [crypto casinos | Nov 24, 2026• PR Newswire / Industry Newsroom YeePay presenteert one-stop betaalnetwerk en breidt strategische partnerschappen uit op Singapore FinTech Festival 2026 YeePay, een toonaangevende aanbieder van grensoverschrijdende betalings- en transactiediensten, heeft zijn totaaloplossing voor betalingen...](https://cryptocasinomedia.com/press-releases/yeepay-presenteert-one-stop-betaalnetwerk-en-breidt-strategische-partnerschappen-2026/)
-- [crypto casinos | Nov 24, 2026• PR Newswire / Industry Newsroom Strathcona Resources and Greenfire Resources Announce Filing of Joint Management Information Circular and Receipt of Interim Order Strathcona Resources Ltd. ("Strathcona") (TSX: SCR) and Greenfire Resources Ltd. ("Greenfire") (TSX: GFR) (NYSE: GFR) are pleased to jointly...](https://cryptocasinomedia.com/press-releases/strathcona-resources-and-greenfire-resources-announce-filing-of-joint-management-2026/)
-- [crypto casinos | Nov 24, 2026• PR Newswire YUZAWA SNOW LINK, Connecting Three Ski Resorts, to Open for the 2026-2027 Winter Season on December 26 Located in Yuzawa, Niigata Prefecture, the ski area offers 45 courses, hot springs, local sake, and regional cuisine, just 71 minutes from...](https://cryptocasinomedia.com/press-releases/yuzawa-snow-link-connecting-three-ski-resorts-to-open-for-the-2026-2027-winter-s-2026/)
-Showing page 1 of 201 (**4015**releases)
+Showing page 1 of 201 (**4016**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+crypto casinos | Dec 09, 2026• PR Newswire / Industry Newsroom
+
+#### [IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino](https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/)
+
+02
+crypto casinos | Dec 09, 2026• PR Newswire / Industry Newsroom
+
+#### [EZ Pooling Lottery Pools Drive More Wins for Arizona Players](https://cryptocasinomedia.com/press-releases/ez-pooling-lottery-pools-drive-more-wins-for-arizona-players-2026/)
+
+03
 crypto casinos | Dec 08, 2026• PR Newswire / Industry Newsroom
 
 #### [Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia](https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/)
 
-02
+04
 crypto casinos | Dec 07, 2026• Formula Spin / Alea
 
 #### [Formula Spin Signs Partnership with Alea](https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/)
 
-03
+05
 crypto casinos | Dec 07, 2026• PR Newswire / Industry Newsroom
 
 #### [BOYD GAMING CORPORATION ANNOUNCES PRIVATE OFFERING OF $500.0 MILLION SENIOR NOTES DUE 2034 AND CONDITIONAL REDEMPTION OF 4.750% SENIOR NOTES DUE 2027](https://cryptocasinomedia.com/press-releases/boyd-gaming-corporation-announces-private-offering-of-5000-million-senior-notes-2026/)
-
-04
-crypto casinos | Dec 07, 2026• PR Newswire / Industry Newsroom
-
-#### [Bitmine Immersion Technologies (BMNR) gibt bekannt, dass der ETH-Bestand 6,10 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9,5 Milliarden US-Dollar beläuft](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-der-eth-bestand-610-millio-2026/)
-
-05
-crypto casinos | Dec 04, 2026• PR Newswire / Industry Newsroom
-
-#### [BOYD GAMING ANNOUNCES QUARTERLY DIVIDEND](https://cryptocasinomedia.com/press-releases/boyd-gaming-announces-quarterly-dividend-2026/)
