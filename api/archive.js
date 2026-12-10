@@ -239,6 +239,7 @@ function renderHtml(a) {
                 <a href="/editorial-standards/" class="hover:text-white">Editorial Standards</a>
                 <a href="/submit/" class="hover:text-white">Submit PR</a>
                 <a href="/contact/" class="hover:text-white">Contact</a>
+                <a href="/feedback/" class="hover:text-white">Agent Feedback</a>
             </div>
         </div>
     </footer>

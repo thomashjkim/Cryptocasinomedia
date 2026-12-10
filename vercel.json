@@ -326,6 +326,14 @@
       "destination": "/api/v1?route=ask"
     },
     {
+      "source": "/feedback/",
+      "destination": "/api/agent-feedback"
+    },
+    {
+      "source": "/feedback",
+      "destination": "/api/agent-feedback"
+    },
+    {
       "source": "/api/v1/:a/:b/",
       "destination": "/api/v1?route=:a/:b"
     },

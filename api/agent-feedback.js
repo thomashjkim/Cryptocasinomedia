@@ -76,6 +76,7 @@ module.exports = async (req, res) => {
 
     return res.status(200).json({
       endpoint: "https://cryptocasinomedia.com/api/agent-feedback/",
+      aliasEndpoint: "https://cryptocasinomedia.com/feedback/",
       mcpTool: "submit_agent_feedback",
       mcpEndpoint: "https://cryptocasinomedia.com/api/mcp/",
       emailFallback: FEEDBACK_EMAIL,

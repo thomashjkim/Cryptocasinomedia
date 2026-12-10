@@ -66,21 +66,34 @@ def ensure_footer_developers_link(html_text):
     if f_end == -1:
         f_end = len(html_text)
     footer_chunk = html_text[f_start:f_end]
-    if "/developers/" in footer_chunk:
-        return html_text
+    new_footer = footer_chunk
 
-    pattern = re.compile(
-        r'(<li\b[^>]*>\s*<a\s+href="/press-release-seo/?"[^>]*>Press Release SEO</a>\s*</li>)',
-        re.I,
-    )
-    if not pattern.search(footer_chunk):
-        return html_text
+    if "/developers/" not in new_footer:
+        dev_pattern = re.compile(
+            r'(<li\b[^>]*>\s*<a\s+href="/press-release-seo/?"[^>]*>Press Release SEO</a>\s*</li>)',
+            re.I,
+        )
+        if dev_pattern.search(new_footer):
+            new_footer = dev_pattern.sub(
+                r'\1\n                                <li><a href="/developers/" class="hover:text-white transition-colors">Developer &amp; Agent API</a></li>',
+                new_footer,
+                count=1,
+            )
 
-    new_footer = pattern.sub(
-        r'\1\n                                <li><a href="/developers/" class="hover:text-white transition-colors">Developer &amp; Agent API</a></li>',
-        footer_chunk,
-        count=1,
-    )
+    if "/feedback/" not in new_footer:
+        fb_pattern = re.compile(
+            r'(<li\b[^>]*>\s*<a\s+href="/developers/?"[^>]*>Developer &amp; Agent API</a>\s*</li>)',
+            re.I,
+        )
+        if fb_pattern.search(new_footer):
+            new_footer = fb_pattern.sub(
+                r'\1\n                                <li><a href="/feedback/" class="hover:text-white transition-colors">Agent Feedback</a></li>',
+                new_footer,
+                count=1,
+            )
+
+    if new_footer == footer_chunk:
+        return html_text
     return html_text[:f_start] + new_footer + html_text[f_end:]
 
 
