@@ -1,5 +1,6 @@
 const fs = require("fs");
 const path = require("path");
+const { detectAgentFingerprint } = require("../lib/agent-feedback");
 
 const DATA_DIR = path.join(process.cwd(), "data");
 let articleMap = null;
@@ -296,10 +297,27 @@ module.exports = (req, res) => {
     }
   }
 
+  const fp = detectAgentFingerprint(req, null);
+  const logArchiveFetch = (statusCode) => {
+    console.info(
+      JSON.stringify({
+        event: "archive_fetch",
+        slug,
+        format,
+        status: statusCode,
+        detectedClient: fp.detectedClient,
+        networkOrg: fp.networkOrg,
+        country: fp.country,
+        userAgent: fp.userAgent,
+      })
+    );
+  };
+
   const map = loadArticleMap();
   const article = map.get(slug);
 
   if (!article) {
+    logArchiveFetch(404);
     const feedbackUrl = "https://cryptocasinomedia.com/api/agent-feedback/";
     if (format === "json") {
       return res.status(404).json({
@@ -340,12 +358,14 @@ module.exports = (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
 
   if (format === "md" || format === "markdown") {
+    logArchiveFetch(200);
     res.setHeader("Content-Type", "text/markdown; charset=utf-8");
     res.setHeader("Link", `<${canonicalUrl}>; rel="canonical", <${jsonUrl}>; rel="alternate"; type="application/json"`);
     return res.status(200).send(renderMarkdown(article, canonicalUrl, jsonUrl, mdUrl));
   }
 
   if (format === "json") {
+    logArchiveFetch(200);
     res.setHeader("Content-Type", "application/json; charset=utf-8");
     res.setHeader("Link", `<${canonicalUrl}>; rel="canonical", <${mdUrl}>; rel="alternate"; type="text/markdown"`);
     return res.status(200).json({
@@ -385,6 +405,7 @@ module.exports = (req, res) => {
     });
   }
 
+  logArchiveFetch(200);
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   res.setHeader("Link", `<${jsonUrl}>; rel="alternate"; type="application/json", <${mdUrl}>; rel="alternate"; type="text/markdown"`);
   return res.status(200).send(renderHtml(article));

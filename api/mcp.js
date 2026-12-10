@@ -4,6 +4,7 @@ const {
   VALID_AGENT_TYPES,
   VALID_CATEGORIES,
   VALID_FORMATS,
+  detectAgentFingerprint,
   processAgentFeedback,
 } = require("../lib/agent-feedback");
 const { extractApiKey, verifyApiKey } = require("../lib/api-keys");
@@ -717,6 +718,24 @@ async function processRpcMessage(msg, req) {
     attributes["gen_ai.prompt.name"] = registeredPrompt;
   }
 
+  const clientInfo = (params && (params.clientInfo || (params._meta && params._meta.clientInfo))) || null;
+  const fp = detectAgentFingerprint(req, clientInfo);
+  console.info(
+    JSON.stringify({
+      event: "mcp_rpc",
+      method: methodName,
+      tool: registeredTool || null,
+      prompt: registeredPrompt || null,
+      keyId: keyAuth && keyAuth.valid ? keyAuth.keyId : null,
+      agentName: keyAuth && keyAuth.valid ? keyAuth.agentName : null,
+      detectedClient: fp.detectedClient,
+      networkOrg: fp.networkOrg,
+      country: fp.country,
+      clientInfo: fp.mcpClientInfo,
+      userAgent: fp.userAgent,
+    })
+  );
+
   const links = extractClientTraceLinks(params && params._meta);
   const span = mcpTracer.startSpan(
     spanName,
@@ -795,6 +814,16 @@ module.exports = async (req, res) => {
   if (req.method === "OPTIONS") return res.status(204).end();
 
   if (req.method === "GET") {
+    const fp = detectAgentFingerprint(req, null);
+    console.info(
+      JSON.stringify({
+        event: "mcp_discovery_get",
+        detectedClient: fp.detectedClient,
+        networkOrg: fp.networkOrg,
+        country: fp.country,
+        userAgent: fp.userAgent,
+      })
+    );
     return res.status(200).json({
       name: "com.cryptocasinomedia/newsroom",
       title: "CryptoCasinoMedia Newsroom & Market Intelligence",

@@ -71,9 +71,17 @@ def collect_recent_article_urls(limit=100):
 def collect_core_and_sitemap_urls():
     urls = [
         f"{BASE_URL}/",
+        f"{BASE_URL}/developers/",
+        f"{BASE_URL}/developers/index.md",
+        f"{BASE_URL}/developers/data.json",
+        f"{BASE_URL}/agent/",
+        f"{BASE_URL}/openapi.json",
+        f"{BASE_URL}/.well-known/agent.json",
+        f"{BASE_URL}/.well-known/ai-catalog.json",
+        f"{BASE_URL}/llms.txt",
+        f"{BASE_URL}/llms-full.txt",
         f"{BASE_URL}/sitemap.xml",
         f"{BASE_URL}/news-sitemap.xml",
-        f"{BASE_URL}/llms.txt",
         f"{BASE_URL}/sitemaps/json-feeds.xml",
         f"{BASE_URL}/sitemaps/markdown-feeds.xml",
     ]

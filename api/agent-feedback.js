@@ -10,6 +10,7 @@ const {
   VALID_AGENT_TYPES,
   VALID_CATEGORIES,
   VALID_FORMATS,
+  detectAgentFingerprint,
   processAgentFeedback,
   processQuickVote,
 } = require("../lib/agent-feedback");
@@ -58,6 +59,17 @@ module.exports = async (req, res) => {
         }
       });
     }
+
+    const fp = detectAgentFingerprint(req, null);
+    console.info(
+      JSON.stringify({
+        event: "agent_feedback_schema_fetch",
+        detectedClient: fp.detectedClient,
+        networkOrg: fp.networkOrg,
+        country: fp.country,
+        userAgent: fp.userAgent,
+      })
+    );
 
     return res.status(200).json({
       endpoint: "https://cryptocasinomedia.com/api/agent-feedback/",
