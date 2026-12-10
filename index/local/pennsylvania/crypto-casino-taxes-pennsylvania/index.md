@@ -130,6 +130,19 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 
 [National U.S. Tax Guide](https://cryptocasinomedia.com/guides/crypto-casino-taxes-united-states/) [Pennsylvania Local Data Hub](https://cryptocasinomedia.com/local/pennsylvania/) [Pennsylvania Regulation Guide](https://cryptocasinomedia.com/regulation/us/pennsylvania/) [Sweepstakes State Tracker](https://cryptocasinomedia.com/sweepstakes/sweepstakes-casino-availability-by-state/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Pennsylvania (PA) Wire Coverage & Regulatory Context
+- **State Hub**: [Pennsylvania Local Hub](https://cryptocasinomedia.com/local/pennsylvania/) ([MD](https://cryptocasinomedia.com/local/pennsylvania/index.md))
+- **Online Casino**: Legal & Regulated (Comprehensive real-money iGaming under 4 Pa.C.S. § 1101 et seq.) | **Sweepstakes**: Restricted / High Scrutiny (PGCB regulatory oversight; licensed real-money operators compete directly)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/pennsylvania/`
+
+- [Pennsylvania Skill Games Put Businesses in Enforcement Spotlight](https://cryptocasinomedia.com/press-releases/pennsylvania-skill-games-put-businesses-in-enforcement-spotlight-2026/) (2026-10-16) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-skill-games-put-businesses-in-enforcement-spotlight-2026/index.md)
+- [Pennsylvania gambling exclusions top 30,000 amid record revenue](https://cryptocasinomedia.com/press-releases/pennsylvania-gambling-exclusions-top-30000-amid-record-revenue-2026/) (2026-10-06) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gambling-exclusions-top-30000-amid-record-revenue-2026/index.md)
+- [Pennsylvania’s Online Gambling Surpasses Casino Floors for First Time in Record Fiscal Year](https://cryptocasinomedia.com/press-releases/pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026/) (2026-07-20) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026/index.md)
+- [Pennsylvania gaming regulator adds more people to involuntary exclusion lists](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulator-adds-more-people-to-involuntary-exclusion-lists-2026/) (2026-06-17) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulator-adds-more-people-to-involuntary-exclusion-lists-2026/index.md)
+- [Happy Valley Casino in Pennsylvania announces test days ahead of opening](https://cryptocasinomedia.com/press-releases/happy-valley-casino-in-pennsylvania-announces-test-days-ahead-of-opening-2026/) (2026-04-14) — [MD](https://cryptocasinomedia.com/press-releases/happy-valley-casino-in-pennsylvania-announces-test-days-ahead-of-opening-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

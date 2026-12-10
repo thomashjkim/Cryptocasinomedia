@@ -145,6 +145,19 @@ Google Trends provides normalized relative search interest rather than absolute 
 
 [Vermont Local Hub →](https://cryptocasinomedia.com/local/vermont/) [Vermont Legal Guide →](https://cryptocasinomedia.com/local/vermont/crypto-gambling-and-advertising-legal-regulatory-guide-vermont-2026/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Vermont (VT) Wire Coverage & Regulatory Context
+- **State Hub**: [Vermont Local Hub](https://cryptocasinomedia.com/local/vermont/) ([MD](https://cryptocasinomedia.com/local/vermont/index.md))
+- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Available (Standard promotional rules under 13 V.S.A. § 2141)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/vermont/`
+
+- [Vermont Bill Would Copy Illinois’ Per-Bet Tax Model, Moves to Ban Prediction Markets](https://cryptocasinomedia.com/press-releases/vermont-bill-would-copy-illinois-per-bet-tax-model-moves-to-ban-prediction-mar-2026/) (2026-03-03) — [MD](https://cryptocasinomedia.com/press-releases/vermont-bill-would-copy-illinois-per-bet-tax-model-moves-to-ban-prediction-mar-2026/index.md)
+- [Vermont House sends sports betting bill to governor’s desk](https://cryptocasinomedia.com/press-releases/vermont-house-sends-sports-betting-bill-to-governors-desk-2023/) (2023-05-09) — [MD](https://cryptocasinomedia.com/press-releases/vermont-house-sends-sports-betting-bill-to-governors-desk-2023/index.md)
+- [Vermont sports betting handle decreases in May](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-decreases-in-may-2026/) (2026-06-17) — [MD](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-decreases-in-may-2026/index.md)
+- [Vermont sports betting handle increases in April](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-increases-in-april-2026/) (2026-05-18) — [MD](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-increases-in-april-2026/index.md)
+- [Vermont sports betting handle declines in March](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-declines-in-march-2026/) (2026-04-15) — [MD](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-declines-in-march-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

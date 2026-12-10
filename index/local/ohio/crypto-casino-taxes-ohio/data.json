@@ -38,5 +38,84 @@
       "bitcoin casino taxes ohio",
       "deduct gambling losses ohio"
     ]
-  }
+  },
+  "parentState": {
+    "stateCode": "OH",
+    "stateName": "Ohio",
+    "localHubUrl": "https://cryptocasinomedia.com/local/ohio/",
+    "localHubJsonUrl": "https://cryptocasinomedia.com/local/ohio/data.json",
+    "localHubMdUrl": "https://cryptocasinomedia.com/local/ohio/index.md",
+    "sweepstakesGuideUrl": "https://cryptocasinomedia.com/sweepstakes/ohio/"
+  },
+  "regulatoryBaseline": {
+    "onlineCasinoStatus": "Unauthorized (Retail commercial casinos and racinos operational)",
+    "sportsBettingStatus": "Legal & Operational (Mobile & Retail under O.R.C. § 3775.01)",
+    "sweepstakesStatus": "Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices)",
+    "cryptoGamblingNotes": "Division of Financial Institutions regulates money transmission; sports wagering rules mandate fiat settlement.",
+    "regulator": "Ohio Casino Control Commission (OCCC)",
+    "primaryStatute": "O.R.C. Chapter 3772; O.R.C. Chapter 3775; O.R.C. § 2915.01",
+    "lastVerified": "2026-09-17"
+  },
+  "relatedPressReleases": [
+    {
+      "title": "Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts",
+      "slug": "robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026",
+      "publishedAt": "2026-11-08T10:39:29Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/ohio-prediction-markets-sports-contracts-.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/index.md",
+      "relevanceScore": 15
+    },
+    {
+      "title": "The Gambling Wire: Ohio Warns Gaming Licensees Over Prediction Market Ties",
+      "slug": "the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026",
+      "publishedAt": "2026-10-22T10:04:34Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/ohio-statehouse-prediction-market-.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026/index.md",
+      "relevanceScore": 15
+    },
+    {
+      "title": "Ohio escalates enforcement against prediction markets",
+      "slug": "ohio-escalates-enforcement-against-prediction-markets-2026",
+      "publishedAt": "2026-10-20T13:16:13Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/ff07789b-c7b2-4a7b-99f3-9c2b1dbb09e0.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/index.md",
+      "relevanceScore": 15
+    },
+    {
+      "title": "Opinion: NCPG Needs to Reassess Its Industry Funding Model After Ohio’s Exit",
+      "slug": "opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026",
+      "publishedAt": "2026-09-17T16:23:01Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/09/House-of-Card.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/index.md",
+      "relevanceScore": 15
+    },
+    {
+      "title": "Plannatech Gets Approval to Operate Prime Sports in Ohio",
+      "slug": "plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026",
+      "publishedAt": "2026-07-15T21:49:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/07/Ohio_1200.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/index.md",
+      "relevanceScore": 15
+    }
+  ]
 }

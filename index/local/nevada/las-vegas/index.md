@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Nevada (NV) Wire Coverage & Regulatory Context
+- **State Hub**: [Nevada Local Hub](https://cryptocasinomedia.com/local/nevada/) ([MD](https://cryptocasinomedia.com/local/nevada/index.md))
+- **Online Casino**: Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital) | **Sweepstakes**: Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/nevada/`
+
+- [Strip leads declines as Nevada gaming revenue slips again in March](https://cryptocasinomedia.com/press-releases/strip-leads-declines-as-nevada-gaming-revenue-slips-again-in-march-2025/) (2025-04-30) — [MD](https://cryptocasinomedia.com/press-releases/strip-leads-declines-as-nevada-gaming-revenue-slips-again-in-march-2025/index.md)
+- [Nevada Gaming Control Board Enters Stipulation For Settlement With MGMRI](https://cryptocasinomedia.com/press-releases/nevada-gaming-control-board-enters-stipulation-for-settlement-with-mgmri-2025/) (2025-04-23) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-control-board-enters-stipulation-for-settlement-with-mgmri-2025/index.md)
+- [Nevada reports $1.22bn in February gaming revenue; Las Vegas Strip down 14%](https://cryptocasinomedia.com/press-releases/nevada-reports-122bn-in-february-gaming-revenue-las-vegas-strip-down-14-2025/) (2025-04-01) — [MD](https://cryptocasinomedia.com/press-releases/nevada-reports-122bn-in-february-gaming-revenue-las-vegas-strip-down-14-2025/index.md)
+- [Nevada Gaming Commission approves $10.5 million fine for Resorts World Las Vegas](https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-approves-105-million-fine-for-resorts-world-las-vegas-2025/) (2025-03-28) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-approves-105-million-fine-for-resorts-world-las-vegas-2025/index.md)
+- [Resorts World Las Vegas agrees to pay second-largest fine in Nevada gaming history](https://cryptocasinomedia.com/press-releases/resorts-world-las-vegas-agrees-to-pay-second-largest-fine-in-nevada-gaming-his-2025/) (2025-03-21) — [MD](https://cryptocasinomedia.com/press-releases/resorts-world-las-vegas-agrees-to-pay-second-largest-fine-in-nevada-gaming-his-2025/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

@@ -85,6 +85,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Oklahoma (OK) Wire Coverage & Regulatory Context
+- **State Hub**: [Oklahoma Local Hub](https://cryptocasinomedia.com/local/oklahoma/) ([MD](https://cryptocasinomedia.com/local/oklahoma/index.md))
+- **Online Casino**: Unauthorized / Prohibited (Major tribal retail casino market under compacts) | **Sweepstakes**: Pending Implementation / High Scrutiny (21 O.S. § 941; statutory clarity bills pending)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/oklahoma/`
+
+- [Sweepstakes Casino Monthly Update October 2026: Oklahoma Exits Accelerate Ahead of Ban](https://cryptocasinomedia.com/press-releases/sweepstakes-casino-monthly-update-october-2026-oklahoma-exits-accelerate-ahead-2026/) (2026-10-29) — [MD](https://cryptocasinomedia.com/press-releases/sweepstakes-casino-monthly-update-october-2026-oklahoma-exits-accelerate-ahead-2026/index.md)
+- [U.S. Sweepstakes Platforms Enforce Enhanced Geofencing Ahead of Oklahoma November 2026 Dual-Currency Restriction](https://cryptocasinomedia.com/press-releases/us-sweepstakes-casinos-oklahoma-ban-dual-currency-geofencing-compliance-2026/) (2026-10-14) — [MD](https://cryptocasinomedia.com/press-releases/us-sweepstakes-casinos-oklahoma-ban-dual-currency-geofencing-compliance-2026/index.md)
+- [Sweepstakes Casino Monthly Update for May 2026: Tennessee, Louisiana, Oklahoma Bans, Iowa Enforcement](https://cryptocasinomedia.com/press-releases/sweepstakes-casino-monthly-update-for-may-2026-tennessee-louisiana-oklahoma-ba-2026/) (2026-05-26) — [MD](https://cryptocasinomedia.com/press-releases/sweepstakes-casino-monthly-update-for-may-2026-tennessee-louisiana-oklahoma-ba-2026/index.md)
+- [Oklahoma Override, Minnesota Prediction Market Ban Lead This Week’s Gambling Bills That Mattered](https://cryptocasinomedia.com/press-releases/oklahoma-override-minnesota-prediction-market-ban-lead-this-weeks-gambling-bil-2026/) (2026-05-15) — [MD](https://cryptocasinomedia.com/press-releases/oklahoma-override-minnesota-prediction-market-ban-lead-this-weeks-gambling-bil-2026/index.md)
+- [Oklahoma Governor Vetoes Sweeps Ban Bill as Louisiana Passes Second Crackdown Measure](https://cryptocasinomedia.com/press-releases/oklahoma-governor-vetoes-sweeps-ban-bill-as-louisiana-passes-second-crackdown-2026/) (2026-05-13) — [MD](https://cryptocasinomedia.com/press-releases/oklahoma-governor-vetoes-sweeps-ban-bill-as-louisiana-passes-second-crackdown-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

@@ -25,6 +25,7 @@ const {
   loadUsStateRegulations,
   loadBenchmarkDataset,
   listBenchmarkDatasets,
+  getLocalMarketIntelligence,
   answerNlwebQuery,
 } = require("../lib/newsroom-corpus");
 
@@ -124,8 +125,10 @@ function buildApiDiscoveryPayload() {
       { method: "GET", path: "/api/v1/keys/", auth: "public", summary: "Autonomous key registration schema & curl quickstart" },
       { method: "POST", path: "/api/v1/keys/", auth: "public", summary: "Self-issue an agent-attributed API key (ccm_live_...)" },
       { method: "GET", path: "/api/v1/keys/me/", auth: "required", summary: "Verify active API key & inspect caller fingerprint" },
-      { method: "GET", path: "/api/v1/articles/", auth: "required", summary: "Search & paginate 30,011+ articles (?q, ?category, ?source, ?since, ?limit, ?offset, ?format=compact|full)" },
+      { method: "GET", path: "/api/v1/articles/", auth: "required", summary: "Search & paginate 30,011+ articles (?q, ?category, ?source, ?state, ?since, ?limit, ?offset, ?format=compact|full)" },
       { method: "GET", path: "/api/v1/articles/{slug}/", auth: "required", summary: "Retrieve full article JSON by slug" },
+      { method: "GET", path: "/api/v1/local/", auth: "required", summary: "List 51 US state markets with regulatory status and matched regional press release counts" },
+      { method: "GET", path: "/api/v1/local/{state}/", auth: "required", summary: "Retrieve unified US state regulatory baseline + matched regional press releases from 30,011 articles" },
       { method: "GET", path: "/api/v1/datasets/", auth: "required", summary: "List first-party empirical benchmark datasets" },
       { method: "GET", path: "/api/v1/datasets/{dataset}/", auth: "required", summary: "Retrieve a specific benchmark dataset (overview, igaming-market-trends, us-global-regulation, crypto-payment-rails, operator-momentum)" },
       { method: "GET", path: "/api/v1/regulations/", auth: "required", summary: "Query 51-jurisdiction US casino, sportsbook & sweepstakes compliance matrix (?state, ?sweepstakes, ?online_casino)" },
@@ -387,6 +390,7 @@ module.exports = async (req, res) => {
           query: q,
           category: (req.query && req.query.category) || "",
           source: (req.query && req.query.source) || "",
+          state: (req.query && req.query.state) || "",
           since: (req.query && req.query.since) || "",
           limit: req.query && req.query.limit,
           offset: req.query && req.query.offset,
@@ -428,6 +432,26 @@ module.exports = async (req, res) => {
           });
         }
         return res.status(200).json({ ok: true, apiVersion: "v1", agentContext, data: datasetPayload });
+      }
+
+      // GET /api/v1/local/ and GET /api/v1/local/{state}/
+      if (segments[0] === "local") {
+        if (req.method !== "GET") {
+          finalStatus = 405;
+          return sendError(res, 405, { code: "method_not_allowed", message: "Use GET on /api/v1/local/." });
+        }
+        const stateArg = segments[1] || (req.query && req.query.state) || "";
+        const localData = getLocalMarketIntelligence(stateArg, {
+          limit: req.query && req.query.limit,
+        });
+        if (!localData) {
+          finalStatus = 404;
+          return sendError(res, 404, {
+            code: "state_not_found",
+            message: `Unknown US state/jurisdiction '${stateArg}'. Use 2-letter US code (e.g. NJ, CA) or slug (e.g. new-jersey).`,
+          });
+        }
+        return res.status(200).json({ ok: true, apiVersion: "v1", agentContext, data: localData });
       }
 
       // GET /api/v1/regulations/

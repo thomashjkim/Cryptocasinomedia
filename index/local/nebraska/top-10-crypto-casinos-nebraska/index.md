@@ -145,6 +145,19 @@ Google Trends provides normalized relative search interest rather than absolute 
 
 [Nebraska Local Hub →](https://cryptocasinomedia.com/local/nebraska/) [Nebraska Legal Guide →](https://cryptocasinomedia.com/local/nebraska/crypto-gambling-and-advertising-legal-regulatory-guide-nebraska-2026/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Nebraska (NE) Wire Coverage & Regulatory Context
+- **State Hub**: [Nebraska Local Hub](https://cryptocasinomedia.com/local/nebraska/) ([MD](https://cryptocasinomedia.com/local/nebraska/index.md))
+- **Online Casino**: Unauthorized (Retail racinos operational under Initiative 430) | **Sweepstakes**: Available (Standard promotional rules under Neb. Rev. Stat. § 28-1101)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/nebraska/`
+
+- [Nebraska voters reject online sports betting](https://cryptocasinomedia.com/press-releases/nebraska-voters-reject-online-sports-betting-2026/) (2026-11-04) — [MD](https://cryptocasinomedia.com/press-releases/nebraska-voters-reject-online-sports-betting-2026/index.md)
+- [The Gambling Wire: Nebraska Voters Reject Online Sports Betting](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/) (2026-11-04) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/index.md)
+- [US midterm elections 2026 ballot measures to watch: Nebraska, Virginia, Indiana](https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/) (2026-11-03) — [MD](https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/index.md)
+- [Nebraska Voters Will Consider Online Sports Betting After Petition Drives Succeed](https://cryptocasinomedia.com/press-releases/nebraska-voters-will-consider-online-sports-betting-after-petition-drives-succ-2026/) (2026-08-28) — [MD](https://cryptocasinomedia.com/press-releases/nebraska-voters-will-consider-online-sports-betting-after-petition-drives-succ-2026/index.md)
+- [Nebraska voters to decide on online sports betting in November](https://cryptocasinomedia.com/press-releases/nebraska-voters-to-decide-on-online-sports-betting-in-november-2026/) (2026-08-25) — [MD](https://cryptocasinomedia.com/press-releases/nebraska-voters-to-decide-on-online-sports-betting-in-november-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

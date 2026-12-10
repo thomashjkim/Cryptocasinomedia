@@ -85,6 +85,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## South Carolina (SC) Wire Coverage & Regulatory Context
+- **State Hub**: [South Carolina Local Hub](https://cryptocasinomedia.com/local/south-carolina/) ([MD](https://cryptocasinomedia.com/local/south-carolina/index.md))
+- **Online Casino**: Unauthorized / Strictly Prohibited | **Sweepstakes**: Restricted / High Scrutiny (S.C. Code Ann. § 16-19-10; severe anti-gambling statutes)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/south-carolina/`
+
+- [South Carolina GOP Governor Candidates Split on Gambling as I-95 Casino Debate Emerges](https://cryptocasinomedia.com/press-releases/south-carolina-gop-governor-candidates-split-on-gambling-as-i-95-casino-debate-2026/) (2026-04-02) — [MD](https://cryptocasinomedia.com/press-releases/south-carolina-gop-governor-candidates-split-on-gambling-as-i-95-casino-debate-2026/index.md)
+- [South Carolina legislators mull online sports betting, governor still a roadblock](https://cryptocasinomedia.com/press-releases/south-carolina-legislators-mull-online-sports-betting-governor-still-a-roadblo-2026/) (2026-02-18) — [MD](https://cryptocasinomedia.com/press-releases/south-carolina-legislators-mull-online-sports-betting-governor-still-a-roadblo-2026/index.md)
+- [Lawmakers Advance Casino Bill in South Carolina Despite Governor’s Opposition](https://cryptocasinomedia.com/press-releases/lawmakers-advance-casino-bill-in-south-carolina-despite-governors-opposition-2025/) (2025-05-13) — [MD](https://cryptocasinomedia.com/press-releases/lawmakers-advance-casino-bill-in-south-carolina-despite-governors-opposition-2025/index.md)
+- [Scientific Games secures six-year South Carolina deal](https://cryptocasinomedia.com/press-releases/scientific-games-secures-six-year-south-carolina-deal-2020/) (2020-04-21) — [MD](https://cryptocasinomedia.com/press-releases/scientific-games-secures-six-year-south-carolina-deal-2020/index.md)
+- [South Carolina Senate committee approves online wagering on horse races](https://cryptocasinomedia.com/press-releases/south-carolina-senate-committee-approves-online-wagering-on-horse-races-2026/) (2026-03-23) — [MD](https://cryptocasinomedia.com/press-releases/south-carolina-senate-committee-approves-online-wagering-on-horse-races-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

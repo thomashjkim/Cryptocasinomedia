@@ -145,6 +145,19 @@ Google Trends provides normalized relative search interest rather than absolute 
 
 [Mississippi Local Hub →](https://cryptocasinomedia.com/local/mississippi/) [Mississippi Legal Guide →](https://cryptocasinomedia.com/local/mississippi/crypto-gambling-and-advertising-legal-regulatory-guide-mississippi-2026/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Mississippi (MS) Wire Coverage & Regulatory Context
+- **State Hub**: [Mississippi Local Hub](https://cryptocasinomedia.com/local/mississippi/) ([MD](https://cryptocasinomedia.com/local/mississippi/index.md))
+- **Online Casino**: Unauthorized (Commercial riverboat/land-based and tribal casinos operational) | **Sweepstakes**: Available (Standard promotional sweepstakes under Miss. Code Ann. § 97-33-1)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/mississippi/`
+
+- [Land deal delayed for possible casino resort in Jackson, Mississippi](https://cryptocasinomedia.com/press-releases/land-deal-delayed-for-possible-casino-resort-in-jackson-mississippi-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/land-deal-delayed-for-possible-casino-resort-in-jackson-mississippi-2026/index.md)
+- [NCAA disciplines two Mississippi State athletes over sports betting](https://cryptocasinomedia.com/press-releases/ncaa-disciplines-two-mississippi-state-athletes-over-sports-betting-2026/) (2026-08-13) — [MD](https://cryptocasinomedia.com/press-releases/ncaa-disciplines-two-mississippi-state-athletes-over-sports-betting-2026/index.md)
+- [Ilitch family to buy Atlantic City and Mississippi casinos under new gaming division](https://cryptocasinomedia.com/press-releases/ilitch-family-to-buy-atlantic-city-and-mississippi-casinos-under-new-gaming-di-2026/) (2026-06-22) — [MD](https://cryptocasinomedia.com/press-releases/ilitch-family-to-buy-atlantic-city-and-mississippi-casinos-under-new-gaming-di-2026/index.md)
+- [US Gambling Bills That Mattered This Week: Virginia iGaming Fight Heads to Conference as Mississippi Bills Die Again](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/) (2026-03-06) — [MD](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/index.md)
+- [Mississippi Mobile Sports Betting and Sweepstakes Ban Bills Die Again as House–Senate Divide Persists](https://cryptocasinomedia.com/press-releases/mississippi-mobile-sports-betting-and-sweepstakes-ban-bills-die-again-as-house-2026/) (2026-03-04) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-mobile-sports-betting-and-sweepstakes-ban-bills-die-again-as-house-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Kentucky (KY) Wire Coverage & Regulatory Context
+- **State Hub**: [Kentucky Local Hub](https://cryptocasinomedia.com/local/kentucky/) ([MD](https://cryptocasinomedia.com/local/kentucky/index.md))
+- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Active Enforcement / High Risk (KRS § 528.010; aggressive domain seizure litigation history)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/kentucky/`
+
+- [$88.5 Million in Oaks Day Wagers Leads to Record Kentucky Derby Week Handle for Churchill Downs](https://cryptocasinomedia.com/press-releases/885-million-in-oaks-day-wagers-leads-to-record-kentucky-derby-week-handle-for-2026/) (2026-05-03) — [MD](https://cryptocasinomedia.com/press-releases/885-million-in-oaks-day-wagers-leads-to-record-kentucky-derby-week-handle-for-2026/index.md)
+- [Mike Repole Wants to Win the Kentucky Derby, But That’s Not His Only Goal](https://cryptocasinomedia.com/press-releases/mike-repole-wants-to-win-the-kentucky-derby-but-thats-not-his-only-goal-2026/) (2026-05-02) — [MD](https://cryptocasinomedia.com/press-releases/mike-repole-wants-to-win-the-kentucky-derby-but-thats-not-his-only-goal-2026/index.md)
+- [New Kentucky Law Opens Door for Fixed-Odds Horse Racing](https://cryptocasinomedia.com/press-releases/new-kentucky-law-opens-door-for-fixed-odds-horse-racing-2026/) (2026-04-30) — [MD](https://cryptocasinomedia.com/press-releases/new-kentucky-law-opens-door-for-fixed-odds-horse-racing-2026/index.md)
+- [The Gambling Wire: SEC Clears Cboe Corporate Options as Kentucky Cases Face Remand](https://cryptocasinomedia.com/press-releases/the-gambling-wire-sec-clears-cboe-corporate-options-as-kentucky-cases-face-rem-2026/) (2026-10-15) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-sec-clears-cboe-corporate-options-as-kentucky-cases-face-rem-2026/index.md)
+- [Churchill Downs Q2 Results See Record Kentucky Derby Quarter, Puts 9 Casinos On the Block](https://cryptocasinomedia.com/press-releases/churchill-downs-q2-results-see-record-kentucky-derby-quarter-puts-9-casinos-on-2026/) (2026-07-30) — [MD](https://cryptocasinomedia.com/press-releases/churchill-downs-q2-results-see-record-kentucky-derby-quarter-puts-9-casinos-on-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

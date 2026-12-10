@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Missouri (MO) Wire Coverage & Regulatory Context
+- **State Hub**: [Missouri Local Hub](https://cryptocasinomedia.com/local/missouri/) ([MD](https://cryptocasinomedia.com/local/missouri/index.md))
+- **Online Casino**: Unauthorized (Commercial riverboat casinos operational) | **Sweepstakes**: Available (Standard promotional rules under Mo. Rev. Stat. § 572.010)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/missouri/`
+
+- [Underdog expands Missouri sports betting push with Blues deal](https://cryptocasinomedia.com/press-releases/underdog-expands-missouri-sports-betting-push-with-blues-deal-2025/) (2025-10-14) — [MD](https://cryptocasinomedia.com/press-releases/underdog-expands-missouri-sports-betting-push-with-blues-deal-2025/index.md)
+- [Underdog partners with Kansas City Royals ahead of Missouri sports betting launch](https://cryptocasinomedia.com/press-releases/underdog-partners-with-kansas-city-royals-ahead-of-missouri-sports-betting-lau-2025/) (2025-10-06) — [MD](https://cryptocasinomedia.com/press-releases/underdog-partners-with-kansas-city-royals-ahead-of-missouri-sports-betting-lau-2025/index.md)
+- [Missouri Must Wait One More Super Bowl Before Sports Betting Arrives](https://cryptocasinomedia.com/press-releases/missouri-must-wait-one-more-super-bowl-before-sports-betting-arrives-2025/) (2025-02-03) — [MD](https://cryptocasinomedia.com/press-releases/missouri-must-wait-one-more-super-bowl-before-sports-betting-arrives-2025/index.md)
+- [The Gambling Wire: Missouri Prediction Market Fight Escalates With Robinhood, Polymarket Suits](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/) (2026-11-10) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/index.md)
+- [The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/) (2026-10-28) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

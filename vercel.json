@@ -5,10 +5,10 @@
   "outputDirectory": "index",
   "functions": {
     "api/mcp.js": {
-      "includeFiles": "data/articles_*.json"
+      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json}"
     },
     "api/archive.js": {
-      "includeFiles": "data/articles_*.json"
+      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json}"
     },
     "api/v1.js": {
       "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,index/datasets/**/data.json}"

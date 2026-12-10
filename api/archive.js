@@ -1,6 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const { detectAgentFingerprint } = require("../lib/agent-feedback");
+const { detectArticleStates } = require("../lib/newsroom-corpus");
 
 const DATA_DIR = path.join(process.cwd(), "data");
 let articleMap = null;
@@ -245,7 +246,7 @@ function renderHtml(a) {
 </html>`;
 }
 
-function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl) {
+function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = []) {
   const imgUrl = a.imageUrl || a.thumbnailUrl || "";
   const sourceName = a.sourceName || a.company || "CryptoCasinoMedia";
   const pubDate = a.publishedAt || "";
@@ -253,6 +254,10 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl) {
   const topics = Array.isArray(a.topics) ? a.topics.join(", ") : cat;
   const bodyMd = (Array.isArray(a.body) ? a.body : []).join("\n\n");
   const encodedFrom = encodeURIComponent(canonicalUrl);
+  const regionalLine =
+    regionalCoverage.length > 0
+      ? `- **Related US Markets**: ${regionalCoverage.map((s) => `[${s.stateName} (${s.stateCode})](${s.localMdUrl})`).join(" · ")}`
+      : null;
   return [
     `# ${a.title}`,
     "",
@@ -264,6 +269,7 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl) {
     `- **Category**: ${cat}`,
     `- **Source**: ${sourceName}${a.sourceUrl ? ` (${a.sourceUrl})` : ""}`,
     `- **Topics**: ${topics}`,
+    regionalLine,
     imgUrl ? `- **Image**: ${imgUrl}` : "",
     "",
     `> ${a.excerpt || a.lede || ""}`,
@@ -357,21 +363,31 @@ module.exports = (req, res) => {
   }
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Content-Signal", "ai-train=yes, search=yes, ai-input=yes");
+  const regionalCoverage = detectArticleStates(article, 3);
+  const relatedLinksHeader = regionalCoverage
+    .map((s) => `<${s.localUrl}>; rel="related"`)
+    .join(", ");
 
   if (format === "md" || format === "markdown") {
     logArchiveFetch(200);
-    const mdText = renderMarkdown(article, canonicalUrl, jsonUrl, mdUrl);
+    const mdText = renderMarkdown(article, canonicalUrl, jsonUrl, mdUrl, regionalCoverage);
     const approxTokens = Math.max(1, Math.ceil(mdText.length / 4));
     res.setHeader("Content-Type", "text/markdown; charset=utf-8");
     res.setHeader("x-markdown-tokens", String(approxTokens));
-    res.setHeader("Link", `<${canonicalUrl}>; rel="canonical", <${jsonUrl}>; rel="alternate"; type="application/json"`);
+    res.setHeader(
+      "Link",
+      `<${canonicalUrl}>; rel="canonical", <${jsonUrl}>; rel="alternate"; type="application/json"${relatedLinksHeader ? `, ${relatedLinksHeader}` : ""}`
+    );
     return res.status(200).send(mdText);
   }
 
   if (format === "json") {
     logArchiveFetch(200);
     res.setHeader("Content-Type", "application/json; charset=utf-8");
-    res.setHeader("Link", `<${canonicalUrl}>; rel="canonical", <${mdUrl}>; rel="alternate"; type="text/markdown"`);
+    res.setHeader(
+      "Link",
+      `<${canonicalUrl}>; rel="canonical", <${mdUrl}>; rel="alternate"; type="text/markdown"${relatedLinksHeader ? `, ${relatedLinksHeader}` : ""}`
+    );
     return res.status(200).json({
       url: canonicalUrl,
       jsonUrl,
@@ -399,6 +415,7 @@ module.exports = (req, res) => {
         lede: article.lede,
         body: article.body || [],
       },
+      regionalCoverage,
       agentFeedback: {
         question: "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
         yes: `https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=${encodeURIComponent(canonicalUrl)}`,
@@ -411,6 +428,9 @@ module.exports = (req, res) => {
 
   logArchiveFetch(200);
   res.setHeader("Content-Type", "text/html; charset=utf-8");
-  res.setHeader("Link", `<${jsonUrl}>; rel="alternate"; type="application/json", <${mdUrl}>; rel="alternate"; type="text/markdown"`);
+  res.setHeader(
+    "Link",
+    `<${jsonUrl}>; rel="alternate"; type="application/json", <${mdUrl}>; rel="alternate"; type="text/markdown"${relatedLinksHeader ? `, ${relatedLinksHeader}` : ""}`
+  );
   return res.status(200).send(renderHtml(article));
 };

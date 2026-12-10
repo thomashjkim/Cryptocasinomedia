@@ -85,6 +85,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## New Mexico (NM) Wire Coverage & Regulatory Context
+- **State Hub**: [New Mexico Local Hub](https://cryptocasinomedia.com/local/new-mexico/) ([MD](https://cryptocasinomedia.com/local/new-mexico/index.md))
+- **Online Casino**: Unauthorized / Prohibited (Tribal retail casinos operational under compacts) | **Sweepstakes**: Available (Standard promotional sweepstakes under NMSA § 30-19-1)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/new-mexico/`
+
+- [Novig prediction market cases paused in Massachusetts and New Mexico](https://cryptocasinomedia.com/press-releases/novig-prediction-market-cases-paused-in-massachusetts-and-new-mexico-2026/) (2026-08-26) — [MD](https://cryptocasinomedia.com/press-releases/novig-prediction-market-cases-paused-in-massachusetts-and-new-mexico-2026/index.md)
+- [Novig Gets Massachusetts Stay, Seeks Same in New Mexico](https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/) (2026-08-26) — [MD](https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/index.md)
+- [CFTC sues New Mexico over attempt to apply state gaming laws to prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-over-attempt-to-apply-state-gaming-laws-to-prediction-mar-2026/) (2026-06-16) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-over-attempt-to-apply-state-gaming-laws-to-prediction-mar-2026/index.md)
+- [New Mexico Sues Kalshi, Says It ‘Looks and Quacks Like a Sportsbook’](https://cryptocasinomedia.com/press-releases/new-mexico-sues-kalshi-says-it-looks-and-quacks-like-a-sportsbook-2026/) (2026-06-05) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-sues-kalshi-says-it-looks-and-quacks-like-a-sportsbook-2026/index.md)
+- [Mescalero Tribe Calls For New Mexico To Curb Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/mescalero-tribe-calls-for-new-mexico-to-curb-sports-prediction-markets-2025/) (2025-07-18) — [MD](https://cryptocasinomedia.com/press-releases/mescalero-tribe-calls-for-new-mexico-to-curb-sports-prediction-markets-2025/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

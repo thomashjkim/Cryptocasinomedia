@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Wisconsin (WI) Wire Coverage & Regulatory Context
+- **State Hub**: [Wisconsin Local Hub](https://cryptocasinomedia.com/local/wisconsin/) ([MD](https://cryptocasinomedia.com/local/wisconsin/index.md))
+- **Online Casino**: Unauthorized (Tribal retail casinos operational under compacts) | **Sweepstakes**: Available (Standard promotional rules under Wis. Stat. § 945.01)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/wisconsin/`
+
+- [WPS Health Launches Medicare Supplement High-Deductible Plan for Wisconsin Seniors as Some Medicare Advantage Plans Exit](https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/index.md)
+- [Novig sues Wisconsin over sports prediction market regulations](https://cryptocasinomedia.com/press-releases/novig-sues-wisconsin-over-sports-prediction-market-regulations-2026/) (2026-08-19) — [MD](https://cryptocasinomedia.com/press-releases/novig-sues-wisconsin-over-sports-prediction-market-regulations-2026/index.md)
+- [Federal Judge Denies CFTC Bid to Block Wisconsin Prediction Market Enforcement](https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026/) (2026-07-30) — [MD](https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026/index.md)
+- [Wisconsin Warns Election Prediction Market Traders They Could Face Felony Charges](https://cryptocasinomedia.com/press-releases/wisconsin-warns-election-prediction-market-traders-they-could-face-felony-char-2026/) (2026-07-22) — [MD](https://cryptocasinomedia.com/press-releases/wisconsin-warns-election-prediction-market-traders-they-could-face-felony-char-2026/index.md)
+- [Prediction Market Lawsuits Advance in Wisconsin, Rhode Island, Illinois, and New Mexico](https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/) (2026-06-11) — [MD](https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

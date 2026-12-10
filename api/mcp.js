@@ -15,6 +15,7 @@ const {
   getArticleBySlug,
   computeNewsroomMetrics,
   computeIndustryStatistics,
+  getLocalMarketIntelligence,
 } = require("../lib/newsroom-corpus");
 const {
   context,
@@ -64,6 +65,10 @@ const TOOLS = [
           type: "string",
           description:
             "Optional category filter (crypto-casinos, sportsbook, regulation, payments, sweepstakes).",
+        },
+        state: {
+          type: "string",
+          description: "Optional US state code or name filter (e.g., NJ, California, MI) matching press releases to /local/<state>/.",
         },
         limit: {
           type: "integer",
@@ -213,6 +218,35 @@ const TOOLS = [
       openWorldHint: false,
     },
   },
+  {
+    name: "get_local_market_intelligence",
+    title: "Get US State Local Market & Wire News Synergy",
+    description:
+      "Retrieve unified US 51-jurisdiction regulatory status (casino, sportsbook, sweepstakes) paired with state-matched press releases from the 30,011-article corpus and /local/<state>/ hub URLs.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        state: {
+          type: "string",
+          description: "US state code or name (e.g., NJ, California). Omit to list all 51 US jurisdictions and article counts.",
+        },
+        limit: {
+          type: "integer",
+          description: "Max related press releases to return for a state (default 15, max 50).",
+          minimum: 1,
+          maximum: 50,
+        },
+      },
+      additionalProperties: false,
+    },
+    annotations: {
+      title: "Get US State Local Market & Wire News Synergy",
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
+  },
 ];
 
 const PROMPTS = [
@@ -274,6 +308,7 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
     const searchResponse = searchArticles({
       query: args.query,
       category: args.category,
+      state: args.state,
       limit: args.limit,
     });
     if (searchResponse.articles.length === 0) {
@@ -395,6 +430,19 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
   if (name === "get_industry_statistics") {
     return {
       content: [{ type: "text", text: JSON.stringify(computeIndustryStatistics(args.dataset), null, 2) }],
+    };
+  }
+
+  if (name === "get_local_market_intelligence") {
+    const data = getLocalMarketIntelligence(args.state || "", { limit: args.limit });
+    if (!data) {
+      return {
+        isError: true,
+        content: [{ type: "text", text: `Unknown US state/jurisdiction: ${args.state}` }],
+      };
+    }
+    return {
+      content: [{ type: "text", text: JSON.stringify(data, null, 2) }],
     };
   }
 

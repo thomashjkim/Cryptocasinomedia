@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Kentucky (KY) Wire Coverage & Regulatory Context
+- **State Hub**: [Kentucky Local Hub](https://cryptocasinomedia.com/local/kentucky/) ([MD](https://cryptocasinomedia.com/local/kentucky/index.md))
+- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Active Enforcement / High Risk (KRS § 528.010; aggressive domain seizure litigation history)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/kentucky/`
+
+- [The Gambling Wire: SEC Clears Cboe Corporate Options as Kentucky Cases Face Remand](https://cryptocasinomedia.com/press-releases/the-gambling-wire-sec-clears-cboe-corporate-options-as-kentucky-cases-face-rem-2026/) (2026-10-15) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-sec-clears-cboe-corporate-options-as-kentucky-cases-face-rem-2026/index.md)
+- [Churchill Downs Q2 Results See Record Kentucky Derby Quarter, Puts 9 Casinos On the Block](https://cryptocasinomedia.com/press-releases/churchill-downs-q2-results-see-record-kentucky-derby-quarter-puts-9-casinos-on-2026/) (2026-07-30) — [MD](https://cryptocasinomedia.com/press-releases/churchill-downs-q2-results-see-record-kentucky-derby-quarter-puts-9-casinos-on-2026/index.md)
+- [CFTC Sues Kentucky, Kalshi Challenges Illinois After States Move Against Prediction Markets](https://cryptocasinomedia.com/press-releases/cftc-sues-kentucky-kalshi-challenges-illinois-after-states-move-against-predic-2026/) (2026-06-24) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-kentucky-kalshi-challenges-illinois-after-states-move-against-predic-2026/index.md)
+- [Kentucky AG Sues Kalshi, Polymarket, VGW Over Alleged Illegal Gambling Operations](https://cryptocasinomedia.com/press-releases/kentucky-ag-sues-kalshi-polymarket-vgw-over-alleged-illegal-gambling-operation-2026/) (2026-06-18) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-ag-sues-kalshi-polymarket-vgw-over-alleged-illegal-gambling-operation-2026/index.md)
+- [Kentucky Gaming Official Believes State’s Attorney General To Target Prediction Markets](https://cryptocasinomedia.com/press-releases/kentucky-gaming-official-believes-states-attorney-general-to-target-prediction-2026/) (2026-05-12) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-gaming-official-believes-states-attorney-general-to-target-prediction-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

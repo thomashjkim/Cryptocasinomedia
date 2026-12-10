@@ -130,6 +130,19 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 
 [National U.S. Tax Guide](https://cryptocasinomedia.com/guides/crypto-casino-taxes-united-states/) [New York Local Data Hub](https://cryptocasinomedia.com/local/new-york/) [New York Regulation Guide](https://cryptocasinomedia.com/regulation/us/new-york/) [Sweepstakes State Tracker](https://cryptocasinomedia.com/sweepstakes/sweepstakes-casino-availability-by-state/)
 
+<!-- SYNERGY_LOCAL_START -->
+## New York (NY) Wire Coverage & Regulatory Context
+- **State Hub**: [New York Local Hub](https://cryptocasinomedia.com/local/new-york/) ([MD](https://cryptocasinomedia.com/local/new-york/index.md))
+- **Online Casino**: Unauthorized / Prohibited under state law | **Sweepstakes**: Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/new-york/`
+
+- [New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas](https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/) (2026-10-25) — [MD](https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/index.md)
+- [New York sportsbooks face proposed AI, intervention limits](https://cryptocasinomedia.com/press-releases/new-york-sportsbooks-face-proposed-ai-intervention-limits-2026/) (2026-10-12) — [MD](https://cryptocasinomedia.com/press-releases/new-york-sportsbooks-face-proposed-ai-intervention-limits-2026/index.md)
+- [New York sues Polymarket, seeks triple gains and $100,000 penalties over prediction markets](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-seeks-triple-gains-and-100000-penalties-over-predicti-2026/) (2026-09-24) — [MD](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-seeks-triple-gains-and-100000-penalties-over-predicti-2026/index.md)
+- [New York Sues Polymarket Over Alleged Unlicensed Gambling and Underage Trading](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-over-alleged-unlicensed-gambling-and-underage-trading-2026/) (2026-09-24) — [MD](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-over-alleged-unlicensed-gambling-and-underage-trading-2026/index.md)
+- [New York Federal Judge Denies Kalshi an Injunction for Second Time This Month](https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/) (2026-07-28) — [MD](https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

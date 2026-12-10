@@ -90,6 +90,12 @@
       "name": "Query First-Party Industry Statistics & Datasets",
       "description": "Retrieve empirical B2B iGaming & crypto casino benchmarks (monthly trends, payment rail adoption, regulatory coverage, and operator momentum) computed from 30,011 indexed articles.",
       "tags": ["statistics", "datasets", "benchmarks", "igaming"]
+    },
+    {
+      "id": "get_local_market_intelligence",
+      "name": "Query US 51-State Local Markets & Regional Wire News",
+      "description": "Retrieve US state regulatory status paired with state-matched press releases from 30,011 indexed articles and /local/<state>/ hub URLs.",
+      "tags": ["local", "us-regulation", "sweepstakes", "regional-news"]
     }
   ]
 }

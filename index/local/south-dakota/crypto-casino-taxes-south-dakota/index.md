@@ -131,6 +131,19 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 
 [National U.S. Tax Guide](https://cryptocasinomedia.com/guides/crypto-casino-taxes-united-states/) [South Dakota Local Data Hub](https://cryptocasinomedia.com/local/south-dakota/) [South Dakota Regulation Guide](https://cryptocasinomedia.com/regulation/us/south-dakota/) [Sweepstakes State Tracker](https://cryptocasinomedia.com/sweepstakes/sweepstakes-casino-availability-by-state/)
 
+<!-- SYNERGY_LOCAL_START -->
+## South Dakota (SD) Wire Coverage & Regulatory Context
+- **State Hub**: [South Dakota Local Hub](https://cryptocasinomedia.com/local/south-dakota/) ([MD](https://cryptocasinomedia.com/local/south-dakota/index.md))
+- **Online Casino**: Unauthorized (Retail casino gaming in Deadwood and on sovereign tribal lands) | **Sweepstakes**: Available (Standard promotional rules under SDCL § 22-25-1)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/south-dakota/`
+
+- [South Dakota online sports betting rejected in House, but not for good](https://cryptocasinomedia.com/press-releases/south-dakota-online-sports-betting-rejected-in-house-but-not-for-good-2026/) (2026-02-26) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-online-sports-betting-rejected-in-house-but-not-for-good-2026/index.md)
+- [Online sports betting ballot question passes South Dakota Senate](https://cryptocasinomedia.com/press-releases/online-sports-betting-ballot-question-passes-south-dakota-senate-2026/) (2026-02-13) — [MD](https://cryptocasinomedia.com/press-releases/online-sports-betting-ballot-question-passes-south-dakota-senate-2026/index.md)
+- [South Dakota Lawmakers Push for Online Sports Betting Vote in November](https://cryptocasinomedia.com/press-releases/south-dakota-lawmakers-push-for-online-sports-betting-vote-in-november-2026/) (2026-01-26) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-lawmakers-push-for-online-sports-betting-vote-in-november-2026/index.md)
+- [South Dakota gaming handle rises in March](https://cryptocasinomedia.com/press-releases/south-dakota-gaming-handle-rises-in-march-2026/) (2026-04-27) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-gaming-handle-rises-in-march-2026/index.md)
+- [South Dakota gaming handle rises in December](https://cryptocasinomedia.com/press-releases/south-dakota-gaming-handle-rises-in-december-2026/) (2026-02-03) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-gaming-handle-rises-in-december-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Iowa (IA) Wire Coverage & Regulatory Context
+- **State Hub**: [Iowa Local Hub](https://cryptocasinomedia.com/local/iowa/) ([MD](https://cryptocasinomedia.com/local/iowa/index.md))
+- **Online Casino**: Unauthorized (Retail commercial & tribal casinos operational) | **Sweepstakes**: Available (Standard promotional rules under Iowa Code § 725.12)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/iowa/`
+
+- [Iowa Tribe of Oklahoma selects Caesars as partner for proposed casino](https://cryptocasinomedia.com/press-releases/iowa-tribe-of-oklahoma-selects-caesars-as-partner-for-proposed-casino-2023/) (2023-05-12) — [MD](https://cryptocasinomedia.com/press-releases/iowa-tribe-of-oklahoma-selects-caesars-as-partner-for-proposed-casino-2023/index.md)
+- [Iowa expands enforcement capacities against unlicensed gambling operators](https://cryptocasinomedia.com/press-releases/iowa-expands-enforcement-capacities-against-unlicensed-gambling-operators-2026/) (2026-05-20) — [MD](https://cryptocasinomedia.com/press-releases/iowa-expands-enforcement-capacities-against-unlicensed-gambling-operators-2026/index.md)
+- [Iowa Governor Signs SF 2289, Giving Regulators New Power Over Illegal Sweepstakes](https://cryptocasinomedia.com/press-releases/iowa-governor-signs-sf-2289-giving-regulators-new-power-over-illegal-sweepstak-2026/) (2026-05-20) — [MD](https://cryptocasinomedia.com/press-releases/iowa-governor-signs-sf-2289-giving-regulators-new-power-over-illegal-sweepstak-2026/index.md)
+- [Sweepstakes Bills in Tennessee, Oklahoma, Louisiana and Iowa Lead This Week’s Gambling Bills That Mattered](https://cryptocasinomedia.com/press-releases/sweepstakes-bills-in-tennessee-oklahoma-louisiana-and-iowa-lead-this-weeks-gam-2026/) (2026-05-08) — [MD](https://cryptocasinomedia.com/press-releases/sweepstakes-bills-in-tennessee-oklahoma-louisiana-and-iowa-lead-this-weeks-gam-2026/index.md)
+- [Iowa, Louisiana Pass Enforcement Bills as Minnesota Advances Sweeps Ban in This Week’s Gambling Bills That Mattered](https://cryptocasinomedia.com/press-releases/iowa-louisiana-pass-enforcement-bills-as-minnesota-advances-sweeps-ban-in-this-2026/) (2026-05-01) — [MD](https://cryptocasinomedia.com/press-releases/iowa-louisiana-pass-enforcement-bills-as-minnesota-advances-sweeps-ban-in-this-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

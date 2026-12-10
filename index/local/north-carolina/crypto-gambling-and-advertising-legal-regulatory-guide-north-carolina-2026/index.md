@@ -85,6 +85,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## North Carolina (NC) Wire Coverage & Regulatory Context
+- **State Hub**: [North Carolina Local Hub](https://cryptocasinomedia.com/local/north-carolina/) ([MD](https://cryptocasinomedia.com/local/north-carolina/index.md))
+- **Online Casino**: Unauthorized (Tribal retail casinos operational) | **Sweepstakes**: Active Enforcement / High Risk (N.C.G.S. § 14-306.4 bans electronic machines promoting sweepstakes; AG scrutiny)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/north-carolina/`
+
+- [North Carolina White Collar Criminal Defense Attorney W. James Payne Discusses Nekime Oxendine Murder Case With CBS 17](https://cryptocasinomedia.com/press-releases/north-carolina-white-collar-criminal-defense-attorney-w-james-payne-discusses-ne-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/north-carolina-white-collar-criminal-defense-attorney-w-james-payne-discusses-ne-2026/index.md)
+- [How Handyman Expert Tim Ferruzzi of Greenville, North Carolina Explains Bathroom Remodel Cost Planning for HelloNation](https://cryptocasinomedia.com/press-releases/how-handyman-expert-tim-ferruzzi-of-greenville-north-carolina-explains-bathroom-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/how-handyman-expert-tim-ferruzzi-of-greenville-north-carolina-explains-bathroom-2026/index.md)
+- [DuPont, Chemours and Corteva Reach Agreement to Resolve PFAS-Related Claims in North Carolina](https://cryptocasinomedia.com/press-releases/dupont-chemours-and-corteva-reach-agreement-to-resolve-pfas-related-claims-in-no-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/dupont-chemours-and-corteva-reach-agreement-to-resolve-pfas-related-claims-in-no-2026/index.md)
+- [Nevada challenges Kalshi’s preemption argument over North Carolina tax](https://cryptocasinomedia.com/press-releases/nevada-challenges-kalshis-preemption-argument-over-north-carolina-tax-2026/) (2026-08-24) — [MD](https://cryptocasinomedia.com/press-releases/nevada-challenges-kalshis-preemption-argument-over-north-carolina-tax-2026/index.md)
+- [Nevada Says North Carolina Tax Undermines Kalshi’s Preemption Case](https://cryptocasinomedia.com/press-releases/nevada-says-north-carolina-tax-undermines-kalshis-preemption-case-2026/) (2026-08-24) — [MD](https://cryptocasinomedia.com/press-releases/nevada-says-north-carolina-tax-undermines-kalshis-preemption-case-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

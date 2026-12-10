@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## North Dakota (ND) Wire Coverage & Regulatory Context
+- **State Hub**: [North Dakota Local Hub](https://cryptocasinomedia.com/local/north-dakota/) ([MD](https://cryptocasinomedia.com/local/north-dakota/index.md))
+- **Online Casino**: Unauthorized / Prohibited (Charitable and tribal gaming operational) | **Sweepstakes**: Available (Standard promotional rules under N.D.C.C. § 12.1-28-01)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/north-dakota/`
+
+- [North Dakota’s Roughrider Coin Goes Live on Fiserv and Solana](https://cryptocasinomedia.com/press-releases/north-dakotas-roughrider-coin-goes-live-on-fiserv-and-solana-2026/) (2026-10-02) — [MD](https://cryptocasinomedia.com/press-releases/north-dakotas-roughrider-coin-goes-live-on-fiserv-and-solana-2026/index.md)
+- [North Dakota Bill Seeks to Abolish the State’s Gambling Commission](https://cryptocasinomedia.com/press-releases/north-dakota-bill-seeks-to-abolish-the-states-gambling-commission-2025/) (2025-01-29) — [MD](https://cryptocasinomedia.com/press-releases/north-dakota-bill-seeks-to-abolish-the-states-gambling-commission-2025/index.md)
+- [IGT expands into North Dakota with Turtle Mountain deal](https://cryptocasinomedia.com/press-releases/igt-expands-into-north-dakota-with-turtle-mountain-deal-2020/) (2020-09-25) — [MD](https://cryptocasinomedia.com/press-releases/igt-expands-into-north-dakota-with-turtle-mountain-deal-2020/index.md)
+- [Solana enters US banking with 90 North Dakota banks leading it](https://cryptocasinomedia.com/press-releases/solana-enters-us-banking-with-90-north-dakota-banks-leading-it-2026/) (2026-10-02) — [MD](https://cryptocasinomedia.com/press-releases/solana-enters-us-banking-with-90-north-dakota-banks-leading-it-2026/index.md)
+- [Kambi Group plc Partners with the Mandan, Hidatsa and Arikara Nation to Provide On-Property Sports Betting in North Dakota](https://cryptocasinomedia.com/press-releases/kambi-group-plc-partners-with-the-mandan-hidatsa-and-arikara-nation-to-provide-2026/) (2026-02-24) — [MD](https://cryptocasinomedia.com/press-releases/kambi-group-plc-partners-with-the-mandan-hidatsa-and-arikara-nation-to-provide-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

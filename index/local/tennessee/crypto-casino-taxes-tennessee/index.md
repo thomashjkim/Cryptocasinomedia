@@ -131,6 +131,19 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 
 [National U.S. Tax Guide](https://cryptocasinomedia.com/guides/crypto-casino-taxes-united-states/) [Tennessee Local Data Hub](https://cryptocasinomedia.com/local/tennessee/) [Tennessee Regulation Guide](https://cryptocasinomedia.com/regulation/us/tennessee/) [Sweepstakes State Tracker](https://cryptocasinomedia.com/sweepstakes/sweepstakes-casino-availability-by-state/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Tennessee (TN) Wire Coverage & Regulatory Context
+- **State Hub**: [Tennessee Local Hub](https://cryptocasinomedia.com/local/tennessee/) ([MD](https://cryptocasinomedia.com/local/tennessee/index.md))
+- **Online Casino**: Unauthorized / Prohibited under T.C.A. § 39-17-501 | **Sweepstakes**: Prohibited (SB 2136 / HB 1885 enacted May 2026 explicitly bans online dual-currency sweepstakes casinos; AG Skrmetti issued cease-and-desists to ~40 operators)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/tennessee/`
+
+- [Underdog seeks injunction over Tennessee event-contract exchange](https://cryptocasinomedia.com/press-releases/underdog-seeks-injunction-over-tennessee-event-contract-exchange-2026/) (2026-10-17) — [MD](https://cryptocasinomedia.com/press-releases/underdog-seeks-injunction-over-tennessee-event-contract-exchange-2026/index.md)
+- [Sweepstakes Casino Monthly Update for May 2026: Tennessee, Louisiana, Oklahoma Bans, Iowa Enforcement](https://cryptocasinomedia.com/press-releases/sweepstakes-casino-monthly-update-for-may-2026-tennessee-louisiana-oklahoma-ba-2026/) (2026-05-26) — [MD](https://cryptocasinomedia.com/press-releases/sweepstakes-casino-monthly-update-for-may-2026-tennessee-louisiana-oklahoma-ba-2026/index.md)
+- [Tennessee Governor Signs Sweepstakes Casino Ban, Prediction Market Manipulation Bill](https://cryptocasinomedia.com/press-releases/tennessee-governor-signs-sweepstakes-casino-ban-prediction-market-manipulation-2026/) (2026-05-25) — [MD](https://cryptocasinomedia.com/press-releases/tennessee-governor-signs-sweepstakes-casino-ban-prediction-market-manipulation-2026/index.md)
+- [Sweepstakes Bills in Tennessee, Oklahoma, Louisiana and Iowa Lead This Week’s Gambling Bills That Mattered](https://cryptocasinomedia.com/press-releases/sweepstakes-bills-in-tennessee-oklahoma-louisiana-and-iowa-lead-this-weeks-gam-2026/) (2026-05-08) — [MD](https://cryptocasinomedia.com/press-releases/sweepstakes-bills-in-tennessee-oklahoma-louisiana-and-iowa-lead-this-weeks-gam-2026/index.md)
+- [Tennessee Sweeps Ban, Oklahoma Rejection Lead This Week’s Gambling Bills That Mattered](https://cryptocasinomedia.com/press-releases/tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026/) (2026-04-24) — [MD](https://cryptocasinomedia.com/press-releases/tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

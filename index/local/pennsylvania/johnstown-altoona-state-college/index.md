@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Pennsylvania (PA) Wire Coverage & Regulatory Context
+- **State Hub**: [Pennsylvania Local Hub](https://cryptocasinomedia.com/local/pennsylvania/) ([MD](https://cryptocasinomedia.com/local/pennsylvania/index.md))
+- **Online Casino**: Legal & Regulated (Comprehensive real-money iGaming under 4 Pa.C.S. § 1101 et seq.) | **Sweepstakes**: Restricted / High Scrutiny (PGCB regulatory oversight; licensed real-money operators compete directly)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/pennsylvania/`
+
+- [Pennsylvania’s Online Gambling Surpasses Casino Floors for First Time in Record Fiscal Year](https://cryptocasinomedia.com/press-releases/pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026/) (2026-07-20) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvanias-online-gambling-surpasses-casino-floors-for-first-time-in-record-2026/index.md)
+- [Pennsylvania 2025 Gaming Revenue Sets New Record, Spurred by 27% Jump from iGaming](https://cryptocasinomedia.com/press-releases/pennsylvania-2025-gaming-revenue-sets-new-record-spurred-by-27-jump-from-igami-2026/) (2026-01-22) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-2025-gaming-revenue-sets-new-record-spurred-by-27-jump-from-igami-2026/index.md)
+- [Pennsylvania latest state to post record online casino revenue in October](https://cryptocasinomedia.com/press-releases/pennsylvania-latest-state-to-post-record-online-casino-revenue-in-october-2025/) (2025-11-21) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-latest-state-to-post-record-online-casino-revenue-in-october-2025/index.md)
+- [Pennsylvania Gaming Control Board Slaps FanDuel, Rivers Casino with Fines](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-slaps-fanduel-rivers-casino-with-fines-2025/) (2025-07-24) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-slaps-fanduel-rivers-casino-with-fines-2025/index.md)
+- [Pennsylvania Residents Can Now Play Multi-State Online Poker](https://cryptocasinomedia.com/press-releases/pennsylvania-residents-can-now-play-multi-state-online-poker-2025/) (2025-04-29) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-residents-can-now-play-multi-state-online-poker-2025/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

@@ -69,6 +69,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## California (CA) Wire Coverage & Regulatory Context
+- **State Hub**: [California Local Hub](https://cryptocasinomedia.com/local/california/) ([MD](https://cryptocasinomedia.com/local/california/index.md))
+- **Online Casino**: Unauthorized / Illegal (Cal. Penal Code § 337a) | **Sweepstakes**: Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/california/`
+
+- [California card rooms secure preliminary injunction for blackjack and player-dealer rules, but fight far from over](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/) (2026-05-22) — [MD](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/index.md)
+- [The Swansons Music to Represent Team USA in High-Energy Halftime Performance at Toyota Arena in Ontario, California](https://cryptocasinomedia.com/press-releases/the-swansons-music-to-represent-team-usa-in-high-energy-halftime-performance-at-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/the-swansons-music-to-represent-team-usa-in-high-energy-halftime-performance-at-2026/index.md)
+- [California Unveils Draft Emergency Regulation to Prohibit Artificial Stone Fabrication](https://cryptocasinomedia.com/press-releases/california-unveils-draft-emergency-regulation-to-prohibit-artificial-stone-fabri-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/california-unveils-draft-emergency-regulation-to-prohibit-artificial-stone-fabri-2026/index.md)
+- [TEAMSTERS CALIFORNIA SUES DMV TO PROTECT PUBLIC FROM DRIVERLESS TRUCK DANGERS](https://cryptocasinomedia.com/press-releases/teamsters-california-sues-dmv-to-protect-public-from-driverless-truck-dangers-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/teamsters-california-sues-dmv-to-protect-public-from-driverless-truck-dangers-2026/index.md)
+- [California Tribe Opens Sportsbook Despite Statewide Betting Ban](https://cryptocasinomedia.com/press-releases/california-tribe-opens-sportsbook-despite-statewide-betting-ban-2026/) (2026-11-14) — [MD](https://cryptocasinomedia.com/press-releases/california-tribe-opens-sportsbook-despite-statewide-betting-ban-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

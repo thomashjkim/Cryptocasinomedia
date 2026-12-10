@@ -69,6 +69,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Wyoming (WY) Wire Coverage & Regulatory Context
+- **State Hub**: [Wyoming Local Hub](https://cryptocasinomedia.com/local/wyoming/) ([MD](https://cryptocasinomedia.com/local/wyoming/index.md))
+- **Online Casino**: Unauthorized (Tribal retail gaming operational) | **Sweepstakes**: Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/wyoming/`
+
+- [Wyoming Stable Token Commission Adopts Chainlink Proof of Reserve To Set New U.S. Standard for Digital Asset Transparency](https://cryptocasinomedia.com/press-releases/wyoming-stable-token-commission-adopts-chainlink-proof-of-reserve-to-set-new-us-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-stable-token-commission-adopts-chainlink-proof-of-reserve-to-set-new-us-2026/index.md)
+- [Wyoming Gaming Review Leaves Sweepstakes Casino Path Unsettled](https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/index.md)
+- [Wyoming Faces Criticism for Investing in Gambling Stocks, Despite Practice Being Commonplace](https://cryptocasinomedia.com/press-releases/wyoming-faces-criticism-for-investing-in-gambling-stocks-despite-practice-bein-2025/) (2025-09-08) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-faces-criticism-for-investing-in-gambling-stocks-despite-practice-bein-2025/index.md)
+- [Wyoming Sports Betting Tax Could Double Under New Proposal](https://cryptocasinomedia.com/press-releases/wyoming-sports-betting-tax-could-double-under-new-proposal-2025/) (2025-06-17) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-sports-betting-tax-could-double-under-new-proposal-2025/index.md)
+- [HB 162 Stalls: Wyoming’s Online Casino Hopes on Hold Once Again](https://cryptocasinomedia.com/press-releases/hb-162-stalls-wyomings-online-casino-hopes-on-hold-once-again-2025/) (2025-02-05) — [MD](https://cryptocasinomedia.com/press-releases/hb-162-stalls-wyomings-online-casino-hopes-on-hold-once-again-2025/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

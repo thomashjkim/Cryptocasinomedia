@@ -38,8 +38,9 @@ npx -y @smithery/cli install @thomashjkim/Cryptocasinomedia
 2. **`get_article_details`** — Retrieve full article text, original media attribution, and canonical `.json`/`.md` URLs by slug.
 3. **`get_newsroom_metrics`** — Live corpus totals, vertical breakdown, and latest breaking headlines.
 4. **`get_industry_statistics`** — First-party empirical benchmarks (monthly trends, US/global regulation, BTC/USDC/USDT/SOL/L2 payment rails, operator momentum).
-5. **`submit_press_release`** — Validate and prepare B2B press release submissions for free editorial review.
-6. **`submit_agent_feedback`** — Submit structured feedback, bug reports, or missing-topic requests.
+5. **`get_local_market_intelligence`** — Unified US 51-state regulatory status paired with regional press releases from 30,011+ articles and `/local/<state>/` hubs.
+6. **`submit_press_release`** — Validate and prepare B2B press release submissions for free editorial review.
+7. **`submit_agent_feedback`** — Submit structured feedback, bug reports, or missing-topic requests.
 
 ---
 
@@ -65,8 +66,9 @@ curl -s "https://cryptocasinomedia.com/api/v1/articles/?q=stablecoin&limit=5" \
 | `GET` | `/api/v1/` | Public | Discovery root & onboarding guide |
 | `GET`/`POST` | `/api/v1/keys/` | Public | Self-issue an agent-attributed `ccm_live_...` API key |
 | `GET` | `/api/v1/keys/me/` | Bearer / X-API-Key | Verify token claims & rate limit quota (`120 req/min`) |
-| `GET` | `/api/v1/articles/` | Bearer / X-API-Key | Search & paginate 30,011+ articles |
+| `GET` | `/api/v1/articles/` | Bearer / X-API-Key | Search & paginate 30,011+ articles (`?q`, `?category`, `?state`, `?since`) |
 | `GET` | `/api/v1/articles/{slug}/` | Bearer / X-API-Key | Retrieve full structured article by slug |
+| `GET` | `/api/v1/local/` · `/{state}/` | Bearer / X-API-Key | Unified 51-state regulation + regional press releases |
 | `GET` | `/api/v1/datasets/` | Bearer / X-API-Key | List & retrieve 5 empirical industry benchmark datasets |
 | `GET` | `/api/v1/regulations/` | Bearer / X-API-Key | Query 51-state US casino, sportsbook & sweepstakes matrix |
 | `GET` | `/api/v1/stats/` | Bearer / X-API-Key | Live corpus counts & vertical breakdown |

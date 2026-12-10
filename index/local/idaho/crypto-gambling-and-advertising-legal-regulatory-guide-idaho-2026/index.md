@@ -85,6 +85,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Idaho (ID) Wire Coverage & Regulatory Context
+- **State Hub**: [Idaho Local Hub](https://cryptocasinomedia.com/local/idaho/) ([MD](https://cryptocasinomedia.com/local/idaho/index.md))
+- **Online Casino**: Unauthorized / Strictly Prohibited (Idaho Const. Art. III § 20) | **Sweepstakes**: Prohibited (Explicit constitutional ban excludes dual-currency casino sweepstakes under Idaho Code § 18-3801)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/idaho/`
+
+- [Idaho joins 39-state coalition challenging CFTC expansion over sports betting](https://cryptocasinomedia.com/press-releases/idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026/) (2026-03-24) — [MD](https://cryptocasinomedia.com/press-releases/idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026/index.md)
+- [Sweepstakes Casinos Exit Multiple States Amid Crackdowns in CT, LA, MD, NY, and NV](https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-exit-multiple-states-amid-crackdowns-in-ct-la-md-ny-and-nv-2025/) (2025-06-25) — [MD](https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-exit-multiple-states-amid-crackdowns-in-ct-la-md-ny-and-nv-2025/index.md)
+- [From Courtroom to TikTok: New Alcatraz East Exhibit Explores How Social Media Is Changing Crime Coverage](https://cryptocasinomedia.com/press-releases/from-courtroom-to-tiktok-new-alcatraz-east-exhibit-explores-how-social-media-is-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/from-courtroom-to-tiktok-new-alcatraz-east-exhibit-explores-how-social-media-is-2026/index.md)
+- [IBHS Inaugural Wildfire Codes Assessment Finds Gaps and Opportunities for Wildfire-Resistant New Construction Across 13 States](https://cryptocasinomedia.com/press-releases/ibhs-inaugural-wildfire-codes-assessment-finds-gaps-and-opportunities-for-wildfi-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/ibhs-inaugural-wildfire-codes-assessment-finds-gaps-and-opportunities-for-wildfi-2026/index.md)
+- [Stake.us Introduces Dynamic State-Level Geofencing Engine to Ensure Strict Social Casino Compliance](https://cryptocasinomedia.com/press-releases/stakeus-introduces-dynamic-state-level-geofencing-engine-to-ensure-strict-social-casino-co-2026/) (2026-11-01) — [MD](https://cryptocasinomedia.com/press-releases/stakeus-introduces-dynamic-state-level-geofencing-engine-to-ensure-strict-social-casino-co-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

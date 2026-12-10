@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## California (CA) Wire Coverage & Regulatory Context
+- **State Hub**: [California Local Hub](https://cryptocasinomedia.com/local/california/) ([MD](https://cryptocasinomedia.com/local/california/index.md))
+- **Online Casino**: Unauthorized / Illegal (Cal. Penal Code § 337a) | **Sweepstakes**: Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/california/`
+
+- [California card rooms secure preliminary injunction for blackjack and player-dealer rules, but fight far from over](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/) (2026-05-22) — [MD](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/index.md)
+- [California Seizes HHR Machines as Prediction Markets Face Legal Chaos](https://cryptocasinomedia.com/press-releases/california-seizes-hhr-machines-as-prediction-markets-face-legal-chaos-2026/) (2026-01-26) — [MD](https://cryptocasinomedia.com/press-releases/california-seizes-hhr-machines-as-prediction-markets-face-legal-chaos-2026/index.md)
+- [California Horse Racing at Stake: Why Santa Anita Tried ‘Racing on Demand’](https://cryptocasinomedia.com/press-releases/california-horse-racing-at-stake-why-santa-anita-tried-racing-on-demand-2026/) (2026-01-23) — [MD](https://cryptocasinomedia.com/press-releases/california-horse-racing-at-stake-why-santa-anita-tried-racing-on-demand-2026/index.md)
+- [Thoroughbred Owners of California ask to rescind Santa Anita shutdown](https://cryptocasinomedia.com/press-releases/thoroughbred-owners-of-california-ask-to-rescind-santa-anita-shutdown-2020/) (2020-03-30) — [MD](https://cryptocasinomedia.com/press-releases/thoroughbred-owners-of-california-ask-to-rescind-santa-anita-shutdown-2020/index.md)
+- [REMEX Liquidation Expands K-Beauty Wholesale in California, Helping Beauty Brands Solve Excess Inventory Challenges](https://cryptocasinomedia.com/press-releases/remex-liquidation-expands-k-beauty-wholesale-in-california-helping-beauty-brands-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/remex-liquidation-expands-k-beauty-wholesale-in-california-helping-beauty-brands-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

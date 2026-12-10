@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Florida (FL) Wire Coverage & Regulatory Context
+- **State Hub**: [Florida Local Hub](https://cryptocasinomedia.com/local/florida/) ([MD](https://cryptocasinomedia.com/local/florida/index.md))
+- **Online Casino**: Unauthorized (Seminole Tribe operates monopoly retail casino gaming under 2021 Compact) | **Sweepstakes**: Active Enforcement / High Risk (Fla. Stat. § 849.094 requires registration for prize values >k; FGCC enforcement scrutiny)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/florida/`
+
+- [Chart-Topping DJ Oliver Heldens to Headline INFINITY Florida 2026](https://cryptocasinomedia.com/press-releases/chart-topping-dj-oliver-heldens-to-headline-infinity-florida-2026/) (2026-04-13) — [MD](https://cryptocasinomedia.com/press-releases/chart-topping-dj-oliver-heldens-to-headline-infinity-florida-2026/index.md)
+- [SBC Summit Americas brings EDM superstar Steve Aoki to INFINITY Florida](https://cryptocasinomedia.com/press-releases/sbc-summit-americas-brings-edm-superstar-steve-aoki-to-infinity-florida-2025/) (2025-04-01) — [MD](https://cryptocasinomedia.com/press-releases/sbc-summit-americas-brings-edm-superstar-steve-aoki-to-infinity-florida-2025/index.md)
+- [LAUGH FACTORY PARTNERS WITH SEMINOLE HARD ROCK HOTEL &amp; CASINO TAMPA TO BRING WORLD-CLASS STAND-UP COMEDY TO WEST CENTRAL FLORIDA](https://cryptocasinomedia.com/press-releases/laugh-factory-partners-with-seminole-hard-rock-hotel-amp-casino-tampa-to-bring-w-2026/) (2026-12-01) — [MD](https://cryptocasinomedia.com/press-releases/laugh-factory-partners-with-seminole-hard-rock-hotel-amp-casino-tampa-to-bring-w-2026/index.md)
+- [Florida Plastic Surgery and Medspa Showcases Dr. Kristopher Hamwi in September Issue of Vogue](https://cryptocasinomedia.com/press-releases/florida-plastic-surgery-and-medspa-showcases-dr-kristopher-hamwi-in-september-is-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/florida-plastic-surgery-and-medspa-showcases-dr-kristopher-hamwi-in-september-is-2026/index.md)
+- [1.800.ASK.DAVE Named Presenting Sponsor of 2026-27 All Florida Pickleball Circuit](https://cryptocasinomedia.com/press-releases/1800askdave-named-presenting-sponsor-of-2026-27-all-florida-pickleball-circuit-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/1800askdave-named-presenting-sponsor-of-2026-27-all-florida-pickleball-circuit-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

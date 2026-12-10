@@ -69,6 +69,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Indiana (IN) Wire Coverage & Regulatory Context
+- **State Hub**: [Indiana Local Hub](https://cryptocasinomedia.com/local/indiana/) ([MD](https://cryptocasinomedia.com/local/indiana/index.md))
+- **Online Casino**: Unauthorized / Prohibited under IC 4-33 & IC 4-35 | **Sweepstakes**: Prohibited (House Bill 1052 effective July 1, 2026 explicitly prohibits dual-currency online sweepstakes casinos; penalties up to k)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/indiana/`
+
+- [Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/) (2026-06-26) — [MD](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/index.md)
+- [Indiana Gaming Commission to Consider NCAA Request for College Athlete Prop Bet Ban](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-to-consider-ncaa-request-for-college-athlete-prop-be-2026/) (2026-06-22) — [MD](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-to-consider-ncaa-request-for-college-athlete-prop-be-2026/index.md)
+- [Casino expansion bills in Indiana, Virginia could resolve multi-year sagas in unlikely ways](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/) (2026-03-10) — [MD](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/index.md)
+- [Indiana legislature sends sweepstakes casino ban to Governor Braun](https://cryptocasinomedia.com/press-releases/indiana-legislature-sends-sweepstakes-casino-ban-to-governor-braun-2026/) (2026-02-27) — [MD](https://cryptocasinomedia.com/press-releases/indiana-legislature-sends-sweepstakes-casino-ban-to-governor-braun-2026/index.md)
+- [Indiana Senate Passes HB 1052, Including Sweepstakes Casino Ban, Sends Amended Bill Back to House](https://cryptocasinomedia.com/press-releases/indiana-senate-passes-hb-1052-including-sweepstakes-casino-ban-sends-amended-b-2026/) (2026-02-18) — [MD](https://cryptocasinomedia.com/press-releases/indiana-senate-passes-hb-1052-including-sweepstakes-casino-ban-sends-amended-b-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

@@ -3533,4 +3533,7 @@ build_all_datasets()
 from generate_markdown import generate_all_markdown
 md_count, md_link_count = generate_all_markdown(output_base_dir)
 
+from link_local_corpus import link_all_local_pages
+link_all_local_pages()
+
 print(f"SUCCESS: Pre-rendering complete! Generated {pages_generated} optimized static HTML pages, synced {extra_json_generated} additional per-page data.json files, and wrote {md_count} index.md files under {output_base_dir}!")

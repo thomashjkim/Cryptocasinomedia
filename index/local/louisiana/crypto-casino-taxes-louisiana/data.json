@@ -38,5 +38,84 @@
       "bitcoin casino taxes louisiana",
       "deduct gambling losses louisiana"
     ]
-  }
+  },
+  "parentState": {
+    "stateCode": "LA",
+    "stateName": "Louisiana",
+    "localHubUrl": "https://cryptocasinomedia.com/local/louisiana/",
+    "localHubJsonUrl": "https://cryptocasinomedia.com/local/louisiana/data.json",
+    "localHubMdUrl": "https://cryptocasinomedia.com/local/louisiana/index.md",
+    "sweepstakesGuideUrl": "https://cryptocasinomedia.com/sweepstakes/louisiana/"
+  },
+  "regulatoryBaseline": {
+    "onlineCasinoStatus": "Unauthorized (Retail commercial riverboat, land-based, and tribal casinos operational)",
+    "sportsBettingStatus": "Legal & Operational (Mobile & Retail in 55 of 64 parishes under La. R.S. § 27:601)",
+    "sweepstakesStatus": "Active Enforcement / High Risk (La. R.S. § 14:90; strict statutory definitions of illegal gambling)",
+    "cryptoGamblingNotes": "Office of Financial Institutions (OFI) licenses virtual currency business activity (VCBA); gaming wagers must settle in fiat.",
+    "regulator": "Louisiana Gaming Control Board (LGCB)",
+    "primaryStatute": "La. R.S. § 27:601 et seq.; La. R.S. § 14:90 et seq.",
+    "lastVerified": "2026-09-17"
+  },
+  "relatedPressReleases": [
+    {
+      "title": "The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas",
+      "slug": "the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026",
+      "publishedAt": "2026-11-13T11:37:14Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/louisiana-ag-liz-murrill-prediction-market-.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/index.md",
+      "relevanceScore": 11
+    },
+    {
+      "title": "The Gambling Wire: Kalshi Sues Louisiana as Alberta Reports First iGaming Revenue",
+      "slug": "the-gambling-wire-kalshi-sues-louisiana-as-alberta-reports-first-igaming-reven-2026",
+      "publishedAt": "2026-10-26T15:19:15Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/louisiana-state-capitol-kalshi-.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-louisiana-as-alberta-reports-first-igaming-reven-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-louisiana-as-alberta-reports-first-igaming-reven-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-louisiana-as-alberta-reports-first-igaming-reven-2026/index.md",
+      "relevanceScore": 11
+    },
+    {
+      "title": "The Gambling Wire: Louisiana Delays DraftKings License Renewal as Polymarket Trading Raises Questions",
+      "slug": "the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026",
+      "publishedAt": "2026-10-16T10:04:21Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/10/draftkings-louisiana-polymarket-trading-.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/index.md",
+      "relevanceScore": 11
+    },
+    {
+      "title": "DraftKings gets conditional Louisiana licence extension through Feb 19",
+      "slug": "draftkings-gets-conditional-louisiana-licence-extension-through-feb-19-2026",
+      "publishedAt": "2026-10-16T08:11:24Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/draftkings-conditional-louisiana-licence-extension.webp",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-gets-conditional-louisiana-licence-extension-through-feb-19-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-gets-conditional-louisiana-licence-extension-through-feb-19-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-gets-conditional-louisiana-licence-extension-through-feb-19-2026/index.md",
+      "relevanceScore": 11
+    },
+    {
+      "title": "Louisiana’s sweepstakes casino ban takes effect alongside increase in penalties for illegal gambling",
+      "slug": "louisianas-sweepstakes-casino-ban-takes-effect-alongside-increase-in-penalties-2026",
+      "publishedAt": "2026-08-01T14:21:21Z",
+      "category": "sweepstakes",
+      "sourceName": "Focus Gaming News",
+      "imageUrl": "https://focusgn.com/wp-content/uploads/2022/01/16432795661638268977Shreveport-Louisiana.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/louisianas-sweepstakes-casino-ban-takes-effect-alongside-increase-in-penalties-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/louisianas-sweepstakes-casino-ban-takes-effect-alongside-increase-in-penalties-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/louisianas-sweepstakes-casino-ban-takes-effect-alongside-increase-in-penalties-2026/index.md",
+      "relevanceScore": 11
+    }
+  ]
 }

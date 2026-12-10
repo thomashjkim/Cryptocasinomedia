@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Colorado (CO) Wire Coverage & Regulatory Context
+- **State Hub**: [Colorado Local Hub](https://cryptocasinomedia.com/local/colorado/) ([MD](https://cryptocasinomedia.com/local/colorado/index.md))
+- **Online Casino**: Unauthorized (Retail commercial gaming in Black Hawk, Central City, Cripple Creek only) | **Sweepstakes**: Available (Standard promotional sweepstakes under C.R.S. § 18-10-102)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/colorado/`
+
+- [Colorado sees record betting tax revenue](https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/) (2026-09-29) — [MD](https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/index.md)
+- [Carousel in Colorado entry via Johnny Nolon’s Casino](https://cryptocasinomedia.com/press-releases/carousel-in-colorado-entry-via-johnny-nolons-casino-2020/) (2020-05-11) — [MD](https://cryptocasinomedia.com/press-releases/carousel-in-colorado-entry-via-johnny-nolons-casino-2020/index.md)
+- [Colorado to introduce measures against bettor abuse of athletes](https://cryptocasinomedia.com/press-releases/colorado-to-introduce-measures-against-bettor-abuse-of-athletes-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/colorado-to-introduce-measures-against-bettor-abuse-of-athletes-2026/index.md)
+- [Colorado sports betting handle decreases in May](https://cryptocasinomedia.com/press-releases/colorado-sports-betting-handle-decreases-in-may-2026/) (2026-07-06) — [MD](https://cryptocasinomedia.com/press-releases/colorado-sports-betting-handle-decreases-in-may-2026/index.md)
+- [Colorado Division of Gaming and Colorado Lottery highlight problem gambling awareness at State Capitol](https://cryptocasinomedia.com/press-releases/colorado-division-of-gaming-and-colorado-lottery-highlight-problem-gambling-aw-2026/) (2026-03-09) — [MD](https://cryptocasinomedia.com/press-releases/colorado-division-of-gaming-and-colorado-lottery-highlight-problem-gambling-aw-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

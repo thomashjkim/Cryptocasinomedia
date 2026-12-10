@@ -85,6 +85,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Montana (MT) Wire Coverage & Regulatory Context
+- **State Hub**: [Montana Local Hub](https://cryptocasinomedia.com/local/montana/) ([MD](https://cryptocasinomedia.com/local/montana/index.md))
+- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Prohibited (Explicit statutory definitions exclude dual-currency sweepstakes casinos under Mont. Code Ann. § 23-5-112)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/montana/`
+
+- [Montana Becomes the First State to Officially Ban Sweepstakes Casinos](https://cryptocasinomedia.com/press-releases/montana-becomes-the-first-state-to-officially-ban-sweepstakes-casinos-2025/) (2025-05-27) — [MD](https://cryptocasinomedia.com/press-releases/montana-becomes-the-first-state-to-officially-ban-sweepstakes-casinos-2025/index.md)
+- [Scientific Games continues as Montana Lottery supplier](https://cryptocasinomedia.com/press-releases/scientific-games-continues-as-montana-lottery-supplier-2020/) (2020-07-29) — [MD](https://cryptocasinomedia.com/press-releases/scientific-games-continues-as-montana-lottery-supplier-2020/index.md)
+- [Water Wings Swim School to Open in Billings on November 21 as Montana](https://cryptocasinomedia.com/press-releases/water-wings-swim-school-to-open-in-billings-on-november-21-as-montana-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/water-wings-swim-school-to-open-in-billings-on-november-21-as-montana-2026/index.md)
+- [S&K Gaming installs AI-powered licence plate readers at Montana casinos](https://cryptocasinomedia.com/press-releases/sk-gaming-installs-ai-powered-licence-plate-readers-at-montana-casinos-2026/) (2026-09-01) — [MD](https://cryptocasinomedia.com/press-releases/sk-gaming-installs-ai-powered-licence-plate-readers-at-montana-casinos-2026/index.md)
+- [Chippewa Cree Tribe replaces Century Gaming machines at Montana casino](https://cryptocasinomedia.com/press-releases/chippewa-cree-tribe-replaces-century-gaming-machines-at-montana-casino-2026/) (2026-07-09) — [MD](https://cryptocasinomedia.com/press-releases/chippewa-cree-tribe-replaces-century-gaming-machines-at-montana-casino-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Alaska (AK) Wire Coverage & Regulatory Context
+- **State Hub**: [Alaska Local Hub](https://cryptocasinomedia.com/local/alaska/) ([MD](https://cryptocasinomedia.com/local/alaska/index.md))
+- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Available (Standard AMOE required under Alaska Stat. § 11.66.200)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/alaska/`
+
+- [Two Coppers Casino hosts soft opening in Alaska](https://cryptocasinomedia.com/press-releases/two-coppers-casino-hosts-soft-opening-in-alaska-2026/) (2026-06-09) — [MD](https://cryptocasinomedia.com/press-releases/two-coppers-casino-hosts-soft-opening-in-alaska-2026/index.md)
+- [Explore Fairbanks Releases 2027 Visitors Guide](https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/index.md)
+- [Princess Cruises Selected as a Good Housekeeping 2027 Travel Awards Winner, with Star Princess Named One of the Year's Best Ships](https://cryptocasinomedia.com/press-releases/princess-cruises-selected-as-a-good-housekeeping-2027-travel-awards-winner-with-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/princess-cruises-selected-as-a-good-housekeeping-2027-travel-awards-winner-with-2026/index.md)
+- [The Wendy's Company to Participate in the Morgan Stanley Global Consumer & Retail Conference](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/index.md)
+- [GoPro Named Official POV Camera Partner of the Freeride World Tour, the World](https://cryptocasinomedia.com/press-releases/gopro-named-official-pov-camera-partner-of-the-freeride-world-tour-the-world-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/gopro-named-official-pov-camera-partner-of-the-freeride-world-tour-the-world-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

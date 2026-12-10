@@ -28,5 +28,84 @@
         "url": "https://cryptocasinomedia.com/logo.png"
       }
     }
-  }
+  },
+  "parentState": {
+    "stateCode": "NV",
+    "stateName": "Nevada",
+    "localHubUrl": "https://cryptocasinomedia.com/local/nevada/",
+    "localHubJsonUrl": "https://cryptocasinomedia.com/local/nevada/data.json",
+    "localHubMdUrl": "https://cryptocasinomedia.com/local/nevada/index.md",
+    "sweepstakesGuideUrl": "https://cryptocasinomedia.com/sweepstakes/nevada/"
+  },
+  "regulatoryBaseline": {
+    "onlineCasinoStatus": "Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital)",
+    "sportsBettingStatus": "Legal & Operational (Mobile requires in-person retail registration under NRS 463)",
+    "sweepstakesStatus": "Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425)",
+    "cryptoGamblingNotes": "NGCB Regulation 5.240 governs wagering accounts; crypto deposits must convert to fiat through licensed cashless wagering systems.",
+    "regulator": "Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission",
+    "primaryStatute": "Nev. Rev. Stat. Chapter 463; Nev. Rev. Stat. § 465.010 et seq.",
+    "lastVerified": "2026-09-17"
+  },
+  "relatedPressReleases": [
+    {
+      "title": "Former Nevada Lt-Governor ascends to IAGR Presidency",
+      "slug": "former-nevada-lt-governor-ascends-to-iagr-presidency-2026",
+      "publishedAt": "2026-11-12T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "imageUrl": "https://resources.sbcnews.co.uk/sbcnews/2026/11/Las-Vegas-Neveda-e1794482275833.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/index.md",
+      "relevanceScore": 15
+    },
+    {
+      "title": "New Nevada gaming tech standards on track for October 2027 implementation",
+      "slug": "new-nevada-gaming-tech-standards-on-track-for-october-2027-implementation-2026",
+      "publishedAt": "2026-10-08T19:30:40Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/8102c709-083f-48e8-90cb-eecb479a08f9.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/new-nevada-gaming-tech-standards-on-track-for-october-2027-implementation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-nevada-gaming-tech-standards-on-track-for-october-2027-implementation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-nevada-gaming-tech-standards-on-track-for-october-2027-implementation-2026/index.md",
+      "relevanceScore": 15
+    },
+    {
+      "title": "Nevada regulators set late 2027 adoption date for new technical standards",
+      "slug": "nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026",
+      "publishedAt": "2026-10-08T00:22:14Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/08/technology-vehicle-airline-machine-cockpit-slot-machine-962358-pxhere.com2_.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/index.md",
+      "relevanceScore": 15
+    },
+    {
+      "title": "Nevada Gaming Commission limits salon login requirement to wagering guests",
+      "slug": "nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026",
+      "publishedAt": "2026-09-21T16:05:48Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "imageUrl": "https://focusgn.com/wp-content/uploads/2026/09/cc6959bd-a84b-4992-911c-db2ad5e7797f.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/index.md",
+      "relevanceScore": 15
+    },
+    {
+      "title": "Nevada regulator seeks $120,000 daily fines against Kalshi",
+      "slug": "nevada-regulator-seeks-120000-daily-fines-against-kalshi-2026",
+      "publishedAt": "2026-08-17T23:23:58Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "imageUrl": "https://focusgn.com/wp-content/uploads/2021/03/Online-Gambling-in-Las-Vegas-laws-and-regulations.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/nevada-regulator-seeks-120000-daily-fines-against-kalshi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-regulator-seeks-120000-daily-fines-against-kalshi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-regulator-seeks-120000-daily-fines-against-kalshi-2026/index.md",
+      "relevanceScore": 15
+    }
+  ]
 }

@@ -69,6 +69,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Minnesota (MN) Wire Coverage & Regulatory Context
+- **State Hub**: [Minnesota Local Hub](https://cryptocasinomedia.com/local/minnesota/) ([MD](https://cryptocasinomedia.com/local/minnesota/index.md))
+- **Online Casino**: Unauthorized / Prohibited (Tribal retail casinos only) | **Sweepstakes**: Available (Standard promotional rules under Minn. Stat. § 609.75)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/minnesota/`
+
+- [Scientific Games Technology to Power the Minnesota Lottery's Omnichannel Sales](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/index.md)
+- [Polymarket Follows Kalshi, CFTC With Lawsuit Against Minnesota](https://cryptocasinomedia.com/press-releases/polymarket-follows-kalshi-cftc-with-lawsuit-against-minnesota-2026/) (2026-06-04) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-follows-kalshi-cftc-with-lawsuit-against-minnesota-2026/index.md)
+- [Minnesota Prediction Market Ban, New York Regulation Proposal Lead Gambling Bills That Mattered This Week](https://cryptocasinomedia.com/press-releases/minnesota-prediction-market-ban-new-york-regulation-proposal-lead-gambling-bil-2026/) (2026-05-29) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-prediction-market-ban-new-york-regulation-proposal-lead-gambling-bil-2026/index.md)
+- [Kalshi Sues Minnesota After State Enacts New Prediction Market Ban](https://cryptocasinomedia.com/press-releases/kalshi-sues-minnesota-after-state-enacts-new-prediction-market-ban-2026/) (2026-05-28) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-sues-minnesota-after-state-enacts-new-prediction-market-ban-2026/index.md)
+- [Minnesota Lawsuit, Louisiana Sweeps Bills Lead Gambling Bills This Week](https://cryptocasinomedia.com/press-releases/minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026/) (2026-05-22) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

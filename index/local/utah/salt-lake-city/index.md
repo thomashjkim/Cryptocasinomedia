@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Utah (UT) Wire Coverage & Regulatory Context
+- **State Hub**: [Utah Local Hub](https://cryptocasinomedia.com/local/utah/) ([MD](https://cryptocasinomedia.com/local/utah/index.md))
+- **Online Casino**: Unauthorized / Strictly Prohibited (Complete constitutional and statutory ban under Utah Const. Art. VI § 27) | **Sweepstakes**: Prohibited (Utah Code § 76-10-1102; explicit constitutional ban prohibits all gambling and simulated sweepstakes with prizes)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/utah/`
+
+- [Utah drops 14 criminal charges against Kalshi but threatens to bring them back if trading resumes](https://cryptocasinomedia.com/press-releases/utah-drops-14-criminal-charges-against-kalshi-but-threatens-to-bring-them-back-2026/) (2026-11-26) — [MD](https://cryptocasinomedia.com/press-releases/utah-drops-14-criminal-charges-against-kalshi-but-threatens-to-bring-them-back-2026/index.md)
+- [177,000 Users Hit as Kalshi Suspends Utah Operations Over Gambling Dispute](https://cryptocasinomedia.com/press-releases/177000-users-hit-as-kalshi-suspends-utah-operations-over-gambling-dispute-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/177000-users-hit-as-kalshi-suspends-utah-operations-over-gambling-dispute-2026/index.md)
+- [The Gambling Wire: Utah Court Expedites CFTC Challenge as Underdog Sues Missouri](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-court-expedites-cftc-challenge-as-underdog-sues-missour-2026/) (2026-11-09) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-court-expedites-cftc-challenge-as-underdog-sues-missour-2026/index.md)
+- [Did Kalshi’s Federal Court Strategy Push Utah Toward Criminal Prosecution?](https://cryptocasinomedia.com/press-releases/did-kalshis-federal-court-strategy-push-utah-toward-criminal-prosecution-2026/) (2026-11-06) — [MD](https://cryptocasinomedia.com/press-releases/did-kalshis-federal-court-strategy-push-utah-toward-criminal-prosecution-2026/index.md)
+- [The Gambling Wire: Illinois Blocked From Enforcing Prediction Market Laws, Operators Exit Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-illinois-blocked-from-enforcing-prediction-market-laws-opera-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-illinois-blocked-from-enforcing-prediction-market-laws-opera-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

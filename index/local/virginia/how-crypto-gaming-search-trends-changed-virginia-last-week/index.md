@@ -69,6 +69,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Virginia (VA) Wire Coverage & Regulatory Context
+- **State Hub**: [Virginia Local Hub](https://cryptocasinomedia.com/local/virginia/) ([MD](https://cryptocasinomedia.com/local/virginia/index.md))
+- **Online Casino**: Unauthorized (Retail commercial casinos authorized in select host cities) | **Sweepstakes**: Available (Standard promotional rules under Va. Code § 18.2-325)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/virginia/`
+
+- [Virginia House and Senate Pass Competing iGaming and Gambling Bills, Sending Them to Conference](https://cryptocasinomedia.com/press-releases/virginia-house-and-senate-pass-competing-igaming-and-gambling-bills-sending-th-2026/) (2026-03-05) — [MD](https://cryptocasinomedia.com/press-releases/virginia-house-and-senate-pass-competing-igaming-and-gambling-bills-sending-th-2026/index.md)
+- [Virginia House Committee Advances SB 118, Delays iGaming to 2028 With Two-Session Requirement](https://cryptocasinomedia.com/press-releases/virginia-house-committee-advances-sb-118-delays-igaming-to-2028-with-two-sessi-2026/) (2026-02-25) — [MD](https://cryptocasinomedia.com/press-releases/virginia-house-committee-advances-sb-118-delays-igaming-to-2028-with-two-sessi-2026/index.md)
+- [Virginia House Passes iGaming Measure, Still Must Confer With Senate Over Final Version](https://cryptocasinomedia.com/press-releases/virginia-house-passes-igaming-measure-still-must-confer-with-senate-over-final-2026/) (2026-02-18) — [MD](https://cryptocasinomedia.com/press-releases/virginia-house-passes-igaming-measure-still-must-confer-with-senate-over-final-2026/index.md)
+- [Virginia Senate Narrowly Passes iGaming Bill SB 118, Sets July 2027 Launch Date](https://cryptocasinomedia.com/press-releases/virginia-senate-narrowly-passes-igaming-bill-sb-118-sets-july-2027-launch-date-2026/) (2026-02-17) — [MD](https://cryptocasinomedia.com/press-releases/virginia-senate-narrowly-passes-igaming-bill-sb-118-sets-july-2027-launch-date-2026/index.md)
+- [Virginia Advances 10% DFS Tax as Lawmakers Move to Rein In Fantasy Sports](https://cryptocasinomedia.com/press-releases/virginia-advances-10-dfs-tax-as-lawmakers-move-to-rein-in-fantasy-sports-2026/) (2026-01-28) — [MD](https://cryptocasinomedia.com/press-releases/virginia-advances-10-dfs-tax-as-lawmakers-move-to-rein-in-fantasy-sports-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

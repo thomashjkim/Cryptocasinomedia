@@ -475,7 +475,8 @@ Autonomous agents and developers can self-provision an agent-attributed API key 
 - **API Discovery Root**: https://cryptocasinomedia.com/api/v1/
 - **Autonomous Key Self-Registration**: `POST https://cryptocasinomedia.com/api/v1/keys/` with JSON `{{"agent_name": "YourAgentName", "agent_type": "llm_assistant", "operator_org": "OptionalOrg", "intended_use": "Research"}}`
 - **Authenticate**: `Authorization: Bearer ccm_live_...` or `X-API-Key: ccm_live_...` (120 req/min free tier)
-- **REST Endpoints**: `/api/v1/articles/`, `/api/v1/articles/{{slug}}/`, `/api/v1/datasets/`, `/api/v1/regulations/`, `/api/v1/stats/`, `/api/v1/keys/me/`, `/api/v1/feedback/`
+- **REST Endpoints**: `/api/v1/articles/`, `/api/v1/articles/{{slug}}/`, `/api/v1/local/`, `/api/v1/local/{{state}}/`, `/api/v1/datasets/`, `/api/v1/regulations/`, `/api/v1/stats/`, `/api/v1/keys/me/`, `/api/v1/feedback/`
+- **Local US 51-State + 30k Wire Synergy**: All 886 `/local/` JSON/Markdown hubs link state-matched press releases, and `/press-releases/<slug>/` articles link back to `/local/<state>/` via `regionalCoverage`, `Link` headers, and MCP tool `get_local_market_intelligence`
 - **NLWeb Conversational Endpoint (Zero-Auth)**: `GET https://cryptocasinomedia.com/api/ask/?query=is+sweepstakes+legal+in+California` (also `/ask/`)
 - **Browser WebMCP & Content-Signal**: `navigator.modelContext` tools enabled site-wide; `Content-Signal: ai-train=yes, search=yes, ai-input=yes` + `x-markdown-tokens` on `.md` feeds
 

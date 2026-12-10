@@ -131,6 +131,19 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 
 [National U.S. Tax Guide](https://cryptocasinomedia.com/guides/crypto-casino-taxes-united-states/) [Nevada Local Data Hub](https://cryptocasinomedia.com/local/nevada/) [Nevada Regulation Guide](https://cryptocasinomedia.com/regulation/us/nevada/) [Sweepstakes State Tracker](https://cryptocasinomedia.com/sweepstakes/sweepstakes-casino-availability-by-state/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Nevada (NV) Wire Coverage & Regulatory Context
+- **State Hub**: [Nevada Local Hub](https://cryptocasinomedia.com/local/nevada/) ([MD](https://cryptocasinomedia.com/local/nevada/index.md))
+- **Online Casino**: Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital) | **Sweepstakes**: Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/nevada/`
+
+- [Former Nevada Lt-Governor ascends to IAGR Presidency](https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/index.md)
+- [New Nevada gaming tech standards on track for October 2027 implementation](https://cryptocasinomedia.com/press-releases/new-nevada-gaming-tech-standards-on-track-for-october-2027-implementation-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/new-nevada-gaming-tech-standards-on-track-for-october-2027-implementation-2026/index.md)
+- [Nevada regulators set late 2027 adoption date for new technical standards](https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/nevada-regulators-set-late-2027-adoption-date-for-new-technical-standards-2026/index.md)
+- [Nevada Gaming Commission limits salon login requirement to wagering guests](https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/) (2026-09-21) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/index.md)
+- [Nevada regulator seeks $120,000 daily fines against Kalshi](https://cryptocasinomedia.com/press-releases/nevada-regulator-seeks-120000-daily-fines-against-kalshi-2026/) (2026-08-17) — [MD](https://cryptocasinomedia.com/press-releases/nevada-regulator-seeks-120000-daily-fines-against-kalshi-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

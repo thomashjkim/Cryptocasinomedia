@@ -54,5 +54,84 @@
         }
       ]
     }
+  ],
+  "parentState": {
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "localHubUrl": "https://cryptocasinomedia.com/local/michigan/",
+    "localHubJsonUrl": "https://cryptocasinomedia.com/local/michigan/data.json",
+    "localHubMdUrl": "https://cryptocasinomedia.com/local/michigan/index.md",
+    "sweepstakesGuideUrl": "https://cryptocasinomedia.com/sweepstakes/michigan/"
+  },
+  "regulatoryBaseline": {
+    "onlineCasinoStatus": "Legal & Regulated (Lawful Internet Gaming Act, MCL 432.301 et seq.)",
+    "sportsBettingStatus": "Legal & Regulated (Lawful Sports Betting Act, MCL 432.401 et seq.)",
+    "sweepstakesStatus": "Prohibited (MGCB cease-and-desist enforcement against unlicensed dual-currency operators under MCL § 750.372)",
+    "cryptoGamblingNotes": "Licensed iGaming operators must conduct transactions through verified fiat channels; crypto payments not directly integrated under MGCB rules.",
+    "regulator": "Michigan Gaming Control Board (MGCB)",
+    "primaryStatute": "MCL 432.301 et seq. (iGaming); MCL 432.401 et seq. (Sports); MCL § 750.372",
+    "lastVerified": "2026-09-17"
+  },
+  "relatedPressReleases": [
+    {
+      "title": "Michigan Targets Kalshi as Polymarket and Robinhood Launch Federal Challenges",
+      "slug": "michigan-targets-kalshi-as-polymarket-and-robinhood-launch-federal-challenges-2026",
+      "publishedAt": "2026-03-05T08:38:30Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/03/prediction-market-lawsuit-kalshi-michigan-115940.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/michigan-targets-kalshi-as-polymarket-and-robinhood-launch-federal-challenges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-targets-kalshi-as-polymarket-and-robinhood-launch-federal-challenges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/michigan-targets-kalshi-as-polymarket-and-robinhood-launch-federal-challenges-2026/index.md",
+      "relevanceScore": 19
+    },
+    {
+      "title": "Michigan Issues 15 More C&D Orders, Continuing Relentless Battle Against Unlicensed Gambling",
+      "slug": "michigan-issues-15-more-cd-orders-continuing-relentless-battle-against-unlicen-2025",
+      "publishedAt": "2025-08-15T14:30:39Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "imageUrl": "https://casinobeats.com/wp-content/uploads/2025/08/brad-switzer-0G3Kj9L2JH0-unsplash.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/michigan-issues-15-more-cd-orders-continuing-relentless-battle-against-unlicen-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-issues-15-more-cd-orders-continuing-relentless-battle-against-unlicen-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/michigan-issues-15-more-cd-orders-continuing-relentless-battle-against-unlicen-2025/index.md",
+      "relevanceScore": 19
+    },
+    {
+      "title": "Michigan Gaming Control Board renews licences for Detroit’s three casinos",
+      "slug": "michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026",
+      "publishedAt": "2026-09-15T06:59:34Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "imageUrl": "https://focusgn.com/wp-content/uploads/2026/05/8e39a070-3d89-4dc3-ba58-ec9976215ce7.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/index.md",
+      "relevanceScore": 16
+    },
+    {
+      "title": "Michigan Players Face Gaps on Unlicensed Gambling Sites",
+      "slug": "michigan-players-face-gaps-on-unlicensed-gambling-sites-2026",
+      "publishedAt": "2026-10-09T08:11:16Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "imageUrl": "https://casinobeats.com/wp-content/uploads/2026/10/michigan-unlicensed-gambling-sites.webp",
+      "url": "https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/index.md",
+      "relevanceScore": 15
+    },
+    {
+      "title": "Coinbase exits Michigan sports contracts pending appeal",
+      "slug": "coinbase-exits-michigan-sports-contracts-pending-appeal-2026",
+      "publishedAt": "2026-10-07T18:26:20Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "imageUrl": "https://focusgn.com/wp-content/uploads/2026/10/65880d44-6c9a-4a85-86dc-49e2aa46d9c5.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/index.md",
+      "relevanceScore": 15
+    }
   ]
 }

@@ -69,6 +69,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Delaware (DE) Wire Coverage & Regulatory Context
+- **State Hub**: [Delaware Local Hub](https://cryptocasinomedia.com/local/delaware/) ([MD](https://cryptocasinomedia.com/local/delaware/index.md))
+- **Online Casino**: Legal & Regulated (Delaware Lottery / BetRivers monopoly under 29 Del. C. § 4826) | **Sweepstakes**: Restricted / Operator Self-Exclusion (Operators restrict dual-currency play due to lottery monopoly)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/delaware/`
+
+- [Delaware Man Expecting $500 Unwraps a $300,000 Surprise](https://cryptocasinomedia.com/press-releases/delaware-man-expecting-500-unwraps-a-300000-surprise-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/delaware-man-expecting-500-unwraps-a-300000-surprise-2026/index.md)
+- [Delaware North launches Ember Entertainment™ to unify casinos, digital gaming and rewards program](https://cryptocasinomedia.com/press-releases/delaware-north-launches-ember-entertainment-to-unify-casinos-digital-gaming-and-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/delaware-north-launches-ember-entertainment-to-unify-casinos-digital-gaming-and-2026/index.md)
+- [VGW’s LuckyLand Slots Served With Delaware Cease-and-Desist Order](https://cryptocasinomedia.com/press-releases/vgws-luckyland-slots-served-with-delaware-cease-and-desist-order-2025/) (2025-04-10) — [MD](https://cryptocasinomedia.com/press-releases/vgws-luckyland-slots-served-with-delaware-cease-and-desist-order-2025/index.md)
+- [Play’n GO Enters Delaware iGaming Market via BetRivers Partnership](https://cryptocasinomedia.com/press-releases/playn-go-enters-delaware-igaming-market-via-betrivers-partnership-2025/) (2025-02-11) — [MD](https://cryptocasinomedia.com/press-releases/playn-go-enters-delaware-igaming-market-via-betrivers-partnership-2025/index.md)
+- [Delaware sports betting handle falls in March](https://cryptocasinomedia.com/press-releases/delaware-sports-betting-handle-falls-in-march-2023/) (2023-05-05) — [MD](https://cryptocasinomedia.com/press-releases/delaware-sports-betting-handle-falls-in-march-2023/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

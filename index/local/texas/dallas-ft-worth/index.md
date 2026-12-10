@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Texas (TX) Wire Coverage & Regulatory Context
+- **State Hub**: [Texas Local Hub](https://cryptocasinomedia.com/local/texas/) ([MD](https://cryptocasinomedia.com/local/texas/index.md))
+- **Online Casino**: Unauthorized / Prohibited (Texas Penal Code § 47.01) | **Sweepstakes**: Available (Standard promotional rules under Tex. Bus. & Com. Code § 621.001; Tex. Penal Code § 47.01)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/texas/`
+
+- [Why Las Vegas Sands’ quest for a Texas casino continues despite being blocked for years](https://cryptocasinomedia.com/press-releases/why-las-vegas-sands-quest-for-a-texas-casino-continues-despite-being-blocked-f-2025/) (2025-11-24) — [MD](https://cryptocasinomedia.com/press-releases/why-las-vegas-sands-quest-for-a-texas-casino-continues-despite-being-blocked-f-2025/index.md)
+- [Miriam Adelson more than quadruples 2022 Texas gambling contributions](https://cryptocasinomedia.com/press-releases/miriam-adelson-more-than-quadruples-2022-texas-gambling-contributions-2024/) (2024-12-02) — [MD](https://cryptocasinomedia.com/press-releases/miriam-adelson-more-than-quadruples-2022-texas-gambling-contributions-2024/index.md)
+- [Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/) (2026-11-29) — [MD](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/index.md)
+- [Crunch Franchise Brings Premier Fitness Destination to El Paso, Texas](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/index.md)
+- [Texas lawmaker proposes amendment for 10 casinos and sports betting](https://cryptocasinomedia.com/press-releases/texas-lawmaker-proposes-amendment-for-10-casinos-and-sports-betting-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/texas-lawmaker-proposes-amendment-for-10-casinos-and-sports-betting-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

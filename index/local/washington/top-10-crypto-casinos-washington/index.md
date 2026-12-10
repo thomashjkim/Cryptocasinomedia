@@ -145,6 +145,19 @@ Google Trends provides normalized relative search interest rather than absolute 
 
 [Washington Local Hub →](https://cryptocasinomedia.com/local/washington/) [Washington Legal Guide →](https://cryptocasinomedia.com/local/washington/crypto-gambling-and-advertising-legal-regulatory-guide-washington-2026/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Washington (WA) Wire Coverage & Regulatory Context
+- **State Hub**: [Washington Local Hub](https://cryptocasinomedia.com/local/washington/) ([MD](https://cryptocasinomedia.com/local/washington/index.md))
+- **Online Casino**: Unauthorized / Strictly Prohibited (RCW 9.46.240 classifies transmission of online gambling information as a Class C felony) | **Sweepstakes**: Prohibited (Explicit statutory prohibitions under RCW 9.46.240 ban online chance games; operators universally geoblock Washington)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/washington/`
+
+- [Washington’s Crypto Policy Showdown: 3 Battles to Watch, Including the Bitcoin Reserve Bill](https://cryptocasinomedia.com/press-releases/washingtons-crypto-policy-showdown-3-battles-to-watch-including-the-bitcoin-re-2026/) (2026-11-26) — [MD](https://cryptocasinomedia.com/press-releases/washingtons-crypto-policy-showdown-3-battles-to-watch-including-the-bitcoin-re-2026/index.md)
+- [Sound Credit Union and Washington Trails Association Announce Partnership to Support Washington Trails](https://cryptocasinomedia.com/press-releases/sound-credit-union-and-washington-trails-association-announce-partnership-to-sup-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/sound-credit-union-and-washington-trails-association-announce-partnership-to-sup-2026/index.md)
+- [GovCIO Announces Partnership with the Washington Commanders to Honor Those Who Serve](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/index.md)
+- [Washington has $114 billion reasons to want Tether around](https://cryptocasinomedia.com/press-releases/washington-has-114-billion-reasons-to-want-tether-around-2026/) (2026-09-26) — [MD](https://cryptocasinomedia.com/press-releases/washington-has-114-billion-reasons-to-want-tether-around-2026/index.md)
+- [Kalshi ordered to restrict operations in Washington state](https://cryptocasinomedia.com/press-releases/kalshi-ordered-to-restrict-operations-in-washington-state-2026/) (2026-08-14) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-ordered-to-restrict-operations-in-washington-state-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):

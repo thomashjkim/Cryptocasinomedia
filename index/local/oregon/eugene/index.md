@@ -90,6 +90,19 @@ Distribute verified operator press releases and product launches across the Cryp
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
 
+<!-- SYNERGY_LOCAL_START -->
+## Oregon (OR) Wire Coverage & Regulatory Context
+- **State Hub**: [Oregon Local Hub](https://cryptocasinomedia.com/local/oregon/) ([MD](https://cryptocasinomedia.com/local/oregon/index.md))
+- **Online Casino**: Unauthorized (Tribal retail casinos operational) | **Sweepstakes**: Available (Standard promotional rules under ORS 167.117)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/oregon/`
+
+- [DraftKings to Adjust DK Replay in Oregon After Lottery Review](https://cryptocasinomedia.com/press-releases/draftkings-to-adjust-dk-replay-in-oregon-after-lottery-review-2026/) (2026-03-30) — [MD](https://cryptocasinomedia.com/press-releases/draftkings-to-adjust-dk-replay-in-oregon-after-lottery-review-2026/index.md)
+- [Oregon Lottery Winners May Soon Gain Anonymity](https://cryptocasinomedia.com/press-releases/oregon-lottery-winners-may-soon-gain-anonymity-2025/) (2025-05-02) — [MD](https://cryptocasinomedia.com/press-releases/oregon-lottery-winners-may-soon-gain-anonymity-2025/index.md)
+- [Coronavirus forces Oregon casino closure as Las Vegas braces for impact](https://cryptocasinomedia.com/press-releases/coronavirus-forces-oregon-casino-closure-as-las-vegas-braces-for-impact-2020/) (2020-03-03) — [MD](https://cryptocasinomedia.com/press-releases/coronavirus-forces-oregon-casino-closure-as-las-vegas-braces-for-impact-2020/index.md)
+- [Oregon casino closes after positive coronavirus test](https://cryptocasinomedia.com/press-releases/oregon-casino-closes-after-positive-coronavirus-test-2020/) (2020-03-03) — [MD](https://cryptocasinomedia.com/press-releases/oregon-casino-closes-after-positive-coronavirus-test-2020/index.md)
+- [Brightstar Lottery to Enhance Retail Technology for Oregon Lottery via Five-Year Contract Extension](https://cryptocasinomedia.com/press-releases/brightstar-lottery-to-enhance-retail-technology-for-oregon-lottery-via-five-year-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/brightstar-lottery-to-enhance-retail-technology-for-oregon-lottery-via-five-year-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
+
 ---
 ### AI Agent Feedback
 Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
