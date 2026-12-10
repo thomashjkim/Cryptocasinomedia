@@ -136,11 +136,11 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Available (Standard promotional sweepstakes under D.C. Code § 22-1701)
 - **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/district-of-columbia/`
 
+- [Washington, D.C.: Bet365 expands footprint with launch in district](https://cryptocasinomedia.com/press-releases/washington-dc-bet365-expands-footprint-with-launch-in-district-2026/) (2026-09-08) — [MD](https://cryptocasinomedia.com/press-releases/washington-dc-bet365-expands-footprint-with-launch-in-district-2026/index.md)
 - [bet365 announces Washington D.C. launch](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/) (2026-09-08) — [MD](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/index.md)
 - [No Betting Allowed at 2027 NFL Draft in Washington, DC](https://cryptocasinomedia.com/press-releases/no-betting-allowed-at-2027-nfl-draft-in-washington-dc-2026/) (2026-06-25) — [MD](https://cryptocasinomedia.com/press-releases/no-betting-allowed-at-2027-nfl-draft-in-washington-dc-2026/index.md)
 - [Washington D.C. Moves to Legalize Online Casinos and Ban Sweepstakes Gaming](https://cryptocasinomedia.com/press-releases/washington-dc-moves-to-legalize-online-casinos-and-ban-sweepstakes-gaming-2026/) (2026-04-15) — [MD](https://cryptocasinomedia.com/press-releases/washington-dc-moves-to-legalize-online-casinos-and-ban-sweepstakes-gaming-2026/index.md)
 - [ESPN Bet launches in Washington DC through new partnership](https://cryptocasinomedia.com/press-releases/espn-bet-launches-in-washington-dc-through-new-partnership-2025/) (2025-01-22) — [MD](https://cryptocasinomedia.com/press-releases/espn-bet-launches-in-washington-dc-through-new-partnership-2025/index.md)
-- [Washington DC sports betting handle drops in April](https://cryptocasinomedia.com/press-releases/washington-dc-sports-betting-handle-drops-in-april-2023/) (2023-05-20) — [MD](https://cryptocasinomedia.com/press-releases/washington-dc-sports-betting-handle-drops-in-april-2023/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

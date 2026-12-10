@@ -152,10 +152,10 @@ Google Trends provides normalized relative search interest rather than absolute 
 - **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/washington/`
 
 - [Washington’s Crypto Policy Showdown: 3 Battles to Watch, Including the Bitcoin Reserve Bill](https://cryptocasinomedia.com/press-releases/washingtons-crypto-policy-showdown-3-battles-to-watch-including-the-bitcoin-re-2026/) (2026-11-26) — [MD](https://cryptocasinomedia.com/press-releases/washingtons-crypto-policy-showdown-3-battles-to-watch-including-the-bitcoin-re-2026/index.md)
+- [Washington: Maverick Gaming closes acquisition of eight cardrooms](https://cryptocasinomedia.com/press-releases/washington-maverick-gaming-closes-acquisition-of-eight-cardrooms-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/washington-maverick-gaming-closes-acquisition-of-eight-cardrooms-2026/index.md)
 - [Sound Credit Union and Washington Trails Association Announce Partnership to Support Washington Trails](https://cryptocasinomedia.com/press-releases/sound-credit-union-and-washington-trails-association-announce-partnership-to-sup-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/sound-credit-union-and-washington-trails-association-announce-partnership-to-sup-2026/index.md)
 - [GovCIO Announces Partnership with the Washington Commanders to Honor Those Who Serve](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/index.md)
 - [Washington has $114 billion reasons to want Tether around](https://cryptocasinomedia.com/press-releases/washington-has-114-billion-reasons-to-want-tether-around-2026/) (2026-09-26) — [MD](https://cryptocasinomedia.com/press-releases/washington-has-114-billion-reasons-to-want-tether-around-2026/index.md)
-- [Kalshi ordered to restrict operations in Washington state](https://cryptocasinomedia.com/press-releases/kalshi-ordered-to-restrict-operations-in-washington-state-2026/) (2026-08-14) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-ordered-to-restrict-operations-in-washington-state-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

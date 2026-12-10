@@ -138,10 +138,10 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/alaska/`
 
 - [Two Coppers Casino hosts soft opening in Alaska](https://cryptocasinomedia.com/press-releases/two-coppers-casino-hosts-soft-opening-in-alaska-2026/) (2026-06-09) — [MD](https://cryptocasinomedia.com/press-releases/two-coppers-casino-hosts-soft-opening-in-alaska-2026/index.md)
+- [“NFT” sweeps across US as the most used crypto slang](https://cryptocasinomedia.com/press-releases/nft-sweeps-across-us-as-the-most-used-crypto-slang-2023/) (2023-03-09) — [MD](https://cryptocasinomedia.com/press-releases/nft-sweeps-across-us-as-the-most-used-crypto-slang-2023/index.md)
 - [Princess Cruises Selected as a Good Housekeeping 2027 Travel Awards Winner, with Star Princess Named One of the Year's Best Ships](https://cryptocasinomedia.com/press-releases/princess-cruises-selected-as-a-good-housekeeping-2027-travel-awards-winner-with-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/princess-cruises-selected-as-a-good-housekeeping-2027-travel-awards-winner-with-2026/index.md)
 - [The Wendy's Company to Participate in the Morgan Stanley Global Consumer & Retail Conference](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/index.md)
 - [Explore Fairbanks Releases 2027 Visitors Guide](https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/index.md)
-- [GoPro Named Official POV Camera Partner of the Freeride World Tour, the World](https://cryptocasinomedia.com/press-releases/gopro-named-official-pov-camera-partner-of-the-freeride-world-tour-the-world-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/gopro-named-official-pov-camera-partner-of-the-freeride-world-tour-the-world-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

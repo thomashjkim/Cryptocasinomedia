@@ -91,11 +91,11 @@ Distribute verified operator press releases and product launches across the Cryp
 - **Online Casino**: Unauthorized (Commercial resort casinos & slots parlor operational) | **Sweepstakes**: Available (Standard promotional rules under M.G.L. c. 271 § 7)
 - **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/massachusetts/`
 
+- [Massachusetts casino revenue falls 6.8% to $90.3 million in October](https://cryptocasinomedia.com/press-releases/massachusetts-casino-revenue-falls-68-to-903-million-in-october-2026/) (2026-11-23) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-casino-revenue-falls-68-to-903-million-in-october-2026/index.md)
 - [Massachusetts Regulator Reports Dozens Of Prediction Market Inquiries From Consumers](https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/) (2026-11-11) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/index.md)
 - [Massachusetts to hold hearing on FanDuel over proxy bets](https://cryptocasinomedia.com/press-releases/massachusetts-to-hold-hearing-on-fanduel-over-proxy-bets-2026/) (2026-11-09) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-to-hold-hearing-on-fanduel-over-proxy-bets-2026/index.md)
+- [Massachusetts: Proxy betting, limiting violations on regulatory agenda](https://cryptocasinomedia.com/press-releases/massachusetts-proxy-betting-limiting-violations-on-regulatory-agenda-2026/) (2026-11-06) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-proxy-betting-limiting-violations-on-regulatory-agenda-2026/index.md)
 - [Massachusetts Questions AI-Driven Sportsbook Promotions](https://cryptocasinomedia.com/press-releases/massachusetts-questions-ai-driven-sportsbook-promotions-2026/) (2026-10-18) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-questions-ai-driven-sportsbook-promotions-2026/index.md)
-- [Massachusetts sportsbooks face MGC scrutiny over AI promotions](https://cryptocasinomedia.com/press-releases/massachusetts-sportsbooks-face-mgc-scrutiny-over-ai-promotions-2026/) (2026-10-15) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-sportsbooks-face-mgc-scrutiny-over-ai-promotions-2026/index.md)
-- [Bill Simmons Faces FanDuel Action, Massachusetts Review Over Proxy Betting](https://cryptocasinomedia.com/press-releases/bill-simmons-faces-fanduel-action-massachusetts-review-over-proxy-betting-2026/) (2026-09-02) — [MD](https://cryptocasinomedia.com/press-releases/bill-simmons-faces-fanduel-action-massachusetts-review-over-proxy-betting-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

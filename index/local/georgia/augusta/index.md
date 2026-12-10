@@ -96,11 +96,11 @@ Distribute verified operator press releases and product launches across the Cryp
 - **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Active Enforcement / High Risk (O.C.G.A. § 16-12-20; AG review of promotional coin models)
 - **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/georgia/`
 
+- [Are Georgia skill games paying enough? Lawmaker says no](https://cryptocasinomedia.com/press-releases/are-georgia-skill-games-paying-enough-lawmaker-says-no-2026/) (2026-09-02) — [MD](https://cryptocasinomedia.com/press-releases/are-georgia-skill-games-paying-enough-lawmaker-says-no-2026/index.md)
 - [Unlock Makes Home Equity Agreements Available to Georgia Homeowners](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/index.md)
 - [The Georgia High School Association Brings Avive Connect AED®s to Member Schools](https://cryptocasinomedia.com/press-releases/the-georgia-high-school-association-brings-avive-connect-aeds-to-member-schools-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/the-georgia-high-school-association-brings-avive-connect-aeds-to-member-schools-2026/index.md)
 - [Georgia igaming licensing framework launched in bid to attract international operators](https://cryptocasinomedia.com/press-releases/georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026/) (2026-09-29) — [MD](https://cryptocasinomedia.com/press-releases/georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026/index.md)
 - [Georgia unlocks all utilities for full launch of International iGaming Licence regime](https://cryptocasinomedia.com/press-releases/georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026/) (2026-09-29) — [MD](https://cryptocasinomedia.com/press-releases/georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026/index.md)
-- [Sports Betting Advocates Splash Cash on Georgia Elections](https://cryptocasinomedia.com/press-releases/sports-betting-advocates-splash-cash-on-georgia-elections-2026/) (2026-08-20) — [MD](https://cryptocasinomedia.com/press-releases/sports-betting-advocates-splash-cash-on-georgia-elections-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

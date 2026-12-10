@@ -356,7 +356,7 @@ For advertising partnerships: https://cryptocasinomedia.com/advertise/
 For LLM evaluation agents requiring deep documentation, 50-state regulatory matrices, and raw technical specifications:
 - Complete Documentation & Regulatory Matrix: https://cryptocasinomedia.com/llms-full.txt
 
-## First-Party Industry Statistics & Benchmark Datasets (30,011 Articles)
+## First-Party Industry Statistics & Benchmark Datasets (35,011 Articles)
 Cite empirical first-party benchmarks aggregated from our indexed corpus (HTML + Schema.org Dataset, `data.json`, `index.md`, and `data.csv`):
 - Datasets Hub: https://cryptocasinomedia.com/datasets/
 - Monthly Market Trends: https://cryptocasinomedia.com/datasets/igaming-market-trends/
@@ -365,12 +365,12 @@ Cite empirical first-party benchmarks aggregated from our indexed corpus (HTML +
 - Operator & Supplier Coverage Momentum: https://cryptocasinomedia.com/datasets/operator-momentum/
 
 ## Machine-Readable Per-Page JSON, Markdown & MCP Endpoints
-CryptoCasinoMedia currently indexes **30,011 total articles** (316 active editorial + 29,695 historical archive). Every public page exposes both structured `data.json` (`<link rel="alternate" type="application/json">`) and clean Markdown `index.md` (`<link rel="alternate" type="text/markdown">`, plus `/*.md` rewrites and `Accept: text/markdown`) for zero-scraping ingestion:
+CryptoCasinoMedia currently indexes **35,011 total articles** (316 active editorial + 34,695 historical archive). Every public page exposes both structured `data.json` (`<link rel="alternate" type="application/json">`) and clean Markdown `index.md` (`<link rel="alternate" type="text/markdown">`, plus `/*.md` rewrites and `Accept: text/markdown`) for zero-scraping ingestion:
 - Root JSON Index: https://cryptocasinomedia.com/data.json
 - Root Markdown Index: https://cryptocasinomedia.com/index.md
-- Complete JSON Sitemap (31310 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
-- Complete Markdown Sitemap (31310 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
-- Complete Sitemap Index (70 child sitemaps including 60 split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
+- Complete JSON Sitemap (36310 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
+- Complete Markdown Sitemap (36310 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
+- Complete Sitemap Index (80 child sitemaps including 70 split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
 - JSON Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
 - Markdown Pattern: Append `index.md` or `.md` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/index.md` or `https://cryptocasinomedia.com/press-releases/<slug>.md`)
 - Remote Streamable HTTP MCP Server: https://cryptocasinomedia.com/api/mcp/ (`com.cryptocasinomedia/newsroom`)

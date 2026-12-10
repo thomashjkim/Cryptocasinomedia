@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Prohibited
 - **Sweepstakes**: Available (Standard promotional rules under Ala. Code § 13A-12-20)
 - **Regulator**: Alabama Attorney General / Alabama Securities Commission (Ala. Code § 13A-12-20 et seq.)
-- **Matched Press Releases in 30k Corpus**: 42
+- **Matched Press Releases in 30k Corpus**: 47
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/alabama/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/alabama/)
 
 ### Recent Regional Press Releases & Market Wire
@@ -105,7 +105,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Poarch Band of Creek Indians relaunches gambling campaign in Alabama](https://cryptocasinomedia.com/press-releases/poarch-band-of-creek-indians-relaunches-gambling-campaign-in-alabama-2023/) (2023-03-15 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/poarch-band-of-creek-indians-relaunches-gambling-campaign-in-alabama-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/poarch-band-of-creek-indians-relaunches-gambling-campaign-in-alabama-2023/index.md)
 - [Work starts on new Naskila Casino Resort in Texas](https://cryptocasinomedia.com/press-releases/work-starts-on-new-naskila-casino-resort-in-texas-2026/) (2026-06-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/work-starts-on-new-naskila-casino-resort-in-texas-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/work-starts-on-new-naskila-casino-resort-in-texas-2026/index.md)
 - [Wind Creek Hospitality Celebrates "Winner Takes All" Champion After $1 Million Win, Chance at Up to $11.8 Million](https://cryptocasinomedia.com/press-releases/wind-creek-hospitality-celebrates-winner-takes-all-champion-after-1-million-win-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wind-creek-hospitality-celebrates-winner-takes-all-champion-after-1-million-win-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wind-creek-hospitality-celebrates-winner-takes-all-champion-after-1-million-win-2026/index.md)
-- [Tribal leadership dispute leads to lawsuit over Kalshi app](https://cryptocasinomedia.com/press-releases/tribal-leadership-dispute-leads-to-lawsuit-over-kalshi-app-2026/) (2026-11-10 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/tribal-leadership-dispute-leads-to-lawsuit-over-kalshi-app-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tribal-leadership-dispute-leads-to-lawsuit-over-kalshi-app-2026/index.md)
+- [Texas: Lawmakers prefile casino, sports betting resolutions](https://cryptocasinomedia.com/press-releases/texas-lawmakers-prefile-casino-sports-betting-resolutions-2026/) (2026-11-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/texas-lawmakers-prefile-casino-sports-betting-resolutions-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/texas-lawmakers-prefile-casino-sports-betting-resolutions-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

@@ -136,11 +136,11 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - **Online Casino**: Unauthorized (Retail casino gaming authorized at 3 commercial casinos) | **Sweepstakes**: Available (Standard promotional models under Ark. Code Ann. § 5-66-101)
 - **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/arkansas/`
 
+- [CFTC sues Arkansas as agency defends its jurisdiction over prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-arkansas-as-agency-defends-its-jurisdiction-over-prediction-markets-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-arkansas-as-agency-defends-its-jurisdiction-over-prediction-markets-2026/index.md)
 - [DOJ and CFTC sue Arkansas over Kalshi event contract action](https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/index.md)
 - [The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/index.md)
 - [The Gambling Wire: Arkansas Sues Kalshi and VGW Over Alleged Illegal Gambling](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/) (2026-11-05) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/index.md)
 - [DraftKings Gains Arkansas Licence with Southland](https://cryptocasinomedia.com/press-releases/draftkings-gains-arkansas-licence-with-southland-2026/) (2026-03-02) — [MD](https://cryptocasinomedia.com/press-releases/draftkings-gains-arkansas-licence-with-southland-2026/index.md)
-- [DraftKings receives OK for online sportsbook in Arkansas](https://cryptocasinomedia.com/press-releases/draftkings-receives-ok-for-online-sportsbook-in-arkansas-2026/) (2026-02-27) — [MD](https://cryptocasinomedia.com/press-releases/draftkings-receives-ok-for-online-sportsbook-in-arkansas-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

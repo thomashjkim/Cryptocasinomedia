@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Strictly Prohibited
 - **Sweepstakes**: Restricted / High Scrutiny (HRS § 712-1220; stringent anti-lottery and gambling prohibitions)
 - **Regulator**: Hawaii Attorney General / Department of Commerce and Consumer Affairs (DCCA) (HRS § 712-1220 et seq.; HRS § 480-2)
-- **Matched Press Releases in 30k Corpus**: 39
+- **Matched Press Releases in 30k Corpus**: 42
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/hawaii/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/hawaii/)
 
 ### Recent Regional Press Releases & Market Wire
