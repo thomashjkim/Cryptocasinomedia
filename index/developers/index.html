@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer &amp; AI Agent REST API (v1) — CryptoCasinoMedia</title>
+    <meta name="description" content="Self-service API key provisioning and REST API v1 for autonomous AI agents and developers querying 30,000+ crypto casino &amp; iGaming articles, datasets, and 51-state compliance data.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://cryptocasinomedia.com/developers/" id="canonical-link">
+    <link rel="alternate" type="application/json" href="https://cryptocasinomedia.com/developers/data.json">
+    <link rel="alternate" type="text/markdown" href="https://cryptocasinomedia.com/developers/index.md">
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Developer &amp; AI Agent REST API (v1) — CryptoCasinoMedia">
+    <meta property="og:description" content="Self-service API key provisioning and REST API v1 for autonomous AI agents and developers querying 30,000+ crypto casino &amp; iGaming articles, datasets, and 51-state compliance data.">
+    <meta property="og:url" content="https://cryptocasinomedia.com/developers/">
+    <meta property="og:site_name" content="CryptoCasinoMedia">
+    <meta property="og:image" content="https://cryptocasinomedia.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Developer &amp; AI Agent REST API (v1) — CryptoCasinoMedia">
+    <meta name="twitter:description" content="Self-service API key provisioning and REST API v1 for autonomous AI agents and developers querying 30,000+ crypto casino &amp; iGaming articles, datasets, and 51-state compliance data.">
+    <meta name="twitter:image" content="https://cryptocasinomedia.com/og-image.jpg">
+    <meta name="twitter:site" content="@CryptoCasinoM">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://cryptocasinomedia.com/#organization", "name": "CryptoCasinoMedia", "url": "https://cryptocasinomedia.com/", "logo": {"@type": "ImageObject", "url": "https://cryptocasinomedia.com/favicon.ico"}}, {"@type": "WebPage", "@id": "https://cryptocasinomedia.com/developers/#webpage", "url": "https://cryptocasinomedia.com/developers/", "name": "CryptoCasinoMedia Developer & AI Agent REST API (v1)", "description": "Self-service API key provisioning and structured B2B iGaming intelligence REST API for autonomous agents and developers.", "isPartOf": {"@id": "https://cryptocasinomedia.com/#website"}}, {"@type": "WebAPI", "@id": "https://cryptocasinomedia.com/developers/#webapi", "name": "CryptoCasinoMedia B2B Intelligence REST API v1", "url": "https://cryptocasinomedia.com/api/v1/", "documentation": "https://cryptocasinomedia.com/developers/", "termsOfService": "https://cryptocasinomedia.com/terms/", "provider": {"@id": "https://cryptocasinomedia.com/#organization"}}]}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-248GHH3FQZ"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-248GHH3FQZ');</script>
+    <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script defer src="/js/view-switcher.js"></script>
+    <link rel="stylesheet" href="/tailwind.css">
+    <style>body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }</style>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+<body class="min-h-screen bg-white text-gray-900 font-sans flex flex-col selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- Static forms definition -->
+    <form name="contact" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+        <input type="hidden" name="form-name" value="contact">
+        <input name="name">
+        <input name="email">
+        <input name="subject">
+        <textarea name="message"></textarea>
+    </form>
+    <form name="press-release" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+        <input type="hidden" name="form-name" value="press-release">
+        <input name="company">
+        <input name="contact-name">
+        <input name="email">
+        <input name="distribution-date">
+        <input name="headline">
+        <select name="category"></select>
+        <textarea name="body"></textarea>
+        <input name="image-url">
+    </form>
+
+    <!-- 상단 유틸리티 바 -->
+    <div id="utility-top-bar" class="bg-gray-100 border-b border-gray-200 py-1.5 px-4 sm:px-6 lg:px-8 text-[11px] uppercase tracking-wider text-gray-500 flex justify-between items-center">
+        <div class="flex gap-4">
+            <span class="hidden sm:inline">Free iGaming PR Distribution · Humans &amp; AI Agents (MCP Ready)</span>
+        </div>
+        <div class="flex gap-4 items-center">
+            <a href="/about/" class="hover:text-gray-900 transition-colors">About</a>
+            <a href="/editorial-standards/" class="hover:text-gray-900 transition-colors">Editorial Standards</a>
+            <a href="/guides/" class="hover:text-gray-900 transition-colors">Guides</a>
+            <a href="/advertise/" class="hover:text-gray-900 transition-colors">Advertise</a>
+            <a href="/submit/" class="hover:text-blue-700 font-medium transition-colors mr-2">Submit Press Release</a>
+        </div>
+    </div>
+
+    <!-- 주 네비게이션 헤더 -->
+    <header id="primary-nav" class="bg-white border-b border-gray-200 sticky top-0 z-40">
+                <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex justify-between items-center h-16">
+                        <a href="/" class="flex-shrink-0 flex items-center">
+                            
+                <div class="flex items-center gap-2">
+                    <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="100" height="100" fill="#111111" />
+                        <path d="M40 30H25V70H40V60H35V40H40V30Z" fill="#FFF" />
+                        <path d="M60 30H45V70H60V60H55V40H60V30Z" fill="#FFF" />
+                        <path d="M85 30H65V70H75V45L80 55L85 45V70H95V30H85Z" fill="#FFF" />
+                    </svg>
+                    <span class="font-semibold tracking-tight text-lg text-gray-900">CryptoCasinoMedia</span>
+                </div>
+            
+                        </a>
+                        <nav class="hidden lg:flex items-center gap-6 xl:gap-8">
+                            
+                <a href="/press-releases/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Press Releases
+                </a>
+            
+                <a href="/crypto-casinos/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Crypto Casinos
+                </a>
+            
+                <a href="/sportsbook/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Sportsbook
+                </a>
+            
+                <a href="/regulation/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Regulation
+                </a>
+            
+                <a href="/payments/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Payments
+                </a>
+            
+                <a href="/sweepstakes/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Sweepstakes
+                </a>
+            
+                <a href="/local/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Local
+                </a>
+            
+                        </nav>
+                        <div class="hidden lg:flex items-center relative">
+                            <div class="flex items-center border border-gray-200 rounded-sm px-2.5 py-1 bg-gray-50 focus-within:bg-white focus-within:border-gray-400 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-400 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                                <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-400 font-medium">
+                            </div>
+                            <!-- Live Search Results -->
+                            <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
+                        </div>
+                        <div class="lg:hidden flex items-center">
+                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" class="text-gray-700 hover:text-gray-900 p-2 focus:outline-none">
+                                <span id="mobile-menu-icon-container">
+                                    <svg id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-200 bg-white">
+                    <div class="px-2 pt-2 pb-3 space-y-1">
+                        
+                <a href="/press-releases/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Press Releases
+                </a>
+            
+                <a href="/crypto-casinos/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Crypto Casinos
+                </a>
+            
+                <a href="/sportsbook/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Sportsbook
+                </a>
+            
+                <a href="/regulation/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Regulation
+                </a>
+            
+                <a href="/payments/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Payments
+                </a>
+            
+                <a href="/sweepstakes/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Sweepstakes
+                </a>
+            
+                <a href="/local/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Local
+                </a>
+            
+                    </div>
+                </div>
+            </header>
+
+    <!-- 콘텍스트 L2 서브 네비게이션 -->
+    <div id="context-sub-nav" class="bg-white border-b border-gray-200 overflow-x-auto no-scrollbar hidden"></div>
+
+    <!-- 메인 콘텐츠 영역 -->
+    <main id="main-content" class="flex-grow">
+    <style>
+      .ccm-dev-card { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 4px; padding: 24px; margin-bottom: 28px; }
+      .ccm-dev-input { width: 100%; border: 1px solid #d1d5db; border-radius: 4px; padding: 9px 12px; font-size: 14px; color: #111827; background: #fff; }
+      .ccm-dev-input:focus { outline: none; border-color: #111827; }
+      .ccm-dev-btn { display: inline-flex; align-items: center; justify-content: center; background: #111827; color: #ffffff; font-size: 13px; font-weight: 600; padding: 10px 18px; border-radius: 4px; border: none; cursor: pointer; }
+      .ccm-dev-btn:hover { background: #1f2937; }
+      .ccm-dev-btn-sec { display: inline-flex; align-items: center; justify-content: center; background: #f3f4f6; color: #111827; font-size: 12px; font-weight: 600; padding: 7px 12px; border-radius: 4px; border: 1px solid #d1d5db; cursor: pointer; }
+      .ccm-dev-pre { background: #0f172a; color: #e2e8f0; padding: 16px; border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; line-height: 1.55; overflow-x: auto; white-space: pre-wrap; word-break: break-all; }
+      .ccm-dev-label { display: block; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: #374151; margin-bottom: 6px; }
+    </style>
+
+    <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Developer &amp; Agent API</span></nav>
+
+      <div class="border-b border-gray-200 pb-8 mb-8">
+        <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">SELF-SERVICE REST API v1 &amp; AUTONOMOUS AGENT ONBOARDING</div>
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">CryptoCasinoMedia Developer &amp; Agent API</h1>
+        <p class="text-lg text-gray-600 leading-relaxed">Generate an instant, agent-attributed API key (<code style="font-size:0.9em;background:#f3f4f6;padding:2px 6px;border-radius:3px;">ccm_live_...</code>) via the form below or autonomously with a single <code style="font-size:0.9em;background:#f3f4f6;padding:2px 6px;border-radius:3px;">POST /api/v1/keys/</code> request. Query 30,011+ verified B2B iGaming articles, first-party empirical datasets, and 51-state US regulatory data.</p>
+        <div class="flex flex-wrap gap-2 mt-4 text-xs font-mono">
+          <a href="https://cryptocasinomedia.com/api/v1/" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">API Root (/api/v1/)</a>
+          <a href="https://cryptocasinomedia.com/openapi.json" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">OpenAPI 3.1 (/openapi.json)</a>
+          <a href="https://cryptocasinomedia.com/developers/index.md" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">Markdown (/developers.md)</a>
+          <a href="https://cryptocasinomedia.com/developers/data.json" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">JSON Schema (/developers/data.json)</a>
+          <a href="https://cryptocasinomedia.com/api/mcp/" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">MCP Endpoint (/api/mcp/)</a>
+        </div>
+      </div>
+
+      <section class="ccm-dev-card">
+        <h2 class="text-xl font-bold text-gray-900 mb-2">1. Instant Self-Service API Key Generator</h2>
+        <p class="text-sm text-gray-600 mb-5">Both human developers and autonomous AI agents use this same onboarding flow (<code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">POST /api/v1/keys/</code>). Declare your agent identity so usage and rate quotas (120 req/min free tier) are cleanly attributed.</p>
+
+        <form id="ccm-key-form" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:16px;">
+          <div>
+            <label class="ccm-dev-label" for="dev-agent-name">Agent / App Name *</label>
+            <input class="ccm-dev-input" id="dev-agent-name" name="agent_name" required minlength="2" maxlength="64" placeholder="e.g. Claude-Research-Bot" />
+          </div>
+          <div>
+            <label class="ccm-dev-label" for="dev-agent-type">Agent Type *</label>
+            <select class="ccm-dev-input" id="dev-agent-type" name="agent_type">
+              <option value="llm_assistant">llm_assistant</option>
+              <option value="coding_agent">coding_agent</option>
+              <option value="research_pipeline">research_pipeline</option>
+              <option value="mcp_client">mcp_client</option>
+              <option value="search_crawler">search_crawler</option>
+              <option value="trading_bot">trading_bot</option>
+              <option value="data_ingestion">data_ingestion</option>
+              <option value="monitoring_bot">monitoring_bot</option>
+              <option value="other">other</option>
+            </select>
+          </div>
+          <div>
+            <label class="ccm-dev-label" for="dev-operator-org">Operator / Organization</label>
+            <input class="ccm-dev-input" id="dev-operator-org" name="operator_org" maxlength="64" placeholder="Optional (e.g. Acme AI)" />
+          </div>
+          <div>
+            <label class="ccm-dev-label" for="dev-intended-use">Intended Use</label>
+            <input class="ccm-dev-input" id="dev-intended-use" name="intended_use" maxlength="100" placeholder="Optional (e.g. compliance lookup)" />
+          </div>
+          <div style="grid-column:1 / -1;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <button type="submit" class="ccm-dev-btn" id="ccm-generate-btn">Generate API Key</button>
+            <span id="ccm-key-status" class="text-xs text-gray-500"></span>
+          </div>
+        </form>
+
+        <div id="ccm-key-result" style="display:none;border-top:1px solid #e5e7eb;padding-top:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap;">
+            <strong class="text-sm text-gray-900">Your Issued API Key (save this key now):</strong>
+            <button type="button" class="ccm-dev-btn-sec" id="ccm-copy-key-btn">Copy Key</button>
+          </div>
+          <pre class="ccm-dev-pre" id="ccm-issued-key-box"></pre>
+        </div>
+      </section>
+
+      <section class="ccm-dev-card">
+        <h2 class="text-xl font-bold text-gray-900 mb-2">2. Autonomous Agent Registration (Zero-UI curl)</h2>
+        <p class="text-sm text-gray-600 mb-3">If an autonomous agent calls any protected <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">/api/v1/*</code> endpoint without a key, the API returns HTTP <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">401</code> with self-healing onboarding instructions. Agents register in one request:</p>
+        <pre class="ccm-dev-pre mb-4">curl -s -X POST "https://cryptocasinomedia.com/api/v1/keys/" \
+  -H "Content-Type: application/json" \
+  -d '{"agent_name":"My-Research-Agent","agent_type":"llm_assistant","operator_org":"ExampleCorp","intended_use":"iGaming regulatory monitoring"}'</pre>
+        <p class="text-sm text-gray-600 mb-2">Then authenticate via <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">Authorization: Bearer &lt;apiKey&gt;</code> or <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">X-API-Key: &lt;apiKey&gt;</code>:</p>
+        <pre class="ccm-dev-pre">curl -s "https://cryptocasinomedia.com/api/v1/articles/?q=stablecoin&limit=3" \
+  -H "Authorization: Bearer ccm_live_YOUR_API_KEY"</pre>
+      </section>
+
+      <section class="ccm-dev-card">
+        <h2 class="text-xl font-bold text-gray-900 mb-3">3. Live API Tester</h2>
+        <p class="text-sm text-gray-600 mb-4">Generate a key above (or paste an existing <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">ccm_live_...</code> key) to test live endpoints directly from your browser.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:12px;">
+          <div>
+            <label class="ccm-dev-label" for="dev-test-key">API Key (Bearer)</label>
+            <input class="ccm-dev-input font-mono" id="dev-test-key" placeholder="ccm_live_..." />
+          </div>
+          <div>
+            <label class="ccm-dev-label" for="dev-test-endpoint">Endpoint</label>
+            <select class="ccm-dev-input font-mono" id="dev-test-endpoint">
+              <option value="/api/v1/keys/me/">GET /api/v1/keys/me/</option>
+              <option value="/api/v1/stats/">GET /api/v1/stats/</option>
+              <option value="/api/v1/articles/?q=stablecoin&limit=3">GET /api/v1/articles/?q=stablecoin&amp;limit=3</option>
+              <option value="/api/v1/datasets/crypto-payment-rails/">GET /api/v1/datasets/crypto-payment-rails/</option>
+              <option value="/api/v1/regulations/?state=NJ">GET /api/v1/regulations/?state=NJ</option>
+            </select>
+          </div>
+        </div>
+        <button type="button" class="ccm-dev-btn mb-4" id="ccm-test-btn">Run Live Request</button>
+        <pre class="ccm-dev-pre" id="ccm-test-output" style="display:none;max-height:360px;"></pre>
+      </section>
+
+      <section class="mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">4. REST API v1 Endpoints</h2>
+        <div class="overflow-x-auto border border-gray-200 rounded-sm mb-8"><table class="w-full border-collapse text-left"><thead><tr><th class="text-left py-2.5 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Method</th><th class="text-left py-2.5 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Path</th><th class="text-left py-2.5 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Auth</th><th class="text-left py-2.5 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Description</th></tr></thead><tbody><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">GET</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Public</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">API discovery root & autonomous onboarding metadata</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">GET</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/keys/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Public</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Self-registration JSON schema & curl quickstart</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">POST</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/keys/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Public</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Self-issue an agent-attributed ccm_live_... API key</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">GET</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/keys/me/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Bearer / X-API-Key</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Verify key claims, live fingerprint & remaining quota</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">GET</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/articles/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Bearer / X-API-Key</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Search 30,011+ articles (?q, ?category, ?source, ?since, ?limit, ?offset, ?format=compact|full)</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">GET</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/articles/{slug}/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Bearer / X-API-Key</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Retrieve full article JSON, attribution & canonical links</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">GET</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/datasets/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Bearer / X-API-Key</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">List 5 first-party empirical benchmark datasets</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">GET</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/datasets/{dataset}/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Bearer / X-API-Key</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Retrieve monthly trends, regulation, payment rails, or operator momentum JSON</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">GET</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/regulations/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Bearer / X-API-Key</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Query 51-jurisdiction US casino, sportsbook & sweepstakes compliance matrix (?state, ?sweepstakes)</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">GET</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/stats/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Bearer / X-API-Key</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Retrieve live corpus counts, category breakdown & top sources</td></tr><tr><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">POST</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">/api/v1/feedback/</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Bearer / X-API-Key</td><td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">Submit agent experience feedback attributed directly to your keyId</td></tr></tbody></table></div>
+      </section>
+
+      <section class="ccm-dev-card">
+        <h2 class="text-xl font-bold text-gray-900 mb-2">5. Best-Practice Headers, Quotas &amp; Zero-Auth Feeds</h2>
+        <ul style="list-style:disc;padding-left:20px;font-size:14px;color:#374151;line-height:1.7;">
+          <li><strong>Rate Limits:</strong> <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">120 requests / 60s</code> per API key. Every authenticated response returns <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">X-RateLimit-Limit</code>, <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">X-RateLimit-Remaining</code>, <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">X-RateLimit-Reset</code>, and <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">X-Agent-Identity</code>.</li>
+          <li><strong>Trailing Slash Canonical URLs:</strong> All endpoints use canonical trailing slashes (e.g., <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">/api/v1/keys/</code>).</li>
+          <li><strong>Open Machine-Readable Mirrors:</strong> Static per-page <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">data.json</code> and <code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">.md</code> endpoints, <a href="/datasets/" class="underline text-blue-700">/datasets/</a>, and <a href="/api/mcp/" class="underline text-blue-700">/api/mcp/</a> remain publicly accessible without an API key (supplying your key as a header adds agent attribution).</li>
+        </ul>
+      </section>
+    </div>
+
+    <script>
+      (function () {
+        var form = document.getElementById('ccm-key-form');
+        var statusEl = document.getElementById('ccm-key-status');
+        var resultWrap = document.getElementById('ccm-key-result');
+        var keyBox = document.getElementById('ccm-issued-key-box');
+        var copyBtn = document.getElementById('ccm-copy-key-btn');
+        var testKeyInput = document.getElementById('dev-test-key');
+        var testBtn = document.getElementById('ccm-test-btn');
+        var testEndpoint = document.getElementById('dev-test-endpoint');
+        var testOutput = document.getElementById('ccm-test-output');
+        var latestKey = '';
+
+        if (form) {
+          form.addEventListener('submit', async function (e) {
+            e.preventDefault();
+            statusEl.textContent = 'Provisioning key...';
+            try {
+              var payload = {
+                agent_name: document.getElementById('dev-agent-name').value.trim(),
+                agent_type: document.getElementById('dev-agent-type').value,
+                operator_org: document.getElementById('dev-operator-org').value.trim() || undefined,
+                intended_use: document.getElementById('dev-intended-use').value.trim() || undefined
+              };
+              var resp = await fetch('/api/v1/keys/', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              });
+              var data = await resp.json();
+              if (!resp.ok || !data.ok) {
+                statusEl.textContent = (data.error && data.error.message) || 'Failed to issue key';
+                return;
+              }
+              latestKey = data.apiKey;
+              testKeyInput.value = latestKey;
+              keyBox.textContent = data.apiKey;
+              resultWrap.style.display = 'block';
+              statusEl.textContent = 'Key issued (' + data.keyId + ')';
+            } catch (err) {
+              statusEl.textContent = 'Request failed: ' + err.message;
+            }
+          });
+        }
+
+        if (copyBtn) {
+          copyBtn.addEventListener('click', function () {
+            if (!latestKey) return;
+            navigator.clipboard.writeText(latestKey).then(function () {
+              copyBtn.textContent = 'Copied';
+              setTimeout(function () { copyBtn.textContent = 'Copy Key'; }, 1500);
+            });
+          });
+        }
+
+        if (testBtn) {
+          testBtn.addEventListener('click', async function () {
+            var apiKey = testKeyInput.value.trim();
+            var ep = testEndpoint.value;
+            testOutput.style.display = 'block';
+            testOutput.textContent = 'Fetching ' + ep + ' ...';
+            try {
+              var headers = { Accept: 'application/json' };
+              if (apiKey) headers['Authorization'] = 'Bearer ' + apiKey;
+              var r = await fetch(ep, { headers: headers });
+              var j = await r.json();
+              testOutput.textContent = 'HTTP ' + r.status + '\n' + JSON.stringify(j, null, 2);
+            } catch (err) {
+              testOutput.textContent = 'Error: ' + err.message;
+            }
+          });
+        }
+      })();
+    </script>
+    </main>
+
+    <!-- 푸터 -->
+    <footer id="footer" class="bg-gray-900 text-white mt-16 py-12">
+                <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                        <div class="col-span-1 md:col-span-2">
+                            
+                <div class="flex items-center gap-2">
+                    <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="100" height="100" fill="#FFFFFF" />
+                        <path d="M40 30H25V70H40V60H35V40H40V30Z" fill="#111" />
+                        <path d="M60 30H45V70H60V60H55V40H60V30Z" fill="#111" />
+                        <path d="M85 30H65V70H75V45L80 55L85 45V70H95V30H85Z" fill="#111" />
+                    </svg>
+                    <span class="font-semibold tracking-tight text-lg text-white">CryptoCasinoMedia</span>
+                </div>
+            
+                            <p class="text-gray-400 mt-4 text-sm max-w-sm leading-relaxed">
+                                CryptoCasinoMedia is an independent B2B crypto gambling and iGaming market intelligence publisher.
+                            </p>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h4>
+                            <ul class="space-y-2 text-sm text-gray-400">
+                                <li><a href="/press-releases/" class="hover:text-white transition-colors">Press Releases</a></li>
+                                <li><a href="/regulation/" class="hover:text-white transition-colors">Regulation & Compliance</a></li>
+                                <li><a href="/payments/" class="hover:text-white transition-colors">Payments & Tech</a></li>
+                                <li><a href="/sweepstakes/" class="hover:text-white transition-colors">Sweepstakes</a></li>
+                                <li><a href="/industry/crypto/" class="hover:text-white transition-colors">Crypto Industry</a></li>
+                                <li><a href="/industry/igaming/" class="hover:text-white transition-colors">iGaming Industry</a></li>
+                                <li><a href="/datasets/" class="hover:text-white transition-colors">Industry Data &amp; Statistics</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h4>
+                            <ul class="space-y-2 text-sm text-gray-400">
+                                <li><a href="/about/" class="hover:text-white transition-colors">About Us</a></li>
+                                <li><a href="/editorial-standards/" class="hover:text-white transition-colors">Editorial Standards</a></li>
+                                <li><a href="/advertise/" class="hover:text-white transition-colors">Advertise</a></li>
+                                <li><a href="/submit/" class="hover:text-white transition-colors">Submit Release</a></li>
+                                <li><a href="/privacy/" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                                <li><a href="/terms/" class="hover:text-white transition-colors">Terms of Service</a></li>
+                                <li><a href="/how-crypto-casino-news-works/" class="hover:text-white transition-colors">How It Works</a></li>
+                                <li><a href="/aeo-best-practices/" class="hover:text-white transition-colors">AEO Guide</a></li>
+                                <li><a href="/press-release-seo/" class="hover:text-white transition-colors">Press Release SEO</a></li>
+                                <li><a href="/developers/" class="hover:text-white transition-colors">Developer &amp; Agent API</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="border-t border-gray-800 pt-8 text-xs text-gray-500 space-y-4 leading-relaxed">
+                        <p><strong>Disclaimer:</strong> CryptoCasinoMedia is an independent B2B crypto gambling and iGaming market intelligence publisher. We are not a casino operator. The content published on this site is intended for informational and industry analysis purposes only.</p>
+                        <p><strong>Responsible Gambling:</strong> If you or someone you know has a gambling problem, crisis counseling and referral services can be accessed by calling 1-800-GAMBLER.</p>
+                        <p><strong>Corporate Info:</strong> CryptoCasinoMedia Group LLC, 1209 North Orange Street, Wilmington, DE 19801, USA. Tel: +1 (302) 200-3498. Email: cryptocasinomedia@gmail.com For direct support, please use our <a href="/contact/" class="text-gray-400 hover:text-white transition-colors underline font-medium">Contact Form</a>.</p>
+                        <p>&copy; 2026 CryptoCasinoMedia. All rights reserved.</p>
+                    </div>
+                </div>
+            </footer>
+    <script>
+        function toggleMobileMenu() {
+            const m = document.getElementById("mobile-menu");
+            if (m) m.classList.toggle("hidden");
+        }
+        if (typeof lucide !== "undefined") lucide.createIcons();
+    </script>
+</body>
+</html>

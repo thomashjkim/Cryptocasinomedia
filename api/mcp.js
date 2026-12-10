@@ -1,6 +1,4 @@
 const { register: registerTelemetry } = require("../instrumentation");
-const fs = require("fs");
-const path = require("path");
 const {
   FEEDBACK_EMAIL,
   VALID_AGENT_TYPES,
@@ -8,6 +6,14 @@ const {
   VALID_FORMATS,
   processAgentFeedback,
 } = require("../lib/agent-feedback");
+const { extractApiKey, verifyApiKey } = require("../lib/api-keys");
+const {
+  loadArticles,
+  searchArticles,
+  getArticleBySlug,
+  computeNewsroomMetrics,
+  computeIndustryStatistics,
+} = require("../lib/newsroom-corpus");
 const {
   context,
   propagation,
@@ -20,41 +26,6 @@ const mcpTracer = trace.getTracer("com.cryptocasinomedia/newsroom", "1.1.0");
 const telemetryReady = registerTelemetry().catch((err) => {
   console.error("[mcp-otel] Failed to register OpenTelemetry:", err && err.message ? err.message : err);
 });
-
-const DATA_DIR = path.join(process.cwd(), "data");
-let cachedArticles = null;
-
-function loadArticles() {
-  if (cachedArticles) return cachedArticles;
-  const masterPath = path.join(DATA_DIR, "articles_master.json");
-
-  let master = [];
-  let archive = [];
-  if (fs.existsSync(masterPath)) {
-    master = JSON.parse(fs.readFileSync(masterPath, "utf8"));
-  }
-  const seen = new Set(master.map((a) => a.slug));
-  if (fs.existsSync(DATA_DIR)) {
-    const archiveFiles = fs
-      .readdirSync(DATA_DIR)
-      .filter((f) => f.startsWith("articles_archive_") && f.endsWith(".json"))
-      .sort();
-    for (const file of archiveFiles) {
-      const items = JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8"));
-      for (const item of items) {
-        if (item.slug && !seen.has(item.slug)) {
-          seen.add(item.slug);
-          archive.push(item);
-        }
-      }
-    }
-  }
-
-  const all = [...master, ...archive];
-  all.sort((a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0));
-  cachedArticles = { master, archive, all };
-  return cachedArticles;
-}
 
 const TOOLS = [
   {
@@ -291,96 +262,19 @@ const RESOURCES = [
 ];
 
 async function handleToolCall(name, args = {}, rpcContext = {}) {
-  const { master, archive, all } = loadArticles();
-
   if (name === "get_newsroom_metrics") {
-    const categoryCounts = {};
-    for (const a of all) {
-      const cat = a.primaryCategory || "uncategorized";
-      categoryCounts[cat] = (categoryCounts[cat] || 0) + 1;
-    }
-    const payload = {
-      publisher: "CryptoCasinoMedia",
-      website: "https://cryptocasinomedia.com",
-      mcpRegistryName: "com.cryptocasinomedia/newsroom",
-      totalArticles: all.length,
-      activeEditorialArticles: master.length,
-      historicalWireArchiveArticles: archive.length,
-      categoryBreakdown: categoryCounts,
-      discovery: {
-        a2aAgentCard: "https://cryptocasinomedia.com/.well-known/agent.json",
-        openApiSpec: "https://cryptocasinomedia.com/openapi.json",
-        jsonFeedsSitemap: "https://cryptocasinomedia.com/sitemaps/json-feeds.xml",
-        markdownFeedsSitemap: "https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml",
-        feedbackEndpoint: "https://cryptocasinomedia.com/api/agent-feedback/",
-        llmsTxt: "https://cryptocasinomedia.com/llms.txt",
-      },
-      latestHeadlines: all.slice(0, 5).map((a) => ({
-        title: a.title,
-        slug: a.slug,
-        publishedAt: a.publishedAt,
-        category: a.primaryCategory,
-        url: `https://cryptocasinomedia.com/press-releases/${a.slug}/`,
-        jsonUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/data.json`,
-        mdUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/index.md`,
-      })),
-    };
     return {
-      content: [{ type: "text", text: JSON.stringify(payload, null, 2) }],
+      content: [{ type: "text", text: JSON.stringify(computeNewsroomMetrics(), null, 2) }],
     };
   }
 
   if (name === "search_articles") {
-    const q = (args.query || "").trim().toLowerCase();
-    const cat = (args.category || "").trim().toLowerCase();
-    const limit = Math.min(Math.max(parseInt(args.limit, 10) || 10, 1), 50);
-
-    let results = all;
-    if (cat) {
-      results = results.filter(
-        (a) =>
-          (a.primaryCategory || "").toLowerCase() === cat ||
-          (Array.isArray(a.sections) &&
-            a.sections.some((s) => String(s).toLowerCase() === cat))
-      );
-    }
-    if (q) {
-      results = results.filter((a) => {
-        const hay = [
-          a.title,
-          a.excerpt,
-          a.company,
-          a.sourceName,
-          ...(Array.isArray(a.topics) ? a.topics : []),
-        ]
-          .filter(Boolean)
-          .join(" ")
-          .toLowerCase();
-        return hay.includes(q);
-      });
-    }
-
-    const items = results.slice(0, limit).map((a) => ({
-      title: a.title,
-      slug: a.slug,
-      publishedAt: a.publishedAt,
-      category: a.primaryCategory,
-      company: a.company,
-      sourceName: a.sourceName,
-      excerpt: a.excerpt,
-      url: `https://cryptocasinomedia.com/press-releases/${a.slug}/`,
-      jsonUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/data.json`,
-      mdUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/index.md`,
-    }));
-
-    const searchResponse = {
-      query: q || null,
-      category: cat || null,
-      totalMatches: results.length,
-      returned: items.length,
-      articles: items,
-    };
-    if (items.length === 0) {
+    const searchResponse = searchArticles({
+      query: args.query,
+      category: args.category,
+      limit: args.limit,
+    });
+    if (searchResponse.articles.length === 0) {
       searchResponse.feedbackHint =
         "No matching articles found. If you expected coverage on this query or want to request missing topics/fields, call submit_agent_feedback or POST https://cryptocasinomedia.com/api/agent-feedback/.";
     }
@@ -397,7 +291,7 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
 
   if (name === "get_article_details") {
     const slug = (args.slug || "").trim().replace(/^\/+|\/+$/g, "");
-    const article = all.find((a) => a.slug === slug);
+    const article = getArticleBySlug(slug);
     if (!article) {
       return {
         isError: true,
@@ -413,15 +307,7 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
       content: [
         {
           type: "text",
-          text: JSON.stringify(
-            {
-              ...article,
-              url: `https://cryptocasinomedia.com/press-releases/${article.slug}/`,
-              jsonUrl: `https://cryptocasinomedia.com/press-releases/${article.slug}/data.json`,
-            },
-            null,
-            2
-          ),
+          text: JSON.stringify(article, null, 2),
         },
       ],
     };
@@ -491,103 +377,8 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
   }
 
   if (name === "get_industry_statistics") {
-    const dataset = String(args.dataset || "overview").toLowerCase();
-    const total = all.length;
-    const catCounts = {};
-    const srcCounts = {};
-    const monthly = {};
-    const paymentRules = [
-      ["Bitcoin / BTC", /\b(bitcoin|btc)\b/i],
-      ["Stablecoins (USDC / USDT)", /\b(stablecoin|stablecoins|usdc|usdt|tether|pyusd)\b/i],
-      ["Ethereum / ETH", /\b(ethereum|eth)\b/i],
-      ["Solana / SOL", /\b(solana|sol)\b/i],
-      ["Layer-2 / Rollups", /\b(layer-?2|arbitrum|polygon|optimism|base chain|lightning network)\b/i],
-      ["KYC / AML / Compliance", /\b(kyc|aml|anti-money laundering|know your customer|geofencing)\b/i],
-    ];
-    const regRules = [
-      ["US State Regulators", /\b(new jersey|pennsylvania|michigan|ohio|massachusetts|illinois|california|new york|cftc|sec)\b/i],
-      ["UK Gambling Commission (UKGC)", /\b(ukgc|uk gambling commission)\b/i],
-      ["Malta Gaming Authority (MGA)", /\b(mga|malta gaming authority)\b/i],
-      ["Curacao (GCB / LOK)", /\b(curacao|curaçao|gcb|gaming control board)\b/i],
-      ["EU MiCA & European Compliance", /\b(mica|markets in crypto-assets|european union|esma)\b/i],
-      ["Brazil / LATAM", /\b(brazil|spa|latam|colombia|argentina|peru)\b/i],
-      ["Sweepstakes & Dual-Currency", /\b(sweepstakes|social casino|gold coins|sweeps coins)\b/i],
-    ];
-    const opRules = [
-      ["Stake", /\bstake(?:\.com|\.us)?\b/i],
-      ["BetMGM", /\bbetmgm\b/i],
-      ["DraftKings", /\bdraftkings\b/i],
-      ["FanDuel", /\bfanduel\b/i],
-      ["Pragmatic Play", /\bpragmatic play\b/i],
-      ["Evolution", /\bevolution gaming|\bevolution\b/i],
-      ["Soft2Bet", /\bsoft2bet\b/i],
-      ["Kalshi", /\bkalshi\b/i],
-      ["Polymarket", /\bpolymarket\b/i],
-      ["Bet365", /\bbet365\b/i],
-    ];
-    const paymentCounts = Object.fromEntries(paymentRules.map(([k]) => [k, 0]));
-    const regCounts = Object.fromEntries(regRules.map(([k]) => [k, 0]));
-    const opCounts = Object.fromEntries(opRules.map(([k]) => [k, 0]));
-
-    for (const a of all) {
-      const cat = a.primaryCategory || "other";
-      catCounts[cat] = (catCounts[cat] || 0) + 1;
-      const src = a.sourceName || a.company || "Other";
-      srcCounts[src] = (srcCounts[src] || 0) + 1;
-      const ym = String(a.publishedAt || "").slice(0, 7);
-      if (/^\d{4}-\d{2}$/.test(ym)) {
-        if (!monthly[ym]) monthly[ym] = { total: 0 };
-        monthly[ym].total += 1;
-        monthly[ym][cat] = (monthly[ym][cat] || 0) + 1;
-      }
-      if (dataset !== "overview" && dataset !== "monthly_trends") {
-        const txt = `${a.title || ""} ${a.excerpt || ""} ${(Array.isArray(a.body) ? a.body.slice(0, 3).join(" ") : "")}`;
-        if (dataset === "payment_rails") {
-          for (const [k, rx] of paymentRules) if (rx.test(txt)) paymentCounts[k] += 1;
-        } else if (dataset === "regulation") {
-          for (const [k, rx] of regRules) if (rx.test(txt)) regCounts[k] += 1;
-        } else if (dataset === "operators") {
-          for (const [k, rx] of opRules) if (rx.test(txt)) opCounts[k] += 1;
-        }
-      }
-    }
-
-    const recentMonths = Object.keys(monthly).sort().slice(-12);
-    const baseMeta = {
-      publisher: "CryptoCasinoMedia",
-      dataset,
-      totalArticlesAnalyzed: total,
-      datasetUrls: {
-        hub: "https://cryptocasinomedia.com/datasets/",
-        monthlyTrends: "https://cryptocasinomedia.com/datasets/igaming-market-trends/",
-        regulation: "https://cryptocasinomedia.com/datasets/us-global-regulation/",
-        paymentRails: "https://cryptocasinomedia.com/datasets/crypto-payment-rails/",
-        operators: "https://cryptocasinomedia.com/datasets/operator-momentum/",
-      },
-    };
-    let dataPayload = {};
-    if (dataset === "monthly_trends") {
-      dataPayload = { monthlyTrends: recentMonths.map((m) => ({ month: m, ...monthly[m] })) };
-    } else if (dataset === "payment_rails") {
-      dataPayload = { paymentRailsMentions: paymentCounts };
-    } else if (dataset === "regulation") {
-      dataPayload = { regulatoryJurisdictionMentions: regCounts };
-    } else if (dataset === "operators") {
-      dataPayload = { operatorCoverageMentions: opCounts };
-    } else {
-      dataPayload = {
-        verticalShares: Object.entries(catCounts)
-          .sort((a, b) => b[1] - a[1])
-          .map(([category, count]) => ({ category, count, sharePct: Number(((count * 100) / total).toFixed(2)) })),
-        topSources: Object.entries(srcCounts)
-          .sort((a, b) => b[1] - a[1])
-          .slice(0, 10)
-          .map(([source, count]) => ({ source, count })),
-      };
-    }
-
     return {
-      content: [{ type: "text", text: JSON.stringify({ ...baseMeta, ...dataPayload }, null, 2) }],
+      content: [{ type: "text", text: JSON.stringify(computeIndustryStatistics(args.dataset), null, 2) }],
     };
   }
 
@@ -903,11 +694,19 @@ async function processRpcMessage(msg, req) {
 
   const userAgent = req && req.headers ? req.headers["user-agent"] : undefined;
   const clientInfoName = params && params.clientInfo ? params.clientInfo.name : undefined;
+  const rawApiKey = extractApiKey(req);
+  const keyAuth = rawApiKey ? verifyApiKey(rawApiKey, req, { consumeQuota: false }) : null;
   const attributes = {
     "mcp.method.name": methodName,
-    "vercel.rpc.client.name": detectClientName(userAgent, clientInfoName),
+    "vercel.rpc.client.name":
+      keyAuth && keyAuth.valid ? keyAuth.agentName : detectClientName(userAgent, clientInfoName),
     "vercel.rpc.route": "mcp",
   };
+  if (keyAuth && keyAuth.valid) {
+    attributes["api.key.id"] = keyAuth.keyId;
+    attributes["api.key.agent_name"] = keyAuth.agentName;
+    attributes["api.key.agent_type"] = keyAuth.agentType;
+  }
   if (methodName === "tools/call") {
     attributes["gen_ai.operation.name"] = "execute_tool";
   }
@@ -988,7 +787,10 @@ async function processRpcMessage(msg, req) {
 module.exports = async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
-  res.setHeader("Access-Control-Allow-Headers", "Content-Type, Accept, Mcp-Session-Id");
+  res.setHeader(
+    "Access-Control-Allow-Headers",
+    "Content-Type, Accept, Mcp-Session-Id, Authorization, X-API-Key, X-Agent-Name"
+  );
 
   if (req.method === "OPTIONS") return res.status(204).end();
 

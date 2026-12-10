@@ -15,11 +15,20 @@
     "stateTransitionHistory": false
   },
   "authentication": {
-    "schemes": ["none"]
+    "schemes": ["none", "bearer", "apiKey"],
+    "selfRegistrationUrl": "https://cryptocasinomedia.com/api/v1/keys/",
+    "notes": "MCP, .json, and .md endpoints remain public. REST API v1 uses self-service ccm_live_ API keys obtained automatically via POST /api/v1/keys/."
   },
   "defaultInputModes": ["application/json", "text/plain"],
   "defaultOutputModes": ["application/json", "text/markdown", "text/html"],
   "interfaces": {
+    "restApi": {
+      "version": "v1",
+      "endpoint": "https://cryptocasinomedia.com/api/v1/",
+      "selfRegistrationEndpoint": "https://cryptocasinomedia.com/api/v1/keys/",
+      "developerPortal": "https://cryptocasinomedia.com/developers/",
+      "authHeaders": ["Authorization: Bearer ccm_live_...", "X-API-Key: ccm_live_..."]
+    },
     "mcp": {
       "registryName": "com.cryptocasinomedia/newsroom",
       "transport": "streamable-http",

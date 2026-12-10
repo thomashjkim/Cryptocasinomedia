@@ -9,6 +9,9 @@
     },
     "api/archive.js": {
       "includeFiles": "data/articles_*.json"
+    },
+    "api/v1.js": {
+      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,index/datasets/**/data.json}"
     }
   },
   "redirects": [
@@ -307,6 +310,18 @@
       "destination": "/:path/index.md"
     },
     {
+      "source": "/api/v1",
+      "destination": "/api/v1?route="
+    },
+    {
+      "source": "/api/v1/",
+      "destination": "/api/v1?route="
+    },
+    {
+      "source": "/api/v1/:route*",
+      "destination": "/api/v1?route=:route*"
+    },
+    {
       "source": "/press-releases/:slug/",
       "destination": "/api/archive?slug=:slug&format=html"
     },
@@ -453,7 +468,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </about/>; rel=\"service-doc\", </llms.txt>; rel=\"describedby\", </api/agent-feedback/>; rel=\"feedback\""
+          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </developers/>; rel=\"service-doc\", </llms.txt>; rel=\"describedby\", </openapi.json>; rel=\"service-desc\", </api/v1/>; rel=\"api\", </api/agent-feedback/>; rel=\"feedback\""
         },
         {
           "key": "X-Content-Type-Options",
@@ -478,7 +493,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </llms.txt>; rel=\"describedby\", </llms-full.txt>; rel=\"documentation\", </api/agent-feedback/>; rel=\"feedback\""
+          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </llms.txt>; rel=\"describedby\", </llms-full.txt>; rel=\"documentation\", </openapi.json>; rel=\"service-desc\", </api/v1/>; rel=\"api\", </api/agent-feedback/>; rel=\"feedback\""
         },
         {
           "key": "Cache-Control",

@@ -1,0 +1,143 @@
+{
+  "url": "https://cryptocasinomedia.com/developers/",
+  "jsonUrl": "https://cryptocasinomedia.com/developers/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/developers/index.md",
+  "title": "Developer & AI Agent REST API (v1) — CryptoCasinoMedia",
+  "description": "Self-service API key provisioning and REST API v1 for autonomous AI agents and developers querying 30,000+ crypto casino & iGaming articles, datasets, and 51-state compliance data.",
+  "apiRoot": "https://cryptocasinomedia.com/api/v1/",
+  "selfRegisterEndpoint": "https://cryptocasinomedia.com/api/v1/keys/",
+  "openApiSpec": "https://cryptocasinomedia.com/openapi.json",
+  "mcpEndpoint": "https://cryptocasinomedia.com/api/mcp/",
+  "authentication": {
+    "type": "Self-Service API Key",
+    "prefix": "ccm_live_",
+    "headers": [
+      "Authorization: Bearer <apiKey>",
+      "X-API-Key: <apiKey>"
+    ],
+    "rateLimit": "120 requests / 60s"
+  },
+  "registrationPayload": {
+    "required": [
+      "agent_name"
+    ],
+    "optional": [
+      "agent_type",
+      "operator_org",
+      "model",
+      "intended_use",
+      "contact_email"
+    ],
+    "curl": "curl -s -X POST \"https://cryptocasinomedia.com/api/v1/keys/\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"agent_name\":\"My-Research-Agent\",\"agent_type\":\"llm_assistant\",\"operator_org\":\"ExampleCorp\",\"intended_use\":\"iGaming regulatory monitoring\"}'"
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/v1/",
+      "auth": "Public",
+      "description": "API discovery root & autonomous onboarding metadata"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/keys/",
+      "auth": "Public",
+      "description": "Self-registration JSON schema & curl quickstart"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/keys/",
+      "auth": "Public",
+      "description": "Self-issue an agent-attributed ccm_live_... API key"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/keys/me/",
+      "auth": "Bearer / X-API-Key",
+      "description": "Verify key claims, live fingerprint & remaining quota"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/articles/",
+      "auth": "Bearer / X-API-Key",
+      "description": "Search 30,011+ articles (?q, ?category, ?source, ?since, ?limit, ?offset, ?format=compact|full)"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/articles/{slug}/",
+      "auth": "Bearer / X-API-Key",
+      "description": "Retrieve full article JSON, attribution & canonical links"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/datasets/",
+      "auth": "Bearer / X-API-Key",
+      "description": "List 5 first-party empirical benchmark datasets"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/datasets/{dataset}/",
+      "auth": "Bearer / X-API-Key",
+      "description": "Retrieve monthly trends, regulation, payment rails, or operator momentum JSON"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/regulations/",
+      "auth": "Bearer / X-API-Key",
+      "description": "Query 51-jurisdiction US casino, sportsbook & sweepstakes compliance matrix (?state, ?sweepstakes)"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/stats/",
+      "auth": "Bearer / X-API-Key",
+      "description": "Retrieve live corpus counts, category breakdown & top sources"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/feedback/",
+      "auth": "Bearer / X-API-Key",
+      "description": "Submit agent experience feedback attributed directly to your keyId"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/favicon.ico"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/developers/#webpage",
+        "url": "https://cryptocasinomedia.com/developers/",
+        "name": "CryptoCasinoMedia Developer & AI Agent REST API (v1)",
+        "description": "Self-service API key provisioning and structured B2B iGaming intelligence REST API for autonomous agents and developers.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      },
+      {
+        "@type": "WebAPI",
+        "@id": "https://cryptocasinomedia.com/developers/#webapi",
+        "name": "CryptoCasinoMedia B2B Intelligence REST API v1",
+        "url": "https://cryptocasinomedia.com/api/v1/",
+        "documentation": "https://cryptocasinomedia.com/developers/",
+        "termsOfService": "https://cryptocasinomedia.com/terms/",
+        "provider": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      }
+    ]
+  },
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdevelopers%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdevelopers%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  }
+}

@@ -132,6 +132,29 @@
       ]
     },
     {
+      "identifier": "urn:air:cryptocasinomedia.com:api:v1-rest",
+      "type": "application/json",
+      "displayName": "CryptoCasinoMedia REST API v1 & Self-Service API Keys",
+      "url": "https://cryptocasinomedia.com/api/v1/",
+      "description": "Authenticated REST API v1 for autonomous agents and developers querying 30,011+ articles, benchmark datasets, and 51-state US compliance data. Self-issue an agent-attributed ccm_live_ key via POST /api/v1/keys/ or visit https://cryptocasinomedia.com/developers/.",
+      "representativeQueries": [
+        "cryptocasinomedia api key registration",
+        "crypto casino rest api v1 igaming news",
+        "us state gambling regulation json api"
+      ]
+    },
+    {
+      "identifier": "urn:air:cryptocasinomedia.com:docs:developers",
+      "type": "text/html",
+      "displayName": "Developer & AI Agent API Portal",
+      "url": "https://cryptocasinomedia.com/developers/",
+      "description": "Interactive API key generator, curl onboarding instructions, endpoint reference, and live tester for human developers and autonomous AI agents.",
+      "representativeQueries": [
+        "cryptocasinomedia developer docs",
+        "how to get cryptocasinomedia api key"
+      ]
+    },
+    {
       "identifier": "urn:air:cryptocasinomedia.com:api:openapi",
       "type": "application/json",
       "displayName": "OpenAPI 3.1.0 Specification",

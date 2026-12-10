@@ -4,14 +4,28 @@
       "anchor": "https://cryptocasinomedia.com",
       "service-desc": [
         {
+          "href": "https://cryptocasinomedia.com/openapi.json",
+          "type": "application/openapi+json"
+        },
+        {
           "href": "https://cryptocasinomedia.com/llms.txt",
           "type": "text/plain"
         }
       ],
       "service-doc": [
         {
-          "href": "https://cryptocasinomedia.com/about/",
+          "href": "https://cryptocasinomedia.com/developers/",
           "type": "text/html"
+        },
+        {
+          "href": "https://cryptocasinomedia.com/developers/index.md",
+          "type": "text/markdown"
+        }
+      ],
+      "service-meta": [
+        {
+          "href": "https://cryptocasinomedia.com/api/v1/",
+          "type": "application/json"
         }
       ],
       "describedby": [

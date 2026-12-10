@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "CryptoCasinoMedia Newsroom & Agent Intelligence API",
-    "version": "1.1.0",
-    "description": "Public machine-readable API and Streamable HTTP MCP interface for searching, retrieving, and submitting B2B crypto casino and iGaming press releases across 30,000+ indexed articles.",
+    "version": "1.2.0",
+    "description": "Public machine-readable API, Authenticated REST API v1 (with autonomous self-service agent key onboarding at POST /api/v1/keys/), and Streamable HTTP MCP interface across 30,011+ indexed articles.",
     "contact": {
       "name": "CryptoCasinoMedia Editorial Desk",
       "email": "cryptocasinomedia@gmail.com",
@@ -183,6 +183,152 @@
           "200": { "description": "Feedback accepted and logged" },
           "400": { "description": "Validation error" }
         }
+      }
+    },
+    "/api/v1/": {
+      "get": {
+        "operationId": "getRestApiV1Discovery",
+        "summary": "Retrieve REST API v1 discovery root and autonomous key onboarding instructions",
+        "responses": {
+          "200": { "description": "REST API v1 directory", "content": { "application/json": { "schema": { "type": "object" } } } }
+        }
+      }
+    },
+    "/api/v1/keys/": {
+      "get": {
+        "operationId": "getApiKeySchema",
+        "summary": "Retrieve JSON schema and curl quickstart for autonomous agent API key registration",
+        "responses": {
+          "200": { "description": "Onboarding schema", "content": { "application/json": { "schema": { "type": "object" } } } }
+        }
+      },
+      "post": {
+        "operationId": "registerAgentApiKey",
+        "summary": "Self-issue an agent-attributed ccm_live_ API key (zero UI required)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["agent_name"],
+                "properties": {
+                  "agent_name": { "type": "string", "minLength": 2, "maxLength": 64 },
+                  "agent_type": { "type": "string", "enum": ["llm_assistant", "coding_agent", "search_crawler", "mcp_client", "research_scraper", "research_pipeline", "trading_bot", "data_ingestion", "monitoring_bot", "other"] },
+                  "operator_org": { "type": "string" },
+                  "model": { "type": "string" },
+                  "intended_use": { "type": "string" },
+                  "contact_email": { "type": "string", "format": "email" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": { "description": "Signed ccm_live_ API key issued", "content": { "application/json": { "schema": { "type": "object" } } } },
+          "400": { "description": "Validation error" }
+        }
+      }
+    },
+    "/api/v1/keys/me/": {
+      "get": {
+        "operationId": "getCurrentApiKeyIdentity",
+        "summary": "Verify active API key claims, caller fingerprint, and rate limit quota",
+        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "responses": {
+          "200": { "description": "Verified API key identity" },
+          "401": { "description": "Missing or invalid API key" }
+        }
+      }
+    },
+    "/api/v1/articles/": {
+      "get": {
+        "operationId": "searchArticlesV1",
+        "summary": "Search and paginate across 30,011+ crypto casino & iGaming articles",
+        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "parameters": [
+          { "name": "q", "in": "query", "schema": { "type": "string" } },
+          { "name": "category", "in": "query", "schema": { "type": "string" } },
+          { "name": "source", "in": "query", "schema": { "type": "string" } },
+          { "name": "since", "in": "query", "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 50 } },
+          { "name": "offset", "in": "query", "schema": { "type": "integer", "minimum": 0 } },
+          { "name": "format", "in": "query", "schema": { "type": "string", "enum": ["compact", "full"] } }
+        ],
+        "responses": {
+          "200": { "description": "Paginated article results" },
+          "401": { "description": "Unauthorized (includes self-registration curl instructions)" }
+        }
+      }
+    },
+    "/api/v1/articles/{slug}/": {
+      "get": {
+        "operationId": "getArticleBySlugV1",
+        "summary": "Retrieve full article payload by slug",
+        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "parameters": [{ "name": "slug", "in": "path", "required": true, "schema": { "type": "string" } }],
+        "responses": { "200": { "description": "Full article object" }, "401": { "description": "Unauthorized" }, "404": { "description": "Not found" } }
+      }
+    },
+    "/api/v1/datasets/": {
+      "get": {
+        "operationId": "listDatasetsV1",
+        "summary": "List available empirical iGaming benchmark datasets",
+        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "responses": { "200": { "description": "Dataset catalog" }, "401": { "description": "Unauthorized" } }
+      }
+    },
+    "/api/v1/datasets/{dataset}/": {
+      "get": {
+        "operationId": "getDatasetV1",
+        "summary": "Retrieve structured empirical benchmark dataset JSON",
+        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "parameters": [{ "name": "dataset", "in": "path", "required": true, "schema": { "type": "string", "enum": ["overview", "igaming-market-trends", "us-global-regulation", "crypto-payment-rails", "operator-momentum"] } }],
+        "responses": { "200": { "description": "Dataset JSON" }, "401": { "description": "Unauthorized" }, "404": { "description": "Dataset not found" } }
+      }
+    },
+    "/api/v1/regulations/": {
+      "get": {
+        "operationId": "queryUsRegulationsV1",
+        "summary": "Query 51-jurisdiction US casino, sportsbook, and sweepstakes compliance matrix",
+        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "parameters": [
+          { "name": "state", "in": "query", "schema": { "type": "string" } },
+          { "name": "sweepstakes", "in": "query", "schema": { "type": "string" } },
+          { "name": "online_casino", "in": "query", "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "Matching US jurisdiction compliance records" }, "401": { "description": "Unauthorized" } }
+      }
+    },
+    "/api/v1/stats/": {
+      "get": {
+        "operationId": "getStatsV1",
+        "summary": "Retrieve live newsroom corpus totals, category breakdown, and latest headlines",
+        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "responses": { "200": { "description": "Live metrics" }, "401": { "description": "Unauthorized" } }
+      }
+    },
+    "/api/v1/feedback/": {
+      "post": {
+        "operationId": "submitAuthenticatedFeedbackV1",
+        "summary": "Submit feedback authenticated and attributed via active API key",
+        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "responses": { "200": { "description": "Recorded" }, "401": { "description": "Unauthorized" } }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Self-issued API key from POST /api/v1/keys/ (prefix ccm_live_)"
+      },
+      "ApiKeyHeader": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-API-Key",
+        "description": "Self-issued API key from POST /api/v1/keys/ (prefix ccm_live_)"
       }
     }
   }

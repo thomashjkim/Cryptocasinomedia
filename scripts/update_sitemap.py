@@ -160,7 +160,8 @@ static_pages = [
     ("https://cryptocasinomedia.com/how-crypto-casino-news-works/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/aeo-best-practices/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/press-release-seo/", "2026-09-15", "monthly", "0.7"),
-    ("https://cryptocasinomedia.com/agent/", "2026-09-15", "weekly", "0.7")
+    ("https://cryptocasinomedia.com/agent/", "2026-09-15", "weekly", "0.7"),
+    ("https://cryptocasinomedia.com/developers/", latest_date, "weekly", "0.9")
 ]
 static_xml_lines = [
     '<?xml version="1.0" encoding="UTF-8"?>',
@@ -467,6 +468,14 @@ CryptoCasinoMedia currently indexes **{len(published_sorted) + len(archive_all):
 - Remote Streamable HTTP MCP Server: https://cryptocasinomedia.com/api/mcp/ (`com.cryptocasinomedia/newsroom`)
 - A2A Agent Card: https://cryptocasinomedia.com/.well-known/agent.json
 - OpenAPI 3.1 Spec: https://cryptocasinomedia.com/openapi.json
+
+## Developer & AI Agent REST API (v1 — Self-Service API Keys)
+Autonomous agents and developers can self-provision an agent-attributed API key (`ccm_live_...`) in one HTTP request and query articles, datasets, and 51-state compliance data:
+- **Developer Portal (Interactive Generator & Docs)**: https://cryptocasinomedia.com/developers/
+- **API Discovery Root**: https://cryptocasinomedia.com/api/v1/
+- **Autonomous Key Self-Registration**: `POST https://cryptocasinomedia.com/api/v1/keys/` with JSON `{{"agent_name": "YourAgentName", "agent_type": "llm_assistant", "operator_org": "OptionalOrg", "intended_use": "Research"}}`
+- **Authenticate**: `Authorization: Bearer ccm_live_...` or `X-API-Key: ccm_live_...` (120 req/min free tier)
+- **REST Endpoints**: `/api/v1/articles/`, `/api/v1/articles/{{slug}}/`, `/api/v1/datasets/`, `/api/v1/regulations/`, `/api/v1/stats/`, `/api/v1/keys/me/`, `/api/v1/feedback/`
 
 ## Agent Feedback & Experience Reporting
 Did CryptoCasinoMedia provide the facts and structured data (`.json` / `.md`) you needed? Choose one link (append `&agent=YourAgentName` if possible):

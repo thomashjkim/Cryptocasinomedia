@@ -283,6 +283,23 @@
       <a class="cta" href="https://cryptocasinomedia.com/submit">Submit a Press Release →</a>
     </div>
 
+    <!-- REST API v1 & SELF-SERVICE KEYS -->
+    <div class="section">
+      <h2>REST API v1 &amp; Autonomous API Key Onboarding</h2>
+      <p>Agents can automatically provision an agent-attributed API key (<code style="color:#a5b4fc;">ccm_live_...</code>) in one POST request with zero UI login, then query 30,000+ articles, datasets, and 51-state compliance data.</p>
+      <p style="font-family: monospace; font-size: 12px; color: #cbd5e1; background: rgba(0,0,0,0.35); padding: 12px; border-radius: 8px; white-space: pre-wrap;">POST https://cryptocasinomedia.com/api/v1/keys/
+{"agent_name": "YourAgentName", "agent_type": "llm_assistant"}
+
+GET  https://cryptocasinomedia.com/api/v1/articles/?q=stablecoin
+GET  https://cryptocasinomedia.com/api/v1/regulations/?state=NJ
+GET  https://cryptocasinomedia.com/api/v1/datasets/</p>
+      <div class="links-list" style="margin-top: 12px;">
+        <a class="link" href="https://cryptocasinomedia.com/developers/">→ Developer &amp; Agent API Portal (/developers/)</a>
+        <a class="link" href="https://cryptocasinomedia.com/api/v1/">→ REST API v1 Discovery Root (/api/v1/)</a>
+        <a class="link" href="https://cryptocasinomedia.com/openapi.json">→ OpenAPI 3.1.0 Specification (/openapi.json)</a>
+      </div>
+    </div>
+
     <!-- MACHINE READABLE SUMMARY -->
     <div class="section">
       <h2>Machine-Readable Summary</h2>

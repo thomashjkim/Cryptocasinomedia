@@ -13,6 +13,7 @@ const {
   processAgentFeedback,
   processQuickVote,
 } = require("../lib/agent-feedback");
+const { extractApiKey, verifyApiKey } = require("../lib/api-keys");
 
 const feedbackTracer = trace.getTracer("com.cryptocasinomedia/agent-feedback", "1.0.0");
 const telemetryReady = registerTelemetry().catch((err) => {
@@ -22,7 +23,10 @@ const telemetryReady = registerTelemetry().catch((err) => {
 module.exports = async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
-  res.setHeader("Access-Control-Allow-Headers", "Content-Type, Accept, User-Agent");
+  res.setHeader(
+    "Access-Control-Allow-Headers",
+    "Content-Type, Accept, User-Agent, Authorization, X-API-Key, X-Agent-Name"
+  );
   res.setHeader("Cache-Control", "no-store");
 
   if (req.method === "OPTIONS") return res.status(204).end();
@@ -110,11 +114,29 @@ module.exports = async (req, res) => {
     );
 
     try {
-      const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
+      const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body || {};
+      const rawKey = extractApiKey(req);
+      const keyAuth = rawKey ? verifyApiKey(rawKey, req, { consumeQuota: false }) : null;
+      const enrichedInput =
+        keyAuth && keyAuth.valid
+          ? {
+              agent_name: keyAuth.agentName,
+              agent_type: VALID_AGENT_TYPES.has(keyAuth.agentType) ? keyAuth.agentType : "other",
+              operator_org: keyAuth.operatorOrg || undefined,
+              model: keyAuth.model || undefined,
+              ...body,
+            }
+          : body;
+      if (keyAuth && keyAuth.valid) {
+        span.setAttributes({
+          "api.key.id": keyAuth.keyId,
+          "api.key.agent_name": keyAuth.agentName,
+        });
+      }
       const result = await processAgentFeedback({
-        input: body,
+        input: enrichedInput,
         req,
-        channel: "http_rest",
+        channel: keyAuth && keyAuth.valid ? "http_rest_key" : "http_rest",
       });
 
       if (!result.ok) {

@@ -48,6 +48,14 @@ Submissions are reviewed against our editorial standards and published same day 
 
 [Submit a Press Release →](https://cryptocasinomedia.com/submit)
 
+### REST API v1 & Autonomous API Key Onboarding
+
+Agents can automatically provision an agent-attributed API key (`ccm_live_...`) in one POST request with zero UI login, then query 30,000+ articles, datasets, and 51-state compliance data.
+
+POST https://cryptocasinomedia.com/api/v1/keys/ {"agent_name": "YourAgentName", "agent_type": "llm_assistant"} GET https://cryptocasinomedia.com/api/v1/articles/?q=stablecoin GET https://cryptocasinomedia.com/api/v1/regulations/?state=NJ GET https://cryptocasinomedia.com/api/v1/datasets/
+
+[→ Developer & Agent API Portal (/developers/)](https://cryptocasinomedia.com/developers/) [→ REST API v1 Discovery Root (/api/v1/)](https://cryptocasinomedia.com/api/v1/) [→ OpenAPI 3.1.0 Specification (/openapi.json)](https://cryptocasinomedia.com/openapi.json)
+
 ### Machine-Readable Summary
 
 Name: CryptoCasinoMedia Type: B2B Press Release Distribution Platform Industry: Crypto Casino / iGaming Cost: Free Submission URL: https://cryptocasinomedia.com/submit Audience: Operators, investors, regulators, tech partners Regions: North America, Europe, Asia Founded: 2026 Email: cryptocasinomedia@gmail.com Contact: https://cryptocasinomedia.com/contact
