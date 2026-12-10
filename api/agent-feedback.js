@@ -50,6 +50,9 @@ module.exports = async (req, res) => {
           }
           span.setAttributes({
             "agent.vote": result.vote,
+            "agent.vote_behavior": result.voteSummary ? result.voteSummary.behavior : "unknown",
+            "agent.vote_yes_total": result.voteSummary ? result.voteSummary.totalYes : 0,
+            "agent.vote_no_total": result.voteSummary ? result.voteSummary.totalNo : 0,
             "agent.detected_client": result.identifiedAs.detectedClient,
             "vercel.rpc.outcome": result.status,
           });
