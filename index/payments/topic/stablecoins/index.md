@@ -36,26 +36,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+payments | Dec 10, 2026• PR Newswire / Industry Newsroom
+
+#### [Equitable Bank increases prime rate](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
+
+02
+payments | Dec 10, 2026• PR Newswire / Industry Newsroom
+
+#### [M&T Bank Increases Prime Rate](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)
+
+03
 payments | Dec 08, 2026• PR Newswire / Industry Newsroom
 
 #### [Cockroach Labs brings Cockroach Connect to Mumbai and Bengaluru as Indian banks and tech companies ready their databases for AI agents](https://cryptocasinomedia.com/press-releases/cockroach-labs-brings-cockroach-connect-to-mumbai-and-bengaluru-as-indian-banks-2026/)
 
-02
+04
 payments | Dec 08, 2026• PR Newswire / Industry Newsroom
 
 #### [Erebor Bank to Provide $125 Million Credit Facility to Positron AI](https://cryptocasinomedia.com/press-releases/erebor-bank-to-provide-125-million-credit-facility-to-positron-ai-2026/)
 
-03
-payments | Dec 05, 2026• PR Newswire / Industry Newsroom
-
-#### [/C O R R E C T I O N - TriStar Bank/](https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/)
-
-04
-payments | Dec 05, 2026• PR Newswire / Bank First Corporation
-
-#### [Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.](https://cryptocasinomedia.com/press-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-2026/)
-
 05
 payments | Dec 05, 2026• PR Newswire / Industry Newsroom
 
-#### [Corgi Hires Former OCC Director Dave Stankiewicz for Proposed Corgi Bank, N.A.](https://cryptocasinomedia.com/press-releases/corgi-hires-former-occ-director-dave-stankiewicz-for-proposed-corgi-bank-na-2026/)
+#### [/C O R R E C T I O N - TriStar Bank/](https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/)

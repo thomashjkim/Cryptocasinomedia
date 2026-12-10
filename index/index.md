@@ -9,30 +9,30 @@
 
 ## Crypto Casino & iGaming Industry News, Regulations, and Analysis
 
-- [press releases | Dec 09, 2026• PR Newswire / Industry Newsroom ACR Poker Pro Alex Foxen Takes Second in $250,000 WSOP Paradise Pro-Am The four-time WSOP bracelet winner earned $2.9 million in Nassau.](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-takes-second-in-250000-wsop-paradise-pro-am-2026/)
+- [payments | Dec 10, 2026• PR Newswire / Industry Newsroom Equitable Bank increases prime rate TORONTO, Dec. 9, 2026 /PRNewswire/ -- Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%.](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
 
 ### Top Stories
 
+- [payments | Dec 10, 2026• PR Newswire / Industry Newsroom M&T Bank Increases Prime Rate Effective Thursday, December 10, 2026, M&T Bank Corporation ("M&T") (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%. About...](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)
+- [press releases | Dec 09, 2026• PR Newswire / Industry Newsroom ACR Poker Pro Alex Foxen Takes Second in $250,000 WSOP Paradise Pro-Am ACR Poker Pro Alex Foxen finished second to Christoph Vogelsang in the $250,000 World Series of Poker Pro-Am at Baha Mar in Nassau, Bahamas....](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-takes-second-in-250000-wsop-paradise-pro-am-2026/)
 - [sportsbook | Dec 09, 2026• PR Newswire / Million MOSS Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two ACR Poker's $4 million GTD Mini Online Super Series (MOSS) entered its second week on December 6, with large fields in two lower-buy-in...](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/)
 - [crypto casinos | Dec 09, 2026• PR Newswire / Industry Newsroom IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino IGT and Everi announced today a multi-year games, systems and FinTech agreement with BlueWater Resort and Casino in Parker, Ariz. The agreement...](https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/)
 - [crypto casinos | Dec 09, 2026• PR Newswire / Industry Newsroom EZ Pooling Lottery Pools Drive More Wins for Arizona Players Arizona players who pool through EZ Pooling, a service of PowerPick, Inc., experience significantly more large wins, including one-number-away...](https://cryptocasinomedia.com/press-releases/ez-pooling-lottery-pools-drive-more-wins-for-arizona-players-2026/)
 - [crypto casinos | Dec 08, 2026• PR Newswire / Industry Newsroom Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules...](https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/)
-- [sportsbook | Dec 08, 2026• PR Newswire / Industry Newsroom ACR Poker Pro Alex Foxen Takes Chip Lead Into WSOP Paradise Pro-Am Final Day ACR Poker Pro Alex Foxen will begin today's final day of the $250,000 World Series of Poker Pro-Am as the chip leader with 8,725,000 chips....](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-takes-chip-lead-into-wsop-paradise-pro-am-final-day-2026/)
-- [payments | Dec 08, 2026• PR Newswire / Industry Newsroom Cockroach Labs brings Cockroach Connect to Mumbai and Bengaluru as Indian banks and tech companies ready their databases for AI agents Cockroach Labs, the company behind CockroachDB, the distributed SQL database built for resilience and zero downtime at any scale and its new...](https://cryptocasinomedia.com/press-releases/cockroach-labs-brings-cockroach-connect-to-mumbai-and-bengaluru-as-indian-banks-2026/)
 [View all news & releases](https://cryptocasinomedia.com/press-releases/)
 
 ### Latest Updates
 
+sportsbook | Dec 08, 2026• PR Newswire / Industry Newsroom
+[ACR Poker Pro Alex Foxen Takes Chip Lead Into WSOP Paradise Pro-Am Final Day](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-takes-chip-lead-into-wsop-paradise-pro-am-final-day-2026/)
+payments | Dec 08, 2026• PR Newswire / Industry Newsroom
+[Cockroach Labs brings Cockroach Connect to Mumbai and Bengaluru as Indian banks and tech companies ready their databases for AI agents](https://cryptocasinomedia.com/press-releases/cockroach-labs-brings-cockroach-connect-to-mumbai-and-bengaluru-as-indian-banks-2026/)
 payments | Dec 08, 2026• PR Newswire / Industry Newsroom
 [Erebor Bank to Provide $125 Million Credit Facility to Positron AI](https://cryptocasinomedia.com/press-releases/erebor-bank-to-provide-125-million-credit-facility-to-positron-ai-2026/)
 crypto casinos | Dec 07, 2026• Formula Spin / Alea
 [Formula Spin Signs Partnership with Alea](https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/)
 press releases | Dec 07, 2026• PR Newswire / Industry Newsroom
 [Securitize and Hanwha Asset Management Sign Tokenization MOU](https://cryptocasinomedia.com/press-releases/securitize-and-hanwha-asset-management-sign-tokenization-mou-2026/)
-sportsbook | Dec 07, 2026• PR Newswire / Industry Newsroom
-[CartanaPoker and KaraiPoker Finish First and Third in ACR Poker's $42,975 Vault Rush](https://cryptocasinomedia.com/press-releases/cartanapoker-and-karaipoker-finish-first-and-third-in-acr-pokers-42975-vault-rus-2026/)
-crypto casinos | Dec 07, 2026• PR Newswire / Industry Newsroom
-[BOYD GAMING CORPORATION ANNOUNCES PRIVATE OFFERING OF $500.0 MILLION SENIOR NOTES DUE 2034 AND CONDITIONAL REDEMPTION OF 4.750% SENIOR NOTES DUE 2027](https://cryptocasinomedia.com/press-releases/boyd-gaming-corporation-announces-private-offering-of-5000-million-senior-notes-2026/)
 
 ### Trending Topics
 
@@ -47,13 +47,13 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 ### Operator Expansion
 
 [See all](https://cryptocasinomedia.com/press-releases/)
+- [sportsbook | Dec 07, 2026• PR Newswire / Industry Newsroom CartanaPoker and KaraiPoker Finish First and Third in ACR Poker's $42,975 Vault Rush](https://cryptocasinomedia.com/press-releases/cartanapoker-and-karaipoker-finish-first-and-third-in-acr-pokers-42975-vault-rus-2026/)
+- [crypto casinos | Dec 07, 2026• PR Newswire / Industry Newsroom BOYD GAMING CORPORATION ANNOUNCES PRIVATE OFFERING OF $500.0 MILLION SENIOR NOTES DUE 2034 AND CONDITIONAL REDEMPTION OF 4.750% SENIOR NOTES DUE 2027](https://cryptocasinomedia.com/press-releases/boyd-gaming-corporation-announces-private-offering-of-5000-million-senior-notes-2026/)
 - [crypto casinos | Dec 07, 2026• PR Newswire / Industry Newsroom Bitmine Immersion Technologies (BMNR) gibt bekannt, dass der ETH-Bestand 6,10 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9,5 Milliarden US-Dollar beläuft](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-der-eth-bestand-610-millio-2026/)
-- [payments | Dec 05, 2026• PR Newswire / Industry Newsroom /C O R R E C T I O N - TriStar Bank/](https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/)
-- [payments | Dec 05, 2026• PR Newswire / Bank First Corporation Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.](https://cryptocasinomedia.com/press-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-2026/)
 
 ### Industry Insights & Guides
 
 [See all](https://cryptocasinomedia.com/guides/)
+- [payments | Dec 05, 2026• PR Newswire / Industry Newsroom /C O R R E C T I O N - TriStar Bank/](https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/)
+- [payments | Dec 05, 2026• PR Newswire / Bank First Corporation Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.](https://cryptocasinomedia.com/press-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-2026/)
 - [payments | Dec 05, 2026• PR Newswire / Industry Newsroom Corgi Hires Former OCC Director Dave Stankiewicz for Proposed Corgi Bank, N.A.](https://cryptocasinomedia.com/press-releases/corgi-hires-former-occ-director-dave-stankiewicz-for-proposed-corgi-bank-na-2026/)
-- [payments | Dec 05, 2026• PR Newswire / Industry Newsroom Veridian Credit Union earns Bankrate's highest rating for mortgage lenders](https://cryptocasinomedia.com/press-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026/)
-- [sportsbook | Dec 04, 2026• PR Newswire / Industry Newsroom Wind Creek Bethlehem Awards Record-Breaking Bad Beat Jackpot to Poker Player](https://cryptocasinomedia.com/press-releases/wind-creek-bethlehem-awards-record-breaking-bad-beat-jackpot-to-poker-player-2026/)

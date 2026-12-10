@@ -15,6 +15,8 @@ Payment processing infrastructure, blockchain integrations, and stablecoin trend
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Payments**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [payments | Dec 10, 2026• PR Newswire / Industry Newsroom Equitable Bank increases prime rate Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Equitable Bank's wholly owned...](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
+- [payments | Dec 10, 2026• PR Newswire / Industry Newsroom M&T Bank Increases Prime Rate Effective Thursday, December 10, 2026, M&T Bank Corporation ("M&T") (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%. About...](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)
 - [payments | Dec 08, 2026• PR Newswire / Industry Newsroom Cockroach Labs brings Cockroach Connect to Mumbai and Bengaluru as Indian banks and tech companies ready their databases for AI agents Cockroach Labs, the company behind CockroachDB, the distributed SQL database built for resilience and zero downtime at any scale and its new...](https://cryptocasinomedia.com/press-releases/cockroach-labs-brings-cockroach-connect-to-mumbai-and-bengaluru-as-indian-banks-2026/)
 - [payments | Dec 08, 2026• PR Newswire / Industry Newsroom Erebor Bank to Provide $125 Million Credit Facility to Positron AI Erebor Bank, National Association, America's fastest-growing bank financing the companies building American industry, with its headquarters in...](https://cryptocasinomedia.com/press-releases/erebor-bank-to-provide-125-million-credit-facility-to-positron-ai-2026/)
 - [payments | Dec 05, 2026• PR Newswire / Industry Newsroom /C O R R E C T I O N - TriStar Bank/ They are a well-oiled machine....](https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/)
@@ -34,9 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Payments**. This archive
 - [payments | Nov 24, 2026• PR Newswire Greenberg Traurig Advises Premier Energy on €850M Financing for Acquisition of Evryo Group Global law firm Greenberg Traurig, LLP advised Premier Energy PLC in connection with an €850 million senior facilities agreement to fund its...](https://cryptocasinomedia.com/press-releases/greenberg-traurig-advises-premier-energy-on-850m-financing-for-acquisition-of-ev-2026/)
 - [payments | Nov 24, 2026• PR Newswire Aurra Markets Receives 'Most Transparent Broker' Award in Mumbai Aurra Markets Wins 'Most Transparent Broker' Award at Money Expo Mumbai Aurra Markets, a multi-asset CFD broker, received the 'Most Transparent...](https://cryptocasinomedia.com/press-releases/aurra-markets-receives-most-transparent-broker-award-in-mumbai-2026/)
 - [payments | Nov 24, 2026• PR Newswire A Diamond is Forever Ranks the Luckiest Jewelry in Tennis From necklaces worn through Grand Slam victories to earrings and bracelets associated with defining moments, jewelry has become a recognizable...](https://cryptocasinomedia.com/press-releases/a-diamond-is-forever-ranks-the-luckiest-jewelry-in-tennis-2026/)
-- [payments | Nov 24, 2026• PR Newswire American Pride Bank Opens Winston-Salem Office in the City's Historic Innovation Quarter American Pride Bank is celebrating the grand opening of its Winston-Salem office at 450 N. Patterson Ave., Suite 200. The office sits in the...](https://cryptocasinomedia.com/press-releases/american-pride-bank-opens-winston-salem-office-in-the-citys-historic-innovation-2026/)
-- [payments | Nov 24, 2026• PR Newswire Unisys Named a Global Leader in 2026 ISG Provider Lens® Agentic AI Development and Deployment Services Report Unisys (NYSE: UIS) has been named a Leader in the 2026 ISG Provider Lens® Agentic AI Development and Deployment Services Report by Information...](https://cryptocasinomedia.com/press-releases/unisys-named-a-global-leader-in-2026-isg-provider-lens-agentic-ai-development-an-2026/)
-Showing page 1 of 110 (**2192**releases)
+Showing page 1 of 110 (**2194**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+payments | Dec 10, 2026• PR Newswire / Industry Newsroom
+
+#### [Equitable Bank increases prime rate](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
+
+02
+payments | Dec 10, 2026• PR Newswire / Industry Newsroom
+
+#### [M&T Bank Increases Prime Rate](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)
+
+03
 payments | Dec 08, 2026• PR Newswire / Industry Newsroom
 
 #### [Cockroach Labs brings Cockroach Connect to Mumbai and Bengaluru as Indian banks and tech companies ready their databases for AI agents](https://cryptocasinomedia.com/press-releases/cockroach-labs-brings-cockroach-connect-to-mumbai-and-bengaluru-as-indian-banks-2026/)
 
-02
+04
 payments | Dec 08, 2026• PR Newswire / Industry Newsroom
 
 #### [Erebor Bank to Provide $125 Million Credit Facility to Positron AI](https://cryptocasinomedia.com/press-releases/erebor-bank-to-provide-125-million-credit-facility-to-positron-ai-2026/)
 
-03
-payments | Dec 05, 2026• PR Newswire / Industry Newsroom
-
-#### [/C O R R E C T I O N - TriStar Bank/](https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/)
-
-04
-payments | Dec 05, 2026• PR Newswire / Bank First Corporation
-
-#### [Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.](https://cryptocasinomedia.com/press-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-2026/)
-
 05
 payments | Dec 05, 2026• PR Newswire / Industry Newsroom
 
-#### [Corgi Hires Former OCC Director Dave Stankiewicz for Proposed Corgi Bank, N.A.](https://cryptocasinomedia.com/press-releases/corgi-hires-former-occ-director-dave-stankiewicz-for-proposed-corgi-bank-na-2026/)
+#### [/C O R R E C T I O N - TriStar Bank/](https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/)

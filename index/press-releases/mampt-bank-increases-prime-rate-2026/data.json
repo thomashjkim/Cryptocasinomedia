@@ -1,0 +1,172 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/data.json",
+  "title": "M&amp;T Bank Increases Prime Rate — CryptoCasinoMedia",
+  "description": "Effective Thursday, December 10, 2026, M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%. About...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/mampt-bank-increases-prime-rate-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "M&amp;T Bank Increases Prime Rate",
+        "description": "Effective Thursday, December 10, 2026, M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%. About...",
+        "datePublished": "2026-12-10T14:00:00Z",
+        "dateModified": "2026-12-10T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/mampt-bank-increases-prime-rate-2026.jpg?v=3",
+          "caption": "M&amp;T Bank Increases Prime Rate",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "BUFFALO, N.Y., Dec. 9, 2026 /PRNewswire/ -- Effective Thursday, December 10, 2026, M&amp;T Bank Corporation (\"M&amp;T\") (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%. About M&amp;TM&amp;T Bank Corporation is a financial holding company headquartered in Buffalo, New York. M&amp;T's principal banking subsidiary, M&amp;T Bank, provides banking products and services with a branch and ATM network spanning the eastern U.S. from Maine to Virginia and Washington, D.C. Trust-related services are provided in select markets in the U.S. and abroad by M&amp;T's Wilmington Trust-affiliated companies and by M&amp;T Bank. For more information about M&amp;T Bank, visit www.mtb.com. Media Contact:Frank Lentini(929) 651-0447[email&#160;protected] M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE:MTB) will participate in the Goldman Sachs Financial Services Conference being held in New York City.... M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE: MTB) announced that it has declared a quarterly cash dividend of $1.80 per share on its common stock. This...",
+        "dateline": "NEW YORK, Dec. 10, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BUFFALO, N.Y., Dec. 9, 2026 /PRNewswire/ -- Effective Thursday, December 10, 2026, M&amp;T Bank Corporation (\"M&amp;T\") (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE:MTB) will participate in the Goldman Sachs Financial Services Conference being held in New York City...."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "M&amp;T Bank Increases Prime Rate",
+            "item": "https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-314-mampt-bank-increases-prime-rate-2026",
+    "slug": "mampt-bank-increases-prime-rate-2026",
+    "title": "M&amp;T Bank Increases Prime Rate",
+    "publishedAt": "2026-12-10T14:00:00Z",
+    "modifiedAt": "2026-12-10T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 10, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/mt-bank-increases-prime-rate-302962524.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/mampt-bank-increases-prime-rate-2026.jpg?v=3",
+    "excerpt": "Effective Thursday, December 10, 2026, M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%. About...",
+    "lede": "BUFFALO, N.Y., Dec. 9, 2026 /PRNewswire/ -- Effective Thursday, December 10, 2026, M&amp;T Bank Corporation (\"M&amp;T\") (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%.",
+    "body": [
+      "BUFFALO, N.Y., Dec. 9, 2026 /PRNewswire/ -- Effective Thursday, December 10, 2026, M&amp;T Bank Corporation (\"M&amp;T\") (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%.",
+      "About M&amp;TM&amp;T Bank Corporation is a financial holding company headquartered in Buffalo, New York. M&amp;T's principal banking subsidiary, M&amp;T Bank, provides banking products and services with a branch and ATM network spanning the eastern U.S. from Maine to Virginia and Washington, D.C. Trust-related services are provided in select markets in the U.S. and abroad by M&amp;T's Wilmington Trust-affiliated companies and by M&amp;T Bank. For more information about M&amp;T Bank, visit www.mtb.com.",
+      "Media Contact:Frank Lentini(929) 651-0447[email&#160;protected]",
+      "M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE:MTB) will participate in the Goldman Sachs Financial Services Conference being held in New York City....",
+      "M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE: MTB) announced that it has declared a quarterly cash dividend of $1.80 per share on its common stock. This..."
+    ]
+  }
+}

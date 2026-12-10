@@ -30,7 +30,19 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (14925)
+### Articles & Coverage (14927)
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 10, 2026
+
+#### [Equitable Bank increases prime rate](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
+
+Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Equitable Bank's wholly owned...
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 10, 2026
+
+#### [M&T Bank Increases Prime Rate](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)
+
+Effective Thursday, December 10, 2026, M&T Bank Corporation ("M&T") (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%. About...
 
 press releases • Source: PR Newswire / Industry Newsroom • Dec 09, 2026
 

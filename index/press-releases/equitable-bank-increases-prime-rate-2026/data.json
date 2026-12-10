@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/data.json",
+  "title": "Equitable Bank increases prime rate — CryptoCasinoMedia",
+  "description": "Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Equitable Bank's wholly owned...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/equitable-bank-increases-prime-rate-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Equitable Bank increases prime rate",
+        "description": "Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Equitable Bank's wholly owned...",
+        "datePublished": "2026-12-10T14:00:00Z",
+        "dateModified": "2026-12-10T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/equitable-bank-increases-prime-rate-2026.jpg?v=3",
+          "caption": "Equitable Bank increases prime rate",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "TORONTO, Dec. 9, 2026 /PRNewswire/ -- Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Equitable Bank's wholly owned subsidiary, Concentra Bank, is also increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Both rates are effective December 10, 2026. EQB Inc. (TSX: EQB) is a leading Canadian financial services company with&nbsp;approximately&nbsp;$154&nbsp;billion&nbsp;in combined assets under management and administration. It is the parent company of Equitable Bank, which&nbsp;operates&nbsp;EQ Bank, Canada's Challenger Bank™. Our purpose is to remake banking so every Canadian gets ahead, every day. Since 1970, we have built thoughtful financial&nbsp;solutions that serve&nbsp;4.4&nbsp;million customers, turning everyday moments into meaningful progress. As the exclusive financial partner of Loblaw Companies Limited's PC Optimum™ loyalty program&nbsp;– one&nbsp;of Canada's largest&nbsp;loyalty programs with more than 18 million&nbsp;members&nbsp;– EQ Bank's financial solutions are deeply embedded into the daily lives of Canadians.&nbsp;&nbsp; We provide personal and commercial banking services to Canadian households and businesses through everyday banking, tailored&nbsp;lending&nbsp;and connected payments, while fueling competition and choice in Canadian banking. Through our subsidiaries, we also offer home and auto insurance, estate and trust services, credit union&nbsp;solutions&nbsp;and alternative asset management.&nbsp; To learn more, visit&nbsp;eqb.investorroom.com&nbsp;and&nbsp;eqbank.ca, or connect with us on Instagram, Facebook&nbsp;or LinkedIn.",
+        "dateline": "NEW YORK, Dec. 10, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "TORONTO, Dec. 9, 2026 /PRNewswire/ -- Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Equitable Bank's wholly owned subsidiary, Concentra Bank, is also increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Both rates are effective December 10, 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Equitable Bank increases prime rate",
+            "item": "https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-313-equitable-bank-increases-prime-rate-2026",
+    "slug": "equitable-bank-increases-prime-rate-2026",
+    "title": "Equitable Bank increases prime rate",
+    "publishedAt": "2026-12-10T14:00:00Z",
+    "modifiedAt": "2026-12-10T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 10, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/equitable-bank-increases-prime-rate-302962529.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/equitable-bank-increases-prime-rate-2026.jpg?v=3",
+    "excerpt": "Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Equitable Bank's wholly owned...",
+    "lede": "TORONTO, Dec. 9, 2026 /PRNewswire/ -- Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%.",
+    "body": [
+      "TORONTO, Dec. 9, 2026 /PRNewswire/ -- Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%.",
+      "Equitable Bank's wholly owned subsidiary, Concentra Bank, is also increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Both rates are effective December 10, 2026.",
+      "EQB Inc. (TSX: EQB) is a leading Canadian financial services company with&nbsp;approximately&nbsp;$154&nbsp;billion&nbsp;in combined assets under management and administration. It is the parent company of Equitable Bank, which&nbsp;operates&nbsp;EQ Bank, Canada's Challenger Bank™.",
+      "Our purpose is to remake banking so every Canadian gets ahead, every day. Since 1970, we have built thoughtful financial&nbsp;solutions that serve&nbsp;4.4&nbsp;million customers, turning everyday moments into meaningful progress. As the exclusive financial partner of Loblaw Companies Limited's PC Optimum™ loyalty program&nbsp;– one&nbsp;of Canada's largest&nbsp;loyalty programs with more than 18 million&nbsp;members&nbsp;– EQ Bank's financial solutions are deeply embedded into the daily lives of Canadians.&nbsp;&nbsp;",
+      "We provide personal and commercial banking services to Canadian households and businesses through everyday banking, tailored&nbsp;lending&nbsp;and connected payments, while fueling competition and choice in Canadian banking. Through our subsidiaries, we also offer home and auto insurance, estate and trust services, credit union&nbsp;solutions&nbsp;and alternative asset management.&nbsp;",
+      "To learn more, visit&nbsp;eqb.investorroom.com&nbsp;and&nbsp;eqbank.ca, or connect with us on Instagram, Facebook&nbsp;or LinkedIn."
+    ]
+  }
+}
