@@ -6,6 +6,12 @@
   "type": "article",
   "image": "https://cryptocasinomedia.com/images/dominator_play_football_dominator_goal_or_miss.png?v=3",
   "publisher": "CryptoCasinoMedia",
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fdominator-play-kicks-off-football-dominator-goal-or-miss%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fdominator-play-kicks-off-football-dominator-goal-or-miss%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  },
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

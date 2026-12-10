@@ -6,6 +6,12 @@
   "type": "article",
   "image": "https://cryptocasinomedia.com/images/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610.jpg?v=3",
   "publisher": "CryptoCasinoMedia",
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fsoft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fsoft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  },
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

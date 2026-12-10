@@ -6,6 +6,12 @@
   "type": "article",
   "image": "https://cryptocasinomedia.com/images/top_10_crypto_casinos_africa_2026.jpg?v=3",
   "publisher": "CryptoCasinoMedia",
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Ftop-10-crypto-casinos-africa-2026-mobile-rankings-mpesa-usdt-guide%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Ftop-10-crypto-casinos-africa-2026-mobile-rankings-mpesa-usdt-guide%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  },
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

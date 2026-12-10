@@ -133,5 +133,11 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/dupont-chemours-and-corteva-reach-agreement-to-resolve-pfas-related-claims-in-no-2026/index.md",
       "relevanceScore": 11
     }
-  ]
+  ],
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-carolina%2Fgreensboro-high-point-winston-salem%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-carolina%2Fgreensboro-high-point-winston-salem%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  }
 }

@@ -133,5 +133,11 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/index.md",
       "relevanceScore": 2
     }
-  ]
+  ],
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2Fhow-crypto-gaming-search-trends-changed-alaska-last-week%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2Fhow-crypto-gaming-search-trends-changed-alaska-last-week%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  }
 }

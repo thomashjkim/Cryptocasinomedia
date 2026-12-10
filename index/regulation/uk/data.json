@@ -4,5 +4,11 @@
   "title": "United Kingdom Gambling Commission (UKGC) Regulatory Framework — CryptoCasinoMedia",
   "description": "Comprehensive guide to UK Gambling Commission (UKGC) licensing, Gambling Act 2005 reforms, ASA advertising codes, and cryptocurrency deposit AML standards.",
   "publisher": "CryptoCasinoMedia",
-  "schema": []
+  "schema": [],
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fuk%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fuk%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  }
 }

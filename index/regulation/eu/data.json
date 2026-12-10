@@ -4,5 +4,11 @@
   "title": "Europe & Offshore iGaming Licensing Directory — CryptoCasinoMedia",
   "description": "Authoritative regulatory directory covering Curaçao GCB LOK reforms, Malta MGA DLT guidelines, Anjouan GambleFi licensing, Germany GGL, and Sweden Spelinspektionen.",
   "publisher": "CryptoCasinoMedia",
-  "schema": []
+  "schema": [],
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Feu%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Feu%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  }
 }

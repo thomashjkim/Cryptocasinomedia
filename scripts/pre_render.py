@@ -6,6 +6,16 @@ import shutil
 import urllib.parse
 from datetime import datetime
 
+def build_agent_feedback_payload(canonical_url):
+    encoded_from = urllib.parse.quote(canonical_url, safe="")
+    return {
+        "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+        "yes": f"https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from={encoded_from}",
+        "no": f"https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from={encoded_from}",
+        "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/",
+    }
+
+
 def inject_sponsored_rel(text):
     # Regex to find <a href="..."> and inject rel="sponsored nofollow"
     # only if the URL is external (i.e. starts with http and doesn't contain cryptocasinomedia.com)
@@ -2661,14 +2671,16 @@ def build_static_page(template_content, path, title, description, body_content, 
         rel_dir = path.strip("/")
         json_out_dir = os.path.join(output_base_dir, rel_dir) if rel_dir else output_base_dir
         os.makedirs(json_out_dir, exist_ok=True)
+        canonical_page_url = f"https://cryptocasinomedia.com{path}"
         machine_payload = {
-            "url": f"https://cryptocasinomedia.com{path}",
+            "url": canonical_page_url,
             "jsonUrl": json_url,
             "title": title,
             "description": description,
             "type": og_type,
             "image": image_url,
             "publisher": "CryptoCasinoMedia",
+            "agentFeedback": build_agent_feedback_payload(canonical_page_url),
             "schema": unified_schema
         }
         if page_data:
@@ -3515,17 +3527,30 @@ for root, dirs, files in os.walk(output_base_dir):
                 parsed_schemas.append(json.loads(raw_ld.strip()))
             except Exception:
                 pass
+        canonical_page_url = c_m.group(1).strip() if c_m else f"https://cryptocasinomedia.com{page_path}"
         payload = {
-            "url": c_m.group(1).strip() if c_m else f"https://cryptocasinomedia.com{page_path}",
+            "url": canonical_page_url,
             "jsonUrl": json_url,
             "title": t_m.group(1).strip() if t_m else "CryptoCasinoMedia",
             "description": d_m.group(1).strip() if d_m else "",
             "publisher": "CryptoCasinoMedia",
+            "agentFeedback": build_agent_feedback_payload(canonical_page_url),
             "schema": parsed_schemas[0] if len(parsed_schemas) == 1 else parsed_schemas
         }
         with open(json_path, "w", encoding="utf-8") as jf:
             json.dump(payload, jf, indent=2, ensure_ascii=False)
         extra_json_generated += 1
+    else:
+        try:
+            with open(json_path, "r", encoding="utf-8") as jf:
+                existing_json = json.load(jf)
+            if isinstance(existing_json, dict) and "agentFeedback" not in existing_json:
+                canonical_page_url = existing_json.get("url") or f"https://cryptocasinomedia.com{page_path}"
+                existing_json["agentFeedback"] = build_agent_feedback_payload(canonical_page_url)
+                with open(json_path, "w", encoding="utf-8") as jf:
+                    json.dump(existing_json, jf, indent=2, ensure_ascii=False)
+        except Exception:
+            pass
 
 from generate_datasets import build_all_datasets
 build_all_datasets()
