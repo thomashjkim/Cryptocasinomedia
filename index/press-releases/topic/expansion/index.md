@@ -44,29 +44,29 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+crypto casinos | Dec 10, 2026• Ludivion
+
+#### [One crypto casino, two modes: Ludivion splits the lobby for gamblers and gamers](https://cryptocasinomedia.com/press-releases/ludivion-one-crypto-casino-two-modes-gamblers-gamers-2026/)
+
+02
 crypto casinos | Dec 07, 2026• Formula Spin / Alea
 
 #### [Formula Spin Signs Partnership with Alea](https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/)
 
-02
+03
 crypto casinos | Nov 04, 2026• PR Newswire / SOFTSWISS Newsroom
 
 #### [SOFTSWISS Releases 2026 iGaming Trends Report: Crypto Casino Market Maturation, AI Personalization, and Stricter Global Regulatory Frameworks](https://cryptocasinomedia.com/press-releases/softswiss-2026-igaming-trends-report-shows-crypto-adoption-and-regulatory-maturation-2026/)
 
-03
+04
 sportsbook | Nov 04, 2026• PR Newswire / DATA.BET Corporate Communications
 
 #### [DATA.BET 2026 Sportsbook Report: Tier-2 Sports and Esports Wagering Drive 34% Surge in Digital Asset Cashier Turnover](https://cryptocasinomedia.com/press-releases/databet-2026-sportsbook-report-highlights-rapid-expansion-esports-crypto-settlements-2026/)
 
-04
+05
 crypto casinos | Nov 04, 2026• PR Newswire / Casino.TG Media Relations
 
 #### [Casino.TG Launches Native Telegram Web3 Casino App Featuring Zero-KYC Micro-Wagering and Instant TON Blockchain Payouts](https://cryptocasinomedia.com/press-releases/casinotg-launches-next-gen-telegram-crypto-casino-app-instant-ton-settlements-2026/)
-
-05
-regulation | Nov 04, 2026• PR Newswire / Seminole Hard Rock Newsroom
-
-#### [Seminole Hard Rock Hotel & Casino and Major Food Group Announce Strategic Partnership to Expand Luxury VIP Gaming Lounges](https://cryptocasinomedia.com/press-releases/seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026/)
 
 ---
 ### AI Agent Feedback

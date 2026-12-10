@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/operator-momentum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/operator-momentum/data.csv
-- **Sample Size**: 35,011 indexed B2B articles (updated 2026-12-10T19:29:20Z)
+- **Sample Size**: 35,012 indexed B2B articles (updated 2026-12-10T19:36:30Z)
 
 | Rank | Entity | Article Mentions | Corpus Share (%) |
 | --- | --- | --- | --- |

@@ -39,11 +39,11 @@ Operator obligations to detect and protect problem gamblers, including self-excl
 
 ### Latest Coverage
 
+- [crypto-casinos — One crypto casino, two modes: Ludivion splits the lobby for gamblers and gamers](https://cryptocasinomedia.com/press-releases/ludivion-one-crypto-casino-two-modes-gamblers-gamers-2026/)
 - [sportsbook — ACR Poker Pro Alex Foxen New Leader in 2026 WSOP Player of the Year Race](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-new-leader-in-2026-wsop-player-of-the-year-race-2026/)
 - [sportsbook — ACR Poker Pro Alex Foxen Reaches Two Final Tables at WSOP Paradise in Hold'em and Omaha](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-reaches-two-final-tables-at-wsop-paradise-in-holdem-and-2026/)
 - [payments — Equitable Bank increases prime rate](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
 - [payments — M&T Bank Increases Prime Rate](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)
-- [press-releases — ACR Poker Pro Alex Foxen Takes Second in $250,000 WSOP Paradise Pro-Am](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-takes-second-in-250000-wsop-paradise-pro-am-2026/)
 
 #### Industry Facts
 

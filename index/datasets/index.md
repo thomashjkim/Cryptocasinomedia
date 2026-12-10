@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 - **CSV Download**: https://cryptocasinomedia.com/datasets/data.csv
-- **Methodology**: Direct empirical aggregation of 35,011 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2026-12-10T19:29:20Z).
+- **Methodology**: Direct empirical aggregation of 35,012 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2026-12-10T19:36:30Z).
 
 ## Specialized Benchmark Datasets
 - [Monthly iGaming & Crypto Market Trends](https://cryptocasinomedia.com/datasets/igaming-market-trends/) (`data.json`, `index.md`, `data.csv`)
@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | sportsbook | 13163 | 37.6% |
 | payments | 7951 | 22.71% |
-| crypto-casinos | 6898 | 19.7% |
+| crypto-casinos | 6899 | 19.7% |
 | regulation | 6569 | 18.76% |
 | sweepstakes | 402 | 1.15% |
 | press-releases | 24 | 0.07% |
