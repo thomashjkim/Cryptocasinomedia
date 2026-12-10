@@ -310,16 +310,28 @@
       "destination": "/:path/index.md"
     },
     {
-      "source": "/api/v1",
-      "destination": "/api/v1?route="
+      "source": "/api/v1/:a/:b/",
+      "destination": "/api/v1?route=:a/:b"
+    },
+    {
+      "source": "/api/v1/:a/:b",
+      "destination": "/api/v1?route=:a/:b"
+    },
+    {
+      "source": "/api/v1/:a/",
+      "destination": "/api/v1?route=:a"
+    },
+    {
+      "source": "/api/v1/:a",
+      "destination": "/api/v1?route=:a"
     },
     {
       "source": "/api/v1/",
       "destination": "/api/v1?route="
     },
     {
-      "source": "/api/v1/:route*",
-      "destination": "/api/v1?route=:route*"
+      "source": "/api/v1",
+      "destination": "/api/v1?route="
     },
     {
       "source": "/press-releases/:slug/",
