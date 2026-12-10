@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under K.S.A. § 74-8836)
 - **Sweepstakes**: Available (Standard promotional sweepstakes under K.S.A. § 21-6403)
 - **Regulator**: Kansas Racing and Gaming Commission (KRGC) & Kansas Lottery (K.S.A. § 74-8781 et seq.; K.S.A. § 21-6403)
-- **Matched Press Releases in 30k Corpus**: 137
+- **Matched Press Releases in 30k Corpus**: 153
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/kansas/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/kansas/)
 
 ### Recent Regional Press Releases & Market Wire

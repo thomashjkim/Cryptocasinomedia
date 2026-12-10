@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under M.G.L. c. 23N)
 - **Sweepstakes**: Available (Standard promotional rules under M.G.L. c. 271 § 7)
 - **Regulator**: Massachusetts Gaming Commission (MGC) (M.G.L. c. 23N; M.G.L. c. 271 § 7 et seq.; M.G.L. c. 93A)
-- **Matched Press Releases in 30k Corpus**: 243
+- **Matched Press Releases in 30k Corpus**: 267
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/massachusetts/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/massachusetts/)
 
 ### Recent Regional Press Releases & Market Wire

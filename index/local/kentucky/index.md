@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under KRS Chapter 230)
 - **Sweepstakes**: Active Enforcement / High Risk (KRS § 528.010; aggressive domain seizure litigation history)
 - **Regulator**: Kentucky Horse Racing Commission (KHRC) / Kentucky Public Protection Cabinet (KRS § 230.800 et seq.; KRS § 528.010 et seq.)
-- **Matched Press Releases in 30k Corpus**: 139
+- **Matched Press Releases in 30k Corpus**: 173
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/kentucky/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/kentucky/)
 
 ### Recent Regional Press Releases & Market Wire

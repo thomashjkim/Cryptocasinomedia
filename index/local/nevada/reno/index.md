@@ -98,9 +98,9 @@ Distribute verified operator press releases and product launches across the Cryp
 
 - [Nevada gaming revenue mixed as convention attendance drives October visitation](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/) (2026-11-30) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/index.md)
 - [Racehorse owner Mike Pegram and group on track to acquire northern Nevada casino](https://cryptocasinomedia.com/press-releases/racehorse-owner-mike-pegram-and-group-on-track-to-acquire-northern-nevada-casi-2025/) (2025-12-09) — [MD](https://cryptocasinomedia.com/press-releases/racehorse-owner-mike-pegram-and-group-on-track-to-acquire-northern-nevada-casi-2025/index.md)
+- [Nevada: Legends Bay in Sparks living up to its promise](https://cryptocasinomedia.com/press-releases/nevada-legends-bay-in-sparks-living-up-to-its-promise-2023/) (2023-02-24) — [MD](https://cryptocasinomedia.com/press-releases/nevada-legends-bay-in-sparks-living-up-to-its-promise-2023/index.md)
 - [Former Nevada Lt-Governor ascends to IAGR Presidency](https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/index.md)
 - [Boomer’s sportsbook continues Nevada expansion plan](https://cryptocasinomedia.com/press-releases/boomers-sportsbook-continues-nevada-expansion-plan-2026/) (2026-11-06) — [MD](https://cryptocasinomedia.com/press-releases/boomers-sportsbook-continues-nevada-expansion-plan-2026/index.md)
-- [Nevada: William Hill expands sportsbook empire in deal with Terrible’s casinos](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/) (2026-11-05) — [MD](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

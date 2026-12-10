@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under Iowa Code § 99F.4)
 - **Sweepstakes**: Available (Standard promotional rules under Iowa Code § 725.12)
 - **Regulator**: Iowa Racing and Gaming Commission (IRGC) (Iowa Code § 99F.1 et seq.; Iowa Code § 725.12)
-- **Matched Press Releases in 30k Corpus**: 151
+- **Matched Press Releases in 30k Corpus**: 170
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/iowa/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/iowa/)
 
 ### Recent Regional Press Releases & Market Wire

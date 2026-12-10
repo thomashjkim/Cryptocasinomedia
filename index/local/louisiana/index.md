@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail in 55 of 64 parishes under La. R.S. § 27:601)
 - **Sweepstakes**: Active Enforcement / High Risk (La. R.S. § 14:90; strict statutory definitions of illegal gambling)
 - **Regulator**: Louisiana Gaming Control Board (LGCB) (La. R.S. § 27:601 et seq.; La. R.S. § 14:90 et seq.)
-- **Matched Press Releases in 30k Corpus**: 158
+- **Matched Press Releases in 30k Corpus**: 189
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/louisiana/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/louisiana/)
 
 ### Recent Regional Press Releases & Market Wire

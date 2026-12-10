@@ -96,11 +96,11 @@ Distribute verified operator press releases and product launches across the Cryp
 - **Online Casino**: Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.) | **Sweepstakes**: Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly)
 - **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/west-virginia/`
 
+- [West Virginia: Aristocrat opens gaming lounge at Wheeling Island](https://cryptocasinomedia.com/press-releases/west-virginia-aristocrat-opens-gaming-lounge-at-wheeling-island-2023/) (2023-05-19) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-aristocrat-opens-gaming-lounge-at-wheeling-island-2023/index.md)
 - [West Virginia University Health System Selects Waystar's AI-Powered Platform to Transform End-to-End Revenue Cycle Operations](https://cryptocasinomedia.com/press-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026/index.md)
 - [FIGHT FOR CONTROL OF PROFITABLE WEST VIRGINIA POWER PLANT ESCALATES WITH MOTION TO DISMISS BANKRUPTCY](https://cryptocasinomedia.com/press-releases/fight-for-control-of-profitable-west-virginia-power-plant-escalates-with-motion-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/fight-for-control-of-profitable-west-virginia-power-plant-escalates-with-motion-2026/index.md)
 - [RubyPlay Enters West Virginia iGaming Market](https://cryptocasinomedia.com/press-releases/rubyplay-enters-west-virginia-igaming-market-2026/) (2026-03-30) — [MD](https://cryptocasinomedia.com/press-releases/rubyplay-enters-west-virginia-igaming-market-2026/index.md)
 - [Fanatics Casino Adds Wazdan Content in West Virginia](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/) (2026-02-17) — [MD](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/index.md)
-- [West Virginia: Mountaineer Casino Resort installs JCM Global technology](https://cryptocasinomedia.com/press-releases/west-virginia-mountaineer-casino-resort-installs-jcm-global-technology-2026/) (2026-02-09) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-mountaineer-casino-resort-installs-jcm-global-technology-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

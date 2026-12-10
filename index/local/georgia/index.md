@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Prohibited (Constitutional restriction; legislative proposals failed)
 - **Sweepstakes**: Active Enforcement / High Risk (O.C.G.A. § 16-12-20; AG review of promotional coin models)
 - **Regulator**: Georgia Lottery Corporation / Georgia Attorney General (O.C.G.A. § 16-12-20 et seq.; O.C.G.A. § 10-1-390 (FBPA))
-- **Matched Press Releases in 30k Corpus**: 154
+- **Matched Press Releases in 30k Corpus**: 178
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/georgia/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/georgia/)
 
 ### Recent Regional Press Releases & Market Wire

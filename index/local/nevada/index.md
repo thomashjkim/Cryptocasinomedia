@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile requires in-person retail registration under NRS 463)
 - **Sweepstakes**: Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425)
 - **Regulator**: Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission (Nev. Rev. Stat. Chapter 463; Nev. Rev. Stat. § 465.010 et seq.)
-- **Matched Press Releases in 30k Corpus**: 875
+- **Matched Press Releases in 30k Corpus**: 1,020
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/nevada/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/nevada/)
 
 ### Recent Regional Press Releases & Market Wire

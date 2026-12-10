@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under Rule 14)
 - **Sweepstakes**: Available (Standard promotional models under Ark. Code Ann. § 5-66-101)
 - **Regulator**: Arkansas Racing Commission (ARC) (Arkansas Constitutional Amendment 100; Rule 14)
-- **Matched Press Releases in 30k Corpus**: 46
+- **Matched Press Releases in 30k Corpus**: 55
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/arkansas/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/arkansas/)
 
 ### Recent Regional Press Releases & Market Wire
@@ -105,7 +105,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Internet Vikings expands hosting services to Arkansas](https://cryptocasinomedia.com/press-releases/internet-vikings-expands-hosting-services-to-arkansas-2024/) (2024-12-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/internet-vikings-expands-hosting-services-to-arkansas-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/internet-vikings-expands-hosting-services-to-arkansas-2024/index.md)
 - [Arkansas passes right-to-mine bill](https://cryptocasinomedia.com/press-releases/arkansas-passes-right-to-mine-bill-2023/) (2023-04-07 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/arkansas-passes-right-to-mine-bill-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arkansas-passes-right-to-mine-bill-2023/index.md)
 - [Arkansas casino gaming handle reaches $633.3m in February](https://cryptocasinomedia.com/press-releases/arkansas-casino-gaming-handle-reaches-6333m-in-february-2023/) (2023-03-26 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/arkansas-casino-gaming-handle-reaches-6333m-in-february-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arkansas-casino-gaming-handle-reaches-6333m-in-february-2023/index.md)
-- [Arkansas sports betting reaches $6.6m in handle for October](https://cryptocasinomedia.com/press-releases/arkansas-sports-betting-reaches-66m-in-handle-for-october-2020/) (2020-11-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/arkansas-sports-betting-reaches-66m-in-handle-for-october-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arkansas-sports-betting-reaches-66m-in-handle-for-october-2020/index.md)
+- [Arkansas judge voids Cherokee Nation license to build casino](https://cryptocasinomedia.com/press-releases/arkansas-judge-voids-cherokee-nation-license-to-build-casino-2023/) (2023-01-15 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/arkansas-judge-voids-cherokee-nation-license-to-build-casino-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arkansas-judge-voids-cherokee-nation-license-to-build-casino-2023/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

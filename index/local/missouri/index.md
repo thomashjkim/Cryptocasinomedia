@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Amendment 2 approved by voters Nov 2024; implementation underway under MGC)
 - **Sweepstakes**: Available (Standard promotional rules under Mo. Rev. Stat. § 572.010)
 - **Regulator**: Missouri Gaming Commission (MGC) (Mo. Rev. Stat. Chapter 313; Mo. Rev. Stat. § 572.010)
-- **Matched Press Releases in 30k Corpus**: 147
+- **Matched Press Releases in 30k Corpus**: 163
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/missouri/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/missouri/)
 
 ### Recent Regional Press Releases & Market Wire

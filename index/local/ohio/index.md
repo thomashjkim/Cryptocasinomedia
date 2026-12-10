@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under O.R.C. § 3775.01)
 - **Sweepstakes**: Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices)
 - **Regulator**: Ohio Casino Control Commission (OCCC) (O.R.C. Chapter 3772; O.R.C. Chapter 3775; O.R.C. § 2915.01)
-- **Matched Press Releases in 30k Corpus**: 221
+- **Matched Press Releases in 30k Corpus**: 259
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/ohio/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/ohio/)
 
 ### Recent Regional Press Releases & Market Wire

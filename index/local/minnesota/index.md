@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Prohibited
 - **Sweepstakes**: Available (Standard promotional rules under Minn. Stat. § 609.75)
 - **Regulator**: Minnesota Alcohol and Gambling Enforcement Division (AGED) / Minnesota Attorney General (Minn. Stat. § 609.75 et seq.; Minn. Stat. § 325F.69)
-- **Matched Press Releases in 30k Corpus**: 88
+- **Matched Press Releases in 30k Corpus**: 95
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/minnesota/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/minnesota/)
 
 ### Recent Regional Press Releases & Market Wire

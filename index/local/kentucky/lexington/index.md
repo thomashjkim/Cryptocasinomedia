@@ -96,11 +96,11 @@ Distribute verified operator press releases and product launches across the Cryp
 - **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Active Enforcement / High Risk (KRS § 528.010; aggressive domain seizure litigation history)
 - **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/kentucky/`
 
+- [Caesars to offer sports betting at legendary Kentucky tracks Keeneland and Red Mile](https://cryptocasinomedia.com/press-releases/caesars-to-offer-sports-betting-at-legendary-kentucky-tracks-keeneland-and-red-2023/) (2023-05-17) — [MD](https://cryptocasinomedia.com/press-releases/caesars-to-offer-sports-betting-at-legendary-kentucky-tracks-keeneland-and-red-2023/index.md)
 - [Kentucky: Historic horse racing parlors report October revenue increase](https://cryptocasinomedia.com/press-releases/kentucky-historic-horse-racing-parlors-report-october-revenue-increase-2026/) (2026-11-17) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-historic-horse-racing-parlors-report-october-revenue-increase-2026/index.md)
 - [Kentucky: Historical horse racing posts double-digit gains in September](https://cryptocasinomedia.com/press-releases/kentucky-historical-horse-racing-posts-double-digit-gains-in-september-2026/) (2026-10-29) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-historical-horse-racing-posts-double-digit-gains-in-september-2026/index.md)
 - [The Gambling Wire: SEC Clears Cboe Corporate Options as Kentucky Cases Face Remand](https://cryptocasinomedia.com/press-releases/the-gambling-wire-sec-clears-cboe-corporate-options-as-kentucky-cases-face-rem-2026/) (2026-10-15) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-sec-clears-cboe-corporate-options-as-kentucky-cases-face-rem-2026/index.md)
 - [Kentucky HHR revenue up 4.1% in August](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-up-41-in-august-2026/) (2026-10-06) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-up-41-in-august-2026/index.md)
-- [Kentucky HHR enjoy uptick in July revenue](https://cryptocasinomedia.com/press-releases/kentucky-hhr-enjoy-uptick-in-july-revenue-2026/) (2026-08-31) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-hhr-enjoy-uptick-in-july-revenue-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
 
 ---

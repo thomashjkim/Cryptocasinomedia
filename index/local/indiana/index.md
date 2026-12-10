@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under IC 4-38)
 - **Sweepstakes**: Prohibited (House Bill 1052 effective July 1, 2026 explicitly prohibits dual-currency online sweepstakes casinos; penalties up to k)
 - **Regulator**: Indiana Gaming Commission (IGC) (Ind. Code § 4-38 et seq.; Ind. Code § 35-45-5-1; Ind. Code § 24-5-0.5; HB 1052)
-- **Matched Press Releases in 30k Corpus**: 213
+- **Matched Press Releases in 30k Corpus**: 225
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/indiana/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/indiana/)
 
 ### Recent Regional Press Releases & Market Wire
