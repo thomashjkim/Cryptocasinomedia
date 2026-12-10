@@ -105,6 +105,18 @@
         }
       }
     },
+    "/datasets/data.json": {
+      "get": {
+        "operationId": "getIndustryDatasets",
+        "summary": "Retrieve first-party iGaming & crypto casino statistical benchmarks across 30,000+ articles",
+        "responses": {
+          "200": {
+            "description": "Structured benchmark dataset JSON (with CSV & Markdown mirrors)",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
     "/data.json": {
       "get": {
         "operationId": "getRootJson",

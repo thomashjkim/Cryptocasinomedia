@@ -216,6 +216,30 @@ const TOOLS = [
       openWorldHint: true,
     },
   },
+  {
+    name: "get_industry_statistics",
+    title: "Get First-Party Industry Statistics & Benchmarks",
+    description:
+      "Retrieve empirical B2B crypto casino & iGaming statistics computed from 30,000+ indexed articles (monthly trends, crypto payment rails adoption, regulatory jurisdiction coverage, and operator coverage momentum).",
+    inputSchema: {
+      type: "object",
+      properties: {
+        dataset: {
+          type: "string",
+          enum: ["overview", "monthly_trends", "payment_rails", "regulation", "operators"],
+          description: "Which benchmark dataset to retrieve (default: overview).",
+        },
+      },
+      additionalProperties: false,
+    },
+    annotations: {
+      title: "Get First-Party Industry Statistics & Benchmarks",
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
+  },
 ];
 
 const PROMPTS = [
@@ -463,6 +487,107 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
     }
     return {
       content: [{ type: "text", text: JSON.stringify(result, null, 2) }],
+    };
+  }
+
+  if (name === "get_industry_statistics") {
+    const dataset = String(args.dataset || "overview").toLowerCase();
+    const total = all.length;
+    const catCounts = {};
+    const srcCounts = {};
+    const monthly = {};
+    const paymentRules = [
+      ["Bitcoin / BTC", /\b(bitcoin|btc)\b/i],
+      ["Stablecoins (USDC / USDT)", /\b(stablecoin|stablecoins|usdc|usdt|tether|pyusd)\b/i],
+      ["Ethereum / ETH", /\b(ethereum|eth)\b/i],
+      ["Solana / SOL", /\b(solana|sol)\b/i],
+      ["Layer-2 / Rollups", /\b(layer-?2|arbitrum|polygon|optimism|base chain|lightning network)\b/i],
+      ["KYC / AML / Compliance", /\b(kyc|aml|anti-money laundering|know your customer|geofencing)\b/i],
+    ];
+    const regRules = [
+      ["US State Regulators", /\b(new jersey|pennsylvania|michigan|ohio|massachusetts|illinois|california|new york|cftc|sec)\b/i],
+      ["UK Gambling Commission (UKGC)", /\b(ukgc|uk gambling commission)\b/i],
+      ["Malta Gaming Authority (MGA)", /\b(mga|malta gaming authority)\b/i],
+      ["Curacao (GCB / LOK)", /\b(curacao|curaçao|gcb|gaming control board)\b/i],
+      ["EU MiCA & European Compliance", /\b(mica|markets in crypto-assets|european union|esma)\b/i],
+      ["Brazil / LATAM", /\b(brazil|spa|latam|colombia|argentina|peru)\b/i],
+      ["Sweepstakes & Dual-Currency", /\b(sweepstakes|social casino|gold coins|sweeps coins)\b/i],
+    ];
+    const opRules = [
+      ["Stake", /\bstake(?:\.com|\.us)?\b/i],
+      ["BetMGM", /\bbetmgm\b/i],
+      ["DraftKings", /\bdraftkings\b/i],
+      ["FanDuel", /\bfanduel\b/i],
+      ["Pragmatic Play", /\bpragmatic play\b/i],
+      ["Evolution", /\bevolution gaming|\bevolution\b/i],
+      ["Soft2Bet", /\bsoft2bet\b/i],
+      ["Kalshi", /\bkalshi\b/i],
+      ["Polymarket", /\bpolymarket\b/i],
+      ["Bet365", /\bbet365\b/i],
+    ];
+    const paymentCounts = Object.fromEntries(paymentRules.map(([k]) => [k, 0]));
+    const regCounts = Object.fromEntries(regRules.map(([k]) => [k, 0]));
+    const opCounts = Object.fromEntries(opRules.map(([k]) => [k, 0]));
+
+    for (const a of all) {
+      const cat = a.primaryCategory || "other";
+      catCounts[cat] = (catCounts[cat] || 0) + 1;
+      const src = a.sourceName || a.company || "Other";
+      srcCounts[src] = (srcCounts[src] || 0) + 1;
+      const ym = String(a.publishedAt || "").slice(0, 7);
+      if (/^\d{4}-\d{2}$/.test(ym)) {
+        if (!monthly[ym]) monthly[ym] = { total: 0 };
+        monthly[ym].total += 1;
+        monthly[ym][cat] = (monthly[ym][cat] || 0) + 1;
+      }
+      if (dataset !== "overview" && dataset !== "monthly_trends") {
+        const txt = `${a.title || ""} ${a.excerpt || ""} ${(Array.isArray(a.body) ? a.body.slice(0, 3).join(" ") : "")}`;
+        if (dataset === "payment_rails") {
+          for (const [k, rx] of paymentRules) if (rx.test(txt)) paymentCounts[k] += 1;
+        } else if (dataset === "regulation") {
+          for (const [k, rx] of regRules) if (rx.test(txt)) regCounts[k] += 1;
+        } else if (dataset === "operators") {
+          for (const [k, rx] of opRules) if (rx.test(txt)) opCounts[k] += 1;
+        }
+      }
+    }
+
+    const recentMonths = Object.keys(monthly).sort().slice(-12);
+    const baseMeta = {
+      publisher: "CryptoCasinoMedia",
+      dataset,
+      totalArticlesAnalyzed: total,
+      datasetUrls: {
+        hub: "https://cryptocasinomedia.com/datasets/",
+        monthlyTrends: "https://cryptocasinomedia.com/datasets/igaming-market-trends/",
+        regulation: "https://cryptocasinomedia.com/datasets/us-global-regulation/",
+        paymentRails: "https://cryptocasinomedia.com/datasets/crypto-payment-rails/",
+        operators: "https://cryptocasinomedia.com/datasets/operator-momentum/",
+      },
+    };
+    let dataPayload = {};
+    if (dataset === "monthly_trends") {
+      dataPayload = { monthlyTrends: recentMonths.map((m) => ({ month: m, ...monthly[m] })) };
+    } else if (dataset === "payment_rails") {
+      dataPayload = { paymentRailsMentions: paymentCounts };
+    } else if (dataset === "regulation") {
+      dataPayload = { regulatoryJurisdictionMentions: regCounts };
+    } else if (dataset === "operators") {
+      dataPayload = { operatorCoverageMentions: opCounts };
+    } else {
+      dataPayload = {
+        verticalShares: Object.entries(catCounts)
+          .sort((a, b) => b[1] - a[1])
+          .map(([category, count]) => ({ category, count, sharePct: Number(((count * 100) / total).toFixed(2)) })),
+        topSources: Object.entries(srcCounts)
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 10)
+          .map(([source, count]) => ({ source, count })),
+      };
+    }
+
+    return {
+      content: [{ type: "text", text: JSON.stringify({ ...baseMeta, ...dataPayload }, null, 2) }],
     };
   }
 

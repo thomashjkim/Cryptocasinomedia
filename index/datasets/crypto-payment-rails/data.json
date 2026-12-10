@@ -1,0 +1,122 @@
+{
+  "url": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/",
+  "jsonUrl": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md",
+  "csvUrl": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv",
+  "title": "Crypto Casino Payment Rails & Stablecoin Adoption Benchmark (2026) — CryptoCasinoMedia",
+  "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 30,011 B2B articles.",
+  "updatedAt": "2026-12-10T15:06:16Z",
+  "totalArticles": 30011,
+  "paymentRails": [
+    {
+      "rail": "Bitcoin / BTC",
+      "allArticleMentions": 1940,
+      "allSharePct": 6.46,
+      "paymentsVerticalMentions": 1499,
+      "paymentsVerticalSharePct": 27.37
+    },
+    {
+      "rail": "Stablecoins (USDC / USDT)",
+      "allArticleMentions": 672,
+      "allSharePct": 2.24,
+      "paymentsVerticalMentions": 534,
+      "paymentsVerticalSharePct": 9.75
+    },
+    {
+      "rail": "Ethereum / ETH",
+      "allArticleMentions": 918,
+      "allSharePct": 3.06,
+      "paymentsVerticalMentions": 734,
+      "paymentsVerticalSharePct": 13.4
+    },
+    {
+      "rail": "Solana / SOL",
+      "allArticleMentions": 344,
+      "allSharePct": 1.15,
+      "paymentsVerticalMentions": 274,
+      "paymentsVerticalSharePct": 5.0
+    },
+    {
+      "rail": "Layer-2 / Rollups",
+      "allArticleMentions": 208,
+      "allSharePct": 0.69,
+      "paymentsVerticalMentions": 117,
+      "paymentsVerticalSharePct": 2.14
+    },
+    {
+      "rail": "Fast Withdrawals / Instant Payout",
+      "allArticleMentions": 17,
+      "allSharePct": 0.06,
+      "paymentsVerticalMentions": 10,
+      "paymentsVerticalSharePct": 0.18
+    },
+    {
+      "rail": "KYC / AML / Compliance",
+      "allArticleMentions": 445,
+      "allSharePct": 1.48,
+      "paymentsVerticalMentions": 110,
+      "paymentsVerticalSharePct": 2.01
+    },
+    {
+      "rail": "Fiat / Open Banking / Cards",
+      "allArticleMentions": 191,
+      "allSharePct": 0.64,
+      "paymentsVerticalMentions": 130,
+      "paymentsVerticalSharePct": 2.37
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/favicon.ico"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/#webpage",
+        "url": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/",
+        "name": "Crypto Casino Payment Rails & Stablecoin Adoption Benchmark (2026) — CryptoCasinoMedia",
+        "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 30,011 B2B articles.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/#dataset",
+        "name": "Crypto Casino Payment Rails & Stablecoin Adoption Benchmark (2026) — CryptoCasinoMedia",
+        "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 30,011 B2B articles.",
+        "url": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/",
+        "dateModified": "2026-12-10T15:06:16Z",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/markdown",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md"
+          }
+        ]
+      }
+    ]
+  }
+}

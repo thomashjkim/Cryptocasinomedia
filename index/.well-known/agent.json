@@ -66,6 +66,12 @@
       "name": "Submit AI Agent Feedback",
       "description": "Send structured feedback, bug reports, missing field requests, or quality ratings directly via MCP or POST /api/agent-feedback/.",
       "tags": ["feedback", "diagnostics", "experience"]
+    },
+    {
+      "id": "get_industry_statistics",
+      "name": "Query First-Party Industry Statistics & Datasets",
+      "description": "Retrieve empirical B2B iGaming & crypto casino benchmarks (monthly trends, payment rail adoption, regulatory coverage, and operator momentum) computed from 30,011 indexed articles.",
+      "tags": ["statistics", "datasets", "benchmarks", "igaming"]
     }
   ]
 }

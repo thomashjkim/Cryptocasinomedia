@@ -232,6 +232,7 @@ function renderHtml(a) {
         <div class="max-w-[1200px] mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4">
             <div>&copy; 2026 CryptoCasinoMedia. Independent B2B Crypto Casino &amp; iGaming Intelligence.</div>
             <div class="flex gap-4">
+                <a href="/datasets/" class="hover:text-white">Datasets</a>
                 <a href="/about/" class="hover:text-white">About</a>
                 <a href="/editorial-standards/" class="hover:text-white">Editorial Standards</a>
                 <a href="/submit/" class="hover:text-white">Submit PR</a>

@@ -1,0 +1,146 @@
+{
+  "url": "https://cryptocasinomedia.com/datasets/operator-momentum/",
+  "jsonUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/index.md",
+  "csvUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/data.csv",
+  "title": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
+  "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 30,011 articles.",
+  "updatedAt": "2026-12-10T15:06:16Z",
+  "totalArticles": 30011,
+  "operatorMomentum": [
+    {
+      "entity": "Stake",
+      "mentions": 630,
+      "sharePct": 2.1
+    },
+    {
+      "entity": "Kalshi",
+      "mentions": 608,
+      "sharePct": 2.03
+    },
+    {
+      "entity": "Evolution",
+      "mentions": 428,
+      "sharePct": 1.43
+    },
+    {
+      "entity": "Flutter",
+      "mentions": 403,
+      "sharePct": 1.34
+    },
+    {
+      "entity": "DraftKings",
+      "mentions": 367,
+      "sharePct": 1.22
+    },
+    {
+      "entity": "Polymarket",
+      "mentions": 328,
+      "sharePct": 1.09
+    },
+    {
+      "entity": "Caesars",
+      "mentions": 297,
+      "sharePct": 0.99
+    },
+    {
+      "entity": "FanDuel",
+      "mentions": 276,
+      "sharePct": 0.92
+    },
+    {
+      "entity": "Coinbase",
+      "mentions": 250,
+      "sharePct": 0.83
+    },
+    {
+      "entity": "Bet365",
+      "mentions": 226,
+      "sharePct": 0.75
+    },
+    {
+      "entity": "MGM Resorts",
+      "mentions": 226,
+      "sharePct": 0.75
+    },
+    {
+      "entity": "BetMGM",
+      "mentions": 212,
+      "sharePct": 0.71
+    },
+    {
+      "entity": "Pragmatic Play",
+      "mentions": 198,
+      "sharePct": 0.66
+    },
+    {
+      "entity": "Soft2Bet",
+      "mentions": 137,
+      "sharePct": 0.46
+    },
+    {
+      "entity": "BC.Game",
+      "mentions": 61,
+      "sharePct": 0.2
+    },
+    {
+      "entity": "ACR Poker",
+      "mentions": 32,
+      "sharePct": 0.11
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/favicon.ico"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/datasets/operator-momentum/#webpage",
+        "url": "https://cryptocasinomedia.com/datasets/operator-momentum/",
+        "name": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
+        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 30,011 articles.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://cryptocasinomedia.com/datasets/operator-momentum/#dataset",
+        "name": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
+        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 30,011 articles.",
+        "url": "https://cryptocasinomedia.com/datasets/operator-momentum/",
+        "dateModified": "2026-12-10T15:06:16Z",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/data.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/data.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/markdown",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/index.md"
+          }
+        ]
+      }
+    ]
+  }
+}

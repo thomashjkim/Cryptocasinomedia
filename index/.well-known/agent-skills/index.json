@@ -6,7 +6,7 @@
       "type": "knowledge_retrieval",
       "description": "Retrieve verified B2B intelligence, legal frameworks, and regulatory guides for crypto casinos and prediction markets.",
       "url": "https://cryptocasinomedia.com/llms.txt",
-      "sha256": "7a30c3d15c9dafc6d9ed96674f8b78a90b4fa8cdcca74d826657348fd28fcf74"
+      "sha256": "d8e698ded3be1be4095347ecae90b57fab9e13237f165ce17e1cc81d8cd27707"
     },
     {
       "name": "us_state_sweepstakes_regulation_lookup",
@@ -20,6 +20,12 @@
       "type": "feedback_api",
       "description": "Report missing data, broken .md/.json URLs, latency, or feature requests via POST https://cryptocasinomedia.com/api/agent-feedback/ or MCP tool submit_agent_feedback.",
       "url": "https://cryptocasinomedia.com/api/agent-feedback/"
+    },
+    {
+      "name": "igaming_industry_benchmarks",
+      "type": "statistical_dataset",
+      "description": "Retrieve first-party empirical statistics on iGaming vertical shares, US 51-state regulation, crypto payment rails, and operator momentum from 30,011+ indexed articles.",
+      "url": "https://cryptocasinomedia.com/datasets/data.json"
     }
   ]
 }

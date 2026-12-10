@@ -110,6 +110,17 @@
       ]
     },
     {
+      "identifier": "urn:air:cryptocasinomedia.com:data:industry-datasets",
+      "type": "application/json",
+      "displayName": "Crypto Casino & iGaming Benchmark Datasets (30,011+ Articles)",
+      "url": "https://cryptocasinomedia.com/datasets/data.json",
+      "description": "First-party empirical statistics on monthly market trends, US 51-state & global regulation, crypto payment rails (Bitcoin, USDC/USDT, Ethereum, Solana, L2), and operator momentum (HTML, JSON, Markdown, CSV).",
+      "representativeQueries": [
+        "crypto casino industry statistics 2026",
+        "igaming stablecoin payment adoption benchmark"
+      ]
+    },
+    {
       "identifier": "urn:air:cryptocasinomedia.com:protocol:a2a-agent-card",
       "type": "application/json",
       "displayName": "Google A2A Protocol Agent Card",

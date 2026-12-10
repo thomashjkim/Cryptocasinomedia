@@ -1,0 +1,236 @@
+{
+  "url": "https://cryptocasinomedia.com/datasets/igaming-market-trends/",
+  "jsonUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md",
+  "csvUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv",
+  "title": "Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia",
+  "description": "Monthly B2B publication velocity across 30,011 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
+  "updatedAt": "2026-12-10T15:06:16Z",
+  "totalArticles": 30011,
+  "monthlyTrends": [
+    {
+      "month": "2026-01",
+      "total": 915,
+      "sportsbook": 405,
+      "crypto_casinos": 187,
+      "regulation": 221,
+      "payments": 84,
+      "sweepstakes": 18
+    },
+    {
+      "month": "2026-02",
+      "total": 1292,
+      "sportsbook": 526,
+      "crypto_casinos": 217,
+      "regulation": 234,
+      "payments": 278,
+      "sweepstakes": 35
+    },
+    {
+      "month": "2026-03",
+      "total": 1280,
+      "sportsbook": 524,
+      "crypto_casinos": 228,
+      "regulation": 240,
+      "payments": 270,
+      "sweepstakes": 18
+    },
+    {
+      "month": "2026-04",
+      "total": 1060,
+      "sportsbook": 432,
+      "crypto_casinos": 192,
+      "regulation": 226,
+      "payments": 196,
+      "sweepstakes": 14
+    },
+    {
+      "month": "2026-05",
+      "total": 739,
+      "sportsbook": 320,
+      "crypto_casinos": 171,
+      "regulation": 192,
+      "payments": 39,
+      "sweepstakes": 16
+    },
+    {
+      "month": "2026-06",
+      "total": 848,
+      "sportsbook": 448,
+      "crypto_casinos": 144,
+      "regulation": 199,
+      "payments": 47,
+      "sweepstakes": 10
+    },
+    {
+      "month": "2026-07",
+      "total": 881,
+      "sportsbook": 451,
+      "crypto_casinos": 145,
+      "regulation": 221,
+      "payments": 55,
+      "sweepstakes": 8
+    },
+    {
+      "month": "2026-08",
+      "total": 939,
+      "sportsbook": 474,
+      "crypto_casinos": 144,
+      "regulation": 223,
+      "payments": 75,
+      "sweepstakes": 20
+    },
+    {
+      "month": "2026-09",
+      "total": 1728,
+      "sportsbook": 574,
+      "crypto_casinos": 231,
+      "regulation": 252,
+      "payments": 657,
+      "sweepstakes": 9
+    },
+    {
+      "month": "2026-10",
+      "total": 1840,
+      "sportsbook": 590,
+      "crypto_casinos": 212,
+      "regulation": 243,
+      "payments": 771,
+      "sweepstakes": 24
+    },
+    {
+      "month": "2026-11",
+      "total": 3394,
+      "sportsbook": 767,
+      "crypto_casinos": 684,
+      "regulation": 538,
+      "payments": 1372,
+      "sweepstakes": 20
+    },
+    {
+      "month": "2026-12",
+      "total": 37,
+      "sportsbook": 10,
+      "crypto_casinos": 14,
+      "regulation": 0,
+      "payments": 10,
+      "sweepstakes": 0
+    }
+  ],
+  "topTopics": [
+    {
+      "topic": "Market Intelligence",
+      "count": 18039
+    },
+    {
+      "topic": "Sportsbook",
+      "count": 12115
+    },
+    {
+      "topic": "Sports Betting",
+      "count": 11697
+    },
+    {
+      "topic": "Compliance",
+      "count": 6272
+    },
+    {
+      "topic": "Crypto Casinos",
+      "count": 6078
+    },
+    {
+      "topic": "iGaming",
+      "count": 6039
+    },
+    {
+      "topic": "Regulation",
+      "count": 5918
+    },
+    {
+      "topic": "Licensing",
+      "count": 5894
+    },
+    {
+      "topic": "Payments",
+      "count": 5429
+    },
+    {
+      "topic": "Settlement",
+      "count": 5414
+    },
+    {
+      "topic": "Crypto Infrastructure",
+      "count": 4810
+    },
+    {
+      "topic": "Web3 Infrastructure",
+      "count": 606
+    },
+    {
+      "topic": "Micro-Betting",
+      "count": 404
+    },
+    {
+      "topic": "Sweepstakes",
+      "count": 372
+    },
+    {
+      "topic": "Social Gaming",
+      "count": 362
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/favicon.ico"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/datasets/igaming-market-trends/#webpage",
+        "url": "https://cryptocasinomedia.com/datasets/igaming-market-trends/",
+        "name": "Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia",
+        "description": "Monthly B2B publication velocity across 30,011 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://cryptocasinomedia.com/datasets/igaming-market-trends/#dataset",
+        "name": "Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia",
+        "description": "Monthly B2B publication velocity across 30,011 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
+        "url": "https://cryptocasinomedia.com/datasets/igaming-market-trends/",
+        "dateModified": "2026-12-10T15:06:16Z",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/markdown",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -404,6 +404,7 @@ def renderFooter():
                                 <li><a href="/sweepstakes" class="hover:text-white transition-colors">Sweepstakes</a></li>
                                 <li><a href="/industry/crypto" class="hover:text-white transition-colors">Crypto Industry</a></li>
                                 <li><a href="/industry/igaming" class="hover:text-white transition-colors">iGaming Industry</a></li>
+                                <li><a href="/datasets/" class="hover:text-white transition-colors">Industry Data &amp; Statistics</a></li>
                             </ul>
                         </div>
                         <div>
@@ -3525,6 +3526,9 @@ for root, dirs, files in os.walk(output_base_dir):
         with open(json_path, "w", encoding="utf-8") as jf:
             json.dump(payload, jf, indent=2, ensure_ascii=False)
         extra_json_generated += 1
+
+from generate_datasets import build_all_datasets
+build_all_datasets()
 
 from generate_markdown import generate_all_markdown
 md_count, md_link_count = generate_all_markdown(output_base_dir)

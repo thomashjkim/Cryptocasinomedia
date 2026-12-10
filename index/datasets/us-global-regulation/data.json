@@ -1,0 +1,524 @@
+{
+  "url": "https://cryptocasinomedia.com/datasets/us-global-regulation/",
+  "jsonUrl": "https://cryptocasinomedia.com/datasets/us-global-regulation/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/datasets/us-global-regulation/index.md",
+  "csvUrl": "https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv",
+  "title": "US 51-State & Global iGaming Regulatory Momentum Index (2026) — CryptoCasinoMedia",
+  "description": "Regulatory announcement volume across global jurisdictions (UKGC, MGA, Curacao, MiCA, Brazil, US) and 51-state US legal tracker.",
+  "updatedAt": "2026-12-10T15:06:16Z",
+  "totalArticles": 30011,
+  "regulatoryJurisdictions": [
+    {
+      "jurisdiction": "US State Regulators (NJ / PA / MI / NY / etc.)",
+      "mentions": 2690,
+      "sharePct": 8.96
+    },
+    {
+      "jurisdiction": "Brazil / LATAM Regulation",
+      "mentions": 1578,
+      "sharePct": 5.26
+    },
+    {
+      "jurisdiction": "UK Gambling Commission (UKGC)",
+      "mentions": 383,
+      "sharePct": 1.28
+    },
+    {
+      "jurisdiction": "Sweepstakes & Dual-Currency Oversight",
+      "mentions": 377,
+      "sharePct": 1.26
+    },
+    {
+      "jurisdiction": "Curacao (GCB / LOK Reform)",
+      "mentions": 360,
+      "sharePct": 1.2
+    },
+    {
+      "jurisdiction": "Ontario / Canada (AGCO / iGO)",
+      "mentions": 233,
+      "sharePct": 0.78
+    },
+    {
+      "jurisdiction": "Malta Gaming Authority (MGA)",
+      "mentions": 140,
+      "sharePct": 0.47
+    },
+    {
+      "jurisdiction": "EU MiCA & European Compliance",
+      "mentions": 125,
+      "sharePct": 0.42
+    }
+  ],
+  "usStateSummary": {
+    "Online Casino Restricted": 44,
+    "Sports Betting Restricted": 10,
+    "Sweepstakes Permitted": 33,
+    "Sports Betting Legal": 41,
+    "Sweepstakes Restricted": 18,
+    "Online Casino Legal": 7
+  },
+  "usStates": [
+    {
+      "state": "Alabama",
+      "code": "AL",
+      "online_casino": "Unauthorized / Prohibited",
+      "sports_betting": "Unauthorized / Prohibited",
+      "sweepstakes": "Available (Standard promotional rules under Ala. Code § 13A-12-20)",
+      "url": "https://cryptocasinomedia.com/regulation/us/alabama/"
+    },
+    {
+      "state": "Alaska",
+      "code": "AK",
+      "online_casino": "Unauthorized / Prohibited",
+      "sports_betting": "Unauthorized / Prohibited",
+      "sweepstakes": "Available (Standard AMOE required under Alaska Stat. § 11.66.200)",
+      "url": "https://cryptocasinomedia.com/regulation/us/alaska/"
+    },
+    {
+      "state": "Arizona",
+      "code": "AZ",
+      "online_casino": "Unauthorized / Prohibited (Tribal retail gaming only)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under A.R.S. § 5-1301)",
+      "sweepstakes": "Available (Standard promotional compliance under A.R.S. § 13-3301)",
+      "url": "https://cryptocasinomedia.com/regulation/us/arizona/"
+    },
+    {
+      "state": "Arkansas",
+      "code": "AR",
+      "online_casino": "Unauthorized (Retail casino gaming authorized at 3 commercial casinos)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under Rule 14)",
+      "sweepstakes": "Available (Standard promotional models under Ark. Code Ann. § 5-66-101)",
+      "url": "https://cryptocasinomedia.com/regulation/us/arkansas/"
+    },
+    {
+      "state": "California",
+      "code": "CA",
+      "online_casino": "Unauthorized / Illegal (Cal. Penal Code § 337a)",
+      "sports_betting": "Unauthorized / Illegal (Cal. Penal Code § 337a)",
+      "sweepstakes": "Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o)",
+      "url": "https://cryptocasinomedia.com/regulation/us/california/"
+    },
+    {
+      "state": "Colorado",
+      "code": "CO",
+      "online_casino": "Unauthorized (Retail commercial gaming in Black Hawk, Central City, Cripple Creek only)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under C.R.S. § 44-30-1501)",
+      "sweepstakes": "Available (Standard promotional sweepstakes under C.R.S. § 18-10-102)",
+      "url": "https://cryptocasinomedia.com/regulation/us/colorado/"
+    },
+    {
+      "state": "Connecticut",
+      "code": "CT",
+      "online_casino": "Legal & Regulated (Operational via Mashantucket Pequot & Mohegan tribal agreements under C.G.S. § 12-850)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under C.G.S. § 12-850)",
+      "sweepstakes": "Restricted / Active Scrutiny (DCP Gaming Division regulatory monitoring)",
+      "url": "https://cryptocasinomedia.com/regulation/us/connecticut/"
+    },
+    {
+      "state": "Delaware",
+      "code": "DE",
+      "online_casino": "Legal & Regulated (Delaware Lottery / BetRivers monopoly under 29 Del. C. § 4826)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under Delaware Lottery)",
+      "sweepstakes": "Restricted / Operator Self-Exclusion (Operators restrict dual-currency play due to lottery monopoly)",
+      "url": "https://cryptocasinomedia.com/regulation/us/delaware/"
+    },
+    {
+      "state": "District of Columbia",
+      "code": "DC",
+      "online_casino": "Unauthorized / Prohibited",
+      "sports_betting": "Legal & Operational (Mobile & Retail under D.C. Code § 36-621.01)",
+      "sweepstakes": "Available (Standard promotional sweepstakes under D.C. Code § 22-1701)",
+      "url": "https://cryptocasinomedia.com/regulation/us/district-of-columbia/"
+    },
+    {
+      "state": "Florida",
+      "code": "FL",
+      "online_casino": "Unauthorized (Seminole Tribe operates monopoly retail casino gaming under 2021 Compact)",
+      "sports_betting": "Legal & Operational (Exclusive monopoly to Seminole Tribe / Hard Rock Bet under 2021 Compact)",
+      "sweepstakes": "Active Enforcement / High Risk (Fla. Stat. § 849.094 requires registration for prize values >k; FGCC enforcement scrutiny)",
+      "url": "https://cryptocasinomedia.com/regulation/us/florida/"
+    },
+    {
+      "state": "Georgia",
+      "code": "GA",
+      "online_casino": "Unauthorized / Prohibited",
+      "sports_betting": "Unauthorized / Prohibited (Constitutional restriction; legislative proposals failed)",
+      "sweepstakes": "Active Enforcement / High Risk (O.C.G.A. § 16-12-20; AG review of promotional coin models)",
+      "url": "https://cryptocasinomedia.com/regulation/us/georgia/"
+    },
+    {
+      "state": "Hawaii",
+      "code": "HI",
+      "online_casino": "Unauthorized / Strictly Prohibited (Complete constitutional and statutory gambling ban)",
+      "sports_betting": "Unauthorized / Strictly Prohibited",
+      "sweepstakes": "Restricted / High Scrutiny (HRS § 712-1220; stringent anti-lottery and gambling prohibitions)",
+      "url": "https://cryptocasinomedia.com/regulation/us/hawaii/"
+    },
+    {
+      "state": "Idaho",
+      "code": "ID",
+      "online_casino": "Unauthorized / Strictly Prohibited (Idaho Const. Art. III § 20)",
+      "sports_betting": "Unauthorized / Strictly Prohibited",
+      "sweepstakes": "Prohibited (Explicit constitutional ban excludes dual-currency casino sweepstakes under Idaho Code § 18-3801)",
+      "url": "https://cryptocasinomedia.com/regulation/us/idaho/"
+    },
+    {
+      "state": "Illinois",
+      "code": "IL",
+      "online_casino": "Unauthorized (Retail casino gaming authorized; iGaming legislation pending)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under 230 ILCS 45/)",
+      "sweepstakes": "Available (Standard promotional rules under 720 ILCS 5/28-1)",
+      "url": "https://cryptocasinomedia.com/regulation/us/illinois/"
+    },
+    {
+      "state": "Indiana",
+      "code": "IN",
+      "online_casino": "Unauthorized / Prohibited under IC 4-33 & IC 4-35",
+      "sports_betting": "Legal & Operational (Mobile & Retail under IC 4-38)",
+      "sweepstakes": "Prohibited (House Bill 1052 effective July 1, 2026 explicitly prohibits dual-currency online sweepstakes casinos; penalties up to k)",
+      "url": "https://cryptocasinomedia.com/regulation/us/indiana/"
+    },
+    {
+      "state": "Iowa",
+      "code": "IA",
+      "online_casino": "Unauthorized (Retail commercial & tribal casinos operational)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under Iowa Code § 99F.4)",
+      "sweepstakes": "Available (Standard promotional rules under Iowa Code § 725.12)",
+      "url": "https://cryptocasinomedia.com/regulation/us/iowa/"
+    },
+    {
+      "state": "Kansas",
+      "code": "KS",
+      "online_casino": "Unauthorized (State-owned commercial casinos & tribal gaming operational)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under K.S.A. § 74-8836)",
+      "sweepstakes": "Available (Standard promotional sweepstakes under K.S.A. § 21-6403)",
+      "url": "https://cryptocasinomedia.com/regulation/us/kansas/"
+    },
+    {
+      "state": "Kentucky",
+      "code": "KY",
+      "online_casino": "Unauthorized / Prohibited",
+      "sports_betting": "Legal & Operational (Mobile & Retail under KRS Chapter 230)",
+      "sweepstakes": "Active Enforcement / High Risk (KRS § 528.010; aggressive domain seizure litigation history)",
+      "url": "https://cryptocasinomedia.com/regulation/us/kentucky/"
+    },
+    {
+      "state": "Louisiana",
+      "code": "LA",
+      "online_casino": "Unauthorized (Retail commercial riverboat, land-based, and tribal casinos operational)",
+      "sports_betting": "Legal & Operational (Mobile & Retail in 55 of 64 parishes under La. R.S. § 27:601)",
+      "sweepstakes": "Active Enforcement / High Risk (La. R.S. § 14:90; strict statutory definitions of illegal gambling)",
+      "url": "https://cryptocasinomedia.com/regulation/us/louisiana/"
+    },
+    {
+      "state": "Maine",
+      "code": "ME",
+      "online_casino": "Unauthorized / Prohibited",
+      "sports_betting": "Legal & Operational (Mobile operated via Wabanaki Nations under 8 M.R.S. § 1201)",
+      "sweepstakes": "Available (Standard promotional rules under 17 M.R.S. § 1831)",
+      "url": "https://cryptocasinomedia.com/regulation/us/maine/"
+    },
+    {
+      "state": "Maryland",
+      "code": "MD",
+      "online_casino": "Unauthorized (Retail commercial casinos operational; iGaming referendum pending)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under Md. Code Ann., State Gov't § 9-1E-01)",
+      "sweepstakes": "Available (Standard promotional sweepstakes under Md. Code Ann., Crim. Law § 12-101)",
+      "url": "https://cryptocasinomedia.com/regulation/us/maryland/"
+    },
+    {
+      "state": "Massachusetts",
+      "code": "MA",
+      "online_casino": "Unauthorized (Commercial resort casinos & slots parlor operational)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under M.G.L. c. 23N)",
+      "sweepstakes": "Available (Standard promotional rules under M.G.L. c. 271 § 7)",
+      "url": "https://cryptocasinomedia.com/regulation/us/massachusetts/"
+    },
+    {
+      "state": "Michigan",
+      "code": "MI",
+      "online_casino": "Legal & Regulated (Lawful Internet Gaming Act, MCL 432.301 et seq.)",
+      "sports_betting": "Legal & Regulated (Lawful Sports Betting Act, MCL 432.401 et seq.)",
+      "sweepstakes": "Prohibited (MGCB cease-and-desist enforcement against unlicensed dual-currency operators under MCL § 750.372)",
+      "url": "https://cryptocasinomedia.com/regulation/us/michigan/"
+    },
+    {
+      "state": "Minnesota",
+      "code": "MN",
+      "online_casino": "Unauthorized / Prohibited (Tribal retail casinos only)",
+      "sports_betting": "Unauthorized / Prohibited",
+      "sweepstakes": "Available (Standard promotional rules under Minn. Stat. § 609.75)",
+      "url": "https://cryptocasinomedia.com/regulation/us/minnesota/"
+    },
+    {
+      "state": "Mississippi",
+      "code": "MS",
+      "online_casino": "Unauthorized (Commercial riverboat/land-based and tribal casinos operational)",
+      "sports_betting": "Legal (Retail on casino premises only; statewide mobile unauthorized under Miss. Code Ann. § 75-76-89)",
+      "sweepstakes": "Available (Standard promotional sweepstakes under Miss. Code Ann. § 97-33-1)",
+      "url": "https://cryptocasinomedia.com/regulation/us/mississippi/"
+    },
+    {
+      "state": "Missouri",
+      "code": "MO",
+      "online_casino": "Unauthorized (Commercial riverboat casinos operational)",
+      "sports_betting": "Legal (Amendment 2 approved by voters Nov 2024; implementation underway under MGC)",
+      "sweepstakes": "Available (Standard promotional rules under Mo. Rev. Stat. § 572.010)",
+      "url": "https://cryptocasinomedia.com/regulation/us/missouri/"
+    },
+    {
+      "state": "Montana",
+      "code": "MT",
+      "online_casino": "Unauthorized / Prohibited",
+      "sports_betting": "Legal & Operational (Lottery-operated Sports Bet Montana at licensed retailers under MCA § 23-5-801)",
+      "sweepstakes": "Prohibited (Explicit statutory definitions exclude dual-currency sweepstakes casinos under Mont. Code Ann. § 23-5-112)",
+      "url": "https://cryptocasinomedia.com/regulation/us/montana/"
+    },
+    {
+      "state": "Nebraska",
+      "code": "NE",
+      "online_casino": "Unauthorized (Retail racinos operational under Initiative 430)",
+      "sports_betting": "Legal (Retail at licensed racinos only; mobile unauthorized under Neb. Rev. Stat. § 9-1101)",
+      "sweepstakes": "Available (Standard promotional rules under Neb. Rev. Stat. § 28-1101)",
+      "url": "https://cryptocasinomedia.com/regulation/us/nebraska/"
+    },
+    {
+      "state": "Nevada",
+      "code": "NV",
+      "online_casino": "Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital)",
+      "sports_betting": "Legal & Operational (Mobile requires in-person retail registration under NRS 463)",
+      "sweepstakes": "Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425)",
+      "url": "https://cryptocasinomedia.com/regulation/us/nevada/"
+    },
+    {
+      "state": "New Hampshire",
+      "code": "NH",
+      "online_casino": "Unauthorized / Prohibited (Charitable gaming facilities operational)",
+      "sports_betting": "Legal & Operational (Exclusive mobile lottery partnership with DraftKings under RSA 284:41)",
+      "sweepstakes": "Available (Standard promotional rules under RSA 647:2)",
+      "url": "https://cryptocasinomedia.com/regulation/us/new-hampshire/"
+    },
+    {
+      "state": "New Jersey",
+      "code": "NJ",
+      "online_casino": "Legal & Regulated (Comprehensive real-money iGaming under N.J.S.A. 5:12-1 et seq.)",
+      "sports_betting": "Legal & Regulated (Mobile & Retail under N.J.S.A. 5:12A-1 et seq.)",
+      "sweepstakes": "Restricted / High Scrutiny (DGE regulatory oversight; licensed real-money operators compete directly)",
+      "url": "https://cryptocasinomedia.com/regulation/us/new-jersey/"
+    },
+    {
+      "state": "New Mexico",
+      "code": "NM",
+      "online_casino": "Unauthorized / Prohibited (Tribal retail casinos operational under compacts)",
+      "sports_betting": "Legal (Tribal retail on sovereign lands under tribal-state gaming compacts; mobile unauthorized)",
+      "sweepstakes": "Available (Standard promotional sweepstakes under NMSA § 30-19-1)",
+      "url": "https://cryptocasinomedia.com/regulation/us/new-mexico/"
+    },
+    {
+      "state": "New York",
+      "code": "NY",
+      "online_casino": "Unauthorized / Prohibited under state law",
+      "sports_betting": "Legal & Operational (Mobile & Retail under N.Y. PML § 1367)",
+      "sweepstakes": "Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited)",
+      "url": "https://cryptocasinomedia.com/regulation/us/new-york/"
+    },
+    {
+      "state": "North Carolina",
+      "code": "NC",
+      "online_casino": "Unauthorized (Tribal retail casinos operational)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under N.C.G.S. § 18C-901)",
+      "sweepstakes": "Active Enforcement / High Risk (N.C.G.S. § 14-306.4 bans electronic machines promoting sweepstakes; AG scrutiny)",
+      "url": "https://cryptocasinomedia.com/regulation/us/north-carolina/"
+    },
+    {
+      "state": "North Dakota",
+      "code": "ND",
+      "online_casino": "Unauthorized / Prohibited (Charitable and tribal gaming operational)",
+      "sports_betting": "Legal (Tribal retail only; statewide mobile unauthorized)",
+      "sweepstakes": "Available (Standard promotional rules under N.D.C.C. § 12.1-28-01)",
+      "url": "https://cryptocasinomedia.com/regulation/us/north-dakota/"
+    },
+    {
+      "state": "Ohio",
+      "code": "OH",
+      "online_casino": "Unauthorized (Retail commercial casinos and racinos operational)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under O.R.C. § 3775.01)",
+      "sweepstakes": "Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices)",
+      "url": "https://cryptocasinomedia.com/regulation/us/ohio/"
+    },
+    {
+      "state": "Oklahoma",
+      "code": "OK",
+      "online_casino": "Unauthorized / Prohibited (Major tribal retail casino market under compacts)",
+      "sports_betting": "Unauthorized / Prohibited (Compact negotiation disputes ongoing)",
+      "sweepstakes": "Pending Implementation / High Scrutiny (21 O.S. § 941; statutory clarity bills pending)",
+      "url": "https://cryptocasinomedia.com/regulation/us/oklahoma/"
+    },
+    {
+      "state": "Oregon",
+      "code": "OR",
+      "online_casino": "Unauthorized (Tribal retail casinos operational)",
+      "sports_betting": "Legal & Operational (Oregon Lottery monopoly via DraftKings under ORS 461.215)",
+      "sweepstakes": "Available (Standard promotional rules under ORS 167.117)",
+      "url": "https://cryptocasinomedia.com/regulation/us/oregon/"
+    },
+    {
+      "state": "Pennsylvania",
+      "code": "PA",
+      "online_casino": "Legal & Regulated (Comprehensive real-money iGaming under 4 Pa.C.S. § 1101 et seq.)",
+      "sports_betting": "Legal & Regulated (Mobile & Retail under 4 Pa.C.S. § 13C01 et seq.)",
+      "sweepstakes": "Restricted / High Scrutiny (PGCB regulatory oversight; licensed real-money operators compete directly)",
+      "url": "https://cryptocasinomedia.com/regulation/us/pennsylvania/"
+    },
+    {
+      "state": "Rhode Island",
+      "code": "RI",
+      "online_casino": "Legal & Regulated (State lottery monopoly via Bally's under R.I. Gen. Laws § 42-61.2-1)",
+      "sports_betting": "Legal & Operational (State lottery monopoly via Sportsbook Rhode Island)",
+      "sweepstakes": "Available (Standard promotional rules under R.I. Gen. Laws § 11-19-1)",
+      "url": "https://cryptocasinomedia.com/regulation/us/rhode-island/"
+    },
+    {
+      "state": "South Carolina",
+      "code": "SC",
+      "online_casino": "Unauthorized / Strictly Prohibited",
+      "sports_betting": "Unauthorized / Strictly Prohibited",
+      "sweepstakes": "Restricted / High Scrutiny (S.C. Code Ann. § 16-19-10; severe anti-gambling statutes)",
+      "url": "https://cryptocasinomedia.com/regulation/us/south-carolina/"
+    },
+    {
+      "state": "South Dakota",
+      "code": "SD",
+      "online_casino": "Unauthorized (Retail casino gaming in Deadwood and on sovereign tribal lands)",
+      "sports_betting": "Legal (Retail on Deadwood casino premises only; statewide mobile unauthorized under SDCL § 42-7B-68)",
+      "sweepstakes": "Available (Standard promotional rules under SDCL § 22-25-1)",
+      "url": "https://cryptocasinomedia.com/regulation/us/south-dakota/"
+    },
+    {
+      "state": "Tennessee",
+      "code": "TN",
+      "online_casino": "Unauthorized / Prohibited under T.C.A. § 39-17-501",
+      "sports_betting": "Legal & Operational (Mobile only under T.C.A. § 4-49-101; no retail casinos)",
+      "sweepstakes": "Prohibited (SB 2136 / HB 1885 enacted May 2026 explicitly bans online dual-currency sweepstakes casinos; AG Skrmetti issued cease-and-desists to ~40 operators)",
+      "url": "https://cryptocasinomedia.com/regulation/us/tennessee/"
+    },
+    {
+      "state": "Texas",
+      "code": "TX",
+      "online_casino": "Unauthorized / Prohibited (Texas Penal Code § 47.01)",
+      "sports_betting": "Unauthorized / Prohibited (Legislative proposals pending next biennial session in 2027)",
+      "sweepstakes": "Available (Standard promotional rules under Tex. Bus. & Com. Code § 621.001; Tex. Penal Code § 47.01)",
+      "url": "https://cryptocasinomedia.com/regulation/us/texas/"
+    },
+    {
+      "state": "Utah",
+      "code": "UT",
+      "online_casino": "Unauthorized / Strictly Prohibited (Complete constitutional and statutory ban under Utah Const. Art. VI § 27)",
+      "sports_betting": "Unauthorized / Strictly Prohibited",
+      "sweepstakes": "Prohibited (Utah Code § 76-10-1102; explicit constitutional ban prohibits all gambling and simulated sweepstakes with prizes)",
+      "url": "https://cryptocasinomedia.com/regulation/us/utah/"
+    },
+    {
+      "state": "Vermont",
+      "code": "VT",
+      "online_casino": "Unauthorized / Prohibited",
+      "sports_betting": "Legal & Operational (Mobile only under 31 V.S.A. § 1301)",
+      "sweepstakes": "Available (Standard promotional rules under 13 V.S.A. § 2141)",
+      "url": "https://cryptocasinomedia.com/regulation/us/vermont/"
+    },
+    {
+      "state": "Virginia",
+      "code": "VA",
+      "online_casino": "Unauthorized (Retail commercial casinos authorized in select host cities)",
+      "sports_betting": "Legal & Operational (Mobile & Retail under Va. Code § 58.1-4030)",
+      "sweepstakes": "Available (Standard promotional rules under Va. Code § 18.2-325)",
+      "url": "https://cryptocasinomedia.com/regulation/us/virginia/"
+    },
+    {
+      "state": "Washington",
+      "code": "WA",
+      "online_casino": "Unauthorized / Strictly Prohibited (RCW 9.46.240 classifies transmission of online gambling information as a Class C felony)",
+      "sports_betting": "Legal (Tribal retail on sovereign tribal lands only; statewide mobile unauthorized under RCW 9.46.0368)",
+      "sweepstakes": "Prohibited (Explicit statutory prohibitions under RCW 9.46.240 ban online chance games; operators universally geoblock Washington)",
+      "url": "https://cryptocasinomedia.com/regulation/us/washington/"
+    },
+    {
+      "state": "West Virginia",
+      "code": "WV",
+      "online_casino": "Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.)",
+      "sports_betting": "Legal & Regulated (Mobile & Retail under W. Va. Code § 29-22D-1 et seq.)",
+      "sweepstakes": "Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly)",
+      "url": "https://cryptocasinomedia.com/regulation/us/west-virginia/"
+    },
+    {
+      "state": "Wisconsin",
+      "code": "WI",
+      "online_casino": "Unauthorized (Tribal retail casinos operational under compacts)",
+      "sports_betting": "Legal (Tribal retail on sovereign lands under amended compacts; statewide commercial mobile unauthorized)",
+      "sweepstakes": "Available (Standard promotional rules under Wis. Stat. § 945.01)",
+      "url": "https://cryptocasinomedia.com/regulation/us/wisconsin/"
+    },
+    {
+      "state": "Wyoming",
+      "code": "WY",
+      "online_casino": "Unauthorized (Tribal retail gaming operational)",
+      "sports_betting": "Legal & Operational (Mobile only under Wyo. Stat. Ann. § 11-25-101; first state to expressly authorize cryptocurrency deposits via conversion)",
+      "sweepstakes": "Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101)",
+      "url": "https://cryptocasinomedia.com/regulation/us/wyoming/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/favicon.ico"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/datasets/us-global-regulation/#webpage",
+        "url": "https://cryptocasinomedia.com/datasets/us-global-regulation/",
+        "name": "US 51-State & Global iGaming Regulatory Momentum Index (2026) — CryptoCasinoMedia",
+        "description": "Regulatory announcement volume across global jurisdictions (UKGC, MGA, Curacao, MiCA, Brazil, US) and 51-state US legal tracker.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://cryptocasinomedia.com/datasets/us-global-regulation/#dataset",
+        "name": "US 51-State & Global iGaming Regulatory Momentum Index (2026) — CryptoCasinoMedia",
+        "description": "Regulatory announcement volume across global jurisdictions (UKGC, MGA, Curacao, MiCA, Brazil, US) and 51-state US legal tracker.",
+        "url": "https://cryptocasinomedia.com/datasets/us-global-regulation/",
+        "dateModified": "2026-12-10T15:06:16Z",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/us-global-regulation/data.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/markdown",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/us-global-regulation/index.md"
+          }
+        ]
+      }
+    ]
+  }
+}
