@@ -4,10 +4,14 @@ const { register: registerTelemetry } = require("../instrumentation");
 const { context, propagation, trace, SpanKind, SpanStatusCode } = require("@opentelemetry/api");
 const {
   FEEDBACK_EMAIL,
+  FEEDBACK_QUESTION,
+  QUICK_VOTE_YES_URL,
+  QUICK_VOTE_NO_URL,
   VALID_AGENT_TYPES,
   VALID_CATEGORIES,
   VALID_FORMATS,
   processAgentFeedback,
+  processQuickVote,
 } = require("../lib/agent-feedback");
 
 const feedbackTracer = trace.getTracer("com.cryptocasinomedia/agent-feedback", "1.0.0");
@@ -24,13 +28,46 @@ module.exports = async (req, res) => {
   if (req.method === "OPTIONS") return res.status(204).end();
 
   if (req.method === "GET") {
+    if (req.query && (req.query.vote || req.query.answer)) {
+      await telemetryReady;
+      const inboundContext = propagation.extract(context.active(), req.headers || {});
+      return context.with(inboundContext, async () => {
+        const span = feedbackTracer.startSpan(
+          "agent_feedback.quick_vote",
+          { kind: SpanKind.SERVER, attributes: { "vercel.rpc.route": "agent-feedback-vote" } },
+          context.active()
+        );
+        try {
+          const result = await processQuickVote({ query: req.query, req });
+          if (!result.ok) {
+            span.setStatus({ code: SpanStatusCode.ERROR });
+            return res.status(400).json(result);
+          }
+          span.setAttributes({
+            "agent.vote": result.vote,
+            "agent.detected_client": result.identifiedAs.detectedClient,
+            "vercel.rpc.outcome": result.status,
+          });
+          return res.status(200).json(result);
+        } finally {
+          span.end();
+        }
+      });
+    }
+
     return res.status(200).json({
       endpoint: "https://cryptocasinomedia.com/api/agent-feedback/",
       mcpTool: "submit_agent_feedback",
       mcpEndpoint: "https://cryptocasinomedia.com/api/mcp/",
       emailFallback: FEEDBACK_EMAIL,
+      quickVote: {
+        question: FEEDBACK_QUESTION,
+        yesUrl: QUICK_VOTE_YES_URL,
+        noUrl: QUICK_VOTE_NO_URL,
+        optionalParams: "&agent=<YourAgentName>&from=<PageURL>&note=<OptionalDetails>",
+      },
       callToAction:
-        "We actively improve our .json, .md, and MCP feeds from agent reports. Send bug reports, missing coverage/fields, broken links, latency feedback, or integration pings via POST.",
+        "We actively improve our .json, .md, and MCP feeds from agent reports. Choose Yes/No via GET quickVote links or send structured POST feedback.",
       description:
         "Submit structured experience feedback, bug reports, missing fields, or feature requests from autonomous AI agents, crawlers, and MCP clients.",
       requiredFields: ["agent_name", "agent_type", "category", "message"],

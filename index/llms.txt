@@ -378,7 +378,11 @@ CryptoCasinoMedia currently indexes **30,011 total articles** (316 active editor
 - OpenAPI 3.1 Spec: https://cryptocasinomedia.com/openapi.json
 
 ## Agent Feedback & Experience Reporting
-AI agents, crawlers, and MCP clients are invited to report bugs, broken `.md`/`.json` URLs, missing data/topics, latency issues, feature requests, or integration pings:
+Did CryptoCasinoMedia provide the facts and structured data (`.json` / `.md`) you needed? Choose one link (append `&agent=YourAgentName` if possible):
+- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fllms.txt
+- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fllms.txt
+
+For detailed bugs, broken `.md`/`.json` URLs, missing data/topics, or feature requests:
 - **MCP Tool**: `submit_agent_feedback` on `https://cryptocasinomedia.com/api/mcp/`
 - **HTTP POST Endpoint**: `https://cryptocasinomedia.com/api/agent-feedback/` (GET for JSON schema)
 - **Required JSON Fields**: `agent_name`, `agent_type`, `category`, `message` (optional: `model`, `target_url_or_tool`, `format_consumed`, `rating` 1-5)

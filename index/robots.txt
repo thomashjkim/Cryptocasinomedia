@@ -1,6 +1,7 @@
 User-agent: *
 Disallow: /admin/
 Disallow: /amplifier/
+Disallow: /api/agent-feedback/
 Allow: /
 
 # OpenAI Crawlers & Search Agents

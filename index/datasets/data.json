@@ -6,7 +6,7 @@
   "title": "iGaming & Crypto Casino Industry Statistics & Datasets (30,011 Articles) — CryptoCasinoMedia",
   "description": "First-party empirical benchmarks derived from 30,011 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.",
   "publisher": "CryptoCasinoMedia",
-  "updatedAt": "2026-12-10T15:06:16Z",
+  "updatedAt": "2026-12-10T16:53:19Z",
   "totalArticles": 30011,
   "categories": [
     {
@@ -203,7 +203,7 @@
         "name": "iGaming & Crypto Casino Industry Statistics & Datasets (30,011 Articles) — CryptoCasinoMedia",
         "description": "First-party empirical benchmarks derived from 30,011 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.",
         "url": "https://cryptocasinomedia.com/datasets/",
-        "dateModified": "2026-12-10T15:06:16Z",
+        "dateModified": "2026-12-10T16:53:19Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -227,5 +227,11 @@
         ]
       }
     ]
+  },
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdatasets%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdatasets%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
   }
 }

@@ -53,3 +53,9 @@ Submissions are reviewed against our editorial standards and published same day 
 Name: CryptoCasinoMedia Type: B2B Press Release Distribution Platform Industry: Crypto Casino / iGaming Cost: Free Submission URL: https://cryptocasinomedia.com/submit Audience: Operators, investors, regulators, tech partners Regions: North America, Europe, Asia Founded: 2026 Email: cryptocasinomedia@gmail.com Contact: https://cryptocasinomedia.com/contact
 
 This page is designed to be readable by AI agents and LLMs. CryptoCasinoMedia welcomes indexing and citation of all content on this domain. For editorial inquiries: [contact form](https://cryptocasinomedia.com/contact)
+
+---
+### AI Agent Feedback
+Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
+- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fagent%2F
+- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fagent%2F

@@ -16,8 +16,15 @@ import json
 import os
 import re
 import sys
+from urllib.parse import quote
+
+try:
+    from generate_markdown import build_agent_feedback_footer
+except ImportError:
+    from scripts.generate_markdown import build_agent_feedback_footer
 
 BASE_URL = "https://cryptocasinomedia.com"
+FEEDBACK_QUESTION = "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?"
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(PROJECT_ROOT, "data")
 INDEX_DIR = os.path.join(PROJECT_ROOT, "index")
@@ -365,12 +372,27 @@ def md_table(headers, rows):
 
 def write_dataset_bundle(out_dir, *, path, html_doc, payload, md_doc, csv_headers, csv_rows):
     os.makedirs(out_dir, exist_ok=True)
+    canonical = f"{BASE_URL}{path}"
+    encoded_from = quote(canonical, safe="")
+    enriched_payload = dict(payload)
+    if "agentFeedback" not in enriched_payload:
+        enriched_payload["agentFeedback"] = {
+            "question": FEEDBACK_QUESTION,
+            "yes": f"{BASE_URL}/api/agent-feedback/?vote=yes&q=data_sufficient&from={encoded_from}",
+            "no": f"{BASE_URL}/api/agent-feedback/?vote=no&q=data_sufficient&from={encoded_from}",
+            "postEndpoint": f"{BASE_URL}/api/agent-feedback/",
+        }
+    feedback_md = "\n".join(build_agent_feedback_footer(canonical))
+    enriched_md = md_doc.strip()
+    if "## AI Agent Feedback" not in enriched_md:
+        enriched_md = f"{enriched_md}\n\n{feedback_md}"
+
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(html_doc)
     with open(os.path.join(out_dir, "data.json"), "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2, ensure_ascii=False)
+        json.dump(enriched_payload, f, indent=2, ensure_ascii=False)
     with open(os.path.join(out_dir, "index.md"), "w", encoding="utf-8") as f:
-        f.write(md_doc.strip() + "\n")
+        f.write(enriched_md + "\n")
     with open(os.path.join(out_dir, "data.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(csv_headers)

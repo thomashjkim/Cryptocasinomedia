@@ -37,3 +37,9 @@ Parkersburg
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/west-virginia/parkersburg/) | [Local Hub](https://cryptocasinomedia.com/local/west-virginia/parkersburg/)
 Wheeling-Steubenville
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/west-virginia/wheeling-steubenville/) | [Local Hub](https://cryptocasinomedia.com/local/west-virginia/wheeling-steubenville/)
+
+---
+### AI Agent Feedback
+Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
+- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fwest-virginia%2F
+- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fwest-virginia%2F

@@ -5,7 +5,7 @@
   "csvUrl": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv",
   "title": "Crypto Casino Payment Rails & Stablecoin Adoption Benchmark (2026) — CryptoCasinoMedia",
   "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 30,011 B2B articles.",
-  "updatedAt": "2026-12-10T15:06:16Z",
+  "updatedAt": "2026-12-10T16:53:19Z",
   "totalArticles": 30011,
   "paymentRails": [
     {
@@ -94,7 +94,7 @@
         "name": "Crypto Casino Payment Rails & Stablecoin Adoption Benchmark (2026) — CryptoCasinoMedia",
         "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 30,011 B2B articles.",
         "url": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/",
-        "dateModified": "2026-12-10T15:06:16Z",
+        "dateModified": "2026-12-10T16:53:19Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -118,5 +118,11 @@
         ]
       }
     ]
+  },
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdatasets%2Fcrypto-payment-rails%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdatasets%2Fcrypto-payment-rails%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
   }
 }
