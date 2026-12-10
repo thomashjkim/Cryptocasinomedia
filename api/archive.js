@@ -207,7 +207,7 @@ function renderHtml(a) {
             <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-4">${escHtml(a.title)}</h1>
             <p class="text-lg text-gray-600 leading-relaxed mb-6">${escHtml(desc)}</p>
             <figure class="mb-8 border border-gray-200 bg-gray-50 p-1">
-                <img src="${escHtml(imgUrl)}" alt="${escHtml(a.title)}" fetchpriority="high" class="h-auto mx-auto" style="display:block;width:auto;max-width:100%;height:auto;max-height:540px;" />
+                <img src="${escHtml(imgUrl)}" alt="${escHtml(a.title)}" fetchpriority="high" class="h-auto mx-auto" style="display:block;width:auto;max-width:100%;height:auto;max-height:460px;object-fit:contain;" />
                 <figcaption class="text-[12px] text-gray-500 mt-2 px-2 pb-1 flex flex-col sm:flex-row sm:justify-between gap-1 border-t border-gray-100 pt-2">
                     <span><strong>Caption:</strong> ${escHtml(a.title)}</span>
                     <span class="text-gray-400 shrink-0">Source: ${escHtml(sourceName)}</span>

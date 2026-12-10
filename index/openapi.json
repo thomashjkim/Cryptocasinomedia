@@ -3,7 +3,7 @@
   "info": {
     "title": "CryptoCasinoMedia Newsroom & Agent Intelligence API",
     "version": "1.1.0",
-    "description": "Public machine-readable API and Streamable HTTP MCP interface for searching, retrieving, and submitting B2B crypto casino and iGaming press releases across 20,000+ indexed articles.",
+    "description": "Public machine-readable API and Streamable HTTP MCP interface for searching, retrieving, and submitting B2B crypto casino and iGaming press releases across 30,000+ indexed articles.",
     "contact": {
       "name": "CryptoCasinoMedia Editorial Desk",
       "email": "cryptocasinomedia@gmail.com",
@@ -62,7 +62,7 @@
     "/press-releases/{slug}/data.json": {
       "get": {
         "operationId": "getArticleJson",
-        "summary": "Retrieve full structured JSON and Schema.org metadata for any of the 20,000+ press releases",
+        "summary": "Retrieve full structured JSON and Schema.org metadata for any of the 30,000+ press releases",
         "parameters": [
           {
             "name": "slug",

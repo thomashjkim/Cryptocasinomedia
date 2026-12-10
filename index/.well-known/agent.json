@@ -1,7 +1,7 @@
 {
   "protocolVersion": "0.2.0",
   "name": "CryptoCasinoMedia Newsroom Agent",
-  "description": "Independent B2B crypto casino, sportsbook, payments, sweepstakes, and iGaming regulatory intelligence publisher indexing 20,000+ structured press releases and industry reports.",
+  "description": "Independent B2B crypto casino, sportsbook, payments, sweepstakes, and iGaming regulatory intelligence publisher indexing 30,000+ structured press releases and industry reports.",
   "url": "https://cryptocasinomedia.com/api/mcp/",
   "provider": {
     "organization": "CryptoCasinoMedia",
@@ -36,7 +36,7 @@
     {
       "id": "search_articles",
       "name": "Search Crypto Casino & iGaming News",
-      "description": "Search 20,000+ indexed press releases and reports by keyword, operator, jurisdiction, or vertical.",
+      "description": "Search 30,000+ indexed press releases and reports by keyword, operator, jurisdiction, or vertical.",
       "tags": ["crypto-casinos", "igaming", "sportsbook", "regulation", "payments", "sweepstakes"],
       "examples": [
         "Search latest Curacao gaming licensing updates",

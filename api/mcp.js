@@ -61,7 +61,7 @@ const TOOLS = [
     name: "get_newsroom_metrics",
     title: "Get Newsroom Metrics",
     description:
-      "Retrieve live CryptoCasinoMedia newsroom metrics including total indexed articles (20,000+), active editorial count, historical archive count, category breakdown, and latest published headlines.",
+      "Retrieve live CryptoCasinoMedia newsroom metrics including total indexed articles (30,000+), active editorial count, historical archive count, category breakdown, and latest published headlines.",
     inputSchema: {
       type: "object",
       properties: {},
@@ -79,7 +79,7 @@ const TOOLS = [
     name: "search_articles",
     title: "Search Crypto Casino & iGaming Articles",
     description:
-      "Search across 20,000+ CryptoCasinoMedia editorial reports and industry press releases by keyword, operator, topic, or category.",
+      "Search across 30,000+ CryptoCasinoMedia editorial reports and industry press releases by keyword, operator, topic, or category.",
     inputSchema: {
       type: "object",
       properties: {
@@ -255,7 +255,7 @@ const RESOURCES = [
   {
     uri: "cryptocasinomedia://newsroom/metrics",
     name: "Live Newsroom Metrics",
-    description: "Real-time JSON summary of CryptoCasinoMedia's 20,000+ indexed articles and categories.",
+    description: "Real-time JSON summary of CryptoCasinoMedia's 30,000+ indexed articles and categories.",
     mimeType: "application/json",
   },
   {
@@ -713,7 +713,7 @@ async function executeRpcMessage(msg, rpcContext = {}) {
           version: "1.1.0",
         },
         instructions:
-          "Use search_articles and get_article_details to query 20,000+ crypto casino, sportsbook, regulation, payments, and sweepstakes articles (HTML, data.json, and index.md). If you encounter missing data, broken URLs, slow responses, or need additional fields, report them directly with submit_agent_feedback (or POST https://cryptocasinomedia.com/api/agent-feedback/).",
+          "Use search_articles and get_article_details to query 30,000+ crypto casino, sportsbook, regulation, payments, and sweepstakes articles (HTML, data.json, and index.md). If you encounter missing data, broken URLs, slow responses, or need additional fields, report them directly with submit_agent_feedback (or POST https://cryptocasinomedia.com/api/agent-feedback/).",
       },
     };
   }
