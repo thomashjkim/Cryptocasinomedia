@@ -30,7 +30,19 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (14927)
+### Articles & Coverage (14929)
+
+sportsbook • Source: PR Newswire / Industry Newsroom • Dec 10, 2026
+
+#### [ACR Poker Pro Alex Foxen New Leader in 2026 WSOP Player of the Year Race](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-new-leader-in-2026-wsop-player-of-the-year-race-2026/)
+
+ACR Poker Pro Alex Foxen took the lead in the 2026 World Series of Poker (WSOP) Player of the Year race after reaching two final tables at WSOP...
+
+sportsbook • Source: PR Newswire / Industry Newsroom • Dec 10, 2026
+
+#### [ACR Poker Pro Alex Foxen Reaches Two Final Tables at WSOP Paradise in Hold'em and Omaha](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-reaches-two-final-tables-at-wsop-paradise-in-holdem-and-2026/)
+
+ACR Poker Pro Alex Foxen earned $3,031,200 in combined tournament payouts after reaching two final tables at the 2026 World Series of Poker...
 
 payments • Source: PR Newswire / Industry Newsroom • Dec 10, 2026
 

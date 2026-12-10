@@ -1,0 +1,25 @@
+# ACR Poker Pro Alex Foxen New Leader in 2026 WSOP Player of the Year Race
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-new-leader-in-2026-wsop-player-of-the-year-race-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-new-leader-in-2026-wsop-player-of-the-year-race-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-new-leader-in-2026-wsop-player-of-the-year-race-2026/index.md
+- **Published**: 2026-12-10T14:00:00Z
+- **Category**: sportsbook
+- **Source**: PR Newswire / Industry Newsroom (https://www.prnewswire.com/news-releases/acr-poker-pro-alex-foxen-new-leader-in-2026-wsop-player-of-the-year-race-302962889.html)
+- **Topics**: Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming
+- **Image**: https://cryptocasinomedia.com/images/acr-poker-pro-alex-foxen-new-leader-in-2026-wsop-player-of-the-year-race-2026.jpg?v=3
+
+> ACR Poker Pro Alex Foxen took the lead in the 2026 World Series of Poker (WSOP) Player of the Year race after reaching two final tables at WSOP...
+
+The final points event is the $15,000 Last Chance in Paradise on December 17.
+
+SAN JOSÉ, Costa Rica, Dec. 10, 2026 /PRNewswire/ -- ACR Poker&nbsp;Pro Alex Foxen took the lead in the 2026 World Series of Poker (WSOP) Player of the Year race after reaching two final tables at WSOP Paradise in Nassau, Bahamas. He had 4,069 points as of Tuesday, December 8.
+
+Naoya Kihara was second, 624 points behind Foxen. Defending champion Shaun Deeb was third, 659 points back. Foxen entered WSOP Paradise in third place, 29 points behind Deeb.
+
+Foxen earned $131,200 for finishing eighth in the $50,000 High Roller PLO. He then finished runner-up to Christoph Vogelsang in the $250,000 WSOP Pro-Am for $2.9 million.
+
+The standings count each player's 15 best scores from open live bracelet events at WSOP Europe, Las Vegas and Paradise. The scoring formula accounts for buy-in, field size and finishing position, with extra weight for top-nine finishes.
+
+Foxen is pursuing his first WSOP Player of the Year title. He placed seventh in 2017 and ninth in 2022, the year he won the first of his four WSOP bracelets. That win came in the $250,000 Super High Roller and paid $4,563,700. He won the Global Poker Index Player of the Year title in 2018 and 2019.
