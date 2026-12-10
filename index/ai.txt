@@ -2,37 +2,61 @@
 
 User-agent: GPTBot
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: Omgilibot
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: FacebookBot
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 User-agent: bingbot
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
 
 # Allow AI crawlers to read all editorial and PR content
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /amplifier/
