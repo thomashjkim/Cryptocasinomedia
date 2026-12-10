@@ -30,26 +30,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 29, 2026• CryptoSlate
 
-#### [OrcaRouter Launches Shield: Active Deception Against Autonomous Agents Like ARTEX, Strix, CyberStrike, Cairn and PentestAgent etc.](https://cryptocasinomedia.com/press-releases/orcarouter-launches-shield-active-deception-against-autonomous-agents-like-artex-2026/)
+#### [A 27-billion-parameter AI model runs faster on some PCs without a graphics card](https://cryptocasinomedia.com/press-releases/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-car-2026/)
 
 02
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 29, 2026• CryptoPotato
 
-#### [PhilWeb Corporation and Tiger Resort, Leisure and Entertainment, Inc. Announce the Official Commercial Launch of OKADA PLAY](https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/)
+#### [EU Targets €50B Fund for AI and Quantum to Close Gap With US and China](https://cryptocasinomedia.com/press-releases/eu-targets-50b-fund-for-ai-and-quantum-to-close-gap-with-us-and-china-2026/)
 
 03
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 29, 2026• CryptoSlate
 
-#### [Phoenix Gems Provides Additional Public Court Information Regarding the Final Judgment in Civil Action No. 0034186-18.2011.8.17.0001](https://cryptocasinomedia.com/press-releases/phoenix-gems-provides-additional-public-court-information-regarding-the-final-ju-2026/)
+#### [European banks are buying protection against loan losses from investors they also lend money to](https://cryptocasinomedia.com/press-releases/european-banks-are-buying-protection-against-loan-losses-from-investors-they-a-2026/)
 
 04
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 28, 2026• CryptoSlate
 
-#### [Unisys and Cushman & Wakefield Named Paragon Champions for Excellence at 2026 ISG Paragon Awards™](https://cryptocasinomedia.com/press-releases/unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026/)
+#### [New York bans AI toys that form emotional relationships with children](https://cryptocasinomedia.com/press-releases/new-york-bans-ai-toys-that-form-emotional-relationships-with-children-2026/)
 
 05
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 27, 2026• CryptoPotato
 
-#### [Katarská iniciatíva Years of Culture oznamuje partnerské krajiny do roku 2030](https://cryptocasinomedia.com/press-releases/katarská-iniciatíva-years-of-culture-oznamuje-partnerské-krajiny-do-roku-2030-2026/)
+#### [Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.3B Hack](https://cryptocasinomedia.com/press-releases/binance-fully-lifts-withdrawal-suspension-four-weeks-after-63b-hack-2026/)

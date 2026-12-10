@@ -15,6 +15,13 @@ Regulatory compliance, licensing standards, and legal updates in key jurisdictio
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Regulation**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [regulation | Nov 29, 2026• CryptoSlate A 27-billion-parameter AI model runs faster on some PCs without a graphics card Open Set Labs added optimized support for more Intel and AMD processors, opening up a faster way to run the compressed model locally.](https://cryptocasinomedia.com/press-releases/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-car-2026/)
+- [regulation | Nov 29, 2026• CryptoPotato EU Targets €50B Fund for AI and Quantum to Close Gap With US and China EU tech chief Henna Virkkunen said on Wednesday the bloc aims to build a ~€50 billion fund to take stakes in AI, quantum, and other critical tech companies.](https://cryptocasinomedia.com/press-releases/eu-targets-50b-fund-for-ai-and-quantum-to-close-gap-with-us-and-china-2026/)
+- [regulation | Nov 29, 2026• CryptoSlate European banks are buying protection against loan losses from investors they also lend money to In May, three insurers agreed to cover €45 million of potential losses on loans the European Bank for Reconstruction and Development had already made. They would owe nothing until the bank and a Dutch pension manager had absorbed €120 million between them unde](https://cryptocasinomedia.com/press-releases/european-banks-are-buying-protection-against-loan-losses-from-investors-they-a-2026/)
+- [regulation | Nov 28, 2026• CryptoSlate New York bans AI toys that form emotional relationships with children The moratorium begins Feb. 22, 2027, and covers toys for children age 12 or younger with an embedded or integrated AI companion.](https://cryptocasinomedia.com/press-releases/new-york-bans-ai-toys-that-form-emotional-relationships-with-children-2026/)
+- [regulation | Nov 27, 2026• CryptoPotato Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.3B Hack Binance noted on Thursday that it has fully lifted the withdrawal suspension it imposed after a $6.3 billion hack in late October.](https://cryptocasinomedia.com/press-releases/binance-fully-lifts-withdrawal-suspension-four-weeks-after-63b-hack-2026/)
+- [regulation | Nov 27, 2026• CryptoSlate Australia passes bill that would let people sue AI chatbot providers The remedy is due to start 12 months after Royal Assent and covers loss or damage caused by a covered provider’s breach.](https://cryptocasinomedia.com/press-releases/australia-passes-bill-that-would-let-people-sue-ai-chatbot-providers-2026/)
+- [regulation | Nov 26, 2026• CryptoSlate AI agents can pass every accuracy test and still put your money at risk In ShellBench, 2,589 of 26,151 runs that met every correctness criterion still failed at least one safety requirement.](https://cryptocasinomedia.com/press-releases/ai-agents-can-pass-every-accuracy-test-and-still-put-your-money-at-risk-2026/)
 - [regulation | Nov 24, 2026• PR Newswire OrcaRouter Launches Shield: Active Deception Against Autonomous Agents Like ARTEX, Strix, CyberStrike, Cairn and PentestAgent etc. OrcaRouter today announced the launch of Shield, an AI-native defense platform designed to counter the rapidly growing threat of autonomous...](https://cryptocasinomedia.com/press-releases/orcarouter-launches-shield-active-deception-against-autonomous-agents-like-artex-2026/)
 - [regulation | Nov 24, 2026• PR Newswire PhilWeb Corporation and Tiger Resort, Leisure and Entertainment, Inc. Announce the Official Commercial Launch of OKADA PLAY PhilWeb Corporation (PSE: WEB), one of the country's most established gaming technology and service providers, today announced the official...](https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/)
 - [regulation | Nov 24, 2026• PR Newswire Phoenix Gems Provides Additional Public Court Information Regarding the Final Judgment in Civil Action No. 0034186-18.2011.8.17.0001 Following the July 7, 2026 public statement issued by Helius Minerals Limited concerning Civil Action No. 0034186-18.2011.8.17.0001, Phoenix...](https://cryptocasinomedia.com/press-releases/phoenix-gems-provides-additional-public-court-information-regarding-the-final-ju-2026/)
@@ -29,14 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Regulation**. This archi
 - [regulation | Nov 24, 2026• PR Newswire What Your Homeowners Policy Brings to the Table Mercury Insurance (NYSE/NYSE TX: MCY) has a question for anyone packing for Thanksgiving: If you pulled into a relative's driveway, went inside...](https://cryptocasinomedia.com/press-releases/what-your-homeowners-policy-brings-to-the-table-2026/)
 - [regulation | Nov 24, 2026• PR Newswire Greenberg Traurig Attorneys Discuss Branded Residences at IHIF Asia 2026 Global law firm Greenberg Traurig, LLP sponsored and participated in the International Hospitality Investment Forum (IHIF) Asia 2026, held Sept....](https://cryptocasinomedia.com/press-releases/greenberg-traurig-attorneys-discuss-branded-residences-at-ihif-asia-2026/)
 - [regulation | Nov 24, 2026• PR Newswire Johnson Controls Strengthens Executive Leadership Team with Two Key Appointments Johnson Controls International plc (NYSE: JCI), a global leader in thermal management, mission-critical building systems, energy efficiency,...](https://cryptocasinomedia.com/press-releases/johnson-controls-strengthens-executive-leadership-team-with-two-key-appointments-2026/)
-- [regulation | Nov 24, 2026• PR Newswire POLYTECH confirms Munich Higher Regional Court has stayed enforcement of preliminary injunction POLYTECH Health & Aesthetics GmbH today confirmed that the Munich Higher Regional Court has ordered enforcement of the preliminary injunction...](https://cryptocasinomedia.com/press-releases/polytech-confirms-munich-higher-regional-court-has-stayed-enforcement-of-prelimi-2026/)
-- [regulation | Nov 24, 2026• PR Newswire Alsco Uniforms Named Official Partner of the Boston Celtics Alsco Uniforms, a fifth-generation, family-owned provider of uniform and linen laundry services today announced a new partnership with the...](https://cryptocasinomedia.com/press-releases/alsco-uniforms-named-official-partner-of-the-boston-celtics-2026/)
-- [regulation | Nov 24, 2026• PR Newswire MoneyMinder Solo Brings 23 Years of Simple Bookkeeping to Self-Employed Business Owners MoneyMinder, the bookkeeping software trusted by thousands of volunteer treasurers since 2003, today announced the launch of MoneyMinder Solo,...](https://cryptocasinomedia.com/press-releases/moneyminder-solo-brings-23-years-of-simple-bookkeeping-to-self-employed-business-2026/)
-- [regulation | Nov 24, 2026• PR Newswire Battalion Advanced Technology Ltd: Battalion commits up to £3 million to UK hypersonic materials programme with Oxford Sigma Battalion Advanced Technology Ltd ("Battalion") has signed a research agreement with Oxford Sigma Limited ("Oxford Sigma") to develop materials...](https://cryptocasinomedia.com/press-releases/battalion-advanced-technology-ltd-battalion-commits-up-to-3-million-to-uk-hypers-2026/)
-- [regulation | Nov 24, 2026• PR Newswire Chemours and Local Officials Take Action to Protect Refrigerant Intellectual Property at Chillventa The Chemours Company ("Chemours") (NYSE: CC), a global chemistry company, today announces that it has taken action to protect its intellectual...](https://cryptocasinomedia.com/press-releases/chemours-and-local-officials-take-action-to-protect-refrigerant-intellectual-pro-2026/)
-- [regulation | Nov 24, 2026• PR Newswire Security Software Results Arrive in Stages, With Another Report Set for Nov. 18 Equity Insider News Commentary - Cybersecurity software companies have spent the past two weeks putting new quarterly numbers and new AI...](https://cryptocasinomedia.com/press-releases/security-software-results-arrive-in-stages-with-another-report-set-for-nov-18-2026/)
-- [regulation | Nov 24, 2026• PR Newswire Arlo Joins AgeTech Collaborative™ from AARP to Support Innovation in the Longevity Tech Space Arlo Technologies, Inc. (NYSE: ARLO), a leading provider of smart home security services, today announced that it is a participant in the...](https://cryptocasinomedia.com/press-releases/arlo-joins-agetech-collaborative-from-aarp-to-support-innovation-in-the-longevit-2026/)
-Showing page 1 of 235 (**4700**releases)
+Showing page 1 of 297 (**5925**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 29, 2026• CryptoSlate
 
-#### [OrcaRouter Launches Shield: Active Deception Against Autonomous Agents Like ARTEX, Strix, CyberStrike, Cairn and PentestAgent etc.](https://cryptocasinomedia.com/press-releases/orcarouter-launches-shield-active-deception-against-autonomous-agents-like-artex-2026/)
+#### [A 27-billion-parameter AI model runs faster on some PCs without a graphics card](https://cryptocasinomedia.com/press-releases/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-car-2026/)
 
 02
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 29, 2026• CryptoPotato
 
-#### [PhilWeb Corporation and Tiger Resort, Leisure and Entertainment, Inc. Announce the Official Commercial Launch of OKADA PLAY](https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/)
+#### [EU Targets €50B Fund for AI and Quantum to Close Gap With US and China](https://cryptocasinomedia.com/press-releases/eu-targets-50b-fund-for-ai-and-quantum-to-close-gap-with-us-and-china-2026/)
 
 03
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 29, 2026• CryptoSlate
 
-#### [Phoenix Gems Provides Additional Public Court Information Regarding the Final Judgment in Civil Action No. 0034186-18.2011.8.17.0001](https://cryptocasinomedia.com/press-releases/phoenix-gems-provides-additional-public-court-information-regarding-the-final-ju-2026/)
+#### [European banks are buying protection against loan losses from investors they also lend money to](https://cryptocasinomedia.com/press-releases/european-banks-are-buying-protection-against-loan-losses-from-investors-they-a-2026/)
 
 04
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 28, 2026• CryptoSlate
 
-#### [Unisys and Cushman & Wakefield Named Paragon Champions for Excellence at 2026 ISG Paragon Awards™](https://cryptocasinomedia.com/press-releases/unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026/)
+#### [New York bans AI toys that form emotional relationships with children](https://cryptocasinomedia.com/press-releases/new-york-bans-ai-toys-that-form-emotional-relationships-with-children-2026/)
 
 05
-regulation | Nov 24, 2026• PR Newswire
+regulation | Nov 27, 2026• CryptoPotato
 
-#### [Katarská iniciatíva Years of Culture oznamuje partnerské krajiny do roku 2030](https://cryptocasinomedia.com/press-releases/katarská-iniciatíva-years-of-culture-oznamuje-partnerské-krajiny-do-roku-2030-2026/)
+#### [Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.3B Hack](https://cryptocasinomedia.com/press-releases/binance-fully-lifts-withdrawal-suspension-four-weeks-after-63b-hack-2026/)
