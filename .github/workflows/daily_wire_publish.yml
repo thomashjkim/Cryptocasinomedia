@@ -54,3 +54,8 @@ jobs:
           if [ -n "$VERCEL_DEPLOY_HOOK" ]; then
             curl -s -X POST "$VERCEL_DEPLOY_HOOK"
           fi
+
+      - name: Notify Bing IndexNow (Recent Articles, Datasets & Sitemaps)
+        run: |
+          sleep 60
+          python3 scripts/push_indexnow.py --recent || true
