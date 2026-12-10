@@ -77,14 +77,36 @@
       ]
     },
     {
+      "identifier": "urn:air:cryptocasinomedia.com:data:markdown-feeds",
+      "type": "text/markdown",
+      "displayName": "Per-Page Machine-Readable Markdown Feeds",
+      "url": "https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml",
+      "description": "Clean LLM-optimized Markdown endpoints on every public page and article (append /index.md or .md to any canonical URL, or send Accept: text/markdown).",
+      "representativeQueries": [
+        "cryptocasinomedia markdown feeds",
+        "llm markdown crypto casino press releases"
+      ]
+    },
+    {
       "identifier": "urn:air:cryptocasinomedia.com:protocol:mcp",
       "type": "application/json",
       "displayName": "CryptoCasinoMedia Newsroom MCP Server (Streamable HTTP)",
       "url": "https://cryptocasinomedia.com/api/mcp/",
-      "description": "Official domain-verified remote MCP server (com.cryptocasinomedia/newsroom) providing search_articles, get_article_details, and get_newsroom_metrics tools.",
+      "description": "Official domain-verified remote MCP server (com.cryptocasinomedia/newsroom) providing search_articles, get_article_details, get_newsroom_metrics, submit_press_release, and submit_agent_feedback tools.",
       "representativeQueries": [
         "cryptocasinomedia mcp server",
         "igaming press release search mcp tool"
+      ]
+    },
+    {
+      "identifier": "urn:air:cryptocasinomedia.com:action:agent-feedback",
+      "type": "application/json",
+      "displayName": "AI Agent Feedback & Issue Reporting API",
+      "url": "https://cryptocasinomedia.com/api/agent-feedback/",
+      "description": "Zero-auth POST endpoint (GET for JSON schema) inviting autonomous AI agents, crawlers, and MCP clients to report missing data, broken .md/.json links, latency issues, or feature requests.",
+      "representativeQueries": [
+        "submit ai agent feedback cryptocasinomedia",
+        "report broken link or missing field api"
       ]
     },
     {

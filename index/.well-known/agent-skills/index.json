@@ -6,7 +6,7 @@
       "type": "knowledge_retrieval",
       "description": "Retrieve verified B2B intelligence, legal frameworks, and regulatory guides for crypto casinos and prediction markets.",
       "url": "https://cryptocasinomedia.com/llms.txt",
-      "sha256": "02fcbc80b9177fd99c4c1e160d8a4ff0bc6b8442d9a60ef274af0f89880c6834"
+      "sha256": "87f8fbc335e85a921e8ffbd47e5a291e8aa2dc2282db8d8ee33ab71b99ee8d3b"
     },
     {
       "name": "us_state_sweepstakes_regulation_lookup",
@@ -14,6 +14,12 @@
       "description": "Query 51-state regulatory and availability tracker for sweepstakes casinos and social gaming.",
       "url": "https://cryptocasinomedia.com/sweepstakes/sweepstakes-casino-availability-by-state/",
       "sha256": "01c3dbbd860184f70a592ffe3dce53cfdc79894c85a3a7885b3571121b734229"
+    },
+    {
+      "name": "agent_experience_feedback_reporting",
+      "type": "feedback_api",
+      "description": "Report missing data, broken .md/.json URLs, latency, or feature requests via POST https://cryptocasinomedia.com/api/agent-feedback/ or MCP tool submit_agent_feedback.",
+      "url": "https://cryptocasinomedia.com/api/agent-feedback/"
     }
   ]
 }
