@@ -1,10 +1,17 @@
 {
   "serverInfo": {
     "name": "com.cryptocasinomedia/newsroom",
-    "version": "1.0.0",
-    "title": "CryptoCasinoMedia Newsroom MCP Server",
-    "description": "Live crypto casino & iGaming news search, article metadata, and newsroom metrics via MCP.",
-    "homepage": "https://cryptocasinomedia.com"
+    "version": "1.2.0",
+    "title": "CryptoCasinoMedia Newsroom & Market Intelligence MCP Server",
+    "description": "Search 30,011+ structured crypto casino & iGaming press releases, first-party industry benchmark datasets, 51-state US compliance matrices, and submit agent feedback via Streamable HTTP MCP.",
+    "homepage": "https://cryptocasinomedia.com",
+    "documentationUrl": "https://cryptocasinomedia.com/developers/",
+    "openApiUrl": "https://cryptocasinomedia.com/openapi.json"
+  },
+  "authentication": {
+    "required": false,
+    "schemes": ["none", "bearer", "apiKey"],
+    "selfRegistrationEndpoint": "https://cryptocasinomedia.com/api/v1/keys/"
   },
   "capabilities": {
     "resources": {

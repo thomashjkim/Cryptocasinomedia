@@ -22,6 +22,15 @@
   "defaultInputModes": ["application/json", "text/plain"],
   "defaultOutputModes": ["application/json", "text/markdown", "text/html"],
   "interfaces": {
+    "nlweb": {
+      "endpoint": "https://cryptocasinomedia.com/api/ask/",
+      "alias": "https://cryptocasinomedia.com/ask/"
+    },
+    "webMcp": {
+      "supported": true,
+      "tools": ["ask_cryptocasinomedia_nlweb", "get_page_structured_data", "register_agent_api_key"]
+    },
+    "contentSignal": "ai-train=yes, search=yes, ai-input=yes",
     "restApi": {
       "version": "v1",
       "endpoint": "https://cryptocasinomedia.com/api/v1/",

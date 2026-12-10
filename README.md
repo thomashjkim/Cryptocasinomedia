@@ -1,66 +1,92 @@
-# CryptoCasinoMedia Newsroom & Operations MCP Server
+# CryptoCasinoMedia — B2B iGaming Newsroom, MCP Server & REST API v1
 
 [![thomashjkim/Cryptocasinomedia MCP server](https://glama.ai/mcp/servers/thomashjkim/Cryptocasinomedia/badges/score.svg)](https://glama.ai/mcp/servers/thomashjkim/Cryptocasinomedia)
 [![Smithery](https://smithery.ai/badge/@thomashjkim/Cryptocasinomedia)](https://smithery.ai/server/@thomashjkim/Cryptocasinomedia)
 [![MCP](https://img.shields.io/badge/MCP-Standard%202025--12--11-blue)](https://modelcontextprotocol.io)
+[![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1.0-green)](https://cryptocasinomedia.com/openapi.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Official Model Context Protocol (MCP) server for **CryptoCasinoMedia** (`https://cryptocasinomedia.com`). Connect your AI assistants (Claude, Cursor, Antigravity, Windsurf) directly to live crypto casino & iGaming journalism datasets, search engines, editorial health verification, and wire dispatch pipelines.
+Official AI-first intelligence hub, **zero-auth remote Streamable HTTP MCP Server**, and **Self-Service REST API v1** for **CryptoCasinoMedia** (`https://cryptocasinomedia.com`).
+
+Access **30,011+ verified B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases**, **US 51-jurisdiction compliance data**, and **empirical industry benchmark datasets** directly from Claude, Cursor, Windsurf, ChatGPT, or automated Python/TypeScript pipelines.
 
 ---
 
-## 🛠️ Provided Tools
+## ⚡ Instant Connect: Remote MCP Server (No Install Required)
 
-1. **`get_newsroom_metrics`**
-   - Returns real-time newsroom statistics: total master articles, 24h & 48h publication counts, category distributions, and repository sync state.
-2. **`search_articles`**
-   - Instant search across 1,260+ verified news stories, historical wire press releases, regulatory filings, and guides by query, company name, category, or topic tags.
-3. **`get_article_details`**
-   - Retrieves full article body, editorial metadata, high-resolution wire photo URI, dateline, and category classifications by slug or article ID.
-4. **`verify_site_health`**
-   - Runs pre-flight site verification suite (`scripts/verify_site.py`), including article deduplication, image integrity, canonical URL audits, and schema checks.
-5. **`trigger_daily_publish`**
-   - Triggers the automated daily wire publishing workflow, building new feeds, sitemaps, and triggering edge deployment on demand.
+**Remote Streamable HTTP Endpoint:** `https://cryptocasinomedia.com/api/mcp/` (`com.cryptocasinomedia/newsroom`)
 
----
+### Cursor (`.cursor/mcp.json`) / Claude Code / Windsurf
+```json
+{
+  "mcpServers": {
+    "cryptocasinomedia-newsroom": {
+      "type": "http",
+      "url": "https://cryptocasinomedia.com/api/mcp/"
+    }
+  }
+}
+```
 
-## 🚀 Quickstart & Installation
-
-### Option 1: Smithery CLI (Fastest)
-
+### Smithery CLI
 ```bash
 npx -y @smithery/cli install @thomashjkim/Cryptocasinomedia
 ```
 
-### Option 2: Claude Desktop Configuration
+### Provided MCP Tools (`https://cryptocasinomedia.com/api/mcp/`)
+1. **`search_articles`** — Search 30,011+ articles by keyword, operator, vertical, or topic.
+2. **`get_article_details`** — Retrieve full article text, original media attribution, and canonical `.json`/`.md` URLs by slug.
+3. **`get_newsroom_metrics`** — Live corpus totals, vertical breakdown, and latest breaking headlines.
+4. **`get_industry_statistics`** — First-party empirical benchmarks (monthly trends, US/global regulation, BTC/USDC/USDT/SOL/L2 payment rails, operator momentum).
+5. **`submit_press_release`** — Validate and prepare B2B press release submissions for free editorial review.
+6. **`submit_agent_feedback`** — Submit structured feedback, bug reports, or missing-topic requests.
 
-Add the following to your `claude_desktop_config.json`:
+---
 
-```json
-{
-  "mcpServers": {
-    "cryptocasinomedia-newsroom": {
-      "command": "node",
-      "args": ["/Users/thomaskim/Cryptocasinomedia/mcp-server/server.js"]
-    }
-  }
-}
+## 🔑 Self-Service REST API v1 (`/api/v1/`)
+
+Autonomous agents and developers can provision an agent-attributed API key (`ccm_live_...`) in one HTTP request—no UI login required—or use the interactive generator at **[https://cryptocasinomedia.com/developers/](https://cryptocasinomedia.com/developers/)**.
+
+### 1. Autonomous Key Registration
+```bash
+curl -s -X POST "https://cryptocasinomedia.com/api/v1/keys/" \
+  -H "Content-Type: application/json" \
+  -d '{"agent_name":"My-Research-Agent","agent_type":"llm_assistant","operator_org":"ExampleCorp","intended_use":"iGaming regulatory research"}'
 ```
 
-### Option 3: Cursor / Windsurf Configuration
-
-In `.cursor/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "cryptocasinomedia-newsroom": {
-      "command": "node",
-      "args": ["/Users/thomaskim/Cryptocasinomedia/mcp-server/server.js"]
-    }
-  }
-}
+### 2. Query REST Endpoints
+```bash
+curl -s "https://cryptocasinomedia.com/api/v1/articles/?q=stablecoin&limit=5" \
+  -H "Authorization: Bearer ccm_live_YOUR_API_KEY"
 ```
+
+| Method | Endpoint | Auth | Description |
+| --- | --- | --- | --- |
+| `GET` | `/api/v1/` | Public | Discovery root & onboarding guide |
+| `GET`/`POST` | `/api/v1/keys/` | Public | Self-issue an agent-attributed `ccm_live_...` API key |
+| `GET` | `/api/v1/keys/me/` | Bearer / X-API-Key | Verify token claims & rate limit quota (`120 req/min`) |
+| `GET` | `/api/v1/articles/` | Bearer / X-API-Key | Search & paginate 30,011+ articles |
+| `GET` | `/api/v1/articles/{slug}/` | Bearer / X-API-Key | Retrieve full structured article by slug |
+| `GET` | `/api/v1/datasets/` | Bearer / X-API-Key | List & retrieve 5 empirical industry benchmark datasets |
+| `GET` | `/api/v1/regulations/` | Bearer / X-API-Key | Query 51-state US casino, sportsbook & sweepstakes matrix |
+| `GET` | `/api/v1/stats/` | Bearer / X-API-Key | Live corpus counts & vertical breakdown |
+| `GET`/`POST` | `/api/ask/` (NLWeb) | Public | Natural-language Q&A returning grounded citations |
+| `POST` | `/api/v1/feedback/` | Bearer / X-API-Key | Authenticated agent experience feedback |
+
+---
+
+## 🌐 Agentic Web Discovery Standards (2026)
+
+CryptoCasinoMedia implements the full machine-readable web stack with **`Content-Signal: ai-train=yes, search=yes, ai-input=yes`**:
+
+- **Developer Portal & Key UI**: [https://cryptocasinomedia.com/developers/](https://cryptocasinomedia.com/developers/)
+- **OpenAPI 3.1.0 Spec**: [https://cryptocasinomedia.com/openapi.json](https://cryptocasinomedia.com/openapi.json)
+- **LLM Directory**: [https://cryptocasinomedia.com/llms.txt](https://cryptocasinomedia.com/llms.txt) & [llms-full.txt](https://cryptocasinomedia.com/llms-full.txt)
+- **Empirical Datasets Hub**: [https://cryptocasinomedia.com/datasets/](https://cryptocasinomedia.com/datasets/) (`HTML`, `data.json`, `index.md`, `data.csv`)
+- **NLWeb Conversational Endpoint**: `GET https://cryptocasinomedia.com/api/ask/?query=...`
+- **Per-Page Markdown & JSON Twins**: Every page and article exposes `data.json`, `index.md` / `.md`, `Accept: text/markdown` negotiation, and `x-markdown-tokens`
+- **Browser WebMCP (`navigator.modelContext`)**: Registers structured tools natively for WebMCP-enabled browser agents
+- **Discovery Cards**: [`.well-known/mcp.json`](https://cryptocasinomedia.com/.well-known/mcp.json) · [`.well-known/agent.json`](https://cryptocasinomedia.com/.well-known/agent.json) · [`.well-known/ai-catalog.json`](https://cryptocasinomedia.com/.well-known/ai-catalog.json) · [`.well-known/api-catalog.json`](https://cryptocasinomedia.com/.well-known/api-catalog.json)
 
 ---
 

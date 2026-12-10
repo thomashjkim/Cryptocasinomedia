@@ -132,6 +132,17 @@
       ]
     },
     {
+      "identifier": "urn:air:cryptocasinomedia.com:protocol:nlweb-ask",
+      "type": "application/json",
+      "displayName": "NLWeb Conversational Discovery Endpoint (/api/ask/)",
+      "url": "https://cryptocasinomedia.com/api/ask/",
+      "description": "Zero-auth NLWeb natural-language Q&A endpoint returning grounded Schema.org Answer payloads and citations across 30,011+ articles, 51-state US regulations, and industry benchmarks.",
+      "representativeQueries": [
+        "is sweepstakes legal in California",
+        "stablecoin payment adoption in crypto casinos"
+      ]
+    },
+    {
       "identifier": "urn:air:cryptocasinomedia.com:api:v1-rest",
       "type": "application/json",
       "displayName": "CryptoCasinoMedia REST API v1 & Self-Service API Keys",

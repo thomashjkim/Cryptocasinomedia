@@ -356,12 +356,16 @@ module.exports = (req, res) => {
     res.setHeader("Vary", "Accept");
   }
   res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Content-Signal", "ai-train=yes, search=yes, ai-input=yes");
 
   if (format === "md" || format === "markdown") {
     logArchiveFetch(200);
+    const mdText = renderMarkdown(article, canonicalUrl, jsonUrl, mdUrl);
+    const approxTokens = Math.max(1, Math.ceil(mdText.length / 4));
     res.setHeader("Content-Type", "text/markdown; charset=utf-8");
+    res.setHeader("x-markdown-tokens", String(approxTokens));
     res.setHeader("Link", `<${canonicalUrl}>; rel="canonical", <${jsonUrl}>; rel="alternate"; type="application/json"`);
-    return res.status(200).send(renderMarkdown(article, canonicalUrl, jsonUrl, mdUrl));
+    return res.status(200).send(mdText);
   }
 
   if (format === "json") {

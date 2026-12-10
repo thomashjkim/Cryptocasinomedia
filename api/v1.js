@@ -8,6 +8,7 @@ const {
   VALID_CATEGORIES,
   detectAgentFingerprint,
   processAgentFeedback,
+  reportAgentSearchGap,
 } = require("../lib/agent-feedback");
 const {
   ALLOWED_AGENT_TYPES,
@@ -24,6 +25,7 @@ const {
   loadUsStateRegulations,
   loadBenchmarkDataset,
   listBenchmarkDatasets,
+  answerNlwebQuery,
 } = require("../lib/newsroom-corpus");
 
 const apiTracer = trace.getTracer("com.cryptocasinomedia/rest-api-v1", "1.0.0");
@@ -118,6 +120,7 @@ function buildApiDiscoveryPayload() {
     },
     endpoints: [
       { method: "GET", path: "/api/v1/", auth: "public", summary: "API discovery root & onboarding spec" },
+      { method: "GET", path: "/api/ask/", auth: "public", summary: "NLWeb natural-language question answering over 30,011+ articles, 51-state regulations & datasets (?query=...)" },
       { method: "GET", path: "/api/v1/keys/", auth: "public", summary: "Autonomous key registration schema & curl quickstart" },
       { method: "POST", path: "/api/v1/keys/", auth: "public", summary: "Self-issue an agent-attributed API key (ccm_live_...)" },
       { method: "GET", path: "/api/v1/keys/me/", auth: "required", summary: "Verify active API key & inspect caller fingerprint" },
@@ -224,7 +227,39 @@ module.exports = async (req, res) => {
         return res.status(200).json(buildApiDiscoveryPayload());
       }
 
-      // 2. Public self-service key registration: GET|POST /api/v1/keys/
+      // 2. Public NLWeb conversational endpoint: GET|POST /api/ask/ and /api/v1/ask/
+      if (segments[0] === "ask" && segments.length === 1) {
+        if (req.method !== "GET" && req.method !== "POST") {
+          finalStatus = 405;
+          return sendError(res, 405, { code: "method_not_allowed", message: "Use GET or POST on /api/ask/." });
+        }
+        let body = {};
+        if (req.method === "POST") {
+          try {
+            body = parseJsonBody(req);
+          } catch (err) {
+            finalStatus = 400;
+            return sendError(res, 400, { code: "invalid_json", message: `Invalid JSON body: ${err.message}` });
+          }
+        }
+        const q = String((req.query && (req.query.query || req.query.q)) || body.query || body.q || "").trim();
+        if (!q) {
+          return res.status(200).json({
+            ok: true,
+            protocol: "NLWeb",
+            endpoint: `${BASE_URL}/api/ask/`,
+            usage: "GET https://cryptocasinomedia.com/api/ask/?query=is+sweepstakes+legal+in+California",
+          });
+        }
+        const limit = (req.query && req.query.limit) || body.limit || 5;
+        const answer = answerNlwebQuery(q, { limit });
+        if (answer.matchedArticlesTotal === 0 && answer.matchedStateRegulations.length === 0) {
+          await reportAgentSearchGap({ channel: "nlweb_ask", query: q, req });
+        }
+        return res.status(200).json({ ok: true, ...answer });
+      }
+
+      // 3. Public self-service key registration: GET|POST /api/v1/keys/
       if (segments[0] === "keys" && segments.length === 1) {
         if (req.method === "GET") {
           return res.status(200).json(buildKeyOnboardingSchema());
@@ -333,6 +368,13 @@ module.exports = async (req, res) => {
           const article = getArticleBySlug(requestedSlug);
           if (!article) {
             finalStatus = 404;
+            await reportAgentSearchGap({
+              channel: "api_v1_article_slug",
+              slug: requestedSlug,
+              agentName: auth.agentName,
+              keyId: auth.keyId,
+              req,
+            });
             return sendError(res, 404, {
               code: "article_not_found",
               message: `Article not found for slug: ${requestedSlug}`,
@@ -340,8 +382,9 @@ module.exports = async (req, res) => {
           }
           return res.status(200).json({ ok: true, apiVersion: "v1", agentContext, data: article });
         }
+        const q = (req.query && (req.query.q || req.query.query)) || "";
         const searchResult = searchArticles({
-          query: (req.query && (req.query.q || req.query.query)) || "",
+          query: q,
           category: (req.query && req.query.category) || "",
           source: (req.query && req.query.source) || "",
           since: (req.query && req.query.since) || "",
@@ -349,6 +392,15 @@ module.exports = async (req, res) => {
           offset: req.query && req.query.offset,
           format: (req.query && req.query.format) || "compact",
         });
+        if (searchResult.totalMatches === 0 && q) {
+          await reportAgentSearchGap({
+            channel: "api_v1_articles",
+            query: q,
+            agentName: auth.agentName,
+            keyId: auth.keyId,
+            req,
+          });
+        }
         return res.status(200).json({ ok: true, apiVersion: "v1", agentContext, data: searchResult });
       }
 

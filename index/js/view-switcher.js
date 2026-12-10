@@ -548,9 +548,79 @@
     } catch (_) {}
   }
 
+  function registerWebMcpTools() {
+    if (typeof navigator === "undefined" || !navigator.modelContext) return;
+    if (typeof navigator.modelContext.registerTool !== "function") return;
+    if (window.__ccmWebMcpRegistered) return;
+    window.__ccmWebMcpRegistered = true;
+
+    var tools = [
+      {
+        name: "ask_cryptocasinomedia_nlweb",
+        description: "Ask natural-language questions about crypto casinos, US 51-state sweepstakes/iGaming regulations, or industry news (NLWeb /ask endpoint).",
+        inputSchema: {
+          type: "object",
+          properties: {
+            query: { type: "string", description: "Question or keyword phrase (e.g. 'sweepstakes legal status in California' or 'stablecoin casino adoption')." },
+            limit: { type: "integer", description: "Maximum matching citations to return (1-20)." }
+          },
+          required: ["query"]
+        },
+        execute: async function (args) {
+          var q = encodeURIComponent((args && args.query) || "");
+          var lim = (args && args.limit) || 5;
+          var resp = await fetch("/api/ask/?query=" + q + "&limit=" + lim);
+          return await resp.json();
+        }
+      },
+      {
+        name: "get_page_structured_data",
+        description: "Retrieve the current page's machine-readable data.json payload without scraping HTML.",
+        inputSchema: { type: "object", properties: {} },
+        execute: async function () {
+          var alt = document.querySelector('link[rel="alternate"][type="application/json"]');
+          var url = alt ? alt.getAttribute("href") : (window.location.pathname === "/" ? "/data.json" : window.location.pathname.replace(/\/?$/, "/") + "data.json");
+          var resp = await fetch(url);
+          return await resp.json();
+        }
+      },
+      {
+        name: "register_agent_api_key",
+        description: "Autonomously issue an agent-attributed ccm_live_ API key for CryptoCasinoMedia REST API v1.",
+        inputSchema: {
+          type: "object",
+          properties: {
+            agent_name: { type: "string", description: "Name of your browser or AI agent." },
+            agent_type: { type: "string", description: "One of llm_assistant, coding_agent, research_pipeline, mcp_client, other." },
+            intended_use: { type: "string", description: "Brief reason or workflow." }
+          },
+          required: ["agent_name"]
+        },
+        execute: async function (args) {
+          var resp = await fetch("/api/v1/keys/", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(args || {})
+          });
+          return await resp.json();
+        }
+      }
+    ];
+
+    for (var i = 0; i < tools.length; i++) {
+      try {
+        navigator.modelContext.registerTool(tools[i]);
+      } catch (_) {}
+    }
+  }
+
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
+    document.addEventListener("DOMContentLoaded", function () {
+      init();
+      registerWebMcpTools();
+    });
   } else {
     init();
+    registerWebMcpTools();
   }
 })();

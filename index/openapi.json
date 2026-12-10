@@ -194,6 +194,19 @@
         }
       }
     },
+    "/api/ask/": {
+      "get": {
+        "operationId": "askNlwebGet",
+        "summary": "NLWeb natural-language question answering over 30,011+ articles, US 51-state compliance, and datasets",
+        "parameters": [
+          { "name": "query", "in": "query", "required": true, "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 20 } }
+        ],
+        "responses": {
+          "200": { "description": "Grounded NLWeb Schema.org Answer JSON with citations" }
+        }
+      }
+    },
     "/api/v1/keys/": {
       "get": {
         "operationId": "getApiKeySchema",

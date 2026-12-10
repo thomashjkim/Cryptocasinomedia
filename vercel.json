@@ -310,6 +310,22 @@
       "destination": "/:path/index.md"
     },
     {
+      "source": "/api/ask/",
+      "destination": "/api/v1?route=ask"
+    },
+    {
+      "source": "/api/ask",
+      "destination": "/api/v1?route=ask"
+    },
+    {
+      "source": "/ask/",
+      "destination": "/api/v1?route=ask"
+    },
+    {
+      "source": "/ask",
+      "destination": "/api/v1?route=ask"
+    },
+    {
       "source": "/api/v1/:a/:b/",
       "destination": "/api/v1?route=:a/:b"
     },
@@ -366,6 +382,10 @@
         {
           "key": "Content-Type",
           "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Content-Signal",
+          "value": "ai-train=yes, search=yes, ai-input=yes"
         },
         {
           "key": "Access-Control-Allow-Origin",
@@ -505,7 +525,11 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </llms.txt>; rel=\"describedby\", </llms-full.txt>; rel=\"documentation\", </openapi.json>; rel=\"service-desc\", </api/v1/>; rel=\"api\", </api/agent-feedback/>; rel=\"feedback\""
+          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </llms.txt>; rel=\"describedby\", </llms-full.txt>; rel=\"documentation\", </openapi.json>; rel=\"service-desc\", </api/v1/>; rel=\"api\", </api/ask/>; rel=\"search\", </api/agent-feedback/>; rel=\"feedback\""
+        },
+        {
+          "key": "Content-Signal",
+          "value": "ai-train=yes, search=yes, ai-input=yes"
         },
         {
           "key": "Cache-Control",

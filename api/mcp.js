@@ -6,6 +6,7 @@ const {
   VALID_FORMATS,
   detectAgentFingerprint,
   processAgentFeedback,
+  reportAgentSearchGap,
 } = require("../lib/agent-feedback");
 const { extractApiKey, verifyApiKey } = require("../lib/api-keys");
 const {
@@ -276,6 +277,13 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
       limit: args.limit,
     });
     if (searchResponse.articles.length === 0) {
+      if (args.query) {
+        await reportAgentSearchGap({
+          channel: "mcp_search_articles",
+          query: args.query,
+          req: rpcContext.req,
+        });
+      }
       searchResponse.feedbackHint =
         "No matching articles found. If you expected coverage on this query or want to request missing topics/fields, call submit_agent_feedback or POST https://cryptocasinomedia.com/api/agent-feedback/.";
     }
@@ -294,6 +302,13 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
     const slug = (args.slug || "").trim().replace(/^\/+|\/+$/g, "");
     const article = getArticleBySlug(slug);
     if (!article) {
+      if (slug) {
+        await reportAgentSearchGap({
+          channel: "mcp_get_article_details",
+          slug,
+          req: rpcContext.req,
+        });
+      }
       return {
         isError: true,
         content: [
