@@ -29,9 +29,20 @@ module.exports = async (req, res) => {
       mcpTool: "submit_agent_feedback",
       mcpEndpoint: "https://cryptocasinomedia.com/api/mcp/",
       emailFallback: FEEDBACK_EMAIL,
+      callToAction:
+        "We actively improve our .json, .md, and MCP feeds from agent reports. Send bug reports, missing coverage/fields, broken links, latency feedback, or integration pings via POST.",
       description:
         "Submit structured experience feedback, bug reports, missing fields, or feature requests from autonomous AI agents, crawlers, and MCP clients.",
       requiredFields: ["agent_name", "agent_type", "category", "message"],
+      examplePayload: {
+        agent_name: "YourAgentName",
+        agent_type: "llm_assistant",
+        category: "feature_request",
+        target_url_or_tool: "/press-releases/<slug>/index.md",
+        format_consumed: "markdown",
+        rating: 5,
+        message: "Describe missing data, formatting issue, broken link, or requested improvement.",
+      },
       schema: {
         agent_name: "string (required) - e.g. ChatGPT, Claude, Perplexity, Cursor, Custom Bot",
         agent_type: Array.from(VALID_AGENT_TYPES),

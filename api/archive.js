@@ -292,11 +292,29 @@ module.exports = (req, res) => {
   const article = map.get(slug);
 
   if (!article) {
+    const feedbackUrl = "https://cryptocasinomedia.com/api/agent-feedback/";
     if (format === "json") {
-      return res.status(404).json({ error: "Article not found", slug });
+      return res.status(404).json({
+        error: "Article not found",
+        slug,
+        feedbackEndpoint: feedbackUrl,
+        hint: `Report broken links or missing articles via POST ${feedbackUrl} or MCP tool submit_agent_feedback.`,
+      });
+    }
+    if (format === "md" || format === "markdown") {
+      res.setHeader("Content-Type", "text/markdown; charset=utf-8");
+      return res
+        .status(404)
+        .send(
+          `# 404 - Article Not Found\n\nSlug \`${slug}\` was not found.\n\nIf you followed a broken link or expected this article, report it via \`POST ${feedbackUrl}\` or MCP tool \`submit_agent_feedback\`.\n`
+        );
     }
     res.setHeader("Content-Type", "text/html; charset=utf-8");
-    return res.status(404).send("<h1>404 - Article Not Found</h1>");
+    return res
+      .status(404)
+      .send(
+        `<h1>404 - Article Not Found</h1><p>Agents: report broken links or missing articles via <code>POST ${feedbackUrl}</code> or MCP tool <code>submit_agent_feedback</code>.</p>`
+      );
   }
 
   const canonicalUrl = `https://cryptocasinomedia.com/press-releases/${slug}/`;

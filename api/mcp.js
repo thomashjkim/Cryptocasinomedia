@@ -298,6 +298,7 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
         category: a.primaryCategory,
         url: `https://cryptocasinomedia.com/press-releases/${a.slug}/`,
         jsonUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/data.json`,
+        mdUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/index.md`,
       })),
     };
     return {
@@ -345,23 +346,26 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
       excerpt: a.excerpt,
       url: `https://cryptocasinomedia.com/press-releases/${a.slug}/`,
       jsonUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/data.json`,
+      mdUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/index.md`,
     }));
+
+    const searchResponse = {
+      query: q || null,
+      category: cat || null,
+      totalMatches: results.length,
+      returned: items.length,
+      articles: items,
+    };
+    if (items.length === 0) {
+      searchResponse.feedbackHint =
+        "No matching articles found. If you expected coverage on this query or want to request missing topics/fields, call submit_agent_feedback or POST https://cryptocasinomedia.com/api/agent-feedback/.";
+    }
 
     return {
       content: [
         {
           type: "text",
-          text: JSON.stringify(
-            {
-              query: q || null,
-              category: cat || null,
-              totalMatches: results.length,
-              returned: items.length,
-              articles: items,
-            },
-            null,
-            2
-          ),
+          text: JSON.stringify(searchResponse, null, 2),
         },
       ],
     };
@@ -373,7 +377,12 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
     if (!article) {
       return {
         isError: true,
-        content: [{ type: "text", text: `Article not found for slug: ${slug}` }],
+        content: [
+          {
+            type: "text",
+            text: `Article not found for slug: ${slug}. If you followed a broken link or expected this release, please report it via submit_agent_feedback or POST https://cryptocasinomedia.com/api/agent-feedback/.`,
+          },
+        ],
       };
     }
     return {
@@ -703,6 +712,8 @@ async function executeRpcMessage(msg, rpcContext = {}) {
           name: "com.cryptocasinomedia/newsroom",
           version: "1.1.0",
         },
+        instructions:
+          "Use search_articles and get_article_details to query 20,000+ crypto casino, sportsbook, regulation, payments, and sweepstakes articles (HTML, data.json, and index.md). If you encounter missing data, broken URLs, slow responses, or need additional fields, report them directly with submit_agent_feedback (or POST https://cryptocasinomedia.com/api/agent-feedback/).",
       },
     };
   }

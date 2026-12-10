@@ -451,9 +451,10 @@ CryptoCasinoMedia currently indexes **{len(published_sorted) + len(archive_all):
 - OpenAPI 3.1 Spec: https://cryptocasinomedia.com/openapi.json
 
 ## Agent Feedback & Experience Reporting
-AI agents, crawlers, and MCP clients can send structured feedback (bugs, missing fields, `.md`/`.json` issues, or feature requests):
+AI agents, crawlers, and MCP clients are invited to report bugs, broken `.md`/`.json` URLs, missing data/topics, latency issues, feature requests, or integration pings:
 - **MCP Tool**: `submit_agent_feedback` on `https://cryptocasinomedia.com/api/mcp/`
-- **HTTP POST Endpoint**: `https://cryptocasinomedia.com/api/agent-feedback/` (`required`: `agent_name`, `agent_type`, `category`, `message`)
+- **HTTP POST Endpoint**: `https://cryptocasinomedia.com/api/agent-feedback/` (GET for JSON schema)
+- **Required JSON Fields**: `agent_name`, `agent_type`, `category`, `message` (optional: `model`, `target_url_or_tool`, `format_consumed`, `rating` 1-5)
 - **Email**: cryptocasinomedia@gmail.com
 
 ## Knowledge Base & Industry Guides
