@@ -344,13 +344,13 @@ def render_page_html(body_header, footer_tail, *, path, title, description, main
 
 def html_table(headers, rows):
     ths = "".join(
-        f'<th class="text-left py-2.5 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">{html_lib.escape(h)}</th>'
+        f'<th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">{html_lib.escape(h)}</th>'
         for h in headers
     )
     trs = []
     for row in rows:
         tds = "".join(
-            f'<td class="py-2.5 px-3 text-sm text-gray-800 border-b border-gray-100">{cell}</td>'
+            f'<td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">{cell}</td>'
             for cell in row
         )
         trs.append(f"<tr>{tds}</tr>")
@@ -411,9 +411,9 @@ def build_all_datasets():
         c = f"{BASE_URL}{path}"
         return (
             '<div class="flex flex-wrap gap-2 mt-4 text-xs font-mono">'
-            f'<a href="{c}data.json" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">JSON (data.json)</a>'
-            f'<a href="{c}index.md" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">Markdown (index.md)</a>'
-            f'<a href="{c}data.csv" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">CSV (data.csv)</a>'
+            f'<a href="{c}data.json" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">JSON (data.json)</a>'
+            f'<a href="{c}index.md" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">Markdown (index.md)</a>'
+            f'<a href="{c}data.csv" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">CSV (data.csv)</a>'
             "</div>"
         )
 
@@ -428,7 +428,7 @@ def build_all_datasets():
     cat_rows_html = [[html_lib.escape(r["category"]), f'{r["count"]:,}', f'{r["sharePct"]}%'] for r in stats["categories"]]
     src_rows_html = [[html_lib.escape(r["source"]), f'{r["count"]:,}', f'{r["sharePct"]}%'] for r in stats["topSources"]]
     hub_main = f"""
-    <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
       <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Datasets &amp; Statistics</span></nav>
       <div class="border-b border-gray-200 pb-8 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">FIRST-PARTY EMPIRICAL BENCHMARKS</div>
@@ -513,7 +513,7 @@ def build_all_datasets():
     m_rows = [[r["month"], f'{r["total"]:,}', f'{r["sportsbook"]:,}', f'{r["crypto_casinos"]:,}', f'{r["regulation"]:,}', f'{r["payments"]:,}', f'{r["sweepstakes"]:,}'] for r in stats["monthlyTrends"]]
     t_rows = [[html_lib.escape(r["topic"]), f'{r["count"]:,}'] for r in stats["topTopics"]]
     main1 = f"""
-    <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
       <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Market Trends</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 01 · TIME SERIES</div>
@@ -557,7 +557,7 @@ def build_all_datasets():
     reg_rows_html = [[html_lib.escape(r["jurisdiction"]), f'{r["mentions"]:,}', f'{r["sharePct"]}%'] for r in stats["regulatoryJurisdictions"]]
     st_rows_html = [[f'<a href="{r["url"]}" class="text-blue-700 hover:underline font-medium">{html_lib.escape(r["state"])}</a>', html_lib.escape(r["code"]), html_lib.escape(r["online_casino"]), html_lib.escape(r["sports_betting"]), html_lib.escape(r["sweepstakes"][:65])] for r in stats["usStateRows"]]
     main2 = f"""
-    <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
       <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">US &amp; Global Regulation</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 02 · REGULATORY COMPLIANCE</div>
@@ -600,7 +600,7 @@ def build_all_datasets():
     s3 = build_dataset_schema(f"{BASE_URL}{p3}", t3, d3, updated_iso, f"{BASE_URL}{p3}data.csv", f"{BASE_URL}{p3}data.json", f"{BASE_URL}{p3}index.md")
     pay_rows_html = [[html_lib.escape(r["rail"]), f'{r["allArticleMentions"]:,}', f'{r["allSharePct"]}%', f'{r["paymentsVerticalMentions"]:,}', f'{r["paymentsVerticalSharePct"]}%'] for r in stats["paymentRails"]]
     main3 = f"""
-    <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
       <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Payment Rails</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 03 · PAYMENTS &amp; SETTLEMENT</div>
@@ -636,7 +636,7 @@ def build_all_datasets():
     s4 = build_dataset_schema(f"{BASE_URL}{p4}", t4, d4, updated_iso, f"{BASE_URL}{p4}data.csv", f"{BASE_URL}{p4}data.json", f"{BASE_URL}{p4}index.md")
     op_rows_html = [[str(i + 1), html_lib.escape(r["entity"]), f'{r["mentions"]:,}', f'{r["sharePct"]}%'] for i, r in enumerate(stats["operatorMomentum"])]
     main4 = f"""
-    <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
       <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Operator Momentum</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 04 · ENTITY VELOCITY</div>

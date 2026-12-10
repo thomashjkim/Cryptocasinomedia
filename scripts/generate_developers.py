@@ -152,7 +152,7 @@ def build_developers_page():
       .ccm-dev-label {{ display: block; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: #374151; margin-bottom: 6px; }}
     </style>
 
-    <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
       <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Developer &amp; Agent API</span></nav>
 
       <div class="border-b border-gray-200 pb-8 mb-8">
@@ -160,17 +160,17 @@ def build_developers_page():
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">CryptoCasinoMedia Developer &amp; Agent API</h1>
         <p class="text-lg text-gray-600 leading-relaxed">Generate an instant, agent-attributed API key (<code style="font-size:0.9em;background:#f3f4f6;padding:2px 6px;border-radius:3px;">ccm_live_...</code>) via the form below or autonomously with a single <code style="font-size:0.9em;background:#f3f4f6;padding:2px 6px;border-radius:3px;">POST /api/v1/keys/</code> request. Query 30,011+ verified B2B iGaming articles, first-party empirical datasets, and 51-state US regulatory data.</p>
         <div class="flex flex-wrap gap-2 mt-4 text-xs font-mono">
-          <a href="{BASE_URL}/api/v1/" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">API Root (/api/v1/)</a>
-          <a href="{BASE_URL}/openapi.json" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">OpenAPI 3.1 (/openapi.json)</a>
-          <a href="{canonical}index.md" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">Markdown (/developers.md)</a>
-          <a href="{canonical}data.json" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">JSON Schema (/developers/data.json)</a>
-          <a href="{BASE_URL}/api/mcp/" class="px-3 py-1.5 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">MCP Endpoint (/api/mcp/)</a>
+          <a href="{BASE_URL}/api/v1/" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">API Root (/api/v1/)</a>
+          <a href="{BASE_URL}/openapi.json" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">OpenAPI 3.1 (/openapi.json)</a>
+          <a href="{canonical}index.md" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">Markdown (/developers.md)</a>
+          <a href="{canonical}data.json" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">JSON Schema (/developers/data.json)</a>
+          <a href="{BASE_URL}/api/mcp/" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">MCP Endpoint (/api/mcp/)</a>
         </div>
       </div>
 
       <section class="ccm-dev-card">
         <h2 class="text-xl font-bold text-gray-900 mb-2">1. Instant Self-Service API Key Generator</h2>
-        <p class="text-sm text-gray-600 mb-5">Both human developers and autonomous AI agents use this same onboarding flow (<code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">POST /api/v1/keys/</code>). Declare your agent identity so usage and rate quotas (120 req/min free tier) are cleanly attributed.</p>
+        <p class="text-sm text-gray-600 mb-6">Both human developers and autonomous AI agents use this same onboarding flow (<code style="background:#f3f4f6;padding:1px 5px;border-radius:3px;">POST /api/v1/keys/</code>). Declare your agent identity so usage and rate quotas (120 req/min free tier) are cleanly attributed.</p>
 
         <form id="ccm-key-form" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:16px;">
           <div>

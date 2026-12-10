@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 - **CSV Download**: https://cryptocasinomedia.com/datasets/data.csv
-- **Methodology**: Direct empirical aggregation of 30,011 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2026-12-10T17:02:04Z).
+- **Methodology**: Direct empirical aggregation of 30,011 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2026-12-10T18:34:31Z).
 
 ## Specialized Benchmark Datasets
 - [Monthly iGaming & Crypto Market Trends](https://cryptocasinomedia.com/datasets/igaming-market-trends/) (`data.json`, `index.md`, `data.csv`)

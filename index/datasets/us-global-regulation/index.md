@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/us-global-regulation/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/us-global-regulation/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv
-- **Sample Size**: 30,011 articles + 51 US jurisdictions (updated 2026-12-10T17:02:04Z)
+- **Sample Size**: 30,011 articles + 51 US jurisdictions (updated 2026-12-10T18:34:31Z)
 
 ## Regulatory Coverage Mentions
 | Jurisdiction / Framework | Mentions | Share (%) |
