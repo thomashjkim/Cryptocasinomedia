@@ -1,13 +1,13 @@
 {
   "protocolVersion": "0.2.0",
   "name": "CryptoCasinoMedia Newsroom Agent",
-  "description": "Independent B2B crypto casino, sportsbook, payments, sweepstakes, and iGaming regulatory intelligence publisher indexing 30,000+ structured press releases and industry reports.",
+  "description": "Independent B2B crypto casino, sportsbook, payments, sweepstakes, and iGaming regulatory intelligence publisher indexing 45,016+ structured press releases, 101 company hubs, 9 benchmark datasets, 17 guides, and 51 US state trackers.",
   "url": "https://cryptocasinomedia.com/api/mcp/",
   "provider": {
     "organization": "CryptoCasinoMedia",
     "url": "https://cryptocasinomedia.com"
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
   "documentationUrl": "https://cryptocasinomedia.com/llms.txt",
   "capabilities": {
     "streaming": false,
@@ -15,12 +15,23 @@
     "stateTransitionHistory": false
   },
   "authentication": {
-    "schemes": ["none", "bearer", "apiKey"],
+    "schemes": [
+      "none",
+      "bearer",
+      "apiKey"
+    ],
     "selfRegistrationUrl": "https://cryptocasinomedia.com/api/v1/keys/",
     "notes": "MCP, .json, and .md endpoints remain public. REST API v1 uses self-service ccm_live_ API keys obtained automatically via POST /api/v1/keys/."
   },
-  "defaultInputModes": ["application/json", "text/plain"],
-  "defaultOutputModes": ["application/json", "text/markdown", "text/html"],
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/markdown",
+    "text/html"
+  ],
   "interfaces": {
     "nlweb": {
       "endpoint": "https://cryptocasinomedia.com/api/ask/",
@@ -28,7 +39,11 @@
     },
     "webMcp": {
       "supported": true,
-      "tools": ["ask_cryptocasinomedia_nlweb", "get_page_structured_data", "register_agent_api_key"]
+      "tools": [
+        "ask_cryptocasinomedia_nlweb",
+        "get_page_structured_data",
+        "register_agent_api_key"
+      ]
     },
     "contentSignal": "ai-train=yes, search=yes, ai-input=yes",
     "restApi": {
@@ -36,7 +51,10 @@
       "endpoint": "https://cryptocasinomedia.com/api/v1/",
       "selfRegistrationEndpoint": "https://cryptocasinomedia.com/api/v1/keys/",
       "developerPortal": "https://cryptocasinomedia.com/developers/",
-      "authHeaders": ["Authorization: Bearer ccm_live_...", "X-API-Key: ccm_live_..."]
+      "authHeaders": [
+        "Authorization: Bearer ccm_live_...",
+        "X-API-Key: ccm_live_..."
+      ]
     },
     "mcp": {
       "registryName": "com.cryptocasinomedia/newsroom",
@@ -48,14 +66,28 @@
     "markdownFeedsSitemap": "https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml",
     "feedbackEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/",
     "llmsTxt": "https://cryptocasinomedia.com/llms.txt",
-    "llmsFullTxt": "https://cryptocasinomedia.com/llms-full.txt"
+    "llmsFullTxt": "https://cryptocasinomedia.com/llms-full.txt",
+    "bulkFeeds": {
+      "jsonFeed": "https://cryptocasinomedia.com/feed.json",
+      "latestJsonl": "https://cryptocasinomedia.com/data/latest.jsonl",
+      "knowledgeGraph": "https://cryptocasinomedia.com/data/knowledge-graph.json",
+      "compareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=kalshi&b=polymarket"
+    },
+    "feedbackUriTemplate": "https://cryptocasinomedia.com/api/agent-feedback/?vote={yes|no}&agent={your_agent_name}&note={brief_reason}"
   },
   "skills": [
     {
       "id": "search_articles",
       "name": "Search Crypto Casino & iGaming News",
-      "description": "Search 30,000+ indexed press releases and reports by keyword, operator, jurisdiction, or vertical.",
-      "tags": ["crypto-casinos", "igaming", "sportsbook", "regulation", "payments", "sweepstakes"],
+      "description": "Search 45,000+ indexed press releases and reports by keyword, operator, jurisdiction, or vertical.",
+      "tags": [
+        "crypto-casinos",
+        "igaming",
+        "sportsbook",
+        "regulation",
+        "payments",
+        "sweepstakes"
+      ],
       "examples": [
         "Search latest Curacao gaming licensing updates",
         "Find recent partnership press releases for Formula Spin or Alea"
@@ -65,37 +97,86 @@
       "id": "get_article_details",
       "name": "Retrieve Full Structured Article",
       "description": "Retrieve full article text, original media attribution, Schema.org metadata, and canonical URL by slug or via <url>/data.json.",
-      "tags": ["news", "press-release", "json", "markdown"]
+      "tags": [
+        "news",
+        "press-release",
+        "json",
+        "markdown"
+      ]
     },
     {
       "id": "get_newsroom_metrics",
       "name": "Query Newsroom Metrics",
       "description": "Retrieve live article counts, vertical breakdowns, and the latest published headlines.",
-      "tags": ["metrics", "analytics", "catalog"]
+      "tags": [
+        "metrics",
+        "analytics",
+        "catalog"
+      ]
     },
     {
       "id": "submit_press_release",
       "name": "Submit B2B Press Release",
       "description": "Validate and submit a B2B crypto casino or iGaming press release for free editorial publication review.",
-      "tags": ["pr-distribution", "submission", "editorial"]
+      "tags": [
+        "pr-distribution",
+        "submission",
+        "editorial"
+      ]
     },
     {
       "id": "submit_agent_feedback",
       "name": "Submit AI Agent Feedback",
       "description": "Send structured feedback, bug reports, missing field requests, or quality ratings directly via MCP or POST /api/agent-feedback/.",
-      "tags": ["feedback", "diagnostics", "experience"]
+      "tags": [
+        "feedback",
+        "diagnostics",
+        "experience"
+      ]
     },
     {
       "id": "get_industry_statistics",
       "name": "Query First-Party Industry Statistics & Datasets",
-      "description": "Retrieve empirical B2B iGaming & crypto casino benchmarks (monthly trends, payment rail adoption, regulatory coverage, and operator momentum) computed from 30,011 indexed articles.",
-      "tags": ["statistics", "datasets", "benchmarks", "igaming"]
+      "description": "Retrieve empirical B2B iGaming & crypto casino benchmarks (monthly trends, payment rail adoption, regulatory coverage, and operator momentum) computed from 45,016 indexed articles.",
+      "tags": [
+        "statistics",
+        "datasets",
+        "benchmarks",
+        "igaming"
+      ]
     },
     {
       "id": "get_local_market_intelligence",
       "name": "Query US 51-State Local Markets & Regional Wire News",
-      "description": "Retrieve US state regulatory status paired with state-matched press releases from 30,011 indexed articles and /local/<state>/ hub URLs.",
-      "tags": ["local", "us-regulation", "sweepstakes", "regional-news"]
+      "description": "Retrieve US state regulatory status paired with state-matched press releases from 45,016 indexed articles and /local/<state>/ hub URLs.",
+      "tags": [
+        "local",
+        "us-regulation",
+        "sweepstakes",
+        "regional-news"
+      ]
+    },
+    {
+      "id": "get_company_intelligence",
+      "name": "Query 101 Company, Crypto Asset & Regulator Intelligence Hubs",
+      "description": "Retrieve first-party coverage volume, quarterly velocity, vertical mix, Wikidata sameAs, and recent releases for 101 tracked entities.",
+      "tags": [
+        "companies",
+        "entities",
+        "intelligence",
+        "wikidata"
+      ]
+    },
+    {
+      "id": "compare_entities",
+      "name": "Compare Any Two Industry Entities Side-by-Side",
+      "description": "Compare two tracked operators, suppliers, crypto assets, or regulators (e.g., Kalshi vs Polymarket, DraftKings vs FanDuel) in a single MCP or GET /api/v1/compare/ call.",
+      "tags": [
+        "compare",
+        "benchmark",
+        "entities",
+        "analytics"
+      ]
     }
   ]
 }

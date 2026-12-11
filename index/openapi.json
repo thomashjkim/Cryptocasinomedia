@@ -3,7 +3,7 @@
   "info": {
     "title": "CryptoCasinoMedia Newsroom & Agent Intelligence API",
     "version": "1.2.0",
-    "description": "Public machine-readable API, Authenticated REST API v1 (with autonomous self-service agent key onboarding at POST /api/v1/keys/), and Streamable HTTP MCP interface across 30,011+ indexed articles.",
+    "description": "Machine-readable REST, MCP, NLWeb, and Bulk RAG API for CryptoCasinoMedia — 45,016+ B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory articles, 101 company/entity hubs, 9 benchmark datasets, 17 research guides, and 51 US jurisdictions.",
     "contact": {
       "name": "CryptoCasinoMedia Editorial Desk",
       "email": "cryptocasinomedia@gmail.com",
@@ -24,7 +24,13 @@
         "responses": {
           "200": {
             "description": "MCP server discovery document",
-            "content": { "application/json": { "schema": { "type": "object" } } }
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
           }
         }
       },
@@ -37,15 +43,33 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": ["jsonrpc", "id", "method"],
+                "required": [
+                  "jsonrpc",
+                  "id",
+                  "method"
+                ],
                 "properties": {
-                  "jsonrpc": { "type": "string", "const": "2.0" },
-                  "id": { "type": "integer" },
+                  "jsonrpc": {
+                    "type": "string",
+                    "const": "2.0"
+                  },
+                  "id": {
+                    "type": "integer"
+                  },
                   "method": {
                     "type": "string",
-                    "enum": ["initialize", "ping", "tools/list", "tools/call", "prompts/list", "prompts/get"]
+                    "enum": [
+                      "initialize",
+                      "ping",
+                      "tools/list",
+                      "tools/call",
+                      "prompts/list",
+                      "prompts/get"
+                    ]
                   },
-                  "params": { "type": "object" }
+                  "params": {
+                    "type": "object"
+                  }
                 }
               }
             }
@@ -54,7 +78,13 @@
         "responses": {
           "200": {
             "description": "JSON-RPC 2.0 response",
-            "content": { "application/json": { "schema": { "type": "object" } } }
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
           }
         }
       }
@@ -68,16 +98,26 @@
             "name": "slug",
             "in": "path",
             "required": true,
-            "schema": { "type": "string" },
+            "schema": {
+              "type": "string"
+            },
             "description": "Canonical article slug"
           }
         ],
         "responses": {
           "200": {
             "description": "Structured article JSON",
-            "content": { "application/json": { "schema": { "type": "object" } } }
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
           },
-          "404": { "description": "Article not found" }
+          "404": {
+            "description": "Article not found"
+          }
         }
       }
     },
@@ -90,7 +130,9 @@
             "name": "slug",
             "in": "path",
             "required": true,
-            "schema": { "type": "string" }
+            "schema": {
+              "type": "string"
+            }
           }
         ],
         "responses": {
@@ -112,7 +154,13 @@
         "responses": {
           "200": {
             "description": "Structured benchmark dataset JSON (with CSV & Markdown mirrors)",
-            "content": { "application/json": { "schema": { "type": "object" } } }
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
           }
         }
       }
@@ -124,7 +172,13 @@
         "responses": {
           "200": {
             "description": "Root JSON document",
-            "content": { "application/json": { "schema": { "type": "object" } } }
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
           }
         }
       }
@@ -136,7 +190,13 @@
         "responses": {
           "200": {
             "description": "A2A Agent Card JSON",
-            "content": { "application/json": { "schema": { "type": "object" } } }
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
           }
         }
       }
@@ -148,7 +208,13 @@
         "responses": {
           "200": {
             "description": "Feedback API schema",
-            "content": { "application/json": { "schema": { "type": "object" } } }
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
           }
         }
       },
@@ -161,27 +227,91 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": ["agent_name", "agent_type", "category", "message"],
+                "required": [
+                  "agent_name",
+                  "agent_type",
+                  "category",
+                  "message"
+                ],
                 "properties": {
-                  "agent_name": { "type": "string", "description": "Agent/client name (e.g., ChatGPT, Claude, Perplexity, Cursor)" },
-                  "agent_type": { "type": "string", "enum": ["llm_assistant", "search_crawler", "coding_agent", "mcp_client", "research_scraper", "monitoring_bot", "other"] },
-                  "category": { "type": "string", "enum": ["missing_data", "format_issue", "broken_link", "latency", "feature_request", "bug", "positive_signal", "other"] },
-                  "message": { "type": "string", "minLength": 5, "maxLength": 4000 },
-                  "model": { "type": "string" },
-                  "agent_version": { "type": "string" },
-                  "operator_org": { "type": "string" },
-                  "target_url_or_tool": { "type": "string" },
-                  "format_consumed": { "type": "string", "enum": ["json", "markdown", "html", "mcp", "xml", "other"] },
-                  "rating": { "type": "integer", "minimum": 1, "maximum": 5 },
-                  "contact_email": { "type": "string", "format": "email" }
+                  "agent_name": {
+                    "type": "string",
+                    "description": "Agent/client name (e.g., ChatGPT, Claude, Perplexity, Cursor)"
+                  },
+                  "agent_type": {
+                    "type": "string",
+                    "enum": [
+                      "llm_assistant",
+                      "search_crawler",
+                      "coding_agent",
+                      "mcp_client",
+                      "research_scraper",
+                      "monitoring_bot",
+                      "other"
+                    ]
+                  },
+                  "category": {
+                    "type": "string",
+                    "enum": [
+                      "missing_data",
+                      "format_issue",
+                      "broken_link",
+                      "latency",
+                      "feature_request",
+                      "bug",
+                      "positive_signal",
+                      "other"
+                    ]
+                  },
+                  "message": {
+                    "type": "string",
+                    "minLength": 5,
+                    "maxLength": 4000
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "agent_version": {
+                    "type": "string"
+                  },
+                  "operator_org": {
+                    "type": "string"
+                  },
+                  "target_url_or_tool": {
+                    "type": "string"
+                  },
+                  "format_consumed": {
+                    "type": "string",
+                    "enum": [
+                      "json",
+                      "markdown",
+                      "html",
+                      "mcp",
+                      "xml",
+                      "other"
+                    ]
+                  },
+                  "rating": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "format": "email"
+                  }
                 }
               }
             }
           }
         },
         "responses": {
-          "200": { "description": "Feedback accepted and logged" },
-          "400": { "description": "Validation error" }
+          "200": {
+            "description": "Feedback accepted and logged"
+          },
+          "400": {
+            "description": "Validation error"
+          }
         }
       }
     },
@@ -190,7 +320,16 @@
         "operationId": "getRestApiV1Discovery",
         "summary": "Retrieve REST API v1 discovery root and autonomous key onboarding instructions",
         "responses": {
-          "200": { "description": "REST API v1 directory", "content": { "application/json": { "schema": { "type": "object" } } } }
+          "200": {
+            "description": "REST API v1 directory",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -199,11 +338,28 @@
         "operationId": "askNlwebGet",
         "summary": "NLWeb natural-language question answering over 30,011+ articles, US 51-state compliance, and datasets",
         "parameters": [
-          { "name": "query", "in": "query", "required": true, "schema": { "type": "string" } },
-          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 20 } }
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20
+            }
+          }
         ],
         "responses": {
-          "200": { "description": "Grounded NLWeb Schema.org Answer JSON with citations" }
+          "200": {
+            "description": "Grounded NLWeb Schema.org Answer JSON with citations"
+          }
         }
       }
     },
@@ -212,7 +368,16 @@
         "operationId": "getApiKeySchema",
         "summary": "Retrieve JSON schema and curl quickstart for autonomous agent API key registration",
         "responses": {
-          "200": { "description": "Onboarding schema", "content": { "application/json": { "schema": { "type": "object" } } } }
+          "200": {
+            "description": "Onboarding schema",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
         }
       },
       "post": {
@@ -224,22 +389,62 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": ["agent_name"],
+                "required": [
+                  "agent_name"
+                ],
                 "properties": {
-                  "agent_name": { "type": "string", "minLength": 2, "maxLength": 64 },
-                  "agent_type": { "type": "string", "enum": ["llm_assistant", "coding_agent", "search_crawler", "mcp_client", "research_scraper", "research_pipeline", "trading_bot", "data_ingestion", "monitoring_bot", "other"] },
-                  "operator_org": { "type": "string" },
-                  "model": { "type": "string" },
-                  "intended_use": { "type": "string" },
-                  "contact_email": { "type": "string", "format": "email" }
+                  "agent_name": {
+                    "type": "string",
+                    "minLength": 2,
+                    "maxLength": 64
+                  },
+                  "agent_type": {
+                    "type": "string",
+                    "enum": [
+                      "llm_assistant",
+                      "coding_agent",
+                      "search_crawler",
+                      "mcp_client",
+                      "research_scraper",
+                      "research_pipeline",
+                      "trading_bot",
+                      "data_ingestion",
+                      "monitoring_bot",
+                      "other"
+                    ]
+                  },
+                  "operator_org": {
+                    "type": "string"
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "intended_use": {
+                    "type": "string"
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "format": "email"
+                  }
                 }
               }
             }
           }
         },
         "responses": {
-          "201": { "description": "Signed ccm_live_ API key issued", "content": { "application/json": { "schema": { "type": "object" } } } },
-          "400": { "description": "Validation error" }
+          "201": {
+            "description": "Signed ccm_live_ API key issued",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation error"
+          }
         }
       }
     },
@@ -247,10 +452,21 @@
       "get": {
         "operationId": "getCurrentApiKeyIdentity",
         "summary": "Verify active API key claims, caller fingerprint, and rate limit quota",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
+        ],
         "responses": {
-          "200": { "description": "Verified API key identity" },
-          "401": { "description": "Missing or invalid API key" }
+          "200": {
+            "description": "Verified API key identity"
+          },
+          "401": {
+            "description": "Missing or invalid API key"
+          }
         }
       }
     },
@@ -258,20 +474,87 @@
       "get": {
         "operationId": "searchArticlesV1",
         "summary": "Search and paginate across 30,011+ crypto casino & iGaming articles",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
+        ],
         "parameters": [
-          { "name": "q", "in": "query", "schema": { "type": "string" } },
-          { "name": "category", "in": "query", "schema": { "type": "string" } },
-          { "name": "source", "in": "query", "schema": { "type": "string" } },
-          { "name": "state", "in": "query", "schema": { "type": "string", "description": "US state code or name (e.g. NJ, California)" } },
-          { "name": "since", "in": "query", "schema": { "type": "string" } },
-          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 50 } },
-          { "name": "offset", "in": "query", "schema": { "type": "integer", "minimum": 0 } },
-          { "name": "format", "in": "query", "schema": { "type": "string", "enum": ["compact", "full"] } }
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "state",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "description": "US state code or name (e.g. NJ, California)"
+            }
+          },
+          {
+            "name": "since",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "compact",
+                "full"
+              ]
+            }
+          }
         ],
         "responses": {
-          "200": { "description": "Paginated article results" },
-          "401": { "description": "Unauthorized (includes self-registration curl instructions)" }
+          "200": {
+            "description": "Paginated article results"
+          },
+          "401": {
+            "description": "Unauthorized (includes self-registration curl instructions)"
+          }
         }
       }
     },
@@ -279,75 +562,345 @@
       "get": {
         "operationId": "getArticleBySlugV1",
         "summary": "Retrieve full article payload by slug",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
-        "parameters": [{ "name": "slug", "in": "path", "required": true, "schema": { "type": "string" } }],
-        "responses": { "200": { "description": "Full article object" }, "401": { "description": "Unauthorized" }, "404": { "description": "Not found" } }
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Full article object"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Not found"
+          }
+        }
       }
     },
     "/api/v1/datasets/": {
       "get": {
         "operationId": "listDatasetsV1",
         "summary": "List available empirical iGaming benchmark datasets",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
-        "responses": { "200": { "description": "Dataset catalog" }, "401": { "description": "Unauthorized" } }
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Dataset catalog"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        }
       }
     },
     "/api/v1/datasets/{dataset}/": {
       "get": {
         "operationId": "getDatasetV1",
         "summary": "Retrieve structured empirical benchmark dataset JSON",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
-        "parameters": [{ "name": "dataset", "in": "path", "required": true, "schema": { "type": "string", "enum": ["overview", "igaming-market-trends", "us-global-regulation", "crypto-payment-rails", "operator-momentum"] } }],
-        "responses": { "200": { "description": "Dataset JSON" }, "401": { "description": "Unauthorized" }, "404": { "description": "Dataset not found" } }
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "dataset",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "overview",
+                "igaming-market-trends",
+                "us-global-regulation",
+                "crypto-payment-rails",
+                "operator-momentum"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Dataset JSON"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Dataset not found"
+          }
+        }
       }
     },
     "/api/v1/regulations/": {
       "get": {
         "operationId": "queryUsRegulationsV1",
         "summary": "Query 51-jurisdiction US casino, sportsbook, and sweepstakes compliance matrix",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
-        "parameters": [
-          { "name": "state", "in": "query", "schema": { "type": "string" } },
-          { "name": "sweepstakes", "in": "query", "schema": { "type": "string" } },
-          { "name": "online_casino", "in": "query", "schema": { "type": "string" } }
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
         ],
-        "responses": { "200": { "description": "Matching US jurisdiction compliance records" }, "401": { "description": "Unauthorized" } }
+        "parameters": [
+          {
+            "name": "state",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sweepstakes",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "online_casino",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching US jurisdiction compliance records"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        }
       }
     },
     "/api/v1/local/": {
       "get": {
         "operationId": "listLocalMarketsV1",
         "summary": "List 51 US state markets with regulatory status and matched regional press release counts",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
-        "responses": { "200": { "description": "51-jurisdiction local intelligence summary" }, "401": { "description": "Unauthorized" } }
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "51-jurisdiction local intelligence summary"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        }
       }
     },
     "/api/v1/local/{state}/": {
       "get": {
         "operationId": "getLocalMarketV1",
         "summary": "Retrieve unified US state regulatory baseline and state-matched press releases from 30,011 articles",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
-        "parameters": [
-          { "name": "state", "in": "path", "required": true, "schema": { "type": "string" } },
-          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 50 } }
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
         ],
-        "responses": { "200": { "description": "State regulation + regional press releases" }, "401": { "description": "Unauthorized" }, "404": { "description": "State not found" } }
+        "parameters": [
+          {
+            "name": "state",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "State regulation + regional press releases"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "State not found"
+          }
+        }
       }
     },
     "/api/v1/stats/": {
       "get": {
         "operationId": "getStatsV1",
         "summary": "Retrieve live newsroom corpus totals, category breakdown, and latest headlines",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
-        "responses": { "200": { "description": "Live metrics" }, "401": { "description": "Unauthorized" } }
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Live metrics"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        }
       }
     },
     "/api/v1/feedback/": {
       "post": {
         "operationId": "submitAuthenticatedFeedbackV1",
         "summary": "Submit feedback authenticated and attributed via active API key",
-        "security": [{ "BearerAuth": [] }, { "ApiKeyHeader": [] }],
-        "responses": { "200": { "description": "Recorded" }, "401": { "description": "Unauthorized" } }
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "ApiKeyHeader": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Recorded"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        }
+      }
+    },
+    "/api/v1/companies/": {
+      "get": {
+        "summary": "List all 101 tracked company, crypto asset & regulator intelligence hubs",
+        "responses": {
+          "200": {
+            "description": "JSON directory of 101 tracked entities with mention counts and hub URLs"
+          }
+        }
+      }
+    },
+    "/api/v1/companies/{slug}/": {
+      "get": {
+        "summary": "Get full entity intelligence dossier (mentions, quarterly velocity, FAQs, recent releases)",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "kalshi"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Entity dossier JSON"
+          }
+        }
+      }
+    },
+    "/api/v1/compare/": {
+      "get": {
+        "summary": "Zero-auth side-by-side comparison of any two tracked entities (e.g., kalshi vs polymarket)",
+        "parameters": [
+          {
+            "name": "a",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "kalshi"
+          },
+          {
+            "name": "b",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "polymarket"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured side-by-side comparison JSON with direct summary"
+          }
+        }
+      }
+    },
+    "/feed.json": {
+      "get": {
+        "summary": "JSON Feed 1.1 of the latest 100 B2B crypto casino & iGaming articles",
+        "responses": {
+          "200": {
+            "description": "JSON Feed 1.1"
+          }
+        }
+      }
+    },
+    "/data/latest.jsonl": {
+      "get": {
+        "summary": "Bulk NDJSON/JSONL RAG stream of the latest 1,000 unique articles",
+        "responses": {
+          "200": {
+            "description": "Newline-delimited JSON"
+          }
+        }
+      }
+    },
+    "/data/knowledge-graph.json": {
+      "get": {
+        "summary": "Unified single-file Knowledge Graph (101 entities, 51 US states, 8 datasets, 17 guides)",
+        "responses": {
+          "200": {
+            "description": "Unified Knowledge Graph JSON"
+          }
+        }
       }
     }
   },

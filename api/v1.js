@@ -258,10 +258,53 @@ module.exports = async (req, res) => {
         }
         const limit = (req.query && req.query.limit) || body.limit || 5;
         const answer = answerNlwebQuery(q, { limit });
-        if (answer.matchedArticlesTotal === 0 && answer.matchedStateRegulations.length === 0) {
+        const { searchKnowledgeGraph } = require("../lib/entity-compare");
+        const kgMatches = searchKnowledgeGraph(q);
+        answer.knowledgeGraph = kgMatches;
+        if (kgMatches.comparison) {
+          answer.directAnswer = kgMatches.comparison.comparisonSummary;
+        }
+        if (
+          answer.matchedArticlesTotal === 0 &&
+          answer.matchedStateRegulations.length === 0 &&
+          kgMatches.matchedEntities.length === 0 &&
+          kgMatches.matchedDatasets.length === 0 &&
+          kgMatches.matchedGuides.length === 0
+        ) {
           await reportAgentSearchGap({ channel: "nlweb_ask", query: q, req });
         }
         return res.status(200).json({ ok: true, ...answer });
+      }
+
+      // 2b. Public zero-auth entity comparison endpoint: GET /api/v1/compare/?a=kalshi&b=polymarket
+      if (segments[0] === "compare" && segments.length === 1) {
+        if (req.method !== "GET") {
+          finalStatus = 405;
+          return sendError(res, 405, { code: "method_not_allowed", message: "Use GET on /api/v1/compare/?a=<entityA>&b=<entityB>." });
+        }
+        const a = String((req.query && (req.query.a || req.query.entity_a)) || "").trim();
+        const b = String((req.query && (req.query.b || req.query.entity_b)) || "").trim();
+        if (!a || !b) {
+          return res.status(200).json({
+            ok: true,
+            endpoint: `${BASE_URL}/api/v1/compare/`,
+            usage: `${BASE_URL}/api/v1/compare/?a=kalshi&b=polymarket`,
+            examples: [
+              `${BASE_URL}/api/v1/compare/?a=kalshi&b=polymarket`,
+              `${BASE_URL}/api/v1/compare/?a=draftkings&b=fanduel`,
+              `${BASE_URL}/api/v1/compare/?a=tether&b=circle`,
+              `${BASE_URL}/api/v1/compare/?a=curacao-gcb&b=mga`,
+            ],
+          });
+        }
+        const { compareEntities } = require("../lib/entity-compare");
+        const cmp = compareEntities(a, b);
+        if (!cmp.ok) {
+          finalStatus = 404;
+          return res.status(404).json(cmp);
+        }
+        res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
+        return res.status(200).json({ apiVersion: "v1", ...cmp });
       }
 
       // 3. Public self-service key registration: GET|POST /api/v1/keys/

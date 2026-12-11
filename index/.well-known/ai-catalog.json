@@ -176,5 +176,16 @@
         "igaming press release api spec"
       ]
     }
-  ]
+  ],
+  "corpusArticles": 45016,
+  "trackedCompanies": 101,
+  "datasetsCount": 9,
+  "guidesCount": 17,
+  "bulkRagFeeds": {
+    "jsonFeed": "https://cryptocasinomedia.com/feed.json",
+    "latestJsonl": "https://cryptocasinomedia.com/data/latest.jsonl",
+    "knowledgeGraph": "https://cryptocasinomedia.com/data/knowledge-graph.json"
+  },
+  "compareEndpoint": "https://cryptocasinomedia.com/api/v1/compare/?a=kalshi&b=polymarket",
+  "feedbackUriTemplate": "https://cryptocasinomedia.com/api/agent-feedback/?vote={yes|no}&agent={your_agent_name}&note={brief_reason}"
 }

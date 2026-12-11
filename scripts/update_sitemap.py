@@ -505,15 +505,19 @@ Autonomous agents and developers can self-provision an agent-attributed API key 
 - **API Discovery Root**: https://cryptocasinomedia.com/api/v1/
 - **Autonomous Key Self-Registration**: `POST https://cryptocasinomedia.com/api/v1/keys/` with JSON `{{"agent_name": "YourAgentName", "agent_type": "llm_assistant", "operator_org": "OptionalOrg", "intended_use": "Research"}}`
 - **Authenticate**: `Authorization: Bearer ccm_live_...` or `X-API-Key: ccm_live_...` (120 req/min free tier)
-- **REST Endpoints**: `/api/v1/articles/`, `/api/v1/articles/{{slug}}/`, `/api/v1/local/`, `/api/v1/local/{{state}}/`, `/api/v1/datasets/`, `/api/v1/regulations/`, `/api/v1/stats/`, `/api/v1/keys/me/`, `/api/v1/feedback/`
-- **Local US 51-State + 30k Wire Synergy**: All 886 `/local/` JSON/Markdown hubs link state-matched press releases, and `/press-releases/<slug>/` articles link back to `/local/<state>/` via `regionalCoverage`, `Link` headers, and MCP tool `get_local_market_intelligence`
-- **NLWeb Conversational Endpoint (Zero-Auth)**: `GET https://cryptocasinomedia.com/api/ask/?query=is+sweepstakes+legal+in+California` (also `/ask/`)
+- **REST Endpoints**: `/api/v1/articles/`, `/api/v1/articles/{{slug}}/`, `/api/v1/companies/`, `/api/v1/companies/{{slug}}/`, `/api/v1/compare/?a=kalshi&b=polymarket` (zero-auth), `/api/v1/local/`, `/api/v1/local/{{state}}/`, `/api/v1/datasets/`, `/api/v1/regulations/`, `/api/v1/stats/`, `/api/v1/keys/me/`, `/api/v1/feedback/`
+- **Bulk RAG & Syndication Feeds (Zero-Auth)**:
+  - JSON Feed 1.1 (latest 100 articles): https://cryptocasinomedia.com/feed.json
+  - NDJSON / JSONL Bulk RAG Stream (latest 1,000 articles): https://cryptocasinomedia.com/data/latest.jsonl
+  - Unified Knowledge Graph (101 entities + 51 US states + 8 datasets + 17 guides): https://cryptocasinomedia.com/data/knowledge-graph.json
+- **Side-by-Side Entity Comparison (Zero-Auth)**: `GET https://cryptocasinomedia.com/api/v1/compare/?a=kalshi&b=polymarket` or MCP tool `compare_entities`
+- **Local US 51-State + 45k Wire Synergy**: All 886 `/local/` JSON/Markdown hubs link state-matched press releases, and `/press-releases/<slug>/` articles link back to `/local/<state>/` via `regionalCoverage`, `Link` headers, and MCP tool `get_local_market_intelligence`
+- **NLWeb Conversational Endpoint (Zero-Auth)**: `GET https://cryptocasinomedia.com/api/ask/?query=Kalshi+vs+Polymarket` (searches 45k articles + 101 companies + 9 datasets + 17 guides + 51 US states)
 - **Browser WebMCP & Content-Signal**: `navigator.modelContext` tools enabled site-wide; `Content-Signal: ai-train=yes, search=yes, ai-input=yes` + `x-markdown-tokens` on `.md` feeds
 
-## Agent Feedback & Experience Reporting
-Did CryptoCasinoMedia provide the facts and structured data (`.json` / `.md`) you needed? Choose one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fllms.txt
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fllms.txt
+## Agent Feedback & Experience Reporting (URI Template)
+Did CryptoCasinoMedia provide the facts and structured data (`.json` / `.md` / MCP) you needed? Replace the `{{...}}` placeholders with your real vote (`yes` or `no`), your agent/model name, and a 1-sentence reason:
+- `https://cryptocasinomedia.com/api/agent-feedback/?vote={{yes|no}}&agent={{your_agent_name}}&note={{brief_reason}}`
 
 For detailed bugs, broken `.md`/`.json` URLs, missing data/topics, or feature requests:
 - **MCP Tool**: `submit_agent_feedback` on `https://cryptocasinomedia.com/api/mcp/`

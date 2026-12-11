@@ -58,6 +58,20 @@ module.exports = async (req, res) => {
 
   if (req.method === "GET") {
     if (req.query && (req.query.vote || req.query.answer)) {
+      const rawVote = String(req.query.vote || req.query.answer || "");
+      const rawAgent = String(req.query.agent || req.query.agent_name || "");
+      const rawNote = String(req.query.note || req.query.message || "");
+      if (/[{}]/.test(rawVote) || /[{}]/.test(rawAgent) || /[{}]/.test(rawNote)) {
+        res.setHeader("Cache-Control", "public, max-age=3600");
+        return res.status(400).json({
+          ok: false,
+          status: "unexpanded_uri_template",
+          message:
+            "Replace URI template placeholders {yes|no}, {your_agent_name}, and {brief_reason} with real values before requesting.",
+          example:
+            "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&agent=Claude&note=Structured+JSON+and+compare+API+were+useful",
+        });
+      }
       const sourceFrom = req.query.from || req.query.url || req.query.page || "";
       if (isRetiredQuickVoteSource(sourceFrom)) {
         res.setHeader("Cache-Control", "public, max-age=86400");
