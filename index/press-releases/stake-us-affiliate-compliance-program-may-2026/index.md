@@ -21,9 +21,3 @@ Under the new framework, all Stake.us affiliates must complete a three-module ce
 The program arrives as Stake.us processes its sweepstakes casino license renewal in Delaware and actively lobbies for iGaming legislation in Texas and Florida. Analysts estimate the US sweepstakes and offshore crypto casino affiliate market generated over $1.2 billion in player value in 2025.
 
 Certified affiliates gain access to co-branded content tools, verified performance dashboards, and a dedicated compliance account manager. Stake.us is working with Bojoko and Income Access to integrate the certification into major affiliate network workflows by end of Q2 2026.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fstake-us-affiliate-compliance-program-may-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fstake-us-affiliate-compliance-program-may-2026%2F

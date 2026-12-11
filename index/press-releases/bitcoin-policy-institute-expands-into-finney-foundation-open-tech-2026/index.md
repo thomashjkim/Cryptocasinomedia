@@ -21,9 +21,3 @@ Leadership affirmed that the organization will continue engaging policymakers on
 Fran Finney, wife of the late Hal Finney, endorsed the transition, noting Hal's lifelong dedication to technology as a tool for human empowerment and liberty.
 
 Upcoming publications will examine zero-knowledge proof applications in commercial commerce and the legal distinction between autonomous software protocols and regulated financial intermediaries.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026%2F

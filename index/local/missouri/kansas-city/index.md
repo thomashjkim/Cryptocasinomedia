@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Missouri Must Wait One More Super Bowl Before Sports Betting Arrives](https://cryptocasinomedia.com/press-releases/missouri-must-wait-one-more-super-bowl-before-sports-betting-arrives-2025/) (2025-02-03) — [MD](https://cryptocasinomedia.com/press-releases/missouri-must-wait-one-more-super-bowl-before-sports-betting-arrives-2025/index.md)
 - [Missouri: Torch Electronics pays state $13.5 million, removes skill games](https://cryptocasinomedia.com/press-releases/missouri-torch-electronics-pays-state-135-million-removes-skill-games-2026/) (2026-11-17) — [MD](https://cryptocasinomedia.com/press-releases/missouri-torch-electronics-pays-state-135-million-removes-skill-games-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmissouri%2Fkansas-city%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmissouri%2Fkansas-city%2F

@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Florida Plastic Surgery and Medspa Showcases Dr. Kristopher Hamwi in September Issue of Vogue](https://cryptocasinomedia.com/press-releases/florida-plastic-surgery-and-medspa-showcases-dr-kristopher-hamwi-in-september-is-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/florida-plastic-surgery-and-medspa-showcases-dr-kristopher-hamwi-in-september-is-2026/index.md)
 - [1.800.ASK.DAVE Named Presenting Sponsor of 2026-27 All Florida Pickleball Circuit](https://cryptocasinomedia.com/press-releases/1800askdave-named-presenting-sponsor-of-2026-27-all-florida-pickleball-circuit-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/1800askdave-named-presenting-sponsor-of-2026-27-all-florida-pickleball-circuit-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fflorida%2Fwest-palm-beach-ft-pierce%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fflorida%2Fwest-palm-beach-ft-pierce%2F

@@ -21,9 +21,3 @@ Under the newly minted framework, operators holding the national Curacao license
 The updated mandate is set to take full effect by the third quarter of 2026, forcing many operators to upgrade their compliance infrastructure and re-verify their user bases. Analysts predict this move will bridge the gap between traditional regulated markets and the evolving digital asset gambling sector.
 
 Compliance firms and blockchain security providers are already reporting a surge in inquiries as operators scramble to implement automated wallet-screening protocols before the strict enforcement deadline.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fcuracao-gcb-new-crypto-licensing-standard-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fcuracao-gcb-new-crypto-licensing-standard-2026%2F

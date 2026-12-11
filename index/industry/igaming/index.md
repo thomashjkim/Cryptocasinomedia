@@ -53,9 +53,3 @@ BetMGM FY2025 Revenue$2.8 Billion
 Brazil Market OpenJanuary 2025
 Key Technology TrendAI-driven personalization
 Leading Sweepstakes TAM$4B+ by Q4 2026
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Findustry%2Figaming%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Findustry%2Figaming%2F

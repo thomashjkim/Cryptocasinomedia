@@ -157,9 +157,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 - [GovCIO Announces Partnership with the Washington Commanders to Honor Those Who Serve](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/index.md)
 - [Washington has $114 billion reasons to want Tether around](https://cryptocasinomedia.com/press-releases/washington-has-114-billion-reasons-to-want-tether-around-2026/) (2026-09-26) — [MD](https://cryptocasinomedia.com/press-releases/washington-has-114-billion-reasons-to-want-tether-around-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwashington%2Ftop-10-crypto-casinos-washington%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwashington%2Ftop-10-crypto-casinos-washington%2F

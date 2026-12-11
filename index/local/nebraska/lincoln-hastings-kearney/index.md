@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [The Gambling Wire: Nebraska Voters Reject Online Sports Betting](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/) (2026-11-04) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/index.md)
 - [US midterm elections 2026 ballot measures to watch: Nebraska, Virginia, Indiana](https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/) (2026-11-03) — [MD](https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnebraska%2Flincoln-hastings-kearney%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnebraska%2Flincoln-hastings-kearney%2F

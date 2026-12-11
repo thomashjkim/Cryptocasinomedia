@@ -142,9 +142,3 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - [Wisconsin Warns Election Prediction Market Traders They Could Face Felony Charges](https://cryptocasinomedia.com/press-releases/wisconsin-warns-election-prediction-market-traders-they-could-face-felony-char-2026/) (2026-07-22) — [MD](https://cryptocasinomedia.com/press-releases/wisconsin-warns-election-prediction-market-traders-they-could-face-felony-char-2026/index.md)
 - [Prediction Market Lawsuits Advance in Wisconsin, Rhode Island, Illinois, and New Mexico](https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/) (2026-06-11) — [MD](https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwisconsin%2Fcrypto-casino-taxes-wisconsin%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwisconsin%2Fcrypto-casino-taxes-wisconsin%2F

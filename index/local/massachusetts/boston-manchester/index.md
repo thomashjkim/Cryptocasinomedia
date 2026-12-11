@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Massachusetts: Regulators deny request to allow betting on Boston Marathon](https://cryptocasinomedia.com/press-releases/massachusetts-regulators-deny-request-to-allow-betting-on-boston-marathon-2023/) (2023-04-06) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-regulators-deny-request-to-allow-betting-on-boston-marathon-2023/index.md)
 - [Massachusetts Regulator Reports Dozens Of Prediction Market Inquiries From Consumers](https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/) (2026-11-11) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmassachusetts%2Fboston-manchester%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmassachusetts%2Fboston-manchester%2F

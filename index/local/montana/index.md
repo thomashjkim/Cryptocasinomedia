@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Prediction Markets Weekly Roundup: Kalshi’s State Battles Grow as Industry Expands](https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-kalshis-state-battles-grow-as-industry-expan-2026/) (2026-08-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-kalshis-state-battles-grow-as-industry-expan-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-kalshis-state-battles-grow-as-industry-expan-2026/index.md)
 - [Dozens of Sweepstakes Casinos Exit as States Crack Down](https://cryptocasinomedia.com/press-releases/dozens-of-sweepstakes-casinos-exit-as-states-crack-down-2025/) (2025-09-02 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/dozens-of-sweepstakes-casinos-exit-as-states-crack-down-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/dozens-of-sweepstakes-casinos-exit-as-states-crack-down-2025/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmontana%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmontana%2F

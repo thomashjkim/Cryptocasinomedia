@@ -23,9 +23,3 @@ Chief Compliance Officer for Pragmatic Play stated that the direct licensing pro
 Operators integrating Pragmatic Play content via the newly certified channels will benefit from streamlined compliance reporting and reduced friction when onboarding banking partners who previously hesitated to deal with legacy Curacao setups.
 
 The GCB has signaled that enforcement actions against un-migrated operators and suppliers will ramp up significantly following the conclusion of the current transition grace period.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fpragmatic-play-secures-curacao-gaming-control-board-master-license-under-new-reform-framew-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fpragmatic-play-secures-curacao-gaming-control-board-master-license-under-new-reform-framew-2026%2F

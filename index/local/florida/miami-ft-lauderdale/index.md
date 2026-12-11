@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [LAUGH FACTORY PARTNERS WITH SEMINOLE HARD ROCK HOTEL &amp; CASINO TAMPA TO BRING WORLD-CLASS STAND-UP COMEDY TO WEST CENTRAL FLORIDA](https://cryptocasinomedia.com/press-releases/laugh-factory-partners-with-seminole-hard-rock-hotel-amp-casino-tampa-to-bring-w-2026/) (2026-12-01) — [MD](https://cryptocasinomedia.com/press-releases/laugh-factory-partners-with-seminole-hard-rock-hotel-amp-casino-tampa-to-bring-w-2026/index.md)
 - [Florida Plastic Surgery and Medspa Showcases Dr. Kristopher Hamwi in September Issue of Vogue](https://cryptocasinomedia.com/press-releases/florida-plastic-surgery-and-medspa-showcases-dr-kristopher-hamwi-in-september-is-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/florida-plastic-surgery-and-medspa-showcases-dr-kristopher-hamwi-in-september-is-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fflorida%2Fmiami-ft-lauderdale%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fflorida%2Fmiami-ft-lauderdale%2F

@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Both Rhode Island casinos see revenue decline in November](https://cryptocasinomedia.com/press-releases/both-rhode-island-casinos-see-revenue-decline-in-november-2026/) (2026-01-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/both-rhode-island-casinos-see-revenue-decline-in-november-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/both-rhode-island-casinos-see-revenue-decline-in-november-2026/index.md)
 - [Rhode Island turns up heat on offshore sports betting](https://cryptocasinomedia.com/press-releases/rhode-island-turns-up-heat-on-offshore-sports-betting-2025/) (2025-10-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/rhode-island-turns-up-heat-on-offshore-sports-betting-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/rhode-island-turns-up-heat-on-offshore-sports-betting-2025/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Frhode-island%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Frhode-island%2F

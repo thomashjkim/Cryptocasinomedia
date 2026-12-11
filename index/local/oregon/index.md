@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Oregon Racing revamps totalizator network with Colossus Bets](https://cryptocasinomedia.com/press-releases/oregon-racing-revamps-totalizator-network-with-colossus-bets-2019/) (2019-01-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/oregon-racing-revamps-totalizator-network-with-colossus-bets-2019/data.json) · [MD](https://cryptocasinomedia.com/press-releases/oregon-racing-revamps-totalizator-network-with-colossus-bets-2019/index.md)
 - [Brightstar Lottery to Enhance Retail Technology for Oregon Lottery via Five-Year Contract Extension](https://cryptocasinomedia.com/press-releases/brightstar-lottery-to-enhance-retail-technology-for-oregon-lottery-via-five-year-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/brightstar-lottery-to-enhance-retail-technology-for-oregon-lottery-via-five-year-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/brightstar-lottery-to-enhance-retail-technology-for-oregon-lottery-via-five-year-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Foregon%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Foregon%2F

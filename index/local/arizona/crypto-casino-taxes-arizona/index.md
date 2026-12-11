@@ -142,9 +142,3 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - [Federal court blocks Arizona gambling law on prediction markets](https://cryptocasinomedia.com/press-releases/federal-court-blocks-arizona-gambling-law-on-prediction-markets-2026/) (2026-05-11) — [MD](https://cryptocasinomedia.com/press-releases/federal-court-blocks-arizona-gambling-law-on-prediction-markets-2026/index.md)
 - [Arizona Lifts the Lid on New Responsible Gaming Training Program](https://cryptocasinomedia.com/press-releases/arizona-lifts-the-lid-on-new-responsible-gaming-training-program-2026/) (2026-04-29) — [MD](https://cryptocasinomedia.com/press-releases/arizona-lifts-the-lid-on-new-responsible-gaming-training-program-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farizona%2Fcrypto-casino-taxes-arizona%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farizona%2Fcrypto-casino-taxes-arizona%2F

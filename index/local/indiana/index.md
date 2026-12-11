@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Indiana Eases Licensing Requirements for Sports Betting Suppliers](https://cryptocasinomedia.com/press-releases/indiana-eases-licensing-requirements-for-sports-betting-suppliers-2025/) (2025-06-06 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/indiana-eases-licensing-requirements-for-sports-betting-suppliers-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/indiana-eases-licensing-requirements-for-sports-betting-suppliers-2025/index.md)
 - [Indiana casino and sports betting figures in for May](https://cryptocasinomedia.com/press-releases/indiana-casino-and-sports-betting-figures-in-for-may-2023/) (2023-06-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/indiana-casino-and-sports-betting-figures-in-for-may-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/indiana-casino-and-sports-betting-figures-in-for-may-2023/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Findiana%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Findiana%2F

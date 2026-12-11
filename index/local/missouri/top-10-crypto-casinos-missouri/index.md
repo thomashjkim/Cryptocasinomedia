@@ -157,9 +157,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 - [Missouri casino revenue rises 5.5% to $165.1 million in September](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/) (2026-10-20) — [MD](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/index.md)
 - [The Gambling Wire: NBA Tightens Betting Rules as Prediction Markets Challenge Missouri](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nba-tightens-betting-rules-as-prediction-markets-challenge-m-2026/) (2026-10-19) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nba-tightens-betting-rules-as-prediction-markets-challenge-m-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmissouri%2Ftop-10-crypto-casinos-missouri%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmissouri%2Ftop-10-crypto-casinos-missouri%2F

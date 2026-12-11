@@ -48,9 +48,3 @@ regulation | Nov 29, 2026• CryptoPotato
 regulation | Nov 29, 2026• CryptoSlate
 
 #### [European banks are buying protection against loan losses from investors they also lend money to](https://cryptocasinomedia.com/press-releases/european-banks-are-buying-protection-against-loan-losses-from-investors-they-a-2026/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Ftopic%2Fcanada%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Ftopic%2Fcanada%2F

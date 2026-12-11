@@ -29,9 +29,3 @@ Fargo-Valley City
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/north-dakota/fargo-valley-city/) | [Local Hub](https://cryptocasinomedia.com/local/north-dakota/fargo-valley-city/)
 Minot-Bismarck-Dickinson
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/north-dakota/minot-bismarck-dickinson/) | [Local Hub](https://cryptocasinomedia.com/local/north-dakota/minot-bismarck-dickinson/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fnorth-dakota%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fnorth-dakota%2F

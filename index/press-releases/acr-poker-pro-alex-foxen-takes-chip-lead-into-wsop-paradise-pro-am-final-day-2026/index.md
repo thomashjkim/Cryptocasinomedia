@@ -23,9 +23,3 @@ The tournament drew 63 entries and surpassed its $10 million guarantee. Professi
 Foxen has also moved from third to first in the 2026 WSOP Player of the Year standings since entering WSOP Paradise. He is ahead of Naoya Kihara and Shaun Deeb. Foxen won his first bracelet in 2022 in the $250,000 Super High Roller in Las Vegas and earned $3.85 million in 2024 by winning the Triton Main Event at WSOP Paradise.
 
 Play is scheduled to resume at noon ET today. Final-table coverage is scheduled for 5:30 p.m. ET on the official WSOP YouTube channel.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-poker-pro-alex-foxen-takes-chip-lead-into-wsop-paradise-pro-am-final-day-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-poker-pro-alex-foxen-takes-chip-lead-into-wsop-paradise-pro-am-final-day-2026%2F

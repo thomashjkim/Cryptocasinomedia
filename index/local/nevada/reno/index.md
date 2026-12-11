@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Former Nevada Lt-Governor ascends to IAGR Presidency](https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/index.md)
 - [Boomer’s sportsbook continues Nevada expansion plan](https://cryptocasinomedia.com/press-releases/boomers-sportsbook-continues-nevada-expansion-plan-2026/) (2026-11-06) — [MD](https://cryptocasinomedia.com/press-releases/boomers-sportsbook-continues-nevada-expansion-plan-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnevada%2Freno%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnevada%2Freno%2F

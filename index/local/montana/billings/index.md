@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Montana Becomes the First State to Officially Ban Sweepstakes Casinos](https://cryptocasinomedia.com/press-releases/montana-becomes-the-first-state-to-officially-ban-sweepstakes-casinos-2025/) (2025-05-27) — [MD](https://cryptocasinomedia.com/press-releases/montana-becomes-the-first-state-to-officially-ban-sweepstakes-casinos-2025/index.md)
 - [Montana on the verge of passing bill protecting right to mine cryptocurrencies](https://cryptocasinomedia.com/press-releases/montana-on-the-verge-of-passing-bill-protecting-right-to-mine-cryptocurrencies-2023/) (2023-04-13) — [MD](https://cryptocasinomedia.com/press-releases/montana-on-the-verge-of-passing-bill-protecting-right-to-mine-cryptocurrencies-2023/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmontana%2Fbillings%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmontana%2Fbillings%2F

@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Legislative roundup: Hawaii sports betting bill advances, Wisconsin discussions continue](https://cryptocasinomedia.com/press-releases/legislative-roundup-hawaii-sports-betting-bill-advances-wisconsin-discussions-2026/) (2026-02-17 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/legislative-roundup-hawaii-sports-betting-bill-advances-wisconsin-discussions-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/legislative-roundup-hawaii-sports-betting-bill-advances-wisconsin-discussions-2026/index.md)
 - [Hawaii sports betting bill advances](https://cryptocasinomedia.com/press-releases/hawaii-sports-betting-bill-advances-2026/) (2026-02-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/hawaii-sports-betting-bill-advances-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/hawaii-sports-betting-bill-advances-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fhawaii%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fhawaii%2F

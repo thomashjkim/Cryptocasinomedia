@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Illinois: Regulators to bring video gaming terminals under self-exclusion program](https://cryptocasinomedia.com/press-releases/illinois-regulators-to-bring-video-gaming-terminals-under-self-exclusion-progr-2026/) (2026-10-25) — [MD](https://cryptocasinomedia.com/press-releases/illinois-regulators-to-bring-video-gaming-terminals-under-self-exclusion-progr-2026/index.md)
 - [Illinois casino revenue rises 12.7% to $178.2 million in September](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-127-to-1782-million-in-september-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-127-to-1782-million-in-september-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fillinois%2Fchicago%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fillinois%2Fchicago%2F

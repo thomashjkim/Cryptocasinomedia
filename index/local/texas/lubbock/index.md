@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Crunch Franchise Brings Premier Fitness Destination to El Paso, Texas](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/index.md)
 - [Texas lawmaker proposes amendment for 10 casinos and sports betting](https://cryptocasinomedia.com/press-releases/texas-lawmaker-proposes-amendment-for-10-casinos-and-sports-betting-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/texas-lawmaker-proposes-amendment-for-10-casinos-and-sports-betting-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftexas%2Flubbock%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftexas%2Flubbock%2F

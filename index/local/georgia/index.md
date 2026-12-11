@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [McLuck, Others Restore Sweepstakes Casino Access in Alabama and Georgia](https://cryptocasinomedia.com/press-releases/mcluck-others-restore-sweepstakes-casino-access-in-alabama-and-georgia-2025/) (2025-08-13 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/mcluck-others-restore-sweepstakes-casino-access-in-alabama-and-georgia-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mcluck-others-restore-sweepstakes-casino-access-in-alabama-and-georgia-2025/index.md)
 - [Georgia self-exclusion surges as PM tightens gambling orders](https://cryptocasinomedia.com/press-releases/georgia-self-exclusion-surges-as-pm-tightens-gambling-orders-2025/) (2025-08-06 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/georgia-self-exclusion-surges-as-pm-tightens-gambling-orders-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/georgia-self-exclusion-surges-as-pm-tightens-gambling-orders-2025/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fgeorgia%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fgeorgia%2F

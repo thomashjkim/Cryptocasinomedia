@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Final North Carolina sports gambling bill just 1 vote away from governor’s desk](https://cryptocasinomedia.com/press-releases/final-north-carolina-sports-gambling-bill-just-1-vote-away-from-governors-desk-2023/) (2023-06-06) — [MD](https://cryptocasinomedia.com/press-releases/final-north-carolina-sports-gambling-bill-just-1-vote-away-from-governors-desk-2023/index.md)
 - [Sports gambling in North Carolina a better bet with likely final votes next week, House Speaker optimistic](https://cryptocasinomedia.com/press-releases/sports-gambling-in-north-carolina-a-better-bet-with-likely-final-votes-next-we-2023/) (2023-06-02) — [MD](https://cryptocasinomedia.com/press-releases/sports-gambling-in-north-carolina-a-better-bet-with-likely-final-votes-next-we-2023/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-carolina%2Fraleigh-durham-fayetteville%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-carolina%2Fraleigh-durham-fayetteville%2F

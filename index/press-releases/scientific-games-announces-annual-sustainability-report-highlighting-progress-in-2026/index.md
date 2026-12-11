@@ -23,9 +23,3 @@ Covering January 1 through December 31, 2025, the report details progress across
 Key highlights of the Scientific Games 2025 Sustainability Report include:
 
 Benefiting Communities: The company's award-winning urban farm at its Montréal campus produced approximately 15 tons of fresh fruits and vegetables, helping provide more than 150,000 meals and 2,600 food baskets for vulnerable local residents. Scientific Games also launched the SG Tech Project at its global headquarters in Metro Atlanta, donating gently used, refurbished devices to local schools to expand classroom technology access, extend equipment life and reduce electronic waste.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fscientific-games-announces-annual-sustainability-report-highlighting-progress-in-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fscientific-games-announces-annual-sustainability-report-highlighting-progress-in-2026%2F

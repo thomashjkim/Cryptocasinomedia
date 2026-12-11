@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Michigan authorities seize over 50 alleged illegal gaming machines](https://cryptocasinomedia.com/press-releases/michigan-authorities-seize-over-50-alleged-illegal-gaming-machines-2026/) (2026-06-11 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-authorities-seize-over-50-alleged-illegal-gaming-machines-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-authorities-seize-over-50-alleged-illegal-gaming-machines-2026/index.md)
 - [Evenson reappointed to Michigan Gaming Control Board through 2030](https://cryptocasinomedia.com/press-releases/evenson-reappointed-to-michigan-gaming-control-board-through-2030-2026/) (2026-04-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/evenson-reappointed-to-michigan-gaming-control-board-through-2030-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/evenson-reappointed-to-michigan-gaming-control-board-through-2030-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmichigan%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmichigan%2F

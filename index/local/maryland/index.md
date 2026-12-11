@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Maryland iGaming faces steep public opposition, according to new poll](https://cryptocasinomedia.com/press-releases/maryland-igaming-faces-steep-public-opposition-according-to-new-poll-2025/) (2025-10-15 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/maryland-igaming-faces-steep-public-opposition-according-to-new-poll-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/maryland-igaming-faces-steep-public-opposition-according-to-new-poll-2025/index.md)
 - [Ohio & Maryland Women Sentenced for Embezzling Millions to Fuel Gambling Addictions](https://cryptocasinomedia.com/press-releases/ohio-maryland-women-sentenced-for-embezzling-millions-to-fuel-gambling-addicti-2025/) (2025-09-23 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ohio-maryland-women-sentenced-for-embezzling-millions-to-fuel-gambling-addicti-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ohio-maryland-women-sentenced-for-embezzling-millions-to-fuel-gambling-addicti-2025/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaryland%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaryland%2F

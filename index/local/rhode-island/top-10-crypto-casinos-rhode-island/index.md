@@ -157,9 +157,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 - [Lincoln tops Tiverton in June gaming revenue at Rhode Island’s two casinos](https://cryptocasinomedia.com/press-releases/lincoln-tops-tiverton-in-june-gaming-revenue-at-rhode-islands-two-casinos-2026/) (2026-07-31) — [MD](https://cryptocasinomedia.com/press-releases/lincoln-tops-tiverton-in-june-gaming-revenue-at-rhode-islands-two-casinos-2026/index.md)
 - [Rhode Island casino revenue hits $57.6 million in May, down 2.4%](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-hits-576-million-in-may-down-24-2026/) (2026-06-30) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-hits-576-million-in-may-down-24-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Frhode-island%2Ftop-10-crypto-casinos-rhode-island%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Frhode-island%2Ftop-10-crypto-casinos-rhode-island%2F

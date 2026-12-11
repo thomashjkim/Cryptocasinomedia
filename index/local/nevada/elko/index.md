@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Boomer’s sportsbook continues Nevada expansion plan](https://cryptocasinomedia.com/press-releases/boomers-sportsbook-continues-nevada-expansion-plan-2026/) (2026-11-06) — [MD](https://cryptocasinomedia.com/press-releases/boomers-sportsbook-continues-nevada-expansion-plan-2026/index.md)
 - [Nevada: William Hill expands sportsbook empire in deal with Terrible’s casinos](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/) (2026-11-05) — [MD](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnevada%2Felko%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnevada%2Felko%2F

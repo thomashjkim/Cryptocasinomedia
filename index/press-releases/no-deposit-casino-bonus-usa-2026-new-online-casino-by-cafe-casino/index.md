@@ -21,9 +21,3 @@ Industry analysts note that Cafe Casino's latest promotional expansion reflects 
 The new terms are available exclusively to newly registered accounts operating within eligible US jurisdictions, ensuring full adherence to geo-fenced regulatory compliance.
 
 Cafe Casino offers a diverse suite of slot games, blackjack variations, and live dealer options, backed by robust customer service and secure credit and cryptocurrency banking options.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fno-deposit-casino-bonus-usa-2026-new-online-casino-by-cafe-casino%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fno-deposit-casino-bonus-usa-2026-new-online-casino-by-cafe-casino%2F

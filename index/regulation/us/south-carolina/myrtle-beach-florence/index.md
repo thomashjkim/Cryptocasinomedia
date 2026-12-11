@@ -65,9 +65,3 @@ South Carolina Board of Financial Institutions [Verify Official Statute →](htt
 ### 10. Related Regulatory Markets in South Carolina
 
 [Augusta-Aiken Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/georgia/augusta/) [Greenville-Spartanburg-Anderson-Asheville Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/south-carolina/greenville-spartanburg-anderson-asheville/) [Columbia SC Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/south-carolina/columbia-sc/) [Charleston SC Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/south-carolina/charleston-sc/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fsouth-carolina%2Fmyrtle-beach-florence%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fsouth-carolina%2Fmyrtle-beach-florence%2F

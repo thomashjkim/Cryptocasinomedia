@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [The Gambling Wire: State Pressure Forces Prediction Market Pullbacks in Connecticut, Missouri](https://cryptocasinomedia.com/press-releases/the-gambling-wire-state-pressure-forces-prediction-market-pullbacks-in-connect-2026/) (2026-10-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-state-pressure-forces-prediction-market-pullbacks-in-connect-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-state-pressure-forces-prediction-market-pullbacks-in-connect-2026/index.md)
 - [Senate tax bill frees stablecoin spending while Bitcoin stays on IRS forms](https://cryptocasinomedia.com/press-releases/senate-tax-bill-frees-stablecoin-spending-while-bitcoin-stays-on-irs-forms-2026/) (2026-10-01 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/senate-tax-bill-frees-stablecoin-spending-while-bitcoin-stays-on-irs-forms-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/senate-tax-bill-frees-stablecoin-spending-while-bitcoin-stays-on-irs-forms-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fsouth-carolina%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fsouth-carolina%2F

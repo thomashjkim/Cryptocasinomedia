@@ -142,9 +142,3 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - [Iowa casino revenue drops 13.1% to $131.4 million in August](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-drops-131-to-1314-million-in-august-2026/) (2026-09-15) — [MD](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-drops-131-to-1314-million-in-august-2026/index.md)
 - [Penn Entertainment breaks ground on Iowa casino](https://cryptocasinomedia.com/press-releases/penn-entertainment-breaks-ground-on-iowa-casino-2026/) (2026-09-10) — [MD](https://cryptocasinomedia.com/press-releases/penn-entertainment-breaks-ground-on-iowa-casino-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fiowa%2Fcrypto-casino-taxes-iowa%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fiowa%2Fcrypto-casino-taxes-iowa%2F

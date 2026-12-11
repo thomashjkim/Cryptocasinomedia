@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Nevada Gaming Commission limits salon login requirement to wagering guests](https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/) (2026-09-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-limits-salon-login-requirement-to-wagering-guests-2026/index.md)
 - [Nevada: Revisions to technical standards on regulatory agenda](https://cryptocasinomedia.com/press-releases/nevada-revisions-to-technical-standards-on-regulatory-agenda-2026/) (2026-09-18 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-revisions-to-technical-standards-on-regulatory-agenda-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-revisions-to-technical-standards-on-regulatory-agenda-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnevada%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnevada%2F

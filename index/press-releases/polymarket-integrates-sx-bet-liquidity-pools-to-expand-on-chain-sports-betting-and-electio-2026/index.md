@@ -23,9 +23,3 @@ The technical framework ensures non-custodial settlement across both ecosystems,
 Market observers note that the alliance positions both platforms to capture increased market share as traditional sportsbooks face mounting pressure from flexible, zero-house-edge Web3 alternatives.
 
 The joint liquidity pools are live across selected global markets, with full multi-sport integration scheduled to roll out ahead of the upcoming international tournament season.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fpolymarket-integrates-sx-bet-liquidity-pools-to-expand-on-chain-sports-betting-and-electio-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fpolymarket-integrates-sx-bet-liquidity-pools-to-expand-on-chain-sports-betting-and-electio-2026%2F

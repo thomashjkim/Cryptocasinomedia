@@ -28,9 +28,3 @@ Operators must comply with AGCO financial transaction requirements and FINTRAC C
 ### Advertising & Marketing Guidelines
 
 Public advertising of gambling inducements, bonuses, and sign-up credits is strictly prohibited; marketing is restricted to direct opt-in channels and operator websites.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fca%2Fontario%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fca%2Fontario%2F

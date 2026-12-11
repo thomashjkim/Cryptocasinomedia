@@ -142,9 +142,3 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - [CFTC sues New Mexico over attempt to apply state gaming laws to prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-over-attempt-to-apply-state-gaming-laws-to-prediction-mar-2026/) (2026-06-16) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-over-attempt-to-apply-state-gaming-laws-to-prediction-mar-2026/index.md)
 - [New Mexico Sues Kalshi, Says It ‘Looks and Quacks Like a Sportsbook’](https://cryptocasinomedia.com/press-releases/new-mexico-sues-kalshi-says-it-looks-and-quacks-like-a-sportsbook-2026/) (2026-06-05) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-sues-kalshi-says-it-looks-and-quacks-like-a-sportsbook-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-mexico%2Fcrypto-casino-taxes-new-mexico%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-mexico%2Fcrypto-casino-taxes-new-mexico%2F

@@ -57,9 +57,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [payments | Dec 08, 2026• PR Newswire / Industry Newsroom Cockroach Labs brings Cockroach Connect to Mumbai and Bengaluru as Indian banks and tech companies ready their databases for AI agents](https://cryptocasinomedia.com/press-releases/cockroach-labs-brings-cockroach-connect-to-mumbai-and-bengaluru-as-indian-banks-2026/)
 - [payments | Dec 08, 2026• PR Newswire / Industry Newsroom Erebor Bank to Provide $125 Million Credit Facility to Positron AI](https://cryptocasinomedia.com/press-releases/erebor-bank-to-provide-125-million-credit-facility-to-positron-ai-2026/)
 - [crypto casinos | Dec 07, 2026• Formula Spin / Alea Formula Spin Signs Partnership with Alea](https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2F

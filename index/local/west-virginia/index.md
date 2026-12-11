@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [BetMGM adds casino product in West Virginia with The Greenbrier](https://cryptocasinomedia.com/press-releases/betmgm-adds-casino-product-in-west-virginia-with-the-greenbrier-2020/) (2020-08-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/betmgm-adds-casino-product-in-west-virginia-with-the-greenbrier-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betmgm-adds-casino-product-in-west-virginia-with-the-greenbrier-2020/index.md)
 - [West Virginia next-up for DraftKings’ casino product](https://cryptocasinomedia.com/press-releases/west-virginia-next-up-for-draftkings-casino-product-2020/) (2020-07-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/west-virginia-next-up-for-draftkings-casino-product-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/west-virginia-next-up-for-draftkings-casino-product-2020/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwest-virginia%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwest-virginia%2F

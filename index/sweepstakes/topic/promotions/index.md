@@ -48,9 +48,3 @@ sweepstakes | Nov 24, 2026• PR Newswire
 sweepstakes | Nov 24, 2026• PR Newswire
 
 #### [Thunderpick World Championship 2026 Returns to Malta with $1 Million Prize Pool](https://cryptocasinomedia.com/press-releases/thunderpick-world-championship-2026-returns-to-malta-with-1-million-prize-pool-2026/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fsweepstakes%2Ftopic%2Fpromotions%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fsweepstakes%2Ftopic%2Fpromotions%2F

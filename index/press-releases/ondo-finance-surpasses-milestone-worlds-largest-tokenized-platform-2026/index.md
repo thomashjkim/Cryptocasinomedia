@@ -21,9 +21,3 @@ Ondo's flagship products, including tokenized U.S. Treasuries (OUSG) and the yie
 The platform's tokens are now deployed across leading Layer-1 and Layer-2 blockchains, including Ethereum, Solana, Arbitrum, and Mantle, providing instant composability across global decentralized finance ecosystems.
 
 With tier-1 custodial backing from institutions like BlackRock, Morgan Stanley, and BNY Mellon, Ondo continues to expand regulated tokenized products across international financial corridors.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fondo-finance-surpasses-milestone-worlds-largest-tokenized-platform-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fondo-finance-surpasses-milestone-worlds-largest-tokenized-platform-2026%2F

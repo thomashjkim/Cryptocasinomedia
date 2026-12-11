@@ -23,9 +23,3 @@ The new casino will feature a gaming floor with slot machines and a poker room, 
 In order to prepare for the new construction, The Big Easy Casino Operations will be halted temporarily followed by a re-opening of a temporary facility on-site. More details, including the timeline and design of the Margaritaville Casino, will be announced in the coming months.
 
 About MargaritavilleMargaritaville, a state of mind since 1977, is a global lifestyle brand inspired by&nbsp;Jimmy Buffett, whose songs evoke a passion for tropical escape and relaxation.&nbsp;
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Ffontainebleau-development-and-margaritaville-unveil-plans-for-margaritaville-cas-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Ffontainebleau-development-and-margaritaville-unveil-plans-for-margaritaville-cas-2026%2F

@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [DuPont, Chemours and Corteva Reach Agreement to Resolve PFAS-Related Claims in North Carolina](https://cryptocasinomedia.com/press-releases/dupont-chemours-and-corteva-reach-agreement-to-resolve-pfas-related-claims-in-no-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/dupont-chemours-and-corteva-reach-agreement-to-resolve-pfas-related-claims-in-no-2026/index.md)
 - [North Carolina: Catawba Two Kings Casino to install JCM Global products](https://cryptocasinomedia.com/press-releases/north-carolina-catawba-two-kings-casino-to-install-jcm-global-products-2026/) (2026-11-19) — [MD](https://cryptocasinomedia.com/press-releases/north-carolina-catawba-two-kings-casino-to-install-jcm-global-products-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-carolina%2Fcharlotte%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-carolina%2Fcharlotte%2F

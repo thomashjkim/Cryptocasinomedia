@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Kansas casino revenue falls 1.8% to $36.7 million in August](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-falls-18-to-367-million-in-august-2026/) (2026-09-15) — [MD](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-falls-18-to-367-million-in-august-2026/index.md)
 - [Kansas casino revenue rises 3.2% to $37.3 million in July](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-32-to-373-million-in-july-2026/) (2026-08-17) — [MD](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-32-to-373-million-in-july-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fkansas%2Fwichita-hutchinson%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fkansas%2Fwichita-hutchinson%2F

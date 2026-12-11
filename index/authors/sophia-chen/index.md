@@ -44999,9 +44999,3 @@ Authentic Gaming will bring its suite of games and products to the UK market aft
 Have an official corporate announcement, regulatory update, or partnership to submit for editorial review?
 
 [Submit Press Release](https://cryptocasinomedia.com/submit/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fauthors%2Fsophia-chen%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fauthors%2Fsophia-chen%2F

@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Nevada casinos post 2.1% revenue increase in July](https://cryptocasinomedia.com/press-releases/nevada-casinos-post-21-revenue-increase-in-july-2026/) (2026-08-27) — [MD](https://cryptocasinomedia.com/press-releases/nevada-casinos-post-21-revenue-increase-in-july-2026/index.md)
 - [Nevada regulators seek more timely notification from casinos on cyberattacks](https://cryptocasinomedia.com/press-releases/nevada-regulators-seek-more-timely-notification-from-casinos-on-cyberattacks-2026/) (2026-08-05) — [MD](https://cryptocasinomedia.com/press-releases/nevada-regulators-seek-more-timely-notification-from-casinos-on-cyberattacks-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnevada%2Flas-vegas%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnevada%2Flas-vegas%2F

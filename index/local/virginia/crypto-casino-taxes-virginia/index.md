@@ -142,9 +142,3 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - [Virginia Senate Narrowly Passes iGaming Bill SB 118, Sets July 2027 Launch Date](https://cryptocasinomedia.com/press-releases/virginia-senate-narrowly-passes-igaming-bill-sb-118-sets-july-2027-launch-date-2026/) (2026-02-17) — [MD](https://cryptocasinomedia.com/press-releases/virginia-senate-narrowly-passes-igaming-bill-sb-118-sets-july-2027-launch-date-2026/index.md)
 - [Virginia Advances 10% DFS Tax as Lawmakers Move to Rein In Fantasy Sports](https://cryptocasinomedia.com/press-releases/virginia-advances-10-dfs-tax-as-lawmakers-move-to-rein-in-fantasy-sports-2026/) (2026-01-28) — [MD](https://cryptocasinomedia.com/press-releases/virginia-advances-10-dfs-tax-as-lawmakers-move-to-rein-in-fantasy-sports-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fvirginia%2Fcrypto-casino-taxes-virginia%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fvirginia%2Fcrypto-casino-taxes-virginia%2F

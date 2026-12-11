@@ -97,9 +97,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Massachusetts: Proxy betting, limiting violations on regulatory agenda](https://cryptocasinomedia.com/press-releases/massachusetts-proxy-betting-limiting-violations-on-regulatory-agenda-2026/) (2026-11-06) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-proxy-betting-limiting-violations-on-regulatory-agenda-2026/index.md)
 - [Massachusetts Questions AI-Driven Sportsbook Promotions](https://cryptocasinomedia.com/press-releases/massachusetts-questions-ai-driven-sportsbook-promotions-2026/) (2026-10-18) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-questions-ai-driven-sportsbook-promotions-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmassachusetts%2Fcrypto-gambling-and-advertising-legal-regulatory-guide-massachusetts-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmassachusetts%2Fcrypto-gambling-and-advertising-legal-regulatory-guide-massachusetts-2026%2F

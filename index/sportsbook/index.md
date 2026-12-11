@@ -70,9 +70,3 @@ sportsbook | Dec 10, 2026• PR Newswire / Industry Newsroom
 sportsbook | Dec 09, 2026• PR Newswire / Million MOSS
 
 #### [Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fsportsbook%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fsportsbook%2F

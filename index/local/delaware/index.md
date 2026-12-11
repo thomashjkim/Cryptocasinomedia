@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Delaware casino revenue declines 0.8% year-over-year to $33.7 million in February](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-declines-08-year-over-year-to-337-million-in-february-2026/) (2026-03-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-declines-08-year-over-year-to-337-million-in-february-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-declines-08-year-over-year-to-337-million-in-february-2026/index.md)
 - [Revenue at Delaware’s three casinos up 1.9% in January](https://cryptocasinomedia.com/press-releases/revenue-at-delawares-three-casinos-up-19-in-january-2026/) (2026-02-11 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/revenue-at-delawares-three-casinos-up-19-in-january-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/revenue-at-delawares-three-casinos-up-19-in-january-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fdelaware%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fdelaware%2F

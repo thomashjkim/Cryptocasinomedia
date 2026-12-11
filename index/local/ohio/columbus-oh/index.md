@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Ohio casino revenue surges 12.6% to $87.7 million in September](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-surges-126-to-877-million-in-september-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-surges-126-to-877-million-in-september-2026/index.md)
 - [The Gambling Wire: Ohio Warns Gaming Licensees Over Prediction Market Ties](https://cryptocasinomedia.com/press-releases/the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026/) (2026-10-22) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fohio%2Fcolumbus-oh%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fohio%2Fcolumbus-oh%2F

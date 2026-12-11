@@ -133,11 +133,5 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/voters-in-nebraska-indiana-and-virginia-to-decide-gaming-ballot-measures-2026/index.md",
       "relevanceScore": 11
     }
-  ],
-  "agentFeedback": {
-    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
-    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnebraska%2Fomaha%2F",
-    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnebraska%2Fomaha%2F",
-    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
-  }
+  ]
 }

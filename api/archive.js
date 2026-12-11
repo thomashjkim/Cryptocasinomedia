@@ -510,12 +510,6 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = [], 
     bodyMd,
     ...relatedBlock,
     "",
-    "---",
-    "### AI Agent Feedback",
-    "Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):",
-    `- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=${encodedFrom}`,
-    `- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=${encodedFrom}`,
-    "",
   ]
     .filter((line) => line !== null)
     .join("\n");
@@ -656,12 +650,6 @@ module.exports = (req, res) => {
         body: article.body || [],
       },
       regionalCoverage,
-      agentFeedback: {
-        question: "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
-        yes: `https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=${encodeURIComponent(canonicalUrl)}`,
-        no: `https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=${encodeURIComponent(canonicalUrl)}`,
-        postEndpoint: "https://cryptocasinomedia.com/api/agent-feedback/",
-      },
       schema: buildSchema(article, canonicalUrl, infoGain),
     });
   }

@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Tennessee Court Rules “No Chance Games” Skill Machines Illegal](https://cryptocasinomedia.com/press-releases/tennessee-court-rules-no-chance-games-skill-machines-illegal-2025/) (2025-07-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/tennessee-court-rules-no-chance-games-skill-machines-illegal-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tennessee-court-rules-no-chance-games-skill-machines-illegal-2025/index.md)
 - [Tennessee sports betting handle up 15.4% in May from 2024](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-up-154-in-may-from-2024/) (2025-06-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-up-154-in-may-from-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-up-154-in-may-from-2024/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftennessee%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftennessee%2F

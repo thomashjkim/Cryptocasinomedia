@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [New York Seizes on Massachusetts Injunction to Pressure Kalshi](https://cryptocasinomedia.com/press-releases/new-york-seizes-on-massachusetts-injunction-to-pressure-kalshi-2026/) (2026-01-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/new-york-seizes-on-massachusetts-injunction-to-pressure-kalshi-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/new-york-seizes-on-massachusetts-injunction-to-pressure-kalshi-2026/index.md)
 - [New York reveals further sports betting growth in December](https://cryptocasinomedia.com/press-releases/new-york-reveals-further-sports-betting-growth-in-december-2026/) (2026-01-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/new-york-reveals-further-sports-betting-growth-in-december-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/new-york-reveals-further-sports-betting-growth-in-december-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-york%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-york%2F

@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [New Hampshire charitable casino revenue rises 30.2% to $46.9 million in May](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-casino-revenue-rises-302-to-469-million-in-may-2026/) (2026-07-09) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-casino-revenue-rises-302-to-469-million-in-may-2026/index.md)
 - [New Hampshire charitable casino revenue up 25.7% to $42.3 million in April](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-casino-revenue-up-257-to-423-million-in-april-2026/) (2026-06-01) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-casino-revenue-up-257-to-423-million-in-april-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-hampshire%2Fmanchester-nh%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-hampshire%2Fmanchester-nh%2F

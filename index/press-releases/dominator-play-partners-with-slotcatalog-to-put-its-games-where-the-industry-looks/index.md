@@ -31,9 +31,3 @@ Yevhenii Teslia, Brand Marketing Manager at Dominator Play, says the platform's 
 The partnership gives Dominator Play another industry-facing reference point for its growing portfolio, while giving operators a place to discover and evaluate its games beyond the short lifespan of a launch announcement.
 
 About Dominator Play: Dominator Play is an iGaming content provider focused on delivering branded & bespoke games, commercially proven mechanics, and flexible solutions for operators worldwide. Combining creativity, best practices in mobile gamedev, and industry expertise, the studio develops products that connect with broad audiences and align with emerging trends. For more information, visit https://dominatorplay.com/.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fdominator-play-partners-with-slotcatalog-to-put-its-games-where-the-industry-looks%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fdominator-play-partners-with-slotcatalog-to-put-its-games-where-the-industry-looks%2F

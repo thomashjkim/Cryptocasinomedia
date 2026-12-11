@@ -12,8 +12,8 @@
       "https://www.wikidata.org/wiki/Q19864428"
     ]
   },
-  "updatedAt": "2026-12-11T00:03:56Z",
-  "totalCorpusArticles": 40012,
+  "updatedAt": "2026-12-11T14:16:44Z",
+  "totalCorpusArticles": 40016,
   "mentionCount": 163,
   "corpusSharePct": 0.41,
   "primaryCategory": "payments",
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Circle (USDC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 163 unique news articles and press releases mentioning Circle (USDC) across its 40,012-article corpus (0.41% share), spanning 2021-08-18 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 163 unique news articles and press releases mentioning Circle (USDC) across its 40,016-article corpus (0.41% share), spanning 2021-08-18 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Circle (USDC)?",
@@ -310,11 +310,5 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/circle-hands-usdc-reserves-to-eu-regulators-risking-higher-fees-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-hands-usdc-reserves-to-eu-regulators-risking-higher-fees-2026/index.md"
     }
-  ],
-  "agentFeedback": {
-    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
-    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fcompanies%2Fcircle%2F",
-    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fcompanies%2Fcircle%2F",
-    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
-  }
+  ]
 }

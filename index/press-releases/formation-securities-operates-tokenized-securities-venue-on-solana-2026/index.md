@@ -21,9 +21,3 @@ Initial public companies expected to be tokenized and tradable upon launch inclu
 Formation Securities is licensing decentralized market-making architecture from Orca, while partnering with Anchorage Digital Bank, BitGo, Fireblocks, Solflare, Alpaca, and Squads to deliver end-to-end institutional custody and investor access.
 
 "By establishing a regulatory-compliant venue on Solana, we are modernizing equity markets to match the continuous, borderless speed of global digital commerce," said Pat LaVecchia, CEO of Formation Securities.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fformation-securities-operates-tokenized-securities-venue-on-solana-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fformation-securities-operates-tokenized-securities-venue-on-solana-2026%2F

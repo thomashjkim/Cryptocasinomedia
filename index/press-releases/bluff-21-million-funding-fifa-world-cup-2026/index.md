@@ -19,9 +19,3 @@ Bluff completed a $21 million strategic funding round led by 1kx with participat
 During beta, Bluff attracted over 600,000 signups, tens of thousands of daily active users, and processed over 125 million bets in three months.
 
 The platform blends real-time prediction markets, sports betting, and creator-led community events into a single social entertainment experience.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbluff-21-million-funding-fifa-world-cup-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbluff-21-million-funding-fifa-world-cup-2026%2F

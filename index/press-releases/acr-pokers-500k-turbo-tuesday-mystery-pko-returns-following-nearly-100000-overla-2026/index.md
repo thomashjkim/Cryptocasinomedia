@@ -23,9 +23,3 @@ Last week's winner, SuubZer0, earned $120,501 overall. The total included $39,17
 Each weekly cycle offers 16 Day 1 flights from Wednesday through Tuesday. Players advancing through more than one flight can combine their eligible qualifying stacks for Day 2.
 
 This week's event again features a $50,000 top mystery bounty. Half of each revealed mystery prize is paid immediately, and half is added to the revealing player's visible bounty. The top prize therefore pays $25,000 immediately and adds $25,000 to that player's bounty. Accumulated progressive bounties are also split the same way.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026%2F

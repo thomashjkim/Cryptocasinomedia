@@ -157,9 +157,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 - [New Jersey gaming revenue rises to $636.2 million in November](https://cryptocasinomedia.com/press-releases/new-jersey-gaming-revenue-rises-to-6362-million-in-november-2025/) (2025-12-17) — [MD](https://cryptocasinomedia.com/press-releases/new-jersey-gaming-revenue-rises-to-6362-million-in-november-2025/index.md)
 - [New Jersey gambling revenue rises in September despite sports betting dip](https://cryptocasinomedia.com/press-releases/new-jersey-gambling-revenue-rises-in-september-despite-sports-betting-dip-2025/) (2025-10-20) — [MD](https://cryptocasinomedia.com/press-releases/new-jersey-gambling-revenue-rises-in-september-despite-sports-betting-dip-2025/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-jersey%2Ftop-10-crypto-casinos-new-jersey%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-jersey%2Ftop-10-crypto-casinos-new-jersey%2F

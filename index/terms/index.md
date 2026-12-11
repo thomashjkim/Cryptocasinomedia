@@ -36,9 +36,3 @@ In no event will we, our affiliates, or their licensors, service providers, empl
 ### 6. Contact Us
 
 For questions or formal inquiries regarding these Terms, please submit them via our [Contact Form](https://cryptocasinomedia.com/contact/) .
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fterms%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fterms%2F

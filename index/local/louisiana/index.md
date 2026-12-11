@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Louisiana casino revenue reaches $246.2 million in May, up 8%](https://cryptocasinomedia.com/press-releases/louisiana-casino-revenue-reaches-2462-million-in-may-up-8-2026/) (2026-06-25 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/louisiana-casino-revenue-reaches-2462-million-in-may-up-8-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/louisiana-casino-revenue-reaches-2462-million-in-may-up-8-2026/index.md)
 - [Accel Entertainment acquires Rice Palace Truck Stop Casino in Louisiana](https://cryptocasinomedia.com/press-releases/accel-entertainment-acquires-rice-palace-truck-stop-casino-in-louisiana-2026/) (2026-06-03 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/accel-entertainment-acquires-rice-palace-truck-stop-casino-in-louisiana-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/accel-entertainment-acquires-rice-palace-truck-stop-casino-in-louisiana-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Flouisiana%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Flouisiana%2F

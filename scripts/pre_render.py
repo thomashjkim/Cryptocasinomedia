@@ -6,6 +6,14 @@ import shutil
 import urllib.parse
 from datetime import datetime
 
+AGENT_FEEDBACK_ALLOW_PATHS = ("/developers/", "/agent/", "/feedback/")
+
+
+def should_include_agent_feedback(canonical_url):
+    url = str(canonical_url or "").lower()
+    return any(url.endswith(p) or url.endswith(p.rstrip("/")) for p in AGENT_FEEDBACK_ALLOW_PATHS)
+
+
 def build_agent_feedback_payload(canonical_url):
     encoded_from = urllib.parse.quote(canonical_url, safe="")
     return {
@@ -2682,9 +2690,10 @@ def build_static_page(template_content, path, title, description, body_content, 
             "type": og_type,
             "image": image_url,
             "publisher": "CryptoCasinoMedia",
-            "agentFeedback": build_agent_feedback_payload(canonical_page_url),
             "schema": unified_schema
         }
+        if should_include_agent_feedback(canonical_page_url):
+            machine_payload["agentFeedback"] = build_agent_feedback_payload(canonical_page_url)
         if page_data:
             machine_payload["article"] = {
                 "id": page_data.get("id"),
@@ -3536,9 +3545,10 @@ for root, dirs, files in os.walk(output_base_dir):
             "title": t_m.group(1).strip() if t_m else "CryptoCasinoMedia",
             "description": d_m.group(1).strip() if d_m else "",
             "publisher": "CryptoCasinoMedia",
-            "agentFeedback": build_agent_feedback_payload(canonical_page_url),
             "schema": parsed_schemas[0] if len(parsed_schemas) == 1 else parsed_schemas
         }
+        if should_include_agent_feedback(canonical_page_url):
+            payload["agentFeedback"] = build_agent_feedback_payload(canonical_page_url)
         with open(json_path, "w", encoding="utf-8") as jf:
             json.dump(payload, jf, indent=2, ensure_ascii=False)
         extra_json_generated += 1
@@ -3546,11 +3556,17 @@ for root, dirs, files in os.walk(output_base_dir):
         try:
             with open(json_path, "r", encoding="utf-8") as jf:
                 existing_json = json.load(jf)
-            if isinstance(existing_json, dict) and "agentFeedback" not in existing_json:
+            if isinstance(existing_json, dict):
                 canonical_page_url = existing_json.get("url") or f"https://cryptocasinomedia.com{page_path}"
-                existing_json["agentFeedback"] = build_agent_feedback_payload(canonical_page_url)
-                with open(json_path, "w", encoding="utf-8") as jf:
-                    json.dump(existing_json, jf, indent=2, ensure_ascii=False)
+                if should_include_agent_feedback(canonical_page_url):
+                    if "agentFeedback" not in existing_json:
+                        existing_json["agentFeedback"] = build_agent_feedback_payload(canonical_page_url)
+                        with open(json_path, "w", encoding="utf-8") as jf:
+                            json.dump(existing_json, jf, indent=2, ensure_ascii=False)
+                elif "agentFeedback" in existing_json:
+                    existing_json.pop("agentFeedback", None)
+                    with open(json_path, "w", encoding="utf-8") as jf:
+                        json.dump(existing_json, jf, indent=2, ensure_ascii=False)
         except Exception:
             pass
 

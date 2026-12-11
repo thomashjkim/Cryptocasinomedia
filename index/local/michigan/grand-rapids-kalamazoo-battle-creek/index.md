@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Michigan Gaming Control Board renews licences for Detroit’s three casinos](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/) (2026-09-15) — [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/index.md)
 - [Michigan: Gaming regulator highlights crackdown on illegal gambling](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmichigan%2Fgrand-rapids-kalamazoo-battle-creek%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmichigan%2Fgrand-rapids-kalamazoo-battle-creek%2F

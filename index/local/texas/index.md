@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Big 12 Sues Texas AG Ken Paxton and Texas Tech Over Right to Punish Gambling QB Sorsby](https://cryptocasinomedia.com/press-releases/big-12-sues-texas-ag-ken-paxton-and-texas-tech-over-right-to-punish-gambling-q-2026/) (2026-06-15 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/big-12-sues-texas-ag-ken-paxton-and-texas-tech-over-right-to-punish-gambling-q-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/big-12-sues-texas-ag-ken-paxton-and-texas-tech-over-right-to-punish-gambling-q-2026/index.md)
 - [Texas AG Says Skill Game Machines Remain Illegal If Chance Is Involved](https://cryptocasinomedia.com/press-releases/texas-ag-says-skill-game-machines-remain-illegal-if-chance-is-involved-2026/) (2026-06-11 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/texas-ag-says-skill-game-machines-remain-illegal-if-chance-is-involved-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/texas-ag-says-skill-game-machines-remain-illegal-if-chance-is-involved-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftexas%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftexas%2F

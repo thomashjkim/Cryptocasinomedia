@@ -157,9 +157,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 - [Oregon: Couple hits consecutive jackpots at Three Card Poker](https://cryptocasinomedia.com/press-releases/oregon-couple-hits-consecutive-jackpots-at-three-card-poker-2026/) (2026-05-27) — [MD](https://cryptocasinomedia.com/press-releases/oregon-couple-hits-consecutive-jackpots-at-three-card-poker-2026/index.md)
 - [Oregon: Wildhorse Foundation awards $495,000 to charities and non-profits](https://cryptocasinomedia.com/press-releases/oregon-wildhorse-foundation-awards-495000-to-charities-and-non-profits-2026/) (2026-05-26) — [MD](https://cryptocasinomedia.com/press-releases/oregon-wildhorse-foundation-awards-495000-to-charities-and-non-profits-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Foregon%2Ftop-10-crypto-casinos-oregon%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Foregon%2Ftop-10-crypto-casinos-oregon%2F

@@ -23,9 +23,3 @@ LAS VEGAS, Nov. 25, 2026 /PRNewswire/ -- Recently published HER2 NSCLC Market In
 Download the free sample page to discover new treatments for HER2 NSCLC @ https://www.delveinsight.com/report-store/her2-non-small-cell-lung-cancer-market
 
 As per Aparna Thakur, Project Manager of Forecasting at DelveInsight, the uptake of therapies in HER2-mutant NSCLC is expected to increase with the growing adoption of oral HER2-targeted TKIs such as zongertinib and sevabertinib, driven by their targeted activity, oral dosing, and CNS penetration. Zongertinib may see broader uptake due to its selectivity and first-line positioning, while sevabertinib may be used selectively based on its CNS activity and broader HER2/EGFR inhibition. Trastuzumab deruxtecan is expected to retain a role in later-line treatment, with emerging therapies potentially expanding treatment options further.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fher2-nsclc-market-set-for-transformation-at-5-cagr-by-2036-due-to-the-emergence-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fher2-nsclc-market-set-for-transformation-at-5-cagr-by-2036-due-to-the-emergence-2026%2F

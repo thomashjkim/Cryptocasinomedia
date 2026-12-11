@@ -23,9 +23,3 @@ The next Main Event flights run Sunday, December 6, at 11:05 a.m., 2:05 p.m. and
 Two other Mini OSS tournaments paid a combined $175,000 on opening day. Phele77 won $8,255 in the $16.50 Sunday Splash, which drew 4,409 entries. In the $33 Sunday Smash, vadosikn won $11,572 from a field of 3,238 entries.
 
 Mini OSS runs through December 27, with more than $70,000 in additional combined Day and Evening leaderboard rewards.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-4m-mini-oss-opens-with-113-main-event-qualifying-spots-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-4m-mini-oss-opens-with-113-main-event-qualifying-spots-2026%2F

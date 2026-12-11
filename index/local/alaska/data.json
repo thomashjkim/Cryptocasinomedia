@@ -264,11 +264,5 @@
     "restApiArticlesUrl": "https://cryptocasinomedia.com/api/v1/articles/?state=AK",
     "nlwebAskUrl": "https://cryptocasinomedia.com/api/ask/?query=Alaska+crypto+casino+regulation",
     "mcpTool": "get_local_market_intelligence(state='AK')"
-  },
-  "agentFeedback": {
-    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
-    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2F",
-    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2F",
-    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
   }
 }

@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Missouri casinos record $183.3 million in revenue for May, up 3.2%](https://cryptocasinomedia.com/press-releases/missouri-casinos-record-1833-million-in-revenue-for-may-up-32-2026/) (2026-06-11 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/missouri-casinos-record-1833-million-in-revenue-for-may-up-32-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/missouri-casinos-record-1833-million-in-revenue-for-may-up-32-2026/index.md)
 - [Missouri casinos report $170.9 million in revenue for April, up 1.1%](https://cryptocasinomedia.com/press-releases/missouri-casinos-report-1709-million-in-revenue-for-april-up-11-2026/) (2026-05-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/missouri-casinos-report-1709-million-in-revenue-for-april-up-11-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/missouri-casinos-report-1709-million-in-revenue-for-april-up-11-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmissouri%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmissouri%2F

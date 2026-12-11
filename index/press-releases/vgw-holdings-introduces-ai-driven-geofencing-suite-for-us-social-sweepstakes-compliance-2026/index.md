@@ -23,9 +23,3 @@ The release comes amid heightened scrutiny from traditional state casino associa
 Industry legal experts have praised the initiative, noting that proactive technical enforcement is the most effective defense against systemic regulatory bans. The software is designed to be highly modular, allowing third-party sweepstakes operators to license the compliance API for their own platforms.
 
 VGW confirmed that the geofencing suite is now fully operational across its flagship social casino and poker networks. The company plans to open source certain diagnostic protocols to industry working groups to help standardize geofencing rigor across the broader sweepstakes sector.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fvgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-compliance-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fvgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-compliance-2026%2F

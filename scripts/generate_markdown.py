@@ -359,7 +359,17 @@ def html_to_markdown(html_text):
     return parser.get_markdown()
 
 
+AGENT_FEEDBACK_ALLOW_PATHS = ("/developers/", "/agent/", "/feedback/")
+
+
+def should_include_agent_feedback(canonical_url):
+    url = str(canonical_url or "").lower()
+    return any(url.endswith(p) or url.endswith(p.rstrip("/")) for p in AGENT_FEEDBACK_ALLOW_PATHS)
+
+
 def build_agent_feedback_footer(canonical_url):
+    if not should_include_agent_feedback(canonical_url):
+        return []
     encoded = quote(canonical_url, safe="")
     return [
         "---",

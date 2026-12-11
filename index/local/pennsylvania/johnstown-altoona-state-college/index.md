@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Pennsylvania 2025 Gaming Revenue Sets New Record, Spurred by 27% Jump from iGaming](https://cryptocasinomedia.com/press-releases/pennsylvania-2025-gaming-revenue-sets-new-record-spurred-by-27-jump-from-igami-2026/) (2026-01-22) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-2025-gaming-revenue-sets-new-record-spurred-by-27-jump-from-igami-2026/index.md)
 - [Pennsylvania igaming haul masks drop in slot revenue, as state sees 15.6% jump year-over-year](https://cryptocasinomedia.com/press-releases/pennsylvania-igaming-haul-masks-drop-in-slot-revenue-as-state-sees-156-jump-ye-2026/) (2026-01-21) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-igaming-haul-masks-drop-in-slot-revenue-as-state-sees-156-jump-ye-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fpennsylvania%2Fjohnstown-altoona-state-college%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fpennsylvania%2Fjohnstown-altoona-state-college%2F

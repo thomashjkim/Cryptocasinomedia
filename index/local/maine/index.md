@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Maine Committee Advances Sweepstakes Ban as Regulator Cites Growing National Crackdown](https://cryptocasinomedia.com/press-releases/maine-committee-advances-sweepstakes-ban-as-regulator-cites-growing-national-c-2026/) (2026-02-19 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/maine-committee-advances-sweepstakes-ban-as-regulator-cites-growing-national-c-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/maine-committee-advances-sweepstakes-ban-as-regulator-cites-growing-national-c-2026/index.md)
 - [Maine commercial casino revenue drops 3.4% year-over-year in January](https://cryptocasinomedia.com/press-releases/maine-commercial-casino-revenue-drops-34-year-over-year-in-january-2026/) (2026-02-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/maine-commercial-casino-revenue-drops-34-year-over-year-in-january-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/maine-commercial-casino-revenue-drops-34-year-over-year-in-january-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaine%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaine%2F

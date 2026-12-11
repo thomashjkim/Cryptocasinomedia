@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Colorado casino revenue drops 0.4% to $95.6 million in June](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-drops-04-to-956-million-in-june-2026/) (2026-07-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-drops-04-to-956-million-in-june-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-drops-04-to-956-million-in-june-2026/index.md)
 - [Colorado casino revenue rises 6.1% to $105.8 million in May](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-rises-61-to-1058-million-in-may-2026/) (2026-07-08 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-rises-61-to-1058-million-in-may-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-rises-61-to-1058-million-in-may-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fcolorado%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fcolorado%2F

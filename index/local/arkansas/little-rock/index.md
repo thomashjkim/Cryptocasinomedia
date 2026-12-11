@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/index.md)
 - [The Gambling Wire: Arkansas Sues Kalshi and VGW Over Alleged Illegal Gambling](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/) (2026-11-05) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farkansas%2Flittle-rock%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farkansas%2Flittle-rock%2F

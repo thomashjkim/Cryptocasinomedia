@@ -142,9 +142,3 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - [Two sportsbooks open in Nevada, and gaming regulators consider prediction market impact on Super Bowl betting](https://cryptocasinomedia.com/press-releases/two-sportsbooks-open-in-nevada-and-gaming-regulators-consider-prediction-marke-2026/) (2026-02-16) — [MD](https://cryptocasinomedia.com/press-releases/two-sportsbooks-open-in-nevada-and-gaming-regulators-consider-prediction-marke-2026/index.md)
 - [Sweepstakes Casinos Exit Multiple States Amid Crackdowns in CT, LA, MD, NY, and NV](https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-exit-multiple-states-amid-crackdowns-in-ct-la-md-ny-and-nv-2025/) (2025-06-25) — [MD](https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-exit-multiple-states-amid-crackdowns-in-ct-la-md-ny-and-nv-2025/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fidaho%2Fcrypto-casino-taxes-idaho%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fidaho%2Fcrypto-casino-taxes-idaho%2F

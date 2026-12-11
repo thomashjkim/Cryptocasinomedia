@@ -65,9 +65,3 @@ Maine Attorney General [Verify Official Statute →](https://www.maine.gov/ag/)
 ### 10. Related Regulatory Markets in Maine
 
 [Bangor Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/maine/bangor/) [Presque Isle Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/maine/presque-isle/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fmaine%2Fportland-auburn%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fmaine%2Fportland-auburn%2F

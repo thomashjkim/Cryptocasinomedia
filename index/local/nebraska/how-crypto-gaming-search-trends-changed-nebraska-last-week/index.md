@@ -81,9 +81,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Voters in Nebraska, Indiana, and Virginia to decide gaming ballot measures](https://cryptocasinomedia.com/press-releases/voters-in-nebraska-indiana-and-virginia-to-decide-gaming-ballot-measures-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/voters-in-nebraska-indiana-and-virginia-to-decide-gaming-ballot-measures-2026/index.md)
 - [Nebraska casino revenue rises 17.9% to $25.9 million in September](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-179-to-259-million-in-september-2026/) (2026-10-21) — [MD](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-179-to-259-million-in-september-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnebraska%2Fhow-crypto-gaming-search-trends-changed-nebraska-last-week%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnebraska%2Fhow-crypto-gaming-search-trends-changed-nebraska-last-week%2F

@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Ninth Circuit Rejects Tribal Request as Kalshi Seeks Stay in Washington Prediction Market Case](https://cryptocasinomedia.com/press-releases/ninth-circuit-rejects-tribal-request-as-kalshi-seeks-stay-in-washington-predic-2026/) (2026-05-11 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/ninth-circuit-rejects-tribal-request-as-kalshi-seeks-stay-in-washington-predic-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ninth-circuit-rejects-tribal-request-as-kalshi-seeks-stay-in-washington-predic-2026/index.md)
 - [Washington Seeks State Court Remand in Kalshi Case as Legal Split Widens](https://cryptocasinomedia.com/press-releases/washington-seeks-state-court-remand-in-kalshi-case-as-legal-split-widens-2026/) (2026-04-07 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/washington-seeks-state-court-remand-in-kalshi-case-as-legal-split-widens-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/washington-seeks-state-court-remand-in-kalshi-case-as-legal-split-widens-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwashington%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwashington%2F

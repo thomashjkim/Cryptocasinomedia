@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [The Gambling Wire: SEC Clears Cboe Corporate Options as Kentucky Cases Face Remand](https://cryptocasinomedia.com/press-releases/the-gambling-wire-sec-clears-cboe-corporate-options-as-kentucky-cases-face-rem-2026/) (2026-10-15) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-sec-clears-cboe-corporate-options-as-kentucky-cases-face-rem-2026/index.md)
 - [Kentucky HHR revenue up 4.1% in August](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-up-41-in-august-2026/) (2026-10-06) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-up-41-in-august-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fkentucky%2Flexington%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fkentucky%2Flexington%2F

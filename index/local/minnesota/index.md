@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Minnesota Lawmakers Advance Sweeps Casinos, Prediction Market Ban Bills](https://cryptocasinomedia.com/press-releases/minnesota-lawmakers-advance-sweeps-casinos-prediction-market-ban-bills-2026/) (2026-03-25 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/minnesota-lawmakers-advance-sweeps-casinos-prediction-market-ban-bills-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/minnesota-lawmakers-advance-sweeps-casinos-prediction-market-ban-bills-2026/index.md)
 - [Minnesota AG cracks down on 14 illegal sports betting, casino sites](https://cryptocasinomedia.com/press-releases/minnesota-ag-cracks-down-on-14-illegal-sports-betting-casino-sites-2025/) (2025-11-06 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/minnesota-ag-cracks-down-on-14-illegal-sports-betting-casino-sites-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/minnesota-ag-cracks-down-on-14-illegal-sports-betting-casino-sites-2025/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fminnesota%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fminnesota%2F

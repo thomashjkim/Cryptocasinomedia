@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [How Handyman Expert Tim Ferruzzi of Greenville, North Carolina Explains Bathroom Remodel Cost Planning for HelloNation](https://cryptocasinomedia.com/press-releases/how-handyman-expert-tim-ferruzzi-of-greenville-north-carolina-explains-bathroom-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/how-handyman-expert-tim-ferruzzi-of-greenville-north-carolina-explains-bathroom-2026/index.md)
 - [DuPont, Chemours and Corteva Reach Agreement to Resolve PFAS-Related Claims in North Carolina](https://cryptocasinomedia.com/press-releases/dupont-chemours-and-corteva-reach-agreement-to-resolve-pfas-related-claims-in-no-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/dupont-chemours-and-corteva-reach-agreement-to-resolve-pfas-related-claims-in-no-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-carolina%2Fgreensboro-high-point-winston-salem%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-carolina%2Fgreensboro-high-point-winston-salem%2F

@@ -23,9 +23,3 @@ The release also integrates Spin 2 Get In XL into participating tournament lobbi
 ScreenShield is designed to prevent protected table information, including hole cards, from appearing through supported screen-capture and screen-sharing methods. Players continue to view their cards and play normally. Previously activated for selected players or by request to Support, the feature now applies automatically across the entire network without requiring a separate request. The change follows concerns about remote-access software exposing table information on compromised devices.
 
 Players who stream, record sessions or share their screens with coaches may disable ScreenShield when necessary. It remains an additional safeguard, not a comprehensive defense against cybersecurity threats, and works alongside WPN's broader security and Game Integrity measures.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026%2F

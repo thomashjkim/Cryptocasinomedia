@@ -157,9 +157,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 - [Maryland Man Faces Federal Charges Over Death Threats to PrizePicks Execs About $50](https://cryptocasinomedia.com/press-releases/maryland-man-faces-federal-charges-over-death-threats-to-prizepicks-execs-abou-2026/) (2026-04-21) — [MD](https://cryptocasinomedia.com/press-releases/maryland-man-faces-federal-charges-over-death-threats-to-prizepicks-execs-abou-2026/index.md)
 - [Maryland House Passes Sweepstakes Ban Bill, Advances Another](https://cryptocasinomedia.com/press-releases/maryland-house-passes-sweepstakes-ban-bill-advances-another-2026/) (2026-03-23) — [MD](https://cryptocasinomedia.com/press-releases/maryland-house-passes-sweepstakes-ban-bill-advances-another-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaryland%2Ftop-10-crypto-casinos-maryland%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaryland%2Ftop-10-crypto-casinos-maryland%2F

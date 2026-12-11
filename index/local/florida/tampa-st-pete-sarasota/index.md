@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Florida Gaming Commission Chair: Legislators Must Step Up To Help Curb Illegal Gambling](https://cryptocasinomedia.com/press-releases/florida-gaming-commission-chair-legislators-must-step-up-to-help-curb-illegal-2026/) (2026-06-08) — [MD](https://cryptocasinomedia.com/press-releases/florida-gaming-commission-chair-legislators-must-step-up-to-help-curb-illegal-2026/index.md)
 - [Florida: Operation Early Morning seizes 69 illegal slot machines in Sarasota County](https://cryptocasinomedia.com/press-releases/florida-operation-early-morning-seizes-69-illegal-slot-machines-in-sarasota-co-2026/) (2026-05-29) — [MD](https://cryptocasinomedia.com/press-releases/florida-operation-early-morning-seizes-69-illegal-slot-machines-in-sarasota-co-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fflorida%2Ftampa-st-pete-sarasota%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fflorida%2Ftampa-st-pete-sarasota%2F

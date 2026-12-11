@@ -157,9 +157,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 - [Sweepstakes Bills in Tennessee, Oklahoma, Louisiana and Iowa Lead This Week’s Gambling Bills That Mattered](https://cryptocasinomedia.com/press-releases/sweepstakes-bills-in-tennessee-oklahoma-louisiana-and-iowa-lead-this-weeks-gam-2026/) (2026-05-08) — [MD](https://cryptocasinomedia.com/press-releases/sweepstakes-bills-in-tennessee-oklahoma-louisiana-and-iowa-lead-this-weeks-gam-2026/index.md)
 - [Tennessee Sweeps Ban, Oklahoma Rejection Lead This Week’s Gambling Bills That Mattered](https://cryptocasinomedia.com/press-releases/tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026/) (2026-04-24) — [MD](https://cryptocasinomedia.com/press-releases/tennessee-sweeps-ban-oklahoma-rejection-lead-this-weeks-gambling-bills-that-ma-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftennessee%2Ftop-10-crypto-casinos-tennessee%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftennessee%2Ftop-10-crypto-casinos-tennessee%2F

@@ -86,9 +86,3 @@ North Dakota DFI [Verify Official Statute →](https://www.nd.gov/dfi/)
 ### 10. Related Regulatory Markets in North Dakota
 
 [Minot-Bismarck-Dickinson Regulatory Hub →](https://cryptocasinomedia.com/regulation/us/north-dakota/minot-bismarck-dickinson/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fnorth-dakota%2Ffargo-valley-city%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fnorth-dakota%2Ffargo-valley-city%2F

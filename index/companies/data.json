@@ -4,8 +4,8 @@
   "mdUrl": "https://cryptocasinomedia.com/companies/index.md",
   "csvUrl": "https://cryptocasinomedia.com/companies/data.csv",
   "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/",
-  "updatedAt": "2026-12-11T00:03:56Z",
-  "totalCorpusArticles": 40012,
+  "updatedAt": "2026-12-11T14:16:44Z",
+  "totalCorpusArticles": 40016,
   "totalTrackedEntities": 30,
   "companies": [
     {
@@ -398,11 +398,5 @@
       "mdUrl": "https://cryptocasinomedia.com/companies/stake/index.md",
       "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/stake/"
     }
-  ],
-  "agentFeedback": {
-    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
-    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fcompanies%2F",
-    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fcompanies%2F",
-    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
-  }
+  ]
 }

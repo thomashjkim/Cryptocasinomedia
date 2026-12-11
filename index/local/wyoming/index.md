@@ -103,9 +103,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Wyoming joins the national voluntary self-exclusion programme](https://cryptocasinomedia.com/press-releases/wyoming-joins-the-national-voluntary-self-exclusion-programme-2025/) (2025-12-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wyoming-joins-the-national-voluntary-self-exclusion-programme-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wyoming-joins-the-national-voluntary-self-exclusion-programme-2025/index.md)
 - [Binance U.S. Receives Its Money Transmitter License In Wyoming](https://cryptocasinomedia.com/press-releases/binance-us-receives-its-money-transmitter-license-in-wyoming-2022/) (2022-03-11 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binance-us-receives-its-money-transmitter-license-in-wyoming-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binance-us-receives-its-money-transmitter-license-in-wyoming-2022/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwyoming%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwyoming%2F

@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Superior Court Judge Denies High 5 Games Motion to Dismiss Lawsuit in California](https://cryptocasinomedia.com/press-releases/superior-court-judge-denies-high-5-games-motion-to-dismiss-lawsuit-in-californ-2025/) (2025-08-18) — [MD](https://cryptocasinomedia.com/press-releases/superior-court-judge-denies-high-5-games-motion-to-dismiss-lawsuit-in-californ-2025/index.md)
 - [Golden Gate Fields racetrack in Northern California to close this fall, as owners “double down” on Santa Anita](https://cryptocasinomedia.com/press-releases/golden-gate-fields-racetrack-in-northern-california-to-close-this-fall-as-owne-2023/) (2023-07-18) — [MD](https://cryptocasinomedia.com/press-releases/golden-gate-fields-racetrack-in-northern-california-to-close-this-fall-as-owne-2023/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fcalifornia%2Fsan-francisco-oakland-san-jose%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fcalifornia%2Fsan-francisco-oakland-san-jose%2F

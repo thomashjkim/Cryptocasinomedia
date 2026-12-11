@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Arizona sports betting hits near-record levels in January](https://cryptocasinomedia.com/press-releases/arizona-sports-betting-hits-near-record-levels-in-january-2025/) (2025-04-29 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/arizona-sports-betting-hits-near-record-levels-in-january-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arizona-sports-betting-hits-near-record-levels-in-january-2025/index.md)
 - [Arizona Issues Cease-and-Desist Orders Against Six Unlicensed Gambling Companies](https://cryptocasinomedia.com/press-releases/arizona-issues-cease-and-desist-orders-against-six-unlicensed-gambling-compani-2025/) (2025-04-18 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/arizona-issues-cease-and-desist-orders-against-six-unlicensed-gambling-compani-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arizona-issues-cease-and-desist-orders-against-six-unlicensed-gambling-compani-2025/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farizona%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farizona%2F

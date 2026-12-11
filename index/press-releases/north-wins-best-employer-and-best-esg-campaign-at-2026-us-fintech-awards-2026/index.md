@@ -23,9 +23,3 @@ The Best ESG Campaign of the Year recognizes the next stage of North's ERG progr
 "Winning in the market starts with winning inside our own walls with our employees," said Kari Lawry, Chief People Officer at North. "We promote from within, we give people real choices about how they work, and our ERGs give team members a path to leadership. Both of these awards belong to the people who make North a great place to&nbsp;work."
 
 For a full list of 2026 US FinTech Award winners, visit https://usfintechawards.com/2026-winners/
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fnorth-wins-best-employer-and-best-esg-campaign-at-2026-us-fintech-awards-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fnorth-wins-best-employer-and-best-esg-campaign-at-2026-us-fintech-awards-2026%2F

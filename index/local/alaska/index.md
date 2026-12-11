@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [FanDuel Launches P2P Fantasy Product Targeting States With No Legal Sports Betting](https://cryptocasinomedia.com/press-releases/fanduel-launches-p2p-fantasy-product-targeting-states-with-no-legal-sports-bet-2025/) (2025-08-29 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanduel-launches-p2p-fantasy-product-targeting-states-with-no-legal-sports-bet-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanduel-launches-p2p-fantasy-product-targeting-states-with-no-legal-sports-bet-2025/index.md)
 - [Nexo reaches $45M settlement with SEC, others](https://cryptocasinomedia.com/press-releases/nexo-reaches-45m-settlement-with-sec-others-2023/) (2023-01-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/nexo-reaches-45m-settlement-with-sec-others-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nexo-reaches-45m-settlement-with-sec-others-2023/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2F

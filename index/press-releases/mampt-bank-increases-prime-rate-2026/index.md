@@ -21,9 +21,3 @@ Media Contact:Frank Lentini(929) 651-0447[email&#160;protected]
 M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE:MTB) will participate in the Goldman Sachs Financial Services Conference being held in New York City....
 
 M&amp;T Bank Corporation (&quot;M&amp;T&quot;) (NYSE: MTB) announced that it has declared a quarterly cash dividend of $1.80 per share on its common stock. This...
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fmampt-bank-increases-prime-rate-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fmampt-bank-increases-prime-rate-2026%2F

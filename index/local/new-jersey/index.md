@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [New Jersey igaming revenue reaches record $243.9 million in March](https://cryptocasinomedia.com/press-releases/new-jersey-igaming-revenue-reaches-record-2439-million-in-march-2025/) (2025-04-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/new-jersey-igaming-revenue-reaches-record-2439-million-in-march-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/new-jersey-igaming-revenue-reaches-record-2439-million-in-march-2025/index.md)
 - [New Jersey Cracks Down on Kalshi’s March Madness Wagers](https://cryptocasinomedia.com/press-releases/new-jersey-cracks-down-on-kalshis-march-madness-wagers-2025/) (2025-03-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/new-jersey-cracks-down-on-kalshis-march-madness-wagers-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/new-jersey-cracks-down-on-kalshis-march-madness-wagers-2025/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-jersey%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-jersey%2F

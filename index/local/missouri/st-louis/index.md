@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/) (2026-10-28) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/index.md)
 - [Missouri casino revenue rises 5.5% to $165.1 million in September](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/) (2026-10-20) — [MD](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmissouri%2Fst-louis%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmissouri%2Fst-louis%2F

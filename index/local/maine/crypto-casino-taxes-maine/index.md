@@ -142,9 +142,3 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 - [Maine Gaming Regulator Points to Q1 2027 iGaming Launch](https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/index.md)
 - [Maine casino revenue rises 3.6% to $16 million in August](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-36-to-16-million-in-august-2026/) (2026-09-17) — [MD](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-36-to-16-million-in-august-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaine%2Fcrypto-casino-taxes-maine%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaine%2Fcrypto-casino-taxes-maine%2F

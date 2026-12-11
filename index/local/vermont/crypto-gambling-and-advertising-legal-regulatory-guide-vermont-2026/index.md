@@ -97,9 +97,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Group commissioned by legislature says Vermont should legalize sports betting](https://cryptocasinomedia.com/press-releases/group-commissioned-by-legislature-says-vermont-should-legalize-sports-betting-2022/) (2022-12-15) — [MD](https://cryptocasinomedia.com/press-releases/group-commissioned-by-legislature-says-vermont-should-legalize-sports-betting-2022/index.md)
 - [Vermont sports betting handle decreases in May](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-decreases-in-may-2026/) (2026-06-17) — [MD](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-decreases-in-may-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fvermont%2Fcrypto-gambling-and-advertising-legal-regulatory-guide-vermont-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fvermont%2Fcrypto-gambling-and-advertising-legal-regulatory-guide-vermont-2026%2F

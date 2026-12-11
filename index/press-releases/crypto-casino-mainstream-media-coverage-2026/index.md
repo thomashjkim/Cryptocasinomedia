@@ -19,9 +19,3 @@ New policy debates from US state-level oversight to EU consumer-protection frame
 The visibility of brand-forward operators like Shuffle, which has spent two years expanding its sponsorship presence, has pushed the category from trade press into general digital news.
 
 That broad visibility has significant implications for operator marketing strategies and regulatory attention in the year ahead.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fcrypto-casino-mainstream-media-coverage-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fcrypto-casino-mainstream-media-coverage-2026%2F

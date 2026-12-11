@@ -23,9 +23,3 @@ The four OSS Main Events paid out $4,664,900 in total against $4,250,000 in guar
 PRINCEOFMIA finished first on the Day Series leaderboard with 2,764.42 points, earning $7,500 and a January Venom ticket. JBOYYY88 topped the Evening Series leaderboard with 1,709.63 points, earning $5,000 and a January Venom ticket. The top 10 finishers on each leaderboard shared more than $77,000 in added cash and tournament tickets.
 
 The $4 million guaranteed Mini Online Super Series (Mini OSS) runs November 29 through December 27. The $66 Main Event guarantees $500,000 and offers 13 starting flights across five Sundays.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fchris-hunichen-wins-365224-as-acr-pokers-20m-oss-concludes-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fchris-hunichen-wins-365224-as-acr-pokers-20m-oss-concludes-2026%2F

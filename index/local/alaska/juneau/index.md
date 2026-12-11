@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [The Wendy's Company to Participate in the Morgan Stanley Global Consumer & Retail Conference](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/index.md)
 - [Explore Fairbanks Releases 2027 Visitors Guide](https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2Fjuneau%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2Fjuneau%2F

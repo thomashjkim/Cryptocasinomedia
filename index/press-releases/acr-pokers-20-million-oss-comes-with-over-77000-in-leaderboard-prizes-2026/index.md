@@ -23,9 +23,3 @@ The Day champion earns $7,500 plus a $2,650 Venom ticket. Second through fifth r
 The Evening winner receives $5,000 plus a Venom ticket. Second through fourth earn $2,500 to $500 plus a Venom ticket each, while fifth earns a Venom ticket. Sixth through tenth each receive one $630, one $215 and one $109 tournament ticket.
 
 All $2,650 Venom ticket winners will be pre-registered for January's NLH Venom.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026%2F

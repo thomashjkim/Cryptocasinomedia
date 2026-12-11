@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [NAMI Keystone Pennsylvania to Benefit from Digital Elements and Philadelphia Flyers Ticket Fundraiser](https://cryptocasinomedia.com/press-releases/nami-keystone-pennsylvania-to-benefit-from-digital-elements-and-philadelphia-fly-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/nami-keystone-pennsylvania-to-benefit-from-digital-elements-and-philadelphia-fly-2026/index.md)
 - [Pennsylvania gaming revenue reaches record $634.4 million](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-record-6344-million-2026/) (2026-11-17) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-record-6344-million-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fpennsylvania%2Fphiladelphia%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fpennsylvania%2Fphiladelphia%2F

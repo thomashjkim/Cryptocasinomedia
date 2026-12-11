@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Indiana Gaming Commission to Consider NCAA Request for College Athlete Prop Bet Ban](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-to-consider-ncaa-request-for-college-athlete-prop-be-2026/) (2026-06-22) — [MD](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-to-consider-ncaa-request-for-college-athlete-prop-be-2026/index.md)
 - [Indiana casinos generate $195.2 million in revenue for February, up 2.8%](https://cryptocasinomedia.com/press-releases/indiana-casinos-generate-1952-million-in-revenue-for-february-up-28-2026/) (2026-03-16) — [MD](https://cryptocasinomedia.com/press-releases/indiana-casinos-generate-1952-million-in-revenue-for-february-up-28-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Findiana%2Ffort-wayne%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Findiana%2Ffort-wayne%2F

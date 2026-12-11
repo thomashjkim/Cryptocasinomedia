@@ -23,9 +23,3 @@ Global Sound Waves is an annual environmental program for team members across bo
 Protect Where We PlayHard Rock Heals Foundation&nbsp;contributed $80,000 to Ocean Conservancy to support Protect Where We Play. Ocean Conservancy's Protect Where We Play&nbsp;initiative, launched in February 2025,&nbsp;leverages the reach of athletes, artists and events to mobilize millions of fans in support of ocean conservation. In particular, the initiative aims to accelerate the adoption of practical sustainability solutions at live events, such as reusable cup systems and other ways to cut single-use plastic at live entertainment venues.&nbsp;
 
 Amplified ImpactHard Rock and Seminole Gaming recently released the latest Social Responsibility Report, Amplified Impact, highlighting how the company's mottos continue to guide action across the organization and communities worldwide. The report includes additional information on environmental sustainability, responsible gambling, anti-human trafficking, team members &amp; culture, and community impact.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fhard-rock-international-and-seminole-gaming-amplify-global-environmental-action-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fhard-rock-international-and-seminole-gaming-amplify-global-environmental-action-2026%2F

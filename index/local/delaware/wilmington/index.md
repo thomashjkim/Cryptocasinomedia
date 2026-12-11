@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Delaware casino revenue dips 1.4% to $38.4 million in October](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-dips-14-to-384-million-in-october-2026/) (2026-11-10) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-dips-14-to-384-million-in-october-2026/index.md)
 - [Delaware casino revenue drops 5.4% to $34.4 million in September](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-drops-54-to-344-million-in-september-2026/) (2026-10-07) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-drops-54-to-344-million-in-september-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fdelaware%2Fwilmington%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fdelaware%2Fwilmington%2F

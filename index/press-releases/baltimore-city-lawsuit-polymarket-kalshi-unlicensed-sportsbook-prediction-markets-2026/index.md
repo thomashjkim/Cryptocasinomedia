@@ -19,9 +19,3 @@ According to court documents, the lawsuit contends that Polymarket and Kalshi al
 The legal filing comes amidst broader regulatory scrutiny across major U.S. metropolitan areas. City officials highlighted that event-contract platforms have rapidly expanded their consumer footprint without obtaining state gaming credentials or submitting to local wagering tax oversight.
 
 "This lawsuit signals a turning point for prediction markets operating across U.S. municipalities," said Sophia Chen, Regulatory Editor at CryptoCasinoMedia. "City and state regulators are no longer treating event contracts as distinct financial products—they are actively enforcing sports betting laws across all prediction interfaces."
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbaltimore-city-lawsuit-polymarket-kalshi-unlicensed-sportsbook-prediction-markets-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbaltimore-city-lawsuit-polymarket-kalshi-unlicensed-sportsbook-prediction-markets-2026%2F

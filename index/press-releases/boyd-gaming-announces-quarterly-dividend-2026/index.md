@@ -19,9 +19,3 @@ About Boyd GamingFounded in 1975, Boyd Gaming Corporation (NYSE: BYD)&nbsp;is a 
 Boyd Gaming Corporation (NYSE: BYD) today reported financial results for the third quarter ended September 30, 2026. Keith Smith, President and Chief ...
 
 Boyd Gaming Corporation (NYSE: BYD) announced that the conference call to review the Company&#39;s third-quarter 2026 results will take place on...
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fboyd-gaming-announces-quarterly-dividend-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fboyd-gaming-announces-quarterly-dividend-2026%2F

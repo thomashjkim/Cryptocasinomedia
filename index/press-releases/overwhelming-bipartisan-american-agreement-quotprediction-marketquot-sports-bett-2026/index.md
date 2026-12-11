@@ -23,9 +23,3 @@ A bipartisan 82% of Americans believe "prediction markets" should be regulated a
 Americans overwhelmingly believe that "prediction markets" should be subject to the same licensing, responsible gaming and consumer protection safeguards as state-regulated sportsbooks.
 
 The results also show the dangers of misleading advertising from "prediction markets" which claim to offer legal betting in all 50 states, while also describing themselves as investment platforms:
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Foverwhelming-bipartisan-american-agreement-quotprediction-marketquot-sports-bett-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Foverwhelming-bipartisan-american-agreement-quotprediction-marketquot-sports-bett-2026%2F

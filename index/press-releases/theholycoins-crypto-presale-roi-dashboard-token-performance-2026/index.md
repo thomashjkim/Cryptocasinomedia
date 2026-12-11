@@ -21,9 +21,3 @@ High-profile campaigns examined in the dataset included multi-million dollar mem
 The dashboard offers real-time tracking of token vesting schedules, smart contract liquidity locks, developer wallet movements, and comparative returns against benchmark assets like Bitcoin and Ethereum.
 
 "Retail participants are frequently bombarded with deceptive presale marketing that masks catastrophic downside risk," said an analyst at TheHolyCoins. "Our open dashboard restores data transparency, ensuring users can evaluate historical project performance with mathematical clarity."
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Ftheholycoins-crypto-presale-roi-dashboard-token-performance-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Ftheholycoins-crypto-presale-roi-dashboard-token-performance-2026%2F

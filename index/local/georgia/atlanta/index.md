@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Second Georgia sports wagering bill would include horse racing, and three tracks](https://cryptocasinomedia.com/press-releases/second-georgia-sports-wagering-bill-would-include-horse-racing-and-three-track-2023/) (2023-02-15) — [MD](https://cryptocasinomedia.com/press-releases/second-georgia-sports-wagering-bill-would-include-horse-racing-and-three-track-2023/index.md)
 - [Unlock Makes Home Equity Agreements Available to Georgia Homeowners](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fgeorgia%2Fatlanta%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fgeorgia%2Fatlanta%2F

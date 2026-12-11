@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Iowa casino revenue falls 6.2% to $132.6 million in October](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-falls-62-to-1326-million-in-october-2026/) (2026-11-10) — [MD](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-falls-62-to-1326-million-in-october-2026/index.md)
 - [Iowa casino revenue falls 2.6% to $128.2 million in September](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-falls-26-to-1282-million-in-september-2026/) (2026-10-12) — [MD](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-falls-26-to-1282-million-in-september-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fiowa%2Fsioux-city%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fiowa%2Fsioux-city%2F

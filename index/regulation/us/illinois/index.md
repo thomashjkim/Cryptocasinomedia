@@ -37,9 +37,3 @@ Quincy-Hannibal-Keokuk
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/illinois/quincy-hannibal/) | [Local Hub](https://cryptocasinomedia.com/local/illinois/quincy-hannibal/)
 St. Louis
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/missouri/st-louis/) | [Local Hub](https://cryptocasinomedia.com/local/missouri/st-louis/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fillinois%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fillinois%2F

@@ -97,9 +97,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [The Gambling Wire: Utah Court Expedites CFTC Challenge as Underdog Sues Missouri](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-court-expedites-cftc-challenge-as-underdog-sues-missour-2026/) (2026-11-09) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-court-expedites-cftc-challenge-as-underdog-sues-missour-2026/index.md)
 - [Did Kalshi’s Federal Court Strategy Push Utah Toward Criminal Prosecution?](https://cryptocasinomedia.com/press-releases/did-kalshis-federal-court-strategy-push-utah-toward-criminal-prosecution-2026/) (2026-11-06) — [MD](https://cryptocasinomedia.com/press-releases/did-kalshis-federal-court-strategy-push-utah-toward-criminal-prosecution-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Futah%2Fcrypto-gambling-and-advertising-legal-regulatory-guide-utah-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Futah%2Fcrypto-gambling-and-advertising-legal-regulatory-guide-utah-2026%2F

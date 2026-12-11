@@ -5,7 +5,7 @@
   "csvUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/data.csv",
   "title": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
   "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,016 articles.",
-  "updatedAt": "2026-12-11T14:14:04Z",
+  "updatedAt": "2026-12-11T14:16:41Z",
   "totalArticles": 40016,
   "operatorMomentum": [
     {
@@ -118,7 +118,7 @@
         "name": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
         "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,016 articles.",
         "url": "https://cryptocasinomedia.com/datasets/operator-momentum/",
-        "dateModified": "2026-12-11T14:14:04Z",
+        "dateModified": "2026-12-11T14:16:41Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -142,11 +142,5 @@
         ]
       }
     ]
-  },
-  "agentFeedback": {
-    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
-    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdatasets%2Foperator-momentum%2F",
-    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdatasets%2Foperator-momentum%2F",
-    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
   }
 }

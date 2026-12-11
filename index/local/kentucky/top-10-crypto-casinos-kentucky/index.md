@@ -157,9 +157,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 - [Kentucky HHR revenue up 4.1% in August](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-up-41-in-august-2026/) (2026-10-06) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-up-41-in-august-2026/index.md)
 - [Kentucky HHR enjoy uptick in July revenue](https://cryptocasinomedia.com/press-releases/kentucky-hhr-enjoy-uptick-in-july-revenue-2026/) (2026-08-31) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-hhr-enjoy-uptick-in-july-revenue-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fkentucky%2Ftop-10-crypto-casinos-kentucky%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fkentucky%2Ftop-10-crypto-casinos-kentucky%2F

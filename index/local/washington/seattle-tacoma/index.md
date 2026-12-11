@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Sound Credit Union and Washington Trails Association Announce Partnership to Support Washington Trails](https://cryptocasinomedia.com/press-releases/sound-credit-union-and-washington-trails-association-announce-partnership-to-sup-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/sound-credit-union-and-washington-trails-association-announce-partnership-to-sup-2026/index.md)
 - [GovCIO Announces Partnership with the Washington Commanders to Honor Those Who Serve](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwashington%2Fseattle-tacoma%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwashington%2Fseattle-tacoma%2F

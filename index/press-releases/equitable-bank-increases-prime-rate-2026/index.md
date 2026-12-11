@@ -23,9 +23,3 @@ Our purpose is to remake banking so every Canadian gets ahead, every day. Since 
 We provide personal and commercial banking services to Canadian households and businesses through everyday banking, tailored&nbsp;lending&nbsp;and connected payments, while fueling competition and choice in Canadian banking. Through our subsidiaries, we also offer home and auto insurance, estate and trust services, credit union&nbsp;solutions&nbsp;and alternative asset management.&nbsp;
 
 To learn more, visit&nbsp;eqb.investorroom.com&nbsp;and&nbsp;eqbank.ca, or connect with us on Instagram, Facebook&nbsp;or LinkedIn.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fequitable-bank-increases-prime-rate-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fequitable-bank-increases-prime-rate-2026%2F

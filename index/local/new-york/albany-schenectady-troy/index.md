@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Resorts World expansion sends New York casino revenue soaring 220% in September](https://cryptocasinomedia.com/press-releases/resorts-world-expansion-sends-new-york-casino-revenue-soaring-220-in-september-2026/) (2026-10-21) — [MD](https://cryptocasinomedia.com/press-releases/resorts-world-expansion-sends-new-york-casino-revenue-soaring-220-in-september-2026/index.md)
 - [New York sportsbooks face proposed AI, intervention limits](https://cryptocasinomedia.com/press-releases/new-york-sportsbooks-face-proposed-ai-intervention-limits-2026/) (2026-10-12) — [MD](https://cryptocasinomedia.com/press-releases/new-york-sportsbooks-face-proposed-ai-intervention-limits-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-york%2Falbany-schenectady-troy%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnew-york%2Falbany-schenectady-troy%2F

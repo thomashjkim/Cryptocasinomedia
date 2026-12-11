@@ -33,9 +33,3 @@ Pittsburg-Joplin
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/kansas/pittsburg-joplin/) | [Local Hub](https://cryptocasinomedia.com/local/kansas/pittsburg-joplin/)
 Kansas City
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/missouri/kansas-city/) | [Local Hub](https://cryptocasinomedia.com/local/missouri/kansas-city/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fkansas%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fkansas%2F

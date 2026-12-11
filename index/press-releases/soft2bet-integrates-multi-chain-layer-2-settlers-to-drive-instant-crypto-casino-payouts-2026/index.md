@@ -23,9 +23,3 @@ Regulatory compliance modules have been built directly into the L2 smart contrac
 Chief Technology Officer Uri Poliavich noted that the upgrade was engineered specifically to support high-frequency crash games and live dealer streaming where latency directly impacts player lifetime value and retention metrics.
 
 The infrastructure is immediately available to all tier-1 partners operating under Curacao, Anjouan, and Kahnawake gaming licenses, with European regulatory-compliant iterations scheduled for Q1 2027.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fsoft2bet-integrates-multi-chain-layer-2-settlers-to-drive-instant-crypto-casino-payouts-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fsoft2bet-integrates-multi-chain-layer-2-settlers-to-drive-instant-crypto-casino-payouts-2026%2F

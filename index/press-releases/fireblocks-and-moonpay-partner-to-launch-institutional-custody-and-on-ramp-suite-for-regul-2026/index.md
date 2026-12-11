@@ -23,9 +23,3 @@ MoonPay’s localized payment gateway integrates directly into the cashier stack
 The partnership comes as the Secretariat of Prizes and Betting (SPA) intensifies enforcement against unlicensed offshore platforms, making local banking partnerships and certified technical infrastructure vital for market survival.
 
 The integrated suite is available immediately for all operators holding or actively pursuing provisional Brazilian betting licenses, with turnkey API documentation provided for rapid backend integration.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Ffireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Ffireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026%2F

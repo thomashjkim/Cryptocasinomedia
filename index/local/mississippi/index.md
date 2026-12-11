@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [US Gambling Bills That Mattered This Week: Virginia iGaming Fight Heads to Conference as Mississippi Bills Die Again](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/) (2026-03-06 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-igaming-fight-heads-to-conf-2026/index.md)
 - [Mississippi Mobile Sports Betting and Sweepstakes Ban Bills Die Again as House–Senate Divide Persists](https://cryptocasinomedia.com/press-releases/mississippi-mobile-sports-betting-and-sweepstakes-ban-bills-die-again-as-house-2026/) (2026-03-04 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/mississippi-mobile-sports-betting-and-sweepstakes-ban-bills-die-again-as-house-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mississippi-mobile-sports-betting-and-sweepstakes-ban-bills-die-again-as-house-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmississippi%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmississippi%2F

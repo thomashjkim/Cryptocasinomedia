@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Circa Sports joins Arizona’s sports betting market with new ADG licence](https://cryptocasinomedia.com/press-releases/circa-sports-joins-arizonas-sports-betting-market-with-new-adg-licence-2026/) (2026-08-04) — [MD](https://cryptocasinomedia.com/press-releases/circa-sports-joins-arizonas-sports-betting-market-with-new-adg-licence-2026/index.md)
 - [Arizona Department of Gaming Identifies Opportunities to Address Gambling-Related Harm](https://cryptocasinomedia.com/press-releases/arizona-department-of-gaming-identifies-opportunities-to-address-gambling-rela-2026/) (2026-07-31) — [MD](https://cryptocasinomedia.com/press-releases/arizona-department-of-gaming-identifies-opportunities-to-address-gambling-rela-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farizona%2Fphoenix-prescott%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farizona%2Fphoenix-prescott%2F

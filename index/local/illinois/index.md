@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Illinois Sweepstakes Crackdown Sees Just 3% Compliance in First Two Weeks After 65 C&D Letters](https://cryptocasinomedia.com/press-releases/illinois-sweepstakes-crackdown-sees-just-3-compliance-in-first-two-weeks-after-2026/) (2026-02-17 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/illinois-sweepstakes-crackdown-sees-just-3-compliance-in-first-two-weeks-after-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/illinois-sweepstakes-crackdown-sees-just-3-compliance-in-first-two-weeks-after-2026/index.md)
 - [Illinois Bill Seeks to Repeal Per-Bet Sports Betting Tax as Wager Counts Fall for Four Straight Months](https://cryptocasinomedia.com/press-releases/illinois-bill-seeks-to-repeal-per-bet-sports-betting-tax-as-wager-counts-fall-2026/) (2026-02-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/illinois-bill-seeks-to-repeal-per-bet-sports-betting-tax-as-wager-counts-fall-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/illinois-bill-seeks-to-repeal-per-bet-sports-betting-tax-as-wager-counts-fall-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fillinois%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fillinois%2F

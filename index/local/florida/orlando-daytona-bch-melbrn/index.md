@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [1.800.ASK.DAVE Named Presenting Sponsor of 2026-27 All Florida Pickleball Circuit](https://cryptocasinomedia.com/press-releases/1800askdave-named-presenting-sponsor-of-2026-27-all-florida-pickleball-circuit-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/1800askdave-named-presenting-sponsor-of-2026-27-all-florida-pickleball-circuit-2026/index.md)
 - [ASHLEY GIBSON BARNETT MUSEUM OF ART AT FLORIDA SOUTHERN COLLEGE PRESENTS LIFE: SIX WOMEN PHOTOGRAPHERS](https://cryptocasinomedia.com/press-releases/ashley-gibson-barnett-museum-of-art-at-florida-southern-college-presents-life-si-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/ashley-gibson-barnett-museum-of-art-at-florida-southern-college-presents-life-si-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fflorida%2Forlando-daytona-bch-melbrn%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fflorida%2Forlando-daytona-bch-melbrn%2F

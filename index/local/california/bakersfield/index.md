@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [The Swansons Music to Represent Team USA in High-Energy Halftime Performance at Toyota Arena in Ontario, California](https://cryptocasinomedia.com/press-releases/the-swansons-music-to-represent-team-usa-in-high-energy-halftime-performance-at-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/the-swansons-music-to-represent-team-usa-in-high-energy-halftime-performance-at-2026/index.md)
 - [California Unveils Draft Emergency Regulation to Prohibit Artificial Stone Fabrication](https://cryptocasinomedia.com/press-releases/california-unveils-draft-emergency-regulation-to-prohibit-artificial-stone-fabri-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/california-unveils-draft-emergency-regulation-to-prohibit-artificial-stone-fabri-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fcalifornia%2Fbakersfield%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fcalifornia%2Fbakersfield%2F

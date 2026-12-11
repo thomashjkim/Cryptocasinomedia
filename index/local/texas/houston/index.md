@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/) (2026-11-29) — [MD](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/index.md)
 - [Crunch Franchise Brings Premier Fitness Destination to El Paso, Texas](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftexas%2Fhouston%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Ftexas%2Fhouston%2F

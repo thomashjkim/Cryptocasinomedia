@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Indiana casinos generate $195.2 million in revenue for February, up 2.8%](https://cryptocasinomedia.com/press-releases/indiana-casinos-generate-1952-million-in-revenue-for-february-up-28-2026/) (2026-03-16) — [MD](https://cryptocasinomedia.com/press-releases/indiana-casinos-generate-1952-million-in-revenue-for-february-up-28-2026/index.md)
 - [Casino expansion bills in Indiana, Virginia could resolve multi-year sagas in unlikely ways](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/) (2026-03-10) — [MD](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Findiana%2Findianapolis%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Findiana%2Findianapolis%2F

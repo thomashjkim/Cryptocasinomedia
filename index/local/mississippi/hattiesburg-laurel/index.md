@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Mississippi casino revenue drops 6.5% in August to $201.4 million](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-drops-65-in-august-to-2014-million-2026/) (2026-09-21) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-drops-65-in-august-to-2014-million-2026/index.md)
 - [Mississippi casino revenue drops 0.9% to $208.7 million in July](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-drops-09-to-2087-million-in-july-2026/) (2026-08-20) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-drops-09-to-2087-million-in-july-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmississippi%2Fhattiesburg-laurel%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmississippi%2Fhattiesburg-laurel%2F

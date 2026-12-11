@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Princess Cruises Selected as a Good Housekeeping 2027 Travel Awards Winner, with Star Princess Named One of the Year's Best Ships](https://cryptocasinomedia.com/press-releases/princess-cruises-selected-as-a-good-housekeeping-2027-travel-awards-winner-with-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/princess-cruises-selected-as-a-good-housekeeping-2027-travel-awards-winner-with-2026/index.md)
 - [The Wendy's Company to Participate in the Morgan Stanley Global Consumer & Retail Conference](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2Ffairbanks%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Falaska%2Ffairbanks%2F

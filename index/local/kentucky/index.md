@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [$88.5 Million in Oaks Day Wagers Leads to Record Kentucky Derby Week Handle for Churchill Downs](https://cryptocasinomedia.com/press-releases/885-million-in-oaks-day-wagers-leads-to-record-kentucky-derby-week-handle-for-2026/) (2026-05-03 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/885-million-in-oaks-day-wagers-leads-to-record-kentucky-derby-week-handle-for-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/885-million-in-oaks-day-wagers-leads-to-record-kentucky-derby-week-handle-for-2026/index.md)
 - [Mike Repole Wants to Win the Kentucky Derby, But That’s Not His Only Goal](https://cryptocasinomedia.com/press-releases/mike-repole-wants-to-win-the-kentucky-derby-but-thats-not-his-only-goal-2026/) (2026-05-02 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mike-repole-wants-to-win-the-kentucky-derby-but-thats-not-his-only-goal-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mike-repole-wants-to-win-the-kentucky-derby-but-thats-not-his-only-goal-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fkentucky%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fkentucky%2F

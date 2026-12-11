@@ -19,9 +19,3 @@ Regulators argue that while platforms like Kalshi operate under CFTC oversight, 
 “We are seeing a rise in offshore platforms using prediction markets as a backdoor to offer unregulated derivatives trading,” stated a regulatory legal counsel. “These sites lack the required customer protections and transaction oversight, creating a high-risk environment for retail participants.”
 
 Legal experts suggest that operators failing to restrict US and EU users from prediction contracts will face domain blocking and asset freezes, forcing top crypto casinos to implement stricter geofencing and KYC measures.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fregulators-scrutimize-unlicensed-crypto-prediction-betting%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fregulators-scrutimize-unlicensed-crypto-prediction-betting%2F

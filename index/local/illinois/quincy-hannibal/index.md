@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Illinois casino revenue rises 10.8% to $192.8 million in August](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-108-to-1928-million-in-august-2026/) (2026-09-10) — [MD](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-108-to-1928-million-in-august-2026/index.md)
 - [Eighth-largest Powerball jackpot won in Illinois](https://cryptocasinomedia.com/press-releases/eighth-largest-powerball-jackpot-won-in-illinois-2026/) (2026-08-13) — [MD](https://cryptocasinomedia.com/press-releases/eighth-largest-powerball-jackpot-won-in-illinois-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fillinois%2Fquincy-hannibal%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fillinois%2Fquincy-hannibal%2F

@@ -21,9 +21,3 @@ Aristocrat Interactive, the company's real-money iGaming division, experienced r
 Investment in design and development (D&D) totaled 12.4% of revenue, sustaining the industry's most successful pipeline of licensed entertainment cabinet titles.
 
 Management declared a final dividend increase and affirmed strong capital allocation flexibility, supported by a net cash balance sheet and ongoing share repurchase programs.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Faristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Faristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026%2F

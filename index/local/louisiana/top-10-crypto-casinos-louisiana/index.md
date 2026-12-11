@@ -157,9 +157,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 - [The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/index.md)
 - [The Gambling Wire: Kalshi Sues Louisiana as Alberta Reports First iGaming Revenue](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-louisiana-as-alberta-reports-first-igaming-reven-2026/) (2026-10-26) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-louisiana-as-alberta-reports-first-igaming-reven-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Flouisiana%2Ftop-10-crypto-casinos-louisiana%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Flouisiana%2Ftop-10-crypto-casinos-louisiana%2F

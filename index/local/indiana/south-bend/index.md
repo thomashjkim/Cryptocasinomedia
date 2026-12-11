@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Casino expansion bills in Indiana, Virginia could resolve multi-year sagas in unlikely ways](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/) (2026-03-10) — [MD](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/index.md)
 - [Indiana legislature sends sweepstakes casino ban to Governor Braun](https://cryptocasinomedia.com/press-releases/indiana-legislature-sends-sweepstakes-casino-ban-to-governor-braun-2026/) (2026-02-27) — [MD](https://cryptocasinomedia.com/press-releases/indiana-legislature-sends-sweepstakes-casino-ban-to-governor-braun-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Findiana%2Fsouth-bend%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Findiana%2Fsouth-bend%2F

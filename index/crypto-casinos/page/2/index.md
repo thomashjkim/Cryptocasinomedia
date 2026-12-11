@@ -56,9 +56,3 @@ crypto casinos | Aug 26, 2026 • CryptoCasinoMedia Desk
 Reach key decision makers, operators, and analysts in the crypto and iGaming sector.
 
 [View Distribution Plans](https://cryptocasinomedia.com/submit/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fcrypto-casinos%2Fpage%2F2%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fcrypto-casinos%2Fpage%2F2%2F

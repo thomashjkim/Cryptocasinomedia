@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Iowa casino revenue hits $151.5 million in March, down 2.1% year-over-year](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-hits-1515-million-in-march-down-21-year-over-year-2026/) (2026-04-14 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-hits-1515-million-in-march-down-21-year-over-year-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-hits-1515-million-in-march-down-21-year-over-year-2026/index.md)
 - [Kalshi Sues Iowa Preemptively in Escalating Prediction Market Fight](https://cryptocasinomedia.com/press-releases/kalshi-sues-iowa-preemptively-in-escalating-prediction-market-fight-2026/) (2026-03-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kalshi-sues-iowa-preemptively-in-escalating-prediction-market-fight-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshi-sues-iowa-preemptively-in-escalating-prediction-market-fight-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fiowa%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fiowa%2F

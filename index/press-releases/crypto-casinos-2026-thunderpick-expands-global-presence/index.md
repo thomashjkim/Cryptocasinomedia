@@ -21,9 +21,3 @@ The platform supports a 100% match up to €2,000 for casino + €600 for sports
 Unlike many platforms that only focus on basic slots and table games, Thunderpick combines esports betting with a full online bitcoin casino experience. This hybrid structure makes it more dynamic than standard platforms, appealing heavily to the modern digital asset bettor.
 
 The platform's advanced infrastructure ensures that withdrawals are processed on the blockchain almost instantaneously, addressing one of the most critical pain points in the online gambling industry.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fcrypto-casinos-2026-thunderpick-expands-global-presence%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fcrypto-casinos-2026-thunderpick-expands-global-presence%2F

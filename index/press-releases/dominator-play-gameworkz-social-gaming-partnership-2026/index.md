@@ -23,9 +23,3 @@ For Dominator Play, the move also opens a different setting in which to put its 
 The partnership expands the range of casino content available to GameWorkz's operator network. Dominator Play, in turn, gets a new channel through which its games can be discovered and evaluated. The partnership gives the portfolio somewhere new to go and gives the relationship room to develop beyond a straightforward content integration.
 
 About Dominator Play: Dominator Play is an iGaming content provider focused on delivering branded & bespoke games, commercially proven mechanics, and flexible solutions for operators worldwide. Combining creativity, best practices in mobile gamedev, and industry expertise, the studio develops products that connect with broad audiences and align with emerging trends.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fdominator-play-gameworkz-social-gaming-partnership-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fdominator-play-gameworkz-social-gaming-partnership-2026%2F

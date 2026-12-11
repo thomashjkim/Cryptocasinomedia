@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Arkansas casino gaming handle reaches $633.3m in February](https://cryptocasinomedia.com/press-releases/arkansas-casino-gaming-handle-reaches-6333m-in-february-2023/) (2023-03-26 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/arkansas-casino-gaming-handle-reaches-6333m-in-february-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arkansas-casino-gaming-handle-reaches-6333m-in-february-2023/index.md)
 - [Arkansas judge voids Cherokee Nation license to build casino](https://cryptocasinomedia.com/press-releases/arkansas-judge-voids-cherokee-nation-license-to-build-casino-2023/) (2023-01-15 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/arkansas-judge-voids-cherokee-nation-license-to-build-casino-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arkansas-judge-voids-cherokee-nation-license-to-build-casino-2023/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farkansas%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Farkansas%2F

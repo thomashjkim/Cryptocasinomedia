@@ -21,9 +21,3 @@ In comparison, the New Jersey Division of Gaming Enforcement (DGE) and Nevada Ga
 The report found that 82% of UK penalties were triggered by failures to detect signs of problem gambling or verify source of funds, compared to U.S. enforcement actions which predominantly focused on self-exclusion roster breaches and unauthorized geolocation discrepancies.
 
 "European regulators have fundamentally shifted from reactive compliance to proactive affordability monitoring," said the lead analyst at CasinoReviews.net. "Operators seeking global scale must engineer automated behavioral intervention algorithms to avoid catastrophic regulatory enforcement."
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbritain-fines-gambling-firms-ten-times-more-than-new-jersey-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbritain-fines-gambling-firms-ten-times-more-than-new-jersey-2026%2F

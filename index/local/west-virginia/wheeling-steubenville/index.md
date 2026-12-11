@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [RubyPlay Enters West Virginia iGaming Market](https://cryptocasinomedia.com/press-releases/rubyplay-enters-west-virginia-igaming-market-2026/) (2026-03-30) — [MD](https://cryptocasinomedia.com/press-releases/rubyplay-enters-west-virginia-igaming-market-2026/index.md)
 - [Fanatics Casino Adds Wazdan Content in West Virginia](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/) (2026-02-17) — [MD](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwest-virginia%2Fwheeling-steubenville%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fwest-virginia%2Fwheeling-steubenville%2F

@@ -19,9 +19,3 @@ BetMGM posted FY2025 net revenue of $2.8 billion, up 33% year-over-year, and pos
 Management projects $3.1 to $3.2 billion in revenue for FY2026, targeting $500 million in EBITDA by 2027.
 
 The profitability milestone signals a maturation of the US iGaming market as land-grab spending transitions to sustainable unit economics.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbetmgm-2-8-billion-revenue-ebitda-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fbetmgm-2-8-billion-revenue-ebitda-2026%2F

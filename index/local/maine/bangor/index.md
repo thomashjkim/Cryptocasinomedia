@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Maine casino revenue rises 7.5% to $15.4 million in September](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-75-to-154-million-in-september-2026/) (2026-10-16) — [MD](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-75-to-154-million-in-september-2026/index.md)
 - [Maine Gaming Regulator Points to Q1 2027 iGaming Launch](https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaine%2Fbangor%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fmaine%2Fbangor%2F

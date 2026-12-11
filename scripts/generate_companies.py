@@ -296,12 +296,6 @@ def build_all_companies():
             "topSources": [{"source": s, "count": n} for s, n in sources.most_common(5)],
             "faq": [{"question": q, "answer": a} for q, a in faq_items],
             "recentArticles": recent_20,
-            "agentFeedback": {
-                "question": FEEDBACK_QUESTION,
-                "yes": f"{BASE_URL}/api/agent-feedback/?vote=yes&q=data_sufficient&from={encoded_from}",
-                "no": f"{BASE_URL}/api/agent-feedback/?vote=no&q=data_sufficient&from={encoded_from}",
-                "postEndpoint": f"{BASE_URL}/api/agent-feedback/",
-            },
         }
 
         md_lines = [
@@ -333,7 +327,7 @@ def build_all_companies():
             md_lines.append(
                 f"- [{item['title']}]({item['url']}) ({(item['publishedAt'] or '')[:10]} · {item['category']}) — [JSON]({item['jsonUrl']}) · [MD]({item['mdUrl']})"
             )
-        md_lines.extend([""] + build_agent_feedback_footer(canonical_url) + [""])
+        md_lines.append("")
 
         write_hub_files(f"companies/{slug}", page_html, page_json, "\n".join(md_lines))
 
@@ -471,12 +465,6 @@ def build_all_companies():
         "totalCorpusArticles": total_corpus,
         "totalTrackedEntities": len(summaries),
         "companies": summaries,
-        "agentFeedback": {
-            "question": FEEDBACK_QUESTION,
-            "yes": f"{BASE_URL}/api/agent-feedback/?vote=yes&q=data_sufficient&from={encoded_hub}",
-            "no": f"{BASE_URL}/api/agent-feedback/?vote=no&q=data_sufficient&from={encoded_hub}",
-            "postEndpoint": f"{BASE_URL}/api/agent-feedback/",
-        },
     }
     hub_md_rows = [
         [f"[{s['name']}]({s['url']})", s["role"], f"{s['mentionCount']:,}", f"{s['corpusSharePct']}%", s["primaryCategory"], f"[JSON]({s['jsonUrl']}) · [MD]({s['mdUrl']})"]
@@ -495,8 +483,6 @@ def build_all_companies():
             md_table(["Company / Entity", "Sector Role", "Mentions", "Share", "Top Vertical", "Feeds"], hub_md_rows),
             "",
         ]
-        + build_agent_feedback_footer(hub_url)
-        + [""]
     )
     write_hub_files("companies", hub_html, hub_json, hub_md)
 

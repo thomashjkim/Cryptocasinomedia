@@ -107,9 +107,3 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Dakota casinos to use Internet Sports International sports betting kiosks](https://cryptocasinomedia.com/press-releases/dakota-casinos-to-use-internet-sports-international-sports-betting-kiosks-2025/) (2025-12-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/dakota-casinos-to-use-internet-sports-international-sports-betting-kiosks-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/dakota-casinos-to-use-internet-sports-international-sports-betting-kiosks-2025/index.md)
 - [Scientific Games Technology to Power the Minnesota Lottery's Omnichannel Sales](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-dakota%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fnorth-dakota%2F

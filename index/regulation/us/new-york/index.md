@@ -45,9 +45,3 @@ Elmira
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/new-york/elmira/) | [Local Hub](https://cryptocasinomedia.com/local/new-york/elmira/)
 Burlington-Plattsburgh
 [Regulatory Overview →](https://cryptocasinomedia.com/regulation/us/vermont/burlington-plattsburgh/) | [Local Hub](https://cryptocasinomedia.com/local/vermont/burlington-plattsburgh/)
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fnew-york%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fregulation%2Fus%2Fnew-york%2F

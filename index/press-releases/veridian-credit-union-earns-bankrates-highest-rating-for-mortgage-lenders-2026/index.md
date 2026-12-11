@@ -23,9 +23,3 @@ Bankrate evaluated nearly 2,000 mortgage lenders nationwide based on pricing and
 To earn five stars, lenders must beat the market's typical rate on nine out of every 10 loans, measured against a fixed national standard, and have no Consumer Financial Protection Bureau complaints on file. Bankrate Star Ratings are independent, and lenders cannot pay for or influence their scores.
 
 "A 5-Star rating is an impressive achievement of excellence," said Brendan Chair, Bankrate's chief commercial officer. "Only 169 lenders out of the nearly 2,000 entities we reviewed received this distinction."
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fveridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Fveridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026%2F

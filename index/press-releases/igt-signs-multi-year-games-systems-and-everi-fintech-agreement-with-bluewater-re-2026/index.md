@@ -23,9 +23,3 @@ With the renewal of its CMS and cash-access agreements, BlueWater Resort and Cas
 "This agreement showcases the breadth of products and solutions that only we can provide, and the new Gaming Lounge brings it to life for players in a compelling way,"&nbsp;said Hector Fernandez, IGT CEO. "With hit games on the newest cabinets, plus advancements to its IGT ADVANTAGE CMS and Everi FinTech solutions, BlueWater Resort and Casino is well-positioned to simplify operations and reduce friction across the entire player journey."
 
 For more information, visit IGT.com, follow us on Facebook&nbsp;and LinkedIn, or watch IGT videos on YouTube.
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Figt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Figt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026%2F

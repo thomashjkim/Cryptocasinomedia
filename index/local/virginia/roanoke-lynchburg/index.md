@@ -102,9 +102,3 @@ Distribute verified operator press releases and product launches across the Cryp
 - [Virginia House Passes iGaming Measure, Still Must Confer With Senate Over Final Version](https://cryptocasinomedia.com/press-releases/virginia-house-passes-igaming-measure-still-must-confer-with-senate-over-final-2026/) (2026-02-18) — [MD](https://cryptocasinomedia.com/press-releases/virginia-house-passes-igaming-measure-still-must-confer-with-senate-over-final-2026/index.md)
 - [Virginia Senate Narrowly Passes iGaming Bill SB 118, Sets July 2027 Launch Date](https://cryptocasinomedia.com/press-releases/virginia-senate-narrowly-passes-igaming-bill-sb-118-sets-july-2027-launch-date-2026/) (2026-02-17) — [MD](https://cryptocasinomedia.com/press-releases/virginia-senate-narrowly-passes-igaming-bill-sb-118-sets-july-2027-launch-date-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->
-
----
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fvirginia%2Froanoke-lynchburg%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Flocal%2Fvirginia%2Froanoke-lynchburg%2F
