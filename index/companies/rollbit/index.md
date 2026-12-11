@@ -1,23 +1,33 @@
-# Rollbit — Entity Profile &amp; Intelligence | CryptoCasinoMedia
+# Rollbit — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: Rollbit (Crypto Casino & Futures Platform)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/rollbit/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/rollbit/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/rollbit/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/rollbit/
+- **Indexed Coverage**: 4 articles (0.01% of 40,016-article corpus, 2023-04-03 to 2026-11-02)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://rollbit.com
 
-> Rollbit is an integrated crypto casino, sports betting platform, and decentralized trading exchange offering leverage wagering and on-chain tokenized rewards.
+## Direct Answers (AEO Summary)
+- **How frequently is Rollbit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 4 unique news articles and press releases mentioning Rollbit across its 40,016-article corpus (0.01% share), spanning 2023-04-03 through 2026-11-02.
+- **Which iGaming and crypto verticals are most associated with Rollbit?** Across indexed coverage, Rollbit (Crypto Casino & Futures Platform) appears most heavily in crypto-casinos (3), sportsbook (1).
+- **What is the latest indexed announcement involving Rollbit?** The most recent indexed release (2026-11-02) is "Rollbit Deploys Solana-Based App-Chain to Scale High-Frequency Web3 Casino Operations", available in HTML, structured data.json, and index.md formats.
 
-![Rollbit — Entity Profile & Intelligence | CryptoCasinoMedia](https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=800)
-Crypto Casino, Sportsbook & Futures Platform VERIFIED OPERATOR SOURCE
+## Coverage by Vertical
+| Vertical | Articles | Share |
+| --- | --- | --- |
+| crypto-casinos | 3 | 75.0% |
+| sportsbook | 1 | 25.0% |
 
-## Rollbit
+## Quarterly Velocity
+| Quarter | Indexed Articles |
+| --- | --- |
+| 2026-Q4 | 1 |
+| 2026-Q2 | 2 |
+| 2023-Q2 | 1 |
 
-Legal Entity: **Bullseye Gaming N.V.**• HQ: **Willemstad, Curaçao**
-
-Rollbit is an integrated crypto casino, sports betting platform, and decentralized trading exchange offering leverage wagering and on-chain tokenized rewards.
-
-### Coverage & Press Releases
-
-Press releases and corporate disclosures originating from or referencing **Rollbit**are cataloged in CryptoCasinoMedia's industry archives.
-
-[Press Release Wire →](https://cryptocasinomedia.com/press-releases/) [Crypto Casinos Industry Hub →](https://cryptocasinomedia.com/topic/crypto-casinos/)
+## Latest Indexed Releases (Top 4 of 4)
+- [Rollbit Deploys Solana-Based App-Chain to Scale High-Frequency Web3 Casino Operations](https://cryptocasinomedia.com/press-releases/rollbit-deploys-solana-based-app-chain-to-scale-high-frequency-web3-casino-operations-2026/) (2026-11-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/rollbit-deploys-solana-based-app-chain-to-scale-high-frequency-web3-casino-operations-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/rollbit-deploys-solana-based-app-chain-to-scale-high-frequency-web3-casino-operations-2026/index.md)
+- [Rollbit Debuts AI-Driven Risk Mitigation Protocol for High-Roller Cryptocurrency Play](https://cryptocasinomedia.com/press-releases/rollbit-launches-ai-risk-management-cryptocurrency-casino/) (2026-06-04 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/rollbit-launches-ai-risk-management-cryptocurrency-casino/data.json) · [MD](https://cryptocasinomedia.com/press-releases/rollbit-launches-ai-risk-management-cryptocurrency-casino/index.md)
+- [Rollbit Launches Industry-First Provably Fair Slots Built Directly on Solana Blockchain](https://cryptocasinomedia.com/press-releases/rollbit-provably-fair-solana-slot-launch/) (2026-06-03 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/rollbit-provably-fair-solana-slot-launch/data.json) · [MD](https://cryptocasinomedia.com/press-releases/rollbit-provably-fair-solana-slot-launch/index.md)
+- [Solana-based Rollbit Coin faces scrutiny over crypto influencer promotion tactics](https://cryptocasinomedia.com/press-releases/solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023/) (2023-04-03 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023/index.md)

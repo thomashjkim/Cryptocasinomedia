@@ -1,19 +1,202 @@
 {
   "url": "https://cryptocasinomedia.com/companies/roobet/",
   "jsonUrl": "https://cryptocasinomedia.com/companies/roobet/data.json",
-  "title": "Roobet — Entity Profile &amp; Intelligence | CryptoCasinoMedia",
-  "description": "Roobet is a crypto-first online casino operator featuring native prediction market contracts, proprietary provably fair mini-apps, and global iGaming partnerships.",
-  "publisher": "CryptoCasinoMedia",
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "Organization",
+  "mdUrl": "https://cryptocasinomedia.com/companies/roobet/index.md",
+  "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/roobet/",
+  "entity": {
+    "slug": "roobet",
     "name": "Roobet",
-    "legalName": "Raw Entertainment B.V.",
-    "url": "https://cryptocasinomedia.com/companies/roobet/",
-    "description": "Roobet is a crypto-first online casino operator featuring native prediction market contracts, proprietary provably fair mini-apps, and global iGaming partnerships.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Willemstad, Curaçao"
+    "role": "Crypto Casino & Entertainment Platform",
+    "officialUrl": "https://roobet.com",
+    "sameAs": []
+  },
+  "updatedAt": "2026-12-11T15:20:11Z",
+  "totalCorpusArticles": 40016,
+  "mentionCount": 9,
+  "corpusSharePct": 0.02,
+  "primaryCategory": "payments",
+  "dateRange": {
+    "oldest": "2020-05-21",
+    "latest": "2026-08-11"
+  },
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 3
+    },
+    {
+      "category": "sweepstakes",
+      "count": 2
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    },
+    {
+      "category": "regulation",
+      "count": 1
     }
-  }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Roobet",
+      "count": 3
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 2
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    }
+  ],
+  "faq": [
+    {
+      "question": "How frequently is Roobet covered in the CryptoCasinoMedia 2026 B2B index?",
+      "answer": "CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Roobet across its 40,016-article corpus (0.02% share), spanning 2020-05-21 through 2026-08-11."
+    },
+    {
+      "question": "Which iGaming and crypto verticals are most associated with Roobet?",
+      "answer": "Across indexed coverage, Roobet (Crypto Casino & Entertainment Platform) appears most heavily in payments (3), sweepstakes (2), sportsbook (2)."
+    },
+    {
+      "question": "What is the latest indexed announcement involving Roobet?",
+      "answer": "The most recent indexed release (2026-08-11) is \"Roobet Becomes First Major Crypto Casino to Integrate Native Prediction Market for Politics and Pop Culture Events\", available in HTML, structured data.json, and index.md formats."
+    }
+  ],
+  "recentArticles": [
+    {
+      "title": "Roobet Becomes First Major Crypto Casino to Integrate Native Prediction Market for Politics and Pop Culture Events",
+      "slug": "roobet-launches-native-prediction-market-crypto-casino-interface-2026",
+      "publishedAt": "2026-08-11T09:00:00-04:00",
+      "category": "crypto-casinos",
+      "sourceName": "Roobet",
+      "url": "https://cryptocasinomedia.com/press-releases/roobet-launches-native-prediction-market-crypto-casino-interface-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/roobet-launches-native-prediction-market-crypto-casino-interface-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/roobet-launches-native-prediction-market-crypto-casino-interface-2026/index.md"
+    },
+    {
+      "title": "Roobet Launches Social Sweepstakes Platform to Target Expanding US Jurisdictions",
+      "slug": "roobet-enters-sweepstakes-market-social-casino-app-launch",
+      "publishedAt": "2026-06-04T09:00:00Z",
+      "category": "sweepstakes",
+      "sourceName": "Roobet",
+      "url": "https://cryptocasinomedia.com/press-releases/roobet-enters-sweepstakes-market-social-casino-app-launch/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/roobet-enters-sweepstakes-market-social-casino-app-launch/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/roobet-enters-sweepstakes-market-social-casino-app-launch/index.md"
+    },
+    {
+      "title": "Roobet Deploys AI-Powered Responsible Gambling System Detecting At-Risk Behavior Within 15 Minutes of Session Start",
+      "slug": "roobet-ai-responsible-gambling-tools-may-2026",
+      "publishedAt": "2026-05-26T11:00:00Z",
+      "category": "regulation",
+      "sourceName": "Roobet",
+      "url": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/index.md"
+    },
+    {
+      "title": "155.io’s CCTV Game Hits the Fast Lane as Stake, Shuffle and Roobet Go Live with Real-World Traffic Gameplay",
+      "slug": "155ios-cctv-game-hits-the-fast-lane-as-stake-shuffle-and-roobet-go-live-with-r-2026",
+      "publishedAt": "2026-02-18T08:00:06Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/155ios-cctv-game-hits-the-fast-lane-as-stake-shuffle-and-roobet-go-live-with-r-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/155ios-cctv-game-hits-the-fast-lane-as-stake-shuffle-and-roobet-go-live-with-r-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/155ios-cctv-game-hits-the-fast-lane-as-stake-shuffle-and-roobet-go-live-with-r-2026/index.md"
+    },
+    {
+      "title": "MightyTips and Roobet announce partnership in Asia",
+      "slug": "mightytips-and-roobet-announce-partnership-in-asia-2025",
+      "publishedAt": "2025-04-04T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/mightytips-and-roobet-announce-partnership-in-asia-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mightytips-and-roobet-announce-partnership-in-asia-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mightytips-and-roobet-announce-partnership-in-asia-2025/index.md"
+    },
+    {
+      "title": "Roobet Celebrates Nippon Baseball Championship with $1,000,000 Free-to-Play Contest",
+      "slug": "roobet-celebrates-nippon-baseball-championship-with-1000000-free-to-play-conte-2023",
+      "publishedAt": "2023-10-28T08:35:58Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/roobet-celebrates-nippon-baseball-championship-with-1000000-free-to-play-conte-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/roobet-celebrates-nippon-baseball-championship-with-1000000-free-to-play-conte-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/roobet-celebrates-nippon-baseball-championship-with-1000000-free-to-play-conte-2023/index.md"
+    },
+    {
+      "title": "Roobet Cup Launches $1 Million Pick-em Contest and CS2 Skin Giveaway on Free-to-Play Roobet.fun",
+      "slug": "roobet-cup-launches-1-million-pick-em-contest-and-cs2-skin-giveaway-on-free-to-2023",
+      "publishedAt": "2023-10-24T16:00:54Z",
+      "category": "sweepstakes",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/roobet-cup-launches-1-million-pick-em-contest-and-cs2-skin-giveaway-on-free-to-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/roobet-cup-launches-1-million-pick-em-contest-and-cs2-skin-giveaway-on-free-to-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/roobet-cup-launches-1-million-pick-em-contest-and-cs2-skin-giveaway-on-free-to-2023/index.md"
+    },
+    {
+      "title": "Endorphina partners with leading crypto casino Roobet.com",
+      "slug": "endorphina-partners-with-leading-crypto-casino-roobetcom-2023",
+      "publishedAt": "2023-04-02T22:19:33Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/endorphina-partners-with-leading-crypto-casino-roobetcom-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/endorphina-partners-with-leading-crypto-casino-roobetcom-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/endorphina-partners-with-leading-crypto-casino-roobetcom-2023/index.md"
+    },
+    {
+      "title": "Relax Gaming secures European uplift via Roobet",
+      "slug": "relax-gaming-secures-european-uplift-via-roobet-2020",
+      "publishedAt": "2020-05-21T11:55:01Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-secures-european-uplift-via-roobet-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-secures-european-uplift-via-roobet-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-secures-european-uplift-via-roobet-2020/index.md"
+    }
+  ]
 }

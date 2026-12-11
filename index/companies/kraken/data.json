@@ -1,0 +1,306 @@
+{
+  "url": "https://cryptocasinomedia.com/companies/kraken/",
+  "jsonUrl": "https://cryptocasinomedia.com/companies/kraken/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/companies/kraken/index.md",
+  "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/kraken/",
+  "entity": {
+    "slug": "kraken",
+    "name": "Kraken",
+    "role": "Regulated Crypto Exchange & Payment Partner",
+    "officialUrl": "https://www.kraken.com",
+    "sameAs": [
+      "https://www.wikidata.org/wiki/Q16998501"
+    ]
+  },
+  "updatedAt": "2026-12-11T15:20:11Z",
+  "totalCorpusArticles": 40016,
+  "mentionCount": 59,
+  "corpusSharePct": 0.15,
+  "primaryCategory": "payments",
+  "dateRange": {
+    "oldest": "2021-09-29",
+    "latest": "2026-11-23"
+  },
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 42
+    },
+    {
+      "category": "sportsbook",
+      "count": 12
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 4
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 17
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 35
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 19
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 5
+    }
+  ],
+  "faq": [
+    {
+      "question": "How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?",
+      "answer": "CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning Kraken across its 40,016-article corpus (0.15% share), spanning 2021-09-29 through 2026-11-23."
+    },
+    {
+      "question": "Which iGaming and crypto verticals are most associated with Kraken?",
+      "answer": "Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (42), sportsbook (12), crypto-casinos (4)."
+    },
+    {
+      "question": "What is the latest indexed announcement involving Kraken?",
+      "answer": "The most recent indexed release (2026-11-23) is \"Bitcoin’s supply squeeze narrative faces scrutiny after 11,000 BTC moves to Kraken\", available in HTML, structured data.json, and index.md formats."
+    }
+  ],
+  "recentArticles": [
+    {
+      "title": "Bitcoin’s supply squeeze narrative faces scrutiny after 11,000 BTC moves to Kraken",
+      "slug": "bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026",
+      "publishedAt": "2026-11-23T20:30:38Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s Weirdest Crash Yet? BTC Briefly Dumped to $17K on Kraken",
+      "slug": "bitcoins-weirdest-crash-yet-btc-briefly-dumped-to-17k-on-kraken-2026",
+      "publishedAt": "2026-11-22T06:49:12Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-weirdest-crash-yet-btc-briefly-dumped-to-17k-on-kraken-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-weirdest-crash-yet-btc-briefly-dumped-to-17k-on-kraken-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-weirdest-crash-yet-btc-briefly-dumped-to-17k-on-kraken-2026/index.md"
+    },
+    {
+      "title": "Kraken says trades stand after Bitcoin sold at $24,250 Canadian",
+      "slug": "kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian-2026",
+      "publishedAt": "2026-11-21T13:30:47Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian-2026/index.md"
+    },
+    {
+      "title": "Kraken Parent Payward Takes Revenue Hit as Q3 Adjusted EBITDA Falls 67%",
+      "slug": "kraken-parent-payward-takes-revenue-hit-as-q3-adjusted-ebitda-falls-67-2026",
+      "publishedAt": "2026-11-15T21:34:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-parent-payward-takes-revenue-hit-as-q3-adjusted-ebitda-falls-67-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-parent-payward-takes-revenue-hit-as-q3-adjusted-ebitda-falls-67-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-parent-payward-takes-revenue-hit-as-q3-adjusted-ebitda-falls-67-2026/index.md"
+    },
+    {
+      "title": "Nakamoto Extends $60M Kraken Loan, Adds Bitcoin Derivatives to Its Collateral",
+      "slug": "nakamoto-extends-60m-kraken-loan-adds-bitcoin-derivatives-to-its-collateral-2026",
+      "publishedAt": "2026-11-13T21:16:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nakamoto-extends-60m-kraken-loan-adds-bitcoin-derivatives-to-its-collateral-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nakamoto-extends-60m-kraken-loan-adds-bitcoin-derivatives-to-its-collateral-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nakamoto-extends-60m-kraken-loan-adds-bitcoin-derivatives-to-its-collateral-2026/index.md"
+    },
+    {
+      "title": "Kraken to cancel orders across 176 crypto markets in sweeping trading overhaul",
+      "slug": "kraken-to-cancel-orders-across-176-crypto-markets-in-sweeping-trading-overhaul-2026",
+      "publishedAt": "2026-10-28T13:40:44Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-to-cancel-orders-across-176-crypto-markets-in-sweeping-trading-overhaul-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-to-cancel-orders-across-176-crypto-markets-in-sweeping-trading-overhaul-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-to-cancel-orders-across-176-crypto-markets-in-sweeping-trading-overhaul-2026/index.md"
+    },
+    {
+      "title": "Kraken opens Bitcoin and Ethereum options to eligible European traders",
+      "slug": "kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026",
+      "publishedAt": "2026-10-27T17:00:57Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026/index.md"
+    },
+    {
+      "title": "Kraken wants to be your bank, but who will protect your money?",
+      "slug": "kraken-wants-to-be-your-bank-but-who-will-protect-your-money-2026",
+      "publishedAt": "2026-10-25T08:00:04Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-wants-to-be-your-bank-but-who-will-protect-your-money-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-wants-to-be-your-bank-but-who-will-protect-your-money-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-wants-to-be-your-bank-but-who-will-protect-your-money-2026/index.md"
+    },
+    {
+      "title": "Kraken drops Monero spending questions but keeps a $1,500 rolling 30-day withdrawal cap for individuals",
+      "slug": "kraken-drops-monero-spending-questions-but-keeps-a-1500-rolling-30-day-withdra-2026",
+      "publishedAt": "2026-10-24T19:00:37Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-drops-monero-spending-questions-but-keeps-a-1500-rolling-30-day-withdra-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-drops-monero-spending-questions-but-keeps-a-1500-rolling-30-day-withdra-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-drops-monero-spending-questions-but-keeps-a-1500-rolling-30-day-withdra-2026/index.md"
+    },
+    {
+      "title": "Kraken’s $80 stablecoin fee gap exposes hidden costs",
+      "slug": "krakens-80-stablecoin-fee-gap-exposes-hidden-costs-2026",
+      "publishedAt": "2026-10-21T00:10:07Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/krakens-80-stablecoin-fee-gap-exposes-hidden-costs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/krakens-80-stablecoin-fee-gap-exposes-hidden-costs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/krakens-80-stablecoin-fee-gap-exposes-hidden-costs-2026/index.md"
+    },
+    {
+      "title": "Kraken’s opt-in European wallet can expose spot holdings to futures losses",
+      "slug": "krakens-opt-in-european-wallet-can-expose-spot-holdings-to-futures-losses-2026",
+      "publishedAt": "2026-10-19T20:00:12Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/krakens-opt-in-european-wallet-can-expose-spot-holdings-to-futures-losses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/krakens-opt-in-european-wallet-can-expose-spot-holdings-to-futures-losses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/krakens-opt-in-european-wallet-can-expose-spot-holdings-to-futures-losses-2026/index.md"
+    },
+    {
+      "title": "XRP holders can now earn fees from Kraken’s DeFi customers, but there is a catch",
+      "slug": "xrp-holders-can-now-earn-fees-from-krakens-defi-customers-but-there-is-a-catch-2026",
+      "publishedAt": "2026-10-19T11:20:50Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-holders-can-now-earn-fees-from-krakens-defi-customers-but-there-is-a-catch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-holders-can-now-earn-fees-from-krakens-defi-customers-but-there-is-a-catch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-holders-can-now-earn-fees-from-krakens-defi-customers-but-there-is-a-catch-2026/index.md"
+    },
+    {
+      "title": "473M XRP at Work: Evernorth’s Game Plan Takes Shape With Ripple, Coinbase, Kraken, and BitGo",
+      "slug": "473m-xrp-at-work-evernorths-game-plan-takes-shape-with-ripple-coinbase-kraken-2026",
+      "publishedAt": "2026-10-15T04:07:10Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/473m-xrp-at-work-evernorths-game-plan-takes-shape-with-ripple-coinbase-kraken-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/473m-xrp-at-work-evernorths-game-plan-takes-shape-with-ripple-coinbase-kraken-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/473m-xrp-at-work-evernorths-game-plan-takes-shape-with-ripple-coinbase-kraken-2026/index.md"
+    },
+    {
+      "title": "Kraken moves to acquire $181 million European bank in major push beyond crypto trading",
+      "slug": "kraken-moves-to-acquire-181-million-european-bank-in-major-push-beyond-crypto-2026",
+      "publishedAt": "2026-10-14T19:50:24Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-moves-to-acquire-181-million-european-bank-in-major-push-beyond-crypto-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-moves-to-acquire-181-million-european-bank-in-major-push-beyond-crypto-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-moves-to-acquire-181-million-european-bank-in-major-push-beyond-crypto-2026/index.md"
+    },
+    {
+      "title": "Kraken Expands Into the UAE After Clearing Dubai’s Final Regulatory Hurdle",
+      "slug": "kraken-expands-into-the-uae-after-clearing-dubais-final-regulatory-hurdle-2026",
+      "publishedAt": "2026-10-12T16:16:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-expands-into-the-uae-after-clearing-dubais-final-regulatory-hurdle-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-expands-into-the-uae-after-clearing-dubais-final-regulatory-hurdle-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-expands-into-the-uae-after-clearing-dubais-final-regulatory-hurdle-2026/index.md"
+    },
+    {
+      "title": "Some Kraken futures limit orders can still fill after a successful cancel",
+      "slug": "some-kraken-futures-limit-orders-can-still-fill-after-a-successful-cancel-2026",
+      "publishedAt": "2026-10-11T17:00:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/some-kraken-futures-limit-orders-can-still-fill-after-a-successful-cancel-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/some-kraken-futures-limit-orders-can-still-fill-after-a-successful-cancel-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/some-kraken-futures-limit-orders-can-still-fill-after-a-successful-cancel-2026/index.md"
+    },
+    {
+      "title": "Kraken parent joins Singapore Gulf Bank, opening 24/7 institutional dollar rails",
+      "slug": "kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026",
+      "publishedAt": "2026-10-06T00:30:28Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026/index.md"
+    },
+    {
+      "title": "MultiversX restarts after exploit halt, but Kraken still bars new EGLD trades",
+      "slug": "multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026",
+      "publishedAt": "2026-09-25T10:50:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026/index.md"
+    },
+    {
+      "title": "Seven assets enter Kraken liquidation window after withdrawals close Monday",
+      "slug": "seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026",
+      "publishedAt": "2026-09-14T10:10:51Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/index.md"
+    },
+    {
+      "title": "Nasdaq deepens Kraken ties with proposed $100 million Payward investment",
+      "slug": "nasdaq-deepens-kraken-ties-with-proposed-100-million-payward-investment-2026",
+      "publishedAt": "2026-09-11T17:00:43Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nasdaq-deepens-kraken-ties-with-proposed-100-million-payward-investment-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nasdaq-deepens-kraken-ties-with-proposed-100-million-payward-investment-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nasdaq-deepens-kraken-ties-with-proposed-100-million-payward-investment-2026/index.md"
+    }
+  ]
+}

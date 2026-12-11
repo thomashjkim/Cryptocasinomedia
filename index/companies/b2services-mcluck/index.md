@@ -1,0 +1,31 @@
+# McLuck / B2Services — Industry Coverage & Market Intelligence (2026)
+
+- **Entity**: McLuck / B2Services (US Sweepstakes Casino Operator)
+- **Canonical URL**: https://cryptocasinomedia.com/companies/b2services-mcluck/
+- **JSON Endpoint**: https://cryptocasinomedia.com/companies/b2services-mcluck/data.json
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/b2services-mcluck/
+- **Indexed Coverage**: 4 articles (0.01% of 40,016-article corpus, 2025-03-31 to 2025-09-04)
+- **Primary Vertical**: sweepstakes
+- **Official / Wikidata**: https://www.mcluck.com
+
+## Direct Answers (AEO Summary)
+- **How frequently is McLuck / B2Services covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 4 unique news articles and press releases mentioning McLuck / B2Services across its 40,016-article corpus (0.01% share), spanning 2025-03-31 through 2025-09-04.
+- **Which iGaming and crypto verticals are most associated with McLuck / B2Services?** Across indexed coverage, McLuck / B2Services (US Sweepstakes Casino Operator) appears most heavily in sweepstakes (4).
+- **What is the latest indexed announcement involving McLuck / B2Services?** The most recent indexed release (2025-09-04) is "California Tightens Sweeps Ban Bill While Chumba, McLuck Drop Playtech Slots", available in HTML, structured data.json, and index.md formats.
+
+## Coverage by Vertical
+| Vertical | Articles | Share |
+| --- | --- | --- |
+| sweepstakes | 4 | 100.0% |
+
+## Quarterly Velocity
+| Quarter | Indexed Articles |
+| --- | --- |
+| 2025-Q3 | 3 |
+| 2025-Q1 | 1 |
+
+## Latest Indexed Releases (Top 4 of 4)
+- [California Tightens Sweeps Ban Bill While Chumba, McLuck Drop Playtech Slots](https://cryptocasinomedia.com/press-releases/california-tightens-sweeps-ban-bill-while-chumba-mcluck-drop-playtech-slots-2025/) (2025-09-04 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/california-tightens-sweeps-ban-bill-while-chumba-mcluck-drop-playtech-slots-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/california-tightens-sweeps-ban-bill-while-chumba-mcluck-drop-playtech-slots-2025/index.md)
+- [North Carolina Man Sues Sweepstakes Casinos, Claims They Exploited His Gambling Addiction](https://cryptocasinomedia.com/press-releases/north-carolina-man-sues-sweepstakes-casinos-claims-they-exploited-his-gambling-2025/) (2025-08-29 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/north-carolina-man-sues-sweepstakes-casinos-claims-they-exploited-his-gambling-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/north-carolina-man-sues-sweepstakes-casinos-claims-they-exploited-his-gambling-2025/index.md)
+- [McLuck, Others Restore Sweepstakes Casino Access in Alabama and Georgia](https://cryptocasinomedia.com/press-releases/mcluck-others-restore-sweepstakes-casino-access-in-alabama-and-georgia-2025/) (2025-08-13 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/mcluck-others-restore-sweepstakes-casino-access-in-alabama-and-georgia-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mcluck-others-restore-sweepstakes-casino-access-in-alabama-and-georgia-2025/index.md)
+- [Multiple Sweepstakes Gaming Sites Exit New York](https://cryptocasinomedia.com/press-releases/multiple-sweepstakes-gaming-sites-exit-new-york-2025/) (2025-03-31 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/multiple-sweepstakes-gaming-sites-exit-new-york-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/multiple-sweepstakes-gaming-sites-exit-new-york-2025/index.md)

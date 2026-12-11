@@ -230,14 +230,6 @@ def extract_template_shell():
 
 
 def ensure_footer_dataset_link(html_text):
-    if '/datasets/' in html_text and 'Industry Data' in html_text:
-        return html_text
-    pattern = re.compile(
-        r'(<li\b[^>]*>\s*<a\s+href="/industry/igaming/?"[^>]*>iGaming Industry</a>\s*</li>)',
-        re.I,
-    )
-    if not pattern.search(html_text):
-        return html_text
     # Only inject inside <footer>...</footer> so body links aren't altered
     f_start = html_text.lower().find("<footer")
     if f_start == -1:
@@ -246,13 +238,32 @@ def ensure_footer_dataset_link(html_text):
     if f_end == -1:
         f_end = len(html_text)
     footer_chunk = html_text[f_start:f_end]
-    if "/datasets/" in footer_chunk:
+    new_footer = footer_chunk
+
+    if "/datasets/" not in new_footer:
+        pattern_ig = re.compile(
+            r'(<li\b[^>]*>\s*<a\s+href="/industry/igaming/?"[^>]*>iGaming Industry</a>\s*</li>)',
+            re.I,
+        )
+        new_footer = pattern_ig.sub(
+            r'\1\n                                <li><a href="/datasets/" class="hover:text-white transition-colors">Industry Data &amp; Statistics</a></li>',
+            new_footer,
+            count=1,
+        )
+
+    if "/companies/" not in new_footer:
+        pattern_ds = re.compile(
+            r'(<li\b[^>]*>\s*<a\s+href="/datasets/?"[^>]*>Industry Data(?:\s*&amp;\s*|\s*&\s*)Statistics</a>\s*</li>)',
+            re.I,
+        )
+        new_footer = pattern_ds.sub(
+            r'\1\n                                <li><a href="/companies/" class="hover:text-white transition-colors">Company Intelligence</a></li>',
+            new_footer,
+            count=1,
+        )
+
+    if new_footer == footer_chunk:
         return html_text
-    new_footer = pattern.sub(
-        r'\1\n                                <li><a href="/datasets/" class="hover:text-white transition-colors">Industry Data &amp; Statistics</a></li>',
-        footer_chunk,
-        count=1,
-    )
     return html_text[:f_start] + new_footer + html_text[f_end:]
 
 
@@ -429,7 +440,7 @@ def build_all_datasets():
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
         <div class="border border-gray-200 p-4 bg-gray-50"><div class="text-2xl font-bold text-gray-900">{total:,}</div><div class="text-xs text-gray-500 mt-1">Unique Articles Analyzed</div></div>
         <div class="border border-gray-200 p-4 bg-gray-50"><div class="text-2xl font-bold text-gray-900">{stats["usStatesCount"]}</div><div class="text-xs text-gray-500 mt-1">US Jurisdictions Tracked</div></div>
-        <div class="border border-gray-200 p-4 bg-gray-50"><div class="text-2xl font-bold text-gray-900">4</div><div class="text-xs text-gray-500 mt-1">Specialized Data Reports</div></div>
+        <div class="border border-gray-200 p-4 bg-gray-50"><div class="text-2xl font-bold text-gray-900">8</div><div class="text-xs text-gray-500 mt-1">Specialized Data Reports</div></div>
         <div class="border border-gray-200 p-4 bg-gray-50"><div class="text-2xl font-bold text-gray-900">JSON / MD / CSV</div><div class="text-xs text-gray-500 mt-1">Machine-Readable Formats</div></div>
       </div>
 
@@ -455,6 +466,35 @@ def build_all_datasets():
           <h3 class="font-semibold text-gray-900 text-lg mb-1">Operator &amp; Supplier Coverage Momentum</h3>
           <p class="text-sm text-gray-600">B2B news &amp; press release frequency across leading crypto casinos, sportsbooks, suppliers, and prediction markets.</p>
         </a>
+        <a href="/datasets/sweepstakes-casinos/" class="block border border-gray-200 p-5 hover:border-blue-600 transition-colors">
+          <div class="text-xs font-mono text-blue-700 uppercase mb-1">DATASET 05 · SWEEPSTAKES</div>
+          <h3 class="font-semibold text-gray-900 text-lg mb-1">US 51-State Sweepstakes Casino Legal Matrix</h3>
+          <p class="text-sm text-gray-600">State-by-state sweepstakes casino legality, legislative bans, cease-and-desist actions, and monthly coverage trends.</p>
+        </a>
+        <a href="/datasets/prediction-markets/" class="block border border-gray-200 p-5 hover:border-blue-600 transition-colors">
+          <div class="text-xs font-mono text-blue-700 uppercase mb-1">DATASET 06 · EVENT CONTRACTS</div>
+          <h3 class="font-semibold text-gray-900 text-lg mb-1">Prediction Markets &amp; Event Contracts Index</h3>
+          <p class="text-sm text-gray-600">Coverage velocity across Kalshi, Polymarket, Robinhood, Crypto.com, CFTC rulings, and state sports-contract disputes.</p>
+        </a>
+        <a href="/datasets/global-licensing-index/" class="block border border-gray-200 p-5 hover:border-blue-600 transition-colors">
+          <div class="text-xs font-mono text-blue-700 uppercase mb-1">DATASET 07 · LICENSING</div>
+          <h3 class="font-semibold text-gray-900 text-lg mb-1">Global Crypto &amp; iGaming Licensing Index</h3>
+          <p class="text-sm text-gray-600">Regulatory mention share across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, and Anjouan.</p>
+        </a>
+        <a href="/datasets/igaming-ma-funding/" class="block border border-gray-200 p-5 hover:border-blue-600 transition-colors">
+          <div class="text-xs font-mono text-blue-700 uppercase mb-1">DATASET 08 · DEAL FLOW</div>
+          <h3 class="font-semibold text-gray-900 text-lg mb-1">iGaming &amp; Crypto Casino M&amp;A &amp; Funding Index</h3>
+          <p class="text-sm text-gray-600">Empirical tracking of acquisitions, funding rounds, IPOs, market-access partnerships, and major B2B commercial deals.</p>
+        </a>
+      </div>
+
+      <div class="border border-gray-200 bg-gray-50 p-5 mb-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div>
+          <div class="text-xs font-mono text-blue-700 uppercase font-semibold">ENTITY INTELLIGENCE DIRECTORY</div>
+          <h3 class="font-semibold text-gray-900 text-lg">Track 100+ Operators, Suppliers, Crypto Assets &amp; Regulators</h3>
+          <p class="text-sm text-gray-600">Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked JSON/Markdown feeds.</p>
+        </div>
+        <a href="/companies/" class="px-4 py-2 bg-gray-900 text-white text-sm font-medium rounded-sm hover:bg-gray-800 whitespace-nowrap">Explore /companies/ &rarr;</a>
       </div>
 
       <h2 class="text-2xl font-semibold text-gray-900 mb-3">Coverage Distribution by Vertical ({total:,} Articles)</h2>
@@ -477,6 +517,11 @@ def build_all_datasets():
 - [US 51-State & Global Regulatory Index]({BASE_URL}/datasets/us-global-regulation/) (`data.json`, `index.md`, `data.csv`)
 - [Crypto Payment Rails & Stablecoin Adoption]({BASE_URL}/datasets/crypto-payment-rails/) (`data.json`, `index.md`, `data.csv`)
 - [Operator & Supplier Coverage Momentum]({BASE_URL}/datasets/operator-momentum/) (`data.json`, `index.md`, `data.csv`)
+- [US 51-State Sweepstakes Casino Legal Matrix]({BASE_URL}/datasets/sweepstakes-casinos/) (`data.json`, `index.md`, `data.csv`)
+- [Prediction Markets & Event Contracts Index]({BASE_URL}/datasets/prediction-markets/) (`data.json`, `index.md`, `data.csv`)
+- [Global Crypto & iGaming Licensing Index]({BASE_URL}/datasets/global-licensing-index/) (`data.json`, `index.md`, `data.csv`)
+- [iGaming & Crypto Casino M&A & Funding Index]({BASE_URL}/datasets/igaming-ma-funding/) (`data.json`, `index.md`, `data.csv`)
+- [Company & Entity Intelligence Directory (100+ Entities)]({BASE_URL}/companies/) (`data.json`, `index.md`, `data.csv`)
 
 ## Coverage Distribution by Vertical
 {md_table(["Vertical", "Indexed Articles", "Share (%)"], [[r["category"], r["count"], f"{r['sharePct']}%"] for r in stats["categories"]])}
@@ -654,7 +699,229 @@ def build_all_datasets():
         csv_rows=[[i + 1, r["entity"], r["mentions"], r["sharePct"]] for i, r in enumerate(stats["operatorMomentum"])],
     )
 
-    print(f"SUCCESS: Generated 5 /datasets/ benchmark pages (HTML + JSON + MD + CSV) from {total:,} unique articles.")
+    # Pre-index text corpus for datasets 05-08
+    corpus_texts = [
+        f"{a.get('title') or ''} {a.get('excerpt') or ''} {a.get('lede') or ''}".lower()
+        for a in articles
+    ]
+
+    # 6. /datasets/sweepstakes-casinos/
+    p5 = "/datasets/sweepstakes-casinos/"
+    t5 = "US 51-State Sweepstakes Casino Legal & Enforcement Matrix (2026) — CryptoCasinoMedia"
+    d5 = f"State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across {total:,} indexed articles."
+    s5 = build_dataset_schema(f"{BASE_URL}{p5}", t5, d5, updated_iso, f"{BASE_URL}{p5}data.csv", f"{BASE_URL}{p5}data.json", f"{BASE_URL}{p5}index.md")
+    sw_terms = [
+        ("Sweepstakes Casino / Social Casino", r"\bsweepstakes?\b|\bsocial\s+casino\b"),
+        ("Cease & Desist / AG Enforcement", r"\bcease\s+and\s+desist\b|\battorney\s+general\b(?=.*(?:sweep|casino|gambl))"),
+        ("Sweepstakes Ban Legislation", r"\bsweepstakes?\b(?=.*(?:ban|bill|prohibit|illegal|legislat|senate|house))"),
+        ("VGW / Chumba / Luckyland", r"\bvgw\b|\bchumba\b|\bluckyland\b"),
+        ("Stake.us", r"\bstake\.us\b"),
+        ("High 5 / McLuck / Pulsz", r"\bhigh\s+5\s+casino\b|\bmcluck\b|\bpulsz\b"),
+        ("SPGA / Industry Coalition", r"\bspga\b|\bsocial\s+and\s+promotional\s+games\b"),
+    ]
+    sw_signals = []
+    for label, pat in sw_terms:
+        rx = re.compile(pat, re.I)
+        cnt = sum(1 for txt in corpus_texts if rx.search(txt))
+        sw_signals.append({"signal": label, "mentions": cnt, "sharePct": round(cnt * 100.0 / total, 2)})
+    sw_state_rows_html = [
+        [f'<a href="{r["url"]}" class="text-blue-700 hover:underline font-medium">{html_lib.escape(r["state"])}</a>', html_lib.escape(r["code"]), html_lib.escape(r["sweepstakes"]), html_lib.escape(r["online_casino"])]
+        for r in stats["usStateRows"]
+    ]
+    main5 = f"""
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Sweepstakes Casinos</span></nav>
+      <div class="border-b border-gray-200 pb-6 mb-8">
+        <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 05 · US SWEEPSTAKES COMPLIANCE</div>
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">US 51-State Sweepstakes Casino Legal Matrix (2026)</h1>
+        <p class="text-gray-600 text-base leading-relaxed">Complete 51-jurisdiction US sweepstakes legal status tracker paired with empirical enforcement &amp; legislative mention counts across {total:,} indexed articles.</p>
+        {format_links_bar(p5)}
+      </div>
+      <h2 class="text-2xl font-semibold text-gray-900 mb-3">Sweepstakes Coverage &amp; Enforcement Signals</h2>
+      {html_table(["Tracked Signal", "Article Mentions", "Corpus Share (%)"], [[html_lib.escape(r["signal"]), f'{r["mentions"]:,}', f'{r["sharePct"]}%'] for r in sw_signals])}
+      <h2 class="text-2xl font-semibold text-gray-900 mb-3">US 51-State Sweepstakes Status Matrix</h2>
+      {html_table(["State / DC", "Code", "Sweepstakes Legal Status", "Real-Money Online Casino"], sw_state_rows_html)}
+    </div>"""
+    md5 = f"""# US 51-State Sweepstakes Casino Legal Matrix (2026)
+
+- **Canonical URL**: {BASE_URL}{p5}
+- **JSON Endpoint**: {BASE_URL}{p5}data.json
+- **CSV Download**: {BASE_URL}{p5}data.csv
+- **Sample Size**: {total:,} articles + {stats["usStatesCount"]} US jurisdictions (updated {updated_iso})
+
+## Sweepstakes Enforcement & Coverage Signals
+{md_table(["Signal", "Mentions", "Share (%)"], [[r["signal"], r["mentions"], f"{r['sharePct']}%"] for r in sw_signals])}
+
+## US 51-State Sweepstakes Legal Matrix
+{md_table(["State", "Code", "Sweepstakes Status", "Online Casino"], [[r["state"], r["code"], r["sweepstakes"], r["online_casino"]] for r in stats["usStateRows"]])}
+"""
+    write_dataset_bundle(
+        os.path.join(INDEX_DIR, "datasets", "sweepstakes-casinos"),
+        path=p5,
+        html_doc=render_page_html(body_header, footer_tail, path=p5, title=t5, description=d5, main_html=main5, schema_obj=s5),
+        payload={"url": f"{BASE_URL}{p5}", "jsonUrl": f"{BASE_URL}{p5}data.json", "mdUrl": f"{BASE_URL}{p5}index.md", "csvUrl": f"{BASE_URL}{p5}data.csv", "title": t5, "description": d5, "updatedAt": updated_iso, "totalArticles": total, "sweepstakesSignals": sw_signals, "usStates": stats["usStateRows"], "schema": s5},
+        md_doc=md5,
+        csv_headers=["state", "code", "sweepstakes_status", "online_casino", "url"],
+        csv_rows=[[r["state"], r["code"], r["sweepstakes"], r["online_casino"], r["url"]] for r in stats["usStateRows"]],
+    )
+
+    # 7. /datasets/prediction-markets/
+    p6 = "/datasets/prediction-markets/"
+    t6 = "Prediction Markets & Sports Event Contracts Benchmark (2026) — CryptoCasinoMedia"
+    d6 = f"Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across {total:,} articles."
+    s6 = build_dataset_schema(f"{BASE_URL}{p6}", t6, d6, updated_iso, f"{BASE_URL}{p6}data.csv", f"{BASE_URL}{p6}data.json", f"{BASE_URL}{p6}index.md")
+    pm_terms = [
+        ("Prediction Markets (Overall)", r"\bprediction\s+market|\bevent\s+contract"),
+        ("Kalshi", r"\bkalshi\b"),
+        ("Polymarket", r"\bpolymarket\b"),
+        ("CFTC Oversight & Rulings", r"\bcftc\b"),
+        ("Robinhood Event Contracts", r"\brobinhood\b"),
+        ("Crypto.com Sports Contracts", r"\bcrypto\.com\b"),
+        ("Sports Event Contracts / Litigation", r"\bsports?\s+event\s+contract|\bprediction\s+market.*(?:lawsuit|injunction|regulator|gaming\s+commission)"),
+        ("Election / Political Contracts", r"\belection\s+(?:bet|contract|market|odds)"),
+    ]
+    pm_rows = []
+    for label, pat in pm_terms:
+        rx = re.compile(pat, re.I)
+        cnt = sum(1 for txt in corpus_texts if rx.search(txt))
+        pm_rows.append({"segment": label, "mentions": cnt, "sharePct": round(cnt * 100.0 / total, 2)})
+    pm_rows.sort(key=lambda x: -x["mentions"])
+    main6 = f"""
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Prediction Markets</span></nav>
+      <div class="border-b border-gray-200 pb-6 mb-8">
+        <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 06 · PREDICTION MARKETS &amp; EVENT CONTRACTS</div>
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Prediction Markets &amp; Event Contracts Index (2026)</h1>
+        <p class="text-gray-600 text-base leading-relaxed">Coverage density across CFTC-regulated exchanges, on-chain prediction protocols, and US state gaming disputes in {total:,} indexed articles.</p>
+        {format_links_bar(p6)}
+      </div>
+      {html_table(["Prediction Market Segment / Platform", "Article Mentions", "Corpus Share (%)"], [[html_lib.escape(r["segment"]), f'{r["mentions"]:,}', f'{r["sharePct"]}%'] for r in pm_rows])}
+    </div>"""
+    md6 = f"""# Prediction Markets & Event Contracts Index (2026)
+
+- **Canonical URL**: {BASE_URL}{p6}
+- **JSON Endpoint**: {BASE_URL}{p6}data.json
+- **CSV Download**: {BASE_URL}{p6}data.csv
+- **Sample Size**: {total:,} indexed B2B articles (updated {updated_iso})
+
+{md_table(["Segment / Platform", "Mentions", "Corpus Share (%)"], [[r["segment"], r["mentions"], f"{r['sharePct']}%"] for r in pm_rows])}
+"""
+    write_dataset_bundle(
+        os.path.join(INDEX_DIR, "datasets", "prediction-markets"),
+        path=p6,
+        html_doc=render_page_html(body_header, footer_tail, path=p6, title=t6, description=d6, main_html=main6, schema_obj=s6),
+        payload={"url": f"{BASE_URL}{p6}", "jsonUrl": f"{BASE_URL}{p6}data.json", "mdUrl": f"{BASE_URL}{p6}index.md", "csvUrl": f"{BASE_URL}{p6}data.csv", "title": t6, "description": d6, "updatedAt": updated_iso, "totalArticles": total, "predictionMarketSegments": pm_rows, "schema": s6},
+        md_doc=md6,
+        csv_headers=["segment", "mentions", "share_pct"],
+        csv_rows=[[r["segment"], r["mentions"], r["sharePct"]] for r in pm_rows],
+    )
+
+    # 8. /datasets/global-licensing-index/
+    p7 = "/datasets/global-licensing-index/"
+    t7 = "Global Crypto Casino & iGaming Licensing Jurisdictions Index (2026) — CryptoCasinoMedia"
+    d7 = f"Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in {total:,} articles."
+    s7 = build_dataset_schema(f"{BASE_URL}{p7}", t7, d7, updated_iso, f"{BASE_URL}{p7}data.csv", f"{BASE_URL}{p7}data.json", f"{BASE_URL}{p7}index.md")
+    lic_terms = [
+        ("United Kingdom (UKGC)", "Tier-1 Regulated", r"\bukgc\b|\buk\s+gambling\s+commission\b"),
+        ("Brazil (SPA / Ministry of Finance)", "Newly Regulated LatAm", r"\bbrazil\b(?=.*(?:bet|gaming|casino|spa|license|licence|regulat))"),
+        ("Malta (MGA)", "EU Hub", r"\bmalta\s+gaming\s+authority\b|\bmga\b(?=.*(?:license|licence|gaming|casino|malta))"),
+        ("Ontario, Canada (iGO / AGCO)", "North America Regulated", r"\bontario\b(?=.*(?:gaming|casino|igaming|igo|agco|bet))"),
+        ("Curaçao (GCB / LOK)", "Primary Crypto Casino Hub", r"\bcura[cç]ao\b"),
+        ("Netherlands (KSA)", "EU Regulated", r"\bksa\b|\bkansspelautoriteit\b|\bnetherlands\b(?=.*(?:gambl|casino|igaming))"),
+        ("Sweden (Spelinspektionen)", "Nordic Regulated", r"\bspelinspektionen\b|\bsweden\b(?=.*(?:gambl|casino|igaming))"),
+        ("Germany (GGL)", "EU Regulated", r"\bggl\b|\bgermany\b(?=.*(?:gambl|casino|igaming|slot))"),
+        ("Gibraltar", "Offshore / Tier-1 Hub", r"\bgibraltar\b(?=.*(?:gambl|gaming|casino|license|licence))"),
+        ("Isle of Man (GSC)", "Crypto-Friendly Tier-1", r"\bisle\s+of\s+man\b"),
+        ("Philippines (PAGCOR)", "APAC Regulated", r"\bpagcor\b"),
+        ("Anjouan / Tobique / Kahnawake", "Emerging Crypto Licenses", r"\banjouan\b|\btobique\b|\bkahnawake\b"),
+    ]
+    lic_rows = []
+    for jur, tier, pat in lic_terms:
+        rx = re.compile(pat, re.I)
+        cnt = sum(1 for txt in corpus_texts if rx.search(txt))
+        lic_rows.append({"jurisdiction": jur, "tier": tier, "mentions": cnt, "sharePct": round(cnt * 100.0 / total, 2)})
+    lic_rows.sort(key=lambda x: -x["mentions"])
+    main7 = f"""
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Global Licensing Index</span></nav>
+      <div class="border-b border-gray-200 pb-6 mb-8">
+        <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 07 · GLOBAL LICENSING &amp; JURISDICTIONS</div>
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Global Crypto &amp; iGaming Licensing Index (2026)</h1>
+        <p class="text-gray-600 text-base leading-relaxed">Tracked regulatory and licensing mention volume across major global gaming authorities in {total:,} indexed B2B articles.</p>
+        {format_links_bar(p7)}
+      </div>
+      {html_table(["Licensing Authority / Jurisdiction", "Market Tier", "Article Mentions", "Corpus Share (%)"], [[html_lib.escape(r["jurisdiction"]), html_lib.escape(r["tier"]), f'{r["mentions"]:,}', f'{r["sharePct"]}%'] for r in lic_rows])}
+    </div>"""
+    md7 = f"""# Global Crypto & iGaming Licensing Index (2026)
+
+- **Canonical URL**: {BASE_URL}{p7}
+- **JSON Endpoint**: {BASE_URL}{p7}data.json
+- **CSV Download**: {BASE_URL}{p7}data.csv
+- **Sample Size**: {total:,} indexed B2B articles (updated {updated_iso})
+
+{md_table(["Jurisdiction", "Tier", "Mentions", "Share (%)"], [[r["jurisdiction"], r["tier"], r["mentions"], f"{r['sharePct']}%"] for r in lic_rows])}
+"""
+    write_dataset_bundle(
+        os.path.join(INDEX_DIR, "datasets", "global-licensing-index"),
+        path=p7,
+        html_doc=render_page_html(body_header, footer_tail, path=p7, title=t7, description=d7, main_html=main7, schema_obj=s7),
+        payload={"url": f"{BASE_URL}{p7}", "jsonUrl": f"{BASE_URL}{p7}data.json", "mdUrl": f"{BASE_URL}{p7}index.md", "csvUrl": f"{BASE_URL}{p7}data.csv", "title": t7, "description": d7, "updatedAt": updated_iso, "totalArticles": total, "licensingJurisdictions": lic_rows, "schema": s7},
+        md_doc=md7,
+        csv_headers=["jurisdiction", "tier", "mentions", "share_pct"],
+        csv_rows=[[r["jurisdiction"], r["tier"], r["mentions"], r["sharePct"]] for r in lic_rows],
+    )
+
+    # 9. /datasets/igaming-ma-funding/
+    p8 = "/datasets/igaming-ma-funding/"
+    t8 = "iGaming & Crypto Casino M&A, Funding & Partnerships Index (2026) — CryptoCasinoMedia"
+    d8 = f"Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across {total:,} indexed articles."
+    s8 = build_dataset_schema(f"{BASE_URL}{p8}", t8, d8, updated_iso, f"{BASE_URL}{p8}data.csv", f"{BASE_URL}{p8}data.json", f"{BASE_URL}{p8}index.md")
+    deal_terms = [
+        ("B2B Partnerships & Content Integrations", r"\bpartner(?:s|ship|ed|ing)?\b|\bintegrat(?:es|ed|ion)\b|\bagreement\b"),
+        ("Acquisitions & Mergers (M&A)", r"\bacquir(?:es|ed|ing)\b|\bacquisition\b|\bmerger\b|\bbuyout\b"),
+        ("Financial Results / Quarterly Earnings", r"\bq[1-4]\b|\brevenue\b|\bebitda\b|\bearnings\b"),
+        ("Market Entry & Licensing Approvals", r"\blaunch(?:es|ed)\s+in\b|\bmarket\s+entry\b|\blicen[cs]e\s+(?:approv|grant|secur)"),
+        ("Funding Rounds & Venture Capital", r"\braises?\s+\$|\bfunding\s+round\b|\bseries\s+[a-d]\b|\bseed\s+round\b"),
+        ("IPOs, Listings & Debt Refinancing", r"\bipo\b|\binitial\s+public\s+offering\b|\bnasdaq\b|\bnyse\b|\brefinanc"),
+        ("Sponsorships & Brand Deals", r"\bsponsor(?:ship|ed|s)?\b|\bofficial\s+partner\b"),
+    ]
+    deal_rows = []
+    for label, pat in deal_terms:
+        rx = re.compile(pat, re.I)
+        cnt = sum(1 for txt in corpus_texts if rx.search(txt))
+        deal_rows.append({"dealType": label, "mentions": cnt, "sharePct": round(cnt * 100.0 / total, 2)})
+    deal_rows.sort(key=lambda x: -x["mentions"])
+    main8 = f"""
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
+      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">M&amp;A &amp; Funding</span></nav>
+      <div class="border-b border-gray-200 pb-6 mb-8">
+        <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 08 · CORPORATE DEAL FLOW</div>
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">iGaming &amp; Crypto Casino M&amp;A &amp; Funding Index (2026)</h1>
+        <p class="text-gray-600 text-base leading-relaxed">Commercial announcement frequency across M&amp;A, venture funding, earnings, IPOs, and B2B partnerships in {total:,} indexed articles.</p>
+        {format_links_bar(p8)}
+      </div>
+      {html_table(["Deal / Corporate Event Category", "Article Mentions", "Corpus Share (%)"], [[html_lib.escape(r["dealType"]), f'{r["mentions"]:,}', f'{r["sharePct"]}%'] for r in deal_rows])}
+    </div>"""
+    md8 = f"""# iGaming & Crypto Casino M&A & Funding Index (2026)
+
+- **Canonical URL**: {BASE_URL}{p8}
+- **JSON Endpoint**: {BASE_URL}{p8}data.json
+- **CSV Download**: {BASE_URL}{p8}data.csv
+- **Sample Size**: {total:,} indexed B2B articles (updated {updated_iso})
+
+{md_table(["Deal Category", "Mentions", "Share (%)"], [[r["dealType"], r["mentions"], f"{r['sharePct']}%"] for r in deal_rows])}
+"""
+    write_dataset_bundle(
+        os.path.join(INDEX_DIR, "datasets", "igaming-ma-funding"),
+        path=p8,
+        html_doc=render_page_html(body_header, footer_tail, path=p8, title=t8, description=d8, main_html=main8, schema_obj=s8),
+        payload={"url": f"{BASE_URL}{p8}", "jsonUrl": f"{BASE_URL}{p8}data.json", "mdUrl": f"{BASE_URL}{p8}index.md", "csvUrl": f"{BASE_URL}{p8}data.csv", "title": t8, "description": d8, "updatedAt": updated_iso, "totalArticles": total, "dealFlowCategories": deal_rows, "schema": s8},
+        md_doc=md8,
+        csv_headers=["deal_category", "mentions", "share_pct"],
+        csv_rows=[[r["dealType"], r["mentions"], r["sharePct"]] for r in deal_rows],
+    )
+
+    print(f"SUCCESS: Generated 9 /datasets/ benchmark pages (HTML + JSON + MD + CSV) from {total:,} unique articles.")
     return stats
 
 

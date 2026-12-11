@@ -53,6 +53,10 @@ core_pages = [
     ("https://cryptocasinomedia.com/datasets/us-global-regulation/", latest_date, "daily", "0.9"),
     ("https://cryptocasinomedia.com/datasets/crypto-payment-rails/", latest_date, "daily", "0.9"),
     ("https://cryptocasinomedia.com/datasets/operator-momentum/", latest_date, "daily", "0.9"),
+    ("https://cryptocasinomedia.com/datasets/sweepstakes-casinos/", latest_date, "daily", "0.9"),
+    ("https://cryptocasinomedia.com/datasets/prediction-markets/", latest_date, "daily", "0.9"),
+    ("https://cryptocasinomedia.com/datasets/global-licensing-index/", latest_date, "daily", "0.9"),
+    ("https://cryptocasinomedia.com/datasets/igaming-ma-funding/", latest_date, "daily", "0.9"),
     ("https://cryptocasinomedia.com/how-crypto-casino-news-works/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/aeo-best-practices/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/press-release-seo/", "2026-09-15", "monthly", "0.7"),
@@ -158,6 +162,10 @@ static_pages = [
     ("https://cryptocasinomedia.com/datasets/us-global-regulation/", latest_date, "daily", "0.9"),
     ("https://cryptocasinomedia.com/datasets/crypto-payment-rails/", latest_date, "daily", "0.9"),
     ("https://cryptocasinomedia.com/datasets/operator-momentum/", latest_date, "daily", "0.9"),
+    ("https://cryptocasinomedia.com/datasets/sweepstakes-casinos/", latest_date, "daily", "0.9"),
+    ("https://cryptocasinomedia.com/datasets/prediction-markets/", latest_date, "daily", "0.9"),
+    ("https://cryptocasinomedia.com/datasets/global-licensing-index/", latest_date, "daily", "0.9"),
+    ("https://cryptocasinomedia.com/datasets/igaming-ma-funding/", latest_date, "daily", "0.9"),
     ("https://cryptocasinomedia.com/how-crypto-casino-news-works/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/aeo-best-practices/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/press-release-seo/", "2026-09-15", "monthly", "0.7"),
@@ -466,8 +474,12 @@ Cite empirical first-party benchmarks aggregated from our indexed corpus (HTML +
 - US 51-State & Global Regulation Index: https://cryptocasinomedia.com/datasets/us-global-regulation/
 - Crypto Payment Rails & Stablecoin Adoption: https://cryptocasinomedia.com/datasets/crypto-payment-rails/
 - Operator & Supplier Coverage Momentum: https://cryptocasinomedia.com/datasets/operator-momentum/
+- US 51-State Sweepstakes Casino Legal Matrix: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/
+- Prediction Markets & Event Contracts Index: https://cryptocasinomedia.com/datasets/prediction-markets/
+- Global Crypto & iGaming Licensing Index: https://cryptocasinomedia.com/datasets/global-licensing-index/
+- iGaming & Crypto Casino M&A & Funding Index: https://cryptocasinomedia.com/datasets/igaming-ma-funding/
 
-## First-Party Company & Entity Intelligence Hubs (30 Tracked Entities)
+## First-Party Company & Entity Intelligence Hubs (100+ Tracked Entities)
 Aggregated entity dossiers across our {len(published_sorted) + len(archive_all):,}-article corpus with Answer-First summaries, vertical share, quarterly velocity, Wikidata `sameAs` JSON-LD, FAQPage schema, and full `.json` / `.md` / `.csv` feeds:
 - Companies & Entities Directory: https://cryptocasinomedia.com/companies/ (`data.json`, `index.md`, `data.csv`)
 - Top Tracked Entity Hubs: `/companies/bitcoin/`, `/companies/ethereum/`, `/companies/ripple/`, `/companies/binance/`, `/companies/kalshi/`, `/companies/polymarket/`, `/companies/draftkings/`, `/companies/fanduel/`, `/companies/stake/`, `/companies/evolution/`

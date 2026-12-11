@@ -1,0 +1,138 @@
+{
+  "url": "https://cryptocasinomedia.com/datasets/global-licensing-index/",
+  "jsonUrl": "https://cryptocasinomedia.com/datasets/global-licensing-index/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/datasets/global-licensing-index/index.md",
+  "csvUrl": "https://cryptocasinomedia.com/datasets/global-licensing-index/data.csv",
+  "title": "Global Crypto Casino & iGaming Licensing Jurisdictions Index (2026) — CryptoCasinoMedia",
+  "description": "Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 40,016 articles.",
+  "updatedAt": "2026-12-11T15:19:57Z",
+  "totalArticles": 40016,
+  "licensingJurisdictions": [
+    {
+      "jurisdiction": "Brazil (SPA / Ministry of Finance)",
+      "tier": "Newly Regulated LatAm",
+      "mentions": 723,
+      "sharePct": 1.81
+    },
+    {
+      "jurisdiction": "Netherlands (KSA)",
+      "tier": "EU Regulated",
+      "mentions": 370,
+      "sharePct": 0.92
+    },
+    {
+      "jurisdiction": "United Kingdom (UKGC)",
+      "tier": "Tier-1 Regulated",
+      "mentions": 351,
+      "sharePct": 0.88
+    },
+    {
+      "jurisdiction": "Sweden (Spelinspektionen)",
+      "tier": "Nordic Regulated",
+      "mentions": 240,
+      "sharePct": 0.6
+    },
+    {
+      "jurisdiction": "Ontario, Canada (iGO / AGCO)",
+      "tier": "North America Regulated",
+      "mentions": 186,
+      "sharePct": 0.46
+    },
+    {
+      "jurisdiction": "Malta (MGA)",
+      "tier": "EU Hub",
+      "mentions": 99,
+      "sharePct": 0.25
+    },
+    {
+      "jurisdiction": "Germany (GGL)",
+      "tier": "EU Regulated",
+      "mentions": 94,
+      "sharePct": 0.23
+    },
+    {
+      "jurisdiction": "Curaçao (GCB / LOK)",
+      "tier": "Primary Crypto Casino Hub",
+      "mentions": 75,
+      "sharePct": 0.19
+    },
+    {
+      "jurisdiction": "Gibraltar",
+      "tier": "Offshore / Tier-1 Hub",
+      "mentions": 61,
+      "sharePct": 0.15
+    },
+    {
+      "jurisdiction": "Isle of Man (GSC)",
+      "tier": "Crypto-Friendly Tier-1",
+      "mentions": 52,
+      "sharePct": 0.13
+    },
+    {
+      "jurisdiction": "Philippines (PAGCOR)",
+      "tier": "APAC Regulated",
+      "mentions": 50,
+      "sharePct": 0.12
+    },
+    {
+      "jurisdiction": "Anjouan / Tobique / Kahnawake",
+      "tier": "Emerging Crypto Licenses",
+      "mentions": 9,
+      "sharePct": 0.02
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/favicon.ico"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/datasets/global-licensing-index/#webpage",
+        "url": "https://cryptocasinomedia.com/datasets/global-licensing-index/",
+        "name": "Global Crypto Casino & iGaming Licensing Jurisdictions Index (2026) — CryptoCasinoMedia",
+        "description": "Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 40,016 articles.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://cryptocasinomedia.com/datasets/global-licensing-index/#dataset",
+        "name": "Global Crypto Casino & iGaming Licensing Jurisdictions Index (2026) — CryptoCasinoMedia",
+        "description": "Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 40,016 articles.",
+        "url": "https://cryptocasinomedia.com/datasets/global-licensing-index/",
+        "dateModified": "2026-12-11T15:19:57Z",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/global-licensing-index/data.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/global-licensing-index/data.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/markdown",
+            "contentUrl": "https://cryptocasinomedia.com/datasets/global-licensing-index/index.md"
+          }
+        ]
+      }
+    ]
+  }
+}

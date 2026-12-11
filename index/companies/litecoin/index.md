@@ -1,0 +1,53 @@
+# Litecoin (LTC) — Industry Coverage & Market Intelligence (2026)
+
+- **Entity**: Litecoin (LTC) (Fast Low-Fee Crypto Casino Payment Rail)
+- **Canonical URL**: https://cryptocasinomedia.com/companies/litecoin/
+- **JSON Endpoint**: https://cryptocasinomedia.com/companies/litecoin/data.json
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/litecoin/
+- **Indexed Coverage**: 18 articles (0.04% of 40,016-article corpus, 2021-09-08 to 2026-03-20)
+- **Primary Vertical**: payments
+- **Official / Wikidata**: https://litecoin.org, https://www.wikidata.org/wiki/Q3325243
+
+## Direct Answers (AEO Summary)
+- **How frequently is Litecoin (LTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Litecoin (LTC) across its 40,016-article corpus (0.04% share), spanning 2021-09-08 through 2026-03-20.
+- **Which iGaming and crypto verticals are most associated with Litecoin (LTC)?** Across indexed coverage, Litecoin (LTC) (Fast Low-Fee Crypto Casino Payment Rail) appears most heavily in payments (13), sportsbook (3), regulation (1).
+- **What is the latest indexed announcement involving Litecoin (LTC)?** The most recent indexed release (2026-03-20) is "Litecoin Founder Regrets Selling Bitcoin at $1,000 as BTC Displaces Gold’s Safe Haven Status", available in HTML, structured data.json, and index.md formats.
+
+## Coverage by Vertical
+| Vertical | Articles | Share |
+| --- | --- | --- |
+| payments | 13 | 72.2% |
+| sportsbook | 3 | 16.7% |
+| regulation | 1 | 5.6% |
+| crypto-casinos | 1 | 5.6% |
+
+## Quarterly Velocity
+| Quarter | Indexed Articles |
+| --- | --- |
+| 2026-Q1 | 2 |
+| 2024-Q3 | 2 |
+| 2023-Q4 | 1 |
+| 2023-Q1 | 4 |
+| 2022-Q1 | 2 |
+| 2021-Q4 | 4 |
+| 2021-Q3 | 3 |
+
+## Latest Indexed Releases (Top 18 of 18)
+- [Litecoin Founder Regrets Selling Bitcoin at $1,000 as BTC Displaces Gold’s Safe Haven Status](https://cryptocasinomedia.com/press-releases/litecoin-founder-regrets-selling-bitcoin-at-1000-as-btc-displaces-golds-safe-h-2026/) (2026-03-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/litecoin-founder-regrets-selling-bitcoin-at-1000-as-btc-displaces-golds-safe-h-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/litecoin-founder-regrets-selling-bitcoin-at-1000-as-btc-displaces-golds-safe-h-2026/index.md)
+- [Coinbase Expands Its Crypto-Backed Lending Product To XRP, Dogecoin, And Cardano](https://cryptocasinomedia.com/press-releases/coinbase-expands-its-crypto-backed-lending-product-to-xrp-dogecoin-and-cardano-2026/) (2026-02-19 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/coinbase-expands-its-crypto-backed-lending-product-to-xrp-dogecoin-and-cardano-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/coinbase-expands-its-crypto-backed-lending-product-to-xrp-dogecoin-and-cardano-2026/index.md)
+- [Small Litecoin (LTC) Fishes Are ‘Jumping Ship,’ Here’s What it Means](https://cryptocasinomedia.com/press-releases/small-litecoin-ltc-fishes-are-jumping-ship-heres-what-it-means-2024/) (2024-08-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/small-litecoin-ltc-fishes-are-jumping-ship-heres-what-it-means-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/small-litecoin-ltc-fishes-are-jumping-ship-heres-what-it-means-2024/index.md)
+- [Litecoin Surpassed Dogecoin in This Important Metric: ITB](https://cryptocasinomedia.com/press-releases/litecoin-surpassed-dogecoin-in-this-important-metric-itb-2024/) (2024-07-12 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/litecoin-surpassed-dogecoin-in-this-important-metric-itb-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/litecoin-surpassed-dogecoin-in-this-important-metric-itb-2024/index.md)
+- [Litecoin Overtakes Bitcoin Briefly in Transaction Count Amid Network Boom: Data](https://cryptocasinomedia.com/press-releases/litecoin-overtakes-bitcoin-briefly-in-transaction-count-amid-network-boom-data-2023/) (2023-11-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/litecoin-overtakes-bitcoin-briefly-in-transaction-count-amid-network-boom-data-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/litecoin-overtakes-bitcoin-briefly-in-transaction-count-amid-network-boom-data-2023/index.md)
+- [CryptoSlate Daily wMarket Update: Litecoin shines as wider crypto market stutters](https://cryptocasinomedia.com/press-releases/cryptoslate-daily-wmarket-update-litecoin-shines-as-wider-crypto-market-stutte-2023/) (2023-03-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cryptoslate-daily-wmarket-update-litecoin-shines-as-wider-crypto-market-stutte-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cryptoslate-daily-wmarket-update-litecoin-shines-as-wider-crypto-market-stutte-2023/index.md)
+- [Dogecoin, Zcash, Litecoin resolve possible exploit; 280 other chains may be at risk](https://cryptocasinomedia.com/press-releases/dogecoin-zcash-litecoin-resolve-possible-exploit-280-other-chains-may-be-at-ri-2023/) (2023-03-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/dogecoin-zcash-litecoin-resolve-possible-exploit-280-other-chains-may-be-at-ri-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/dogecoin-zcash-litecoin-resolve-possible-exploit-280-other-chains-may-be-at-ri-2023/index.md)
+- [Someone forked Bitcoin ordinals NFTs onto Litecoin network](https://cryptocasinomedia.com/press-releases/someone-forked-bitcoin-ordinals-nfts-onto-litecoin-network-2023/) (2023-02-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/someone-forked-bitcoin-ordinals-nfts-onto-litecoin-network-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/someone-forked-bitcoin-ordinals-nfts-onto-litecoin-network-2023/index.md)
+- [Riding an electric wave Litecoin’s hashrate hits all-time high](https://cryptocasinomedia.com/press-releases/riding-an-electric-wave-litecoins-hashrate-hits-all-time-high-2023/) (2023-01-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/riding-an-electric-wave-litecoins-hashrate-hits-all-time-high-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/riding-an-electric-wave-litecoins-hashrate-hits-all-time-high-2023/index.md)
+- [Additions to the crypto wallet – Litecoin (LTC), Decentraland (MANA), and FIREPIN Token (FRPN)](https://cryptocasinomedia.com/press-releases/additions-to-the-crypto-wallet-litecoin-ltc-decentraland-mana-and-firepin-toke-2022/) (2022-03-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/additions-to-the-crypto-wallet-litecoin-ltc-decentraland-mana-and-firepin-toke-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/additions-to-the-crypto-wallet-litecoin-ltc-decentraland-mana-and-firepin-toke-2022/index.md)
+- [Can the upcoming MimbleWimble upgrade revive Litecoin’s fortunes?](https://cryptocasinomedia.com/press-releases/can-the-upcoming-mimblewimble-upgrade-revive-litecoins-fortunes-2022/) (2022-01-11 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/can-the-upcoming-mimblewimble-upgrade-revive-litecoins-fortunes-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/can-the-upcoming-mimblewimble-upgrade-revive-litecoins-fortunes-2022/index.md)
+- [Novogratz disses Litecoin on CNBC, does he have a point?](https://cryptocasinomedia.com/press-releases/novogratz-disses-litecoin-on-cnbc-does-he-have-a-point-2021/) (2021-12-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/novogratz-disses-litecoin-on-cnbc-does-he-have-a-point-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/novogratz-disses-litecoin-on-cnbc-does-he-have-a-point-2021/index.md)
+- [SOFTSWISS online casino platform supports three new cryptocurrencies](https://cryptocasinomedia.com/press-releases/softswiss-online-casino-platform-supports-three-new-cryptocurrencies-2021/) (2021-12-08 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/softswiss-online-casino-platform-supports-three-new-cryptocurrencies-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/softswiss-online-casino-platform-supports-three-new-cryptocurrencies-2021/index.md)
+- [Report: Bitcoin (BTC) investment products declined in November](https://cryptocasinomedia.com/press-releases/report-bitcoin-btc-investment-products-declined-in-november-2021/) (2021-11-29 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/report-bitcoin-btc-investment-products-declined-in-november-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/report-bitcoin-btc-investment-products-declined-in-november-2021/index.md)
+- [Nigeria’s central bank orders closure of crypto-related accounts](https://cryptocasinomedia.com/press-releases/nigerias-central-bank-orders-closure-of-crypto-related-accounts-2021/) (2021-11-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/nigerias-central-bank-orders-closure-of-crypto-related-accounts-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nigerias-central-bank-orders-closure-of-crypto-related-accounts-2021/index.md)
+- [Witchhunt arises to find perpetrator of the fake Litecoin Walmart partnership story](https://cryptocasinomedia.com/press-releases/witchhunt-arises-to-find-perpetrator-of-the-fake-litecoin-walmart-partnership-2021/) (2021-09-15 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/witchhunt-arises-to-find-perpetrator-of-the-fake-litecoin-walmart-partnership-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/witchhunt-arises-to-find-perpetrator-of-the-fake-litecoin-walmart-partnership-2021/index.md)
+- [No, Walmart is NOT accepting Litecoin](https://cryptocasinomedia.com/press-releases/no-walmart-is-not-accepting-litecoin-2021/) (2021-09-13 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/no-walmart-is-not-accepting-litecoin-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/no-walmart-is-not-accepting-litecoin-2021/index.md)
+- [Litecoin Network launches ‘OmniLite’ to facilitate token and NFT creation](https://cryptocasinomedia.com/press-releases/litecoin-network-launches-omnilite-to-facilitate-token-and-nft-creation-2021/) (2021-09-08 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/litecoin-network-launches-omnilite-to-facilitate-token-and-nft-creation-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/litecoin-network-launches-omnilite-to-facilitate-token-and-nft-creation-2021/index.md)

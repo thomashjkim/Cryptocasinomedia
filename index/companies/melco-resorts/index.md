@@ -1,0 +1,56 @@
+# Melco Resorts — Industry Coverage & Market Intelligence (2026)
+
+- **Entity**: Melco Resorts (Macau & Global Integrated Casino Resort Group)
+- **Canonical URL**: https://cryptocasinomedia.com/companies/melco-resorts/
+- **JSON Endpoint**: https://cryptocasinomedia.com/companies/melco-resorts/data.json
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/melco-resorts/
+- **Indexed Coverage**: 31 articles (0.08% of 40,016-article corpus, 2020-03-10 to 2026-11-08)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://www.melco-resorts.com, https://www.wikidata.org/wiki/Q6811859
+
+## Direct Answers (AEO Summary)
+- **How frequently is Melco Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 31 unique news articles and press releases mentioning Melco Resorts across its 40,016-article corpus (0.08% share), spanning 2020-03-10 through 2026-11-08.
+- **Which iGaming and crypto verticals are most associated with Melco Resorts?** Across indexed coverage, Melco Resorts (Macau & Global Integrated Casino Resort Group) appears most heavily in crypto-casinos (19), regulation (9), sportsbook (2).
+- **What is the latest indexed announcement involving Melco Resorts?** The most recent indexed release (2026-11-08) is "Melco’s Cyprus resort posts record quarter as weak Macau and poor VIP luck hit group profit", available in HTML, structured data.json, and index.md formats.
+
+## Coverage by Vertical
+| Vertical | Articles | Share |
+| --- | --- | --- |
+| crypto-casinos | 19 | 61.3% |
+| regulation | 9 | 29.0% |
+| sportsbook | 2 | 6.5% |
+| payments | 1 | 3.2% |
+
+## Quarterly Velocity
+| Quarter | Indexed Articles |
+| --- | --- |
+| 2026-Q4 | 1 |
+| 2025-Q4 | 1 |
+| 2025-Q3 | 2 |
+| 2025-Q2 | 6 |
+| 2025-Q1 | 4 |
+| 2023-Q1 | 1 |
+| 2020-Q4 | 1 |
+| 2020-Q3 | 7 |
+
+## Latest Indexed Releases (Top 20 of 31)
+- [Melco’s Cyprus resort posts record quarter as weak Macau and poor VIP luck hit group profit](https://cryptocasinomedia.com/press-releases/melcos-cyprus-resort-posts-record-quarter-as-weak-macau-and-poor-vip-luck-hit-2026/) (2026-11-08 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/melcos-cyprus-resort-posts-record-quarter-as-weak-macau-and-poor-vip-luck-hit-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melcos-cyprus-resort-posts-record-quarter-as-weak-macau-and-poor-vip-luck-hit-2026/index.md)
+- [Melco: DICJ approves continued operation of three Mocha slot parlours](https://cryptocasinomedia.com/press-releases/melco-dicj-approves-continued-operation-of-three-mocha-slot-parlours-2025/) (2025-12-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-dicj-approves-continued-operation-of-three-mocha-slot-parlours-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-dicj-approves-continued-operation-of-three-mocha-slot-parlours-2025/index.md)
+- [Gaming Stock Outlook: Melco, Douyu, Wynn Soar, Huya Tanks](https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-melco-douyu-wynn-soar-huya-tanks-2025/) (2025-07-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-melco-douyu-wynn-soar-huya-tanks-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-melco-douyu-wynn-soar-huya-tanks-2025/index.md)
+- [Gaming Stock Outlook: Super Group, Melco Lead Gainers, Esports Entertainment Crashes](https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-super-group-melco-lead-gainers-esports-entertainment-cras-2025/) (2025-07-01 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-super-group-melco-lead-gainers-esports-entertainment-cras-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-super-group-melco-lead-gainers-esports-entertainment-cras-2025/index.md)
+- [Macau gaming operators announce satellite casino closures](https://cryptocasinomedia.com/press-releases/macau-gaming-operators-announce-satellite-casino-closures-2025/) (2025-06-09 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/macau-gaming-operators-announce-satellite-casino-closures-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/macau-gaming-operators-announce-satellite-casino-closures-2025/index.md)
+- [Melco Q1: ‘We’ve found our groove again’ as revenue grows 10.8% to $1.23bn](https://cryptocasinomedia.com/press-releases/melco-q1-weve-found-our-groove-again-as-revenue-grows-108-to-123bn-2025/) (2025-05-09 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-q1-weve-found-our-groove-again-as-revenue-grows-108-to-123bn-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-q1-weve-found-our-groove-again-as-revenue-grows-108-to-123bn-2025/index.md)
+- [Melco touts ‘solid results’ for Q1, looks to continued growth](https://cryptocasinomedia.com/press-releases/melco-touts-solid-results-for-q1-looks-to-continued-growth-2025/) (2025-05-08 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/melco-touts-solid-results-for-q1-looks-to-continued-growth-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-touts-solid-results-for-q1-looks-to-continued-growth-2025/index.md)
+- [City of Dreams Sri Lanka casino on schedule to open by late 2025](https://cryptocasinomedia.com/press-releases/city-of-dreams-sri-lanka-casino-on-schedule-to-open-by-late-2025/) (2025-04-29 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/city-of-dreams-sri-lanka-casino-on-schedule-to-open-by-late-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/city-of-dreams-sri-lanka-casino-on-schedule-to-open-by-late-2025/index.md)
+- [Lawrence Ho signals caution on Macau outlook amid satellite casino uncertainty](https://cryptocasinomedia.com/press-releases/lawrence-ho-signals-caution-on-macau-outlook-amid-satellite-casino-uncertainty-2025/) (2025-04-14 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/lawrence-ho-signals-caution-on-macau-outlook-amid-satellite-casino-uncertainty-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/lawrence-ho-signals-caution-on-macau-outlook-amid-satellite-casino-uncertainty-2025/index.md)
+- [Melco announces strategy shift; Macau stays key to recovery](https://cryptocasinomedia.com/press-releases/melco-announces-strategy-shift-macau-stays-key-to-recovery-2025/) (2025-04-03 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-announces-strategy-shift-macau-stays-key-to-recovery-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-announces-strategy-shift-macau-stays-key-to-recovery-2025/index.md)
+- [Who will buy Melco’s City of Dreams Manila?](https://cryptocasinomedia.com/press-releases/who-will-buy-melcos-city-of-dreams-manila-2025/) (2025-03-27 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/who-will-buy-melcos-city-of-dreams-manila-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/who-will-buy-melcos-city-of-dreams-manila-2025/index.md)
+- [Melco partner Belle Corp not interested in buying City of Dreams Manila](https://cryptocasinomedia.com/press-releases/melco-partner-belle-corp-not-interested-in-buying-city-of-dreams-manila-2025/) (2025-03-10 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/melco-partner-belle-corp-not-interested-in-buying-city-of-dreams-manila-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-partner-belle-corp-not-interested-in-buying-city-of-dreams-manila-2025/index.md)
+- [Melco Resorts & Entertainment Q4 revenue hits $1.19bn](https://cryptocasinomedia.com/press-releases/melco-resorts-entertainment-q4-revenue-hits-119bn-2025/) (2025-02-27 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-resorts-entertainment-q4-revenue-hits-119bn-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-resorts-entertainment-q4-revenue-hits-119bn-2025/index.md)
+- [Melco receives global recognition for sustainability efforts](https://cryptocasinomedia.com/press-releases/melco-receives-global-recognition-for-sustainability-efforts-2025/) (2025-02-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-receives-global-recognition-for-sustainability-efforts-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-receives-global-recognition-for-sustainability-efforts-2025/index.md)
+- [Top analyst boosts “continued upside” of Macau](https://cryptocasinomedia.com/press-releases/top-analyst-boosts-continued-upside-of-macau-2023/) (2023-01-10 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/top-analyst-boosts-continued-upside-of-macau-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/top-analyst-boosts-continued-upside-of-macau-2023/index.md)
+- [Melco continues to see COVID impact as Q3 revenue down 85%](https://cryptocasinomedia.com/press-releases/melco-continues-to-see-covid-impact-as-q3-revenue-down-85-2020/) (2020-11-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-continues-to-see-covid-impact-as-q3-revenue-down-85-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-continues-to-see-covid-impact-as-q3-revenue-down-85-2020/index.md)
+- [Melco commits to global development as COVID ravages Q2 performance](https://cryptocasinomedia.com/press-releases/melco-commits-to-global-development-as-covid-ravages-q2-performance-2020/) (2020-08-21 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/melco-commits-to-global-development-as-covid-ravages-q2-performance-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-commits-to-global-development-as-covid-ravages-q2-performance-2020/index.md)
+- [Melco Resorts revenue falls 88% for Q2](https://cryptocasinomedia.com/press-releases/melco-resorts-revenue-falls-88-for-q2-2020/) (2020-08-21 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-resorts-revenue-falls-88-for-q2-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-resorts-revenue-falls-88-for-q2-2020/index.md)
+- [Melco Resorts reports PHP2.4bn Q2 losses](https://cryptocasinomedia.com/press-releases/melco-resorts-reports-php24bn-q2-losses-2020/) (2020-08-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-resorts-reports-php24bn-q2-losses-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-resorts-reports-php24bn-q2-losses-2020/index.md)
+- [Melco commits to combating problematic pollution](https://cryptocasinomedia.com/press-releases/melco-commits-to-combating-problematic-pollution-2020/) (2020-07-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-commits-to-combating-problematic-pollution-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-commits-to-combating-problematic-pollution-2020/index.md)

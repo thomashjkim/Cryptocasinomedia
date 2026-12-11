@@ -1,0 +1,56 @@
+# Cardano (ADA) — Industry Coverage & Market Intelligence (2026)
+
+- **Entity**: Cardano (ADA) (Proof-of-Stake Blockchain Network)
+- **Canonical URL**: https://cryptocasinomedia.com/companies/cardano/
+- **JSON Endpoint**: https://cryptocasinomedia.com/companies/cardano/data.json
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/cardano/
+- **Indexed Coverage**: 444 articles (1.11% of 40,016-article corpus, 2021-08-18 to 2026-11-30)
+- **Primary Vertical**: payments
+- **Official / Wikidata**: https://cardano.org, https://www.wikidata.org/wiki/Q52796241
+
+## Direct Answers (AEO Summary)
+- **How frequently is Cardano (ADA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 444 unique news articles and press releases mentioning Cardano (ADA) across its 40,016-article corpus (1.11% share), spanning 2021-08-18 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Cardano (ADA)?** Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (328), crypto-casinos (62), sportsbook (43).
+- **What is the latest indexed announcement involving Cardano (ADA)?** The most recent indexed release (2026-11-30) is "Important Cardano News and ADA Price Update: November 30", available in HTML, structured data.json, and index.md formats.
+
+## Coverage by Vertical
+| Vertical | Articles | Share |
+| --- | --- | --- |
+| payments | 328 | 73.9% |
+| crypto-casinos | 62 | 14.0% |
+| sportsbook | 43 | 9.7% |
+| regulation | 11 | 2.5% |
+
+## Quarterly Velocity
+| Quarter | Indexed Articles |
+| --- | --- |
+| 2026-Q4 | 38 |
+| 2026-Q3 | 19 |
+| 2026-Q2 | 16 |
+| 2026-Q1 | 58 |
+| 2024-Q3 | 28 |
+| 2024-Q2 | 1 |
+| 2023-Q4 | 24 |
+| 2023-Q3 | 2 |
+
+## Latest Indexed Releases (Top 20 of 444)
+- [Important Cardano News and ADA Price Update: November 30](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/index.md)
+- [Crypto Price Analysis Nov-27: ETH, XRP, ADA, BNB, and HYPE](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/) (2026-11-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/index.md)
+- [Crypto Price Analysis Nov-20: ETH, XRP, ADA, BNB, and HYPE](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/) (2026-11-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/index.md)
+- [Important Cardano News and ADA Price Update: November 19](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-19-2026/) (2026-11-19 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-19-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-19-2026/index.md)
+- [Cardano faces $5 million adoption test after Hoskinson declares original roadmap complete](https://cryptocasinomedia.com/press-releases/cardano-faces-5-million-adoption-test-after-hoskinson-declares-original-roadma-2026/) (2026-11-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cardano-faces-5-million-adoption-test-after-hoskinson-declares-original-roadma-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cardano-faces-5-million-adoption-test-after-hoskinson-declares-original-roadma-2026/index.md)
+- [Cardano (ADA) Price Predictions for This Week](https://cryptocasinomedia.com/press-releases/cardano-ada-price-predictions-for-this-week-2026/) (2026-11-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/cardano-ada-price-predictions-for-this-week-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cardano-ada-price-predictions-for-this-week-2026/index.md)
+- [Crypto Price Analysis Nov-13: ETH, XRP, ADA, BNB, and HYPE](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-13-eth-xrp-ada-bnb-and-hype-2026/) (2026-11-13 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-13-eth-xrp-ada-bnb-and-hype-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-13-eth-xrp-ada-bnb-and-hype-2026/index.md)
+- [Is Midnight (NIGHT) Catching Up With Zcash (ZEC)? Network Data Offers a Clue](https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/) (2026-11-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/index.md)
+- [Important Cardano News and ADA Price Update: November 12](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-12-2026/) (2026-11-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-12-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-12-2026/index.md)
+- [Hoskinson says he cannot run Cardano like a CEO. Who is accountable for its growth?](https://cryptocasinomedia.com/press-releases/hoskinson-says-he-cannot-run-cardano-like-a-ceo-who-is-accountable-for-its-gro-2026/) (2026-11-11 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/hoskinson-says-he-cannot-run-cardano-like-a-ceo-who-is-accountable-for-its-gro-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/hoskinson-says-he-cannot-run-cardano-like-a-ceo-who-is-accountable-for-its-gro-2026/index.md)
+- [Cardano (ADA) vs. Solana (SOL): 3 AIs Analyze Which Will Perform Better in Q4?](https://cryptocasinomedia.com/press-releases/cardano-ada-vs-solana-sol-3-ais-analyze-which-will-perform-better-in-q4-2026/) (2026-11-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cardano-ada-vs-solana-sol-3-ais-analyze-which-will-perform-better-in-q4-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cardano-ada-vs-solana-sol-3-ais-analyze-which-will-perform-better-in-q4-2026/index.md)
+- [Leios scaling threatens Cardano stability unless fast path passes](https://cryptocasinomedia.com/press-releases/leios-scaling-threatens-cardano-stability-unless-fast-path-passes-2026/) (2026-11-09 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/leios-scaling-threatens-cardano-stability-unless-fast-path-passes-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/leios-scaling-threatens-cardano-stability-unless-fast-path-passes-2026/index.md)
+- [Crypto Price Analysis Nov-6: ETH, XRP, ADA, BNB, and HYPE](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-6-eth-xrp-ada-bnb-and-hype-2026/) (2026-11-06 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-6-eth-xrp-ada-bnb-and-hype-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-6-eth-xrp-ada-bnb-and-hype-2026/index.md)
+- [Cardano’s 2027 budget proposal would let funding stewards seek grants too](https://cryptocasinomedia.com/press-releases/cardanos-2027-budget-proposal-would-let-funding-stewards-seek-grants-too-2026/) (2026-11-02 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/cardanos-2027-budget-proposal-would-let-funding-stewards-seek-grants-too-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cardanos-2027-budget-proposal-would-let-funding-stewards-seek-grants-too-2026/index.md)
+- [Crypto Price Analysis Oct-30: ETH, XRP, ADA, BNB, and HYPE](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-30-eth-xrp-ada-bnb-and-hype-2026/) (2026-10-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-30-eth-xrp-ada-bnb-and-hype-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-30-eth-xrp-ada-bnb-and-hype-2026/index.md)
+- [Pi Network (PI) vs. Cardano (ADA): 3 AIs Predict Which Could Perform Better in Q4](https://cryptocasinomedia.com/press-releases/pi-network-pi-vs-cardano-ada-3-ais-predict-which-could-perform-better-in-q4-2026/) (2026-10-29 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pi-network-pi-vs-cardano-ada-3-ais-predict-which-could-perform-better-in-q4-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pi-network-pi-vs-cardano-ada-3-ais-predict-which-could-perform-better-in-q4-2026/index.md)
+- [Cardano moves closer to 15x scaling breakthrough as developers merge key Leios code](https://cryptocasinomedia.com/press-releases/cardano-moves-closer-to-15x-scaling-breakthrough-as-developers-merge-key-leios-2026/) (2026-10-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cardano-moves-closer-to-15x-scaling-breakthrough-as-developers-merge-key-leios-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cardano-moves-closer-to-15x-scaling-breakthrough-as-developers-merge-key-leios-2026/index.md)
+- [Crypto Price Analysis Oct-23: ETH, XRP, ADA, BNB, and HYPE](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-23-eth-xrp-ada-bnb-and-hype-2026/) (2026-10-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-23-eth-xrp-ada-bnb-and-hype-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-23-eth-xrp-ada-bnb-and-hype-2026/index.md)
+- [Important Cardano News and ADA Price Update: October 21](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-october-21-2026/) (2026-10-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-october-21-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-october-21-2026/index.md)
+- [Cardano Whales Stay Quiet as ADA’s Chart Flashes a Sell Signal](https://cryptocasinomedia.com/press-releases/cardano-whales-stay-quiet-as-adas-chart-flashes-a-sell-signal-2026/) (2026-10-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cardano-whales-stay-quiet-as-adas-chart-flashes-a-sell-signal-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cardano-whales-stay-quiet-as-adas-chart-flashes-a-sell-signal-2026/index.md)

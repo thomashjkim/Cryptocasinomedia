@@ -1,19 +1,116 @@
 {
   "url": "https://cryptocasinomedia.com/companies/rollbit/",
   "jsonUrl": "https://cryptocasinomedia.com/companies/rollbit/data.json",
-  "title": "Rollbit — Entity Profile &amp; Intelligence | CryptoCasinoMedia",
-  "description": "Rollbit is an integrated crypto casino, sports betting platform, and decentralized trading exchange offering leverage wagering and on-chain tokenized rewards.",
-  "publisher": "CryptoCasinoMedia",
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "Organization",
+  "mdUrl": "https://cryptocasinomedia.com/companies/rollbit/index.md",
+  "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/rollbit/",
+  "entity": {
+    "slug": "rollbit",
     "name": "Rollbit",
-    "legalName": "Bullseye Gaming N.V.",
-    "url": "https://cryptocasinomedia.com/companies/rollbit/",
-    "description": "Rollbit is an integrated crypto casino, sports betting platform, and decentralized trading exchange offering leverage wagering and on-chain tokenized rewards.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Willemstad, Curaçao"
+    "role": "Crypto Casino & Futures Platform",
+    "officialUrl": "https://rollbit.com",
+    "sameAs": []
+  },
+  "updatedAt": "2026-12-11T15:20:11Z",
+  "totalCorpusArticles": 40016,
+  "mentionCount": 4,
+  "corpusSharePct": 0.01,
+  "primaryCategory": "crypto-casinos",
+  "dateRange": {
+    "oldest": "2023-04-03",
+    "latest": "2026-11-02"
+  },
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
     }
-  }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Rollbit",
+      "count": 2
+    },
+    {
+      "source": "GlobeNewswire / Rollbit Newsroom",
+      "count": 1
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 1
+    }
+  ],
+  "faq": [
+    {
+      "question": "How frequently is Rollbit covered in the CryptoCasinoMedia 2026 B2B index?",
+      "answer": "CryptoCasinoMedia tracks 4 unique news articles and press releases mentioning Rollbit across its 40,016-article corpus (0.01% share), spanning 2023-04-03 through 2026-11-02."
+    },
+    {
+      "question": "Which iGaming and crypto verticals are most associated with Rollbit?",
+      "answer": "Across indexed coverage, Rollbit (Crypto Casino & Futures Platform) appears most heavily in crypto-casinos (3), sportsbook (1)."
+    },
+    {
+      "question": "What is the latest indexed announcement involving Rollbit?",
+      "answer": "The most recent indexed release (2026-11-02) is \"Rollbit Deploys Solana-Based App-Chain to Scale High-Frequency Web3 Casino Operations\", available in HTML, structured data.json, and index.md formats."
+    }
+  ],
+  "recentArticles": [
+    {
+      "title": "Rollbit Deploys Solana-Based App-Chain to Scale High-Frequency Web3 Casino Operations",
+      "slug": "rollbit-deploys-solana-based-app-chain-to-scale-high-frequency-web3-casino-operations-2026",
+      "publishedAt": "2026-11-02T20:00:24Z",
+      "category": "crypto-casinos",
+      "sourceName": "GlobeNewswire / Rollbit Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/rollbit-deploys-solana-based-app-chain-to-scale-high-frequency-web3-casino-operations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rollbit-deploys-solana-based-app-chain-to-scale-high-frequency-web3-casino-operations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rollbit-deploys-solana-based-app-chain-to-scale-high-frequency-web3-casino-operations-2026/index.md"
+    },
+    {
+      "title": "Rollbit Debuts AI-Driven Risk Mitigation Protocol for High-Roller Cryptocurrency Play",
+      "slug": "rollbit-launches-ai-risk-management-cryptocurrency-casino",
+      "publishedAt": "2026-06-04T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Rollbit",
+      "url": "https://cryptocasinomedia.com/press-releases/rollbit-launches-ai-risk-management-cryptocurrency-casino/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rollbit-launches-ai-risk-management-cryptocurrency-casino/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rollbit-launches-ai-risk-management-cryptocurrency-casino/index.md"
+    },
+    {
+      "title": "Rollbit Launches Industry-First Provably Fair Slots Built Directly on Solana Blockchain",
+      "slug": "rollbit-provably-fair-solana-slot-launch",
+      "publishedAt": "2026-06-03T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Rollbit",
+      "url": "https://cryptocasinomedia.com/press-releases/rollbit-provably-fair-solana-slot-launch/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rollbit-provably-fair-solana-slot-launch/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rollbit-provably-fair-solana-slot-launch/index.md"
+    },
+    {
+      "title": "Solana-based Rollbit Coin faces scrutiny over crypto influencer promotion tactics",
+      "slug": "solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023",
+      "publishedAt": "2023-04-03T14:21:21Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023/index.md"
+    }
+  ]
 }

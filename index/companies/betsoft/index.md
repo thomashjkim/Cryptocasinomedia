@@ -1,0 +1,44 @@
+# Betsoft Gaming — Industry Coverage & Market Intelligence (2026)
+
+- **Entity**: Betsoft Gaming (3D Online Casino Slot Supplier)
+- **Canonical URL**: https://cryptocasinomedia.com/companies/betsoft/
+- **JSON Endpoint**: https://cryptocasinomedia.com/companies/betsoft/data.json
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/betsoft/
+- **Indexed Coverage**: 9 articles (0.02% of 40,016-article corpus, 2020-03-31 to 2024-11-18)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://betsoft.com
+
+## Direct Answers (AEO Summary)
+- **How frequently is Betsoft Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Betsoft Gaming across its 40,016-article corpus (0.02% share), spanning 2020-03-31 through 2024-11-18.
+- **Which iGaming and crypto verticals are most associated with Betsoft Gaming?** Across indexed coverage, Betsoft Gaming (3D Online Casino Slot Supplier) appears most heavily in crypto-casinos (4), sportsbook (2), payments (1).
+- **What is the latest indexed announcement involving Betsoft Gaming?** The most recent indexed release (2024-11-18) is "Wizard Games, BGaming and Betsoft: on the spin", available in HTML, structured data.json, and index.md formats.
+
+## Coverage by Vertical
+| Vertical | Articles | Share |
+| --- | --- | --- |
+| crypto-casinos | 4 | 44.4% |
+| sportsbook | 2 | 22.2% |
+| payments | 1 | 11.1% |
+| sweepstakes | 1 | 11.1% |
+| regulation | 1 | 11.1% |
+
+## Quarterly Velocity
+| Quarter | Indexed Articles |
+| --- | --- |
+| 2024-Q4 | 1 |
+| 2021-Q1 | 1 |
+| 2020-Q4 | 1 |
+| 2020-Q3 | 1 |
+| 2020-Q2 | 4 |
+| 2020-Q1 | 1 |
+
+## Latest Indexed Releases (Top 9 of 9)
+- [Wizard Games, BGaming and Betsoft: on the spin](https://cryptocasinomedia.com/press-releases/wizard-games-bgaming-and-betsoft-on-the-spin-2024/) (2024-11-18 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wizard-games-bgaming-and-betsoft-on-the-spin-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wizard-games-bgaming-and-betsoft-on-the-spin-2024/index.md)
+- [Betsoft Gaming dives into Greek mythology with Take Olympus](https://cryptocasinomedia.com/press-releases/betsoft-gaming-dives-into-greek-mythology-with-take-olympus-2021/) (2021-02-25 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/betsoft-gaming-dives-into-greek-mythology-with-take-olympus-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betsoft-gaming-dives-into-greek-mythology-with-take-olympus-2021/index.md)
+- [Betsoft Gaming goes back to the future with latest release Miles Bellhouse and the Gears of Time](https://cryptocasinomedia.com/press-releases/betsoft-gaming-goes-back-to-the-future-with-latest-release-miles-bellhouse-and-2020/) (2020-11-02 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/betsoft-gaming-goes-back-to-the-future-with-latest-release-miles-bellhouse-and-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betsoft-gaming-goes-back-to-the-future-with-latest-release-miles-bellhouse-and-2020/index.md)
+- [Betsoft Gaming’s magic touch shines through in latest release, Book of Darkness](https://cryptocasinomedia.com/press-releases/betsoft-gamings-magic-touch-shines-through-in-latest-release-book-of-darkness-2020/) (2020-09-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/betsoft-gamings-magic-touch-shines-through-in-latest-release-book-of-darkness-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betsoft-gamings-magic-touch-shines-through-in-latest-release-book-of-darkness-2020/index.md)
+- [Betsoft seals Romanian growth via Platinum Casino](https://cryptocasinomedia.com/press-releases/betsoft-seals-romanian-growth-via-platinum-casino-2020/) (2020-05-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/betsoft-seals-romanian-growth-via-platinum-casino-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betsoft-seals-romanian-growth-via-platinum-casino-2020/index.md)
+- [Campeón Gaming Partners unveils Betsoft link-up](https://cryptocasinomedia.com/press-releases/campen-gaming-partners-unveils-betsoft-link-up-2020/) (2020-04-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/campen-gaming-partners-unveils-betsoft-link-up-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/campen-gaming-partners-unveils-betsoft-link-up-2020/index.md)
+- [Betsoft targets LatAm growth through Salsa link-up](https://cryptocasinomedia.com/press-releases/betsoft-targets-latam-growth-through-salsa-link-up-2020/) (2020-04-14 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/betsoft-targets-latam-growth-through-salsa-link-up-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betsoft-targets-latam-growth-through-salsa-link-up-2020/index.md)
+- [Betsoft recruits Slot.com for social casino push](https://cryptocasinomedia.com/press-releases/betsoft-recruits-slotcom-for-social-casino-push-2020/) (2020-04-07 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/betsoft-recruits-slotcom-for-social-casino-push-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betsoft-recruits-slotcom-for-social-casino-push-2020/index.md)
+- [Betsoft Gaming continues Colombian drive via Rivalo](https://cryptocasinomedia.com/press-releases/betsoft-gaming-continues-colombian-drive-via-rivalo-2020/) (2020-03-31 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/betsoft-gaming-continues-colombian-drive-via-rivalo-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betsoft-gaming-continues-colombian-drive-via-rivalo-2020/index.md)
