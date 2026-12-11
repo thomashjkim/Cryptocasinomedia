@@ -5,10 +5,13 @@ const { detectArticleStates } = require("../lib/newsroom-corpus");
 
 const DATA_DIR = path.join(process.cwd(), "data");
 let articleMap = null;
+let categoryTotals = null;
+let entityIndexCache = null;
 
 function loadArticleMap() {
   if (articleMap) return articleMap;
   const map = new Map();
+  const catCounts = {};
   const files = [];
   const masterPath = path.join(DATA_DIR, "articles_master.json");
   if (fs.existsSync(masterPath)) files.push(masterPath);
@@ -25,12 +28,150 @@ function loadArticleMap() {
       for (const a of items) {
         if (a && a.slug && !map.has(a.slug)) {
           map.set(a.slug, a);
+          const c = a.primaryCategory || "press-releases";
+          catCounts[c] = (catCounts[c] || 0) + 1;
         }
       }
     } catch (_) {}
   }
   articleMap = map;
+  categoryTotals = catCounts;
   return articleMap;
+}
+
+function loadEntityIndex() {
+  if (entityIndexCache) return entityIndexCache;
+  const fp = path.join(DATA_DIR, "company_entities_index.json");
+  try {
+    if (fs.existsSync(fp)) {
+      const raw = JSON.parse(fs.readFileSync(fp, "utf8"));
+      const compiled = (raw.entities || []).map((e) => ({
+        ...e,
+        _rx: new RegExp(e.pattern, "i"),
+      }));
+      entityIndexCache = { totalCorpusArticles: raw.totalCorpusArticles || 0, entities: compiled };
+      return entityIndexCache;
+    }
+  } catch (_) {}
+  entityIndexCache = { totalCorpusArticles: 0, entities: [] };
+  return entityIndexCache;
+}
+
+function safeHeaderUrl(urlStr) {
+  try {
+    return encodeURI(decodeURI(String(urlStr || "")));
+  } catch (_) {
+    return encodeURI(String(urlStr || ""));
+  }
+}
+
+function extractKeyFigures(a) {
+  const text = `${a.title || ""} ${a.excerpt || ""} ${Array.isArray(a.body) ? a.body.slice(0, 2).join(" ") : ""}`;
+  const matches = text.match(/(?:\$\d[\d,.]*(?:\s?(?:billion|million|thousand|[BMK]))?|\b\d+(?:\.\d+)?%)/gi) || [];
+  const unique = [];
+  for (const m of matches) {
+    const clean = m.trim();
+    if (clean && !unique.includes(clean)) unique.push(clean);
+    if (unique.length >= 4) break;
+  }
+  return unique;
+}
+
+function buildInformationGain(article, map, regionalCoverage = []) {
+  const totalCorpus = map.size;
+  const cat = article.primaryCategory || "press-releases";
+  const catCount = (categoryTotals && categoryTotals[cat]) || 0;
+  const entityIndex = loadEntityIndex();
+  const haystack = `${article.title || ""} ${article.company || ""} ${article.excerpt || ""}`;
+
+  const matchedEntities = [];
+  for (const e of entityIndex.entities) {
+    if (e._rx.test(haystack)) {
+      matchedEntities.push({
+        slug: e.slug,
+        name: e.name,
+        role: e.role,
+        mentionCount: e.mentionCount,
+        corpusSharePct: e.corpusSharePct,
+        officialUrl: e.officialUrl,
+        sameAs: e.sameAs || [],
+        hubUrl: e.hubUrl,
+        hubJsonUrl: e.hubJsonUrl,
+        hubMdUrl: e.hubMdUrl,
+      });
+      if (matchedEntities.length >= 4) break;
+    }
+  }
+
+  const keyFigures = extractKeyFigures(article);
+  const pubDate = (article.publishedAt || "").slice(0, 10) || "2026";
+  const sourceName = article.sourceName || article.company || "Wire Archive";
+
+  const contextParts = [
+    `Part of CryptoCasinoMedia's ${totalCorpus.toLocaleString("en-US")}-article B2B database (${catCount.toLocaleString("en-US")} indexed ${cat} releases).`,
+  ];
+  if (matchedEntities.length > 0) {
+    const entSummary = matchedEntities
+      .slice(0, 2)
+      .map((e) => `${e.name} (${e.mentionCount.toLocaleString("en-US")} indexed mentions)`)
+      .join(" and ");
+    contextParts.push(`Tracked entities: ${entSummary}.`);
+  }
+  if (regionalCoverage.length > 0) {
+    const st = regionalCoverage[0];
+    contextParts.push(
+      `US market context (${st.stateName}): Online Casino ${st.onlineCasinoStatus || "Tracked"}, Sportsbook ${st.sportsBettingStatus || "Tracked"}, Sweepstakes ${st.sweepstakesStatus || "Tracked"}.`
+    );
+  }
+  const corpusContext = contextParts.join(" ");
+
+  // Fast bounded scan for up to 3 related articles in our first-party corpus
+  const relatedCoverage = [];
+  const primaryEntityRx = matchedEntities[0]
+    ? entityIndex.entities.find((e) => e.slug === matchedEntities[0].slug)?._rx
+    : null;
+  let scanned = 0;
+  for (const [s, item] of map) {
+    if (s === article.slug) continue;
+    scanned += 1;
+    const isMatch = primaryEntityRx
+      ? primaryEntityRx.test(`${item.title || ""} ${item.company || ""}`)
+      : (item.primaryCategory || "press-releases") === cat;
+    if (isMatch) {
+      relatedCoverage.push({
+        slug: s,
+        title: item.title,
+        publishedAt: (item.publishedAt || "").slice(0, 10),
+        category: item.primaryCategory || "press-releases",
+        url: `https://cryptocasinomedia.com/press-releases/${s}/`,
+        jsonUrl: `https://cryptocasinomedia.com/press-releases/${s}/data.json`,
+        mdUrl: `https://cryptocasinomedia.com/press-releases/${s}/index.md`,
+      });
+      if (relatedCoverage.length >= 3) break;
+    }
+    if (scanned >= 1800 && relatedCoverage.length >= 1) break;
+  }
+
+  const faq = [
+    {
+      question: `What is the key takeaway from "${article.title}"?`,
+      answer: `${article.excerpt || article.lede || article.title}${keyFigures.length ? ` Key figures cited: ${keyFigures.join(", ")}.` : ""} (Published ${pubDate}, source: ${sourceName}.)`,
+    },
+    {
+      question: `How does this release fit into CryptoCasinoMedia's ${cat} market coverage?`,
+      answer: corpusContext,
+    },
+  ];
+
+  return {
+    totalCorpusArticles: totalCorpus,
+    categoryArticleCount: catCount,
+    keyFigures,
+    corpusContext,
+    matchedEntities,
+    relatedCoverage,
+    faq,
+  };
 }
 
 function escHtml(str) {
@@ -41,82 +182,104 @@ function escHtml(str) {
     .replace(/"/g, "&quot;");
 }
 
-function buildSchema(a, canonicalUrl) {
+function buildSchema(a, canonicalUrl, infoGain = null) {
   const imgUrl = a.imageUrl || a.thumbnailUrl || "https://cryptocasinomedia.com/og-image.jpg";
   const pubIso = a.publishedAt || "2026-10-01T12:00:00Z";
   const modIso = a.modifiedAt || pubIso;
   const cat = a.primaryCategory || "press-releases";
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://cryptocasinomedia.com/#organization",
-        name: "CryptoCasinoMedia",
-        url: "https://cryptocasinomedia.com/",
-        logo: {
-          "@type": "ImageObject",
-          "@id": "https://cryptocasinomedia.com/#logo",
-          url: "https://cryptocasinomedia.com/favicon.ico",
-          caption: "CryptoCasinoMedia Logo",
-        },
-        sameAs: ["https://x.com/CryptoCasinoM"],
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://cryptocasinomedia.com/#website",
-        name: "CryptoCasinoMedia",
-        url: "https://cryptocasinomedia.com/",
-        publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
-      },
-      {
-        "@type": "WebPage",
-        "@id": `${canonicalUrl}#webpage`,
-        url: canonicalUrl,
-        name: `${a.title} — CryptoCasinoMedia`,
-        description: a.excerpt || a.lede || a.title,
-        isPartOf: { "@id": "https://cryptocasinomedia.com/#website" },
-        publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
-      },
-      {
-        "@type": "NewsArticle",
-        "@id": `${canonicalUrl}#article`,
-        mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
-        headline: a.title,
-        description: a.excerpt || a.lede || a.title,
-        datePublished: pubIso,
-        dateModified: modIso,
-        author: {
+  const mentions =
+    infoGain && Array.isArray(infoGain.matchedEntities) && infoGain.matchedEntities.length > 0
+      ? infoGain.matchedEntities.map((e) => ({
           "@type": "Organization",
-          name: a.sourceName || a.company || "CryptoCasinoMedia Newsroom",
-        },
-        publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
-        image: {
-          "@type": "ImageObject",
-          url: imgUrl,
-          caption: a.title,
-        },
-        articleSection: cat,
-        keywords: Array.isArray(a.topics) ? a.topics.join(", ") : cat,
+          name: e.name,
+          url: e.hubUrl,
+          sameAs: [e.officialUrl, ...(e.sameAs || [])].filter(Boolean),
+        }))
+      : undefined;
+
+  const graph = [
+    {
+      "@type": "Organization",
+      "@id": "https://cryptocasinomedia.com/#organization",
+      name: "CryptoCasinoMedia",
+      url: "https://cryptocasinomedia.com/",
+      logo: {
+        "@type": "ImageObject",
+        "@id": "https://cryptocasinomedia.com/#logo",
+        url: "https://cryptocasinomedia.com/favicon.ico",
+        caption: "CryptoCasinoMedia Logo",
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://cryptocasinomedia.com/" },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Press Releases",
-            item: "https://cryptocasinomedia.com/press-releases/",
-          },
-          { "@type": "ListItem", position: 3, name: a.title, item: canonicalUrl },
-        ],
+      sameAs: ["https://x.com/CryptoCasinoM"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptocasinomedia.com/#website",
+      name: "CryptoCasinoMedia",
+      url: "https://cryptocasinomedia.com/",
+      publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: `${a.title} — CryptoCasinoMedia`,
+      description: a.excerpt || a.lede || a.title,
+      isPartOf: { "@id": "https://cryptocasinomedia.com/#website" },
+      publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
+    },
+    {
+      "@type": "NewsArticle",
+      "@id": `${canonicalUrl}#article`,
+      mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
+      headline: a.title,
+      description: a.excerpt || a.lede || a.title,
+      datePublished: pubIso,
+      dateModified: modIso,
+      author: {
+        "@type": "Organization",
+        name: a.sourceName || a.company || "CryptoCasinoMedia Newsroom",
       },
-    ],
-  };
+      publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
+      image: {
+        "@type": "ImageObject",
+        url: imgUrl,
+        caption: a.title,
+      },
+      articleSection: cat,
+      keywords: Array.isArray(a.topics) ? a.topics.join(", ") : cat,
+      ...(mentions ? { about: mentions[0], mentions } : {}),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://cryptocasinomedia.com/" },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Press Releases",
+          item: "https://cryptocasinomedia.com/press-releases/",
+        },
+        { "@type": "ListItem", position: 3, name: a.title, item: canonicalUrl },
+      ],
+    },
+  ];
+
+  if (infoGain && Array.isArray(infoGain.faq) && infoGain.faq.length > 0) {
+    graph.push({
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      mainEntity: infoGain.faq.map((f) => ({
+        "@type": "Question",
+        name: f.question,
+        acceptedAnswer: { "@type": "Answer", text: f.answer },
+      })),
+    });
+  }
+
+  return { "@context": "https://schema.org", "@graph": graph };
 }
 
-function renderHtml(a) {
+function renderHtml(a, infoGain = null, regionalCoverage = []) {
   const slug = a.slug;
   const canonicalUrl = `https://cryptocasinomedia.com/press-releases/${slug}/`;
   const jsonUrl = `${canonicalUrl}data.json`;
@@ -128,7 +291,7 @@ function renderHtml(a) {
   const catLabel = cat.replace(/-/g, " ").toUpperCase();
   const sourceName = a.sourceName || a.company || "Wire Archive";
   const pubDate = (a.publishedAt || "").slice(0, 10);
-  const schema = buildSchema(a, canonicalUrl);
+  const schema = buildSchema(a, canonicalUrl, infoGain);
   const bodyHtml = (Array.isArray(a.body) ? a.body : [])
     .map((p) => `<p class="mb-5 text-[16px] leading-relaxed text-gray-800">${escHtml(p)}</p>`)
     .join("\n");
@@ -142,6 +305,44 @@ function renderHtml(a) {
         )}</a>`
     )
     .join(" ");
+
+  const entityLinksHtml =
+    infoGain && infoGain.matchedEntities.length > 0
+      ? `<div class="mt-2 flex flex-wrap gap-2 text-xs">${infoGain.matchedEntities
+          .map(
+            (e) =>
+              `<a href="/companies/${escHtml(e.slug)}/" class="px-2.5 py-1 bg-white border border-gray-200 text-blue-700 hover:underline rounded-sm font-medium">${escHtml(
+                e.name
+              )} (${e.mentionCount.toLocaleString("en-US")} releases)</a>`
+          )
+          .join("")}</div>`
+      : "";
+  const figuresHtml =
+    infoGain && infoGain.keyFigures.length > 0
+      ? `<div class="text-xs text-gray-600 mt-1.5"><strong>Key Figures:</strong> ${escHtml(infoGain.keyFigures.join(" · "))}</div>`
+      : "";
+  const stateLinksHtml =
+    regionalCoverage && regionalCoverage.length > 0
+      ? `<div class="text-xs text-gray-600 mt-1.5"><strong>US Regulatory Hubs:</strong> ${regionalCoverage
+          .map((s) => `<a href="${escHtml(s.localUrl)}" class="text-blue-700 hover:underline">${escHtml(s.stateName)} (${escHtml(s.stateCode)})</a>`)
+          .join(" · ")}</div>`
+      : "";
+  const intelBoxHtml = infoGain
+    ? `<aside class="bg-gray-50 border border-gray-200 p-4 mb-6 rounded-sm"><div class="text-[11px] font-mono uppercase tracking-wider text-blue-700 font-semibold mb-1">CryptoCasinoMedia Market Intelligence Context</div><p class="text-sm text-gray-700 leading-relaxed m-0">${escHtml(
+        infoGain.corpusContext
+      )}</p>${figuresHtml}${stateLinksHtml}${entityLinksHtml}</aside>`
+    : "";
+  const relatedHtml =
+    infoGain && infoGain.relatedCoverage.length > 0
+      ? `<section class="mt-8 pt-6 border-t border-gray-200"><h2 class="text-base font-semibold text-gray-900 mb-3">Related First-Party Coverage</h2><ul class="space-y-2 text-sm">${infoGain.relatedCoverage
+          .map(
+            (r) =>
+              `<li><a href="${escHtml(r.url)}" class="text-blue-700 hover:underline font-medium">${escHtml(
+                r.title
+              )}</a> <span class="text-xs text-gray-500">(${escHtml(r.publishedAt)})</span></li>`
+          )
+          .join("")}</ul></section>`
+      : "";
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -215,9 +416,11 @@ function renderHtml(a) {
                     <span class="text-gray-400 shrink-0">Source: ${escHtml(sourceName)}</span>
                 </figcaption>
             </figure>
+            ${intelBoxHtml}
             <div class="prose max-w-none">
                 ${bodyHtml}
             </div>
+            ${relatedHtml}
             ${
               a.sourceUrl
                 ? `<div class="mt-8 pt-4 border-t border-gray-200 text-xs text-gray-500">Original Source: <a href="${escHtml(
@@ -247,7 +450,7 @@ function renderHtml(a) {
 </html>`;
 }
 
-function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = []) {
+function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = [], infoGain = null) {
   const imgUrl = a.imageUrl || a.thumbnailUrl || "";
   const sourceName = a.sourceName || a.company || "CryptoCasinoMedia";
   const pubDate = a.publishedAt || "";
@@ -259,6 +462,35 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = []) 
     regionalCoverage.length > 0
       ? `- **Related US Markets**: ${regionalCoverage.map((s) => `[${s.stateName} (${s.stateCode})](${s.localMdUrl})`).join(" · ")}`
       : null;
+  const entityLine =
+    infoGain && infoGain.matchedEntities.length > 0
+      ? `- **Tracked Company Hubs**: ${infoGain.matchedEntities.map((e) => `[${e.name} (${e.mentionCount} releases)](${e.hubMdUrl})`).join(" · ")}`
+      : null;
+  const figuresLine =
+    infoGain && infoGain.keyFigures.length > 0
+      ? `- **Key Figures**: ${infoGain.keyFigures.join(" · ")}`
+      : null;
+  const intelBlock = infoGain
+    ? [
+        "",
+        "## Key Facts & Corpus Intelligence (First-Party Context)",
+        `- **Corpus Context**: ${infoGain.corpusContext}`,
+        figuresLine,
+        entityLine,
+        regionalLine,
+      ].filter((l) => l !== null)
+    : [];
+  const relatedBlock =
+    infoGain && infoGain.relatedCoverage.length > 0
+      ? [
+          "",
+          "## Related First-Party Coverage",
+          ...infoGain.relatedCoverage.map(
+            (r) => `- [${r.title}](${r.url}) (${r.publishedAt}) — [JSON](${r.jsonUrl}) · [MD](${r.mdUrl})`
+          ),
+        ]
+      : [];
+
   return [
     `# ${a.title}`,
     "",
@@ -270,12 +502,13 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = []) 
     `- **Category**: ${cat}`,
     `- **Source**: ${sourceName}${a.sourceUrl ? ` (${a.sourceUrl})` : ""}`,
     `- **Topics**: ${topics}`,
-    regionalLine,
     imgUrl ? `- **Image**: ${imgUrl}` : "",
+    ...intelBlock,
     "",
     `> ${a.excerpt || a.lede || ""}`,
     "",
     bodyMd,
+    ...relatedBlock,
     "",
     "---",
     "### AI Agent Feedback",
@@ -365,19 +598,24 @@ module.exports = (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Content-Signal", "ai-train=yes, search=yes, ai-input=yes");
   const regionalCoverage = detectArticleStates(article, 3);
-  const relatedLinksHeader = regionalCoverage
-    .map((s) => `<${s.localUrl}>; rel="related"`)
-    .join(", ");
+  const infoGain = buildInformationGain(article, map, regionalCoverage);
+  const relatedLinksHeader = [
+    ...regionalCoverage.map((s) => `<${safeHeaderUrl(s.localUrl)}>; rel="related"`),
+    ...infoGain.matchedEntities.slice(0, 2).map((e) => `<${safeHeaderUrl(e.hubUrl)}>; rel="related"`),
+  ].join(", ");
+  const safeCanonical = safeHeaderUrl(canonicalUrl);
+  const safeJson = safeHeaderUrl(jsonUrl);
+  const safeMd = safeHeaderUrl(mdUrl);
 
   if (format === "md" || format === "markdown") {
     logArchiveFetch(200);
-    const mdText = renderMarkdown(article, canonicalUrl, jsonUrl, mdUrl, regionalCoverage);
+    const mdText = renderMarkdown(article, canonicalUrl, jsonUrl, mdUrl, regionalCoverage, infoGain);
     const approxTokens = Math.max(1, Math.ceil(mdText.length / 4));
     res.setHeader("Content-Type", "text/markdown; charset=utf-8");
     res.setHeader("x-markdown-tokens", String(approxTokens));
     res.setHeader(
       "Link",
-      `<${canonicalUrl}>; rel="canonical", <${jsonUrl}>; rel="alternate"; type="application/json"${relatedLinksHeader ? `, ${relatedLinksHeader}` : ""}`
+      `<${safeCanonical}>; rel="canonical", <${safeJson}>; rel="alternate"; type="application/json"${relatedLinksHeader ? `, ${relatedLinksHeader}` : ""}`
     );
     return res.status(200).send(mdText);
   }
@@ -387,7 +625,7 @@ module.exports = (req, res) => {
     res.setHeader("Content-Type", "application/json; charset=utf-8");
     res.setHeader(
       "Link",
-      `<${canonicalUrl}>; rel="canonical", <${mdUrl}>; rel="alternate"; type="text/markdown"${relatedLinksHeader ? `, ${relatedLinksHeader}` : ""}`
+      `<${safeCanonical}>; rel="canonical", <${safeMd}>; rel="alternate"; type="text/markdown"${relatedLinksHeader ? `, ${relatedLinksHeader}` : ""}`
     );
     return res.status(200).json({
       url: canonicalUrl,
@@ -398,6 +636,7 @@ module.exports = (req, res) => {
       type: "article",
       image: article.imageUrl || article.thumbnailUrl,
       publisher: "CryptoCasinoMedia",
+      informationGain: infoGain,
       article: {
         id: article.id,
         slug: article.slug,
@@ -423,7 +662,7 @@ module.exports = (req, res) => {
         no: `https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=${encodeURIComponent(canonicalUrl)}`,
         postEndpoint: "https://cryptocasinomedia.com/api/agent-feedback/",
       },
-      schema: buildSchema(article, canonicalUrl),
+      schema: buildSchema(article, canonicalUrl, infoGain),
     });
   }
 
@@ -431,7 +670,7 @@ module.exports = (req, res) => {
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   res.setHeader(
     "Link",
-    `<${jsonUrl}>; rel="alternate"; type="application/json", <${mdUrl}>; rel="alternate"; type="text/markdown"${relatedLinksHeader ? `, ${relatedLinksHeader}` : ""}`
+    `<${safeJson}>; rel="alternate"; type="application/json", <${safeMd}>; rel="alternate"; type="text/markdown"${relatedLinksHeader ? `, ${relatedLinksHeader}` : ""}`
   );
-  return res.status(200).send(renderHtml(article));
+  return res.status(200).send(renderHtml(article, infoGain, regionalCoverage));
 };

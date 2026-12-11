@@ -5,13 +5,13 @@
   "outputDirectory": "index",
   "functions": {
     "api/mcp.js": {
-      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json}"
+      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json,index/companies/**/data.json}"
     },
     "api/archive.js": {
-      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json}"
+      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json}"
     },
     "api/v1.js": {
-      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,index/datasets/**/data.json}"
+      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json,index/datasets/**/data.json,index/companies/**/data.json}"
     }
   },
   "redirects": [

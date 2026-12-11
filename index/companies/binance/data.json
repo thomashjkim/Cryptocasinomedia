@@ -1,0 +1,320 @@
+{
+  "url": "https://cryptocasinomedia.com/companies/binance/",
+  "jsonUrl": "https://cryptocasinomedia.com/companies/binance/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/companies/binance/index.md",
+  "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/binance/",
+  "entity": {
+    "slug": "binance",
+    "name": "Binance",
+    "role": "Global Crypto Exchange & Ecosystem",
+    "officialUrl": "https://www.binance.com",
+    "sameAs": [
+      "https://www.wikidata.org/wiki/Q47528550"
+    ]
+  },
+  "updatedAt": "2026-12-11T00:03:56Z",
+  "totalCorpusArticles": 40012,
+  "mentionCount": 530,
+  "corpusSharePct": 1.32,
+  "primaryCategory": "payments",
+  "dateRange": {
+    "oldest": "2021-08-20",
+    "latest": "2026-11-30"
+  },
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 412
+    },
+    {
+      "category": "sportsbook",
+      "count": 61
+    },
+    {
+      "category": "regulation",
+      "count": 31
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 26
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 141
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 27
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 15
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 48
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 45
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 13
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 264
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 196
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 57
+    },
+    {
+      "source": "PR Newswire",
+      "count": 9
+    },
+    {
+      "source": "SBC News",
+      "count": 2
+    }
+  ],
+  "faq": [
+    {
+      "question": "How frequently is Binance covered in the CryptoCasinoMedia 2026 B2B index?",
+      "answer": "CryptoCasinoMedia tracks 530 unique news articles and press releases mentioning Binance across its 40,012-article corpus (1.32% share), spanning 2021-08-20 through 2026-11-30."
+    },
+    {
+      "question": "Which iGaming and crypto verticals are most associated with Binance?",
+      "answer": "Across indexed coverage, Binance (Global Crypto Exchange & Ecosystem) appears most heavily in payments (412), sportsbook (61), regulation (31)."
+    },
+    {
+      "question": "What is the latest indexed announcement involving Binance?",
+      "answer": "The most recent indexed release (2026-11-30) is \"Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell\", available in HTML, structured data.json, and index.md formats."
+    }
+  ],
+  "recentArticles": [
+    {
+      "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell",
+      "slug": "bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026",
+      "publishedAt": "2026-11-30T11:00:52Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/index.md"
+    },
+    {
+      "title": "Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out",
+      "slug": "binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026",
+      "publishedAt": "2026-11-30T06:20:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/index.md"
+    },
+    {
+      "title": "Binance Hackers Have Moved $600M Through THORChain: Report",
+      "slug": "binance-hackers-have-moved-600m-through-thorchain-report-2026",
+      "publishedAt": "2026-11-28T20:37:23Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-hackers-have-moved-600m-through-thorchain-report-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-hackers-have-moved-600m-through-thorchain-report-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-hackers-have-moved-600m-through-thorchain-report-2026/index.md"
+    },
+    {
+      "title": "World Liberty Breaks Silence After WLFI Crash, Denies Role in Binance Futures Closures",
+      "slug": "world-liberty-breaks-silence-after-wlfi-crash-denies-role-in-binance-futures-c-2026",
+      "publishedAt": "2026-11-28T15:28:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/world-liberty-breaks-silence-after-wlfi-crash-denies-role-in-binance-futures-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-liberty-breaks-silence-after-wlfi-crash-denies-role-in-binance-futures-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/world-liberty-breaks-silence-after-wlfi-crash-denies-role-in-binance-futures-c-2026/index.md"
+    },
+    {
+      "title": "Binance withdrawals are back after October’s hack and here’s why yours might still be blocked",
+      "slug": "binance-withdrawals-are-back-after-octobers-hack-and-heres-why-yours-might-sti-2026",
+      "publishedAt": "2026-11-28T02:10:31Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-withdrawals-are-back-after-octobers-hack-and-heres-why-yours-might-sti-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-withdrawals-are-back-after-octobers-hack-and-heres-why-yours-might-sti-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-withdrawals-are-back-after-octobers-hack-and-heres-why-yours-might-sti-2026/index.md"
+    },
+    {
+      "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.3B Hack",
+      "slug": "binance-fully-lifts-withdrawal-suspension-four-weeks-after-63b-hack-2026",
+      "publishedAt": "2026-11-27T21:05:00Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-fully-lifts-withdrawal-suspension-four-weeks-after-63b-hack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-fully-lifts-withdrawal-suspension-four-weeks-after-63b-hack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-fully-lifts-withdrawal-suspension-four-weeks-after-63b-hack-2026/index.md"
+    },
+    {
+      "title": "Crypto Price Analysis Nov-27: ETH, XRP, ADA, BNB, and HYPE",
+      "slug": "crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026",
+      "publishedAt": "2026-11-27T13:57:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/index.md"
+    },
+    {
+      "title": "XRP Investors Face a Major Warning as Binance Deposit Activity Hits a 7-Year High",
+      "slug": "xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-h-2026",
+      "publishedAt": "2026-11-27T13:03:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-h-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-h-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-h-2026/index.md"
+    },
+    {
+      "title": "CZ Urges 1Password Users to Change Passwords After Hack Exposes Customer Information",
+      "slug": "cz-urges-1password-users-to-change-passwords-after-hack-exposes-customer-infor-2026",
+      "publishedAt": "2026-11-26T10:11:34Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cz-urges-1password-users-to-change-passwords-after-hack-exposes-customer-infor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cz-urges-1password-users-to-change-passwords-after-hack-exposes-customer-infor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cz-urges-1password-users-to-change-passwords-after-hack-exposes-customer-infor-2026/index.md"
+    },
+    {
+      "title": "4.61 Billion XRP Hit Exchanges in 30 Days, But Inflows Are Slowing",
+      "slug": "461-billion-xrp-hit-exchanges-in-30-days-but-inflows-are-slowing-2026",
+      "publishedAt": "2026-11-25T08:59:46Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/461-billion-xrp-hit-exchanges-in-30-days-but-inflows-are-slowing-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/461-billion-xrp-hit-exchanges-in-30-days-but-inflows-are-slowing-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/461-billion-xrp-hit-exchanges-in-30-days-but-inflows-are-slowing-2026/index.md"
+    },
+    {
+      "title": "US moves to seize $1.1 billion from Binance hackers without accessing their wallets",
+      "slug": "us-moves-to-seize-11-billion-from-binance-hackers-without-accessing-their-wall-2026",
+      "publishedAt": "2026-11-24T16:50:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/us-moves-to-seize-11-billion-from-binance-hackers-without-accessing-their-wall-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-moves-to-seize-11-billion-from-binance-hackers-without-accessing-their-wall-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-moves-to-seize-11-billion-from-binance-hackers-without-accessing-their-wall-2026/index.md"
+    },
+    {
+      "title": "Attention Binance Users: Key Functions Will Be Temporarily Suspended This Week",
+      "slug": "attention-binance-users-key-functions-will-be-temporarily-suspended-this-week-2026",
+      "publishedAt": "2026-11-24T15:57:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/attention-binance-users-key-functions-will-be-temporarily-suspended-this-week-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/attention-binance-users-key-functions-will-be-temporarily-suspended-this-week-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/attention-binance-users-key-functions-will-be-temporarily-suspended-this-week-2026/index.md"
+    },
+    {
+      "title": "Binance's bStocks Become the Fastest Tokenized Equity Product to Surpass $1 Billion in Assets Under Management",
+      "slug": "binances-bstocks-become-the-fastest-tokenized-equity-product-to-surpass-1-billio-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/binances-bstocks-become-the-fastest-tokenized-equity-product-to-surpass-1-billio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binances-bstocks-become-the-fastest-tokenized-equity-product-to-surpass-1-billio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binances-bstocks-become-the-fastest-tokenized-equity-product-to-surpass-1-billio-2026/index.md"
+    },
+    {
+      "title": "Binance Pay Enables Payments at PayPay Merchants via HIVEX® in Japan",
+      "slug": "binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026/index.md"
+    },
+    {
+      "title": "Binance Engages Mandiant, SlowMist and Verichains for Independent Third-Party Security Review",
+      "slug": "binance-engages-mandiant-slowmist-and-verichains-for-independent-third-party-sec-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-engages-mandiant-slowmist-and-verichains-for-independent-third-party-sec-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-engages-mandiant-slowmist-and-verichains-for-independent-third-party-sec-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-engages-mandiant-slowmist-and-verichains-for-independent-third-party-sec-2026/index.md"
+    },
+    {
+      "title": "Binance Capital Connect Expands to Individual VIP 3+ Users as Investors Seek Multi-Strategy, Cross-Asset Allocation",
+      "slug": "binance-capital-connect-expands-to-individual-vip-3-users-as-investors-seek-mult-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-capital-connect-expands-to-individual-vip-3-users-as-investors-seek-mult-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-capital-connect-expands-to-individual-vip-3-users-as-investors-seek-mult-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-capital-connect-expands-to-individual-vip-3-users-as-investors-seek-mult-2026/index.md"
+    },
+    {
+      "title": "Binance vows global crackdown on organised gangs profiting from child sexual abuse.",
+      "slug": "binance-vows-global-crackdown-on-organised-gangs-profiting-from-child-sexual-abu-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-vows-global-crackdown-on-organised-gangs-profiting-from-child-sexual-abu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-vows-global-crackdown-on-organised-gangs-profiting-from-child-sexual-abu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-vows-global-crackdown-on-organised-gangs-profiting-from-child-sexual-abu-2026/index.md"
+    },
+    {
+      "title": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
+      "slug": "binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-2026/index.md"
+    },
+    {
+      "title": "Binance Collaborates with Cboe to Bring Trusted Real-Time Market Benchmark Data to Users",
+      "slug": "binance-collaborates-with-cboe-to-bring-trusted-real-time-market-benchmark-data-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-collaborates-with-cboe-to-bring-trusted-real-time-market-benchmark-data-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-collaborates-with-cboe-to-bring-trusted-real-time-market-benchmark-data-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-collaborates-with-cboe-to-bring-trusted-real-time-market-benchmark-data-2026/index.md"
+    },
+    {
+      "title": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,06 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 14,5 miljard dollar bedraagt",
+      "slug": "bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-606-miljoen-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-606-miljoen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-606-miljoen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-606-miljoen-2026/index.md"
+    }
+  ],
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fcompanies%2Fbinance%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fcompanies%2Fbinance%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  }
+}

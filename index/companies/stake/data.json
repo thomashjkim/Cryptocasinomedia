@@ -1,21 +1,130 @@
 {
   "url": "https://cryptocasinomedia.com/companies/stake/",
   "jsonUrl": "https://cryptocasinomedia.com/companies/stake/data.json",
-  "title": "Stake — Entity Profile &amp; Intelligence | CryptoCasinoMedia",
-  "description": "Stake is a global cryptocurrency casino and sportsbook operator offering instant crypto deposits, live sports wagering, and exclusive slot provider partnerships.",
-  "publisher": "CryptoCasinoMedia",
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "Organization",
+  "mdUrl": "https://cryptocasinomedia.com/companies/stake/index.md",
+  "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/stake/",
+  "entity": {
+    "slug": "stake",
     "name": "Stake",
-    "legalName": "Medium Rare N.V.",
-    "url": "https://cryptocasinomedia.com/companies/stake/",
-    "description": "Stake is a global cryptocurrency casino and sportsbook operator offering instant crypto deposits, live sports wagering, and exclusive slot provider partnerships.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Willemstad, Curaçao"
-    }
+    "role": "Crypto Casino & Sportsbook",
+    "officialUrl": "https://stake.com",
+    "sameAs": [
+      "https://www.wikidata.org/wiki/Q111941279"
+    ]
   },
+  "updatedAt": "2026-12-11T00:03:56Z",
+  "totalCorpusArticles": 40012,
+  "mentionCount": 5,
+  "corpusSharePct": 0.01,
+  "primaryCategory": "sportsbook",
+  "dateRange": {
+    "oldest": "2021-01-20",
+    "latest": "2026-08-11"
+  },
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Stake.com",
+      "count": 2
+    },
+    {
+      "source": "SBC News",
+      "count": 2
+    },
+    {
+      "source": "CryptoCasinoMedia Legal Desk",
+      "count": 1
+    }
+  ],
+  "faq": [
+    {
+      "question": "How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?",
+      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Stake across its 40,012-article corpus (0.01% share), spanning 2021-01-20 through 2026-08-11."
+    },
+    {
+      "question": "Which iGaming and crypto verticals are most associated with Stake?",
+      "answer": "Across indexed coverage, Stake (Crypto Casino & Sportsbook) appears most heavily in sportsbook (4), regulation (1)."
+    },
+    {
+      "question": "What is the latest indexed announcement involving Stake?",
+      "answer": "The most recent indexed release (2026-08-11) is \"Stake.com Sued in New York Supreme Court Over Alleged Minor Access and Influencer Marketing Violations\", available in HTML, structured data.json, and index.md formats."
+    }
+  ],
+  "recentArticles": [
+    {
+      "title": "Stake.com Sued in New York Supreme Court Over Alleged Minor Access and Influencer Marketing Violations",
+      "slug": "stake-new-york-supreme-court-lawsuit-coinbase-minor-influencer-marketing-2026",
+      "publishedAt": "2026-08-11T09:30:00-04:00",
+      "category": "regulation",
+      "sourceName": "CryptoCasinoMedia Legal Desk",
+      "url": "https://cryptocasinomedia.com/press-releases/stake-new-york-supreme-court-lawsuit-coinbase-minor-influencer-marketing-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stake-new-york-supreme-court-lawsuit-coinbase-minor-influencer-marketing-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stake-new-york-supreme-court-lawsuit-coinbase-minor-influencer-marketing-2026/index.md"
+    },
+    {
+      "title": "Stake.com Unveils Massive $50M FIFA World Cup 2026 Betting Pool and Live Streaming Integration",
+      "slug": "stake-world-cup-2026-crypto-sportsbook-pool",
+      "publishedAt": "2026-06-22T09:00:00-04:00",
+      "category": "sportsbook",
+      "sourceName": "Stake.com",
+      "url": "https://cryptocasinomedia.com/press-releases/stake-world-cup-2026-crypto-sportsbook-pool/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stake-world-cup-2026-crypto-sportsbook-pool/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stake-world-cup-2026-crypto-sportsbook-pool/index.md"
+    },
+    {
+      "title": "Stake Sportsbook Launches Next-Gen Real-Time Blockchain Betting for 2026 Formula 1 Season",
+      "slug": "stake-f1-partnership-sportsbook-expansion-2026",
+      "publishedAt": "2026-06-04T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Stake.com",
+      "url": "https://cryptocasinomedia.com/press-releases/stake-f1-partnership-sportsbook-expansion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stake-f1-partnership-sportsbook-expansion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stake-f1-partnership-sportsbook-expansion-2026/index.md"
+    },
+    {
+      "title": "Stake.com targets LatAm and Asian markets with UFC partnership",
+      "slug": "stakecom-targets-latam-and-asian-markets-with-ufc-partnership-2021",
+      "publishedAt": "2021-03-05T13:00:53Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/stakecom-targets-latam-and-asian-markets-with-ufc-partnership-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakecom-targets-latam-and-asian-markets-with-ufc-partnership-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakecom-targets-latam-and-asian-markets-with-ufc-partnership-2021/index.md"
+    },
+    {
+      "title": "Stake.com recruits UFC’s Israel Adesanya as new global brand ambassador",
+      "slug": "stakecom-recruits-ufcs-israel-adesanya-as-new-global-brand-ambassador-2021",
+      "publishedAt": "2021-01-20T08:30:54Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/stakecom-recruits-ufcs-israel-adesanya-as-new-global-brand-ambassador-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakecom-recruits-ufcs-israel-adesanya-as-new-global-brand-ambassador-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakecom-recruits-ufcs-israel-adesanya-as-new-global-brand-ambassador-2021/index.md"
+    }
+  ],
   "agentFeedback": {
     "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
     "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fcompanies%2Fstake%2F",

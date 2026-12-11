@@ -1,26 +1,37 @@
-# Stake — Entity Profile &amp; Intelligence | CryptoCasinoMedia
+# Stake — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: Stake (Crypto Casino & Sportsbook)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/stake/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/stake/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/stake/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/stake/
+- **Indexed Coverage**: 5 articles (0.01% of 40,012-article corpus, 2021-01-20 to 2026-08-11)
+- **Primary Vertical**: sportsbook
+- **Official / Wikidata**: https://stake.com, https://www.wikidata.org/wiki/Q111941279
 
-> Stake is a global cryptocurrency casino and sportsbook operator offering instant crypto deposits, live sports wagering, and exclusive slot provider partnerships.
+## Direct Answers (AEO Summary)
+- **How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Stake across its 40,012-article corpus (0.01% share), spanning 2021-01-20 through 2026-08-11.
+- **Which iGaming and crypto verticals are most associated with Stake?** Across indexed coverage, Stake (Crypto Casino & Sportsbook) appears most heavily in sportsbook (4), regulation (1).
+- **What is the latest indexed announcement involving Stake?** The most recent indexed release (2026-08-11) is "Stake.com Sued in New York Supreme Court Over Alleged Minor Access and Influencer Marketing Violations", available in HTML, structured data.json, and index.md formats.
 
-![Stake — Entity Profile & Intelligence | CryptoCasinoMedia](https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=800)
-Crypto Casino & Sportsbook Operator VERIFIED OPERATOR SOURCE
+## Coverage by Vertical
+| Vertical | Articles | Share |
+| --- | --- | --- |
+| sportsbook | 4 | 80.0% |
+| regulation | 1 | 20.0% |
 
-## Stake
+## Quarterly Velocity
+| Quarter | Indexed Articles |
+| --- | --- |
+| 2026-Q3 | 1 |
+| 2026-Q2 | 2 |
+| 2021-Q1 | 2 |
 
-Legal Entity: **Medium Rare N.V.**• HQ: **Willemstad, Curaçao**
-
-Stake is a global cryptocurrency casino and sportsbook operator offering instant crypto deposits, live sports wagering, and exclusive slot provider partnerships.
-
-### Coverage & Press Releases
-
-Press releases and corporate disclosures originating from or referencing **Stake**are cataloged in CryptoCasinoMedia's industry archives.
-
-[Press Release Wire →](https://cryptocasinomedia.com/press-releases/) [Crypto Casinos Industry Hub →](https://cryptocasinomedia.com/topic/crypto-casinos/)
+## Latest Indexed Releases (Top 5 of 5)
+- [Stake.com Sued in New York Supreme Court Over Alleged Minor Access and Influencer Marketing Violations](https://cryptocasinomedia.com/press-releases/stake-new-york-supreme-court-lawsuit-coinbase-minor-influencer-marketing-2026/) (2026-08-11 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/stake-new-york-supreme-court-lawsuit-coinbase-minor-influencer-marketing-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/stake-new-york-supreme-court-lawsuit-coinbase-minor-influencer-marketing-2026/index.md)
+- [Stake.com Unveils Massive $50M FIFA World Cup 2026 Betting Pool and Live Streaming Integration](https://cryptocasinomedia.com/press-releases/stake-world-cup-2026-crypto-sportsbook-pool/) (2026-06-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/stake-world-cup-2026-crypto-sportsbook-pool/data.json) · [MD](https://cryptocasinomedia.com/press-releases/stake-world-cup-2026-crypto-sportsbook-pool/index.md)
+- [Stake Sportsbook Launches Next-Gen Real-Time Blockchain Betting for 2026 Formula 1 Season](https://cryptocasinomedia.com/press-releases/stake-f1-partnership-sportsbook-expansion-2026/) (2026-06-04 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/stake-f1-partnership-sportsbook-expansion-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/stake-f1-partnership-sportsbook-expansion-2026/index.md)
+- [Stake.com targets LatAm and Asian markets with UFC partnership](https://cryptocasinomedia.com/press-releases/stakecom-targets-latam-and-asian-markets-with-ufc-partnership-2021/) (2021-03-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/stakecom-targets-latam-and-asian-markets-with-ufc-partnership-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/stakecom-targets-latam-and-asian-markets-with-ufc-partnership-2021/index.md)
+- [Stake.com recruits UFC’s Israel Adesanya as new global brand ambassador](https://cryptocasinomedia.com/press-releases/stakecom-recruits-ufcs-israel-adesanya-as-new-global-brand-ambassador-2021/) (2021-01-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/stakecom-recruits-ufcs-israel-adesanya-as-new-global-brand-ambassador-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/stakecom-recruits-ufcs-israel-adesanya-as-new-global-brand-ambassador-2021/index.md)
 
 ---
 ### AI Agent Feedback

@@ -247,6 +247,29 @@ const TOOLS = [
       openWorldHint: false,
     },
   },
+  {
+    name: "get_company_intelligence",
+    title: "Get Company & Entity Intelligence Hub",
+    description:
+      "Retrieve first-party coverage analytics, quarterly mention velocity, vertical mix, FAQs, and chronological press release timelines for 30 tracked iGaming & crypto companies (e.g., draftkings, polymarket, kalshi, stake, coinbase, bitcoin). Omit slug to list all 30 entities.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        slug: {
+          type: "string",
+          description: "Company slug (e.g., draftkings, polymarket, kalshi, coinbase, softswiss). Omit to list all 30 tracked entities.",
+        },
+      },
+      additionalProperties: false,
+    },
+    annotations: {
+      title: "Get Company & Entity Intelligence Hub",
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
+  },
 ];
 
 const PROMPTS = [
@@ -443,6 +466,24 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
     }
     return {
       content: [{ type: "text", text: JSON.stringify(data, null, 2) }],
+    };
+  }
+
+  if (name === "get_company_intelligence") {
+    const fs = require("fs");
+    const path = require("path");
+    const safeSlug = String((args && args.slug) || "").trim().toLowerCase().replace(/[^a-z0-9-]/g, "");
+    const targetPath = safeSlug
+      ? path.join(process.cwd(), "index", "companies", safeSlug, "data.json")
+      : path.join(process.cwd(), "index", "companies", "data.json");
+    if (!fs.existsSync(targetPath)) {
+      return {
+        isError: true,
+        content: [{ type: "text", text: `Unknown company entity slug: ${args.slug}. Call get_company_intelligence with no slug to list all 30 entities.` }],
+      };
+    }
+    return {
+      content: [{ type: "text", text: fs.readFileSync(targetPath, "utf8") }],
     };
   }
 

@@ -131,6 +131,8 @@ function buildApiDiscoveryPayload() {
       { method: "GET", path: "/api/v1/local/{state}/", auth: "required", summary: "Retrieve unified US state regulatory baseline + matched regional press releases from 30,011 articles" },
       { method: "GET", path: "/api/v1/datasets/", auth: "required", summary: "List first-party empirical benchmark datasets" },
       { method: "GET", path: "/api/v1/datasets/{dataset}/", auth: "required", summary: "Retrieve a specific benchmark dataset (overview, igaming-market-trends, us-global-regulation, crypto-payment-rails, operator-momentum)" },
+      { method: "GET", path: "/api/v1/companies/", auth: "required", summary: "List 30 tracked iGaming & crypto company intelligence hubs ranked by corpus mention count" },
+      { method: "GET", path: "/api/v1/companies/{slug}/", auth: "required", summary: "Retrieve a company intelligence hub (mention velocity, vertical breakdown, FAQ, and latest press releases)" },
       { method: "GET", path: "/api/v1/regulations/", auth: "required", summary: "Query 51-jurisdiction US casino, sportsbook & sweepstakes compliance matrix (?state, ?sweepstakes, ?online_casino)" },
       { method: "GET", path: "/api/v1/stats/", auth: "required", summary: "Retrieve live corpus counts, vertical breakdown & top sources" },
       { method: "POST", path: "/api/v1/feedback/", auth: "required", summary: "Submit authenticated agent experience feedback tied to keyId" },
@@ -432,6 +434,36 @@ module.exports = async (req, res) => {
           });
         }
         return res.status(200).json({ ok: true, apiVersion: "v1", agentContext, data: datasetPayload });
+      }
+
+      // GET /api/v1/companies/ and GET /api/v1/companies/{slug}/
+      if (segments[0] === "companies") {
+        if (req.method !== "GET") {
+          finalStatus = 405;
+          return sendError(res, 405, { code: "method_not_allowed", message: "Use GET on /api/v1/companies/." });
+        }
+        const fs = require("fs");
+        const path = require("path");
+        if (segments.length === 1) {
+          const idxPath = path.join(process.cwd(), "index", "companies", "data.json");
+          if (!fs.existsSync(idxPath)) {
+            finalStatus = 404;
+            return sendError(res, 404, { code: "companies_not_found", message: "Company intelligence index not built." });
+          }
+          const payload = JSON.parse(fs.readFileSync(idxPath, "utf8"));
+          return res.status(200).json({ ok: true, apiVersion: "v1", agentContext, data: payload });
+        }
+        const safeSlug = String(segments[1] || "").toLowerCase().replace(/[^a-z0-9-]/g, "");
+        const compPath = path.join(process.cwd(), "index", "companies", safeSlug, "data.json");
+        if (!safeSlug || !fs.existsSync(compPath)) {
+          finalStatus = 404;
+          return sendError(res, 404, {
+            code: "company_not_found",
+            message: `Unknown company hub '${segments[1]}'. Call GET /api/v1/companies/ to list all tracked entities.`,
+          });
+        }
+        const payload = JSON.parse(fs.readFileSync(compPath, "utf8"));
+        return res.status(200).json({ ok: true, apiVersion: "v1", agentContext, data: payload });
       }
 
       // GET /api/v1/local/ and GET /api/v1/local/{state}/

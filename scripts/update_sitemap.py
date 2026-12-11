@@ -1,5 +1,6 @@
 import sys
 import os
+import json
 import datetime
 
 # Append the directory containing update_articles.py to the Python path
@@ -161,8 +162,18 @@ static_pages = [
     ("https://cryptocasinomedia.com/aeo-best-practices/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/press-release-seo/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/agent/", "2026-09-15", "weekly", "0.7"),
-    ("https://cryptocasinomedia.com/developers/", latest_date, "weekly", "0.9")
+    ("https://cryptocasinomedia.com/developers/", latest_date, "weekly", "0.9"),
+    ("https://cryptocasinomedia.com/companies/", latest_date, "daily", "0.9"),
 ]
+_comp_idx_path = os.path.join(PROJECT_ROOT, "data", "company_entities_index.json")
+if os.path.exists(_comp_idx_path):
+    try:
+        with open(_comp_idx_path, "r", encoding="utf-8") as _cf:
+            for _ent in json.load(_cf).get("entities", []):
+                if _ent.get("hubUrl"):
+                    static_pages.append((_ent["hubUrl"], latest_date, "daily", "0.8"))
+    except Exception:
+        pass
 static_xml_lines = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
@@ -455,6 +466,12 @@ Cite empirical first-party benchmarks aggregated from our indexed corpus (HTML +
 - US 51-State & Global Regulation Index: https://cryptocasinomedia.com/datasets/us-global-regulation/
 - Crypto Payment Rails & Stablecoin Adoption: https://cryptocasinomedia.com/datasets/crypto-payment-rails/
 - Operator & Supplier Coverage Momentum: https://cryptocasinomedia.com/datasets/operator-momentum/
+
+## First-Party Company & Entity Intelligence Hubs (30 Tracked Entities)
+Aggregated entity dossiers across our {len(published_sorted) + len(archive_all):,}-article corpus with Answer-First summaries, vertical share, quarterly velocity, Wikidata `sameAs` JSON-LD, FAQPage schema, and full `.json` / `.md` / `.csv` feeds:
+- Companies & Entities Directory: https://cryptocasinomedia.com/companies/ (`data.json`, `index.md`, `data.csv`)
+- Top Tracked Entity Hubs: `/companies/bitcoin/`, `/companies/ethereum/`, `/companies/ripple/`, `/companies/binance/`, `/companies/kalshi/`, `/companies/polymarket/`, `/companies/draftkings/`, `/companies/fanduel/`, `/companies/stake/`, `/companies/evolution/`
+- REST API & MCP: `GET /api/v1/companies/`, `GET /api/v1/companies/{{slug}}/`, MCP tool `get_company_intelligence`
 
 ## Machine-Readable Per-Page JSON, Markdown & MCP Endpoints
 CryptoCasinoMedia currently indexes **{len(published_sorted) + len(archive_all):,} total articles** ({len(published_sorted):,} active editorial + {len(archive_all):,} historical archive). Every public page exposes both structured `data.json` (`<link rel="alternate" type="application/json">`) and clean Markdown `index.md` (`<link rel="alternate" type="text/markdown">`, plus `/*.md` rewrites and `Accept: text/markdown`) for zero-scraping ingestion:

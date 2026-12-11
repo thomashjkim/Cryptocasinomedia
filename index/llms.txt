@@ -365,12 +365,18 @@ Cite empirical first-party benchmarks aggregated from our indexed corpus (HTML +
 - Crypto Payment Rails & Stablecoin Adoption: https://cryptocasinomedia.com/datasets/crypto-payment-rails/
 - Operator & Supplier Coverage Momentum: https://cryptocasinomedia.com/datasets/operator-momentum/
 
+## First-Party Company & Entity Intelligence Hubs (30 Tracked Entities)
+Aggregated entity dossiers across our 40,012-article corpus with Answer-First summaries, vertical share, quarterly velocity, Wikidata `sameAs` JSON-LD, FAQPage schema, and full `.json` / `.md` / `.csv` feeds:
+- Companies & Entities Directory: https://cryptocasinomedia.com/companies/ (`data.json`, `index.md`, `data.csv`)
+- Top Tracked Entity Hubs: `/companies/bitcoin/`, `/companies/ethereum/`, `/companies/ripple/`, `/companies/binance/`, `/companies/kalshi/`, `/companies/polymarket/`, `/companies/draftkings/`, `/companies/fanduel/`, `/companies/stake/`, `/companies/evolution/`
+- REST API & MCP: `GET /api/v1/companies/`, `GET /api/v1/companies/{slug}/`, MCP tool `get_company_intelligence`
+
 ## Machine-Readable Per-Page JSON, Markdown & MCP Endpoints
 CryptoCasinoMedia currently indexes **40,012 total articles** (317 active editorial + 39,695 historical archive). Every public page exposes both structured `data.json` (`<link rel="alternate" type="application/json">`) and clean Markdown `index.md` (`<link rel="alternate" type="text/markdown">`, plus `/*.md` rewrites and `Accept: text/markdown`) for zero-scraping ingestion:
 - Root JSON Index: https://cryptocasinomedia.com/data.json
 - Root Markdown Index: https://cryptocasinomedia.com/index.md
-- Complete JSON Sitemap (41311 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
-- Complete Markdown Sitemap (41311 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
+- Complete JSON Sitemap (41341 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
+- Complete Markdown Sitemap (41341 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
 - Complete Sitemap Index (90 child sitemaps including 80 split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
 - JSON Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
 - Markdown Pattern: Append `index.md` or `.md` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/index.md` or `https://cryptocasinomedia.com/press-releases/<slug>.md`)
