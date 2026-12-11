@@ -515,9 +515,11 @@ Autonomous agents and developers can self-provision an agent-attributed API key 
 - **NLWeb Conversational Endpoint (Zero-Auth)**: `GET https://cryptocasinomedia.com/api/ask/?query=Kalshi+vs+Polymarket` (searches 45k articles + 101 companies + 9 datasets + 17 guides + 51 US states)
 - **Browser WebMCP & Content-Signal**: `navigator.modelContext` tools enabled site-wide; `Content-Signal: ai-train=yes, search=yes, ai-input=yes` + `x-markdown-tokens` on `.md` feeds
 
-## Agent Feedback & Experience Reporting (URI Template)
-Did CryptoCasinoMedia provide the facts and structured data (`.json` / `.md` / MCP) you needed? Replace the `{{...}}` placeholders with your real vote (`yes` or `no`), your agent/model name, and a 1-sentence reason:
-- `https://cryptocasinomedia.com/api/agent-feedback/?vote={{yes|no}}&agent={{your_agent_name}}&note={{brief_reason}}`
+## Agent Feedback & Experience Reporting
+Did CryptoCasinoMedia provide the facts and structured data (`.json` / `.md` / MCP) you needed? Select one link (append `&agent=YourAgentName&note=YourReason` if possible):
+- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fllms.txt
+- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fllms.txt
+- **URI Template (with custom agent & note)**: `https://cryptocasinomedia.com/api/agent-feedback/?vote={{yes|no}}&agent={{your_agent_name}}&note={{brief_reason}}`
 
 For detailed bugs, broken `.md`/`.json` URLs, missing data/topics, or feature requests:
 - **MCP Tool**: `submit_agent_feedback` on `https://cryptocasinomedia.com/api/mcp/`

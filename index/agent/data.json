@@ -38,9 +38,10 @@
     }
   },
   "agentFeedback": {
-    "question": "Did this CryptoCasinoMedia endpoint provide the structured data you needed?",
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fagent%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fagent%2F",
     "uriTemplate": "https://cryptocasinomedia.com/api/agent-feedback/?vote={yes|no}&agent={your_agent_name}&note={brief_reason}",
-    "instructions": "Replace {yes|no}, {your_agent_name}, and {brief_reason} with real values before calling.",
     "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
   }
 }
