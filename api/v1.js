@@ -282,8 +282,15 @@ module.exports = async (req, res) => {
           finalStatus = 405;
           return sendError(res, 405, { code: "method_not_allowed", message: "Use GET on /api/v1/compare/?a=<entityA>&b=<entityB>." });
         }
-        const a = String((req.query && (req.query.a || req.query.entity_a)) || "").trim();
-        const b = String((req.query && (req.query.b || req.query.entity_b)) || "").trim();
+        const rawSearch = (() => {
+          try {
+            return new URL(req.url || "", BASE_URL).searchParams;
+          } catch {
+            return new URLSearchParams();
+          }
+        })();
+        const a = String(rawSearch.get("a") || rawSearch.get("entity_a") || (req.query && req.query.entity_a) || "").trim();
+        const b = String(rawSearch.get("b") || rawSearch.get("entity_b") || (req.query && req.query.entity_b) || "").trim();
         if (!a || !b) {
           return res.status(200).json({
             ok: true,
