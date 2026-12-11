@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/tron/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/tron/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/tron/
-- **Indexed Coverage**: 61 articles (0.15% of 40,016-article corpus, 2021-09-22 to 2026-11-19)
+- **Indexed Coverage**: 111 articles (0.25% of 45,016-article corpus, 2018-11-20 to 2026-11-19)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://tron.network, https://www.wikidata.org/wiki/Q50380501
 
 ## Direct Answers (AEO Summary)
-- **How frequently is TRON (TRX) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning TRON (TRX) across its 40,016-article corpus (0.15% share), spanning 2021-09-22 through 2026-11-19.
-- **Which iGaming and crypto verticals are most associated with TRON (TRX)?** Across indexed coverage, TRON (TRX) (High-Volume USDT Stablecoin Settlement Network) appears most heavily in payments (47), sportsbook (8), regulation (3).
+- **How frequently is TRON (TRX) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 111 unique news articles and press releases mentioning TRON (TRX) across its 45,016-article corpus (0.25% share), spanning 2018-11-20 through 2026-11-19.
+- **Which iGaming and crypto verticals are most associated with TRON (TRX)?** Across indexed coverage, TRON (TRX) (High-Volume USDT Stablecoin Settlement Network) appears most heavily in payments (88), sportsbook (11), crypto-casinos (7).
 - **What is the latest indexed announcement involving TRON (TRX)?** The most recent indexed release (2026-11-19) is "Aave App taps $91B Tron liquidity as it opens Android early access", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 47 | 77.0% |
-| sportsbook | 8 | 13.1% |
-| regulation | 3 | 4.9% |
-| crypto-casinos | 3 | 4.9% |
+| payments | 88 | 79.3% |
+| sportsbook | 11 | 9.9% |
+| crypto-casinos | 7 | 6.3% |
+| regulation | 5 | 4.5% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -31,9 +31,9 @@
 | 2023-Q4 | 2 |
 | 2023-Q2 | 5 |
 | 2023-Q1 | 10 |
-| 2022-Q2 | 2 |
+| 2022-Q4 | 5 |
 
-## Latest Indexed Releases (Top 20 of 61)
+## Latest Indexed Releases (Top 20 of 111)
 - [Aave App taps $91B Tron liquidity as it opens Android early access](https://cryptocasinomedia.com/press-releases/aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026/) (2026-11-19 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026/index.md)
 - [ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements](https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/) (2026-11-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/index.md)
 - [Zero-click iOS exploits drain $4M USDT from active TRON wallets](https://cryptocasinomedia.com/press-releases/zero-click-ios-exploits-drain-4m-usdt-from-active-tron-wallets-2026/) (2026-11-07 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/zero-click-ios-exploits-drain-4m-usdt-from-active-tron-wallets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/zero-click-ios-exploits-drain-4m-usdt-from-active-tron-wallets-2026/index.md)

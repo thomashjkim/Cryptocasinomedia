@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/polygon/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/polygon/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/polygon/
-- **Indexed Coverage**: 81 articles (0.2% of 40,016-article corpus, 2021-08-17 to 2026-11-09)
+- **Indexed Coverage**: 90 articles (0.2% of 45,016-article corpus, 2021-08-17 to 2026-11-09)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://polygon.technology, https://www.wikidata.org/wiki/Q107002906
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Polygon (POL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 81 unique news articles and press releases mentioning Polygon (POL) across its 40,016-article corpus (0.2% share), spanning 2021-08-17 through 2026-11-09.
-- **Which iGaming and crypto verticals are most associated with Polygon (POL)?** Across indexed coverage, Polygon (POL) (Ethereum Layer-2 Scaling & Prediction Market Rail) appears most heavily in payments (66), crypto-casinos (8), sportsbook (6).
+- **How frequently is Polygon (POL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 90 unique news articles and press releases mentioning Polygon (POL) across its 45,016-article corpus (0.2% share), spanning 2021-08-17 through 2026-11-09.
+- **Which iGaming and crypto verticals are most associated with Polygon (POL)?** Across indexed coverage, Polygon (POL) (Ethereum Layer-2 Scaling & Prediction Market Rail) appears most heavily in payments (72), crypto-casinos (10), sportsbook (7).
 - **What is the latest indexed announcement involving Polygon (POL)?** The most recent indexed release (2026-11-09) is "Polygon to move 70 million POL without wallet owners’ signatures", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 66 | 81.5% |
-| crypto-casinos | 8 | 9.9% |
-| sportsbook | 6 | 7.4% |
-| regulation | 1 | 1.2% |
+| payments | 72 | 80.0% |
+| crypto-casinos | 10 | 11.1% |
+| sportsbook | 7 | 7.8% |
+| regulation | 1 | 1.1% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -31,9 +31,9 @@
 | 2023-Q3 | 1 |
 | 2023-Q2 | 1 |
 | 2023-Q1 | 20 |
-| 2022-Q2 | 1 |
+| 2022-Q4 | 5 |
 
-## Latest Indexed Releases (Top 20 of 81)
+## Latest Indexed Releases (Top 20 of 90)
 - [Polygon to move 70 million POL without wallet owners’ signatures](https://cryptocasinomedia.com/press-releases/polygon-to-move-70-million-pol-without-wallet-owners-signatures-2026/) (2026-11-09 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/polygon-to-move-70-million-pol-without-wallet-owners-signatures-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polygon-to-move-70-million-pol-without-wallet-owners-signatures-2026/index.md)
 - [Polygon Eyes Hard Fork to Recover 70.49 Million POL Stolen in Polymarket and Binance Hacks](https://cryptocasinomedia.com/press-releases/polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026/) (2026-11-05 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026/index.md)
 - [Polygon brings US banking access to Solana’s $15 billion stablecoin market](https://cryptocasinomedia.com/press-releases/polygon-brings-us-banking-access-to-solanas-15-billion-stablecoin-market-2026/) (2026-11-02 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/polygon-brings-us-banking-access-to-solanas-15-billion-stablecoin-market-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polygon-brings-us-banking-access-to-solanas-15-billion-stablecoin-market-2026/index.md)

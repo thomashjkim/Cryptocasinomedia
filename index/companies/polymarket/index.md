@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/polymarket/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/polymarket/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/polymarket/
-- **Indexed Coverage**: 259 articles (0.65% of 40,016-article corpus, 2021-09-14 to 2026-11-24)
+- **Indexed Coverage**: 259 articles (0.58% of 45,016-article corpus, 2021-09-14 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://polymarket.com, https://www.wikidata.org/wiki/Q113514756
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Polymarket covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 259 unique news articles and press releases mentioning Polymarket across its 40,016-article corpus (0.65% share), spanning 2021-09-14 through 2026-11-24.
+- **How frequently is Polymarket covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 259 unique news articles and press releases mentioning Polymarket across its 45,016-article corpus (0.58% share), spanning 2021-09-14 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Polymarket?** Across indexed coverage, Polymarket (Crypto Prediction Market) appears most heavily in sportsbook (161), regulation (52), payments (21).
 - **What is the latest indexed announcement involving Polymarket?** The most recent indexed release (2026-11-24) is "Polymarket Deepens Partnership With Chainlink as Official Oracle for High-Speed Up/Down Markets and Launches Gold and Silver Trading", available in HTML, structured data.json, and index.md formats.
 

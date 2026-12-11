@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/swintt/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/swintt/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/swintt/
-- **Indexed Coverage**: 33 articles (0.08% of 40,016-article corpus, 2020-03-04 to 2026-08-18)
+- **Indexed Coverage**: 33 articles (0.07% of 45,016-article corpus, 2020-03-04 to 2026-08-18)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.swintt.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Swintt covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Swintt across its 40,016-article corpus (0.08% share), spanning 2020-03-04 through 2026-08-18.
+- **How frequently is Swintt covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Swintt across its 45,016-article corpus (0.07% share), spanning 2020-03-04 through 2026-08-18.
 - **Which iGaming and crypto verticals are most associated with Swintt?** Across indexed coverage, Swintt (iGaming Slot Content Supplier) appears most heavily in crypto-casinos (17), regulation (12), sportsbook (4).
 - **What is the latest indexed announcement involving Swintt?** The most recent indexed release (2026-08-18) is "Swintt: how to stand out in an always evolving online casino space", available in HTML, structured data.json, and index.md formats.
 

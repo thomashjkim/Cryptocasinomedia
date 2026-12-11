@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ethereum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ethereum/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ethereum/
-- **Indexed Coverage**: 1,045 articles (2.61% of 40,016-article corpus, 2018-11-05 to 2026-11-30)
+- **Indexed Coverage**: 1,384 articles (3.07% of 45,016-article corpus, 2018-09-22 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ethereum.org, https://www.wikidata.org/wiki/Q16783523
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ethereum (ETH) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,045 unique news articles and press releases mentioning Ethereum (ETH) across its 40,016-article corpus (2.61% share), spanning 2018-11-05 through 2026-11-30.
-- **Which iGaming and crypto verticals are most associated with Ethereum (ETH)?** Across indexed coverage, Ethereum (ETH) (Smart Contract & Web3 Gaming Network) appears most heavily in payments (866), sportsbook (176), crypto-casinos (2).
+- **How frequently is Ethereum (ETH) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,384 unique news articles and press releases mentioning Ethereum (ETH) across its 45,016-article corpus (3.07% share), spanning 2018-09-22 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Ethereum (ETH)?** Across indexed coverage, Ethereum (ETH) (Smart Contract & Web3 Gaming Network) appears most heavily in payments (1,173), sportsbook (208), crypto-casinos (2).
 - **What is the latest indexed announcement involving Ethereum (ETH)?** The most recent indexed release (2026-11-30) is "BitMine Adds 7,640 ETH as Tom Lee Says AI Encryption Fears Will Speed Tokenization", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 866 | 82.9% |
-| sportsbook | 176 | 16.8% |
-| crypto-casinos | 2 | 0.2% |
+| payments | 1,173 | 84.8% |
+| sportsbook | 208 | 15.0% |
+| crypto-casinos | 2 | 0.1% |
 | press-releases | 1 | 0.1% |
 
 ## Quarterly Velocity
@@ -33,7 +33,7 @@
 | 2023-Q4 | 62 |
 | 2023-Q3 | 16 |
 
-## Latest Indexed Releases (Top 20 of 1,045)
+## Latest Indexed Releases (Top 20 of 1,384)
 - [BitMine Adds 7,640 ETH as Tom Lee Says AI Encryption Fears Will Speed Tokenization](https://cryptocasinomedia.com/press-releases/bitmine-adds-7640-eth-as-tom-lee-says-ai-encryption-fears-will-speed-tokenizat-2026/) (2026-11-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitmine-adds-7640-eth-as-tom-lee-says-ai-encryption-fears-will-speed-tokenizat-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitmine-adds-7640-eth-as-tom-lee-says-ai-encryption-fears-will-speed-tokenizat-2026/index.md)
 - [Ethereum Price Prediction: Will ETH Aim at $2K or Dump Toward $1.5K This Week?](https://cryptocasinomedia.com/press-releases/ethereum-price-prediction-will-eth-aim-at-2k-or-dump-toward-15k-this-week-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ethereum-price-prediction-will-eth-aim-at-2k-or-dump-toward-15k-this-week-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ethereum-price-prediction-will-eth-aim-at-2k-or-dump-toward-15k-this-week-2026/index.md)
 - [Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost](https://cryptocasinomedia.com/press-releases/staking-ethereum-etfs-can-earn-investors-extra-income-but-getting-out-could-co-2026/) (2026-11-29 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/staking-ethereum-etfs-can-earn-investors-extra-income-but-getting-out-could-co-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/staking-ethereum-etfs-can-earn-investors-extra-income-but-getting-out-could-co-2026/index.md)

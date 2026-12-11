@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/boyd-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/boyd-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/boyd-gaming/
-- **Indexed Coverage**: 66 articles (0.16% of 40,016-article corpus, 2020-02-21 to 2026-12-07)
+- **Indexed Coverage**: 68 articles (0.15% of 45,016-article corpus, 2016-06-01 to 2026-12-07)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.boydgaming.com, https://www.wikidata.org/wiki/Q4952336
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Boyd Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning Boyd Gaming across its 40,016-article corpus (0.16% share), spanning 2020-02-21 through 2026-12-07.
-- **Which iGaming and crypto verticals are most associated with Boyd Gaming?** Across indexed coverage, Boyd Gaming (US Regional Casino & Online Gaming Operator) appears most heavily in crypto-casinos (33), sportsbook (17), regulation (12).
+- **How frequently is Boyd Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 68 unique news articles and press releases mentioning Boyd Gaming across its 45,016-article corpus (0.15% share), spanning 2016-06-01 through 2026-12-07.
+- **Which iGaming and crypto verticals are most associated with Boyd Gaming?** Across indexed coverage, Boyd Gaming (US Regional Casino & Online Gaming Operator) appears most heavily in crypto-casinos (35), sportsbook (17), regulation (12).
 - **What is the latest indexed announcement involving Boyd Gaming?** The most recent indexed release (2026-12-07) is "BOYD GAMING CORPORATION ANNOUNCES PRIVATE OFFERING OF $500.0 MILLION SENIOR NOTES DUE 2034 AND CONDITIONAL REDEMPTION OF 4.750% SENIOR NOTES DUE 2027", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 33 | 50.0% |
-| sportsbook | 17 | 25.8% |
-| regulation | 12 | 18.2% |
-| payments | 3 | 4.5% |
+| crypto-casinos | 35 | 51.5% |
+| sportsbook | 17 | 25.0% |
+| regulation | 12 | 17.6% |
+| payments | 3 | 4.4% |
 | sweepstakes | 1 | 1.5% |
 
 ## Quarterly Velocity
@@ -34,7 +34,7 @@
 | 2025-Q2 | 2 |
 | 2025-Q1 | 1 |
 
-## Latest Indexed Releases (Top 20 of 66)
+## Latest Indexed Releases (Top 20 of 68)
 - [BOYD GAMING CORPORATION ANNOUNCES PRIVATE OFFERING OF $500.0 MILLION SENIOR NOTES DUE 2034 AND CONDITIONAL REDEMPTION OF 4.750% SENIOR NOTES DUE 2027](https://cryptocasinomedia.com/press-releases/boyd-gaming-corporation-announces-private-offering-of-5000-million-senior-notes-2026/) (2026-12-07 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/boyd-gaming-corporation-announces-private-offering-of-5000-million-senior-notes-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/boyd-gaming-corporation-announces-private-offering-of-5000-million-senior-notes-2026/index.md)
 - [BOYD GAMING ANNOUNCES QUARTERLY DIVIDEND](https://cryptocasinomedia.com/press-releases/boyd-gaming-announces-quarterly-dividend-2026/) (2026-12-04 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/boyd-gaming-announces-quarterly-dividend-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/boyd-gaming-announces-quarterly-dividend-2026/index.md)
 - [Sonesta International Hotels and Boyd Gaming Announce Exclusive Strategic Affiliation to Expand Guest Choice, Loyalty Benefits and Growth Opportunities](https://cryptocasinomedia.com/press-releases/sonesta-international-hotels-and-boyd-gaming-announce-exclusive-strategic-affili-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/sonesta-international-hotels-and-boyd-gaming-announce-exclusive-strategic-affili-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sonesta-international-hotels-and-boyd-gaming-announce-exclusive-strategic-affili-2026/index.md)

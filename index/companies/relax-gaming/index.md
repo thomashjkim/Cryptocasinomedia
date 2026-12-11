@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/relax-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/relax-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/relax-gaming/
-- **Indexed Coverage**: 86 articles (0.21% of 40,016-article corpus, 2018-08-20 to 2026-10-29)
+- **Indexed Coverage**: 86 articles (0.19% of 45,016-article corpus, 2018-08-20 to 2026-10-29)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://relax-gaming.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Relax Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 86 unique news articles and press releases mentioning Relax Gaming across its 40,016-article corpus (0.21% share), spanning 2018-08-20 through 2026-10-29.
+- **How frequently is Relax Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 86 unique news articles and press releases mentioning Relax Gaming across its 45,016-article corpus (0.19% share), spanning 2018-08-20 through 2026-10-29.
 - **Which iGaming and crypto verticals are most associated with Relax Gaming?** Across indexed coverage, Relax Gaming (iGaming Aggregator & Slot Studio) appears most heavily in crypto-casinos (51), regulation (20), sportsbook (10).
 - **What is the latest indexed announcement involving Relax Gaming?** The most recent indexed release (2026-10-29) is "Relax Gaming adds cash prizes to fan-favourite series with Nuclear Tumble", available in HTML, structured data.json, and index.md formats.
 

@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wazdan/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wazdan/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/wazdan/
-- **Indexed Coverage**: 29 articles (0.07% of 40,016-article corpus, 2020-03-03 to 2026-03-27)
+- **Indexed Coverage**: 29 articles (0.06% of 45,016-article corpus, 2020-03-03 to 2026-03-27)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://wazdan.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Wazdan across its 40,016-article corpus (0.07% share), spanning 2020-03-03 through 2026-03-27.
+- **How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Wazdan across its 45,016-article corpus (0.06% share), spanning 2020-03-03 through 2026-03-27.
 - **Which iGaming and crypto verticals are most associated with Wazdan?** Across indexed coverage, Wazdan (iGaming Slot & Engagement Mechanics Provider) appears most heavily in crypto-casinos (10), sportsbook (9), regulation (9).
 - **What is the latest indexed announcement involving Wazdan?** The most recent indexed release (2026-03-27) is "win2day Adds Wazdan Titles in Austrian iGaming", available in HTML, structured data.json, and index.md formats.
 

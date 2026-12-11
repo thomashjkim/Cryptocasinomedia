@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ripple/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ripple/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ripple/
-- **Indexed Coverage**: 951 articles (2.38% of 40,016-article corpus, 2021-08-17 to 2026-11-30)
+- **Indexed Coverage**: 1,070 articles (2.38% of 45,016-article corpus, 2018-09-22 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ripple.com, https://www.wikidata.org/wiki/Q16203966
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 951 unique news articles and press releases mentioning Ripple (XRP) across its 40,016-article corpus (2.38% share), spanning 2021-08-17 through 2026-11-30.
-- **Which iGaming and crypto verticals are most associated with Ripple (XRP)?** Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (669), crypto-casinos (112), sportsbook (112).
+- **How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,070 unique news articles and press releases mentioning Ripple (XRP) across its 45,016-article corpus (2.38% share), spanning 2018-09-22 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Ripple (XRP)?** Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (767), sportsbook (127), crypto-casinos (115).
 - **What is the latest indexed announcement involving Ripple (XRP)?** The most recent indexed release (2026-11-30) is "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 669 | 70.3% |
-| crypto-casinos | 112 | 11.8% |
-| sportsbook | 112 | 11.8% |
-| regulation | 58 | 6.1% |
+| payments | 767 | 71.7% |
+| sportsbook | 127 | 11.9% |
+| crypto-casinos | 115 | 10.7% |
+| regulation | 61 | 5.7% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2024-Q2 | 3 |
 | 2023-Q4 | 159 |
 
-## Latest Indexed Releases (Top 20 of 951)
+## Latest Indexed Releases (Top 20 of 1,070)
 - [XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment](https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/index.md)
 - [Will Flare’s FXRP update change how holders get their XRP back?](https://cryptocasinomedia.com/press-releases/will-flares-fxrp-update-change-how-holders-get-their-xrp-back-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/will-flares-fxrp-update-change-how-holders-get-their-xrp-back-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/will-flares-fxrp-update-change-how-holders-get-their-xrp-back-2026/index.md)
 - [XRP Bulls vs Bears: One Analyst Warns of New Lows, Another Says the Bottom Is Already In](https://cryptocasinomedia.com/press-releases/xrp-bulls-vs-bears-one-analyst-warns-of-new-lows-another-says-the-bottom-is-al-2026/) (2026-11-30 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-bulls-vs-bears-one-analyst-warns-of-new-lows-another-says-the-bottom-is-al-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-bulls-vs-bears-one-analyst-warns-of-new-lows-another-says-the-bottom-is-al-2026/index.md)

@@ -12,9 +12,9 @@
       "https://www.wikidata.org/wiki/Q111941279"
     ]
   },
-  "updatedAt": "2026-12-11T15:20:11Z",
-  "totalCorpusArticles": 40016,
-  "mentionCount": 5,
+  "updatedAt": "2026-12-11T19:58:19Z",
+  "totalCorpusArticles": 45016,
+  "mentionCount": 6,
   "corpusSharePct": 0.01,
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -29,6 +29,10 @@
     {
       "category": "regulation",
       "count": 1
+    },
+    {
+      "category": "payments",
+      "count": 1
     }
   ],
   "quarterlyVelocity": [
@@ -39,6 +43,10 @@
     {
       "quarter": "2026-Q2",
       "count": 2
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 1
     },
     {
       "quarter": "2021-Q1",
@@ -57,16 +65,20 @@
     {
       "source": "CryptoCasinoMedia Legal Desk",
       "count": 1
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 1
     }
   ],
   "faq": [
     {
       "question": "How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Stake across its 40,016-article corpus (0.01% share), spanning 2021-01-20 through 2026-08-11."
+      "answer": "CryptoCasinoMedia tracks 6 unique news articles and press releases mentioning Stake across its 45,016-article corpus (0.01% share), spanning 2021-01-20 through 2026-08-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Stake?",
-      "answer": "Across indexed coverage, Stake (Crypto Casino & Sportsbook) appears most heavily in sportsbook (4), regulation (1)."
+      "answer": "Across indexed coverage, Stake (Crypto Casino & Sportsbook) appears most heavily in sportsbook (4), regulation (1), payments (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Stake?",
@@ -103,6 +115,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/stake-f1-partnership-sportsbook-expansion-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/stake-f1-partnership-sportsbook-expansion-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/stake-f1-partnership-sportsbook-expansion-2026/index.md"
+    },
+    {
+      "title": "Twitch Reveals When it Will Ban Crypto Gambling Livestreams",
+      "slug": "twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022",
+      "publishedAt": "2022-09-21T16:34:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/index.md"
     },
     {
       "title": "Stake.com targets LatAm and Asian markets with UFC partnership",

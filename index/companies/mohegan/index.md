@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mohegan/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mohegan/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mohegan/
-- **Indexed Coverage**: 55 articles (0.14% of 40,016-article corpus, 2020-01-22 to 2026-11-24)
+- **Indexed Coverage**: 59 articles (0.13% of 45,016-article corpus, 2020-01-03 to 2026-11-24)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://mohegangaming.com, https://www.wikidata.org/wiki/Q6893787
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Mohegan Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Mohegan Gaming across its 40,016-article corpus (0.14% share), spanning 2020-01-22 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Mohegan Gaming?** Across indexed coverage, Mohegan Gaming (Tribal & International Casino Operator) appears most heavily in crypto-casinos (23), sportsbook (22), regulation (5).
+- **How frequently is Mohegan Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning Mohegan Gaming across its 45,016-article corpus (0.13% share), spanning 2020-01-03 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Mohegan Gaming?** Across indexed coverage, Mohegan Gaming (Tribal & International Casino Operator) appears most heavily in crypto-casinos (24), sportsbook (23), regulation (7).
 - **What is the latest indexed announcement involving Mohegan Gaming?** The most recent indexed release (2026-11-24) is "Mohegan Resorts Across North America Heat Up Summer 2026 with Hot Summer Fun", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 23 | 41.8% |
-| sportsbook | 22 | 40.0% |
-| regulation | 5 | 9.1% |
-| payments | 4 | 7.3% |
-| sweepstakes | 1 | 1.8% |
+| crypto-casinos | 24 | 40.7% |
+| sportsbook | 23 | 39.0% |
+| regulation | 7 | 11.9% |
+| payments | 4 | 6.8% |
+| sweepstakes | 1 | 1.7% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2025-Q1 | 8 |
 | 2023-Q2 | 3 |
 
-## Latest Indexed Releases (Top 20 of 55)
+## Latest Indexed Releases (Top 20 of 59)
 - [Mohegan Resorts Across North America Heat Up Summer 2026 with Hot Summer Fun](https://cryptocasinomedia.com/press-releases/mohegan-resorts-across-north-america-heat-up-summer-2026-with-hot-summer-fun-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mohegan-resorts-across-north-america-heat-up-summer-2026-with-hot-summer-fun-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mohegan-resorts-across-north-america-heat-up-summer-2026-with-hot-summer-fun-2026/index.md)
 - [Countdown to Cheer Returns to Mohegan Sun with a Month of Holiday Magic, Entertainment and Festive Experiences](https://cryptocasinomedia.com/press-releases/countdown-to-cheer-returns-to-mohegan-sun-with-a-month-of-holiday-magic-entertai-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/countdown-to-cheer-returns-to-mohegan-sun-with-a-month-of-holiday-magic-entertai-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/countdown-to-cheer-returns-to-mohegan-sun-with-a-month-of-holiday-magic-entertai-2026/index.md)
 - [Mohegan Sun Announces Special Red-Carpet Event & 30th Birthday Party Hosted by DJ Cassidy, Featuring Kyle Cooke, Teresa Giudice, Erin Lichy & More](https://cryptocasinomedia.com/press-releases/mohegan-sun-announces-special-red-carpet-event-30th-birthday-party-hosted-by-dj-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mohegan-sun-announces-special-red-carpet-event-30th-birthday-party-hosted-by-dj-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mohegan-sun-announces-special-red-carpet-event-30th-birthday-party-hosted-by-dj-2026/index.md)

@@ -3,18 +3,18 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv
-- **Sample Size**: 40,016 articles + 51 US jurisdictions (updated 2026-12-11T15:19:57Z)
+- **Sample Size**: 45,016 articles + 51 US jurisdictions (updated 2026-12-11T19:58:03Z)
 
 ## Sweepstakes Enforcement & Coverage Signals
 | Signal | Mentions | Share (%) |
 | --- | --- | --- |
-| Sweepstakes Casino / Social Casino | 325 | 0.81% |
-| Cease & Desist / AG Enforcement | 54 | 0.13% |
-| Sweepstakes Ban Legislation | 167 | 0.42% |
-| VGW / Chumba / Luckyland | 56 | 0.14% |
+| Sweepstakes Casino / Social Casino | 328 | 0.73% |
+| Cease & Desist / AG Enforcement | 58 | 0.13% |
+| Sweepstakes Ban Legislation | 167 | 0.37% |
+| VGW / Chumba / Luckyland | 56 | 0.12% |
 | Stake.us | 16 | 0.04% |
 | High 5 / McLuck / Pulsz | 5 | 0.01% |
-| SPGA / Industry Coalition | 11 | 0.03% |
+| SPGA / Industry Coalition | 11 | 0.02% |
 
 ## US 51-State Sweepstakes Legal Matrix
 | State | Code | Sweepstakes Status | Online Casino |

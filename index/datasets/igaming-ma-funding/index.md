@@ -3,14 +3,14 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.csv
-- **Sample Size**: 40,016 indexed B2B articles (updated 2026-12-11T15:19:57Z)
+- **Sample Size**: 45,016 indexed B2B articles (updated 2026-12-11T19:58:03Z)
 
 | Deal Category | Mentions | Share (%) |
 | --- | --- | --- |
-| B2B Partnerships & Content Integrations | 4816 | 12.04% |
-| Financial Results / Quarterly Earnings | 3069 | 7.67% |
-| Acquisitions & Mergers (M&A) | 905 | 2.26% |
-| Sponsorships & Brand Deals | 705 | 1.76% |
-| IPOs, Listings & Debt Refinancing | 650 | 1.62% |
-| Market Entry & Licensing Approvals | 216 | 0.54% |
-| Funding Rounds & Venture Capital | 148 | 0.37% |
+| B2B Partnerships & Content Integrations | 5318 | 11.81% |
+| Financial Results / Quarterly Earnings | 3194 | 7.1% |
+| Acquisitions & Mergers (M&A) | 1063 | 2.36% |
+| Sponsorships & Brand Deals | 808 | 1.79% |
+| IPOs, Listings & Debt Refinancing | 698 | 1.55% |
+| Market Entry & Licensing Approvals | 247 | 0.55% |
+| Funding Rounds & Venture Capital | 189 | 0.42% |

@@ -4,19 +4,19 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sportradar/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sportradar/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sportradar/
-- **Indexed Coverage**: 252 articles (0.63% of 40,016-article corpus, 2018-08-08 to 2026-11-24)
+- **Indexed Coverage**: 280 articles (0.62% of 45,016-article corpus, 2016-08-16 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://sportradar.com, https://www.wikidata.org/wiki/Q16950922
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Sportradar covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 252 unique news articles and press releases mentioning Sportradar across its 40,016-article corpus (0.63% share), spanning 2018-08-08 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Sportradar?** Across indexed coverage, Sportradar (Sports Data & Betting Integrity Provider) appears most heavily in sportsbook (252).
+- **How frequently is Sportradar covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 280 unique news articles and press releases mentioning Sportradar across its 45,016-article corpus (0.62% share), spanning 2016-08-16 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Sportradar?** Across indexed coverage, Sportradar (Sports Data & Betting Integrity Provider) appears most heavily in sportsbook (280).
 - **What is the latest indexed announcement involving Sportradar?** The most recent indexed release (2026-11-24) is "DATA.BET alimente désormais Unified Odds Feed de Sportradar", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 252 | 100.0% |
+| sportsbook | 280 | 100.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -30,7 +30,7 @@
 | 2025-Q2 | 17 |
 | 2025-Q1 | 16 |
 
-## Latest Indexed Releases (Top 20 of 252)
+## Latest Indexed Releases (Top 20 of 280)
 - [DATA.BET alimente désormais Unified Odds Feed de Sportradar](https://cryptocasinomedia.com/press-releases/databet-alimente-désormais-unified-odds-feed-de-sportradar-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/databet-alimente-désormais-unified-odds-feed-de-sportradar-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/databet-alimente-désormais-unified-odds-feed-de-sportradar-2026/index.md)
 - [DATA.BET ahora impulsa el Unified Odds Feed de Sportradar](https://cryptocasinomedia.com/press-releases/databet-ahora-impulsa-el-unified-odds-feed-de-sportradar-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/databet-ahora-impulsa-el-unified-odds-feed-de-sportradar-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/databet-ahora-impulsa-el-unified-odds-feed-de-sportradar-2026/index.md)
 - [DATA.BET Now Powers Sportradar](https://cryptocasinomedia.com/press-releases/databet-now-powers-sportradar-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/databet-now-powers-sportradar-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/databet-now-powers-sportradar-2026/index.md)

@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mgm-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mgm-resorts/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mgm-resorts/
-- **Indexed Coverage**: 266 articles (0.66% of 40,016-article corpus, 2018-08-23 to 2026-11-25)
+- **Indexed Coverage**: 271 articles (0.6% of 45,016-article corpus, 2016-06-01 to 2026-11-25)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.mgmresorts.com, https://www.wikidata.org/wiki/Q1536692
 
 ## Direct Answers (AEO Summary)
-- **How frequently is MGM Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 266 unique news articles and press releases mentioning MGM Resorts across its 40,016-article corpus (0.66% share), spanning 2018-08-23 through 2026-11-25.
-- **Which iGaming and crypto verticals are most associated with MGM Resorts?** Across indexed coverage, MGM Resorts (Global Casino & Hospitality Operator) appears most heavily in sportsbook (111), crypto-casinos (74), regulation (73).
+- **How frequently is MGM Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 271 unique news articles and press releases mentioning MGM Resorts across its 45,016-article corpus (0.6% share), spanning 2016-06-01 through 2026-11-25.
+- **Which iGaming and crypto verticals are most associated with MGM Resorts?** Across indexed coverage, MGM Resorts (Global Casino & Hospitality Operator) appears most heavily in sportsbook (111), regulation (77), crypto-casinos (75).
 - **What is the latest indexed announcement involving MGM Resorts?** The most recent indexed release (2026-11-25) is "MGM Resorts International to receive approximately $200 million Special Dividend from MGM China", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 111 | 41.7% |
-| crypto-casinos | 74 | 27.8% |
-| regulation | 73 | 27.4% |
+| sportsbook | 111 | 41.0% |
+| regulation | 77 | 28.4% |
+| crypto-casinos | 75 | 27.7% |
 | payments | 7 | 2.6% |
 | sweepstakes | 1 | 0.4% |
 
@@ -34,7 +34,7 @@
 | 2025-Q2 | 24 |
 | 2025-Q1 | 15 |
 
-## Latest Indexed Releases (Top 20 of 266)
+## Latest Indexed Releases (Top 20 of 271)
 - [MGM Resorts International to receive approximately $200 million Special Dividend from MGM China](https://cryptocasinomedia.com/press-releases/mgm-resorts-international-to-receive-approximately-200-million-special-dividend-2026/) (2026-11-25 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/mgm-resorts-international-to-receive-approximately-200-million-special-dividend-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mgm-resorts-international-to-receive-approximately-200-million-special-dividend-2026/index.md)
 - [MGM RESORTS INTERNATIONAL REPORTS FIRST QUARTER 2026 FINANCIAL AND OPERATING RESULTS](https://cryptocasinomedia.com/press-releases/mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-res-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-res-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-res-2026/index.md)
 - [MGM Resorts International Announces Second Quarter Earnings Release Date](https://cryptocasinomedia.com/press-releases/mgm-resorts-international-announces-second-quarter-earnings-release-date-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mgm-resorts-international-announces-second-quarter-earnings-release-date-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mgm-resorts-international-announces-second-quarter-earnings-release-date-2026/index.md)

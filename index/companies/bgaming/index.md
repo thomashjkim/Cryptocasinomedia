@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bgaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bgaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bgaming/
-- **Indexed Coverage**: 85 articles (0.21% of 40,016-article corpus, 2018-08-31 to 2026-10-19)
+- **Indexed Coverage**: 85 articles (0.19% of 45,016-article corpus, 2018-08-31 to 2026-10-19)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://bgaming.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BGaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 85 unique news articles and press releases mentioning BGaming across its 40,016-article corpus (0.21% share), spanning 2018-08-31 through 2026-10-19.
+- **How frequently is BGaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 85 unique news articles and press releases mentioning BGaming across its 45,016-article corpus (0.19% share), spanning 2018-08-31 through 2026-10-19.
 - **Which iGaming and crypto verticals are most associated with BGaming?** Across indexed coverage, BGaming (Crypto-Friendly Provably Fair Game Studio) appears most heavily in crypto-casinos (44), sportsbook (21), regulation (16).
 - **What is the latest indexed announcement involving BGaming?** The most recent indexed release (2026-10-19) is "BGaming expands in Peru through LaFija.com partnership", available in HTML, structured data.json, and index.md formats.
 

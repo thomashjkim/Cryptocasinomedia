@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betano-kaizen/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betano-kaizen/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betano-kaizen/
-- **Indexed Coverage**: 71 articles (0.18% of 40,016-article corpus, 2018-09-24 to 2026-10-14)
+- **Indexed Coverage**: 73 articles (0.16% of 45,016-article corpus, 2016-06-07 to 2026-10-14)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.kaizengaming.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kaizen Gaming (Betano) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 71 unique news articles and press releases mentioning Kaizen Gaming (Betano) across its 40,016-article corpus (0.18% share), spanning 2018-09-24 through 2026-10-14.
-- **Which iGaming and crypto verticals are most associated with Kaizen Gaming (Betano)?** Across indexed coverage, Kaizen Gaming (Betano) (Global Sportsbook & Online Casino Operator) appears most heavily in sportsbook (50), crypto-casinos (14), regulation (7).
+- **How frequently is Kaizen Gaming (Betano) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 73 unique news articles and press releases mentioning Kaizen Gaming (Betano) across its 45,016-article corpus (0.16% share), spanning 2016-06-07 through 2026-10-14.
+- **Which iGaming and crypto verticals are most associated with Kaizen Gaming (Betano)?** Across indexed coverage, Kaizen Gaming (Betano) (Global Sportsbook & Online Casino Operator) appears most heavily in sportsbook (51), crypto-casinos (14), regulation (8).
 - **What is the latest indexed announcement involving Kaizen Gaming (Betano)?** The most recent indexed release (2026-10-14) is "Kaizen Gaming makes pledge to Brazilian staff as it affirms it “remains committed” to country", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 50 | 70.4% |
-| crypto-casinos | 14 | 19.7% |
-| regulation | 7 | 9.9% |
+| sportsbook | 51 | 69.9% |
+| crypto-casinos | 14 | 19.2% |
+| regulation | 8 | 11.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -32,7 +32,7 @@
 | 2025-Q2 | 10 |
 | 2025-Q1 | 4 |
 
-## Latest Indexed Releases (Top 20 of 71)
+## Latest Indexed Releases (Top 20 of 73)
 - [Kaizen Gaming makes pledge to Brazilian staff as it affirms it “remains committed” to country](https://cryptocasinomedia.com/press-releases/kaizen-gaming-makes-pledge-to-brazilian-staff-as-it-affirms-it-remains-committ-2026/) (2026-10-14 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kaizen-gaming-makes-pledge-to-brazilian-staff-as-it-affirms-it-remains-committ-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kaizen-gaming-makes-pledge-to-brazilian-staff-as-it-affirms-it-remains-committ-2026/index.md)
 - [UEFA extends Betano sponsorship deal to cover Euro 2028](https://cryptocasinomedia.com/press-releases/uefa-extends-betano-sponsorship-deal-to-cover-euro-2028/) (2026-10-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/uefa-extends-betano-sponsorship-deal-to-cover-euro-2028/data.json) · [MD](https://cryptocasinomedia.com/press-releases/uefa-extends-betano-sponsorship-deal-to-cover-euro-2028/index.md)
 - [Betano renews long-standing UEFA deal to cover 2028 Euros](https://cryptocasinomedia.com/press-releases/betano-renews-long-standing-uefa-deal-to-cover-2028-euros-2026/) (2026-10-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/betano-renews-long-standing-uefa-deal-to-cover-2028-euros-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betano-renews-long-standing-uefa-deal-to-cover-2028-euros-2026/index.md)

@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/underdog-fantasy/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/underdog-fantasy/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/underdog-fantasy/
-- **Indexed Coverage**: 5 articles (0.01% of 40,016-article corpus, 2025-03-17 to 2025-07-17)
+- **Indexed Coverage**: 5 articles (0.01% of 45,016-article corpus, 2025-03-17 to 2025-07-17)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://underdogfantasy.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Underdog covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Underdog across its 40,016-article corpus (0.01% share), spanning 2025-03-17 through 2025-07-17.
+- **How frequently is Underdog covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Underdog across its 45,016-article corpus (0.01% share), spanning 2025-03-17 through 2025-07-17.
 - **Which iGaming and crypto verticals are most associated with Underdog?** Across indexed coverage, Underdog (US Fantasy Sports & Sportsbook Operator) appears most heavily in sportsbook (5).
 - **What is the latest indexed announcement involving Underdog?** The most recent indexed release (2025-07-17) is "Underdog Fantasy Shifts to Peer-to-Peer Format in California Following AG Opinion on DFS", available in HTML, structured data.json, and index.md formats.
 

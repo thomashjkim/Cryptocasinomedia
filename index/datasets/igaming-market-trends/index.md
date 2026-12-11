@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-market-trends/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv
-- **Sample Size**: 40,016 unique B2B articles (updated 2026-12-11T15:19:57Z)
+- **Sample Size**: 45,016 unique B2B articles (updated 2026-12-11T19:58:03Z)
 
 ## Last 12 Months by Vertical
 | Month | Total | Sportsbook | Crypto Casinos | Regulation | Payments | Sweepstakes |
@@ -24,18 +24,18 @@
 ## Top 15 Topics
 | Topic | Tagged Articles |
 | --- | --- |
-| Market Intelligence | 22452 |
-| Sportsbook | 14883 |
-| Sports Betting | 14465 |
-| Payments | 9826 |
-| Settlement | 9811 |
-| Crypto Infrastructure | 9207 |
-| Crypto Casinos | 7727 |
-| iGaming | 7688 |
-| Compliance | 7462 |
-| Regulation | 7081 |
-| Licensing | 7057 |
+| Market Intelligence | 24729 |
+| Sportsbook | 16669 |
+| Sports Betting | 16251 |
+| Payments | 12184 |
+| Settlement | 12169 |
+| Crypto Infrastructure | 11565 |
+| Crypto Casinos | 8218 |
+| iGaming | 8179 |
+| Compliance | 7827 |
+| Regulation | 7439 |
+| Licensing | 7415 |
 | Web3 Infrastructure | 606 |
+| Sweepstakes | 406 |
 | Micro-Betting | 404 |
-| Sweepstakes | 399 |
-| Social Gaming | 389 |
+| Social Gaming | 396 |

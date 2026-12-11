@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kambi/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kambi/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/kambi/
-- **Indexed Coverage**: 202 articles (0.5% of 40,016-article corpus, 2018-08-29 to 2026-11-12)
+- **Indexed Coverage**: 217 articles (0.48% of 45,016-article corpus, 2016-06-02 to 2026-11-12)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.kambi.com, https://www.wikidata.org/wiki/Q28135484
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kambi Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 202 unique news articles and press releases mentioning Kambi Group across its 40,016-article corpus (0.5% share), spanning 2018-08-29 through 2026-11-12.
-- **Which iGaming and crypto verticals are most associated with Kambi Group?** Across indexed coverage, Kambi Group (B2B Sportsbook Technology Provider) appears most heavily in sportsbook (175), crypto-casinos (18), regulation (9).
+- **How frequently is Kambi Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 217 unique news articles and press releases mentioning Kambi Group across its 45,016-article corpus (0.48% share), spanning 2016-06-02 through 2026-11-12.
+- **Which iGaming and crypto verticals are most associated with Kambi Group?** Across indexed coverage, Kambi Group (B2B Sportsbook Technology Provider) appears most heavily in sportsbook (190), crypto-casinos (18), regulation (9).
 - **What is the latest indexed announcement involving Kambi Group?** The most recent indexed release (2026-11-12) is "Kambi discusses its landmark agreement with Allwyn", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 175 | 86.6% |
-| crypto-casinos | 18 | 8.9% |
-| regulation | 9 | 4.5% |
+| sportsbook | 190 | 87.6% |
+| crypto-casinos | 18 | 8.3% |
+| regulation | 9 | 4.1% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -32,7 +32,7 @@
 | 2025-Q2 | 6 |
 | 2025-Q1 | 19 |
 
-## Latest Indexed Releases (Top 20 of 202)
+## Latest Indexed Releases (Top 20 of 217)
 - [Kambi discusses its landmark agreement with Allwyn](https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/) (2026-11-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/index.md)
 - [Allwyn’s partners with Kambi to step up sportsbook technology game](https://cryptocasinomedia.com/press-releases/allwyns-partners-with-kambi-to-step-up-sportsbook-technology-game-2026/) (2026-11-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/allwyns-partners-with-kambi-to-step-up-sportsbook-technology-game-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/allwyns-partners-with-kambi-to-step-up-sportsbook-technology-game-2026/index.md)
 - [Kambi to power Allwyn’s sportsbook technology consolidation in source code licensing agreement](https://cryptocasinomedia.com/press-releases/kambi-to-power-allwyns-sportsbook-technology-consolidation-in-source-code-lice-2026/) (2026-11-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kambi-to-power-allwyns-sportsbook-technology-consolidation-in-source-code-lice-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kambi-to-power-allwyns-sportsbook-technology-consolidation-in-source-code-lice-2026/index.md)

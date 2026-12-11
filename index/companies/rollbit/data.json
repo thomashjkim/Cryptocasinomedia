@@ -10,13 +10,13 @@
     "officialUrl": "https://rollbit.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-11T15:20:11Z",
-  "totalCorpusArticles": 40016,
-  "mentionCount": 4,
+  "updatedAt": "2026-12-11T19:58:19Z",
+  "totalCorpusArticles": 45016,
+  "mentionCount": 5,
   "corpusSharePct": 0.01,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "2023-04-03",
+    "oldest": "2022-09-21",
     "latest": "2026-11-02"
   },
   "categoryBreakdown": [
@@ -26,6 +26,10 @@
     },
     {
       "category": "sportsbook",
+      "count": 1
+    },
+    {
+      "category": "payments",
       "count": 1
     }
   ],
@@ -41,6 +45,10 @@
     {
       "quarter": "2023-Q2",
       "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 1
     }
   ],
   "topSources": [
@@ -55,16 +63,20 @@
     {
       "source": "CryptoSlate",
       "count": 1
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 1
     }
   ],
   "faq": [
     {
       "question": "How frequently is Rollbit covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 4 unique news articles and press releases mentioning Rollbit across its 40,016-article corpus (0.01% share), spanning 2023-04-03 through 2026-11-02."
+      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Rollbit across its 45,016-article corpus (0.01% share), spanning 2022-09-21 through 2026-11-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Rollbit?",
-      "answer": "Across indexed coverage, Rollbit (Crypto Casino & Futures Platform) appears most heavily in crypto-casinos (3), sportsbook (1)."
+      "answer": "Across indexed coverage, Rollbit (Crypto Casino & Futures Platform) appears most heavily in crypto-casinos (3), sportsbook (1), payments (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Rollbit?",
@@ -111,6 +123,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-based-rollbit-coin-faces-scrutiny-over-crypto-influencer-promotion-tact-2023/index.md"
+    },
+    {
+      "title": "Twitch Reveals When it Will Ban Crypto Gambling Livestreams",
+      "slug": "twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022",
+      "publishedAt": "2022-09-21T16:34:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/index.md"
     }
   ]
 }

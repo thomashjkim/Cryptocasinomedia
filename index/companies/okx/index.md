@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/okx/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/okx/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/okx/
-- **Indexed Coverage**: 29 articles (0.07% of 40,016-article corpus, 2023-01-10 to 2026-11-25)
+- **Indexed Coverage**: 34 articles (0.08% of 45,016-article corpus, 2022-11-10 to 2026-11-25)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.okx.com, https://www.wikidata.org/wiki/Q55627282
 
 ## Direct Answers (AEO Summary)
-- **How frequently is OKX covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning OKX across its 40,016-article corpus (0.07% share), spanning 2023-01-10 through 2026-11-25.
-- **Which iGaming and crypto verticals are most associated with OKX?** Across indexed coverage, OKX (Global Crypto Exchange & Web3 Wallet) appears most heavily in payments (24), sportsbook (5).
+- **How frequently is OKX covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 34 unique news articles and press releases mentioning OKX across its 45,016-article corpus (0.08% share), spanning 2022-11-10 through 2026-11-25.
+- **Which iGaming and crypto verticals are most associated with OKX?** Across indexed coverage, OKX (Global Crypto Exchange & Web3 Wallet) appears most heavily in payments (28), sportsbook (6).
 - **What is the latest indexed announcement involving OKX?** The most recent indexed release (2026-11-25) is "OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 24 | 82.8% |
-| sportsbook | 5 | 17.2% |
+| payments | 28 | 82.4% |
+| sportsbook | 6 | 17.6% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -29,8 +29,9 @@
 | 2023-Q3 | 2 |
 | 2023-Q2 | 1 |
 | 2023-Q1 | 9 |
+| 2022-Q4 | 5 |
 
-## Latest Indexed Releases (Top 20 of 29)
+## Latest Indexed Releases (Top 20 of 34)
 - [OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/) (2026-11-25 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/index.md)
 - [CZ Says Bitcoin Crash Is a Mystery, but OKX Founder Accuses Him of Evading Responsibility](https://cryptocasinomedia.com/press-releases/cz-says-bitcoin-crash-is-a-mystery-but-okx-founder-accuses-him-of-evading-resp-2026/) (2026-11-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cz-says-bitcoin-crash-is-a-mystery-but-okx-founder-accuses-him-of-evading-resp-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cz-says-bitcoin-crash-is-a-mystery-but-okx-founder-accuses-him-of-evading-resp-2026/index.md)
 - [Any Bitcoin recovery faces a cash problem as Binance’s stablecoins fall to $32 billion](https://cryptocasinomedia.com/press-releases/any-bitcoin-recovery-faces-a-cash-problem-as-binances-stablecoins-fall-to-32-b-2026/) (2026-11-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/any-bitcoin-recovery-faces-a-cash-problem-as-binances-stablecoins-fall-to-32-b-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/any-bitcoin-recovery-faces-a-cash-problem-as-binances-stablecoins-fall-to-32-b-2026/index.md)

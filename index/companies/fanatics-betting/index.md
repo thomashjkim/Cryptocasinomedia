@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fanatics-betting/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fanatics-betting/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/fanatics-betting/
-- **Indexed Coverage**: 18 articles (0.04% of 40,016-article corpus, 2023-03-29 to 2026-09-03)
+- **Indexed Coverage**: 18 articles (0.04% of 45,016-article corpus, 2023-03-29 to 2026-09-03)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://sportsbook.fanatics.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Fanatics Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 40,016-article corpus (0.04% share), spanning 2023-03-29 through 2026-09-03.
+- **How frequently is Fanatics Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 45,016-article corpus (0.04% share), spanning 2023-03-29 through 2026-09-03.
 - **Which iGaming and crypto verticals are most associated with Fanatics Betting & Gaming?** Across indexed coverage, Fanatics Betting & Gaming (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (12), crypto-casinos (4), regulation (2).
 - **What is the latest indexed announcement involving Fanatics Betting & Gaming?** The most recent indexed release (2026-09-03) is "Fanatics Fined $20K by Colorado for Pinging Self-Excluded Gambler. Stakeholders Say Size Doesn’t Matter", available in HTML, structured data.json, and index.md formats.
 

@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/softswiss/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/softswiss/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/softswiss/
-- **Indexed Coverage**: 266 articles (0.66% of 40,016-article corpus, 2020-03-24 to 2026-11-24)
+- **Indexed Coverage**: 267 articles (0.59% of 45,016-article corpus, 2020-03-24 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.softswiss.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is SOFTSWISS covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 266 unique news articles and press releases mentioning SOFTSWISS across its 40,016-article corpus (0.66% share), spanning 2020-03-24 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with SOFTSWISS?** Across indexed coverage, SOFTSWISS (Crypto Casino Platform & Aggregator) appears most heavily in sportsbook (97), crypto-casinos (74), regulation (63).
+- **How frequently is SOFTSWISS covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 267 unique news articles and press releases mentioning SOFTSWISS across its 45,016-article corpus (0.59% share), spanning 2020-03-24 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with SOFTSWISS?** Across indexed coverage, SOFTSWISS (Crypto Casino Platform & Aggregator) appears most heavily in sportsbook (98), crypto-casinos (74), regulation (63).
 - **What is the latest indexed announcement involving SOFTSWISS?** The most recent indexed release (2026-11-24) is "Una empresa tecnológica global abre su infraestructura de mercado de predicciones a empresas de todo el mundo", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 97 | 36.5% |
-| crypto-casinos | 74 | 27.8% |
-| regulation | 63 | 23.7% |
+| sportsbook | 98 | 36.7% |
+| crypto-casinos | 74 | 27.7% |
+| regulation | 63 | 23.6% |
 | payments | 32 | 12.0% |
 
 ## Quarterly Velocity
@@ -33,7 +33,7 @@
 | 2025-Q1 | 2 |
 | 2024-Q4 | 9 |
 
-## Latest Indexed Releases (Top 20 of 266)
+## Latest Indexed Releases (Top 20 of 267)
 - [Una empresa tecnológica global abre su infraestructura de mercado de predicciones a empresas de todo el mundo](https://cryptocasinomedia.com/press-releases/una-empresa-tecnológica-global-abre-su-infraestructura-de-mercado-de-prediccione-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/una-empresa-tecnológica-global-abre-su-infraestructura-de-mercado-de-prediccione-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/una-empresa-tecnológica-global-abre-su-infraestructura-de-mercado-de-prediccione-2026/index.md)
 - [SOFTSWISS Live Panel: “Brazil’s wake-up call for LatAm”](https://cryptocasinomedia.com/press-releases/softswiss-live-panel-brazils-wake-up-call-for-latam-2026/) (2026-11-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/softswiss-live-panel-brazils-wake-up-call-for-latam-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/softswiss-live-panel-brazils-wake-up-call-for-latam-2026/index.md)
 - [SOFTSWISS: Three ways to simplify regulated market entry](https://cryptocasinomedia.com/press-releases/softswiss-three-ways-to-simplify-regulated-market-entry-2026/) (2026-11-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/softswiss-three-ways-to-simplify-regulated-market-entry-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/softswiss-three-ways-to-simplify-regulated-market-entry-2026/index.md)

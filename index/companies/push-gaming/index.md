@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/push-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/push-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/push-gaming/
-- **Indexed Coverage**: 24 articles (0.06% of 40,016-article corpus, 2020-03-17 to 2025-06-09)
+- **Indexed Coverage**: 24 articles (0.05% of 45,016-article corpus, 2020-03-17 to 2025-06-09)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.pushgaming.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Push Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Push Gaming across its 40,016-article corpus (0.06% share), spanning 2020-03-17 through 2025-06-09.
+- **How frequently is Push Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Push Gaming across its 45,016-article corpus (0.05% share), spanning 2020-03-17 through 2025-06-09.
 - **Which iGaming and crypto verticals are most associated with Push Gaming?** Across indexed coverage, Push Gaming (Mobile-First iGaming Slot Developer) appears most heavily in crypto-casinos (14), sportsbook (6), regulation (3).
 - **What is the latest indexed announcement involving Push Gaming?** The most recent indexed release (2025-06-09) is "Weekend Report: FanDuel bans user for heckling Olympian, Push Gaming in US, Veikkaus extends Finnish football deal", available in HTML, structured data.json, and index.md formats.
 

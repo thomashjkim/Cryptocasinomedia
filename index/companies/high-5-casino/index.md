@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/high-5-casino/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/high-5-casino/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/high-5-casino/
-- **Indexed Coverage**: 12 articles (0.03% of 40,016-article corpus, 2019-02-14 to 2025-08-18)
+- **Indexed Coverage**: 12 articles (0.03% of 45,016-article corpus, 2019-02-14 to 2025-08-18)
 - **Primary Vertical**: sweepstakes
 - **Official / Wikidata**: https://www.high5games.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is High 5 Games / Casino covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning High 5 Games / Casino across its 40,016-article corpus (0.03% share), spanning 2019-02-14 through 2025-08-18.
+- **How frequently is High 5 Games / Casino covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning High 5 Games / Casino across its 45,016-article corpus (0.03% share), spanning 2019-02-14 through 2025-08-18.
 - **Which iGaming and crypto verticals are most associated with High 5 Games / Casino?** Across indexed coverage, High 5 Games / Casino (Social Casino & Slot Content Provider) appears most heavily in sweepstakes (7), sportsbook (2), regulation (2).
 - **What is the latest indexed announcement involving High 5 Games / Casino?** The most recent indexed release (2025-08-18) is "Superior Court Judge Denies High 5 Games Motion to Dismiss Lawsuit in California", available in HTML, structured data.json, and index.md formats.
 

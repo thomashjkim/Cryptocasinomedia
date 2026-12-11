@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/dogecoin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/dogecoin/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/dogecoin/
-- **Indexed Coverage**: 169 articles (0.42% of 40,016-article corpus, 2021-08-19 to 2026-11-24)
+- **Indexed Coverage**: 200 articles (0.44% of 45,016-article corpus, 2019-03-18 to 2026-11-24)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://dogecoin.com, https://www.wikidata.org/wiki/Q15301334
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Dogecoin (DOGE) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 169 unique news articles and press releases mentioning Dogecoin (DOGE) across its 40,016-article corpus (0.42% share), spanning 2021-08-19 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Dogecoin (DOGE)?** Across indexed coverage, Dogecoin (DOGE) (Meme & Retail Crypto Casino Settlement Asset) appears most heavily in payments (117), sportsbook (24), crypto-casinos (16).
+- **How frequently is Dogecoin (DOGE) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Dogecoin (DOGE) across its 45,016-article corpus (0.44% share), spanning 2019-03-18 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Dogecoin (DOGE)?** Across indexed coverage, Dogecoin (DOGE) (Meme & Retail Crypto Casino Settlement Asset) appears most heavily in payments (143), sportsbook (26), crypto-casinos (19).
 - **What is the latest indexed announcement involving Dogecoin (DOGE)?** The most recent indexed release (2026-11-24) is "MEXC Leads SOL and DOGE Market-Price Liquidity in CoinGecko's 2026 CEX Report", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 117 | 69.2% |
-| sportsbook | 24 | 14.2% |
-| crypto-casinos | 16 | 9.5% |
-| regulation | 12 | 7.1% |
+| payments | 143 | 71.5% |
+| sportsbook | 26 | 13.0% |
+| crypto-casinos | 19 | 9.5% |
+| regulation | 12 | 6.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2023-Q4 | 13 |
 | 2023-Q3 | 1 |
 
-## Latest Indexed Releases (Top 20 of 169)
+## Latest Indexed Releases (Top 20 of 200)
 - [MEXC Leads SOL and DOGE Market-Price Liquidity in CoinGecko's 2026 CEX Report](https://cryptocasinomedia.com/press-releases/mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026/index.md)
 - [Dogecoin (DOGE) Flashes a Major Bullish Signal: Big Rebound Ahead?](https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/) (2026-11-21 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/index.md)
 - [Key Shiba Inu (SHIB) Metric Falls to a 5-Year Low: Good News for the Bulls?](https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/) (2026-10-29 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/index.md)

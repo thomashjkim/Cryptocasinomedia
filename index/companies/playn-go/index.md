@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/playn-go/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/playn-go/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/playn-go/
-- **Indexed Coverage**: 156 articles (0.39% of 40,016-article corpus, 2019-02-18 to 2026-11-17)
+- **Indexed Coverage**: 173 articles (0.38% of 45,016-article corpus, 2016-06-27 to 2026-11-17)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.playngo.com, https://www.wikidata.org/wiki/Q28404998
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Play'n GO covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 156 unique news articles and press releases mentioning Play'n GO across its 40,016-article corpus (0.39% share), spanning 2019-02-18 through 2026-11-17.
-- **Which iGaming and crypto verticals are most associated with Play'n GO?** Across indexed coverage, Play'n GO (Global Regulated Online Casino Slot Supplier) appears most heavily in crypto-casinos (100), regulation (32), sportsbook (21).
+- **How frequently is Play'n GO covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 173 unique news articles and press releases mentioning Play'n GO across its 45,016-article corpus (0.38% share), spanning 2016-06-27 through 2026-11-17.
+- **Which iGaming and crypto verticals are most associated with Play'n GO?** Across indexed coverage, Play'n GO (Global Regulated Online Casino Slot Supplier) appears most heavily in crypto-casinos (106), regulation (41), sportsbook (23).
 - **What is the latest indexed announcement involving Play'n GO?** The most recent indexed release (2026-11-17) is "Play’n GO’s new GO Momentum feature ups online user experience", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 100 | 64.1% |
-| regulation | 32 | 20.5% |
-| sportsbook | 21 | 13.5% |
-| payments | 3 | 1.9% |
+| crypto-casinos | 106 | 61.3% |
+| regulation | 41 | 23.7% |
+| sportsbook | 23 | 13.3% |
+| payments | 3 | 1.7% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q1 | 3 |
 | 2023-Q2 | 14 |
 
-## Latest Indexed Releases (Top 20 of 156)
+## Latest Indexed Releases (Top 20 of 173)
 - [Play’n GO’s new GO Momentum feature ups online user experience](https://cryptocasinomedia.com/press-releases/playn-gos-new-go-momentum-feature-ups-online-user-experience-2026/) (2026-11-17 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/playn-gos-new-go-momentum-feature-ups-online-user-experience-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playn-gos-new-go-momentum-feature-ups-online-user-experience-2026/index.md)
 - [Play’n Go launches Wrappin’ Christmas Gold slots](https://cryptocasinomedia.com/press-releases/playn-go-launches-wrappin-christmas-gold-slots-2026/) (2026-11-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/playn-go-launches-wrappin-christmas-gold-slots-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playn-go-launches-wrappin-christmas-gold-slots-2026/index.md)
 - [Play’n GO brings Khufu back for Wrappin’ Christmas Gold](https://cryptocasinomedia.com/press-releases/playn-go-brings-khufu-back-for-wrappin-christmas-gold-2026/) (2026-11-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/playn-go-brings-khufu-back-for-wrappin-christmas-gold-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playn-go-brings-khufu-back-for-wrappin-christmas-gold-2026/index.md)

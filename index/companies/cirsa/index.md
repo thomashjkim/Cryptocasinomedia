@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/cirsa/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cirsa/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/cirsa/
-- **Indexed Coverage**: 54 articles (0.13% of 40,016-article corpus, 2018-08-20 to 2026-11-05)
+- **Indexed Coverage**: 54 articles (0.12% of 45,016-article corpus, 2018-08-20 to 2026-11-05)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.cirsa.com, https://www.wikidata.org/wiki/Q5737422
 
 ## Direct Answers (AEO Summary)
-- **How frequently is CIRSA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 54 unique news articles and press releases mentioning CIRSA across its 40,016-article corpus (0.13% share), spanning 2018-08-20 through 2026-11-05.
+- **How frequently is CIRSA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 54 unique news articles and press releases mentioning CIRSA across its 45,016-article corpus (0.12% share), spanning 2018-08-20 through 2026-11-05.
 - **Which iGaming and crypto verticals are most associated with CIRSA?** Across indexed coverage, CIRSA (Spain, Italy & LatAm Gaming Operator) appears most heavily in sportsbook (23), crypto-casinos (21), regulation (8).
 - **What is the latest indexed announcement involving CIRSA?** The most recent indexed release (2026-11-05) is "Cirsa targets upper end of 2026 guidance as Lottomatica merger advances", available in HTML, structured data.json, and index.md formats.
 

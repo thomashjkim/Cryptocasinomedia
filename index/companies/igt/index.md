@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/igt/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/igt/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/igt/
-- **Indexed Coverage**: 193 articles (0.48% of 40,016-article corpus, 2018-09-18 to 2026-12-09)
+- **Indexed Coverage**: 205 articles (0.46% of 45,016-article corpus, 2016-05-26 to 2026-12-09)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.igt.com, https://www.wikidata.org/wiki/Q1666564
 
 ## Direct Answers (AEO Summary)
-- **How frequently is IGT covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 193 unique news articles and press releases mentioning IGT across its 40,016-article corpus (0.48% share), spanning 2018-09-18 through 2026-12-09.
-- **Which iGaming and crypto verticals are most associated with IGT?** Across indexed coverage, IGT (Global Gaming & Lottery Technology Supplier) appears most heavily in crypto-casinos (94), sportsbook (52), regulation (31).
+- **How frequently is IGT covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 205 unique news articles and press releases mentioning IGT across its 45,016-article corpus (0.46% share), spanning 2016-05-26 through 2026-12-09.
+- **Which iGaming and crypto verticals are most associated with IGT?** Across indexed coverage, IGT (Global Gaming & Lottery Technology Supplier) appears most heavily in crypto-casinos (99), sportsbook (53), regulation (36).
 - **What is the latest indexed announcement involving IGT?** The most recent indexed release (2026-12-09) is "IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 94 | 48.7% |
-| sportsbook | 52 | 26.9% |
-| regulation | 31 | 16.1% |
-| payments | 12 | 6.2% |
-| sweepstakes | 4 | 2.1% |
+| crypto-casinos | 99 | 48.3% |
+| sportsbook | 53 | 25.9% |
+| regulation | 36 | 17.6% |
+| payments | 12 | 5.9% |
+| sweepstakes | 5 | 2.4% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2025-Q2 | 14 |
 | 2025-Q1 | 15 |
 
-## Latest Indexed Releases (Top 20 of 193)
+## Latest Indexed Releases (Top 20 of 205)
 - [IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino](https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/) (2026-12-09 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/index.md)
 - [Gaming Industry Veteran Patrick Ramsey Appointed to Board of Directors of IGT Parent](https://cryptocasinomedia.com/press-releases/gaming-industry-veteran-patrick-ramsey-appointed-to-board-of-directors-of-igt-pa-2026/) (2026-11-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/gaming-industry-veteran-patrick-ramsey-appointed-to-board-of-directors-of-igt-pa-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gaming-industry-veteran-patrick-ramsey-appointed-to-board-of-directors-of-igt-pa-2026/index.md)
 - [IGT Unveils New Brand Identity at 2026 Global Gaming Expo](https://cryptocasinomedia.com/press-releases/igt-unveils-new-brand-identity-at-2026-global-gaming-expo-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/igt-unveils-new-brand-identity-at-2026-global-gaming-expo-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/igt-unveils-new-brand-identity-at-2026-global-gaming-expo-2026/index.md)

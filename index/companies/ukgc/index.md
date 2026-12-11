@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ukgc/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ukgc/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ukgc/
-- **Indexed Coverage**: 320 articles (0.8% of 40,016-article corpus, 2018-08-09 to 2026-11-12)
+- **Indexed Coverage**: 337 articles (0.75% of 45,016-article corpus, 2016-06-01 to 2026-11-12)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.gamblingcommission.gov.uk, https://www.wikidata.org/wiki/Q5519621
 
 ## Direct Answers (AEO Summary)
-- **How frequently is UK Gambling Commission (UKGC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 320 unique news articles and press releases mentioning UK Gambling Commission (UKGC) across its 40,016-article corpus (0.8% share), spanning 2018-08-09 through 2026-11-12.
-- **Which iGaming and crypto verticals are most associated with UK Gambling Commission (UKGC)?** Across indexed coverage, UK Gambling Commission (UKGC) (United Kingdom Gambling Regulatory Authority) appears most heavily in regulation (166), sportsbook (124), payments (29).
+- **How frequently is UK Gambling Commission (UKGC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 337 unique news articles and press releases mentioning UK Gambling Commission (UKGC) across its 45,016-article corpus (0.75% share), spanning 2016-06-01 through 2026-11-12.
+- **Which iGaming and crypto verticals are most associated with UK Gambling Commission (UKGC)?** Across indexed coverage, UK Gambling Commission (UKGC) (United Kingdom Gambling Regulatory Authority) appears most heavily in regulation (171), sportsbook (134), payments (31).
 - **What is the latest indexed announcement involving UK Gambling Commission (UKGC)?** The most recent indexed release (2026-11-12) is "UK Gambling Commission reports 74% of youths have never gambled", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| regulation | 166 | 51.9% |
-| sportsbook | 124 | 38.8% |
-| payments | 29 | 9.1% |
+| regulation | 171 | 50.7% |
+| sportsbook | 134 | 39.8% |
+| payments | 31 | 9.2% |
 | press-releases | 1 | 0.3% |
 
 ## Quarterly Velocity
@@ -33,7 +33,7 @@
 | 2025-Q2 | 36 |
 | 2025-Q1 | 35 |
 
-## Latest Indexed Releases (Top 20 of 320)
+## Latest Indexed Releases (Top 20 of 337)
 - [UK Gambling Commission reports 74% of youths have never gambled](https://cryptocasinomedia.com/press-releases/uk-gambling-commission-reports-74-of-youths-have-never-gambled-2026/) (2026-11-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/uk-gambling-commission-reports-74-of-youths-have-never-gambled-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/uk-gambling-commission-reports-74-of-youths-have-never-gambled-2026/index.md)
 - [World Cup attracts new bettors but exposes knowledge gaps](https://cryptocasinomedia.com/press-releases/world-cup-attracts-new-bettors-but-exposes-knowledge-gaps-2026/) (2026-11-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/world-cup-attracts-new-bettors-but-exposes-knowledge-gaps-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/world-cup-attracts-new-bettors-but-exposes-knowledge-gaps-2026/index.md)
 - [Britain Fines Gambling Firms Ten Times More Than New Jersey for Letting Vulnerable Players Bet, Regulatory Study Reveals](https://cryptocasinomedia.com/press-releases/britain-fines-gambling-firms-ten-times-more-than-new-jersey-2026/) (2026-11-11 · press-releases) — [JSON](https://cryptocasinomedia.com/press-releases/britain-fines-gambling-firms-ten-times-more-than-new-jersey-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/britain-fines-gambling-firms-ten-times-more-than-new-jersey-2026/index.md)

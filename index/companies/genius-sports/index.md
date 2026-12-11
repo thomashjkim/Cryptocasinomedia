@@ -4,19 +4,19 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/genius-sports/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/genius-sports/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/genius-sports/
-- **Indexed Coverage**: 124 articles (0.31% of 40,016-article corpus, 2018-09-07 to 2026-11-23)
+- **Indexed Coverage**: 131 articles (0.29% of 45,016-article corpus, 2016-05-27 to 2026-11-23)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.geniussports.com, https://www.wikidata.org/wiki/Q106570221
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Genius Sports covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 124 unique news articles and press releases mentioning Genius Sports across its 40,016-article corpus (0.31% share), spanning 2018-09-07 through 2026-11-23.
-- **Which iGaming and crypto verticals are most associated with Genius Sports?** Across indexed coverage, Genius Sports (Official Sports Data & Betting Technology) appears most heavily in sportsbook (124).
+- **How frequently is Genius Sports covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 131 unique news articles and press releases mentioning Genius Sports across its 45,016-article corpus (0.29% share), spanning 2016-05-27 through 2026-11-23.
+- **Which iGaming and crypto verticals are most associated with Genius Sports?** Across indexed coverage, Genius Sports (Official Sports Data & Betting Technology) appears most heavily in sportsbook (131).
 - **What is the latest indexed announcement involving Genius Sports?** The most recent indexed release (2026-11-23) is "Wall Street Bets: Grandstand Limited, Churchill Downs, Bally’s, Genius Sports", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 124 | 100.0% |
+| sportsbook | 131 | 100.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -30,7 +30,7 @@
 | 2025-Q2 | 13 |
 | 2025-Q1 | 7 |
 
-## Latest Indexed Releases (Top 20 of 124)
+## Latest Indexed Releases (Top 20 of 131)
 - [Wall Street Bets: Grandstand Limited, Churchill Downs, Bally’s, Genius Sports](https://cryptocasinomedia.com/press-releases/wall-street-bets-grandstand-limited-churchill-downs-ballys-genius-sports-2026/) (2026-11-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-grandstand-limited-churchill-downs-ballys-genius-sports-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-grandstand-limited-churchill-downs-ballys-genius-sports-2026/index.md)
 - [Analysts cautious on Genius Sports but Macquarie views firm as “fishing well”](https://cryptocasinomedia.com/press-releases/analysts-cautious-on-genius-sports-but-macquarie-views-firm-as-fishing-well-2026/) (2026-11-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/analysts-cautious-on-genius-sports-but-macquarie-views-firm-as-fishing-well-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/analysts-cautious-on-genius-sports-but-macquarie-views-firm-as-fishing-well-2026/index.md)
 - [Wall Street Bets: DraftKings, Genius Sports, Wynn Resorts](https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-genius-sports-wynn-resorts-2026/) (2026-11-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-genius-sports-wynn-resorts-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-genius-sports-wynn-resorts-2026/index.md)

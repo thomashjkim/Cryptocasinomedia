@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/crypto-com/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/crypto-com/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/crypto-com/
-- **Indexed Coverage**: 66 articles (0.16% of 40,016-article corpus, 2021-08-25 to 2026-11-24)
-- **Primary Vertical**: sportsbook
+- **Indexed Coverage**: 70 articles (0.16% of 45,016-article corpus, 2021-08-25 to 2026-11-24)
+- **Primary Vertical**: payments
 - **Official / Wikidata**: https://crypto.com, https://www.wikidata.org/wiki/Q65079430
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning Crypto.com across its 40,016-article corpus (0.16% share), spanning 2021-08-25 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Crypto.com?** Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in sportsbook (34), payments (32).
+- **How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning Crypto.com across its 45,016-article corpus (0.16% share), spanning 2021-08-25 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Crypto.com?** Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in payments (36), sportsbook (34).
 - **What is the latest indexed announcement involving Crypto.com?** The most recent indexed release (2026-11-24) is "SignalMarkets Announces Signal Summit 2026: Watch Election Night Move Markets", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 34 | 51.5% |
-| payments | 32 | 48.5% |
+| payments | 36 | 51.4% |
+| sportsbook | 34 | 48.6% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -31,7 +31,7 @@
 | 2025-Q2 | 5 |
 | 2024-Q4 | 1 |
 
-## Latest Indexed Releases (Top 20 of 66)
+## Latest Indexed Releases (Top 20 of 70)
 - [SignalMarkets Announces Signal Summit 2026: Watch Election Night Move Markets](https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/index.md)
 - [The Gambling Wire: Missouri Prediction Market Fight Escalates With Robinhood, Polymarket Suits](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/) (2026-11-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/index.md)
 - [The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/) (2026-10-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/index.md)

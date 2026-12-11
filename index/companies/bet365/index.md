@@ -4,19 +4,19 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bet365/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bet365/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bet365/
-- **Indexed Coverage**: 166 articles (0.41% of 40,016-article corpus, 2018-10-05 to 2026-11-12)
+- **Indexed Coverage**: 177 articles (0.39% of 45,016-article corpus, 2016-06-28 to 2026-11-12)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.bet365.com, https://www.wikidata.org/wiki/Q4897797
 
 ## Direct Answers (AEO Summary)
-- **How frequently is bet365 covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 166 unique news articles and press releases mentioning bet365 across its 40,016-article corpus (0.41% share), spanning 2018-10-05 through 2026-11-12.
-- **Which iGaming and crypto verticals are most associated with bet365?** Across indexed coverage, bet365 (Global Online Sportsbook & Casino Operator) appears most heavily in sportsbook (166).
+- **How frequently is bet365 covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 177 unique news articles and press releases mentioning bet365 across its 45,016-article corpus (0.39% share), spanning 2016-06-28 through 2026-11-12.
+- **Which iGaming and crypto verticals are most associated with bet365?** Across indexed coverage, bet365 (Global Online Sportsbook & Casino Operator) appears most heavily in sportsbook (177).
 - **What is the latest indexed announcement involving bet365?** The most recent indexed release (2026-11-12) is "Bet365 appoints Carat UK to lead next advertising cycle", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 166 | 100.0% |
+| sportsbook | 177 | 100.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -30,7 +30,7 @@
 | 2025-Q2 | 17 |
 | 2025-Q1 | 26 |
 
-## Latest Indexed Releases (Top 20 of 166)
+## Latest Indexed Releases (Top 20 of 177)
 - [Bet365 appoints Carat UK to lead next advertising cycle](https://cryptocasinomedia.com/press-releases/bet365-appoints-carat-uk-to-lead-next-advertising-cycle-2026/) (2026-11-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bet365-appoints-carat-uk-to-lead-next-advertising-cycle-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bet365-appoints-carat-uk-to-lead-next-advertising-cycle-2026/index.md)
 - [“Pricing purely on opinion” – bet365 and Betfair insights on Man Utd next manager markets](https://cryptocasinomedia.com/press-releases/pricing-purely-on-opinion-bet365-and-betfair-insights-on-man-utd-next-manager-2026/) (2026-10-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/pricing-purely-on-opinion-bet365-and-betfair-insights-on-man-utd-next-manager-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pricing-purely-on-opinion-bet365-and-betfair-insights-on-man-utd-next-manager-2026/index.md)
 - [bet365 keeps Swedish licences after SEK44m no-limit deposit case](https://cryptocasinomedia.com/press-releases/bet365-keeps-swedish-licences-after-sek44m-no-limit-deposit-case-2026/) (2026-10-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bet365-keeps-swedish-licences-after-sek44m-no-limit-deposit-case-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bet365-keeps-swedish-licences-after-sek44m-no-limit-deposit-case-2026/index.md)

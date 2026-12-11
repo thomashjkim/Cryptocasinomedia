@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/tether/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/tether/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/tether/
-- **Indexed Coverage**: 212 articles (0.53% of 40,016-article corpus, 2020-05-28 to 2026-11-30)
+- **Indexed Coverage**: 273 articles (0.61% of 45,016-article corpus, 2018-10-15 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://tether.to, https://www.wikidata.org/wiki/Q51881548
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Tether (USDT) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 212 unique news articles and press releases mentioning Tether (USDT) across its 40,016-article corpus (0.53% share), spanning 2020-05-28 through 2026-11-30.
-- **Which iGaming and crypto verticals are most associated with Tether (USDT)?** Across indexed coverage, Tether (USDT) (Stablecoin Issuer & Payment Rail) appears most heavily in payments (176), sportsbook (25), crypto-casinos (10).
+- **How frequently is Tether (USDT) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 273 unique news articles and press releases mentioning Tether (USDT) across its 45,016-article corpus (0.61% share), spanning 2018-10-15 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Tether (USDT)?** Across indexed coverage, Tether (USDT) (Stablecoin Issuer & Payment Rail) appears most heavily in payments (230), sportsbook (31), crypto-casinos (10).
 - **What is the latest indexed announcement involving Tether (USDT)?** The most recent indexed release (2026-11-30) is "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 176 | 83.0% |
-| sportsbook | 25 | 11.8% |
-| crypto-casinos | 10 | 4.7% |
-| regulation | 1 | 0.5% |
+| payments | 230 | 84.2% |
+| sportsbook | 31 | 11.4% |
+| crypto-casinos | 10 | 3.7% |
+| regulation | 2 | 0.7% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2023-Q4 | 24 |
 | 2023-Q3 | 3 |
 
-## Latest Indexed Releases (Top 20 of 212)
+## Latest Indexed Releases (Top 20 of 273)
 - [Russia’s 22% USDT tax threatens to undermine its new regulated crypto market](https://cryptocasinomedia.com/press-releases/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market-2026/index.md)
 - [Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC](https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/index.md)
 - [Tether converts pre-funded warrants into nearly 120 million Rumble shares](https://cryptocasinomedia.com/press-releases/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares-2026/) (2026-11-30 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares-2026/index.md)

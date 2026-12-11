@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kraken/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kraken/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/kraken/
-- **Indexed Coverage**: 59 articles (0.15% of 40,016-article corpus, 2021-09-29 to 2026-11-23)
+- **Indexed Coverage**: 78 articles (0.17% of 45,016-article corpus, 2018-10-15 to 2026-11-23)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.kraken.com, https://www.wikidata.org/wiki/Q16998501
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning Kraken across its 40,016-article corpus (0.15% share), spanning 2021-09-29 through 2026-11-23.
-- **Which iGaming and crypto verticals are most associated with Kraken?** Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (42), sportsbook (12), crypto-casinos (4).
+- **How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 78 unique news articles and press releases mentioning Kraken across its 45,016-article corpus (0.17% share), spanning 2018-10-15 through 2026-11-23.
+- **Which iGaming and crypto verticals are most associated with Kraken?** Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (54), sportsbook (16), crypto-casinos (4).
 - **What is the latest indexed announcement involving Kraken?** The most recent indexed release (2026-11-23) is "Bitcoin’s supply squeeze narrative faces scrutiny after 11,000 BTC moves to Kraken", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 42 | 71.2% |
-| sportsbook | 12 | 20.3% |
-| crypto-casinos | 4 | 6.8% |
-| regulation | 1 | 1.7% |
+| payments | 54 | 69.2% |
+| sportsbook | 16 | 20.5% |
+| crypto-casinos | 4 | 5.1% |
+| regulation | 4 | 5.1% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2023-Q4 | 5 |
 | 2023-Q3 | 2 |
 
-## Latest Indexed Releases (Top 20 of 59)
+## Latest Indexed Releases (Top 20 of 78)
 - [Bitcoin’s supply squeeze narrative faces scrutiny after 11,000 BTC moves to Kraken](https://cryptocasinomedia.com/press-releases/bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026/) (2026-11-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026/index.md)
 - [Bitcoin’s Weirdest Crash Yet? BTC Briefly Dumped to $17K on Kraken](https://cryptocasinomedia.com/press-releases/bitcoins-weirdest-crash-yet-btc-briefly-dumped-to-17k-on-kraken-2026/) (2026-11-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoins-weirdest-crash-yet-btc-briefly-dumped-to-17k-on-kraken-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoins-weirdest-crash-yet-btc-briefly-dumped-to-17k-on-kraken-2026/index.md)
 - [Kraken says trades stand after Bitcoin sold at $24,250 Canadian](https://cryptocasinomedia.com/press-releases/kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian-2026/) (2026-11-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian-2026/index.md)

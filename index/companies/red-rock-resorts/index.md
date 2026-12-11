@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/red-rock-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/red-rock-resorts/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/red-rock-resorts/
-- **Indexed Coverage**: 45 articles (0.11% of 40,016-article corpus, 2020-05-20 to 2026-11-24)
+- **Indexed Coverage**: 46 articles (0.1% of 45,016-article corpus, 2016-11-01 to 2026-11-24)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.redrockresorts.com, https://www.wikidata.org/wiki/Q7604279
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Red Rock Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Red Rock Resorts across its 40,016-article corpus (0.11% share), spanning 2020-05-20 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Red Rock Resorts?** Across indexed coverage, Red Rock Resorts (Las Vegas Locals Casino Operator (Station Casinos)) appears most heavily in crypto-casinos (22), regulation (12), sportsbook (9).
+- **How frequently is Red Rock Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 46 unique news articles and press releases mentioning Red Rock Resorts across its 45,016-article corpus (0.1% share), spanning 2016-11-01 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Red Rock Resorts?** Across indexed coverage, Red Rock Resorts (Las Vegas Locals Casino Operator (Station Casinos)) appears most heavily in crypto-casinos (22), regulation (13), sportsbook (9).
 - **What is the latest indexed announcement involving Red Rock Resorts?** The most recent indexed release (2026-11-24) is "Red Rock Resorts Announces Date of First Quarter 2026 Conference Call and Earnings Release Date", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 22 | 48.9% |
-| regulation | 12 | 26.7% |
-| sportsbook | 9 | 20.0% |
-| payments | 2 | 4.4% |
+| crypto-casinos | 22 | 47.8% |
+| regulation | 13 | 28.3% |
+| sportsbook | 9 | 19.6% |
+| payments | 2 | 4.3% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q2 | 1 |
 | 2023-Q2 | 3 |
 
-## Latest Indexed Releases (Top 20 of 45)
+## Latest Indexed Releases (Top 20 of 46)
 - [Red Rock Resorts Announces Date of First Quarter 2026 Conference Call and Earnings Release Date](https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-first-quarter-2026-conference-call-and-earnin-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-first-quarter-2026-conference-call-and-earnin-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-first-quarter-2026-conference-call-and-earnin-2026/index.md)
 - [Station Casinos LLC Announces Closing of $500 Million Incremental Term B Loan](https://cryptocasinomedia.com/press-releases/station-casinos-llc-announces-closing-of-500-million-incremental-term-b-loan-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/station-casinos-llc-announces-closing-of-500-million-incremental-term-b-loan-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/station-casinos-llc-announces-closing-of-500-million-incremental-term-b-loan-2026/index.md)
 - [Red Rock Resorts Announces Date of Second Quarter 2026 Conference Call and Earnings Release Date](https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-second-quarter-2026-conference-call-and-earni-2026/) (2026-11-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-second-quarter-2026-conference-call-and-earni-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-second-quarter-2026-conference-call-and-earni-2026/index.md)

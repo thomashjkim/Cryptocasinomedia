@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/cardano/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cardano/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/cardano/
-- **Indexed Coverage**: 444 articles (1.11% of 40,016-article corpus, 2021-08-18 to 2026-11-30)
+- **Indexed Coverage**: 507 articles (1.13% of 45,016-article corpus, 2018-11-07 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://cardano.org, https://www.wikidata.org/wiki/Q52796241
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Cardano (ADA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 444 unique news articles and press releases mentioning Cardano (ADA) across its 40,016-article corpus (1.11% share), spanning 2021-08-18 through 2026-11-30.
-- **Which iGaming and crypto verticals are most associated with Cardano (ADA)?** Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (328), crypto-casinos (62), sportsbook (43).
+- **How frequently is Cardano (ADA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 507 unique news articles and press releases mentioning Cardano (ADA) across its 45,016-article corpus (1.13% share), spanning 2018-11-07 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Cardano (ADA)?** Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (377), crypto-casinos (70), sportsbook (48).
 - **What is the latest indexed announcement involving Cardano (ADA)?** The most recent indexed release (2026-11-30) is "Important Cardano News and ADA Price Update: November 30", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 328 | 73.9% |
-| crypto-casinos | 62 | 14.0% |
-| sportsbook | 43 | 9.7% |
-| regulation | 11 | 2.5% |
+| payments | 377 | 74.4% |
+| crypto-casinos | 70 | 13.8% |
+| sportsbook | 48 | 9.5% |
+| regulation | 12 | 2.4% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2023-Q4 | 24 |
 | 2023-Q3 | 2 |
 
-## Latest Indexed Releases (Top 20 of 444)
+## Latest Indexed Releases (Top 20 of 507)
 - [Important Cardano News and ADA Price Update: November 30](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/index.md)
 - [Crypto Price Analysis Nov-27: ETH, XRP, ADA, BNB, and HYPE](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/) (2026-11-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/index.md)
 - [Crypto Price Analysis Nov-20: ETH, XRP, ADA, BNB, and HYPE](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/) (2026-11-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/index.md)

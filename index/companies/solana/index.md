@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/solana/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/solana/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/solana/
-- **Indexed Coverage**: 383 articles (0.96% of 40,016-article corpus, 2021-08-25 to 2026-11-30)
+- **Indexed Coverage**: 421 articles (0.94% of 45,016-article corpus, 2021-08-25 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://solana.com, https://www.wikidata.org/wiki/Q106957364
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 383 unique news articles and press releases mentioning Solana (SOL) across its 40,016-article corpus (0.96% share), spanning 2021-08-25 through 2026-11-30.
-- **Which iGaming and crypto verticals are most associated with Solana (SOL)?** Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (317), sportsbook (60), crypto-casinos (6).
+- **How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 421 unique news articles and press releases mentioning Solana (SOL) across its 45,016-article corpus (0.94% share), spanning 2021-08-25 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Solana (SOL)?** Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (352), sportsbook (63), crypto-casinos (6).
 - **What is the latest indexed announcement involving Solana (SOL)?** The most recent indexed release (2026-11-30) is "A Solana update can cut off one supply feed while servers still look healthy", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 317 | 82.8% |
-| sportsbook | 60 | 15.7% |
-| crypto-casinos | 6 | 1.6% |
+| payments | 352 | 83.6% |
+| sportsbook | 63 | 15.0% |
+| crypto-casinos | 6 | 1.4% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -32,7 +32,7 @@
 | 2023-Q4 | 43 |
 | 2023-Q3 | 3 |
 
-## Latest Indexed Releases (Top 20 of 383)
+## Latest Indexed Releases (Top 20 of 421)
 - [A Solana update can cut off one supply feed while servers still look healthy](https://cryptocasinomedia.com/press-releases/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy-2026/index.md)
 - [Solana (SOL) Suffers Its Worst Year So Far: Is More Pain Ahead?](https://cryptocasinomedia.com/press-releases/solana-sol-suffers-its-worst-year-so-far-is-more-pain-ahead-2026/) (2026-11-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/solana-sol-suffers-its-worst-year-so-far-is-more-pain-ahead-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/solana-sol-suffers-its-worst-year-so-far-is-more-pain-ahead-2026/index.md)
 - [Pump.fun Wants to Make Token Launches Fairer: Its New Fee Targets Block0 Buyers](https://cryptocasinomedia.com/press-releases/pumpfun-wants-to-make-token-launches-fairer-its-new-fee-targets-block0-buyers-2026/) (2026-11-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pumpfun-wants-to-make-token-launches-fairer-its-new-fee-targets-block0-buyers-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pumpfun-wants-to-make-token-launches-fairer-its-new-fee-targets-block0-buyers-2026/index.md)

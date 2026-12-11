@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/chainlink/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/chainlink/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/chainlink/
-- **Indexed Coverage**: 56 articles (0.14% of 40,016-article corpus, 2021-08-18 to 2026-11-26)
+- **Indexed Coverage**: 72 articles (0.16% of 45,016-article corpus, 2019-06-01 to 2026-11-26)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://chain.link, https://www.wikidata.org/wiki/Q63801688
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 56 unique news articles and press releases mentioning Chainlink (LINK) across its 40,016-article corpus (0.14% share), spanning 2021-08-18 through 2026-11-26.
-- **Which iGaming and crypto verticals are most associated with Chainlink (LINK)?** Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (49), sportsbook (4), crypto-casinos (3).
+- **How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 72 unique news articles and press releases mentioning Chainlink (LINK) across its 45,016-article corpus (0.16% share), spanning 2019-06-01 through 2026-11-26.
+- **Which iGaming and crypto verticals are most associated with Chainlink (LINK)?** Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (61), sportsbook (7), crypto-casinos (4).
 - **What is the latest indexed announcement involving Chainlink (LINK)?** The most recent indexed release (2026-11-26) is "Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 49 | 87.5% |
-| sportsbook | 4 | 7.1% |
-| crypto-casinos | 3 | 5.4% |
+| payments | 61 | 84.7% |
+| sportsbook | 7 | 9.7% |
+| crypto-casinos | 4 | 5.6% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -32,7 +32,7 @@
 | 2023-Q2 | 1 |
 | 2023-Q1 | 1 |
 
-## Latest Indexed Releases (Top 20 of 56)
+## Latest Indexed Releases (Top 20 of 72)
 - [Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts](https://cryptocasinomedia.com/press-releases/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026/) (2026-11-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026/index.md)
 - [Polymarket Deepens Partnership With Chainlink as Official Oracle for High-Speed Up/Down Markets and Launches Gold and Silver Trading](https://cryptocasinomedia.com/press-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026/index.md)
 - [Chainlink Launches CCIP 2.0 to Maximize the Utility and Reach of Institutional Digital Assets Across Blockchains](https://cryptocasinomedia.com/press-releases/chainlink-launches-ccip-20-to-maximize-the-utility-and-reach-of-institutional-di-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/chainlink-launches-ccip-20-to-maximize-the-utility-and-reach-of-institutional-di-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/chainlink-launches-ccip-20-to-maximize-the-utility-and-reach-of-institutional-di-2026/index.md)

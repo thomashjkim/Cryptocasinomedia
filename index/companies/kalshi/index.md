@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kalshi/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kalshi/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/kalshi/
-- **Indexed Coverage**: 500 articles (1.25% of 40,016-article corpus, 2025-01-13 to 2026-11-26)
+- **Indexed Coverage**: 500 articles (1.11% of 45,016-article corpus, 2025-01-13 to 2026-11-26)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://kalshi.com, https://www.wikidata.org/wiki/Q109535432
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kalshi covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 500 unique news articles and press releases mentioning Kalshi across its 40,016-article corpus (1.25% share), spanning 2025-01-13 through 2026-11-26.
+- **How frequently is Kalshi covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 500 unique news articles and press releases mentioning Kalshi across its 45,016-article corpus (1.11% share), spanning 2025-01-13 through 2026-11-26.
 - **Which iGaming and crypto verticals are most associated with Kalshi?** Across indexed coverage, Kalshi (CFTC-Regulated Prediction Market) appears most heavily in sportsbook (367), regulation (77), crypto-casinos (29).
 - **What is the latest indexed announcement involving Kalshi?** The most recent indexed release (2026-11-26) is "Utah drops 14 criminal charges against Kalshi but threatens to bring them back if trading resumes", available in HTML, structured data.json, and index.md formats.
 

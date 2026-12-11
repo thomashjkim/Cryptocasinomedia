@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betsson/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betsson/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betsson/
-- **Indexed Coverage**: 172 articles (0.43% of 40,016-article corpus, 2018-08-22 to 2026-11-02)
+- **Indexed Coverage**: 192 articles (0.43% of 45,016-article corpus, 2016-06-15 to 2026-11-02)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.betssongroup.com, https://www.wikidata.org/wiki/Q831494
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Betsson Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 172 unique news articles and press releases mentioning Betsson Group across its 40,016-article corpus (0.43% share), spanning 2018-08-22 through 2026-11-02.
-- **Which iGaming and crypto verticals are most associated with Betsson Group?** Across indexed coverage, Betsson Group (International Online Casino & Sportsbook) appears most heavily in sportsbook (78), regulation (47), crypto-casinos (35).
+- **How frequently is Betsson Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 192 unique news articles and press releases mentioning Betsson Group across its 45,016-article corpus (0.43% share), spanning 2016-06-15 through 2026-11-02.
+- **Which iGaming and crypto verticals are most associated with Betsson Group?** Across indexed coverage, Betsson Group (International Online Casino & Sportsbook) appears most heavily in sportsbook (95), regulation (48), crypto-casinos (37).
 - **What is the latest indexed announcement involving Betsson Group?** The most recent indexed release (2026-11-02) is "Betsson France wins ANJ poker licence and joins shared pool as French poker revenue grows", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 78 | 45.3% |
-| regulation | 47 | 27.3% |
-| crypto-casinos | 35 | 20.3% |
-| payments | 12 | 7.0% |
+| sportsbook | 95 | 49.5% |
+| regulation | 48 | 25.0% |
+| crypto-casinos | 37 | 19.3% |
+| payments | 12 | 6.2% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q2 | 17 |
 | 2025-Q1 | 14 |
 
-## Latest Indexed Releases (Top 20 of 172)
+## Latest Indexed Releases (Top 20 of 192)
 - [Betsson France wins ANJ poker licence and joins shared pool as French poker revenue grows](https://cryptocasinomedia.com/press-releases/betsson-france-wins-anj-poker-licence-and-joins-shared-pool-as-french-poker-re-2026/) (2026-11-02 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/betsson-france-wins-anj-poker-licence-and-joins-shared-pool-as-french-poker-re-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betsson-france-wins-anj-poker-licence-and-joins-shared-pool-as-french-poker-re-2026/index.md)
 - [Betsson CEO Pontus Lindwall: a record quarter, heavier tax and a World Cup to remember](https://cryptocasinomedia.com/press-releases/betsson-ceo-pontus-lindwall-a-record-quarter-heavier-tax-and-a-world-cup-to-re-2026/) (2026-10-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/betsson-ceo-pontus-lindwall-a-record-quarter-heavier-tax-and-a-world-cup-to-re-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betsson-ceo-pontus-lindwall-a-record-quarter-heavier-tax-and-a-world-cup-to-re-2026/index.md)
 - [Betsson’s record Q3 comes at a price](https://cryptocasinomedia.com/press-releases/betssons-record-q3-comes-at-a-price-2026/) (2026-10-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/betssons-record-q3-comes-at-a-price-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betssons-record-q3-comes-at-a-price-2026/index.md)

@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bybit/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bybit/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bybit/
-- **Indexed Coverage**: 72 articles (0.18% of 40,016-article corpus, 2021-10-30 to 2026-11-24)
+- **Indexed Coverage**: 76 articles (0.17% of 45,016-article corpus, 2021-10-30 to 2026-11-24)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.bybit.com, https://www.wikidata.org/wiki/Q106957369
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Bybit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 72 unique news articles and press releases mentioning Bybit across its 40,016-article corpus (0.18% share), spanning 2021-10-30 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Bybit?** Across indexed coverage, Bybit (Global Crypto Derivatives & Spot Exchange) appears most heavily in payments (52), sportsbook (10), crypto-casinos (7).
+- **How frequently is Bybit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Bybit across its 45,016-article corpus (0.17% share), spanning 2021-10-30 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Bybit?** Across indexed coverage, Bybit (Global Crypto Derivatives & Spot Exchange) appears most heavily in payments (56), sportsbook (10), crypto-casinos (7).
 - **What is the latest indexed announcement involving Bybit?** The most recent indexed release (2026-11-24) is "Bybit TradFi Trading Tools Arena: New 100,000 USDT Prize Pool Amidst Earnings Season", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 52 | 72.2% |
-| sportsbook | 10 | 13.9% |
-| crypto-casinos | 7 | 9.7% |
-| regulation | 3 | 4.2% |
+| payments | 56 | 73.7% |
+| sportsbook | 10 | 13.2% |
+| crypto-casinos | 7 | 9.2% |
+| regulation | 3 | 3.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2023-Q4 | 1 |
 | 2023-Q2 | 1 |
 
-## Latest Indexed Releases (Top 20 of 72)
+## Latest Indexed Releases (Top 20 of 76)
 - [Bybit TradFi Trading Tools Arena: New 100,000 USDT Prize Pool Amidst Earnings Season](https://cryptocasinomedia.com/press-releases/bybit-tradfi-trading-tools-arena-new-100000-usdt-prize-pool-amidst-earnings-seas-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/bybit-tradfi-trading-tools-arena-new-100000-usdt-prize-pool-amidst-earnings-seas-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bybit-tradfi-trading-tools-arena-new-100000-usdt-prize-pool-amidst-earnings-seas-2026/index.md)
 - [Bybit Expands TradFi Perp Options with Tesla, QQQ, SOXL and More, Launches Trading Challenge with Up to 70,000 USDT in Prizes](https://cryptocasinomedia.com/press-releases/bybit-expands-tradfi-perp-options-with-tesla-qqq-soxl-and-more-launches-trading-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/bybit-expands-tradfi-perp-options-with-tesla-qqq-soxl-and-more-launches-trading-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bybit-expands-tradfi-perp-options-with-tesla-qqq-soxl-and-more-launches-trading-2026/index.md)
 - [Bybit Fiat-to-Crypto Frenzy Returns With 80,000 USDT in Weekly Prizes, Simplifying On-Ramp to Crypto](https://cryptocasinomedia.com/press-releases/bybit-fiat-to-crypto-frenzy-returns-with-80000-usdt-in-weekly-prizes-simplifying-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/bybit-fiat-to-crypto-frenzy-returns-with-80000-usdt-in-weekly-prizes-simplifying-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bybit-fiat-to-crypto-frenzy-returns-with-80000-usdt-in-weekly-prizes-simplifying-2026/index.md)

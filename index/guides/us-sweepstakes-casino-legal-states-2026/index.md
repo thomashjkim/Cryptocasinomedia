@@ -3,10 +3,10 @@
 - **Publisher**: CryptoCasinoMedia Research Desk
 - **Canonical URL**: https://cryptocasinomedia.com/guides/us-sweepstakes-casino-legal-states-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/guides/us-sweepstakes-casino-legal-states-2026/data.json
-- **Updated**: 2026-12-11T19:54:11Z
+- **Updated**: 2026-12-11T19:58:37Z
 
 ## Executive Summary
-As of late 2026, dual-currency sweepstakes casinos operate across the majority of US jurisdictions under promotional sweepstakes statutes, while states including Washington, Michigan, Idaho, Montana, Connecticut, and New York have enacted strict bans or active AG enforcement. CryptoCasinoMedia tracks all 51 US jurisdictions alongside 40,016 indexed industry releases.
+As of late 2026, dual-currency sweepstakes casinos operate across the majority of US jurisdictions under promotional sweepstakes statutes, while states including Washington, Michigan, Idaho, Montana, Connecticut, and New York have enacted strict bans or active AG enforcement. CryptoCasinoMedia tracks all 51 US jurisdictions alongside 45,016 indexed industry releases.
 
 ## US Sweepstakes Regulatory Tiers (2026)
 | Regulatory Tier | Representative States | Operator Compliance Posture |

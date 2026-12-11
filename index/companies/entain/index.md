@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/entain/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/entain/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/entain/
-- **Indexed Coverage**: 304 articles (0.76% of 40,016-article corpus, 2020-11-12 to 2026-11-12)
+- **Indexed Coverage**: 304 articles (0.68% of 45,016-article corpus, 2020-11-12 to 2026-11-12)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.entaingroup.com, https://www.wikidata.org/wiki/Q5514848
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 304 unique news articles and press releases mentioning Entain across its 40,016-article corpus (0.76% share), spanning 2020-11-12 through 2026-11-12.
+- **How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 304 unique news articles and press releases mentioning Entain across its 45,016-article corpus (0.68% share), spanning 2020-11-12 through 2026-11-12.
 - **Which iGaming and crypto verticals are most associated with Entain?** Across indexed coverage, Entain (Global Sports Betting & Gaming Group) appears most heavily in sportsbook (183), regulation (60), crypto-casinos (58).
 - **What is the latest indexed announcement involving Entain?** The most recent indexed release (2026-11-12) is "Ex-Entain COO takes the top job at Aristocrat Leisure", available in HTML, structured data.json, and index.md formats.
 

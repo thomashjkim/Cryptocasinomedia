@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sec/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sec/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sec/
-- **Indexed Coverage**: 377 articles (0.94% of 40,016-article corpus, 2021-08-17 to 2026-11-29)
+- **Indexed Coverage**: 449 articles (1.0% of 45,016-article corpus, 2018-10-02 to 2026-11-29)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.sec.gov, https://www.wikidata.org/wiki/Q953944
 
 ## Direct Answers (AEO Summary)
-- **How frequently is U.S. SEC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 377 unique news articles and press releases mentioning U.S. SEC across its 40,016-article corpus (0.94% share), spanning 2021-08-17 through 2026-11-29.
-- **Which iGaming and crypto verticals are most associated with U.S. SEC?** Across indexed coverage, U.S. SEC (US Securities & Digital Asset Regulator) appears most heavily in payments (279), regulation (47), sportsbook (46).
+- **How frequently is U.S. SEC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 449 unique news articles and press releases mentioning U.S. SEC across its 45,016-article corpus (1.0% share), spanning 2018-10-02 through 2026-11-29.
+- **Which iGaming and crypto verticals are most associated with U.S. SEC?** Across indexed coverage, U.S. SEC (US Securities & Digital Asset Regulator) appears most heavily in payments (339), sportsbook (54), regulation (51).
 - **What is the latest indexed announcement involving U.S. SEC?** The most recent indexed release (2026-11-29) is "The SEC’s custody proposal could leave some client crypto unstaked", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 279 | 74.0% |
-| regulation | 47 | 12.5% |
-| sportsbook | 46 | 12.2% |
-| crypto-casinos | 5 | 1.3% |
+| payments | 339 | 75.5% |
+| sportsbook | 54 | 12.0% |
+| regulation | 51 | 11.4% |
+| crypto-casinos | 5 | 1.1% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2023-Q4 | 62 |
 | 2023-Q3 | 19 |
 
-## Latest Indexed Releases (Top 20 of 377)
+## Latest Indexed Releases (Top 20 of 449)
 - [The SEC’s custody proposal could leave some client crypto unstaked](https://cryptocasinomedia.com/press-releases/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked-2026/) (2026-11-29 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked-2026/index.md)
 - [Trump Media’s Bitcoin counted for just 53 cents on the dollar under its retired notes](https://cryptocasinomedia.com/press-releases/trump-medias-bitcoin-counted-for-just-53-cents-on-the-dollar-under-its-retired-2026/) (2026-11-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/trump-medias-bitcoin-counted-for-just-53-cents-on-the-dollar-under-its-retired-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/trump-medias-bitcoin-counted-for-just-53-cents-on-the-dollar-under-its-retired-2026/index.md)
 - [Ripple Valuation Gap Hits 70% Across Two Funds, SEC Filing Shows](https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/) (2026-11-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/index.md)

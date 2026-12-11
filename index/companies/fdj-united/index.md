@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fdj-united/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fdj-united/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/fdj-united/
-- **Indexed Coverage**: 81 articles (0.2% of 40,016-article corpus, 2018-11-29 to 2026-10-22)
+- **Indexed Coverage**: 83 articles (0.18% of 45,016-article corpus, 2016-12-09 to 2026-10-22)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.groupefdj.com, https://www.wikidata.org/wiki/Q18150645
 
 ## Direct Answers (AEO Summary)
-- **How frequently is FDJ UNITED covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 81 unique news articles and press releases mentioning FDJ UNITED across its 40,016-article corpus (0.2% share), spanning 2018-11-29 through 2026-10-22.
-- **Which iGaming and crypto verticals are most associated with FDJ UNITED?** Across indexed coverage, FDJ UNITED (European Lottery & Online Gaming Group) appears most heavily in sportsbook (47), regulation (19), crypto-casinos (12).
+- **How frequently is FDJ UNITED covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 83 unique news articles and press releases mentioning FDJ UNITED across its 45,016-article corpus (0.18% share), spanning 2016-12-09 through 2026-10-22.
+- **Which iGaming and crypto verticals are most associated with FDJ UNITED?** Across indexed coverage, FDJ UNITED (European Lottery & Online Gaming Group) appears most heavily in sportsbook (49), regulation (19), crypto-casinos (12).
 - **What is the latest indexed announcement involving FDJ UNITED?** The most recent indexed release (2026-10-22) is "FDJ United bets on turnaround as taxes and jackpot drought force second outlook cut", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 47 | 58.0% |
-| regulation | 19 | 23.5% |
-| crypto-casinos | 12 | 14.8% |
-| payments | 3 | 3.7% |
+| sportsbook | 49 | 59.0% |
+| regulation | 19 | 22.9% |
+| crypto-casinos | 12 | 14.5% |
+| payments | 3 | 3.6% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q2 | 8 |
 | 2025-Q1 | 15 |
 
-## Latest Indexed Releases (Top 20 of 81)
+## Latest Indexed Releases (Top 20 of 83)
 - [FDJ United bets on turnaround as taxes and jackpot drought force second outlook cut](https://cryptocasinomedia.com/press-releases/fdj-united-bets-on-turnaround-as-taxes-and-jackpot-drought-force-second-outloo-2026/) (2026-10-22 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/fdj-united-bets-on-turnaround-as-taxes-and-jackpot-drought-force-second-outloo-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fdj-united-bets-on-turnaround-as-taxes-and-jackpot-drought-force-second-outloo-2026/index.md)
 - [FDJ United’s tax bill up €62m in 2026 so far](https://cryptocasinomedia.com/press-releases/fdj-uniteds-tax-bill-up-62m-in-2026-so-far-2026/) (2026-10-22 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/fdj-uniteds-tax-bill-up-62m-in-2026-so-far-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fdj-uniteds-tax-bill-up-62m-in-2026-so-far-2026/index.md)
 - [FDJ United lowers 2026 guidance as EuroMillions slump and tax rises hit revenue](https://cryptocasinomedia.com/press-releases/fdj-united-lowers-2026-guidance-as-euromillions-slump-and-tax-rises-hit-revenu-2026/) (2026-10-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fdj-united-lowers-2026-guidance-as-euromillions-slump-and-tax-rises-hit-revenu-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fdj-united-lowers-2026-guidance-as-euromillions-slump-and-tax-rises-hit-revenu-2026/index.md)

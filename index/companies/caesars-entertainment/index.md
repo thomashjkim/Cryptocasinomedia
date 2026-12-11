@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/caesars-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/caesars-entertainment/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/caesars-entertainment/
-- **Indexed Coverage**: 289 articles (0.72% of 40,016-article corpus, 2018-08-10 to 2026-11-06)
+- **Indexed Coverage**: 305 articles (0.68% of 45,016-article corpus, 2016-06-13 to 2026-11-06)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.caesars.com, https://www.wikidata.org/wiki/Q1025461
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Caesars Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 289 unique news articles and press releases mentioning Caesars Entertainment across its 40,016-article corpus (0.72% share), spanning 2018-08-10 through 2026-11-06.
-- **Which iGaming and crypto verticals are most associated with Caesars Entertainment?** Across indexed coverage, Caesars Entertainment (US Casino & Sportsbook Operator) appears most heavily in sportsbook (122), crypto-casinos (78), regulation (78).
+- **How frequently is Caesars Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 305 unique news articles and press releases mentioning Caesars Entertainment across its 45,016-article corpus (0.68% share), spanning 2016-06-13 through 2026-11-06.
+- **Which iGaming and crypto verticals are most associated with Caesars Entertainment?** Across indexed coverage, Caesars Entertainment (US Casino & Sportsbook Operator) appears most heavily in sportsbook (122), regulation (86), crypto-casinos (81).
 - **What is the latest indexed announcement involving Caesars Entertainment?** The most recent indexed release (2026-11-06) is "Wynn Q3 profit slides to $17.3m as Las Vegas hold and Macau weigh, UAE spending continues", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 122 | 42.2% |
-| crypto-casinos | 78 | 27.0% |
-| regulation | 78 | 27.0% |
-| payments | 9 | 3.1% |
+| sportsbook | 122 | 40.0% |
+| regulation | 86 | 28.2% |
+| crypto-casinos | 81 | 26.6% |
+| payments | 14 | 4.6% |
 | sweepstakes | 2 | 0.7% |
 
 ## Quarterly Velocity
@@ -34,7 +34,7 @@
 | 2025-Q2 | 14 |
 | 2025-Q1 | 9 |
 
-## Latest Indexed Releases (Top 20 of 289)
+## Latest Indexed Releases (Top 20 of 305)
 - [Wynn Q3 profit slides to $17.3m as Las Vegas hold and Macau weigh, UAE spending continues](https://cryptocasinomedia.com/press-releases/wynn-q3-profit-slides-to-173m-as-las-vegas-hold-and-macau-weigh-uae-spending-c-2026/) (2026-11-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wynn-q3-profit-slides-to-173m-as-las-vegas-hold-and-macau-weigh-uae-spending-c-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wynn-q3-profit-slides-to-173m-as-las-vegas-hold-and-macau-weigh-uae-spending-c-2026/index.md)
 - [Nevada: William Hill expands sportsbook empire in deal with Terrible’s casinos](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/) (2026-11-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/index.md)
 - [Caesars Q3: Las Vegas earnings slide while regional and digital units keep growing](https://cryptocasinomedia.com/press-releases/caesars-q3-las-vegas-earnings-slide-while-regional-and-digital-units-keep-grow-2026/) (2026-10-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/caesars-q3-las-vegas-earnings-slide-while-regional-and-digital-units-keep-grow-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/caesars-q3-las-vegas-earnings-slide-while-regional-and-digital-units-keep-grow-2026/index.md)

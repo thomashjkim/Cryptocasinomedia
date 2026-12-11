@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/las-vegas-sands/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/las-vegas-sands/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/las-vegas-sands/
-- **Indexed Coverage**: 87 articles (0.22% of 40,016-article corpus, 2020-04-01 to 2026-11-24)
+- **Indexed Coverage**: 88 articles (0.2% of 45,016-article corpus, 2017-01-23 to 2026-11-24)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.sands.com, https://www.wikidata.org/wiki/Q1345724
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Las Vegas Sands covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 87 unique news articles and press releases mentioning Las Vegas Sands across its 40,016-article corpus (0.22% share), spanning 2020-04-01 through 2026-11-24.
+- **How frequently is Las Vegas Sands covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 88 unique news articles and press releases mentioning Las Vegas Sands across its 45,016-article corpus (0.2% share), spanning 2017-01-23 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Las Vegas Sands?** Across indexed coverage, Las Vegas Sands (Global Integrated Resort & Casino Operator) appears most heavily in crypto-casinos (45), regulation (28), sportsbook (12).
 - **What is the latest indexed announcement involving Las Vegas Sands?** The most recent indexed release (2026-11-24) is "SANDS CHINA ANNOUNCES PRICING OF $1.0 BILLION OF SENIOR UNSECURED NOTES", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 45 | 51.7% |
-| regulation | 28 | 32.2% |
-| sportsbook | 12 | 13.8% |
-| payments | 1 | 1.1% |
+| crypto-casinos | 45 | 51.1% |
+| regulation | 28 | 31.8% |
+| sportsbook | 12 | 13.6% |
+| payments | 2 | 2.3% |
 | sweepstakes | 1 | 1.1% |
 
 ## Quarterly Velocity
@@ -34,7 +34,7 @@
 | 2025-Q2 | 5 |
 | 2025-Q1 | 6 |
 
-## Latest Indexed Releases (Top 20 of 87)
+## Latest Indexed Releases (Top 20 of 88)
 - [SANDS CHINA ANNOUNCES PRICING OF $1.0 BILLION OF SENIOR UNSECURED NOTES](https://cryptocasinomedia.com/press-releases/sands-china-announces-pricing-of-10-billion-of-senior-unsecured-notes-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/sands-china-announces-pricing-of-10-billion-of-senior-unsecured-notes-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sands-china-announces-pricing-of-10-billion-of-senior-unsecured-notes-2026/index.md)
 - [Las Vegas Sands Continues on the Dow Jones Best-in-Class Indices for World and North America](https://cryptocasinomedia.com/press-releases/las-vegas-sands-continues-on-the-dow-jones-best-in-class-indices-for-world-and-n-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/las-vegas-sands-continues-on-the-dow-jones-best-in-class-indices-for-world-and-n-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/las-vegas-sands-continues-on-the-dow-jones-best-in-class-indices-for-world-and-n-2026/index.md)
 - [Midterm outlook favors Churchill Downs, not Sands, analyst says](https://cryptocasinomedia.com/press-releases/midterm-outlook-favors-churchill-downs-not-sands-analyst-says-2026/) (2026-10-29 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/midterm-outlook-favors-churchill-downs-not-sands-analyst-says-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/midterm-outlook-favors-churchill-downs-not-sands-analyst-says-2026/index.md)

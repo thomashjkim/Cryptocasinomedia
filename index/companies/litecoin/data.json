@@ -12,30 +12,30 @@
       "https://www.wikidata.org/wiki/Q3325243"
     ]
   },
-  "updatedAt": "2026-12-11T15:20:11Z",
-  "totalCorpusArticles": 40016,
-  "mentionCount": 18,
-  "corpusSharePct": 0.04,
+  "updatedAt": "2026-12-11T19:58:19Z",
+  "totalCorpusArticles": 45016,
+  "mentionCount": 75,
+  "corpusSharePct": 0.17,
   "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "2021-09-08",
+    "oldest": "2018-10-14",
     "latest": "2026-03-20"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 13
+      "count": 58
     },
     {
       "category": "sportsbook",
-      "count": 3
-    },
-    {
-      "category": "regulation",
-      "count": 1
+      "count": 14
     },
     {
       "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "regulation",
       "count": 1
     }
   ],
@@ -57,6 +57,10 @@
       "count": 4
     },
     {
+      "quarter": "2022-Q4",
+      "count": 8
+    },
+    {
       "quarter": "2022-Q1",
       "count": 2
     },
@@ -72,14 +76,14 @@
   "topSources": [
     {
       "source": "CryptoSlate",
+      "count": 60
+    },
+    {
+      "source": "CryptoPotato",
       "count": 11
     },
     {
       "source": "ZyCrypto",
-      "count": 3
-    },
-    {
-      "source": "CryptoPotato",
       "count": 3
     },
     {
@@ -90,11 +94,11 @@
   "faq": [
     {
       "question": "How frequently is Litecoin (LTC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Litecoin (LTC) across its 40,016-article corpus (0.04% share), spanning 2021-09-08 through 2026-03-20."
+      "answer": "CryptoCasinoMedia tracks 75 unique news articles and press releases mentioning Litecoin (LTC) across its 45,016-article corpus (0.17% share), spanning 2018-10-14 through 2026-03-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Litecoin (LTC)?",
-      "answer": "Across indexed coverage, Litecoin (LTC) (Fast Low-Fee Crypto Casino Payment Rail) appears most heavily in payments (13), sportsbook (3), regulation (1)."
+      "answer": "Across indexed coverage, Litecoin (LTC) (Fast Low-Fee Crypto Casino Payment Rail) appears most heavily in payments (58), sportsbook (14), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Litecoin (LTC)?",
@@ -193,6 +197,86 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/riding-an-electric-wave-litecoins-hashrate-hits-all-time-high-2023/index.md"
     },
     {
+      "title": "Litecoin Achieved Many Milestones in 2022 But Development Activity Took a Back Seat",
+      "slug": "litecoin-achieved-many-milestones-in-2022-but-development-activity-took-a-back-2022",
+      "publishedAt": "2022-12-27T21:35:08Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/litecoin-achieved-many-milestones-in-2022-but-development-activity-took-a-back-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/litecoin-achieved-many-milestones-in-2022-but-development-activity-took-a-back-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/litecoin-achieved-many-milestones-in-2022-but-development-activity-took-a-back-2022/index.md"
+    },
+    {
+      "title": "Market Watch: Bitcoin Sees Zero Move Weekly, Litecoin Jumps 5%",
+      "slug": "market-watch-bitcoin-sees-zero-move-weekly-litecoin-jumps-5-2022",
+      "publishedAt": "2022-12-26T09:53:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/market-watch-bitcoin-sees-zero-move-weekly-litecoin-jumps-5-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/market-watch-bitcoin-sees-zero-move-weekly-litecoin-jumps-5-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/market-watch-bitcoin-sees-zero-move-weekly-litecoin-jumps-5-2022/index.md"
+    },
+    {
+      "title": "Crypto Price Analysis Dec-9: ETH, XRP, ADA, BNB and LTC",
+      "slug": "crypto-price-analysis-dec-9-eth-xrp-ada-bnb-and-ltc-2022",
+      "publishedAt": "2022-12-09T11:05:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-dec-9-eth-xrp-ada-bnb-and-ltc-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-dec-9-eth-xrp-ada-bnb-and-ltc-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-dec-9-eth-xrp-ada-bnb-and-ltc-2022/index.md"
+    },
+    {
+      "title": "Bitcoin Drops Toward $16K, SOL, BNB, LTC Dump by 6% (Market Watch)",
+      "slug": "bitcoin-drops-toward-16k-sol-bnb-ltc-dump-by-6-market-watch-2022",
+      "publishedAt": "2022-11-28T09:51:05Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-drops-toward-16k-sol-bnb-ltc-dump-by-6-market-watch-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-drops-toward-16k-sol-bnb-ltc-dump-by-6-market-watch-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-drops-toward-16k-sol-bnb-ltc-dump-by-6-market-watch-2022/index.md"
+    },
+    {
+      "title": "Crypto Price Analysis Nov-25: ETH, XRP, ADA, BNB, and LTC",
+      "slug": "crypto-price-analysis-nov-25-eth-xrp-ada-bnb-and-ltc-2022",
+      "publishedAt": "2022-11-25T13:44:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-25-eth-xrp-ada-bnb-and-ltc-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-25-eth-xrp-ada-bnb-and-ltc-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-25-eth-xrp-ada-bnb-and-ltc-2022/index.md"
+    },
+    {
+      "title": "The Reasons Why Litecoin (LTC) Surged by Over 30% Hitting 6-Month High",
+      "slug": "the-reasons-why-litecoin-ltc-surged-by-over-30-hitting-6-month-high-2022",
+      "publishedAt": "2022-11-23T12:43:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/the-reasons-why-litecoin-ltc-surged-by-over-30-hitting-6-month-high-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-reasons-why-litecoin-ltc-surged-by-over-30-hitting-6-month-high-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-reasons-why-litecoin-ltc-surged-by-over-30-hitting-6-month-high-2022/index.md"
+    },
+    {
+      "title": "Altcoin Madness: BNB Soars to $300, Litecoin Skyrockets 27% Daily (Market Watch)",
+      "slug": "altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022",
+      "publishedAt": "2022-11-23T09:54:34Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022/index.md"
+    },
+    {
+      "title": "Litecoin Soars 10%, Bitcoin Sustains $20K (Market Watch)",
+      "slug": "litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022",
+      "publishedAt": "2022-11-02T09:46:37Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022/index.md"
+    },
+    {
       "title": "Additions to the crypto wallet – Litecoin (LTC), Decentraland (MANA), and FIREPIN Token (FRPN)",
       "slug": "additions-to-the-crypto-wallet-litecoin-ltc-decentraland-mana-and-firepin-toke-2022",
       "publishedAt": "2022-03-08T17:53:01Z",
@@ -221,66 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/novogratz-disses-litecoin-on-cnbc-does-he-have-a-point-2021/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/novogratz-disses-litecoin-on-cnbc-does-he-have-a-point-2021/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/novogratz-disses-litecoin-on-cnbc-does-he-have-a-point-2021/index.md"
-    },
-    {
-      "title": "SOFTSWISS online casino platform supports three new cryptocurrencies",
-      "slug": "softswiss-online-casino-platform-supports-three-new-cryptocurrencies-2021",
-      "publishedAt": "2021-12-08T11:39:26Z",
-      "category": "payments",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/softswiss-online-casino-platform-supports-three-new-cryptocurrencies-2021/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-online-casino-platform-supports-three-new-cryptocurrencies-2021/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/softswiss-online-casino-platform-supports-three-new-cryptocurrencies-2021/index.md"
-    },
-    {
-      "title": "Report: Bitcoin (BTC) investment products declined in November",
-      "slug": "report-bitcoin-btc-investment-products-declined-in-november-2021",
-      "publishedAt": "2021-11-29T15:00:07Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/report-bitcoin-btc-investment-products-declined-in-november-2021/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/report-bitcoin-btc-investment-products-declined-in-november-2021/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/report-bitcoin-btc-investment-products-declined-in-november-2021/index.md"
-    },
-    {
-      "title": "Nigeria’s central bank orders closure of crypto-related accounts",
-      "slug": "nigerias-central-bank-orders-closure-of-crypto-related-accounts-2021",
-      "publishedAt": "2021-11-10T21:00:43Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/nigerias-central-bank-orders-closure-of-crypto-related-accounts-2021/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nigerias-central-bank-orders-closure-of-crypto-related-accounts-2021/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/nigerias-central-bank-orders-closure-of-crypto-related-accounts-2021/index.md"
-    },
-    {
-      "title": "Witchhunt arises to find perpetrator of the fake Litecoin Walmart partnership story",
-      "slug": "witchhunt-arises-to-find-perpetrator-of-the-fake-litecoin-walmart-partnership-2021",
-      "publishedAt": "2021-09-15T04:00:09Z",
-      "category": "crypto-casinos",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/witchhunt-arises-to-find-perpetrator-of-the-fake-litecoin-walmart-partnership-2021/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/witchhunt-arises-to-find-perpetrator-of-the-fake-litecoin-walmart-partnership-2021/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/witchhunt-arises-to-find-perpetrator-of-the-fake-litecoin-walmart-partnership-2021/index.md"
-    },
-    {
-      "title": "No, Walmart is NOT accepting Litecoin",
-      "slug": "no-walmart-is-not-accepting-litecoin-2021",
-      "publishedAt": "2021-09-13T18:00:27Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/no-walmart-is-not-accepting-litecoin-2021/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/no-walmart-is-not-accepting-litecoin-2021/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/no-walmart-is-not-accepting-litecoin-2021/index.md"
-    },
-    {
-      "title": "Litecoin Network launches ‘OmniLite’ to facilitate token and NFT creation",
-      "slug": "litecoin-network-launches-omnilite-to-facilitate-token-and-nft-creation-2021",
-      "publishedAt": "2021-09-08T19:00:49Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/litecoin-network-launches-omnilite-to-facilitate-token-and-nft-creation-2021/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/litecoin-network-launches-omnilite-to-facilitate-token-and-nft-creation-2021/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/litecoin-network-launches-omnilite-to-facilitate-token-and-nft-creation-2021/index.md"
     }
   ]
 }

@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/everymatrix/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/everymatrix/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/everymatrix/
-- **Indexed Coverage**: 169 articles (0.42% of 40,016-article corpus, 2018-08-15 to 2026-11-06)
+- **Indexed Coverage**: 201 articles (0.45% of 45,016-article corpus, 2016-05-27 to 2026-11-06)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://everymatrix.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is EveryMatrix covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 169 unique news articles and press releases mentioning EveryMatrix across its 40,016-article corpus (0.42% share), spanning 2018-08-15 through 2026-11-06.
-- **Which iGaming and crypto verticals are most associated with EveryMatrix?** Across indexed coverage, EveryMatrix (Modular iGaming B2B Platform Provider) appears most heavily in sportsbook (83), crypto-casinos (55), regulation (24).
+- **How frequently is EveryMatrix covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning EveryMatrix across its 45,016-article corpus (0.45% share), spanning 2016-05-27 through 2026-11-06.
+- **Which iGaming and crypto verticals are most associated with EveryMatrix?** Across indexed coverage, EveryMatrix (Modular iGaming B2B Platform Provider) appears most heavily in sportsbook (93), crypto-casinos (65), regulation (33).
 - **What is the latest indexed announcement involving EveryMatrix?** The most recent indexed release (2026-11-06) is "EveryMatrix: building trust on a history of success", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 83 | 49.1% |
-| crypto-casinos | 55 | 32.5% |
-| regulation | 24 | 14.2% |
-| payments | 7 | 4.1% |
+| sportsbook | 93 | 46.3% |
+| crypto-casinos | 65 | 32.3% |
+| regulation | 33 | 16.4% |
+| payments | 10 | 5.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q2 | 16 |
 | 2025-Q1 | 14 |
 
-## Latest Indexed Releases (Top 20 of 169)
+## Latest Indexed Releases (Top 20 of 201)
 - [EveryMatrix: building trust on a history of success](https://cryptocasinomedia.com/press-releases/everymatrix-building-trust-on-a-history-of-success-2026/) (2026-11-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/everymatrix-building-trust-on-a-history-of-success-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/everymatrix-building-trust-on-a-history-of-success-2026/index.md)
 - [EveryMatrix co-CEO Jonas Groes: more acquisitions coming as top-three ambition drives growth](https://cryptocasinomedia.com/press-releases/everymatrix-co-ceo-jonas-groes-more-acquisitions-coming-as-top-three-ambition-2026/) (2026-10-13 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/everymatrix-co-ceo-jonas-groes-more-acquisitions-coming-as-top-three-ambition-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/everymatrix-co-ceo-jonas-groes-more-acquisitions-coming-as-top-three-ambition-2026/index.md)
 - [Turning tier-one wins into a top-three ambition with EveryMatrix co-CEO Jonas Groes](https://cryptocasinomedia.com/press-releases/turning-tier-one-wins-into-a-top-three-ambition-with-everymatrix-co-ceo-jonas-2026/) (2026-10-09 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/turning-tier-one-wins-into-a-top-three-ambition-with-everymatrix-co-ceo-jonas-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/turning-tier-one-wins-into-a-top-three-ambition-with-everymatrix-co-ceo-jonas-2026/index.md)

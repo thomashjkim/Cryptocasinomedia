@@ -5,7 +5,7 @@
   "title": "Provably Fair Architecture, Chainlink VRF & RTP Verification Guide (2026) — CryptoCasinoMedia",
   "description": "How HMAC-SHA256 commit-reveal schemes, Chainlink VRF on-chain randomness, and independent RTP audits power crypto casino trust.",
   "badge": "Technical Architecture",
-  "updatedAt": "2026-12-11T19:54:11Z",
+  "updatedAt": "2026-12-11T19:58:37Z",
   "executiveSummary": "Provably fair gaming lets players cryptographically verify every bet outcome after the round ends using a hashed Server Seed (committed before play), a player-controlled Client Seed, and an incrementing Nonce—supplemented in 2026 by on-chain verifiable randomness (Chainlink VRF) for smart-contract casinos.",
   "comparisonTable": {
     "title": "Fairness Verification Models in Crypto iGaming",
@@ -85,7 +85,7 @@
         "description": "How HMAC-SHA256 commit-reveal schemes, Chainlink VRF on-chain randomness, and independent RTP audits power crypto casino trust.",
         "url": "https://cryptocasinomedia.com/guides/provably-fair-crypto-casino-architecture-2026/",
         "datePublished": "2026-12-11T15:00:00Z",
-        "dateModified": "2026-12-11T19:54:11Z",
+        "dateModified": "2026-12-11T19:58:37Z",
         "author": {
           "@type": "Organization",
           "name": "CryptoCasinoMedia Research Desk",
