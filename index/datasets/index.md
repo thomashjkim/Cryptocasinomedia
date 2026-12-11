@@ -1,20 +1,20 @@
-# iGaming & Crypto Casino Industry Statistics & Datasets (35,012 Articles) — CryptoCasinoMedia
+# iGaming & Crypto Casino Industry Statistics & Datasets (40,012 Articles) — CryptoCasinoMedia
 
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 
-> First-party empirical benchmarks derived from 35,012 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
+> First-party empirical benchmarks derived from 40,012 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
 
 FIRST-PARTY EMPIRICAL BENCHMARKS
 
 ## Crypto Casino & iGaming Industry Statistics (2026)
 
-Quantitative industry datasets aggregated directly from **35,012 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-10).
+Quantitative industry datasets aggregated directly from **40,012 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-11).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/data.csv)
-35,012
+40,012
 Unique Articles Analyzed
 51
 US Jurisdictions Tracked
@@ -30,16 +30,16 @@ Machine-Readable Formats
 - [DATASET 03 · INFRASTRUCTURE Crypto Payment Rails & Stablecoin Adoption Observed mention share across Bitcoin, Stablecoins (USDC/USDT), Ethereum, Solana, Layer-2s, and KYC/AML rails.](https://cryptocasinomedia.com/datasets/crypto-payment-rails/)
 - [DATASET 04 · OPERATORS Operator & Supplier Coverage Momentum B2B news & press release frequency across leading crypto casinos, sportsbooks, suppliers, and prediction markets.](https://cryptocasinomedia.com/datasets/operator-momentum/)
 
-### Coverage Distribution by Vertical (35,012 Articles)
+### Coverage Distribution by Vertical (40,012 Articles)
 
 | Vertical | Indexed Articles | Share (%) |
 | --- | --- | --- |
-| sportsbook | 13,163 | 37.6% |
-| payments | 7,951 | 22.71% |
-| crypto-casinos | 6,899 | 19.7% |
-| regulation | 6,569 | 18.76% |
-| sweepstakes | 402 | 1.15% |
-| press-releases | 24 | 0.07% |
+| sportsbook | 14,919 | 37.29% |
+| payments | 9,874 | 24.68% |
+| crypto-casinos | 7,692 | 19.22% |
+| regulation | 7,088 | 17.71% |
+| sweepstakes | 411 | 1.03% |
+| press-releases | 24 | 0.06% |
 | guides | 3 | 0.01% |
 | industry | 1 | 0.0% |
 
@@ -47,18 +47,18 @@ Machine-Readable Formats
 
 | Source | Articles | Corpus Share (%) |
 | --- | --- | --- |
-| SBC News | 5,988 | 17.1% |
-| Focus Gaming News | 4,824 | 13.78% |
-| Gambling Insider | 4,093 | 11.69% |
-| iGaming Business | 3,500 | 10.0% |
-| CasinoBeats | 3,279 | 9.37% |
-| CryptoSlate | 3,139 | 8.97% |
-| CryptoPotato | 2,919 | 8.34% |
-| ZyCrypto | 2,151 | 6.14% |
-| PR Newswire | 1,890 | 5.4% |
-| CDC Gaming | 1,754 | 5.01% |
-| iGamingFuture | 1,150 | 3.28% |
-| PR Newswire / Industry Newsroom | 72 | 0.21% |
+| SBC News | 7,233 | 18.08% |
+| Focus Gaming News | 5,240 | 13.1% |
+| CryptoSlate | 4,319 | 10.79% |
+| Gambling Insider | 4,093 | 10.23% |
+| CryptoPotato | 4,061 | 10.15% |
+| iGaming Business | 3,500 | 8.75% |
+| CasinoBeats | 3,279 | 8.2% |
+| CDC Gaming | 2,771 | 6.93% |
+| ZyCrypto | 2,151 | 5.38% |
+| PR Newswire | 1,890 | 4.72% |
+| iGamingFuture | 1,150 | 2.87% |
+| PR Newswire / Industry Newsroom | 72 | 0.18% |
 
 ---
 ### AI Agent Feedback

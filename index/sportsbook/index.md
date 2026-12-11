@@ -36,7 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Sportsbook**. This archi
 - [sportsbook | Nov 28, 2026• CryptoSlate Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday? Coinbase traded about 28% more Bitcoin in Friday’s shortened stock session than in the same Wednesday hours, giving Monday’s spot activity a benchmark.](https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/)
 - [sportsbook | Nov 28, 2026• CryptoSlate What a 12-cent Bitcoin ETF option reveals about crash protection The March IBIT put offered a $12 hedge against severe ETF downside, with a payoff that leaves the odds of an AI-driven signature break unknown.](https://cryptocasinomedia.com/press-releases/what-a-12-cent-bitcoin-etf-option-reveals-about-crash-protection-2026/)
 - [sportsbook | Nov 28, 2026• CryptoSlate Bitcoin futures were just $38 above spot before Monday’s funding test Friday’s December futures premium implied 0.86% annualized before costs, setting a baseline ahead of Treasury settlements and fresh funding data.](https://cryptocasinomedia.com/press-releases/bitcoin-futures-were-just-38-above-spot-before-mondays-funding-test-2026/)
-Showing page 1 of 659 (**13163**releases)
+Showing page 1 of 746 (**14919**releases)
 Per page:
 
 ### Section Filter

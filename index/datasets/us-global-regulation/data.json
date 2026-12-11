@@ -5,48 +5,48 @@
   "csvUrl": "https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv",
   "title": "US 51-State & Global iGaming Regulatory Momentum Index (2026) — CryptoCasinoMedia",
   "description": "Regulatory announcement volume across global jurisdictions (UKGC, MGA, Curacao, MiCA, Brazil, US) and 51-state US legal tracker.",
-  "updatedAt": "2026-12-10T23:16:45Z",
-  "totalArticles": 35012,
+  "updatedAt": "2026-12-11T06:38:23Z",
+  "totalArticles": 40012,
   "regulatoryJurisdictions": [
     {
       "jurisdiction": "US State Regulators (NJ / PA / MI / NY / etc.)",
-      "mentions": 3510,
-      "sharePct": 10.03
+      "mentions": 4086,
+      "sharePct": 10.21
     },
     {
       "jurisdiction": "Brazil / LATAM Regulation",
-      "mentions": 1625,
-      "sharePct": 4.64
+      "mentions": 1716,
+      "sharePct": 4.29
     },
     {
       "jurisdiction": "Curacao (GCB / LOK Reform)",
-      "mentions": 524,
-      "sharePct": 1.5
-    },
-    {
-      "jurisdiction": "Sweepstakes & Dual-Currency Oversight",
-      "mentions": 395,
-      "sharePct": 1.13
+      "mentions": 588,
+      "sharePct": 1.47
     },
     {
       "jurisdiction": "UK Gambling Commission (UKGC)",
-      "mentions": 386,
-      "sharePct": 1.1
+      "mentions": 434,
+      "sharePct": 1.08
+    },
+    {
+      "jurisdiction": "Sweepstakes & Dual-Currency Oversight",
+      "mentions": 401,
+      "sharePct": 1.0
     },
     {
       "jurisdiction": "Ontario / Canada (AGCO / iGO)",
-      "mentions": 243,
-      "sharePct": 0.69
+      "mentions": 327,
+      "sharePct": 0.82
     },
     {
       "jurisdiction": "Malta Gaming Authority (MGA)",
-      "mentions": 140,
-      "sharePct": 0.4
+      "mentions": 150,
+      "sharePct": 0.37
     },
     {
       "jurisdiction": "EU MiCA & European Compliance",
-      "mentions": 134,
-      "sharePct": 0.38
+      "mentions": 149,
+      "sharePct": 0.37
     }
   ],
   "usStateSummary": {
@@ -496,7 +496,7 @@
         "name": "US 51-State & Global iGaming Regulatory Momentum Index (2026) — CryptoCasinoMedia",
         "description": "Regulatory announcement volume across global jurisdictions (UKGC, MGA, Curacao, MiCA, Brazil, US) and 51-state US legal tracker.",
         "url": "https://cryptocasinomedia.com/datasets/us-global-regulation/",
-        "dateModified": "2026-12-10T23:16:45Z",
+        "dateModified": "2026-12-11T06:38:23Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

@@ -5,34 +5,34 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/index.md
 
-> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 35,012 articles.
+> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,012 articles.
 
 DATASET 04 · ENTITY VELOCITY
 
 ## Operator & Supplier Coverage Momentum (2026)
 
-Tracked headline & editorial mention frequency across 35,012 indexed iGaming, crypto casino, and prediction market releases.
+Tracked headline & editorial mention frequency across 40,012 indexed iGaming, crypto casino, and prediction market releases.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/operator-momentum/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/operator-momentum/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/operator-momentum/data.csv)
 
 | Rank | Operator / Platform / Supplier | Article Mentions | Corpus Share (%) |
 | --- | --- | --- | --- |
-| 1 | Stake | 677 | 1.93% |
-| 2 | Kalshi | 669 | 1.91% |
-| 3 | Evolution | 464 | 1.33% |
-| 4 | Flutter | 419 | 1.2% |
-| 5 | DraftKings | 409 | 1.17% |
-| 6 | Caesars | 390 | 1.11% |
-| 7 | Coinbase | 383 | 1.09% |
-| 8 | Polymarket | 361 | 1.03% |
-| 9 | FanDuel | 289 | 0.83% |
-| 10 | MGM Resorts | 285 | 0.81% |
-| 11 | Bet365 | 228 | 0.65% |
-| 12 | BetMGM | 224 | 0.64% |
-| 13 | Pragmatic Play | 198 | 0.57% |
-| 14 | Soft2Bet | 137 | 0.39% |
-| 15 | BC.Game | 66 | 0.19% |
-| 16 | ACR Poker | 32 | 0.09% |
+| 1 | Stake | 740 | 1.85% |
+| 2 | Kalshi | 669 | 1.67% |
+| 3 | Evolution | 507 | 1.27% |
+| 4 | Coinbase | 462 | 1.15% |
+| 5 | DraftKings | 456 | 1.14% |
+| 6 | Caesars | 448 | 1.12% |
+| 7 | Flutter | 425 | 1.06% |
+| 8 | Polymarket | 364 | 0.91% |
+| 9 | MGM Resorts | 332 | 0.83% |
+| 10 | FanDuel | 323 | 0.81% |
+| 11 | Bet365 | 251 | 0.63% |
+| 12 | BetMGM | 244 | 0.61% |
+| 13 | Pragmatic Play | 200 | 0.5% |
+| 14 | Soft2Bet | 144 | 0.36% |
+| 15 | BC.Game | 67 | 0.17% |
+| 16 | ACR Poker | 32 | 0.08% |
 
 ---
 ### AI Agent Feedback

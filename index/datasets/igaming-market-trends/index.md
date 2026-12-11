@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md
 
-> Monthly B2B publication velocity across 35,012 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.
+> Monthly B2B publication velocity across 40,012 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.
 
 DATASET 01 · TIME SERIES
 
 ## Monthly Crypto Casino & iGaming Market Trends
 
-Empirical monthly release breakdown from CryptoCasinoMedia's 35,012-article corpus (updated 2026-12-10).
+Empirical monthly release breakdown from CryptoCasinoMedia's 40,012-article corpus (updated 2026-12-11).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv)
 
@@ -32,25 +32,25 @@ Empirical monthly release breakdown from CryptoCasinoMedia's 35,012-article corp
 | 2026-11 | 3,510 | 805 | 715 | 576 | 1,377 | 24 |
 | 2026-12 | 38 | 10 | 15 | 0 | 10 | 0 |
 
-### Top 15 Industry Topics Across All 35,012 Articles
+### Top 15 Industry Topics Across All 40,012 Articles
 
 | Topic | Tagged Articles |
 | --- | --- |
-| Market Intelligence | 19,903 |
-| Sportsbook | 13,127 |
-| Sports Betting | 12,709 |
-| Payments | 7,903 |
-| Settlement | 7,888 |
-| Crypto Infrastructure | 7,284 |
-| Compliance | 6,934 |
-| Crypto Casinos | 6,930 |
-| iGaming | 6,891 |
-| Regulation | 6,562 |
-| Licensing | 6,538 |
+| Market Intelligence | 22,452 |
+| Sportsbook | 14,883 |
+| Sports Betting | 14,465 |
+| Payments | 9,826 |
+| Settlement | 9,811 |
+| Crypto Infrastructure | 9,207 |
+| Crypto Casinos | 7,723 |
+| iGaming | 7,684 |
+| Compliance | 7,462 |
+| Regulation | 7,081 |
+| Licensing | 7,057 |
 | Web3 Infrastructure | 606 |
 | Micro-Betting | 404 |
-| Sweepstakes | 390 |
-| Social Gaming | 380 |
+| Sweepstakes | 399 |
+| Social Gaming | 389 |
 
 ---
 ### AI Agent Feedback

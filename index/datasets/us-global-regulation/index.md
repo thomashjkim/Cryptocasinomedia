@@ -11,22 +11,22 @@ DATASET 02 · REGULATORY COMPLIANCE
 
 ## US 51-State & Global Regulatory Index (2026)
 
-Regulatory signal density across 35,012 indexed articles combined with CryptoCasinoMedia's 51-jurisdiction US legal tracker.
+Regulatory signal density across 40,012 indexed articles combined with CryptoCasinoMedia's 51-jurisdiction US legal tracker.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/us-global-regulation/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/us-global-regulation/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv)
 
-### Regulatory Coverage & Mentions (35,012 Articles)
+### Regulatory Coverage & Mentions (40,012 Articles)
 
 | Jurisdiction / Framework | Article Mentions | Share of Corpus (%) |
 | --- | --- | --- |
-| US State Regulators (NJ / PA / MI / NY / etc.) | 3,510 | 10.03% |
-| Brazil / LATAM Regulation | 1,625 | 4.64% |
-| Curacao (GCB / LOK Reform) | 524 | 1.5% |
-| Sweepstakes & Dual-Currency Oversight | 395 | 1.13% |
-| UK Gambling Commission (UKGC) | 386 | 1.1% |
-| Ontario / Canada (AGCO / iGO) | 243 | 0.69% |
-| Malta Gaming Authority (MGA) | 140 | 0.4% |
-| EU MiCA & European Compliance | 134 | 0.38% |
+| US State Regulators (NJ / PA / MI / NY / etc.) | 4,086 | 10.21% |
+| Brazil / LATAM Regulation | 1,716 | 4.29% |
+| Curacao (GCB / LOK Reform) | 588 | 1.47% |
+| UK Gambling Commission (UKGC) | 434 | 1.08% |
+| Sweepstakes & Dual-Currency Oversight | 401 | 1.0% |
+| Ontario / Canada (AGCO / iGO) | 327 | 0.82% |
+| Malta Gaming Authority (MGA) | 150 | 0.37% |
+| EU MiCA & European Compliance | 149 | 0.37% |
 
 ### US 51-Jurisdiction Regulatory Matrix
 

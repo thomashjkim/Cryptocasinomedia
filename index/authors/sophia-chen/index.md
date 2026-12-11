@@ -30,7 +30,7 @@ Content published under the Sophia Chen byline undergoes multi-point legal sourc
 Gaming RegulationStablecoin RailsAML/KYC ComplianceCuracao GCB LicensingSweepstakes Legalities
 **Editorial Standards:**Sophia Chen is a specialized CryptoCasinoMedia editorial persona designed for consistent coverage of interactive gaming compliance, statutory updates, and digital payment rails. This persona does not constitute formal legal counsel.
 
-### Articles & Coverage (6965)
+### Articles & Coverage (7493)
 
 regulation • Source: CDC Gaming • Nov 30, 2026
 
@@ -34052,6 +34052,576 @@ regulation • Source: CryptoPotato • Jun 26, 2024
 
 [PRESS RELEASE – London, United Kingdom, June 25th, 2024]
 
+regulation • Source: CryptoPotato • Nov 20, 2023
+
+#### [Satya Nadella Confirms: Fmr OpenAI CEO Sam Altman Will Join Microsoft](https://cryptocasinomedia.com/press-releases/satya-nadella-confirms-fmr-openai-ceo-sam-altman-will-join-microsoft-2023/)
+
+The tech world was taken by storm throughout the past few days with the news of the board of directors of OpenAI ousting Sam Altman – the co-founder and CEO of the company, from his position.
+
+regulation • Source: CryptoPotato • Nov 19, 2023
+
+#### [Ripple Lawsuit Attorney: It All Hangs on ‘XRP is a Utility Token at its Core’](https://cryptocasinomedia.com/press-releases/ripple-lawsuit-attorney-it-all-hangs-on-xrp-is-a-utility-token-at-its-core-2023/)
+
+XRP token prices pared back profits the week ending Sat, Nov 18. After a wild mid-October run-up from $0.49 to $0.72, XRP fell to $0.61 by Sunday morning Tokyo time.
+
+regulation • Source: CryptoPotato • Nov 15, 2023
+
+#### [Fake Ripple ETF News Stir the Market but XRP Price to Surpass $1 Anyways: Analyst](https://cryptocasinomedia.com/press-releases/fake-ripple-etf-news-stir-the-market-but-xrp-price-to-surpass-1-anyways-analys-2023/)
+
+TL;DR
+
+regulation • Source: CryptoPotato • Nov 14, 2023
+
+#### [FTX Foundation Employee Battles for $275K Bonus Amid Legal Fray: Report](https://cryptocasinomedia.com/press-releases/ftx-foundation-employee-battles-for-275k-bonus-amid-legal-fray-report-2023/)
+
+A former trader from Jane Street, hired by Sam Bankman-Fried to contribute to FTX’s philanthropic efforts, is currently in a legal battle to secure the remaining portion of his 2022 bonus.
+
+regulation • Source: CryptoPotato • Nov 13, 2023
+
+#### [XRP Price Pumps and Dumps on Fake BlackRock Filing: Details](https://cryptocasinomedia.com/press-releases/xrp-price-pumps-and-dumps-on-fake-blackrock-filing-details-2023/)
+
+The price of XRP soared from $0.65 to $0.73 on Monday following news that asset management giant BlackRock had registered the iShares XRP Trust in Delaware.
+
+regulation • Source: CryptoPotato • Nov 12, 2023
+
+#### [Fmr. SEC Official With a Stark Warning to Binance as SEC Rebukes Motion to Dismiss](https://cryptocasinomedia.com/press-releases/fmr-sec-official-with-a-stark-warning-to-binance-as-sec-rebukes-motion-to-dism-2023/)
+
+The U.S. Securities and Exchange Commission (SEC) has fired back at Binance’s recent motion to dismiss the regulator’s lawsuit against the exchange, calling the latter’s arguments a “tortured interpretation of the law.”
+
+regulation • Source: CryptoPotato • Nov 12, 2023
+
+#### [1 Year Later: FTX Saga Exposes Regulatory Gaps as Recovery Efforts Continue](https://cryptocasinomedia.com/press-releases/1-year-later-ftx-saga-exposes-regulatory-gaps-as-recovery-efforts-continue-2023/)
+
+Since FTX’s bankruptcy on November 11, 2022, significant developments have unfolded. FTX founder Sam Bankman-Fried has been swiftly convicted on seven criminal charges, potentially facing a prison sentence of up to 110 years. The federal criminal case, marked
+
+regulation • Source: CryptoPotato • Nov 09, 2023
+
+#### [Very Important Ripple (XRP) v. SEC Lawsuit Deadline For Today](https://cryptocasinomedia.com/press-releases/very-important-ripple-xrp-v-sec-lawsuit-deadline-for-today-2023/)
+
+TL;DR
+
+regulation • Source: CryptoPotato • Nov 08, 2023
+
+#### [Coatue Slashes OpenSea’s NFT Marketplace Valuation by 90%: Report](https://cryptocasinomedia.com/press-releases/coatue-slashes-openseas-nft-marketplace-valuation-by-90-report-2023/)
+
+American tech-focused investment manager Coatue Management has reportedly marked down its stake in OpenSea, one of the leading NFT platforms.
+
+regulation • Source: CryptoPotato • Nov 04, 2023
+
+#### [Did You Know? Sam Bankman-Fried Lost Millions Worth of Ripple (XRP)](https://cryptocasinomedia.com/press-releases/did-you-know-sam-bankman-fried-lost-millions-worth-of-ripple-xrp-2023/)
+
+TL;DR
+
+regulation • Source: CryptoPotato • Nov 03, 2023
+
+#### [Guilty: Inside Sam Bankman-Fried’s Verdict and Everything You Need to Know](https://cryptocasinomedia.com/press-releases/guilty-inside-sam-bankman-frieds-verdict-and-everything-you-need-to-know-2023/)
+
+After the collapse of Sam Bankman-Fried’s FTX, customers suffered losses in the billions of dollars. Following a grueling trial in New York and four hours of deliberations, the jury’s verdict is out.
+
+regulation • Source: CryptoPotato • Nov 03, 2023
+
+#### [Major Announcement From Ripple (XRP): What Are the Implications?](https://cryptocasinomedia.com/press-releases/major-announcement-from-ripple-xrp-what-are-the-implications-2023/)
+
+TL;DR
+
+regulation • Source: CryptoPotato • Nov 01, 2023
+
+#### [SHIB Price Rally Incoming? Massive 1.5 Billion Shiba Inu Tokens Burned in October](https://cryptocasinomedia.com/press-releases/shib-price-rally-incoming-massive-15-billion-shiba-inu-tokens-burned-in-octobe-2023/)
+
+TL;DR
+
+regulation • Source: CryptoPotato • Oct 27, 2023
+
+#### [Sam-Bankman Fried Takes the Stand In Court, But With No Jury](https://cryptocasinomedia.com/press-releases/sam-bankman-fried-takes-the-stand-in-court-but-with-no-jury-2023/)
+
+FTX founder Sam Bankman-Fried testified for the first time during his own fraud trial on Thursday, in what expert onlookers are calling a “hail mary” to rescue himself from conviction.
+
+regulation • Source: CryptoPotato • Oct 26, 2023
+
+#### [Meta’s Reality Labs Division Reports Unexpected $3.7B Loss in Q3](https://cryptocasinomedia.com/press-releases/metas-reality-labs-division-reports-unexpected-37b-loss-in-q3-2023/)
+
+Meta Platforms Inc.’s ambitious pursuit of the metaverse concept, championed by CEO Mark Zuckerberg, continues to come at a staggering financial cost. In its recently released third-quarter earnings report, Meta disclosed that its Reality Labs division, respon
+
+regulation • Source: CryptoPotato • Oct 26, 2023
+
+#### [SBF Will Testify At His Trial, Planned Testimony Leaked](https://cryptocasinomedia.com/press-releases/sbf-will-testify-at-his-trial-planned-testimony-leaked-2023/)
+
+Although defendants in his position are usually advised not to take the stand, SBF will attempt to convince the jury that he was acting in good faith.
+
+regulation • Source: CryptoPotato • Oct 25, 2023
+
+#### [Is It Too Late to Buy Ripple (XRP)? Popular Analyst Chips In](https://cryptocasinomedia.com/press-releases/is-it-too-late-to-buy-ripple-xrp-popular-analyst-chips-in-2023/)
+
+TL;DR
+
+sweepstakes • Source: CryptoPotato • Oct 24, 2023
+
+#### [Roobet Cup Launches $1 Million Pick-em Contest and CS2 Skin Giveaway on Free-to-Play Roobet.fun](https://cryptocasinomedia.com/press-releases/roobet-cup-launches-1-million-pick-em-contest-and-cs2-skin-giveaway-on-free-to-2023/)
+
+[PRESS RELEASE – London, United Kingdom, October 24th, 2023]
+
+regulation • Source: CryptoPotato • Oct 22, 2023
+
+#### [European Central Bank Moves Forward on CBDC Project After Concluding 2-Year Research Phase](https://cryptocasinomedia.com/press-releases/european-central-bank-moves-forward-on-cbdc-project-after-concluding-2-year-re-2023/)
+
+On October 18, the ECB Governing Council stated that it had decided to move to the next phase of the digital euro project.
+
+regulation • Source: CryptoPotato • Oct 20, 2023
+
+#### [XRP Explodes to 2-Week High Amid Another Victory on the SEC-Ripple Front](https://cryptocasinomedia.com/press-releases/xrp-explodes-to-2-week-high-amid-another-victory-on-the-sec-ripple-front-2023/)
+
+Ripple, and in this case, its executives, have notched another notable win against the Securities and Exchange Commission.
+
+regulation • Source: CryptoPotato • Oct 19, 2023
+
+#### [Elon Musk and Mark Cuban Challenge SEC’s In-House Trials](https://cryptocasinomedia.com/press-releases/elon-musk-and-mark-cuban-challenge-secs-in-house-trials-2023/)
+
+Elon Musk and Mark Cuban have joined forces to challenge the U.S. Securities and Exchange Commission’s (SEC) practice of conducting in-house trials without juries.
+
+regulation • Source: CryptoPotato • Oct 11, 2023
+
+#### [Caroline Ellison Says FTX Bribed The Chinese Government With $100 Million](https://cryptocasinomedia.com/press-releases/caroline-ellison-says-ftx-bribed-the-chinese-government-with-100-million-2023/)
+
+Former Alameda Research CEO Caroline Ellison offered more details about various financial crimes she committed at FTX with her ex-boyfriend, Sam Bankman-Fried while testifying in court on Wednesday.
+
+regulation • Source: CryptoPotato • Oct 10, 2023
+
+#### [Is The US SEC Stuck Against Ripple (XRP)? US Lawyer Chips In](https://cryptocasinomedia.com/press-releases/is-the-us-sec-stuck-against-ripple-xrp-us-lawyer-chips-in-2023/)
+
+Jeremy Hogan – a top US attorney and partner at Hogan & Hogan – believes the United States Securities and Exchange Commission (SEC) faces a dead end in its lawsuit against Ripple. In a recent X (Twitter) post, he laid out the potential steps the regulator coul
+
+regulation • Source: CryptoPotato • Oct 09, 2023
+
+#### [Prosecutors Push to Omit Anthropic Reference in SBF’s Fraud Trial](https://cryptocasinomedia.com/press-releases/prosecutors-push-to-omit-anthropic-reference-in-sbfs-fraud-trial-2023/)
+
+Federal prosecutors in the ongoing fraud trial of ex-FTX CEO Sam Bankman-Fried have requested that the judge exclude any discussion of Bankman-Fried’s investment in Anthropic, an AI company.
+
+regulation • Source: CryptoPotato • Oct 06, 2023
+
+#### [FTX Hijacked Customer Funds As Early As 2019, Says Co-Founder](https://cryptocasinomedia.com/press-releases/ftx-hijacked-customer-funds-as-early-as-2019-says-co-founder-2023/)
+
+FTX co-founder Gary Wang revealed more details of Alameda Research’s corrupt relationship with his exchange during Sam Bankman-Fried’s fraud trial on Friday.
+
+regulation • Source: CryptoPotato • Oct 06, 2023
+
+#### [Gary Wang’s First Day in Court in SBF’s Legal Case: Details](https://cryptocasinomedia.com/press-releases/gary-wangs-first-day-in-court-in-sbfs-legal-case-details-2023/)
+
+FTX’s C-Suite has been, for the most part, cooperative with the authorities. Excluding Ryan Salame – who preferred not to say anything for the moment to avoid incrimination – and two other execs who left before the collapse and have not been accused of any wro
+
+regulation • Source: CryptoPotato • Oct 06, 2023
+
+#### [ThorChain Hits Record-Setting $355 Million Trading Volume in a Day](https://cryptocasinomedia.com/press-releases/thorchain-hits-record-setting-355-million-trading-volume-in-a-day-2023/)
+
+ThorChain, a decentralized liquidity protocol, reported a record-breaking transaction volume on Oct. 5, with the number surging to $355 million in a single day, marking an all-time high.
+
+regulation • Source: CryptoPotato • Oct 06, 2023
+
+#### [Polygon Co-Founder, Jaynti Kanani, Takes a Step Back as Polygon 2.0 Gains Momentum](https://cryptocasinomedia.com/press-releases/polygon-co-founder-jaynti-kanani-takes-a-step-back-as-polygon-20-gains-momentu-2023/)
+
+Jaynti Kanani, one of the co-founders of Polygon, recently announced that he would be stepping back from his day-to-day involvement with the project.
+
+regulation • Source: CryptoPotato • Oct 05, 2023
+
+#### [Ripple (XRP) May Have Won the Battle v. SEC, but the War is Just Starting](https://cryptocasinomedia.com/press-releases/ripple-xrp-may-have-won-the-battle-v-sec-but-the-war-is-just-starting-2023/)
+
+TL;DR
+
+regulation • Source: CryptoPotato • Oct 04, 2023
+
+#### [Bankman-Fried’s Lawyers Blame His Ex-Girlfriend and CZ For FTX’s Collapse](https://cryptocasinomedia.com/press-releases/bankman-frieds-lawyers-blame-his-ex-girlfriend-and-cz-for-ftxs-collapse-2023/)
+
+With jury selection finished, FTX co-founder Sam Bankman-Fried’s (SBF)’s trial is officially underway, with prosecutors and defense lawyers delivering their opening statements on Wednesday.
+
+regulation • Source: CryptoPotato • Oct 04, 2023
+
+#### [Everything You Need to Know About One of the Important Ripple Updates](https://cryptocasinomedia.com/press-releases/everything-you-need-to-know-about-one-of-the-important-ripple-updates-2023/)
+
+TL;DR
+
+regulation • Source: CryptoPotato • Oct 02, 2023
+
+#### [This is How Much Shiba Inu (SHIB) Tokens Got Burned Last Month](https://cryptocasinomedia.com/press-releases/this-is-how-much-shiba-inu-shib-tokens-got-burned-last-month-2023/)
+
+Shiba Inu’s burning program keeps going at relatively good temps, with over 2.3 billion tokens destroyed last month (equaling over $17,500 calculated at current rates). The process was finalized through 426 transactions.
+
+regulation • Source: CryptoPotato • Oct 01, 2023
+
+#### [SEC Sues Former Goldman Sachs Analyst for Insider Trading](https://cryptocasinomedia.com/press-releases/sec-sues-former-goldman-sachs-analyst-for-insider-trading-2023/)
+
+On Sept. 28, the SEC charged Anthony Viggiano for insider trading ahead of numerous merger-and-acquisition deals.
+
+regulation • Source: CryptoPotato • Sep 29, 2023
+
+#### [Ripple’s Chief Lawyer Bashes SEC Chair Gensler For His Shocking Answers During Hearing](https://cryptocasinomedia.com/press-releases/ripples-chief-lawyer-bashes-sec-chair-gensler-for-his-shocking-answers-during-2023/)
+
+Stuart Alderoty, Ripple’s Chief Legal Officer with more than 30 years of legal expertise, has called out the SEC’s chairman, Gary Gensler, for his evasive answers on a recent congressional hearing at the House Financial Services Committee.
+
+regulation • Source: CryptoPotato • Sep 27, 2023
+
+#### [Evidence Guidelines for SBF’s Trial Released](https://cryptocasinomedia.com/press-releases/evidence-guidelines-for-sbfs-trial-released-2023/)
+
+With SBF’s trial due to start in less than a week, the court has released guidelines for admissible evidence, both for the prosecution and the defense.
+
+regulation • Source: CryptoPotato • Sep 27, 2023
+
+#### [95% of Celsius Creditors Vote to Accept Restructuring Plan](https://cryptocasinomedia.com/press-releases/95-of-celsius-creditors-vote-to-accept-restructuring-plan-2023/)
+
+More than 95% of creditors across all eligible classes voted to accept the plan, reported Celsius on September 26.
+
+regulation • Source: CryptoPotato • Sep 26, 2023
+
+#### [Co-Founders of Remilia File Lawsuit in New Milady vs Milady Case Against Charlotte Fang](https://cryptocasinomedia.com/press-releases/co-founders-of-remilia-file-lawsuit-in-new-milady-vs-milady-case-against-charl-2023/)
+
+Remilia Corporation’s Creative Director and Artist, Sprite Bonkler, has announced that Remilia’s co-founders have filed a lawsuit against one of Milady’s founders, Charlotte Fang, and the Delaware Limited Liability Companies (LLCs).
+
+regulation • Source: CryptoPotato • Sep 26, 2023
+
+#### [Ripple v. SEC Lawsuit Important Update: Sep 26th](https://cryptocasinomedia.com/press-releases/ripple-v-sec-lawsuit-important-update-sep-26th-2023/)
+
+Ripple seems determined to push the legal battle with the US Securities and Exchange Commission (SEC) into a decisive victory in its favor.
+
+regulation • Source: CryptoPotato • Sep 25, 2023
+
+#### [Amazon to Invest $4 Billion in OpenAI Rival Anthropic](https://cryptocasinomedia.com/press-releases/amazon-to-invest-4-billion-in-openai-rival-anthropic-2023/)
+
+Amazon intends to invest a substantial $4 billion in Anthropic, a generative AI specialist. As part of this strategic collaboration, Amazon’s cloud unit, AWS, will take on the role of Anthropic’s primary provider for crucial workloads, encompassing safety rese
+
+regulation • Source: CryptoPotato • Sep 21, 2023
+
+#### [Ripple Plans to Hire Staff in These Countries](https://cryptocasinomedia.com/press-releases/ripple-plans-to-hire-staff-in-these-countries-2023/)
+
+Ripple intends to increase its headcount in the following months. However, the United States of America is not a market that it will touch upon.
+
+regulation • Source: CryptoPotato • Sep 20, 2023
+
+#### [Sam Bankman-Fried Appeals for Release from NY Jail Before Fraud Trial](https://cryptocasinomedia.com/press-releases/sam-bankman-fried-appeals-for-release-from-ny-jail-before-fraud-trial-2023/)
+
+Incoming reports indicate that Sam Bankman-Fried’s legal team is readying their arguments for a pretrial release hearing before the U.S. appeals court on Tuesday as the billionaire founder of the defunct exchange FTX prepares for his trial on Oct. 3.
+
+regulation • Source: CDC Gaming • Jul 28, 2023
+
+#### [Fontainebleau on track for December opening after fire and regulatory hearing](https://cryptocasinomedia.com/press-releases/fontainebleau-on-track-for-december-opening-after-fire-and-regulatory-hearing-2023/)
+
+The co-owner of the Fontainebleau Las Vegas told the Nevada Gaming Commission Thursday that the roof fire over the weekend won’t prevent the multi-billion-dollar resort from opening in December. Jeffrey Soffer, CEO and chairman of Fontainebleau Development, up
+
+regulation • Source: CDC Gaming • Jul 27, 2023
+
+#### [Las Vegas: Mirage announces two executive hires; one to work on resort redesign](https://cryptocasinomedia.com/press-releases/las-vegas-mirage-announces-two-executive-hires-one-to-work-on-resort-redesign-2023/)
+
+The Mirage Hotel & Casino announced Thursday that it hired two people to its executive team, Orestes “O.G.” Guerra as vice president and chief of security and Paul Schillig as vice president of hotel operations; Schillig will work on the planned redesign and e
+
+regulation • Source: CDC Gaming • Jul 27, 2023
+
+#### [Walter Bogumil to serve as chief financial officer for Genting Americas East](https://cryptocasinomedia.com/press-releases/walter-bogumil-to-serve-as-chief-financial-officer-for-genting-americas-east-2023/)
+
+Destinations operator Genting Americas East Thursday appointed Walter Bogumil as chief financial officer. Bogumil will be in charge of Genting Americas East’s finance organization and financial activities including accounting, financial planning, corporate dev
+
+regulation • Source: CDC Gaming • Jul 27, 2023
+
+#### [Design for Las Vegas Strip mass shooting memorial features a garden path and 58 beams of light](https://cryptocasinomedia.com/press-releases/design-for-las-vegas-strip-mass-shooting-memorial-features-a-garden-path-and-5-2023/)
+
+LAS VEGAS (AP) — Fifty-eight towering, candlelike beams will cast a blanket of warm light on visitors in the design concept chosen Wednesday at an emotional meeting of a committee tasked with creating a permanent memorial at the site of the deadliest mass shoo
+
+regulation • Source: CDC Gaming • Jul 25, 2023
+
+#### [Oklahoma attorney general joins lawsuit over tribal gambling agreements, criticizes GOP governor](https://cryptocasinomedia.com/press-releases/oklahoma-attorney-general-joins-lawsuit-over-tribal-gambling-agreements-critic-2023/)
+
+OKLAHOMA CITY (AP) — Oklahoma’s new Republican attorney general accused Gov. Kevin Stitt on Tuesday of failing to follow state law and said he’s stepping into a long running legal dispute over tribal gambling agreements Stitt signed in 2020. In a letter and pe
+
+regulation • Source: CDC Gaming • Jul 25, 2023
+
+#### [The United States Igaming Revenue Report – June 2023](https://cryptocasinomedia.com/press-releases/the-united-states-igaming-revenue-report-june-2023/)
+
+An overview of igaming revenue in Michigan, New Jersey, Pennsylvania, Connecticut, West Virginia, and Delaware, the six states where online gambling is legal in the U.S. National Total igaming revenue for June 2023 in Michigan, New Jersey, Pennsylvania, Connec
+
+regulation • Source: CDC Gaming • Jul 24, 2023
+
+#### [AGEM & AGA Golf Classic raises $180,000 for ICRG](https://cryptocasinomedia.com/press-releases/agem-aga-golf-classic-raises-180000-for-icrg-2023/)
+
+The 24th annual AGEM & AGA Golf Classic Presented by JCM Global raised $180,000 for the International Center for Responsible Gaming (ICRG). Including this year’s donation, the event has raised more than $2.6 million to support the ICRG and its research into pr
+
+regulation • Source: CDC Gaming • Jul 24, 2023
+
+#### [Wall Street Bets: Analysts take on earnings from PENN, LVS in Macau, GLPI and Monarch](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-earnings-from-penn-lvs-in-macau-glpi-and-mon-2023/)
+
+In a July 24 note, J.P. Morgan analyst Joseph Greff wrote that the company was lowering its second quarter EBITDAR (net interactive loss and corporate expenses) forecast for Penn Entertainment to $479 million, “down from our prior $492 million and below curren
+
+regulation • Source: CDC Gaming • Jul 22, 2023
+
+#### [Oklahoma’s Muscogee Nation renews lawsuit over Alabama casino they say desecrated a sacred site](https://cryptocasinomedia.com/press-releases/oklahomas-muscogee-nation-renews-lawsuit-over-alabama-casino-they-say-desecrat-2023/)
+
+ATLANTA (AP) — The Muscogee (Creek) Nation has asked a federal appellate court to reinstate its lawsuit against the Poarch Creek Band of Indians and Auburn University for improperly removing graves from a sacred site in Alabama to build a casino. The Oklahoma-
+
+regulation • Source: CDC Gaming • Jul 21, 2023
+
+#### [Focus on OPTX: Celebrating four years with milestones and more on the horizon](https://cryptocasinomedia.com/press-releases/focus-on-optx-celebrating-four-years-with-milestones-and-more-on-the-horizon-2023/)
+
+When Brooke Fiumara, who at the time was chief marketing officer for Warner Gaming, envisioned the possibilities of a more robust, intuitive, innovative casino data platform, she didn’t seek a solution…she created one. The enterprising entrepreneur ventured ou
+
+regulation • Source: CDC Gaming • Jul 21, 2023
+
+#### [Visitors flying to Las Vegas from California up 48% in 2022; Toronto top international feeder](https://cryptocasinomedia.com/press-releases/visitors-flying-to-las-vegas-from-california-up-48-in-2022-toronto-top-interna-2023/)
+
+Led by growth in the Los Angeles area, California airports flew 48% more visitors to Las Vegas in 2022, while London closed the gap on Toronto for the top international feeder market into southern Nevada. Mexico City fell to third. The Las Vegas Convention and
+
+regulation • Source: CDC Gaming • Jul 21, 2023
+
+#### [Casino Marketing & Technology Conference: “How to successfully multi-channel your customers”](https://cryptocasinomedia.com/press-releases/casino-marketing-technology-conference-how-to-successfully-multi-channel-your-2023/)
+
+The Casino Marketing & Technology Conference that ended Wednesday in Reno was largely attended by marketers. Therefore, the panel on the latest methods of communicating with customers drew a lot of attention on Wednesday morning. Panelist Andrew Kordek, VP of
+
+regulation • Source: CDC Gaming • Jul 20, 2023
+
+#### [Four new casinos, video gambling could be on horizon as North Carolina Republicans negotiate](https://cryptocasinomedia.com/press-releases/four-new-casinos-video-gambling-could-be-on-horizon-as-north-carolina-republic-2023/)
+
+RALEIGH, N.C. (AP) — As many as four new casinos as well as video gambling machines could be authorized in North Carolina under proposals now being discussed by legislators, the top General Assembly leaders said on Thursday. House Speaker Tim Moore and Senate
+
+regulation • Source: CDC Gaming • Jul 20, 2023
+
+#### [Casino Marketing & Technology Conference: Let’s solve disconnect between marketing and slots that costs millions](https://cryptocasinomedia.com/press-releases/casino-marketing-technology-conference-lets-solve-disconnect-between-marketing-2023/)
+
+This controversial panel at the recent Casino Marketing & Technology Conference began with a statement that at many casinos the slot and marketing teams are siloed from each other. They seldom share data, ideas, and information as much as they should. And some
+
+regulation • Source: CDC Gaming • Jul 20, 2023
+
+#### [Las Vegas Sands reports second-quarter earnings](https://cryptocasinomedia.com/press-releases/las-vegas-sands-reports-second-quarter-earnings-2023/)
+
+Las Vegas Sands Corp. Wednesday reported financial results for the second quarter that showed a jump in net revenue and operating income over 2022. Net revenue was $2.54 billion compared to $1.05 billion in the second quarter of 2022. Operating income was $537
+
+regulation • Source: CDC Gaming • Jul 19, 2023
+
+#### [Tribal gaming revenues rise nearly 5% and hit record high in fiscal 2022](https://cryptocasinomedia.com/press-releases/tribal-gaming-revenues-rise-nearly-5-and-hit-record-high-in-fiscal-2022/)
+
+Tribal-gaming revenues rose nearly 5% in fiscal-year 2022 and reached $40.9 billion, the highest amount in its history, according to a 10-page report released Wednesday by the National Indian Gaming Commission. Overall fiscal-year 2022 gaming revenue rose 4.9%
+
+regulation • Source: CDC Gaming • Jul 18, 2023
+
+#### [Pennsylvania sets revenue record of $5.5 billion in 2022-23](https://cryptocasinomedia.com/press-releases/pennsylvania-sets-revenue-record-of-55-billion-in-2022-23-2023/)
+
+The Pennsylvania Gaming Control Board reported record tax revenue for fiscal year 2022/2023 of $2.3 billion, from gaming revenue of $5.5 billion. That’s the most in the Keystone State since 2021/2022, when gaming revenue of $5.04 billion yielded tax revenue of
+
+regulation • Source: CDC Gaming • Jul 18, 2023
+
+#### [Scientific Games expands lottery licensing agreement for Warner Bros. brands](https://cryptocasinomedia.com/press-releases/scientific-games-expands-lottery-licensing-agreement-for-warner-bros-brands-2023/)
+
+Scientific Games today announced an exclusive new multi-year agreement with Warner Bros. Discovery Global Themed Entertainment to bring the entertainment and media company’s brands to digital and retail lottery games. The expanded partnership with Warner Bros.
+
+regulation • Source: CDC Gaming • Jul 17, 2023
+
+#### [Play Synergy announces pending acquisition of Aruze Gaming slot operations](https://cryptocasinomedia.com/press-releases/play-synergy-announces-pending-acquisition-of-aruze-gaming-slot-operations-2023/)
+
+Empire Technological Group, DBA Play Synergy, Monday announced the pending acquisition of Aruze Gaming America’s slot operations, including land-based assets and online gaming. The transaction is subject to court and regulatory approvals. On July 13, Aruze ann
+
+regulation • Source: CDC Gaming • Jul 16, 2023
+
+#### [Nationwide casino scam hits tribal properties, National Indian Gaming Commission warns](https://cryptocasinomedia.com/press-releases/nationwide-casino-scam-hits-tribal-properties-national-indian-gaming-commissio-2023/)
+
+The National Indian Gaming Commission has sent a warning to tribal gaming operators and regulators, alerting them to imposters pretending to be vendors, or state or tribal officials, in order to scam Native casinos out of hundreds of thousands of dollars in ca
+
+regulation • Source: CDC Gaming • Jul 14, 2023
+
+#### [Top North Carolina senator says chances for approving more sanctioned gambling this session “better than 50-50″](https://cryptocasinomedia.com/press-releases/top-north-carolina-senator-says-chances-for-approving-more-sanctioned-gambling-2023/)
+
+RALEIGH, N.C. (AP) — One of North Carolina’s most powerful legislators expressed optimism Thursday that a further expansion of state-sanctioned gambling will be worked out before legislators end this year’s regular business later this summer. The General Assem
+
+regulation • Source: CDC Gaming • Jul 14, 2023
+
+#### [Wheel of Fortune and Powerbucks slots hit for three million-dollar-plus jackpots in June](https://cryptocasinomedia.com/press-releases/wheel-of-fortune-and-powerbucks-slots-hit-for-three-million-dollar-plus-jackpo-2023/)
+
+International Game Technology’s Wheel of Fortune and Powerbucks slots paid out three million-dollar-plus jackpots in June. Lucky slot players won the following jackpots last month. On June 25, an online Powerbucks player won CA$1,533,377 on a Wheel of Fortune
+
+regulation • Source: CDC Gaming • Jul 13, 2023
+
+#### [Another analyst bullish on Macau](https://cryptocasinomedia.com/press-releases/another-analyst-bullish-on-macau-2023/)
+
+In a Wednesday investor note, Deutsche Bank analyst Carlo Santarelli laid out a “bullish Macau view.” Citing second-quarter trends in the Chinese enclave and in other markets, he raised his forecasts for Las Vegas Sands and MGM Resorts International. “We conti
+
+regulation • Source: CDC Gaming • Jul 13, 2023
+
+#### [Fontainebleau Las Vegas on track for November licensing ahead of December opening](https://cryptocasinomedia.com/press-releases/fontainebleau-las-vegas-on-track-for-november-licensing-ahead-of-december-open-2023/)
+
+The multi-billion-dollar Fontainebleau Las Vegas passed its first regulatory test on Wednesday as it sets the stage for state licensing in November ahead of the north Strip casino-resort opening in December. The Nevada Gaming Control Board issued a preliminary
+
+sweepstakes • Source: CDC Gaming • Jul 13, 2023
+
+#### [Gaming Laboratories International promotes Joseph Bunevith, Kelly Myers](https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-promotes-joseph-bunevith-kelly-myers-2023/)
+
+Gaming Laboratories International Wednesday announced the promotions of two executives who will guide clients dealing with tribal and state governments and regulatory agencies. Joseph Bunevith is the new vice president of government relations and regulatory af
+
+regulation • Source: CDC Gaming • Jul 13, 2023
+
+#### [Bally’s announces strategic partnership with Stakelogic for igaming technology](https://cryptocasinomedia.com/press-releases/ballys-announces-strategic-partnership-with-stakelogic-for-igaming-technology-2023/)
+
+Bally’s Corp. Wednesday announced a strategic partnership with Stakelogic, a live-casino supplier. Per the agreement, Bally’s will leverage Stakelogic’s software and studio technology to launch Bally’s live casino in North America. Bally’s intends to offer onl
+
+regulation • Source: CDC Gaming • Jul 12, 2023
+
+#### [Light & Wonder expands partnership with Warner Bros. Discovery Global Themed Entertainment](https://cryptocasinomedia.com/press-releases/light-wonder-expands-partnership-with-warner-bros-discovery-global-themed-ente-2023/)
+
+Light & Wonder Wednesday announced an expanded licensing partnership with Warner Bros. Discovery Global Themed Entertainment. Through the multi-year agreement, Light & Wonder will create new content for players through its aggregation platform. The first annou
+
+regulation • Source: CDC Gaming • Jul 11, 2023
+
+#### [Florida: Seminole Hard Rock surpasses $1 billion in jackpots for third consecutive year](https://cryptocasinomedia.com/press-releases/florida-seminole-hard-rock-surpasses-1-billion-in-jackpots-for-third-consecuti-2023/)
+
+The year is barely past the halfway point, but Seminole Hard Rock Hotel & Casino Hollywood has already surpassed $1 billion in jackpots awarded. On July 7, a loyalty card holder from Fort Worth, Texas, won a $13,100 jackpot on a Dragon Link slots game to surpa
+
+regulation • Source: CDC Gaming • Jul 11, 2023
+
+#### [JCM installs new bill validators, cash box system, at Coushatta Casino Resort](https://cryptocasinomedia.com/press-releases/jcm-installs-new-bill-validators-cash-box-system-at-coushatta-casino-resort-2023/)
+
+JCM Global Monday announced the installation of its iVizion bill validators and ICB Intelligent Cash Box system at Coushatta Casino Resort in Kinder, Louisiana. The new bill validators are upgrades from JCM’s UBA validators previously used at the resort, and w
+
+regulation • Source: CDC Gaming • Jul 10, 2023
+
+#### [Deutsche Bank downgrades gaming REITs from buy to hold](https://cryptocasinomedia.com/press-releases/deutsche-bank-downgrades-gaming-reits-from-buy-to-hold-2023/)
+
+A gaming analyst has downgraded shares of gaming real estate investment trusts VICI Properties and Gaming & Leisure Properties from a buy to hold as a reflection of the economic climate and its impact on mergers and acquisitions. Deutsche Bank’s Carlo Santarel
+
+regulation • Source: CDC Gaming • Jul 09, 2023
+
+#### [Bellagio land for sale; would boost gaming stocks, analyst says](https://cryptocasinomedia.com/press-releases/bellagio-land-for-sale-would-boost-gaming-stocks-analyst-says-2023/)
+
+A Wall Street analyst believes plenty of buyers will line up to acquire the real estate under Bellagio casino in Las Vegas and that its sale should send a signal to equity investors that the Strip resort corridor is undervalued. Bloomberg reported last month t
+
+regulation • Source: CDC Gaming • Jul 08, 2023
+
+#### [Maine’s top gambling regulator suspended for tweets about women and white nationalists](https://cryptocasinomedia.com/press-releases/maines-top-gambling-regulator-suspended-for-tweets-about-women-and-white-natio-2023/)
+
+AUGUSTA, Maine (AP) — Maine’s top gambling regulator was punished with a weeklong suspension without pay for tweets posted from his personal account about women and a white nationalist group, officials said Friday. Milt Champion, executive director of the Gamb
+
+sweepstakes • Source: CDC Gaming • Jul 06, 2023
+
+#### [Brian Christopher’s Pop’N Pays More slot game now available on Chumba Casino](https://cryptocasinomedia.com/press-releases/brian-christophers-popn-pays-more-slot-game-now-available-on-chumba-casino-2023/)
+
+BC Ventures Thursday announced that a digital version of Brian Christopher’s Pop’N Pays More slot game has been added to Chumba Casino, an online social casino that operates in the U.S. and Canada. BC Ventures is the marketing firm for Christopher, a noted slo
+
+regulation • Source: CDC Gaming • Jul 01, 2023
+
+#### [What does slowing Nevada gaming revenue mean going forward?](https://cryptocasinomedia.com/press-releases/what-does-slowing-nevada-gaming-revenue-mean-going-forward-2023/)
+
+From a surge coming out of the pandemic and despite Las Vegas visitation continuing to grow, Nevada gaming revenue has started to show slight year-over-year decreases, which raises the question: Is the boom over? In May, Nevada’s gaming revenue at $1.28 billio
+
+regulation • Source: CDC Gaming • Jul 01, 2023
+
+#### [New Jersey governor considers five-year extension of internet gambling after legislature shortens term from 10 years](https://cryptocasinomedia.com/press-releases/new-jersey-governor-considers-five-year-extension-of-internet-gambling-after-l-2023/)
+
+TRENTON, N.J. (AP) — A bill to extend internet gambling in New Jersey for another five years is in the hands of Gov. Phil Murphy, following its approval Friday by the state Legislature. The measure was approved by the state Assembly and Senate with minimal opp
+
+regulation • Source: CDC Gaming • Jun 29, 2023
+
+#### [Analyst: Regional casinos “out of favor” with investors](https://cryptocasinomedia.com/press-releases/analyst-regional-casinos-out-of-favor-with-investors-2023/)
+
+Charting a “slow bleed” across regional casino properties, Deutsche Bank analyst Carlo Santarelli concluded today that on balance, outlying casinos are “broadly out of favor with investors,” who expect more negative than positive revisions to earnings projecti
+
+regulation • Source: CDC Gaming • Jun 29, 2023
+
+#### [Canadian Gaming Summit: Is responsible gaming a driver of growth for Canada?](https://cryptocasinomedia.com/press-releases/canadian-gaming-summit-is-responsible-gaming-a-driver-of-growth-for-canada-2023/)
+
+Instead of paying mere lip service to it, guardrails around responsible gambling and requirements set by Ontario’s regulator ensuring it’s a primary focus for licensed operators was a big topic focus at the recent Canadian Gaming Summit in Toronto. Responsible
+
+regulation • Source: CDC Gaming • Jun 29, 2023
+
+#### [Churchill Downs declines to renew management agreement with Lady Luck Nemacolin](https://cryptocasinomedia.com/press-releases/churchill-downs-declines-to-renew-management-agreement-with-lady-luck-nemacoli-2023/)
+
+Churchill Downs Incorporated announced yesterday that it didn’t renew a management agreement with Lady Luck Casino Nemacolin in Farmington, Pennsylvania. Churchill Downs also completed the sale of substantially all assets of the property to Woodlands Fayette,
+
+regulation • Source: CDC Gaming • Jun 29, 2023
+
+#### [Pennsylvania regulator renews Lady Luck Casino Nemacolin license after operation transfers from Churchill Downs](https://cryptocasinomedia.com/press-releases/pennsylvania-regulator-renews-lady-luck-casino-nemacolin-license-after-operati-2023/)
+
+The Pennsylvania Gaming Control Board Wednesday voted unanimously to renew the Category 3 resort-casino license of Woodlands Fayette, operator of Lady Luck Casino Nemacolin in Fayette County. The casino and resort is located approximately 70 miles south of Pit
+
+regulation • Source: CDC Gaming • Jun 28, 2023
+
+#### [SBC Latinoamérica: Unveiling In-depth agenda](https://cryptocasinomedia.com/press-releases/sbc-latinoamrica-unveiling-in-depth-agenda-2023/)
+
+SBC Summit Latinoamérica is set to return to the Seminole Hard Rock Hotel & Casino in Miami from October 31 to November 2 with its most far-reaching and in-depth conference agenda to date. Over 2,000 delegates will gather for the third edition of the summit, w
+
+regulation • Source: CDC Gaming • Jun 28, 2023
+
+#### [Canadian Gaming Summit: Rivalry building brand equity and loyalty through marketing and internet culture](https://cryptocasinomedia.com/press-releases/canadian-gaming-summit-rivalry-building-brand-equity-and-loyalty-through-marke-2023/)
+
+Any igaming operator aimed squarely at the Gen Z crowd was going to do business differently. These days, a lot of the chatter in Ontario’s regulated igaming space concerns the sheer volume of ads and the possibility that the provincial regulator will soon impo
+
+regulation • Source: CDC Gaming • Jun 28, 2023
+
+#### [Nevada: May gaming numbers dip slightly as state gears up for holiday weekend](https://cryptocasinomedia.com/press-releases/nevada-may-gaming-numbers-dip-slightly-as-state-gears-up-for-holiday-weekend-2023/)
+
+Nevada’s May gaming revenues, buoyed by a strong showing from Las Vegas locals casinos, recorded a 27th consecutive month in excess of $1 billion, but an $11 million dip from May 2022. The Nevada Gaming Control Board released the figures Wednesday morning as t
+
+regulation • Source: CDC Gaming • Jun 28, 2023
+
+#### [Atlantic City casinos want 10 more years of internet gambling, but state legislature may only extend approval for two](https://cryptocasinomedia.com/press-releases/atlantic-city-casinos-want-10-more-years-of-internet-gambling-but-state-legisl-2023/)
+
+TRENTON, N.J. (AP) — New Jersey’s casinos want to expand the state’s tops-in-the-nation internet gambling market for another 10 years, but state lawmakers may only approve it for an additional two years. A state Assembly committee approved a bill Tuesday that
+
+regulation • Source: CDC Gaming • Jun 27, 2023
+
+#### [Analyst blasts New York governor in scathing legislative roundup](https://cryptocasinomedia.com/press-releases/analyst-blasts-new-york-governor-in-scathing-legislative-roundup-2023/)
+
+B Global founder Brendan Bussmann pulled no punches today when assessing New York State Gov. Kathy Hochul’s latest foray into gaming policy. Bussmann characterized Hochul’s attempted entente cordiale with the Seneca Nation as a “hold my beer, I’m going to take
+
+regulation • Source: CDC Gaming • Jun 26, 2023
+
+#### [Sands boosted on Macau strength](https://cryptocasinomedia.com/press-releases/sands-boosted-on-macau-strength-2023/)
+
+Citing better-than-expected performance following China’s Golden Week holiday period and ahead of June gambling-revenue reports, J.P. Morgan analyst Joseph Greff raised his cash-flow projection for Macau-centric Las Vegas Sands. He also added $1 to his price t
+
+regulation • Source: CDC Gaming • Jun 23, 2023
+
+#### [California: Morongo Band appoints two Tribal veterans to new roles](https://cryptocasinomedia.com/press-releases/california-morongo-band-appoints-two-tribal-veterans-to-new-roles-2023/)
+
+The Morongo Band of Mission Indians in Cabazon, California, this week announced two appointments. Jason Carrizosa was introduced as Morongo Tribal Government Chief Administrative Officer, and Christopher Reyes was named Executive Director of the Morongo Gaming
+
+regulation • Source: CDC Gaming • Jun 21, 2023
+
+#### [The United States Igaming Revenue Report – May 2023](https://cryptocasinomedia.com/press-releases/the-united-states-igaming-revenue-report-may-2023/)
+
+An overview of igaming revenue in Pennsylvania, New Jersey, Michigan, Connecticut, West Virginia, and Delaware, the only six states where online gambling is legal in the U.S. National Total igaming revenue for May in the six states where it’s legal added up to
+
+regulation • Source: CDC Gaming • Jun 21, 2023
+
+#### [Galaxy Gaming gains exclusive distribution rights for Talisman Group’s EZ Baccarat](https://cryptocasinomedia.com/press-releases/galaxy-gaming-gains-exclusive-distribution-rights-for-talisman-groups-ez-bacca-2023/)
+
+Galaxy Gaming Wednesday announced an agreement for the exclusive distribution rights of the Talisman Group’s EZ Baccarat table game. Starting September 9, 2023, the Las Vegas-based company will distribute the game in the United States, Canada, and the United K
+
+regulation • Source: CDC Gaming • Jun 20, 2023
+
+#### [Three seven-figure jackpots in May on Wheel of Fortune slots](https://cryptocasinomedia.com/press-releases/three-seven-figure-jackpots-in-may-on-wheel-of-fortune-slots-2023/)
+
+International Game Technology PLC announced yesterday that its Wheel of Fortune slots were hit in Mayfor three progressive jackpots totaling more than $6.3 million. Lucky slot players won the following million-dollar-plus jackpots last month: On May 2, a playe
+
+regulation • Source: CDC Gaming • Jun 20, 2023
+
+#### [AGS GameON: Tweaks to slot lineup yields big revenue gains, ReelMetrics study shows](https://cryptocasinomedia.com/press-releases/ags-gameon-tweaks-to-slot-lineup-yields-big-revenue-gains-reelmetrics-study-sh-2023/)
+
+Casinos can increase slot revenue substantially with relatively minor changes in their slot lineup, new research shows. “Mix matters and mix matters in a big way,” said Nicholas Hogan, co-founder & CEO of ReelMetrics. “Through pretty modest manipulation of inv
+
+regulation • Source: CDC Gaming • Jun 20, 2023
+
+#### [“Casinopalooza” finds Chicago in good shape](https://cryptocasinomedia.com/press-releases/casinopalooza-finds-chicago-in-good-shape-2023/)
+
+Truist Securities gaming analyst Barry Jonas returned from visits to a plethora of properties in Chicagoland, what he describes as his “Casinopalooza,” and reported optimistic news. He found the impact from macroeconomic conditions “limited” and “customer spen
+
+regulation • Source: CDC Gaming • Jun 20, 2023
+
+#### [California Nations Indian Gaming Association adds two Tribes](https://cryptocasinomedia.com/press-releases/california-nations-indian-gaming-association-adds-two-tribes-2023/)
+
+The California Nations Indian Gaming Association (CNIGA) Tuesday announced that the Paskenta Band of Nomlaki Indians and the Big Valley Band of Pomo Indians have joined the organization. CNIGA’s membership now numbers 50 – 70% of all gaming Tribes in Californi
+
+regulation • Source: CDC Gaming • Jun 20, 2023
+
+#### [International Gaming Standards Association creates responsible gaming committee](https://cryptocasinomedia.com/press-releases/international-gaming-standards-association-creates-responsible-gaming-committe-2023/)
+
+The International Gaming Standards Association Tuesday announced the creation of a responsible gaming committee. The IGSA’s board of directors unanimously approved the creation of the committee, with Alan Feldman, professor emeritus at the University of Nevada
+
+regulation • Source: CDC Gaming • Jun 20, 2023
+
+#### [Canadian Gaming Summit: Ontario, one year later](https://cryptocasinomedia.com/press-releases/canadian-gaming-summit-ontario-one-year-later-2023/)
+
+There are no better individuals to give an assessment of where the Ontario markets sits after launching a little more than one year ago than the people who’ve been at the center of it. That’s clearly what explained a packed Conference Room 1 at the Canadian Ga
+
 regulation • Source: Focus Gaming News • Jun 15, 2023
 
 #### [EveryMatrix surpasses 4 billion monthly casino game rounds and €4bn monthly turnover](https://cryptocasinomedia.com/press-releases/everymatrix-surpasses-4-billion-monthly-casino-game-rounds-and-4bn-monthly-tur-2023/)
@@ -34064,17 +34634,41 @@ regulation • Source: Focus Gaming News • Jun 15, 2023
 
 This firecracker fiesta of a slot may be the liveliest game you’ll play all year.
 
+regulation • Source: CDC Gaming • Jun 15, 2023
+
+#### [Ontario’s regulated online gaming market generates 12,000 full-time jobs, CAD$1.6B economic impact, in first year](https://cryptocasinomedia.com/press-releases/ontarios-regulated-online-gaming-market-generates-12000-full-time-jobs-cad16b-2023/)
+
+At Wednesday’s Canadian Gaming Summit in Toronto, Martha Otton, executive director of iGaming Ontario (iGO), the subsidiary of provincial regulator Alcohol and Gaming Commission of Ontario, told a large audience during a panel discussion that Ontario’s regulat
+
 regulation • Source: Focus Gaming News • Jun 14, 2023
 
 #### [Missouri casinos report $160.9m in revenue in May](https://cryptocasinomedia.com/press-releases/missouri-casinos-report-1609m-in-revenue-in-may-2023/)
 
 Missouri casino revenue was down 2 per cent compared to May 2022 and down 4 per cent from April 2023.
 
+regulation • Source: CDC Gaming • Jun 14, 2023
+
+#### [New Jersey: Gambling giant MGM says it did nothing wrong as ‘fraudster’ gambled online](https://cryptocasinomedia.com/press-releases/new-jersey-gambling-giant-mgm-says-it-did-nothing-wrong-as-fraudster-gambled-o-2023/)
+
+ATLANTIC CITY, N.J. (AP) — Gambling giant MGM Resorts International says it did nothing wrong in its dealings with a New York City man who accuses it of preying on his gambling addiction with repeated cash bonuses intended to keep him gambling. In court papers
+
+regulation • Source: CDC Gaming • Jun 14, 2023
+
+#### [Launch date set for Casino Resort Toronto](https://cryptocasinomedia.com/press-releases/launch-date-set-for-casino-resort-toronto-2023/)
+
+The opening date for the new $1 billion Great Canadian Casino Resort Toronto has been set for June 20 at 5 p.m. The company made the announcement earlier today. The new resort will encompass 328,000 square feet of gaming space, including over 4,800 slot machin
+
 regulation • Source: Focus Gaming News • Jun 14, 2023
 
 #### [TRUE Ecosystem introduces NFT drop in Victoria Wild West game at 25+ casino operators](https://cryptocasinomedia.com/press-releases/true-ecosystem-introduces-nft-drop-in-victoria-wild-west-game-at-25-casino-ope-2023/)
 
 The drop is now available to casino operators based on the platforms of leading B2B providers, including SOFTSWISS.
+
+regulation • Source: CDC Gaming • Jun 14, 2023
+
+#### [Canadian Gaming Summit: Responsible-gambling safeguards and the educated consumer](https://cryptocasinomedia.com/press-releases/canadian-gaming-summit-responsible-gambling-safeguards-and-the-educated-consum-2023/)
+
+As Bruce Caughill, managing director Canada for Rush Street Interactive, pointed out at yesterday’s Player Protection Symposium at the Canadian Gaming Summit in Toronto, a lot of positive benefits are coming out of a regulated market, player protection being o
 
 regulation • Source: Focus Gaming News • Jun 14, 2023
 
@@ -34087,6 +34681,18 @@ regulation • Source: Focus Gaming News • Jun 14, 2023
 #### [Richmond City Council proposes second referendum on One Casino](https://cryptocasinomedia.com/press-releases/richmond-city-council-proposes-second-referendum-on-one-casino-2023/)
 
 The Virginia city plans to give the One Casino project another public vote.
+
+regulation • Source: CDC Gaming • Jun 13, 2023
+
+#### [IGT and Scientific Games awarded 20-year lottery contract for Loteria Mineira Brazil as part of consortium](https://cryptocasinomedia.com/press-releases/igt-and-scientific-games-awarded-20-year-lottery-contract-for-loteria-mineira-2023/)
+
+IGT Global Solutions Corporation, a subsidiary of International Game Technology PLC ,and Scientific Games LLC on Tuesday announced that they, along with local partner SAGA Consultoria e Representações Comerciais e Empresariais S/A (SAGA), have formed a consort
+
+regulation • Source: CDC Gaming • Jun 13, 2023
+
+#### [Focus on eCOGRA: Now is ‘ideal time’ for expansion into U.S. iGaming market](https://cryptocasinomedia.com/press-releases/focus-on-ecogra-now-is-ideal-time-for-expansion-into-us-igaming-market-2023/)
+
+While America’s online gambling market is still in its early stages, international operators and software developers with years of experience are available to help it grow and evolve. Those involved with online gambling in Europe and other areas where it was l
 
 regulation • Source: Focus Gaming News • Jun 12, 2023
 
@@ -34106,11 +34712,35 @@ regulation • Source: Focus Gaming News • Jun 12, 2023
 
 The ANJ chairwoman replaces the KSA’s René Jansen.
 
+regulation • Source: CDC Gaming • Jun 10, 2023
+
+#### [AGS’s GameON conference to explore AI’s impact on casino industry](https://cryptocasinomedia.com/press-releases/agss-gameon-conference-to-explore-ais-impact-on-casino-industry-2023/)
+
+Gaming supplier AGS has a simple yet ambitious goal for its annual GameON conference. “If we could be the TED of gaming, that would be amazing,” said Chief Marketing Officer and conference organizer Julia Boguslawski, referring to the renowned lecture series t
+
+regulation • Source: CDC Gaming • Jun 09, 2023
+
+#### [eCOGRA approved in Connecticut](https://cryptocasinomedia.com/press-releases/ecogra-approved-in-connecticut-2023/)
+
+Independent testing laboratory eCOGRA Friday announced it is now authorized to offer its services in Connecticut. The authorization by the Connecticut State Department of Consumer Protection gives eCOGRA its sixth U.S. jurisdiction; the company now operates in
+
+regulation • Source: CDC Gaming • Jun 09, 2023
+
+#### [Focus on GLI: The convergence of AI and gaming](https://cryptocasinomedia.com/press-releases/focus-on-gli-the-convergence-of-ai-and-gaming-2023/)
+
+The rapid emergence of artificial intelligence (AI) and its myriad of applications is like having “a tiger by the tail” if you’re a gaming industry operator or supplier wishing to keep up with the competition and successfully react to evolving consumer behavio
+
 regulation • Source: Focus Gaming News • Jun 09, 2023
 
 #### [iGB L!VE opening panel to feature key European regulators](https://cryptocasinomedia.com/press-releases/igb-lve-opening-panel-to-feature-key-european-regulators-2023/)
 
 The opening panel will explore how industry and regulators can continue to work in harmony upholding player protection commitments.
+
+regulation • Source: CDC Gaming • Jun 08, 2023
+
+#### [Aristocrat exec discusses NeoGames acquisition with Nevada Gaming Control Board](https://cryptocasinomedia.com/press-releases/aristocrat-exec-discusses-neogames-acquisition-with-nevada-gaming-control-boar-2023/)
+
+The chief product officer with Aristocrat that’s acquiring NeoGames for $1.2 billion told Nevada gaming regulators Wednesday that the Israeli-based online-gaming provider will be a great addition to the company. Matthew Primmer appeared before the Board on a r
 
 regulation • Source: Focus Gaming News • Jun 07, 2023
 
@@ -34123,6 +34753,18 @@ regulation • Source: Focus Gaming News • Jun 07, 2023
 #### [Ohio casinos and racinos reach $204.6m in revenue in April](https://cryptocasinomedia.com/press-releases/ohio-casinos-and-racinos-reach-2046m-in-revenue-in-april-2023/)
 
 The Ohio Casino Control Commission has released figures for the month.
+
+regulation • Source: CDC Gaming • Jun 07, 2023
+
+#### [GLI promotes Pierre Otto to general manager South Africa](https://cryptocasinomedia.com/press-releases/gli-promotes-pierre-otto-to-general-manager-south-africa-2023/)
+
+Gaming Laboratories International (GLI) has promoted Pierre Otto to be the new general manager for South Africa, subject to regulatory approval. Otto has been with GLI since 2017, most recently serving as senior engineering manager. Previously, he served as en
+
+regulation • Source: CDC Gaming • Jun 07, 2023
+
+#### [Great Canadian Entertainment and Live Nation Canada announce exclusive partnership](https://cryptocasinomedia.com/press-releases/great-canadian-entertainment-and-live-nation-canada-announce-exclusive-partner-2023/)
+
+Great Canadian Entertainment, which operates 25 gaming and entertainment facilities across the country, today announced they will be bringing some big names in music and comedy to their facilities via a new exclusive deal with Live Nation Canada. Live Nation C
 
 regulation • Source: Focus Gaming News • Jun 07, 2023
 
@@ -34172,6 +34814,24 @@ regulation • Source: Focus Gaming News • Jun 05, 2023
 
 The Malta Gaming Authority has published its annual report for 2022.
 
+sweepstakes • Source: CDC Gaming • Jun 05, 2023
+
+#### [IGT extends licensing agreement with Wheel of Fortune through 2034](https://cryptocasinomedia.com/press-releases/igt-extends-licensing-agreement-with-wheel-of-fortune-through-2034-2023/)
+
+International Gaming Technology Monday announced the renewal of an agreement with a longstanding partner. The technology and gaming provider has signed a ten-year licensing agreement with Sony Pictures Television granting it exclusive rights to the Wheel of Fo
+
+regulation • Source: CDC Gaming • Jun 04, 2023
+
+#### [Oklahoma: Hoskin seeks second term as leader of powerful Cherokee Nation](https://cryptocasinomedia.com/press-releases/oklahoma-hoskin-seeks-second-term-as-leader-of-powerful-cherokee-nation-2023/)
+
+TAHLEQUAH, Okla. (AP) — Citizens of the Cherokee Nation — the largest Native American tribe in the U.S. — are set to decide whether Principal Chief Chuck Hoskin Jr. should lead the tribe for another four years as it enters a golden era after courts recognized
+
+regulation • Source: CDC Gaming • Jun 02, 2023
+
+#### [As legal gambling surges, some states want to teach teens about the risks](https://cryptocasinomedia.com/press-releases/as-legal-gambling-surges-some-states-want-to-teach-teens-about-the-risks-2023/)
+
+ATLANTIC CITY, N.J. (AP) — As a high school senior, Nick was blessed with a deadly accurate jump shot from the three-point range — something he was quick to monetize. He and his gym classmates not far from the Jersey Shore would compete to see who could make t
+
 regulation • Source: Focus Gaming News • Jun 02, 2023
 
 #### [SOFTSWISS gears up for iGaming NEXT Valletta’23](https://cryptocasinomedia.com/press-releases/softswiss-gears-up-for-igaming-next-valletta23-2023/)
@@ -34184,17 +34844,47 @@ regulation • Source: Focus Gaming News • Jun 02, 2023
 
 Galaxsys secures Greek gaming licence, enabling the availability of their innovative portfolio of games in Greece.
 
+regulation • Source: CDC Gaming • Jun 02, 2023
+
+#### [Play Synergy obtains licensing approval in Oregon](https://cryptocasinomedia.com/press-releases/play-synergy-obtains-licensing-approval-in-oregon-2023/)
+
+Play Synergy this week announced that an investigation of the company by the Oregon State Police Gaming Enforcement Division has been successfully completed. Play Synergy, an Empire Technological Group company, is now able to apply for Class II and Class III t
+
+regulation • Source: CDC Gaming • Jun 02, 2023
+
+#### [IGT and Sweden’s Svenska Spel agree to three-year contract extension](https://cryptocasinomedia.com/press-releases/igt-and-swedens-svenska-spel-agree-to-three-year-contract-extension-2023/)
+
+International Game Technology announced Wednesday that it signed a three-year contract extension with AB Svenska Spel to continue providing video-lottery technology and services including the INTELLIGEN central system, more than 4,000 Quasar video lottery term
+
 regulation • Source: Focus Gaming News • Jun 01, 2023
 
 #### [KSA makes names new joint chairs for Objections Advisory Committee](https://cryptocasinomedia.com/press-releases/ksa-makes-names-new-joint-chairs-for-objections-advisory-committee-2023/)
 
 The Dutch regulator has split the role between two people.
 
+regulation • Source: CDC Gaming • Jun 01, 2023
+
+#### [Wall Street Bets: Analysts take on Strip and Macau revenue and Aristocrat’s NeoGames bid](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-strip-and-macau-revenue-and-aristocrats-neog-2023/)
+
+Truist Securities analyst Barry Jonas May 31 wrote that “gaming win on the Las Vegas Strip rose + 11% year-over-year, though Locals fell -2% with weakness largely concentrated in the balance of Clark County (more meaningful for Red Rock Resorts). Strip revenue
+
 regulation • Source: Focus Gaming News • Jun 01, 2023
 
 #### [Endorphina partners with Slots Launch to streamline game integration for affiliates](https://cryptocasinomedia.com/press-releases/endorphina-partners-with-slots-launch-to-streamline-game-integration-for-affil-2023/)
 
 This partnership allows affiliates to effortlessly showcase Endorphina’s captivating demo games to their audiences via their popular WordPress plugin.
+
+regulation • Source: CDC Gaming • Jun 01, 2023
+
+#### [Scientific Games appoints Christine Wechsler as senior VP of public policy, government affairs](https://cryptocasinomedia.com/press-releases/scientific-games-appoints-christine-wechsler-as-senior-vp-of-public-policy-gov-2023/)
+
+Scientific Games Wednesday introduced Christine M. Wechsler as its new senior vice president of public policy and government affairs. Wechsler has more than 20 years experience advising government clients and businesses on legal issues, and will join the compa
+
+regulation • Source: CDC Gaming • May 31, 2023
+
+#### [Nevada sets April record for gaming revenue; yearly revenue up 6.6%](https://cryptocasinomedia.com/press-releases/nevada-sets-april-record-for-gaming-revenue-yearly-revenue-up-66-2023/)
+
+Led by gains on the Strip and downtown Las Vegas, Nevada recorded its 26th consecutive month of $1 billion and higher in gaming revenue in April and set a record for the month. The state reported $1.15 billion in revenue in April, a 2.8% increase over the $1.1
 
 regulation • Source: Focus Gaming News • May 31, 2023
 
@@ -34214,6 +34904,12 @@ regulation • Source: Focus Gaming News • May 30, 2023
 
 The figure is level with Swedish gambling revenue in the same quarter last year.
 
+regulation • Source: CDC Gaming • May 30, 2023
+
+#### [40+ submissions delivered from industry stakeholders as Ontario’s regulator reviews gambling ad standards](https://cryptocasinomedia.com/press-releases/40-submissions-delivered-from-industry-stakeholders-as-ontarios-regulator-revi-2023/)
+
+With the topic of restricting or banning gambling advertising front and center in Ontario, the Alcohol and Gaming Commission of Ontario (AGCO) reports that they received approximately 40 submissions from industry stakeholders as they consider changes to the pr
+
 regulation • Source: Focus Gaming News • May 29, 2023
 
 #### [Former Maltese PM faces media scrutiny over casino lease](https://cryptocasinomedia.com/press-releases/former-maltese-pm-faces-media-scrutiny-over-casino-lease-2023/)
@@ -34225,6 +34921,12 @@ regulation • Source: Focus Gaming News • May 29, 2023
 #### [KSA clarifies rules for the Netherlands’ ban on gambling ads](https://cryptocasinomedia.com/press-releases/ksa-clarifies-rules-for-the-netherlands-ban-on-gambling-ads-2023/)
 
 The Netherlands will ban untargeted gambling advertising from July 1.
+
+regulation • Source: CDC Gaming • May 28, 2023
+
+#### [Q&A: Powerful feedback from Ontario advocacy group in favor of banning gambling ads](https://cryptocasinomedia.com/press-releases/qa-powerful-feedback-from-ontario-advocacy-group-in-favor-of-banning-gambling-2023/)
+
+Recently, Paul Burns, president and CEO of the Canadian Gaming Association, was asked on a BNN Bloomberg television newscast about the topic of banning gambling ads in Ontario. Does Ontario need to eliminate the ads? Why are superstar athletes making gambling
 
 regulation • Source: Focus Gaming News • May 26, 2023
 
@@ -34262,6 +34964,18 @@ regulation • Source: Focus Gaming News • May 24, 2023
 
 Richmond City Council has reintroduced the proposal.
 
+sweepstakes • Source: CDC Gaming • May 24, 2023
+
+#### [Effort to legalize video gambling machines in North Carolina resumes](https://cryptocasinomedia.com/press-releases/effort-to-legalize-video-gambling-machines-in-north-carolina-resumes-2023/)
+
+RALEIGH, N.C. (AP) — Amid optimism that sports betting could soon be authorized in North Carolina, a separate renewed effort to legalize and regulate video gambling machines in the state began Tuesday with a House committee debating the measure. The legislatio
+
+regulation • Source: CDC Gaming • May 23, 2023
+
+#### [Analyst: Bally’s still a nascent casino player](https://cryptocasinomedia.com/press-releases/analyst-ballys-still-a-nascent-casino-player-2023/)
+
+Even though the Nevada Legislature has been hesitant to bankroll a new stadium for the Oakland Athletics, Jefferies gaming analysts are keen on the deal struck with the A’s and Bally Entertainment. In a research note published this morning, Jeffries wrote that
+
 regulation • Source: Focus Gaming News • May 23, 2023
 
 #### [GambleAware grants funding extension for TalkBanStop initiative](https://cryptocasinomedia.com/press-releases/gambleaware-grants-funding-extension-for-talkbanstop-initiative-2023/)
@@ -34274,17 +34988,65 @@ regulation • Source: Focus Gaming News • May 23, 2023
 
 The Mississippi Gaming Commission has reported that casino revenue increased year-on-year.
 
+regulation • Source: CDC Gaming • May 23, 2023
+
+#### [Atlantic City’s first-quarter casino earnings down nearly 15% from a year ago](https://cryptocasinomedia.com/press-releases/atlantic-citys-first-quarter-casino-earnings-down-nearly-15-from-a-year-ago-2023/)
+
+ATLANTIC CITY, N.J. (AP) — Atlantic City’s nine casinos collectively saw their gross operating profit decline by nearly 15% in the first quarter of this year compared with the same period a year earlier. Figures released Monday by the New Jersey Division of Ga
+
+regulation • Source: CDC Gaming • May 23, 2023
+
+#### [Play Synergy to deploy Aruze Gaming content on cabinets in Minnesota](https://cryptocasinomedia.com/press-releases/play-synergy-to-deploy-aruze-gaming-content-on-cabinets-in-minnesota-2023/)
+
+PlaySynergy Monday announced that Aruze Gaming America Class III titles will be available on the company’s Speed cabinets in Minnesota. Part of the Empire Technological Group, Play Synergy has exclusive licensing rights to Aruze content in Minnesota per a prev
+
+regulation • Source: CDC Gaming • May 22, 2023
+
+#### [Analysts: Macau dominates good gaming news](https://cryptocasinomedia.com/press-releases/analysts-macau-dominates-good-gaming-news-2023/)
+
+Two top Wall Street gaming analysts visited the Las Vegas Strip last week, then published their findings today, gleaned from meetings with top casino management. Joseph Greff of J.P. Morgan and Carlo Santarelli of Deutsche Bank each reported separately. Santar
+
 regulation • Source: Focus Gaming News • May 22, 2023
 
 #### [UK: First Gambling Commission white paper consultations due this summer](https://cryptocasinomedia.com/press-releases/uk-first-gambling-commission-white-paper-consultations-due-this-summer-2023/)
 
 The Gambling Commission’s deputy chief executive promised the Lotteries Council Annual Conference “less haste, more speed”.
 
+regulation • Source: CDC Gaming • May 19, 2023
+
+#### [GLI Group invests in iTech Labs](https://cryptocasinomedia.com/press-releases/gli-group-invests-in-itech-labs-2023/)
+
+The GLI Group has acquired all the outstanding shares in iTech Global Pty Ltd (iTech Labs), a global-gaming testing laboratory. The company is now a wholly owned subsidiary of GLI Australia Pty Ltd. iTech Labs will continue to operate its global network of tes
+
+regulation • Source: CDC Gaming • May 19, 2023
+
+#### [George Goldhoff’s new job: Keep Atlantic City’s Hard Rock casino running fast](https://cryptocasinomedia.com/press-releases/george-goldhoffs-new-job-keep-atlantic-citys-hard-rock-casino-running-fast-2023/)
+
+ATLANTIC CITY, N.J. (AP) — It could be said that George Goldhoff, the new president of Atlantic City’s Hard Rock casino, has been handed the keys to a smooth-running, high-performance Ferrari that’s purring at nearly every turn. Goldhoff is in charge of one of
+
 regulation • Source: Focus Gaming News • May 18, 2023
 
 #### [Hard Rock names Ragheb Dajani as senior vice president of development](https://cryptocasinomedia.com/press-releases/hard-rock-names-ragheb-dajani-as-senior-vice-president-of-development-2023/)
 
 Dajani will be responsible for leading the maintenance of real estate development prospects and real estate development strategy.
+
+regulation • Source: CDC Gaming • May 18, 2023
+
+#### [Galaxy Gaming reverses loss and posts record revenue in first quarter](https://cryptocasinomedia.com/press-releases/galaxy-gaming-reverses-loss-and-posts-record-revenue-in-first-quarter-2023/)
+
+Las Vegas casino table games and systems developer Galaxy Gaming reversed its loss, announced record revenue in the first quarter, and raised its full-year revenue guidance. In a statement. Galaxy Gaming said its net income was $111,000 for the three months en
+
+regulation • Source: CDC Gaming • May 18, 2023
+
+#### [SciPlay stock rises on Light & Wonder proposal to acquire remaining equity](https://cryptocasinomedia.com/press-releases/sciplay-stock-rises-on-light-wonder-proposal-to-acquire-remaining-equity-2023/)
+
+Light & Wonder Thursday announced the company has submitted a proposal to SciPlay to potentially acquire equity it doesn’t currently own own. Per the letter, Light & Wonder would acquire the remaining 17% equity interest for $20 per share in an all-cash transa
+
+regulation • Source: CDC Gaming • May 18, 2023
+
+#### [The United States Igaming Revenue Report – April 2023](https://cryptocasinomedia.com/press-releases/the-united-states-igaming-revenue-report-april-2023/)
+
+An overview of igaming revenue in New Jersey, Michigan, Pennsylvania, Connecticut, West Virginia, and Delaware, the six states where online gambling is legal in the U.S. National Total igaming revenue for April 2023 in the six states where it’s legal added up
 
 regulation • Source: Focus Gaming News • May 18, 2023
 
@@ -34322,6 +35084,12 @@ regulation • Source: Focus Gaming News • May 17, 2023
 
 Robert Hoskin’s responsibilities will be taken on by Simon Zinger, who is currently Entain’s general counsel.
 
+regulation • Source: CDC Gaming • May 17, 2023
+
+#### [AGA reports 8th consecutive record for quarterly revenue for U.S. gaming industry](https://cryptocasinomedia.com/press-releases/aga-reports-8th-consecutive-record-for-quarterly-revenue-for-us-gaming-industr-2023/)
+
+Eventually, gaming industry revenue will plateau. But for now, revenue increases show no sign of abating. The American Gaming Association Tuesday reported revenue of $16.6 billion for the first quarter of 2023 per its Commercial Gaming Revenue Tracker. It’s th
+
 regulation • Source: Focus Gaming News • May 16, 2023
 
 #### [MERKUR SPIELBANK Monheim celebrates grand opening party](https://cryptocasinomedia.com/press-releases/merkur-spielbank-monheim-celebrates-grand-opening-party-2023/)
@@ -34352,6 +35120,12 @@ regulation • Source: Focus Gaming News • May 15, 2023
 
 Revenue grew 2.2 per cent compared to March.
 
+regulation • Source: CDC Gaming • May 15, 2023
+
+#### [SBC Summit: Land-based casinos and igaming can work together for operators](https://cryptocasinomedia.com/press-releases/sbc-summit-land-based-casinos-and-igaming-can-work-together-for-operators-2023/)
+
+The emergence of igaming bred fears that it would cannibalize brick-and-mortar casinos. Especially during the pandemic, operators worried some players wouldn’t return to physical casinos if they got comfortable playing at home. That hasn’t happened. Reasons in
+
 regulation • Source: Focus Gaming News • May 15, 2023
 
 #### [Pipol nominated in two categories at the EGR Global Awards 2023](https://cryptocasinomedia.com/press-releases/pipol-nominated-in-two-categories-at-the-egr-global-awards-2023/)
@@ -34369,6 +35143,12 @@ regulation • Source: Focus Gaming News • May 15, 2023
 #### [Pitch! @RTG invites RegTech and innovators to London](https://cryptocasinomedia.com/press-releases/pitch-rtg-invites-regtech-and-innovators-to-london-2023/)
 
 Regulating the Game London 2023 will bring together industry leaders from across the globe to discuss responsible gambling, regulatory policy, and anti-money laundering.
+
+regulation • Source: CDC Gaming • May 14, 2023
+
+#### [Nevada Gaming Commission fast tracks gaming-license transfer involving BP deal](https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-fast-tracks-gaming-license-transfer-involving-bp-deal-2023/)
+
+A $1.3 billion transaction in which British Petroleum sought to acquire TravelCenters of America prompted the Nevada Gaming Commission to hold a special meeting last Friday to facilitate the transfer of gaming licenses at five truck stops in the state to a pre
 
 regulation • Source: Focus Gaming News • May 12, 2023
 
@@ -34418,6 +35198,18 @@ regulation • Source: Focus Gaming News • May 11, 2023
 
 The Copenhagen City Court has upheld a decision in favour of Denmark’s gambling regulator.
 
+regulation • Source: CDC Gaming • May 11, 2023
+
+#### [PlayAGS posts another record-revenue quarter and narrows loss](https://cryptocasinomedia.com/press-releases/playags-posts-another-record-revenue-quarter-and-narrows-loss-2023/)
+
+Las Vegas electronic slot- and bingo-machine-maker PlayAGS narrowed its first-quarter loss and posted a 14% rise in first-quarter revenue, both of which topped Wall Street forecasts. In a statement Wednesday, PlayAGS said its net loss was $334,000, or 1 cent p
+
+regulation • Source: CDC Gaming • May 11, 2023
+
+#### [AGCO moves deadline for consultation on proposed changes to advertising standards](https://cryptocasinomedia.com/press-releases/agco-moves-deadline-for-consultation-on-proposed-changes-to-advertising-standa-2023/)
+
+The Alcohol and Gaming Commission of Ontario (AGCO) has moved the deadline on industry stakeholder consultation of proposed changes to internet-gaming advertising to this Monday. The deadline was originally May 8. There’s been a lot of chatter of late around t
+
 regulation • Source: Focus Gaming News • May 10, 2023
 
 #### [Ohio casinos and racinos break revenue record in March](https://cryptocasinomedia.com/press-releases/ohio-casinos-and-racinos-break-revenue-record-in-march-2023/)
@@ -34430,6 +35222,30 @@ regulation • Source: Focus Gaming News • May 10, 2023
 
 Kindred received the final approval for its proprietary gaming platform from the Division of Gaming Enforcement (NJDGE).
 
+regulation • Source: CDC Gaming • May 10, 2023
+
+#### [Game shipments boost revenue for Light & Wonder; board backs plan for Australian stock market listing](https://cryptocasinomedia.com/press-releases/game-shipments-boost-revenue-for-light-wonder-board-backs-plan-for-australian-2023/)
+
+Light & Wonder highlighted research-and-development streamlining and preparations to list its stock in Australia as it posted first-quarter revenue that topped Wall Street forecasts. Although the company reversed its year-earlier loss, earnings per share misse
+
+regulation • Source: CDC Gaming • May 10, 2023
+
+#### [Player Protection Symposium: Technology can play a key role in addressing problem gambling](https://cryptocasinomedia.com/press-releases/player-protection-symposium-technology-can-play-a-key-role-in-addressing-probl-2023/)
+
+During Tuesday’s SBC Summit North America’s Player Protection Symposium in Manhattan, Bill Pascrell III told a personal story about his son putting himself on a self-exclusion gambling list. Pascrell, a partner with the Princeton Public Affairs Group, told his
+
+regulation • Source: CDC Gaming • May 10, 2023
+
+#### [IGT inks two long-term contracts with National Lottery in Malta](https://cryptocasinomedia.com/press-releases/igt-inks-two-long-term-contracts-with-national-lottery-in-malta-2023/)
+
+International Game Technology announced today that its subsidiary, IGT Global Services Limited, signed a 10-year contract with National Lottery plc, a subsidiary of IZI Group and the new operator of the National Lottery in Malta. IGT also signed an instant-tic
+
+regulation • Source: CDC Gaming • May 10, 2023
+
+#### [Peter Arceo named chief gaming officer for San Manuel Band of Mission Indians](https://cryptocasinomedia.com/press-releases/peter-arceo-named-chief-gaming-officer-for-san-manuel-band-of-mission-indians-2023/)
+
+The San Manuel Band of Mission Indians announced on Tuesday that Peter Arceo has been selected as chief gaming officer for the San Manuel enterprise, effective immediately. In his new position, Arceo assumes strategic leadership responsibilities for innovation
+
 regulation • Source: Focus Gaming News • May 10, 2023
 
 #### [PopOk Gaming will participate in CasinoBeats Summit in Malta](https://cryptocasinomedia.com/press-releases/popok-gaming-will-participate-in-casinobeats-summit-in-malta-2023/)
@@ -34441,6 +35257,36 @@ regulation • Source: Focus Gaming News • May 10, 2023
 #### [Kambi Group repurchases over 100,000 shares as part of a buyback program](https://cryptocasinomedia.com/press-releases/kambi-group-repurchases-over-100000-shares-as-part-of-a-buyback-program-2023/)
 
 Kambi Group repurchased 106,976 shares under its buyback program, adhering to its approved mandate, during May 3-9, 2023.
+
+regulation • Source: CDC Gaming • May 10, 2023
+
+#### [Wynn reports record adjusted property earnings](https://cryptocasinomedia.com/press-releases/wynn-reports-record-adjusted-property-earnings-2023/)
+
+Wynn Resorts reported an all-time record for adjusted property earnings during the first quarter in a conference call with Wall Street investors on Tuesday and announced the resumption of a quarterly dividend. Operating revenues were $1.42 billion for the firs
+
+regulation • Source: CDC Gaming • May 09, 2023
+
+#### [Wynn compares Al Marjan Island project to Las Vegas](https://cryptocasinomedia.com/press-releases/wynn-compares-al-marjan-island-project-to-las-vegas-2023/)
+
+Wynn Resorts CEO Craig Billings told Wall Street analysts Tuesday that the company’s planned resort in the United Arab Emirates is more like its Las Vegas resorts, with the importance of non-gaming amenities, than its properties in Macau and Boston. In late Ap
+
+regulation • Source: CDC Gaming • May 09, 2023
+
+#### [Las Vegas kicks off Convention Center renovations to host 8 million convention-goers in 2026](https://cryptocasinomedia.com/press-releases/las-vegas-kicks-off-convention-center-renovations-to-host-8-million-convention-2023/)
+
+Las Vegas aims to keep its title as the nation’s number-one destination for conventions by launching a $600 million renovation of the Las Vegas Convention Center’s legacy campus. Groundbreaking ceremonies were held Wednesday. “This is what Las Vegas does,” sai
+
+regulation • Source: CDC Gaming • May 09, 2023
+
+#### [Bally’s posts record first-quarter revenue as profit soars](https://cryptocasinomedia.com/press-releases/ballys-posts-record-first-quarter-revenue-as-profit-soars-2023/)
+
+Despite resigning from Bally’s Entertainment earlier in the day, outgoing CFO Bobby Lavan was very much present during the first-quarter earnings call, handling the bulk of the analyst questions. The company reported best-ever revenue of $599 million and a pro
+
+regulation • Source: CDC Gaming • May 09, 2023
+
+#### [Major management shakeup at Bally’s includes CFO and finance VP](https://cryptocasinomedia.com/press-releases/major-management-shakeup-at-ballys-includes-cfo-and-finance-vp-2023/)
+
+Hours ahead of its first-quarter earnings call, Bally’s Corp. announced a major managerial makeover. Out is CFO Bobby Lavan, effective immediately, although the company assured investors that Lavan “will be available to management, as needed, to ensure a seaml
 
 regulation • Source: Focus Gaming News • May 09, 2023
 
@@ -34484,6 +35330,12 @@ regulation • Source: Focus Gaming News • May 05, 2023
 
 Endorphina organises the closing party for CasinoBeat Summit.
 
+regulation • Source: CDC Gaming • May 05, 2023
+
+#### [Red Rock reveals few details on stadium deal with A’s during earnings call](https://cryptocasinomedia.com/press-releases/red-rock-reveals-few-details-on-stadium-deal-with-as-during-earnings-call-2023/)
+
+The first-quarter earnings call with Red Rock Resorts raised more questions than answers on the casino company’s deal to sell 49 acres to the Oakland A’s for a $1.5 billion stadium. Though they’d previously hinted that more details would be forthcoming on the
+
 regulation • Source: Focus Gaming News • May 04, 2023
 
 #### [FBM sponsors the 10th Congress of Gaming Halls of ANESAR](https://cryptocasinomedia.com/press-releases/fbm-sponsors-the-10th-congress-of-gaming-halls-of-anesar-2023/)
@@ -34502,6 +35354,18 @@ regulation • Source: Focus Gaming News • May 03, 2023
 
 This action follows the company’s strategy to increase its presence in regulated markets around the world.
 
+regulation • Source: CDC Gaming • May 03, 2023
+
+#### [Caesars reports first-quarter record for Las Vegas adjusted earnings](https://cryptocasinomedia.com/press-releases/caesars-reports-first-quarter-record-for-las-vegas-adjusted-earnings-2023/)
+
+Caesars Entertainment reported a first-quarter record for adjusted earnings in Las Vegas. In an earnings call Tuesday, Caesars reported net revenues of $2.8 billion as compared to $2.3 billion, a 17.9% increase, for the first quarter of 2022. Las Vegas had rev
+
+regulation • Source: CDC Gaming • May 03, 2023
+
+#### [Stakelogic receives supplier license in Pennsylvania](https://cryptocasinomedia.com/press-releases/stakelogic-receives-supplier-license-in-pennsylvania-2023/)
+
+Stakelogic Tuesday announced it has secured a supplier license from the Pennsylvania Gaming Control Board. It’s the second American license for the United Kingdom-based slot provider, having secured a provisional license in Michigan in 2022. “Our slots have to
+
 regulation • Source: Focus Gaming News • May 02, 2023
 
 #### [Gonzalo De Osma Bucero appointed EveryMatrix Chief Financial Officer](https://cryptocasinomedia.com/press-releases/gonzalo-de-osma-bucero-appointed-everymatrix-chief-financial-officer-2023/)
@@ -34514,11 +35378,53 @@ regulation • Source: Focus Gaming News • May 02, 2023
 
 Markantonis has been appointed by governor Joe Lombardo to replace outgoing commissioner Steve Cohen.
 
+regulation • Source: CDC Gaming • May 02, 2023
+
+#### [News from Japan and Macau highlights MGM earnings call](https://cryptocasinomedia.com/press-releases/news-from-japan-and-macau-highlights-mgm-earnings-call-2023/)
+
+Although MGM Resorts International had a stellar first quarter in 2023, CEO Bill Hornbuckle started Monday’s earnings call with news about the operator’s Japanese interests. Recently, government officials in Osaka certified the gaming operator’s area developme
+
+regulation • Source: CDC Gaming • May 02, 2023
+
+#### [MGM’s first quarter “one of the best ever”](https://cryptocasinomedia.com/press-releases/mgms-first-quarter-one-of-the-best-ever-2023/)
+
+How good was MGM Resorts International’s first quarter in 2023? According to CEO Bill Hornbuckle, few, if any, quarters have been better for the operator. “It’s arguably one of our best quarters ever,” Hornbuckle said. “Think about the overall performance Las
+
+regulation • Source: CDC Gaming • May 01, 2023
+
+#### [April bounteous for Macau](https://cryptocasinomedia.com/press-releases/april-bounteous-for-macau-2023/)
+
+Gambling revenues in Macau hit almost $1.85 billion last month, a 449 percent increase over April of 2022. This was also a 16 percent improvement on March 2023. While still 37.6 percent below April 2019 prior to COVID, the Macanese recovery appears to be progr
+
+regulation • Source: CDC Gaming • May 01, 2023
+
+#### [Thomas Schoen appointed president of Wynn Al Marjan Island](https://cryptocasinomedia.com/press-releases/thomas-schoen-appointed-president-of-wynn-al-marjan-island-2023/)
+
+Wynn Resorts has named Thomas Schoen president of Wynn Al Marjan Island, the integrated resort opening in the United Arab Emirates in early 2027. Schoen will oversee all operational aspects of the resort. An industry veteran with more than 30 years of hospital
+
 regulation • Source: Focus Gaming News • May 01, 2023
 
 #### [Caesars temporary casino in Danville to open May 15](https://cryptocasinomedia.com/press-releases/caesars-temporary-casino-in-danville-to-open-may-15-2023/)
 
 The Virginia Lottery Board has approved Caesars Virginia LLC’s application.
+
+regulation • Source: CDC Gaming • Apr 28, 2023
+
+#### [Ontario: New CAD$500 million Pickering Casino Resort opens with a bang](https://cryptocasinomedia.com/press-releases/ontario-new-cad500-million-pickering-casino-resort-opens-with-a-bang-2023/)
+
+The confetti was flying, Bryan Adams performed a sold-out concert, dignitaries gathered: The brand new $500 million Pickering Casino Resort opened Wednesday night with great fanfare. Great Canadian Entertainment CEO Matthew Anfinson declared the resort officia
+
+regulation • Source: CDC Gaming • Apr 27, 2023
+
+#### [Wynn unveils name and design of new UAE resort](https://cryptocasinomedia.com/press-releases/wynn-unveils-name-and-design-of-new-uae-resort-2023/)
+
+Wynn Resorts has announced the name of its new $3.9 billion integrated resort in Ras Al Khaimah in the United Arab Emirates. It will be called Wynn Al Marjan Island. The company on Thursday also unveiled the vision of its first-ever beachfront resort, whose de
+
+regulation • Source: CDC Gaming • Apr 27, 2023
+
+#### [ICRG appoints Nicole Scott as director of tribal nations relations](https://cryptocasinomedia.com/press-releases/icrg-appoints-nicole-scott-as-director-of-tribal-nations-relations-2023/)
+
+The International Center for Responsible Gambling recently announced that Nicole Scott has been appointed as its new director of tribal-nations relations and communications. Scott will be responsible for developing and maintaining relationships with tribal com
 
 regulation • Source: Focus Gaming News • Apr 26, 2023
 
@@ -34544,6 +35450,12 @@ regulation • Source: CryptoSlate • Apr 25, 2023
 
 FTX and its debtors have reached an agreement to sell LedgerX to a potential buyer, as announced in a press release on April 25. FTX will sell LedgerX to Miami firm FTX has entered into an agreement to sell its derivatives trading subsidiary LedgerX to M7 Hold
 
+regulation • Source: CDC Gaming • Apr 25, 2023
+
+#### [Nevada sets quarterly record for gaming win but suffers rare year-on-year monthly decline in March](https://cryptocasinomedia.com/press-releases/nevada-sets-quarterly-record-for-gaming-win-but-suffers-rare-year-on-year-mont-2023/)
+
+Nevada set a quarterly record in gaming win during the first three months of 2023, but big losses at the baccarat tables resulted in a rare year-over-year monthly dip in March. The Las Vegas Strip’s $724.6 million in revenue declined 2.9% from the $746.2 milli
+
 regulation • Source: CryptoSlate • Apr 25, 2023
 
 #### [CFTC commissioner says there is no ‘immediate path forward” with Binance](https://cryptocasinomedia.com/press-releases/cftc-commissioner-says-there-is-no-immediate-path-forward-with-binance-2023/)
@@ -34556,6 +35468,12 @@ regulation • Source: Focus Gaming News • Apr 25, 2023
 
 The Rhode Island casino welcomed the expansion.
 
+regulation • Source: CDC Gaming • Apr 25, 2023
+
+#### [Gateway Casinos working toward phased re-opening in Ontario after week-long shutdown due to ransomware attack](https://cryptocasinomedia.com/press-releases/gateway-casinos-working-toward-phased-re-opening-in-ontario-after-week-long-sh-2023/)
+
+A spokesperson from Gateway Casinos & Entertainment says that while all their 14 Ontario casinos remained closed due to a ransomware attack they are anticipating a reopening using a “phased approach” later this week. “We are currently testing our IT systems,”
+
 regulation • Source: Focus Gaming News • Apr 24, 2023
 
 #### [Nevada generated nearly $91bn in tourism revenue in 2022](https://cryptocasinomedia.com/press-releases/nevada-generated-nearly-91bn-in-tourism-revenue-in-2022/)
@@ -34567,6 +35485,12 @@ regulation • Source: CryptoSlate • Apr 24, 2023
 #### [Judge approves alternate monitoring software on SBF parents’ phones](https://cryptocasinomedia.com/press-releases/judge-approves-alternate-monitoring-software-on-sbf-parents-phones-2023/)
 
 Judge Lewis Kaplan approved the alternative method employed by Sam Bankman-Fried’s lawyers to monitor his parents’ cell phones despite not meeting some of the conditions set by the court. The court ordered SBF’s defense in March to monitor his parents’ phones
+
+regulation • Source: CDC Gaming • Apr 24, 2023
+
+#### [Penn Entertainment introduces new customer loyalty program, Penn Play](https://cryptocasinomedia.com/press-releases/penn-entertainment-introduces-new-customer-loyalty-program-penn-play-2023/)
+
+Penn Entertainment’s customer loyalty program is getting a makeover. The Pennsylvania-based gaming operator Monday introduced Penn Play, which is replacing its MyChoice branded program. Penn Play is being touted as an expansion of the loyalty program for Penn’
 
 regulation • Source: CryptoSlate • Apr 24, 2023
 
@@ -34592,11 +35516,35 @@ regulation • Source: CryptoSlate • Apr 23, 2023
 
 Privacy concerns surrounding central bank digital currencies (CBDCs) are growing, and zero-knowledge proofs (ZKPs) may offer a solution. As a potential game-changer, we explore combining CBDCs and ZKPs to balance accessibility, efficiency, and privacy. But wil
 
+regulation • Source: CDC Gaming • Apr 23, 2023
+
+#### [Nevada tourism generated $90 billion in economic activity in 2022](https://cryptocasinomedia.com/press-releases/nevada-tourism-generated-90-billion-in-economic-activity-in-2022/)
+
+The Nevada Resort Association released a report showing the state’s tourism industry generated more than $90 billion in economic activity in 2022 and shows no signs of slowing down. The 100-page Nevada Gaming Fact Book, which comes out every other year and has
+
+regulation • Source: CDC Gaming • Apr 23, 2023
+
+#### [Ontario hands out $CAD70,000 in fines to three internet gaming operators](https://cryptocasinomedia.com/press-releases/ontario-hands-out-cad70000-in-fines-to-three-internet-gaming-operators-2023/)
+
+The Alcohol and Gaming Commission of Ontario (AGCO) has announced they are slapping three regulated igaming operators with a total of $70,000 ($USD51,700) in fines for allegedly offering uncertified slot games to the public. Bunchberry Limited, Mobile Incorpor
+
+regulation • Source: CDC Gaming • Apr 22, 2023
+
+#### [UPDATE: Gateway casinos in Ontario will remain closed through the weekend following ransomware attack](https://cryptocasinomedia.com/press-releases/update-gateway-casinos-in-ontario-will-remain-closed-through-the-weekend-follo-2023/)
+
+Gateway Casinos and Entertainment’s 14 locations in Ontario will remain closed through the coming weekend, the company said Friday, as work continues to resolve what they are calling a “cybersecurity incident” and put in place plans for reopening at each locat
+
 regulation • Source: CryptoSlate • Apr 21, 2023
 
 #### [Venture capital firms distance themselves from OPNX funding](https://cryptocasinomedia.com/press-releases/venture-capital-firms-distance-themselves-from-opnx-funding-2023/)
 
 At least two venture capital firms — Nascent and DRW — have distanced themselves from OPNX. Earlier today, OPNX revealed that its major investors included AppWorks, Susquehanna (SIG), DRW, MIAX Group, China Merchant Bank International, Token Bay Capital, Nasce
+
+regulation • Source: CDC Gaming • Apr 21, 2023
+
+#### [Focus on Gary Platt: Hospitality line takes comfort beyond the casino floor](https://cryptocasinomedia.com/press-releases/focus-on-gary-platt-hospitality-line-takes-comfort-beyond-the-casino-floor-2023/)
+
+Gary Platt forever changed the casino landscape in properties world-wide by introducing chairs to gaming floors and then adding advanced ergonomic engineering. Replacing mundane stools and chairs with quality, durable furniture, designed with an emphasis on th
 
 regulation • Source: Focus Gaming News • Apr 21, 2023
 
@@ -34616,6 +35564,42 @@ regulation • Source: Focus Gaming News • Apr 20, 2023
 
 The KSA launched an investigation following a TV report on the operator.
 
+regulation • Source: CDC Gaming • Apr 20, 2023
+
+#### [Reporting Q1 earnings, Las Vegas Sands notes Macau hit $1B for first time in three-plus years](https://cryptocasinomedia.com/press-releases/reporting-q1-earnings-las-vegas-sands-notes-macau-hit-1b-for-first-time-in-thr-2023/)
+
+Macau’s mass-gaming revenue reached $1 billion for the first time since 2019, according to the first-quarter earnings report released Wednesday by the Las Vegas Sands Corp. Macau adjusted earnings reached $398 million during the first quarter as part of a stro
+
+regulation • Source: CDC Gaming • Apr 20, 2023
+
+#### [Anti-smoking group buys Atlantic City billboard](https://cryptocasinomedia.com/press-releases/anti-smoking-group-buys-atlantic-city-billboard-2023/)
+
+Americans for Nonsmokers Rights is taking its mission to the highway – literally. The nonsmoking advocacy group recently purchased a billboard on the Atlantic City Expressway, the main artery into the seaside resort, to send a message to state legislators. “Th
+
+regulation • Source: CDC Gaming • Apr 20, 2023
+
+#### [At Hard Rock AC show, the band Chicago presents donation to Community FoodBank of New Jersey](https://cryptocasinomedia.com/press-releases/at-hard-rock-ac-show-the-band-chicago-presents-donation-to-community-foodbank-2023/)
+
+Prior to its recent concert in Atlantic City, members of the band Chicago donated $10,000 to the Community FoodBank of New Jersey. The group presented the check to Hard Rock Atlantic City President George Goldhoff before a show at Hard Rock Live at Etess Arena
+
+regulation • Source: CDC Gaming • Apr 20, 2023
+
+#### [BMM Testlabs Spain approved as a designated inspection body in the Netherlands](https://cryptocasinomedia.com/press-releases/bmm-testlabs-spain-approved-as-a-designated-inspection-body-in-the-netherlands-2023/)
+
+BMM Testlabs Wednesday announced that the Dutch gaming authority, Kansspelautoriteit, has listed BMM Testlabs Spain as a designated inspection body for the Netherlands as of this month. BMM Testlabs is an approved laboratory by the Ministry of Justice and Secu
+
+regulation • Source: CDC Gaming • Apr 19, 2023
+
+#### [Experience in gaming fuels CIP Reporting’s workflow platform](https://cryptocasinomedia.com/press-releases/experience-in-gaming-fuels-cip-reportings-workflow-platform-2023/)
+
+CIP Reporting has deep roots in gaming, although few players would recognize its name or know what it does. “We started in surveillance, but today we do surveillance and security, compliance, inspections, and audits. And the list goes on and on,” said Jason Ri
+
+regulation • Source: CDC Gaming • Apr 19, 2023
+
+#### [The United States Igaming Revenue Report – March 2023](https://cryptocasinomedia.com/press-releases/the-united-states-igaming-revenue-report-march-2023/)
+
+An overview of igaming revenue in Michigan, New Jersey, Pennsylvania, Connecticut, West Virginia, and Delaware, the six states in which online gambling is legal in the U.S. National Internet casino gambling set new revenue records in Michigan, New Jersey, Penn
+
 regulation • Source: CryptoSlate • Apr 19, 2023
 
 #### [US judge rejects Do Kwon’s request to block SEC from accessing documents](https://cryptocasinomedia.com/press-releases/us-judge-rejects-do-kwons-request-to-block-sec-from-accessing-documents-2023/)
@@ -34627,6 +35611,18 @@ regulation • Source: Focus Gaming News • Apr 18, 2023
 #### [Endorphina to attend Casino Beats Summit 2023](https://cryptocasinomedia.com/press-releases/endorphina-to-attend-casino-beats-summit-2023/)
 
 Endorphina is set to showcase its latest online casino games at Stand A26 during the highly anticipated Casino Beats Summit 2023.
+
+regulation • Source: CDC Gaming • Apr 17, 2023
+
+#### [Danish software company Mindway AI appoints two to business development team](https://cryptocasinomedia.com/press-releases/danish-software-company-mindway-ai-appoints-two-to-business-development-team-2023/)
+
+Danish software company Mindway AI Monday announced the appointment of two industry experts to its business-development team. Stephen Aupy will be the new business-development manager and lead the software company efforts in planned growth and expansion for im
+
+regulation • Source: CDC Gaming • Apr 17, 2023
+
+#### [Macau and Las Vegas revenues expected to beat expectations as first-quarter earnings commence](https://cryptocasinomedia.com/press-releases/macau-and-las-vegas-revenues-expected-to-beat-expectations-as-first-quarter-ea-2023/)
+
+As first-quarter earnings season kicks off this week for the gaming industry, Bank of America analysts are predicting Macau and Las Vegas will beat Wall Street projections, while regional operators in the U.S. will be in line with expectations. Shaun Kelley, r
 
 regulation • Source: CryptoSlate • Apr 17, 2023
 
@@ -34652,6 +35648,12 @@ regulation • Source: CryptoSlate • Apr 14, 2023
 
 Fracton Protocol, a pioneer in NFT fractionalization infrastructure, has surpassed $3 billion in trading volume on KuCoin. Fracton Protocol attributes the success to their hiNFTs, which enable investors and collectors to gain exposure to the NFT market while t
 
+regulation • Source: CDC Gaming • Apr 14, 2023
+
+#### [Las Vegas: Marker Trax adds IT operations veteran Val Apoderado](https://cryptocasinomedia.com/press-releases/las-vegas-marker-trax-adds-it-operations-veteran-val-apoderado-2023/)
+
+Marker Trax this week introduced Val Apoderado as its new vice president of IT Operations and Engineering. Apoderado started with the Las Vegas-based cashless-credit company in February 2023, working on technical operations and quality-assurance initiatives. H
+
 regulation • Source: CryptoSlate • Apr 13, 2023
 
 #### [Binance deliberately broke the law, says CFTC leader](https://cryptocasinomedia.com/press-releases/binance-deliberately-broke-the-law-says-cftc-leader-2023/)
@@ -34664,11 +35666,23 @@ regulation • Source: CryptoSlate • Apr 13, 2023
 
 A U.S. district court has summoned former TRON CEO Justin Sun over charges previously filed by the U.S. SEC, according to a court document filed April 12. That document, directed to two Singapore addresses, informs Sun that the U.S. Securities and Exchange Com
 
+regulation • Source: CDC Gaming • Apr 13, 2023
+
+#### [Director of Ohio Lottery resigns suddenly; interim appointed](https://cryptocasinomedia.com/press-releases/director-of-ohio-lottery-resigns-suddenly-interim-appointed-2023/)
+
+COLUMBUS, Ohio (AP) — The director of Ohio’s $4 billion state lottery resigned suddenly Wednesday, informing Republican Gov. Mike DeWine that he was retiring due to undisclosed medical reasons. DeWine spokesperson Dan Tierney said Pat McDonald’s resignation wa
+
 regulation • Source: Focus Gaming News • Apr 13, 2023
 
 #### [PopOK Gaming’s Crazy Poki has been shortlisted for CasinoBeats Game Developer Awards](https://cryptocasinomedia.com/press-releases/popok-gamings-crazy-poki-has-been-shortlisted-for-casinobeats-game-developer-a-2023/)
 
 The winners of the CasinoBeats Game Developer Awards will be announced at a ceremony on May 25th, 2023, in Malta.
+
+regulation • Source: CDC Gaming • Apr 13, 2023
+
+#### [Nevada gaming officials discuss regulatory overhaul, per governor’s mandate](https://cryptocasinomedia.com/press-releases/nevada-gaming-officials-discuss-regulatory-overhaul-per-governors-mandate-2023/)
+
+The Nevada Gaming Control Board met Wednesday to propose regulatory changes that officials say are outdated or reduce burdens on operators, without harming state oversight. The workshop was part of a statewide directive from Gov. Joe Lombardo to review all exi
 
 regulation • Source: CryptoSlate • Apr 12, 2023
 
@@ -34712,6 +35726,24 @@ regulation • Source: Focus Gaming News • Apr 11, 2023
 
 Spelinspektionen has been granted more funding to finance its work against unlicensed gambling operators.
 
+regulation • Source: CDC Gaming • Apr 11, 2023
+
+#### [Post-COVID woe: Atlantic City casino earns fell 4.6% in 2022](https://cryptocasinomedia.com/press-releases/post-covid-woe-atlantic-city-casino-earns-fell-46-in-2022/)
+
+ATLANTIC CITY, N.J. (AP) — Three years after the coronavirus pandemic erupted, Atlantic City’s casinos are collectively struggling to get back to where they were before COVID-19 in terms of profitability. Figures released Monday by the New Jersey Division of G
+
+regulation • Source: CDC Gaming • Apr 11, 2023
+
+#### [OPINION: Credit – The past, present and future of gaming](https://cryptocasinomedia.com/press-releases/opinion-credit-the-past-present-and-future-of-gaming-2023/)
+
+Casino operators have long wrestled with a daunting, practical concern: How do you attract, and retain, the very top customers, the “high rollers,” without asking them to carry large amounts of cash from the plane, to the hotel, to the gaming floor? Certainly,
+
+regulation • Source: CDC Gaming • Apr 10, 2023
+
+#### [Macau lifts Wynn Resorts](https://cryptocasinomedia.com/press-releases/macau-lifts-wynn-resorts-2023/)
+
+Citing “better than previously modeled Macau” gross gambling revenues, J.P. Morgan analyst Joseph Greff raised his 2023 and 2024 cash-flow estimates for Wynn Resorts. Greff also boosted his price target for Wynn stock to $141 per share, up from $131, “with the
+
 regulation • Source: Focus Gaming News • Apr 08, 2023
 
 #### [California’s Augustine Casino selects Quick Custom Intelligence platform](https://cryptocasinomedia.com/press-releases/californias-augustine-casino-selects-quick-custom-intelligence-platform-2023/)
@@ -34730,6 +35762,12 @@ regulation • Source: CryptoSlate • Apr 07, 2023
 
 South Korean prosecutors said Terraform Labs executives, including Do Kwon and Daniel Shin, made 414.5 billion won ($314.2 million) by tricking investors into investing in the failed project. According to an April 7 KBS News report, the co-founder and former C
 
+regulation • Source: CDC Gaming • Apr 06, 2023
+
+#### [AGA Report: Gaming companies more diverse than other U.S. industries](https://cryptocasinomedia.com/press-releases/aga-report-gaming-companies-more-diverse-than-other-us-industries-2023/)
+
+The American Gaming Association Thursday released research indicating that the gaming industry is more diverse than national and hospitality-industry benchmarks. Results from the research indicate that more than half of gaming-industry employees (61.1%) are mi
+
 regulation • Source: Focus Gaming News • Apr 06, 2023
 
 #### [Endorphina enters new partnership with Bragg Gaming Group](https://cryptocasinomedia.com/press-releases/endorphina-enters-new-partnership-with-bragg-gaming-group-2023/)
@@ -34741,6 +35779,12 @@ regulation • Source: CryptoSlate • Apr 06, 2023
 #### [Jeremy Hogan: SEC vs. Ripple lawsuit could continue beyond 2026](https://cryptocasinomedia.com/press-releases/jeremy-hogan-sec-vs-ripple-lawsuit-could-continue-beyond-2026/)
 
 Lawyer Jeremy Hogan said the SEC vs. Ripple lawsuit could run beyond 2026, depending on the outcome of the current case. In Nov. 2022, James Filan predicted Judge Torres would deliver her verdict by March 31 – setting off a buying frenzy in the run-up. However
+
+regulation • Source: CDC Gaming • Apr 06, 2023
+
+#### [AGS showcased latest products at IGA trade show](https://cryptocasinomedia.com/press-releases/ags-showcased-latest-products-at-iga-trade-show-2023/)
+
+AGS exhibited its latest slot games and table technology at the Indian Gaming Tradeshow & Convention in San Diego last week. The highlight was the Spectra UR43 cabinet that features a 43-inch UltraHD 4K portrait monitor, game-controlled eclipse lighting, and V
 
 regulation • Source: Focus Gaming News • Apr 06, 2023
 
@@ -34760,6 +35804,12 @@ regulation • Source: Focus Gaming News • Apr 06, 2023
 
 The study was commissioned by the Alcohol and Gaming Commission of Ontario.
 
+regulation • Source: CDC Gaming • Apr 05, 2023
+
+#### [Louisiana: Cordish Companies announces acquisition of Diamond Jacks Casino & Hotel](https://cryptocasinomedia.com/press-releases/louisiana-cordish-companies-announces-acquisition-of-diamond-jacks-casino-hote-2023/)
+
+The Cordish Companies Wednesday announced an agreement for the acquisition of Diamond Jacks Casino & Hotel in Bossier City, Louisiana, from Foundation Gaming & Entertainment. According to the Bossier Press-Tribune, the Louisiana Gaming Commission approved a re
+
 regulation • Source: Focus Gaming News • Apr 05, 2023
 
 #### [Zeal joins World Lottery Association](https://cryptocasinomedia.com/press-releases/zeal-joins-world-lottery-association-2023/)
@@ -34778,11 +35828,41 @@ regulation • Source: Focus Gaming News • Apr 05, 2023
 
 Spelinspektionen’s board will remain much the same for the next year.
 
+regulation • Source: CDC Gaming • Apr 05, 2023
+
+#### [GLI donates $50,000 for UNITY scholarships](https://cryptocasinomedia.com/press-releases/gli-donates-50000-for-unity-scholarships-2023/)
+
+During the recent Indian Gaming Association’s Tradeshow & Convention in San Diego, Gaming Laboratories International donated $50,000 to the United National Indian Tribal Youth network. The donation will fund UNITY conference and registration scholarships over
+
+regulation • Source: CDC Gaming • Apr 04, 2023
+
+#### [Nevada: Century Casinos completes acquisition of Nugget Casino Resort](https://cryptocasinomedia.com/press-releases/nevada-century-casinos-completes-acquisition-of-nugget-casino-resort-2023/)
+
+Century Casinos announced Tuesday it’s completed the acquisition of the operations of the Nugget Casino Resort in northern Nevada from Marnell Gaming for $100 million. The Nevada Gaming Commission signed off on the deal for the casino two weeks ago. In April 2
+
+regulation • Source: CDC Gaming • Apr 04, 2023
+
+#### [Marker Trax tabs Melissa Lambson as chief credit officer](https://cryptocasinomedia.com/press-releases/marker-trax-tabs-melissa-lambson-as-chief-credit-officer-2023/)
+
+Melissa Lambson was recently named the new chief credit officer for Marker Trax, a Las Vegas-based digital gaming company. Lambson joined the company in late February and will be responsible for maximizing risk management in credit underwriting procedures and
+
+regulation • Source: CDC Gaming • Apr 04, 2023
+
+#### [Tech offerings bolster gaming’s global economic impact, AGEM study finds](https://cryptocasinomedia.com/press-releases/tech-offerings-bolster-gamings-global-economic-impact-agem-study-finds-2023/)
+
+Gaming equipment manufacturers proved resilient over the past three years and enhanced their status as technology providers vital to economies worldwide, a study released today shows. Direct employment among members of the Association of Gaming Equipment Manuf
+
 regulation • Source: Focus Gaming News • Apr 04, 2023
 
 #### [Danish gambling regulator takes over anti-matchfixing platform](https://cryptocasinomedia.com/press-releases/danish-gambling-regulator-takes-over-anti-matchfixing-platform-2023/)
 
 Spillemyndigheden will now oversee Anti-Doping Denmark’s platform.
+
+regulation • Source: CDC Gaming • Apr 03, 2023
+
+#### [Galaxy Gaming posts Q4 increase, forecasts jumps in revenue and cash flow](https://cryptocasinomedia.com/press-releases/galaxy-gaming-posts-q4-increase-forecasts-jumps-in-revenue-and-cash-flow-2023/)
+
+Fourth-quarter net income declined as revenue rose for Galaxy Gaming. The Las Vegas casino table-game and systems developer and distributor expressed optimism for new games and systems and forecast year-to-year increases in revenue and cash flow for 2023. In a
 
 regulation • Source: CryptoSlate • Apr 03, 2023
 
@@ -34814,6 +35894,12 @@ regulation • Source: CryptoSlate • Mar 31, 2023
 
 FTX EU has opened a website to allow former European customers to submit withdrawal requests, according to a report from Finance Magnates on March 30. Site is for withdrawals; license remains suspended Quoted statements from FTX EU indicate that the site, loca
 
+regulation • Source: CDC Gaming • Mar 30, 2023
+
+#### [IGA Tradeshow: Proposed compact and trust regulations create misunderstanding](https://cryptocasinomedia.com/press-releases/iga-tradeshow-proposed-compact-and-trust-regulations-create-misunderstanding-2023/)
+
+The U.S. Department of Interior’s proposed regulations on tribal-state compacting and placing land into trust have created widespread misunderstanding. Paula Hart, director of the Office of Indian Gaming at the Department of Interior, spoke of that misundersta
+
 regulation • Source: CryptoSlate • Mar 30, 2023
 
 #### [SBF pleads not guilty to all 13 federal indictments](https://cryptocasinomedia.com/press-releases/sbf-pleads-not-guilty-to-all-13-federal-indictments-2023/)
@@ -34838,6 +35924,36 @@ regulation • Source: Focus Gaming News • Mar 29, 2023
 
 Nejad will make decisions in the project environment and support the cross-platform integration.
 
+regulation • Source: CDC Gaming • Mar 29, 2023
+
+#### [Light & Wonder hires new Americas managing director](https://cryptocasinomedia.com/press-releases/light-wonder-hires-new-americas-managing-director-2023/)
+
+Light & Wonder has hired Niaz Nejad to be its new managing director of gaming for the Americas. Nejad will assume her new role later this year. Previously at Aristocrat, Nejad’s titles were senior vice president and head of marketing, tasked with strategic lea
+
+regulation • Source: CDC Gaming • Mar 29, 2023
+
+#### [IGA Tradeshow: Momentum for Texas gaming stalled, but inevitable](https://cryptocasinomedia.com/press-releases/iga-tradeshow-momentum-for-texas-gaming-stalled-but-inevitable-2023/)
+
+The momentum for creating casino gaming in Texas has stalled for now, but a tribal leader and gaming lawyers said it’s inevitable that it will be enacted in the future. That was the takeaway from a session at the Indian Gaming Tradeshow & Convention on the rec
+
+regulation • Source: CDC Gaming • Mar 29, 2023
+
+#### [IGA Tradeshow: Responsible Gaming initiatives need to be permanent part of gaming industry culture](https://cryptocasinomedia.com/press-releases/iga-tradeshow-responsible-gaming-initiatives-need-to-be-permanent-part-of-gami-2023/)
+
+As Problem Gambling Awareness Month comes to its conclusion March 31, the gaming-industry’s focus will naturally turn to other issues. But Tuesday during the panel “Responsible Gaming Is Sustainable Gaming” at the Indian Gaming Association Tradeshow & Conventi
+
+regulation • Source: CDC Gaming • Mar 29, 2023
+
+#### [IGA Tradeshow: “Slots Still the Cash Cow”](https://cryptocasinomedia.com/press-releases/iga-tradeshow-slots-still-the-cash-cow-2023/)
+
+The title of this panel at the Indian Gaming Association conference this week in San Diego was probably written by Captain Obvious. Of course, slot machines have been, and remain, the main source of revenue for Native American operators ever since these games
+
+regulation • Source: CDC Gaming • Mar 29, 2023
+
+#### [Analyst bullish on Wynn Resorts](https://cryptocasinomedia.com/press-releases/analyst-bullish-on-wynn-resorts-2023/)
+
+Citing “multiple drivers of fundamental upside,” Deutsche Bank analyst Carlo Santarelli raised his price target on Wynn Resorts to $134 per share. At the time, Wynn shares were trading at $106.54 apiece. He reported, “Investors are potentially taking the view
+
 regulation • Source: CryptoSlate • Mar 29, 2023
 
 #### [Binance daily withdrawals double as users report problems off-ramping](https://cryptocasinomedia.com/press-releases/binance-daily-withdrawals-double-as-users-report-problems-off-ramping-2023/)
@@ -34855,6 +35971,18 @@ regulation • Source: Focus Gaming News • Mar 29, 2023
 #### [EveryMatrix receives licence to supply online gaming software in Sweden](https://cryptocasinomedia.com/press-releases/everymatrix-receives-licence-to-supply-online-gaming-software-in-sweden-2023/)
 
 Swedish regulator Spelinspektionen has awarded EveryMatrix a five-year licence.
+
+regulation • Source: CDC Gaming • Mar 28, 2023
+
+#### [IGA Tradeshow: Class II gaming kicks off Indian Gaming Tradeshow](https://cryptocasinomedia.com/press-releases/iga-tradeshow-class-ii-gaming-kicks-off-indian-gaming-tradeshow-2023/)
+
+Class II gaming on tribal lands took the spotlight Monday afternoon as the Indian Gaming Tradeshow & Convention kicked off in San Diego. More tribes are looking to convert from Class III gaming – the slot machines, table games, and other-casino style games und
+
+regulation • Source: CDC Gaming • Mar 28, 2023
+
+#### [Strip sets February gaming record amid record air travel to Las Vegas](https://cryptocasinomedia.com/press-releases/strip-sets-february-gaming-record-amid-record-air-travel-to-las-vegas-2023/)
+
+A 19% increase in gaming revenue on the Las Vegas Strip set a record in February, assisted by a record-breaking month at Harry Reid International Airport. Nevada surpassed $1 billion in revenue for the 24th consecutive month. The Strip recorded $712.4 million
 
 regulation • Source: Focus Gaming News • Mar 28, 2023
 
@@ -34934,11 +36062,23 @@ regulation • Source: CryptoSlate • Mar 25, 2023
 
 Justin Sun said in a series of tweets on March 24 that Huobi believes the effects of recent charges against his other projects have come to an end. On March 22, the U.S. Securities and Exchange Commission (SEC) filed charges against Justin Sun and three compan
 
+regulation • Source: CDC Gaming • Mar 24, 2023
+
+#### [Everi to showcase new Dynasty Vue cabinet at the Indian Gaming Tradeshow & Convention](https://cryptocasinomedia.com/press-releases/everi-to-showcase-new-dynasty-vue-cabinet-at-the-indian-gaming-tradeshow-conve-2023/)
+
+Everi Holdings today announced that its subsidiary, Everi Games Inc., will highlight the Dynasty Vue cabinet, the company’s first form factor in its new Dynasty family of game cabinets, and more than 20 new original and six licensed themes at the Indian Gaming
+
 regulation • Source: Focus Gaming News • Mar 24, 2023
 
 #### [British Gambling Commission hits Kindred with £7.1m fine](https://cryptocasinomedia.com/press-releases/british-gambling-commission-hits-kindred-with-71m-fine-2023/)
 
 The regulator has fined Kindred’s 32Red and Platinum Gaming for social responsibility and anti-money laundering failings.
+
+regulation • Source: CDC Gaming • Mar 24, 2023
+
+#### [Regulators sign off on Century Casinos acquisition in northern Nevada](https://cryptocasinomedia.com/press-releases/regulators-sign-off-on-century-casinos-acquisition-in-northern-nevada-2023/)
+
+The incoming CEO of Bally’s Corp. on Thursday touted the performance of Tropicana Las Vegas, and the Nevada Gaming Commission signed off on Century Casinos’ acquisition of the Nugget Casino Resort in Sparks. The approval of Century Casinos comes 13 months afte
 
 regulation • Source: Focus Gaming News • Mar 24, 2023
 
@@ -34958,6 +36098,12 @@ regulation • Source: Focus Gaming News • Mar 24, 2023
 
 Christopher Hebert will become the board’s chair and Martin Lycka vice chair.
 
+regulation • Source: CDC Gaming • Mar 23, 2023
+
+#### [Coolbet’s demise in Ontario more of a snapshot of one company rather than the market at large](https://cryptocasinomedia.com/press-releases/coolbets-demise-in-ontario-more-of-a-snapshot-of-one-company-rather-than-the-m-2023/)
+
+The announcement by Coolbet that they’re exiting the Ontario market raised a few eyebrows, but for people close to the market, it’s all part of doing business. “Some will be winners, some will be losers,” Paul Burns, president and CEO of the Canadian Gaming As
+
 regulation • Source: CryptoSlate • Mar 23, 2023
 
 #### [Magic Eden eyes growth in web3 gaming following launch of Magic Eden Games](https://cryptocasinomedia.com/press-releases/magic-eden-eyes-growth-in-web3-gaming-following-launch-of-magic-eden-games-2023/)
@@ -34976,11 +36122,29 @@ regulation • Source: Focus Gaming News • Mar 23, 2023
 
 The company continues its expansion in the European regulated market.
 
+regulation • Source: CDC Gaming • Mar 23, 2023
+
+#### [National Council on Problem Gambling promotes new officers to advisory board](https://cryptocasinomedia.com/press-releases/national-council-on-problem-gambling-promotes-new-officers-to-advisory-board-2023/)
+
+The National Council on Problem Gambling recently announced the appointment of new officers to its advisory board. Christopher Hebert, director of the Gaming Division in the Louisiana Attorney General’s Office, is the new chair of the advisory board. Herbert s
+
+regulation • Source: CDC Gaming • Mar 23, 2023
+
+#### [Manitoba celebrates 10 years of licensed igaming](https://cryptocasinomedia.com/press-releases/manitoba-celebrates-10-years-of-licensed-igaming-2023/)
+
+Manitoba’s only legal gambling website, PlayNow, is celebrating its 10th anniversary and it seems like there’s no appetite in the province for an openly competitive model like the one in Ontario. According to a spokesperson from Manitoba Liquor & Lotteries, “P
+
 regulation • Source: Focus Gaming News • Mar 22, 2023
 
 #### [Norwegian bill aims to exempt gambling from EU consumer rights rule](https://cryptocasinomedia.com/press-releases/norwegian-bill-aims-to-exempt-gambling-from-eu-consumer-rights-rule-2023/)
 
 A draft law would exempt gambling from Norway’s Right of Withdrawal Act.
+
+regulation • Source: CDC Gaming • Mar 22, 2023
+
+#### [Manufacturers look to shorten time frame for product and technology introduction in Nevada casinos](https://cryptocasinomedia.com/press-releases/manufacturers-look-to-shorten-time-frame-for-product-and-technology-introducti-2023/)
+
+Nevada gaming equipment manufacturers urged the state’s regulators to shorten the approval process and allow their products and technology into casinos just as quickly as in other states. The concerns of equipment operators were raised Tuesday during a worksho
 
 regulation • Source: Focus Gaming News • Mar 21, 2023
 
@@ -34988,11 +36152,29 @@ regulation • Source: Focus Gaming News • Mar 21, 2023
 
 Funding for the venue is reportedly stalled.
 
+regulation • Source: CDC Gaming • Mar 21, 2023
+
+#### [Quick Custom Intelligence deployed integration platform at Hard Rock, Seminole Gaming properties](https://cryptocasinomedia.com/press-releases/quick-custom-intelligence-deployed-integration-platform-at-hard-rock-seminole-2023/)
+
+Quick Custom Intelligence, along with Hard Rock International and Seminole Gaming, Tuesday jointly announced the deployment of QCI’s Enterprise platform at the gaming operators’ properties in the U.S., Canada, and Punta Cana, Dominican Republic. “This QCI Ente
+
+regulation • Source: CDC Gaming • Mar 21, 2023
+
+#### [GLI promotes Andrea Bossard and Mike Burger to directors of engineering](https://cryptocasinomedia.com/press-releases/gli-promotes-andrea-bossard-and-mike-burger-to-directors-of-engineering-2023/)
+
+Gaming Laboratories International this week announced that Andrea Bossard and Mike Burger have been promoted to directors of engineering. “Andrea and Mike are both strong, independent, and unique leaders,” said GLI Vice President of Engineering Mackenzie Haugh
+
 regulation • Source: CryptoSlate • Mar 21, 2023
 
 #### [Sony Interactive Entertainment files for NFT patent](https://cryptocasinomedia.com/press-releases/sony-interactive-entertainment-files-for-nft-patent-2023/)
 
 Sony Interactive Entertainment has filed a patent application to enhance the NFT framework within its video games and consoles. Despite the popularity of NFTs waning since the boom of 2021, Sony — one of the gaming industry’s most prominent players with a curr
+
+regulation • Source: CDC Gaming • Mar 21, 2023
+
+#### [Focus on InfiGifts: InfiGifts, Concept:3 team up for ‘refined’ player incentives](https://cryptocasinomedia.com/press-releases/focus-on-infigifts-infigifts-concept3-team-up-for-refined-player-incentives-2023/)
+
+Giving players what they want but don’t necessarily expect will encourage extra casino visits, Azam Husain and Karl Kamb agree. “Casinos are in the business of marketing hope. The hope is that the experience will glean for people either more money or more valu
 
 regulation • Source: Focus Gaming News • Mar 21, 2023
 
@@ -35011,6 +36193,12 @@ regulation • Source: CryptoSlate • Mar 20, 2023
 #### [Florida Governor Ron DeSantis seeks to ban US CBDC in state](https://cryptocasinomedia.com/press-releases/florida-governor-ron-desantis-seeks-to-ban-us-cbdc-in-state-2023/)
 
 A legislative proposal from Florida Governor Ron DeSantis proposes to ban the use of Central Bank Digital Currencies, also known as CBDCs, in Florida. The legislation, announced by the possible Republic contender for President of the United States, “will prote
+
+regulation • Source: CDC Gaming • Mar 20, 2023
+
+#### [The United States Igaming Revenue Report — February 2023](https://cryptocasinomedia.com/press-releases/the-united-states-igaming-revenue-report-february-2023/)
+
+An overview of igaming revenue in Michigan, New Jersey, Pennsylvania, Connecticut, West Virginia, and Delaware, the six states where online gambling is legal in the U.S. National Total igaming revenue for February 2023 in Michigan, New Jersey, Pennsylvania, Co
 
 regulation • Source: CryptoSlate • Mar 20, 2023
 
@@ -35053,6 +36241,12 @@ regulation • Source: CryptoSlate • Mar 19, 2023
 #### [UBS completes Credit Suisse deal for $3.2B following offer from Justin Sun](https://cryptocasinomedia.com/press-releases/ubs-completes-credit-suisse-deal-for-32b-following-offer-from-justin-sun-2023/)
 
 UBS Group has agreed to purchase the ailing European bank Credit Suisse for $3.2 billion, according to various reports on March 19. UBS will buy Credit Suisse Swiss President Alain Berset announced the deal in the evening, according to reports from the Associa
+
+regulation • Source: CDC Gaming • Mar 18, 2023
+
+#### [First Nation Chief on new Toronto casino: “Our financial health and independence are on the line”](https://cryptocasinomedia.com/press-releases/first-nation-chief-on-new-toronto-casino-our-financial-health-and-independence-2023/)
+
+The announcement last week that the new CAD$1 billion Great Canadian Casino Resort Toronto will open its doors this summer was met with a lot of applause by the industry and Ontario folks who appreciate live in-person gambling and Vegas-like casino experiences
 
 regulation • Source: CryptoSlate • Mar 17, 2023
 
@@ -35102,11 +36296,29 @@ regulation • Source: CryptoSlate • Mar 16, 2023
 
 Sam Bankman-Fried is seeking the court’s assistance in giving priority to the reimbursement of his legal fees. Sam Bankman-Fried, the CEO of FTX, has been seeking the court’s assistance in prioritizing reimbursing his legal fees. SBF’s lawyers want to get paid
 
+regulation • Source: CDC Gaming • Mar 14, 2023
+
+#### [Las Vegas convention officials approve $125 million sale of former Riviera site](https://cryptocasinomedia.com/press-releases/las-vegas-convention-officials-approve-125-million-sale-of-former-riviera-site-2023/)
+
+The Las Vegas Convention and Visitors Authority Tuesday signed off on a $125 million sale of 10 acres on and near the Strip formerly occupied by the Riviera Hotel-Casino. The buyer is a developer with plans to build a retail, food and beverage, and entertainme
+
 regulation • Source: Focus Gaming News • Mar 14, 2023
 
 #### [Washington’s Muckleshoot Casino selects OPTX platform](https://cryptocasinomedia.com/press-releases/washingtons-muckleshoot-casino-selects-optx-platform-2023/)
 
 The Muckleshoot Tribe’s casino is located in Auburn.
+
+regulation • Source: CDC Gaming • Mar 14, 2023
+
+#### [Proposal to ban slot-like skill game machines passes Kentucky legislature, sent to governor](https://cryptocasinomedia.com/press-releases/proposal-to-ban-slot-like-skill-game-machines-passes-kentucky-legislature-sent-2023/)
+
+FRANKFORT, Ky. (AP) — The Kentucky Senate voted Tuesday to ban devices resembling slot machines that have proliferated in stores across the state, capping one of the most bitter policy fights of the legislative session. The bill won Senate passage on a 29-6 vo
+
+regulation • Source: CDC Gaming • Mar 14, 2023
+
+#### [Acres to feature new slot ticketing solution ‘TIBO’ at IGA Tradeshow](https://cryptocasinomedia.com/press-releases/acres-to-feature-new-slot-ticketing-solution-tibo-at-iga-tradeshow-2023/)
+
+Acres Manufacturing Tuesday launched TIBO (Ticket-In-Bonus-Out), a new slot ticketing solution enabled by the company’s Foundation technology. TIBO, a refinement of the TITO ticketing system, directly dispenses cashable tickets and bonuses to players via a slo
 
 regulation • Source: CryptoSlate • Mar 14, 2023
 
@@ -35132,6 +36344,12 @@ regulation • Source: Focus Gaming News • Mar 13, 2023
 
 Ontario’s gambling regulator has begun the search for a new registrar and CEO.
 
+regulation • Source: CDC Gaming • Mar 13, 2023
+
+#### [Scientific Games names Nick Negro as new CFO](https://cryptocasinomedia.com/press-releases/scientific-games-names-nick-negro-as-new-cfo-2023/)
+
+Scientific Games Monday introduced Nick Negro as its new chief financial officer. Negro succeeds James Bunitsky, who retired after more than 40 years with Scientific Games. Negro has more than 20 years of experience in finance, having served as CFO for compani
+
 regulation • Source: CryptoSlate • Mar 13, 2023
 
 #### [Decentralized exchange Uniswap hits record single-day volume](https://cryptocasinomedia.com/press-releases/decentralized-exchange-uniswap-hits-record-single-day-volume-2023/)
@@ -35156,6 +36374,12 @@ regulation • Source: CryptoSlate • Mar 10, 2023
 
 The U.S. government has appealed a judicial decision that approved the sale of Voyager Digital’s assets to Binance.US, according to a filing on March 9. Two government agencies filed the appeal: the U.S. Attorney’s Office for the Southern District of New York
 
+regulation • Source: CDC Gaming • Mar 10, 2023
+
+#### [First Nation “appalled” by news about new Toronto casino](https://cryptocasinomedia.com/press-releases/first-nation-appalled-by-news-about-new-toronto-casino-2023/)
+
+Count the Mississaugas of Scugog Island First Nation (MSIFN) as those opposed to the announcement earlier this week that Toronto will be getting a new $1 billion mega casino this summer. Great Canadian Casino Resort Toronto will be located adjacent to Woodbine
+
 regulation • Source: Focus Gaming News • Mar 10, 2023
 
 #### [Casino Malta fined for AML failings](https://cryptocasinomedia.com/press-releases/casino-malta-fined-for-aml-failings-2023/)
@@ -35168,11 +36392,53 @@ regulation • Source: Focus Gaming News • Mar 10, 2023
 
 Regulating the Game conference will be held in London in September 2023.
 
+regulation • Source: CDC Gaming • Mar 09, 2023
+
+#### [Atlantic City: Dealers with cancer beg for casino smoking ban](https://cryptocasinomedia.com/press-releases/atlantic-city-dealers-with-cancer-beg-for-casino-smoking-ban-2023/)
+
+TRENTON, N.J. (AP) — Tammy Brady began her career as an Atlantic City casino dealer at the age of 18. Now 55, she has stage 2 breast cancer. “While I’m not sure we will ever know the exact cause of my illness, I can’t help but wonder if it would have happened
+
+regulation • Source: CDC Gaming • Mar 09, 2023
+
+#### [Loto-Québec reports 30 percent revenue increase in third quarter](https://cryptocasinomedia.com/press-releases/loto-qubec-reports-30-percent-revenue-increase-in-third-quarter-2023/)
+
+Loto-Québec posted total revenues of $2.2 billion at the end of the third quarter of fiscal 2022-2023, an increase of 30.7 percent ($521.9 million) over the same period last year. Consolidated net income came in at $1.2 billion, an increase of $295.8 million (
+
 regulation • Source: CryptoSlate • Mar 09, 2023
 
 #### [FTX proposes $4M employee bonus plan; intends to sell $45M stake in Sequoia Capital](https://cryptocasinomedia.com/press-releases/ftx-proposes-4m-employee-bonus-plan-intends-to-sell-45m-stake-in-sequoia-capit-2023/)
 
 Bankrupt FTX proposed a retention plan that would pay the exchange’s employees bonuses of up to 94% of their salary, according to a March 8 court filing. The bonus is capped at $4,027,204 and is designed to cater to employees with “unique and specialized skill
+
+regulation • Source: CDC Gaming • Mar 09, 2023
+
+#### [Former spy: Casinos face threats from inside and out](https://cryptocasinomedia.com/press-releases/former-spy-casinos-face-threats-from-inside-and-out-2023/)
+
+A former U.S. military spy told casino-surveillance executives that the threats and vulnerabilities they face will only burgeon as the industry is projected to grow by $12 billion over the next few years. Vaillance Group CEO Shawnee Delaney, a former clandesti
+
+regulation • Source: CDC Gaming • Mar 09, 2023
+
+#### [Nevada regulators give incoming Bally’s CEO rave reviews](https://cryptocasinomedia.com/press-releases/nevada-regulators-give-incoming-ballys-ceo-rave-reviews-2023/)
+
+Robeson Reeves, Bally’s incoming CEO who replaces Lee Fenton, received glowing reviews Wednesday as he went through the Nevada licensing process. The Nevada Gaming Control Board unanimously recommended that the state’s Gaming Commission approve Reeves’s suitab
+
+regulation • Source: CDC Gaming • Mar 09, 2023
+
+#### [Proposal to ban slot-like skill games clears Kentucky House](https://cryptocasinomedia.com/press-releases/proposal-to-ban-slot-like-skill-games-clears-kentucky-house-2023/)
+
+FRANKFORT, Ky. (AP) – In a dramatic about-face, the Kentucky House voted Wednesday to ban the prolific devices resembling slot machines – just days after the heavily lobbied measure had stalled. House Speaker David Osborne went to the chamber’s floor to make a
+
+regulation • Source: CDC Gaming • Mar 08, 2023
+
+#### [‘Vegas-style’ Great Canadian Casino Resort Toronto set to open this summer](https://cryptocasinomedia.com/press-releases/vegas-style-great-canadian-casino-resort-toronto-set-to-open-this-summer-2023/)
+
+The casino industry in Canada got a big boost Wednesday with the news that the CAD$1 billion Great Canadian Casino Resort Toronto will open its doors this summer. The hotel-casino, located on 33 acres adjacent to Woodbine Racetrack at the intersections of High
+
+regulation • Source: CDC Gaming • Mar 08, 2023
+
+#### [Resorts World to enlist social commerce company Fevo for entertainment sales](https://cryptocasinomedia.com/press-releases/resorts-world-to-enlist-social-commerce-company-fevo-for-entertainment-sales-2023/)
+
+Resorts World Las Vegas Wednesday announced that social commerce company Fevo will handle sales at its Zouk Nightclub, Ayu Dayclub, and RedTail, a gaming bar and karaoke lounge. Fevo’s Social Checkout program will allow shoppers to invite friends to split purc
 
 regulation • Source: Focus Gaming News • Mar 08, 2023
 
@@ -35186,11 +36452,23 @@ regulation • Source: Focus Gaming News • Mar 08, 2023
 
 ZonMw will conduct a research programme for the Dutch gambling regulator.
 
+regulation • Source: CDC Gaming • Mar 07, 2023
+
+#### [Las Vegas: Casino Chip and Collectibles Show scheduled for June 15-17 at South Point](https://cryptocasinomedia.com/press-releases/las-vegas-casino-chip-and-collectibles-show-scheduled-for-june-15-17-at-south-2023/)
+
+The Casino Collectibles Association has announced that the 30th annual Casino Chip and Collectibles Show will take place June 15-17, 2023, at the South Point Hotel and Casino in Las Vegas. Billed as the world’s largest show featuring casino collectibles, the e
+
 regulation • Source: Focus Gaming News • Mar 07, 2023
 
 #### [Lady Luck Games receives MGA recognition for global content expansion](https://cryptocasinomedia.com/press-releases/lady-luck-games-receives-mga-recognition-for-global-content-expansion-2023/)
 
 This recognition will allow the company to start supplying both Lady Luck Games and ReelNRG content to a host of leading MGA-licensed operators.
+
+regulation • Source: CDC Gaming • Mar 06, 2023
+
+#### [Context Networks announces slot advertising partnership with Bally’s](https://cryptocasinomedia.com/press-releases/context-networks-announces-slot-advertising-partnership-with-ballys-2023/)
+
+Context Networks recently announced a partnership with Bally’s Corporation to implement targeted advertising on slot machines at its US-based casinos. Through its Contextual Promotions Media Network, Context Networks will provide the Rhode Island-based gaming
 
 regulation • Source: CryptoSlate • Mar 06, 2023
 
@@ -35210,6 +36488,18 @@ regulation • Source: Focus Gaming News • Mar 06, 2023
 
 The regulator will invite stakeholders to discuss how to “close the gaps” in knowledge of UK gambling.
 
+regulation • Source: CDC Gaming • Mar 05, 2023
+
+#### [Gaming executive says Seminole takeover of Mirage a “game changer,” but urges caution on tribal entry into Las Vegas](https://cryptocasinomedia.com/press-releases/gaming-executive-says-seminole-takeover-of-mirage-a-game-changer-but-urges-cau-2023/)
+
+A former Las Vegas casino executive believes the Seminole Tribe has a chance to hit a “home run” with its takeover of the Mirage, overtaking the Cosmopolitan via its vibe with younger guests. Gaming attorney Michael Brunet, former vice president and general co
+
+regulation • Source: CDC Gaming • Mar 05, 2023
+
+#### [Great Canadian Entertainment adds new general counsel](https://cryptocasinomedia.com/press-releases/great-canadian-entertainment-adds-new-general-counsel-2023/)
+
+A passionate advocate for women in leadership and gaming is taking a prominent role with Great Canadian Entertainment, a leading gaming and hospitality company. The company announced that Katie Lever is taking the role of general counsel, corporate secretary,
+
 regulation • Source: CryptoSlate • Mar 04, 2023
 
 #### [SEC lawyer says Binance.US runs unregistered exchange, Voyager tokens should be regulated](https://cryptocasinomedia.com/press-releases/sec-lawyer-says-binanceus-runs-unregistered-exchange-voyager-tokens-should-be-2023/)
@@ -35222,11 +36512,41 @@ regulation • Source: CryptoSlate • Mar 03, 2023
 
 Non-fungible token (NFT) market’s trading volume increased to $2 billion in February, reaching its pre-LUNA crash levels, according to DappRadar’s Industry Report. The NFT trading volume recorded a 117% spike from January’s $956 million, as the DappRadar data
 
+regulation • Source: CDC Gaming • Mar 03, 2023
+
+#### [Analyst: Regional operators getting by with far fewer employees](https://cryptocasinomedia.com/press-releases/analyst-regional-operators-getting-by-with-far-fewer-employees-2023/)
+
+Measuring casino performance according to cash-flow margins, Deutsche Bank analyst Carlo Santarelli looked with favor on Boyd Gaming and Station Casinos in a Thursday research note. “We believe this method is considerably more telling when comparing the operat
+
+sweepstakes • Source: CDC Gaming • Mar 03, 2023
+
+#### [IGT announces social versions of its slots are coming to smartphones and other devices](https://cryptocasinomedia.com/press-releases/igt-announces-social-versions-of-its-slots-are-coming-to-smartphones-and-other-2023/)
+
+International Game Technology and Ruby Seven Studios Thursday announced an agreement to expand the social casino gaming company’s content library. IGT games, including Wheel of Fortune Slots, Top Dollar Premium, and Wolf Run Eclipse, will be available through
+
+regulation • Source: CDC Gaming • Mar 03, 2023
+
+#### [Light & Wonder touts growth; fourth-quarter revenue tops forecasts](https://cryptocasinomedia.com/press-releases/light-wonder-touts-growth-fourth-quarter-revenue-tops-forecasts-2023/)
+
+Year-over-year North American installed base growth and higher average daily revenue per unit pushed fourth-quarter net revenue higher and past Wall Street forecasts for Las Vegas-based cross-platform games company Light & Wonder. In a statement Wednesday, Lig
+
+regulation • Source: CDC Gaming • Mar 02, 2023
+
+#### [Everi announces new Las Vegas hub, posts forecast-topping earnings and revenue](https://cryptocasinomedia.com/press-releases/everi-announces-new-las-vegas-hub-posts-forecast-topping-earnings-and-revenue-2023/)
+
+An income-tax-provision increase dampened fourth-quarter earnings for Las Vegas-based gaming-equipment and cash-access-provider Everi Holdings. But earnings per share beat Wall Street forecasts, as did revenue, which rose from a year earlier. In a statement We
+
 regulation • Source: CryptoSlate • Mar 02, 2023
 
 #### [32,000 Voyager customers may be on the hook for bankruptcy clawbacks](https://cryptocasinomedia.com/press-releases/32000-voyager-customers-may-be-on-the-hook-for-bankruptcy-clawbacks-2023/)
 
 Voyager’s former Chief Innovation Officer Shingo Lavine warned that the platform could enact customer clawbacks under Chapter 11 bankruptcy rules – potentially affecting 32,000 users. Lavine, who has since co-founded Ethos, suggested affected parties form a co
+
+regulation • Source: CDC Gaming • Mar 02, 2023
+
+#### [Golden Entertainment upgrading The Strat to capture business from conventions, F1, Super Bowl](https://cryptocasinomedia.com/press-releases/golden-entertainment-upgrading-the-strat-to-capture-business-from-conventions-2023/)
+
+Golden Entertainment said it’s spending $30 million to upgrade rooms and make other improvements at The Strat to bring in customers from conventions, F1 in November, and the Super Bowl next February. Golden reported a record $1.1 billion in revenue for the sec
 
 regulation • Source: CryptoSlate • Mar 01, 2023
 
@@ -35264,11 +36584,23 @@ regulation • Source: CryptoSlate • Mar 01, 2023
 
 Voyager announced on March 1 that 97% of its customers have voted in favor of its bankruptcy plan, which includes selling its assets to Binance.US. The 97% of voters in favor represent roughly 98% of the total claims — equating to approximately $541.61 million
 
+regulation • Source: CDC Gaming • Feb 28, 2023
+
+#### [Las Vegas gaming revenue continues its blitz in January](https://cryptocasinomedia.com/press-releases/las-vegas-gaming-revenue-continues-its-blitz-in-january-2023/)
+
+Led by strong casino revenue throughout Las Vegas, Nevada started 2023 with its 23rd consecutive month of exceeding $1 billion in revenue. After setting records in 2021 and 2022 for gaming revenue, the Silver State couldn’t have gotten off to a better start in
+
 regulation • Source: CryptoSlate • Feb 28, 2023
 
 #### [Nishad Singh becomes latest FTX exec to plead guilty](https://cryptocasinomedia.com/press-releases/nishad-singh-becomes-latest-ftx-exec-to-plead-guilty-2023/)
 
 Former FTX executive Nishad Singh has agreed to plead guilty to six U.S. criminal charges brought against him in the case against the collapsed exchange, Reuters reported Feb. 28. The charges are one count of wire fraud, three counts of conspiracy to commit fr
+
+regulation • Source: CDC Gaming • Feb 28, 2023
+
+#### [New Horizons conference puts the focus on responsible gambling](https://cryptocasinomedia.com/press-releases/new-horizons-conference-puts-the-focus-on-responsible-gambling-2023/)
+
+Player health is in the spotlight at the upcoming New Horizons in Responsible Gambling conference to be held in downtown Vancouver, the first time the British Columbia Lottery Corporation (BCLC), which presents the show, has had an in-person event since 2020.
 
 regulation • Source: Focus Gaming News • Feb 28, 2023
 
@@ -35288,6 +36620,12 @@ regulation • Source: Focus Gaming News • Feb 28, 2023
 
 CT Interactive has made another step towards its expansion in regulated markets across Europe.
 
+regulation • Source: CDC Gaming • Feb 28, 2023
+
+#### [Gaming REITs live up to Wall Street forecasts](https://cryptocasinomedia.com/press-releases/gaming-reits-live-up-to-wall-street-forecasts-2023/)
+
+Deutsche Bank analyst Carlo Santarelli was sufficiently impressed with the fourth-quarter numbers from two casino-oriented real estate investment trusts (REITs) that he reiterated “Buy” ratings on each. Although Santarelli kept his price target for Gaming & Le
+
 regulation • Source: Focus Gaming News • Feb 28, 2023
 
 #### [Colorado regulator approves responsible gaming grant](https://cryptocasinomedia.com/press-releases/colorado-regulator-approves-responsible-gaming-grant-2023/)
@@ -35300,11 +36638,29 @@ regulation • Source: Focus Gaming News • Feb 27, 2023
 
 Through this new partnership, Endorphina’s popular slots will be integrated into Anakatech’s platform.
 
+regulation • Source: CDC Gaming • Feb 26, 2023
+
+#### [VICI Properties revels in five-year prosperity; cash flow and revenue top Street forecasts](https://cryptocasinomedia.com/press-releases/vici-properties-revels-in-five-year-prosperity-cash-flow-and-revenue-top-stree-2023/)
+
+VICI Properties ended 2022 with a bang, saying it would spend $1.27 billion and assume $3 billion in debt to take full ownership of the MGM Grand Las Vegas-Mandalay Bay joint venture by buying the half-stake it didn’t already own from Blackstone Real Estate In
+
+regulation • Source: CDC Gaming • Feb 26, 2023
+
+#### [Man wounded by gun carried in pants at Las Vegas Strip casino](https://cryptocasinomedia.com/press-releases/man-wounded-by-gun-carried-in-pants-at-las-vegas-strip-casino-2023/)
+
+LAS VEGAS (AP) — An ex-felon was hospitalized and will face felony weapon charges after allegedly shooting himself in the thigh with a concealed unregistered handgun while walking through a Las Vegas Strip casino, authorities said Friday. Ronnie Delouth, 30, o
+
 regulation • Source: Focus Gaming News • Feb 25, 2023
 
 #### [Missouri casinos reach $153.7m in revenue in January](https://cryptocasinomedia.com/press-releases/missouri-casinos-reach-1537m-in-revenue-in-january-2023/)
 
 Revenue increased by 5.7 per cent year-on-year according to the Missouri Gaming Commission.
+
+regulation • Source: CDC Gaming • Feb 24, 2023
+
+#### [Centers for Disease Control study indicates smoking harms casino workers, customers](https://cryptocasinomedia.com/press-releases/centers-for-disease-control-study-indicates-smoking-harms-casino-workers-custo-2023/)
+
+A recent abstract released by the Centers for Disease Control and Prevention examines the affects of smoking at eight casinos in Las Vegas. Published in BMJ Journals Tobacco Control, “What happens in Vegas, stays in your lungs: an assessment of fine particulat
 
 regulation • Source: CryptoSlate • Feb 24, 2023
 
@@ -35317,6 +36673,12 @@ regulation • Source: Focus Gaming News • Feb 24, 2023
 #### [Swedish gambling regulator lifts ban on SG International](https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-lifts-ban-on-sg-international-2023/)
 
 SG International has taken steps to comply with Swedish gambling regulations.
+
+regulation • Source: CDC Gaming • Feb 24, 2023
+
+#### [Nevada: Legends Bay in Sparks living up to its promise](https://cryptocasinomedia.com/press-releases/nevada-legends-bay-in-sparks-living-up-to-its-promise-2023/)
+
+The Nevada Gaming Commission Thursday praised the Legends Bay Casino in Sparks that by all measures so far has been an overwhelming success. Since it opened ahead of Labor Day last year, the first newest property in the Reno-Sparks metropolitan area since 1995
 
 regulation • Source: CryptoSlate • Feb 23, 2023
 
@@ -35354,6 +36716,42 @@ regulation • Source: CryptoSlate • Feb 22, 2023
 
 Sam Bankman-Fried’s lawyers said Feb. 21 that the defense has acquiesced to the court’s request to hire an independent technical expert to consult on bail conditions and is currently looking for a suitable candidate, according to a court filing. The move comes
 
+regulation • Source: CDC Gaming • Feb 22, 2023
+
+#### [Caesars says it won’t get into “arms race” seeking Times Square casino license](https://cryptocasinomedia.com/press-releases/caesars-says-it-wont-get-into-arms-race-seeking-times-square-casino-license-2023/)
+
+In its bid to operate a casino in New York City’s Times Square, Caesars Entertainment CEO Tom Reeg said Tuesday he won’t get into an “arms race” to secure a license, and touted how March is shaping up to be one of the best months in history for the operator in
+
+regulation • Source: CDC Gaming • Feb 21, 2023
+
+#### [Oregon: Tribal Three Rivers Foundation awards $1.1 million in charitable grants](https://cryptocasinomedia.com/press-releases/oregon-tribal-three-rivers-foundation-awards-11-million-in-charitable-grants-2023/)
+
+The Three Rivers Foundation Wednesday announced it has awarded $1.1 million in funding to charitable groups in Oregon. The foundation, established by the Confederated Tribes of Coos, Lower Umpqua, and Siuslaw Indians, made 117 grants, including first-time fund
+
+regulation • Source: CDC Gaming • Feb 21, 2023
+
+#### [The United States Igaming Revenue Report – January 2023](https://cryptocasinomedia.com/press-releases/the-united-states-igaming-revenue-report-january-2023/)
+
+An overview of igaming revenue in Michigan, New Jersey, Pennsylvania, Connecticut, West Virginia, and Delaware, the six states where online gambling is legal in the U.S. National Total igaming revenue for January 2022 in Michigan, New Jersey, Pennsylvania, Con
+
+regulation • Source: CDC Gaming • Feb 21, 2023
+
+#### [Ontario: New $130 million 5,000-seat entertainment center another draw for Fallsview Casino](https://cryptocasinomedia.com/press-releases/ontario-new-130-million-5000-seat-entertainment-center-another-draw-for-fallsv-2023/)
+
+The new OLG Stage at Fallsview Casino on the Ontario side of Niagara Falls officially opens its doors with a Billy Joel concert this Saturday, but not before giving the media a quick behind-the-scenes tour of the new facility. Designers and architects provided
+
+regulation • Source: CDC Gaming • Feb 21, 2023
+
+#### [Casino exemption from smoking ban “doesn’t make sense,” players say](https://cryptocasinomedia.com/press-releases/casino-exemption-from-smoking-ban-doesnt-make-sense-players-say-2023/)
+
+Orga Boone was eager to play slots at just-opened Rivers Casino Portsmouth in southeast Virginia, but her first visit was shorter than the drive there. Tobacco smoke throughout the gaming floor of Virginia’s first freestanding casino, which opened Jan. 23, for
+
+regulation • Source: CDC Gaming • Feb 21, 2023
+
+#### [Family of man who suffered heart attack at Wynn Las Vegas blackjack table files wrongful death suit](https://cryptocasinomedia.com/press-releases/family-of-man-who-suffered-heart-attack-at-wynn-las-vegas-blackjack-table-file-2023/)
+
+LAS VEGAS (AP) – The family of a Florida lawyer who suffered a heart attack at a Las Vegas blackjack table last year and died months later has filed a wrongful death lawsuit against a casino. The Las Vegas Review-Journal reports David Jagolinzer was staying at
+
 regulation • Source: Focus Gaming News • Feb 20, 2023
 
 #### [Swedish gambling regulator reviews stance on negative equity](https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-reviews-stance-on-negative-equity-2023/)
@@ -35384,6 +36782,12 @@ regulation • Source: CryptoSlate • Feb 17, 2023
 
 Investors withdrew around $2.3 billion worth of Binance USD (BUSD) from Binance within four days after the Securities and Exchange Commission (SEC) issued a warning to BUSD issuer Paxos. The SEC requested Paxos to stop further BUSD production on Feb. 13. At th
 
+regulation • Source: CDC Gaming • Feb 17, 2023
+
+#### [American Place temp casino opens today](https://cryptocasinomedia.com/press-releases/american-place-temp-casino-opens-today-2023/)
+
+In one analyst call after another, Full House Resorts CEO Dan Lee has insisted that he wouldn’t give an advance opening date for the company’s temporary Waukegan, Illinois, casino until it was good and ready. That day came yesterday, when Full House announced
+
 regulation • Source: CryptoSlate • Feb 17, 2023
 
 #### [Japan to launch CBDC pilot program for issuance of digital Yen](https://cryptocasinomedia.com/press-releases/japan-to-launch-cbdc-pilot-program-for-issuance-of-digital-yen-2023/)
@@ -35396,6 +36800,12 @@ regulation • Source: CryptoSlate • Feb 16, 2023
 
 Binance.US sent approximately $404 million to a firm managed by Binance CEO Changpeng Zhao, according to a Feb. 16 report from Reuters. That report alleges that Binance.US, under the name BAM Trading, sent millions of dollars from an account at Silvergate Bank
 
+regulation • Source: CDC Gaming • Feb 16, 2023
+
+#### [Caesars expands rewards program benefits to New York businesses through Times Square project](https://cryptocasinomedia.com/press-releases/caesars-expands-rewards-program-benefits-to-new-york-businesses-through-times-2023/)
+
+Caesars Entertainment is making sure to cover all its bets in its bid for a casino in Times Square. The gaming operator, in conjunction with developer SL Green, Thursday announced a new Caesars Rewards partnership for New York City merchants as part of its que
+
 regulation • Source: CryptoSlate • Feb 16, 2023
 
 #### [Nigeria’s CBDC program called ‘a very dark experiment’](https://cryptocasinomedia.com/press-releases/nigerias-cbdc-program-called-a-very-dark-experiment-2023/)
@@ -35407,6 +36817,12 @@ regulation • Source: CryptoSlate • Feb 16, 2023
 #### [Hoskinson: Contingent staking, why the Cardano community is pushing back](https://cryptocasinomedia.com/press-releases/hoskinson-contingent-staking-why-the-cardano-community-is-pushing-back-2023/)
 
 The Cardano community is divided over contingent staking, with detractors calling it a compliance protocol to appease U.S. lawmakers. Input Output CEO Charles Hoskinson said he finds such criticisms baffling, putting it down to a misconception of the idea. “I’
+
+regulation • Source: CDC Gaming • Feb 16, 2023
+
+#### [Aruze Gaming Europe approved for igaming in Pennsylvania](https://cryptocasinomedia.com/press-releases/aruze-gaming-europe-approved-for-igaming-in-pennsylvania-2023/)
+
+Aruze Gaming Europe on Wednesday announced it has been approved by the Pennsylvania Gaming Control Board’s Bureau of Gaming Laboratory Operations to offer its igaming solutions in the commonwealth. Pennsylvania becomes the second state, after New Jersey, that
 
 regulation • Source: CryptoSlate • Feb 15, 2023
 
@@ -35450,6 +36866,24 @@ regulation • Source: CryptoSlate • Feb 14, 2023
 
 FTX founder Sam Bankman-Fried has been ordered to reappear in court for the second time in a week after prosecutors revealed he has attempted to use a VPN despite being warned by Judge Kaplan against it. Judge Kaplan set the hearing — scheduled for Feb. 16 — a
 
+regulation • Source: CDC Gaming • Feb 14, 2023
+
+#### [SCCG Management reaches strategic partnership with MIRACL](https://cryptocasinomedia.com/press-releases/sccg-management-reaches-strategic-partnership-with-miracl-2023/)
+
+SCCG Management, a global management advisory firm focused on the gaming industry, Tuesday announced a strategic partnership with MIRACL to provide multi-factor authentication and digital signing services. MIRACL eliminates the need for security protocols such
+
+regulation • Source: CDC Gaming • Feb 14, 2023
+
+#### [California: Pechanga Band of Indians donates refrigerated truck to food pantry](https://cryptocasinomedia.com/press-releases/california-pechanga-band-of-indians-donates-refrigerated-truck-to-food-pantry-2023/)
+
+Pechanga Band of Indians is making sure that food deliveries in the community keep moving. Representatives from the Pechanga Resort Casino Monday donated a new refrigerated box truck to the Community Food Pantry of Murrieta in Riverside County, California. The
+
+regulation • Source: CDC Gaming • Feb 13, 2023
+
+#### [Atlantic City: Workers get support for Atlantic City casino smoking ban](https://cryptocasinomedia.com/press-releases/atlantic-city-workers-get-support-for-atlantic-city-casino-smoking-ban-2023/)
+
+TRENTON, N.J. — Atlantic City casino dealers pushing for a smoking ban received support from several state lawmakers Monday at a long-awaited hearing on a bill that would end smoking inside the nine casinos. Dealers, cocktail servers and other casino workers —
+
 regulation • Source: CryptoSlate • Feb 10, 2023
 
 #### [US financial committee demands SBF-related documents from SEC](https://cryptocasinomedia.com/press-releases/us-financial-committee-demands-sbf-related-documents-from-sec-2023/)
@@ -35462,11 +36896,65 @@ regulation • Source: CryptoSlate • Feb 09, 2023
 
 Charles Salvador ‘Bronson,’ who was first imprisoned in 1974 for armed robbery and has since become known as the UK’s “most violent” prisoner, is launching an NFT collection that features his artwork. Bronson, who now calls him Charles Salvator, has not left j
 
+regulation • Source: CDC Gaming • Feb 09, 2023
+
+#### [ICE London: GC’s Andrew Rhodes denies “explosion in online gambling” since pandemic](https://cryptocasinomedia.com/press-releases/ice-london-gcs-andrew-rhodes-denies-explosion-in-online-gambling-since-pandemi-2023/)
+
+Addressing the Consumer Protection Zone at ICE on Wednesday, Gambling Commission (GC) of Great Britain Chief Executive Andrew Rhodes revealed that, despite headlines to the contrary, there is no evidence of “an explosion in online gambling” over recent years.
+
+regulation • Source: CDC Gaming • Feb 09, 2023
+
+#### [ICE London: Gaming companies need to stay ahead of ESG curve](https://cryptocasinomedia.com/press-releases/ice-london-gaming-companies-need-to-stay-ahead-of-esg-curve-2023/)
+
+KPMG Malta environmental, social, and governance (ESG) lead Rachel Decelis is urging gambling firms to take sustainability seriously. Speaking on the opening panel session at the ICE Consumer Protection Zone on Tuesday, Decelis argued that ESG and diversity, e
+
+regulation • Source: CDC Gaming • Feb 09, 2023
+
+#### [Biggest-ever iGB Affiliate London opens](https://cryptocasinomedia.com/press-releases/biggest-ever-igb-affiliate-london-opens-2023/)
+
+The 2023 iGB Affiliate London event opened today with visitors participating in the biggest edition of the show on record. This year’s annual event is occupying a record 127,000 square feet. A total of 31 brands are making their debut appearance on the show fl
+
+regulation • Source: CDC Gaming • Feb 09, 2023
+
+#### [ICE London: UK’s gambling-reform consultation is out of date](https://cryptocasinomedia.com/press-releases/ice-london-uks-gambling-reform-consultation-is-out-of-date-2023/)
+
+The chief executive of due diligence data firm W2 has warned the industry that evidence provided to the UK government ahead of planned regulatory reforms may already be out of date. The UK has been developing gambling-reform policies for more than two years, w
+
+regulation • Source: CDC Gaming • Feb 09, 2023
+
+#### [MGM Q4 revenue up, profit down](https://cryptocasinomedia.com/press-releases/mgm-q4-revenue-up-profit-down-2023/)
+
+MGM Resorts’ 2022 fourth-quarter results mirrored the gaming operator’s year-end figures. While the company posted a net loss in the quarter and for the year, net revenue increased over both periods. CEO and President Bill Hornbuckle stated that his company “d
+
+regulation • Source: CDC Gaming • Feb 09, 2023
+
+#### [Wynn Resorts set all-time record for entire Las Vegas Strip marketplace](https://cryptocasinomedia.com/press-releases/wynn-resorts-set-all-time-record-for-entire-las-vegas-strip-marketplace-2023/)
+
+Wynn Resorts’ CEO said Wynn Las Vegas likely set an all-time record for adjusted earnings on the Las Vegas Strip in 2022, and 2023 is off to an even stronger start. Craig Billings touted the success during Wednesday’s earnings call. He started out by citing a
+
+regulation • Source: CDC Gaming • Feb 09, 2023
+
+#### [Wynn Resorts reports record adjusted earnings for North American properties](https://cryptocasinomedia.com/press-releases/wynn-resorts-reports-record-adjusted-earnings-for-north-american-properties-2023/)
+
+Wynn Resorts set a record for adjusted earnings in both the fourth quarter and 2022 as a whole for its Las Vegas and Boston properties, as Macau continues its recovery from COVID. Operating revenues were $1 billion for the fourth quarter, a decrease of $48.2 m
+
+regulation • Source: CDC Gaming • Feb 09, 2023
+
+#### [Nevada: Apollo executives tout Venetian performance to Control Board](https://cryptocasinomedia.com/press-releases/nevada-apollo-executives-tout-venetian-performance-to-control-board-2023/)
+
+A year after taking over the operation of the Venetian from Las Vegas Sands Corp., Apollo Global Management executives said the property is performing well. During a Nevada Gaming Board meeting Wednesday in which executives were recommended for approval for li
+
 regulation • Source: CryptoSlate • Feb 08, 2023
 
 #### [3AC liquidators files against Kyle Davies for ignoring Subpoena order](https://cryptocasinomedia.com/press-releases/3ac-liquidators-files-against-kyle-davies-for-ignoring-subpoena-order-2023/)
 
 Three Arrows Capital (3AC) liquidators alleged that 3AC co-founder Kyle Davis has openly ignored the court’s subpoena order, however, a motion was filed to extend the deadline till March 16. 3AC liquidators had filed a subpoena against Davis openly via Twitter
+
+regulation • Source: CDC Gaming • Feb 08, 2023
+
+#### [ICE London: Casino industry striving for balance](https://cryptocasinomedia.com/press-releases/ice-london-casino-industry-striving-for-balance-2023/)
+
+The need to attract younger players to land-based casinos has been a recurring theme among the industry in recent times, but Simon Thomas, executive chairman of London’s Hippodrome Casino, also noted that there could be “too much talk about young people” comin
 
 regulation • Source: CryptoSlate • Feb 08, 2023
 
@@ -35486,11 +36974,35 @@ regulation • Source: CryptoSlate • Feb 08, 2023
 
 Korean officials traveled to Serbia last week in search of Do Kwon, according to Bloomberg. The Prosecutor’s Office in Seoul confirmed that a delegation — including a member of the Justice Ministry — had made the trip, according to the Bloomberg report. Author
 
+regulation • Source: CDC Gaming • Feb 08, 2023
+
+#### [Red Rock Resorts posts solid Q4 earnings as it readies new Las Vegas casino](https://cryptocasinomedia.com/press-releases/red-rock-resorts-posts-solid-q4-earnings-as-it-readies-new-las-vegas-casino-2023/)
+
+As Red Rock Resorts prepares to open a new neighborhood casino near downtown Las Vegas on Friday, the company reported Tuesday that it recorded record same-store net revenue during the fourth quarter and second-best-ever adjusted earnings and margins, surpasse
+
 regulation • Source: CryptoSlate • Feb 07, 2023
 
 #### [US prosecutors seek postponement of fraud charges by CFTC, SEC against SBF](https://cryptocasinomedia.com/press-releases/us-prosecutors-seek-postponement-of-fraud-charges-by-cftc-sec-against-sbf-2023/)
 
 U.S. prosecutors have asked that the fraud cases against FTX founder Sam Bankman-Fried not proceed until the conclusion of the government’s criminal case against him, according to court documents. Damian Williams, the main prosecutor overseeing the criminal ca
+
+regulation • Source: CDC Gaming • Feb 07, 2023
+
+#### [Aruze to launch igaming titles in Malta, UK](https://cryptocasinomedia.com/press-releases/aruze-to-launch-igaming-titles-in-malta-uk-2023/)
+
+Aruze Gaming Europe announced Tuesday at ICE London the debut of several igaming titles for the European market. The games will launch in Malta, with the gaming developer aiming to release the titles with several operators in the UK later this month. “We firml
+
+regulation • Source: CDC Gaming • Feb 07, 2023
+
+#### [ICE London: British MP Scott Benton raises concerns over affordability checks](https://cryptocasinomedia.com/press-releases/ice-london-british-mp-scott-benton-raises-concerns-over-affordability-checks-2023/)
+
+Conservative Member of Parliament (MP) Scott Benton has warned UK policymakers that the banks are not ready to facilitate mass affordability checks on punters. Benton is the MP for Blackpool South, the UK constituency with among the greatest number of workers
+
+regulation • Source: CDC Gaming • Feb 07, 2023
+
+#### [ICE London: UK Gambling Commission focuses on global collaboration](https://cryptocasinomedia.com/press-releases/ice-london-uk-gambling-commission-focuses-on-global-collaboration-2023/)
+
+Gambling Commission (GC) Executive Director Tim Miller has highlighted the ways in which the regulator is collaborating with other watchdog agencies globally to clamp down on bad actors. Speaking in the opening hour of this year’s ICE Vox World Regulatory Brie
 
 regulation • Source: CryptoSlate • Feb 06, 2023
 
@@ -35522,6 +37034,24 @@ regulation • Source: CryptoSlate • Feb 05, 2023
 
 The Bank of England (BoE) and His Majesty’s Treasury will introduce a roadmap to build a central bank digital currency (CBDC) next week, The Telegraph reported on Feb. 4. The BoE and Treasury are looking to launch a four-month consultation in which businesses,
 
+regulation • Source: CDC Gaming • Feb 04, 2023
+
+#### [Analyst sees legislative “buzzsaw” for gaming](https://cryptocasinomedia.com/press-releases/analyst-sees-legislative-buzzsaw-for-gaming-2023/)
+
+Pronouncing the current spate of legislative initiatives involving gaming expansion “interesting and exciting,” B Global founder Brendan Bussmann nonetheless maintained that many of the bills involved would fall by the wayside before the sessions are gaveled t
+
+regulation • Source: CDC Gaming • Feb 03, 2023
+
+#### [Las Vegas tourism helps fuel strong Boyd Gaming earnings](https://cryptocasinomedia.com/press-releases/las-vegas-tourism-helps-fuel-strong-boyd-gaming-earnings-2023/)
+
+Aided by a boost in the Las Vegas economy and tourism, Boyd Gaming set a record for revenue and adjusted earnings during the fourth quarter and 2022 as a whole, setting the stage for strong earning reports to come in February from Strip and other operators. Fo
+
+regulation • Source: CDC Gaming • Feb 03, 2023
+
+#### [Aristocrat finalizes acquisition of Roxor Gaming](https://cryptocasinomedia.com/press-releases/aristocrat-finalizes-acquisition-of-roxor-gaming-2023/)
+
+Aristocrat Leisure Limited Friday announced it has completed the acquisition of igaming supplier Roxor Gaming Limited. The deal was first announced in September 2022. Roxor will form part of Aristocrat’s igaming business Anaxi, which was rebranded in October 2
+
 regulation • Source: CryptoSlate • Feb 03, 2023
 
 #### [Damus mobile app banned in China](https://cryptocasinomedia.com/press-releases/damus-mobile-app-banned-in-china-2023/)
@@ -35539,6 +37069,12 @@ regulation • Source: CryptoSlate • Feb 02, 2023
 #### [SBF wins Texas case alleging violations of securities laws via FTX offerings](https://cryptocasinomedia.com/press-releases/sbf-wins-texas-case-alleging-violations-of-securities-laws-via-ftx-offerings-2023/)
 
 Former FTX CEO Sam Bankman-Fried gained an early victory in a case concerning Texas securities laws, according to Bloomberg News reported Feb. 2. The Texas State Securities Board (TSSB) filed allegations against Bankman-Fried last October. At that time, the re
+
+regulation • Source: CDC Gaming • Feb 02, 2023
+
+#### [Atlantic City casino smoking ban bill to get Feb. 13 hearing](https://cryptocasinomedia.com/press-releases/atlantic-city-casino-smoking-ban-bill-to-get-feb-13-hearing-2023/)
+
+ATLANTIC CITY, N.J. (AP) — New Jersey lawmakers will soon discuss a proposed law that would ban smoking in Atlantic City’s casinos, the first action in nearly three years on an emotional issue that is dividing casino patrons and sickening some workers. The sta
 
 regulation • Source: CryptoSlate • Feb 02, 2023
 
@@ -35570,6 +37106,12 @@ regulation • Source: CryptoSlate • Feb 01, 2023
 
 FTX Group released an interim financial update showing the company held $1.43 billion in cash at the end of 2022 — higher than the $1.24 billion reported on Nov. 20, 2022, according to a court filing. Sister company Alameda Research reported $876.6 million in
 
+regulation • Source: CDC Gaming • Jan 31, 2023
+
+#### [Las Vegas Strip breaks monthly revenue record](https://cryptocasinomedia.com/press-releases/las-vegas-strip-breaks-monthly-revenue-record-2023/)
+
+Led by a record surge on the Las Vegas Strip, Nevada closed 2022 with its 22nd consecutive months of $1 billion and higher in gaming revenue and added to its record gaming revenue for the year, which was set in November. For calendar-year 2022, Nevada reported
+
 regulation • Source: CryptoSlate • Jan 31, 2023
 
 #### [South America-based exchange volume continues positive trajectory](https://cryptocasinomedia.com/press-releases/south-america-based-exchange-volume-continues-positive-trajectory-2023/)
@@ -35600,17 +37142,47 @@ regulation • Source: CryptoSlate • Jan 27, 2023
 
 World Mobile Token announced deepening its collaborative relationship with Input Output (IO) to develop a dedicated permissioned Cardano sidechain. Micky Watson, the World Mobile Group CEO, said the move was necessary to comply with telecoms regulations. Furth
 
+regulation • Source: CDC Gaming • Jan 27, 2023
+
+#### [Focus on Aristocrat Gaming: For Sale link games will be highlighted at ICE London](https://cryptocasinomedia.com/press-releases/focus-on-aristocrat-gaming-for-sale-link-games-will-be-highlighted-at-ice-lond-2023/)
+
+Aristocrat Gaming will showcase a new collection of For Sale link games at ICE London. The show that runs Feb. 7 to Feb. 9 will spotlight Aristocrat’s Europe, Middle East and Africa activities on stand S6-250. This is a new strategic segment for Aristocrat acr
+
+regulation • Source: CDC Gaming • Jan 26, 2023
+
+#### [Las Vegas Sands details New York casino proposal](https://cryptocasinomedia.com/press-releases/las-vegas-sands-details-new-york-casino-proposal-2023/)
+
+Two weeks after Las Vegas Sands announced plans to pursue the development of a multi-billion-dollar flagship casino project on Long Island, New York, company executives touted the proposal to Wall Street analysts. Company Chairman and CEO Rob Goldstein detaile
+
+regulation • Source: CDC Gaming • Jan 26, 2023
+
+#### [Las Vegas Sands optimistic despite continuing challenges in Asia](https://cryptocasinomedia.com/press-releases/las-vegas-sands-optimistic-despite-continuing-challenges-in-asia-2023/)
+
+Las Vegas Sands reported today that travel restrictions and reduced visitation continue to impact the company’s financial results in Macau, while the recovery at the Marina Bay Sands in Singapore resulted in an all-time record in mass-gaming and retail revenue
+
 regulation • Source: CryptoSlate • Jan 25, 2023
 
 #### [Nifty Gateway co-founders set to exit company amid Gemini crisis](https://cryptocasinomedia.com/press-releases/nifty-gateway-co-founders-set-to-exit-company-amid-gemini-crisis-2023/)
 
 Nifty Gateway co-founders are set to depart from their roles amid concerns of potential legal battles facing the platform’s parent company- Gemini. Nifty Gateway is an NFT marketplace that was founded by Duncan Cock Foster and Griffin Cock Foster but sold to G
 
+regulation • Source: CDC Gaming • Jan 25, 2023
+
+#### [Earnings season starts for gaming companies as Caesars provides a sneak peek](https://cryptocasinomedia.com/press-releases/earnings-season-starts-for-gaming-companies-as-caesars-provides-a-sneak-peek-2023/)
+
+With casino companies reporting fourth-quarter earnings starting this week, Bank of America Global Research said trends remain strong for Las Vegas continuing into 2023, while regional properties will have a flattish or mixed performance. In a note this week,
+
 regulation • Source: CryptoSlate • Jan 25, 2023
 
 #### [Genesis creditors launch class action lawsuit against DCG, Barry Silbert](https://cryptocasinomedia.com/press-releases/genesis-creditors-launch-class-action-lawsuit-against-dcg-barry-silbert-2023/)
 
 Genesis creditors are suing Digital Currency Group (DCG) and its CEO Barry Silbert for alleged violations of federal securities laws, according to a press release on Jan. 23. The class action lawsuit seeks to hold DCG and Silbert liable as “Control Person(s)”
+
+regulation • Source: CDC Gaming • Jan 24, 2023
+
+#### [The United States Igaming Revenue Report – December 2022](https://cryptocasinomedia.com/press-releases/the-united-states-igaming-revenue-report-december-2022/)
+
+An overview of igaming revenue in New Jersey, Pennsylvania, Michigan, West Virginia, Delaware, and Connecticut, the six states where online gambling is legal in the U.S. National Total igaming revenue for December 2022 in New Jersey, Michigan, Pennsylvania, Co
 
 regulation • Source: CryptoSlate • Jan 24, 2023
 
@@ -35623,6 +37195,12 @@ regulation • Source: CryptoSlate • Jan 23, 2023
 #### [Digital Euro will be free to use, but privacy is up to legislators](https://cryptocasinomedia.com/press-releases/digital-euro-will-be-free-to-use-but-privacy-is-up-to-legislators-2023/)
 
 The Digital Euro will be free to use and accessible to all, but it would be the lawmakers who will decide what personal information the bank will have access to, the European Central Bank said in a Jan. 23 statement. Member of the ECB’s Executive Board, Fabio
+
+regulation • Source: CDC Gaming • Jan 23, 2023
+
+#### [Analyst to Macau: Show me the money](https://cryptocasinomedia.com/press-releases/analyst-to-macau-show-me-the-money-2023/)
+
+Don’t buy into the Chinese New Year (CNY) hype. That was one of the key takeaways from Deutsche Bank analyst Carlo Santarelli’s skeptical look into current Macau casino revenues. As Santarelli put it, “Don’t fall for the CNY weekly GGR data ‘head fake,’ as the
 
 regulation • Source: CryptoSlate • Jan 23, 2023
 
@@ -35654,6 +37232,24 @@ regulation • Source: CryptoSlate • Jan 20, 2023
 
 Token Unlocks’ 2022 Annual Report estimates that $102 billion worth of tokens are locked up — set to be unlocked over the coming years. The data points out that December 2022 ended with $102.1 billion worth of tokens remaining locked, with a $570.8 billion Ful
 
+regulation • Source: CDC Gaming • Jan 20, 2023
+
+#### [Nevada casinos set record in FY2022 with sharp gains in room, food, beverage](https://cryptocasinomedia.com/press-releases/nevada-casinos-set-record-in-fy2022-with-sharp-gains-in-room-food-beverage-2023/)
+
+Nevada’s 296 casinos with $1 million and higher in gaming revenue generated $4.1 billion in net income during the 2022 fiscal year, the greatest amount in history, according to a gaming abstract released Thursday by the Gaming Control Board. The previous recor
+
+regulation • Source: CDC Gaming • Jan 19, 2023
+
+#### [Lunar New Year tourism hopes fizzle as Chinese stay home](https://cryptocasinomedia.com/press-releases/lunar-new-year-tourism-hopes-fizzle-as-chinese-stay-home-2023/)
+
+BANGKOK (AP) – A hoped-for boom in Chinese tourism in Asia over next week’s Lunar New Year holidays looks set to be more of a blip as most travelers opt to stay inside China if they go anywhere. From the beaches of Bali to Hokkaido’s powdery ski slopes, the ho
+
+regulation • Source: CDC Gaming • Jan 19, 2023
+
+#### [IGT, Novomatic’s Greentube, reach patent cross-licensing agreement](https://cryptocasinomedia.com/press-releases/igt-novomatics-greentube-reach-patent-cross-licensing-agreement-2023/)
+
+International Game Technology Thursday announced a patent cross-licensing agreement with Greentube, Novomatic’s digital gaming and entertainment division. The deal includes patents related to remote game server technologies that provide games over networks. Pe
+
 regulation • Source: CryptoSlate • Jan 19, 2023
 
 #### [Binance named among Bitzlato top 3 receiving counterparty](https://cryptocasinomedia.com/press-releases/binance-named-among-bitzlato-top-3-receiving-counterparty-2023/)
@@ -35665,6 +37261,12 @@ regulation • Source: CryptoSlate • Jan 18, 2023
 #### [Genesis rumored to be preparing bankruptcy filing as soon as next week](https://cryptocasinomedia.com/press-releases/genesis-rumored-to-be-preparing-bankruptcy-filing-as-soon-as-next-week-2023/)
 
 Genesis Trading, the institutional trading platform owned by Digital Currency Group (DCG,) is reportedly preparing a “prepackaged” bankruptcy filing with creditors. On Jan. 18, Bloomberg reported, “Genesis Global Capital is laying the groundwork for a bankrupt
+
+regulation • Source: CDC Gaming • Jan 18, 2023
+
+#### [Cordish Gaming announces three executive appointments](https://cryptocasinomedia.com/press-releases/cordish-gaming-announces-three-executive-appointments-2023/)
+
+Cordish Gaming Group Tuesday announced three executive appointments to prepare for the expansion of its Live! Casino brand. Executive Vice President/PA Casinos Joe Billhimer is the new chief operating officer and development officer. Craig Clark will serve as
 
 regulation • Source: CryptoSlate • Jan 18, 2023
 
@@ -35689,6 +37291,24 @@ regulation • Source: CryptoSlate • Jan 17, 2023
 #### [Silvergate Capital posts $1B loss in Q4’22](https://cryptocasinomedia.com/press-releases/silvergate-capital-posts-1b-loss-in-q422-2023/)
 
 Silvergate Capital Corporation and its subsidiary Silvergate Bank announced a $1 billion net loss in the fourth quarter of 2022, according to a company report. The net loss attributable to common shareholders for the quarter stood at $33.16 per common share. S
+
+regulation • Source: CDC Gaming • Jan 15, 2023
+
+#### [Arkansas judge voids Cherokee Nation license to build casino](https://cryptocasinomedia.com/press-releases/arkansas-judge-voids-cherokee-nation-license-to-build-casino-2023/)
+
+LITTLE ROCK, Ark. (AP) – An Arkansas judge voided a state panel’s decision to allow the Cherokee Nation to build a casino in the state, ruling on Thursday that the license was issued in violation of the state’s constitution. Pulaski County Circuit Judge Tim Fo
+
+regulation • Source: CDC Gaming • Jan 13, 2023
+
+#### [Focus on eConnect: Casino properties increasingly adopt license plate recognition technology](https://cryptocasinomedia.com/press-releases/focus-on-econnect-casino-properties-increasingly-adopt-license-plate-recogniti-2023/)
+
+Gaming operators have long deployed cameras at points of entry and on casino floors. But a property’s parking garages and lots haven’t always been similarly protected. “A lot of the garages were built years ago, and they don’t have cabling, they don’t have wir
+
+regulation • Source: CDC Gaming • Jan 13, 2023
+
+#### [Focus on eConnect: Unlocking the power of ID scanners in gaming](https://cryptocasinomedia.com/press-releases/focus-on-econnect-unlocking-the-power-of-id-scanners-in-gaming-2023/)
+
+Identity fraud is one of the most serious criminal offenses for casino properties to confront, potentially costing millions of dollars in lost revenue and fines. The power of eConnect protects properties from identity fraud through the use of ID scanning. Acco
 
 regulation • Source: CryptoSlate • Jan 13, 2023
 
@@ -35720,11 +37340,23 @@ regulation • Source: CryptoSlate • Jan 12, 2023
 
 Nexo’s Sofia offices were raided by authorities and “foreign agents” in relation to financial crimes, according to local media outlet Standart News. The report claims investigations into Nexo began several months ago after “foreign services” alerted Bulgarian
 
+regulation • Source: CDC Gaming • Jan 12, 2023
+
+#### [Phil Katsaros announces his departure from Nevada Gaming Control Board](https://cryptocasinomedia.com/press-releases/phil-katsaros-announces-his-departure-from-nevada-gaming-control-board-2023/)
+
+Nevada Gaming Control Board member Phil Katsaros announced Wednesday he is leaving the board, effective at the end of January. Katsaros was appointed in April 2019 by former Democratic Gov. Steve Sisolak and had a term that ran through Jan. 28. He is not being
+
 regulation • Source: CryptoSlate • Jan 11, 2023
 
 #### [FTX, Miami-Dade end stadium sponsorship](https://cryptocasinomedia.com/press-releases/ftx-miami-dade-end-stadium-sponsorship-2023/)
 
 A contract that gave FTX naming rights to the Miami Heat stadium in Florida has been terminated, according to a court filing on Jan. 11. That document says that Miami-Dade County, which controls naming rights to the stadium, filed a motion to terminate FTX’s n
+
+regulation • Source: CDC Gaming • Jan 11, 2023
+
+#### [UK testing laboratory eCOGRA authorized to supply services in Michigan](https://cryptocasinomedia.com/press-releases/uk-testing-laboratory-ecogra-authorized-to-supply-services-in-michigan-2023/)
+
+Independent testing laboratory eCOGRA recently announced it has been approved to offer certification services in Michigan by the state’s gaming control board. Based in the United Kingdom, eCOGRA was authorized for certification services in Pennsylvania in 2022
 
 regulation • Source: CryptoSlate • Jan 11, 2023
 
@@ -35762,6 +37394,18 @@ regulation • Source: CryptoSlate • Jan 10, 2023
 
 BlockFi said publicly that it will file a financial breakdown soon following progress in its Jan. 9 bankruptcy hearing. In a blog post on its website, BlockFi said that it plans to file reports regarding its assets and liabilities and broader financial status
 
+regulation • Source: CDC Gaming • Jan 10, 2023
+
+#### [A Remembrance: Philip Hannifin (1934-2023)](https://cryptocasinomedia.com/press-releases/a-remembrance-philip-hannifin-1934-2023/)
+
+Sadly, a giant of the casino industry, Philip P. Hannifin, lost his battle with lung cancer this week at the age of 88. While his name may not be familiar to those who’ve entered gaming in the last 20 years, all of us owe him a debt of gratitude for creating a
+
+regulation • Source: CDC Gaming • Jan 09, 2023
+
+#### [UPDATE: VICI completes acquisition of remaining interest in MGM Grand and Mandalay Bay from Blackstone](https://cryptocasinomedia.com/press-releases/update-vici-completes-acquisition-of-remaining-interest-in-mgm-grand-and-manda-2023/)
+
+UPDATE: VICI announced Monday that it has completed the previously announced purchase of its joint venture with Blackstone Real Estate that owns the MGM Grand and Mandalay Bay properties in Vegas. It previously owned 50.1% of the joint venture and announced th
+
 regulation • Source: CryptoSlate • Jan 09, 2023
 
 #### [Sources claim FTX investigation could exhaust the SDNY court](https://cryptocasinomedia.com/press-releases/sources-claim-ftx-investigation-could-exhaust-the-sdny-court-2023/)
@@ -35792,6 +37436,18 @@ regulation • Source: CryptoSlate • Jan 07, 2023
 
 U.S. authorities are seeking out victims of FTX founder and former CEO Sam Bankman-Fried, according to a web page published on Jan. 6. That page, created by the U.S. Attorney’s Office for the Southern District of New York, invites members of the public to cont
 
+regulation • Source: CDC Gaming • Jan 06, 2023
+
+#### [Light & Wonder expands contract with Twenty-Nine Palms for new customer-engagement platform](https://cryptocasinomedia.com/press-releases/light-wonder-expands-contract-with-twenty-nine-palms-for-new-customer-engageme-2023/)
+
+Light & Wonder Friday announced a contract expansion with Twenty-Nine Palms Band of Mission Indians for integration of a new loyalty and customer-engagement platform into its casino properties The platform will interface and bridge data at Twenty-Nine Palms pr
+
+regulation • Source: CDC Gaming • Jan 06, 2023
+
+#### [Florida: Seminole Tribe breaks ground for new casino near Lake Okeechobee](https://cryptocasinomedia.com/press-releases/florida-seminole-tribe-breaks-ground-for-new-casino-near-lake-okeechobee-2023/)
+
+A new era of gaming in central Florida began to take shape Thursday when the Seminole Tribe of Florida and Seminole Gaming broke ground for a new hotel-casino and entertainment complex. Located near Lake Okeechobee on the Brighton Seminole Reservation, the pro
+
 regulation • Source: CryptoSlate • Jan 06, 2023
 
 #### [Sam Bankman-Fried wants to retain ownership of Robinhood shares worth $450M](https://cryptocasinomedia.com/press-releases/sam-bankman-fried-wants-to-retain-ownership-of-robinhood-shares-worth-450m-2023/)
@@ -35803,6 +37459,12 @@ regulation • Source: CryptoSlate • Jan 06, 2023
 #### [Alameda objects to debtors’ Plan in bankruptcy case](https://cryptocasinomedia.com/press-releases/alameda-objects-to-debtors-plan-in-bankruptcy-case-2023/)
 
 Alameda Research — alongside affiliates Maclaurin Investments and Alameda Ventures — submitted an objection to the debtors’ Motion for Entry of an Order. The objection includes approval of a disclosure statement, a confirmation hearing for the plan and states
+
+regulation • Source: CDC Gaming • Jan 06, 2023
+
+#### [ICE London to feature GBG High Street Hub dedicated to licensed street gaming](https://cryptocasinomedia.com/press-releases/ice-london-to-feature-gbg-high-street-hub-dedicated-to-licensed-street-gaming-2023/)
+
+The show floor at ICE London will have what organizers are touting as a “dynamic” look. The GBG High Street Hub, developed through a partnership with the Gambling Business Group, will be dedicated to licensed street gaming. “Licensed street operators continue
 
 regulation • Source: CryptoSlate • Jan 06, 2023
 
@@ -35834,6 +37496,12 @@ regulation • Source: CryptoSlate • Jan 05, 2023
 
 Animoca Brands readjusted its fundraising target for a web3 investment fund to $1 billion from a previous goal of $2 billion in the first quarter amid “challenging” market conditions, Bloomberg News reported. Animoca Brands CEO Yat Siu told Bloomberg: “[The fi
 
+regulation • Source: CDC Gaming • Jan 05, 2023
+
+#### [Las Vegas well positioned for 2023, Macau has chance to rebound: analyst](https://cryptocasinomedia.com/press-releases/las-vegas-well-positioned-for-2023-macau-has-chance-to-rebound-analyst-2023/)
+
+U.S. gaming, especially in Las Vegas, remains strong heading into 2023, while Macau offers the best chance that Wall Street estimates will be understated, according to an investors note from Bank of America Securities research analyst Shaun Kelley. In his note
+
 regulation • Source: CryptoSlate • Jan 04, 2023
 
 #### [G7 economies move into development stage of CBDCs](https://cryptocasinomedia.com/press-releases/g7-economies-move-into-development-stage-of-cbdcs-2023/)
@@ -35845,6 +37513,198 @@ regulation • Source: CryptoSlate • Jan 04, 2023
 #### [DOJ will seize FTX’s disputed Robinhood shares](https://cryptocasinomedia.com/press-releases/doj-will-seize-ftxs-disputed-robinhood-shares-2023/)
 
 U.S. authorities will take control of Robinhood shares that are under dispute by FTX-related parties, according to various reports on Jan. 4. Those reports indicate that the U.S. Department of Justice (DOJ) either has seized or is currently seizing Robinhood s
+
+regulation • Source: CDC Gaming • Jan 04, 2023
+
+#### [New president and GM named to lead Atlantic City’s Hard Rock casino](https://cryptocasinomedia.com/press-releases/new-president-and-gm-named-to-lead-atlantic-citys-hard-rock-casino-2023/)
+
+ATLANTIC CITY, N.J. (AP) – Atlantic City’s Hard Rock casino on Tuesday hired a new management team as the property pushes for an even greater share of the market. George Goldhoff was named president of the casino and Mike Sampson was named general manager. Bot
+
+regulation • Source: CDC Gaming • Jan 04, 2023
+
+#### [Operators get new tools to figure bottom line on player offers](https://cryptocasinomedia.com/press-releases/operators-get-new-tools-to-figure-bottom-line-on-player-offers-2023/)
+
+Despite differing perspectives, casino-marketing directors and the players they pursue look at comps with the same question in mind: What’s it worth to me? Free play, free or discounted meals and hotel rooms, giveaways, and other player rewards make up the big
+
+regulation • Source: CDC Gaming • Dec 29, 2022
+
+#### [Nevada gaming revenue: Rare monthly dip from record November 2021](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-rare-monthly-dip-from-record-november-2021/)
+
+Nevada surpassed $1 billion in gaming revenue for the 21st consecutive month in November, but it couldn’t keep up with a record-breaking 2021 and recorded a rare decline in year-over-year numbers. The drop was primarily attributed to reduced game and table rev
+
+regulation • Source: CDC Gaming • Dec 29, 2022
+
+#### [AGA’s Clark: Gaming industry’s soaring revenue, G2E attendance, highlight 2022](https://cryptocasinomedia.com/press-releases/agas-clark-gaming-industrys-soaring-revenue-g2e-attendance-highlight-2022/)
+
+Remember when brick-and-mortar casinos were shuttered and gaming-industry revenue hit rock bottom due to the pandemic? It seems like a distant memory, a bad dream that didn’t actually happen. Part of the reason that the industry’s downturn in 2020 is viewed as
+
+regulation • Source: CDC Gaming • Dec 21, 2022
+
+#### [Maverick Gaming completes acquisition of Evergreen Gaming Corporation](https://cryptocasinomedia.com/press-releases/maverick-gaming-completes-acquisition-of-evergreen-gaming-corporation-2022/)
+
+Maverick Gaming Wednesday will assume operational control of the Evergreen Gaming Corporation after receiving regulatory approval from the Washington State Gambling Commission. Maverick Gaming paid $80.5 million in cash for all Evergreen Gaming shares and asse
+
+regulation • Source: CDC Gaming • Dec 21, 2022
+
+#### [California: Black Oak Casino tabs Quick Custom Intelligence for gaming platform](https://cryptocasinomedia.com/press-releases/california-black-oak-casino-tabs-quick-custom-intelligence-for-gaming-platform-2022/)
+
+Black Oak Casino Resort in Tuolumne, California, this week announced it will use Quick Custom Intelligence’s unified gaming platform to align marketing, player development, and casino operations. “The QCI platform delivers several technology solutions that wil
+
+regulation • Source: CDC Gaming • Dec 20, 2022
+
+#### [The United States Igaming Revenue Report — November 2022](https://cryptocasinomedia.com/press-releases/the-united-states-igaming-revenue-report-november-2022/)
+
+An overview of igaming revenue in New Jersey, Michigan, Pennsylvania, West Virginia, Delaware, and Connecticut, the six states where online gambling is legal in the U.S. National Total igaming revenue for November 2022 in New Jersey, Michigan, Pennsylvania, Co
+
+regulation • Source: CDC Gaming • Dec 20, 2022
+
+#### [Hard Rock completes acquisition of The Mirage](https://cryptocasinomedia.com/press-releases/hard-rock-completes-acquisition-of-the-mirage-2022/)
+
+Hard Rock International assumed control of The Mirage Monday from MGM Resorts International, three days after the Nevada Gaming Commission gave regulatory approval for the transaction. Under terms of the deal, Hard Rock paid $1.075 billion in cash for the oper
+
+regulation • Source: CDC Gaming • Dec 20, 2022
+
+#### [Gaming Laboratories names Lydia D’Amore director of regulatory compliance](https://cryptocasinomedia.com/press-releases/gaming-laboratories-names-lydia-damore-director-of-regulatory-compliance-2022/)
+
+Gaming Laboratories International Monday introduced Lydia D’Amore as its new director of regulatory compliance. D’Amore will be in charge regulatory-compliance workflow and processes and licensing for GLI companies. She will also work with regulators, clients,
+
+regulation • Source: CDC Gaming • Dec 17, 2022
+
+#### [New Jersey casino revenue up 4% in November; trails pre-pandemic levels](https://cryptocasinomedia.com/press-releases/new-jersey-casino-revenue-up-4-in-november-trails-pre-pandemic-levels-2022/)
+
+ATLANTIC CITY, N.J. (AP) – Atlantic City’s casinos won nearly 4% more from in-person gamblers in November than they did a year earlier, but most of them continue to trail the levels at which they were performing before the coronavirus pandemic hit. Figures rel
+
+regulation • Source: CDC Gaming • Dec 14, 2022
+
+#### [Las Vegas: El Cortez hosting Mob Museum exhibit on Vegas history](https://cryptocasinomedia.com/press-releases/las-vegas-el-cortez-hosting-mob-museum-exhibit-on-vegas-history-2022/)
+
+Downtown Las Vegas’ oldest hotel is currently hosting a tribute to the most iconic Vegas images and characters. From Gambling Town to Resort Destination: The Epic Rise of Las Vegas is now featured at the El Cortez Hotel & Casino. Curated by The Mob Museum, Nat
+
+regulation • Source: CDC Gaming • Dec 11, 2022
+
+#### [Experts warn of further cyberattacks on casinos](https://cryptocasinomedia.com/press-releases/experts-warn-of-further-cyberattacks-on-casinos-2022/)
+
+As the Nevada Gaming Commission prepares to vote on new cyber regulations on Dec. 22, security experts Friday said that data breaches and cyberattacks will become worse for casinos as hackers become more sophisticated. During a discussion at the National Counc
+
+regulation • Source: CDC Gaming • Dec 09, 2022
+
+#### [California: Sycuan Casino Resort donates $187,000 to San Diego charities as part of holiday program](https://cryptocasinomedia.com/press-releases/california-sycuan-casino-resort-donates-187000-to-san-diego-charities-as-part-2022/)
+
+Sycuan Casino Resort in San Diego this week announced donations of $187,000 to 28 charities as part of its Annual Holiday Gift Giving Ceremony. This is the 16th year that the Sycuan Tribal Council has supported the community through the event. “This event is a
+
+regulation • Source: CDC Gaming • Dec 08, 2022
+
+#### [Churchill Downs receives mixed-message stock rating](https://cryptocasinomedia.com/press-releases/churchill-downs-receives-mixed-message-stock-rating-2022/)
+
+J.P. Morgan investment bankers initiated coverage of Churchill Downs with analyst Omer Sander taking a “neutral” stance on the stock. His year-end price target is $243 a share. CHDN ended trading Thursday at $219.48 per share. As the stock rating might imply,
+
+regulation • Source: CDC Gaming • Dec 08, 2022
+
+#### [Hard Rock details plans for Mirage transformation](https://cryptocasinomedia.com/press-releases/hard-rock-details-plans-for-mirage-transformation-2022/)
+
+Hard Rock International unveiled its plans Wednesday for a multi-billion investment and transformation of the Mirage, including a guitar-shaped hotel tower at the front of the property along the Las Vegas Strip. No decisions have been made on any closures duri
+
+regulation • Source: CDC Gaming • Dec 07, 2022
+
+#### [Bally’s appoints Kim Barker Lee as executive VP, chief legal officer](https://cryptocasinomedia.com/press-releases/ballys-appoints-kim-barker-lee-as-executive-vp-chief-legal-officer-2022/)
+
+Bally’s Corporation Wednesday introduced Kim Barker Lee as the company’s new executive vice president, chief legal officer. Lee will head Bally’s legal and public affairs teams and support global strategic initiatives. “We are excited to welcome Kim to Bally’s
+
+regulation • Source: CDC Gaming • Dec 06, 2022
+
+#### [Lawmakers and casino executives gather to talk legislative landscape and gaming expansion](https://cryptocasinomedia.com/press-releases/lawmakers-and-casino-executives-gather-to-talk-legislative-landscape-and-gamin-2022/)
+
+The National Council of Legislators from Gaming States will hold its winter meeting in Las Vegas this weekend, with a focus on 2023 and the possible expansion of gaming. The conference, held at Resorts World Las Vegas, kicks off in earnest on Friday with a key
+
+regulation • Source: CDC Gaming • Dec 05, 2022
+
+#### [New Mirage owners discuss plans Wednesday with Nevada regulators](https://cryptocasinomedia.com/press-releases/new-mirage-owners-discuss-plans-wednesday-with-nevada-regulators-2022/)
+
+The Mirage, the iconic integrated resort Steve Wynn introduced to Las Vegas in 1989, will change hands by the end of December to tribal ownership, which will transform the property. The sale of The Mirage’s operations to the Seminole Tribe of Florida and its H
+
+regulation • Source: CDC Gaming • Dec 03, 2022
+
+#### [USAbility assists companies seeking entry into North American markets](https://cryptocasinomedia.com/press-releases/usability-assists-companies-seeking-entry-into-north-american-markets-2022/)
+
+It’s not the most glamorous issue facing the gaming industry, but compliance is critically important as new markets emerge. According to USAbility’s Avi Howard, navigating the complex network of North American jurisdictions is especially problematic for compan
+
+regulation • Source: CDC Gaming • Dec 02, 2022
+
+#### [Wynn Resorts completes sale and leaseback of Encore Boston Harbor](https://cryptocasinomedia.com/press-releases/wynn-resorts-completes-sale-and-leaseback-of-encore-boston-harbor-2022/)
+
+Wynn Resorts December 1 completed a deal for the sale of Encore Boston Harbor’s land and real estate assets to Realty Income Corporation. The $1.7 billion cash sale, previously announced earlier this year in February, represents a 5.9% cash cap rate with all n
+
+regulation • Source: CDC Gaming • Dec 02, 2022
+
+#### [New Jersey: East Coast Gaming Conference returns to Atlantic City in April](https://cryptocasinomedia.com/press-releases/new-jersey-east-coast-gaming-conference-returns-to-atlantic-city-in-april-2022/)
+
+The East Coast Gaming Congress & Nexgen Gaming Forum Friday announced the return to its traditional spring schedule in 2023. The conference will be held April 19-20, 2023, at the Hard Rock Hotel & Casino in Atlantic City, New Jersey. The conference, in its 26t
+
+regulation • Source: CDC Gaming • Dec 01, 2022
+
+#### [Scientific Games adds James D. Schultz as EVP of global policy and government affairs](https://cryptocasinomedia.com/press-releases/scientific-games-adds-james-d-schultz-as-evp-of-global-policy-and-government-a-2022/)
+
+Scientific Games Thursday introduced James D. Schultz, an attorney with varied experience in state and national governments, as its Executive Vice President, Global Public Policy and Government Affairs. Schultz’s resume includes stints as general counsel to th
+
+regulation • Source: CDC Gaming • Dec 01, 2022
+
+#### [Puig changing plea to not guilty of lying in gambling case](https://cryptocasinomedia.com/press-releases/puig-changing-plea-to-not-guilty-of-lying-in-gambling-case-2022/)
+
+NEW YORK (AP) – Former major league outfielder Yasiel Puig has decided to withdraw his agreement to plead guilty to a charge of lying to federal agents investigating an illegal gambling operation. Puig is changing his plea to not guilty because of “significant
+
+regulation • Source: CDC Gaming • Nov 30, 2022
+
+#### [AGS’s new Spectra UR43 cabinet performing well at launch](https://cryptocasinomedia.com/press-releases/agss-new-spectra-ur43-cabinet-performing-well-at-launch-2022/)
+
+The AGS Spectra UR43 cabinet is performing well out of the gate, according to a report from Eilers & Krejcik Gaming and Fantini Research. The new EGM cabinet that debuted at G2E features a 43-inch UltraHD 4K portrait monitor, game-controlled eclipse lighting,
+
+regulation • Source: CDC Gaming • Nov 30, 2022
+
+#### [Axes donates to UNLV Gaming Institute for responsible gaming research](https://cryptocasinomedia.com/press-releases/axes-donates-to-unlv-gaming-institute-for-responsible-gaming-research-2022/)
+
+Axes Wednesday announced a donation to the University of Nevada, Las Vegas, to accelerate artificial intelligence research about responsible gaming. “We are thrilled to have Axe’s support in advancing our responsible gambling research into quantitative artific
+
+regulation • Source: CDC Gaming • Nov 30, 2022
+
+#### [Las Vegas nears pre-pandemic visitation in October](https://cryptocasinomedia.com/press-releases/las-vegas-nears-pre-pandemic-visitation-in-october-2022/)
+
+Las Vegas edged closer to its pre-pandemic self by hosting 3.63 million visitors in October, falling 29,000 visitors short of matching the count in October 2019. As convention business roared back last month, Las Vegas recorded 7.3% more visitors than the 3.39
+
+regulation • Source: CDC Gaming • Nov 29, 2022
+
+#### [U.S. tennis coaches Fish, Bryan fined for promoting gambling](https://cryptocasinomedia.com/press-releases/us-tennis-coaches-fish-bryan-fined-for-promoting-gambling-2022/)
+
+U.S. Davis Cup team coaches Mardy Fish and Bob Bryan were fined $10,000 apiece and handed bans of four months after promoting a gambling operator via social media. The London-based International Tennis Integrity Agency (ITIA) announced the punishments Tuesday,
+
+regulation • Source: CDC Gaming • Nov 22, 2022
+
+#### [New Jersey Q3 casino earns down 13%, but most surpass pre-COVID rate](https://cryptocasinomedia.com/press-releases/new-jersey-q3-casino-earns-down-13-but-most-surpass-pre-covid-rate-2022/)
+
+ATLANTIC CITY, N.J. (AP) – Atlantic City’s casinos saw their third-quarter profitability decrease by more than 13% compared with a year ago, but there was encouraging news in figures released Tuesday by New Jersey gambling regulators. Earnings numbers from the
+
+regulation • Source: CDC Gaming • Nov 21, 2022
+
+#### [Atlantic City: Showboat Hotel owner proposes $3B canals, housing at ex-airport](https://cryptocasinomedia.com/press-releases/atlantic-city-showboat-hotel-owner-proposes-3b-canals-housing-at-ex-airport-2022/)
+
+ATLANTIC CITY, N.J. (AP) – Two Philadelphia developers want to build a $3 billion housing, office and retail project on the site of a historic former airport in Atlantic City, the latest proposal for one of the largest tracts of buildable land near the ocean o
+
+regulation • Source: CDC Gaming • Nov 21, 2022
+
+#### [The United States Igaming Revenue Report — October 2022](https://cryptocasinomedia.com/press-releases/the-united-states-igaming-revenue-report-october-2022/)
+
+An overview of igaming revenue in New Jersey, Michigan, Pennsylvania, Connecticut, West Virginia, and Delaware, the six states where online gambling is legal in the U.S. National Total igaming revenue for October 2021 in New Jersey, Michigan, Pennsylvania, Con
+
+regulation • Source: CDC Gaming • Nov 20, 2022
+
+#### [California: Sycuan, San Diego Padres, and National School District donate 1,000 turkeys to families](https://cryptocasinomedia.com/press-releases/california-sycuan-san-diego-padres-and-national-school-district-donate-1000-tu-2022/)
+
+The Sycuan Band of the Kumeyaay Nation, in partnership with the San Diego Padres and the National School District, on Thursday donated 1,000 free turkeys to families living in National City. The donation comes in advance of the Thanksgiving holiday as a way to
+
+regulation • Source: CDC Gaming • Nov 18, 2022
+
+#### [Nevada: Gaming Commission approves Apollo dividend](https://cryptocasinomedia.com/press-releases/nevada-gaming-commission-approves-apollo-dividend-2022/)
+
+The Nevada Gaming Commission Thursday signed off on the private equity owners of the Venetian and its convention center to issue a $620 million dividend a mere nine months after the company took control of the property from Las Vegas Sands. In an hour-long dis
 
 regulation • Source: ZyCrypto • Apr 23, 2022
 
@@ -36116,11 +37976,23 @@ regulation • Source: ZyCrypto • Jan 23, 2022
 
 Sneakmart, a French mobile application dedicated to streetwear, provides users with the opportunity to own virtual footwear through its Metakicks NFT mystery sneakers boxes. According to the team behind the project, Sneakmart seeks to disrupt the world of coll
 
+regulation • Source: Focus Gaming News • Jan 23, 2022
+
+#### [European Lotteries welcomes progress on Digital Services Act](https://cryptocasinomedia.com/press-releases/european-lotteries-welcomes-progress-on-digital-services-act-2022/)
+
+The European Parliament has approved a negotiating position on the Digital Services Act.
+
 regulation • Source: ZyCrypto • Jan 22, 2022
 
 #### [Shiba Inu Now Available To Over 1.7 Million Uphold Users — SHIB Rumored To Debut On Robinhood By Early February](https://cryptocasinomedia.com/press-releases/shiba-inu-now-available-to-over-17-million-uphold-users-shib-rumored-to-debut-2022/)
 
 Key Takeaways Regulated multi-asset exchange, Uphold lists Shiba Inu (SHIB). There are also rumors that Robinhood may list SHIB in February. While SHIB’s price has remained volatile, investors are optimistic for 2022. Shiba Inu (SHIB) has been listed on the mu
+
+regulation • Source: Focus Gaming News • Jan 21, 2022
+
+#### [City Council considers repeating vote on Richmond casino](https://cryptocasinomedia.com/press-releases/city-council-considers-repeating-vote-on-richmond-casino-2022/)
+
+The City of Richmond may hold a do-over referendum on the proposed casino in Virginia.
 
 regulation • Source: ZyCrypto • Jan 20, 2022
 
@@ -36134,17 +38006,503 @@ regulation • Source: ZyCrypto • Jan 20, 2022
 
 You soon will be able to trade and display your non-fungible tokens (NFTs) on your Facebook and Instagram profiles as well as use the two social media platforms to create or mint new NFTs. This is according to today’s report from Financial Times citing insider
 
+regulation • Source: Focus Gaming News • Jan 19, 2022
+
+#### [EGT Interactive partners with Novibet](https://cryptocasinomedia.com/press-releases/egt-interactive-partners-with-novibet-2022/)
+
+EGT Interactive announced a partnership with Novibet which will expand their presence in the Greek regulated market.
+
+regulation • Source: Focus Gaming News • Jan 18, 2022
+
+#### [Greentube furthers Greek reach with Fonbet partnership](https://cryptocasinomedia.com/press-releases/greentube-furthers-greek-reach-with-fonbet-partnership-2022/)
+
+Greentube announced a partnership with Fonbet which will expand their presence in the Greek regulated market.
+
 regulation • Source: ZyCrypto • Jan 17, 2022
 
 #### [LBank Exchange’s Weekly Listing Report – 17th January 2022](https://cryptocasinomedia.com/press-releases/lbank-exchanges-weekly-listing-report-17th-january-2022/)
 
 LBank continues to focus on providing excellent projects for its users as a world-class digital asset exchange. This week’s intriguing new listings, as well as a summary of those listed last week, are presented in LBank Exchange’s weekly report, which provides
 
+regulation • Source: Focus Gaming News • Jan 14, 2022
+
+#### [Michigan to encourage businesses to remove unregulated machines](https://cryptocasinomedia.com/press-releases/michigan-to-encourage-businesses-to-remove-unregulated-machines-2022/)
+
+The Michigan Gaming Control Board and Michigan Liquor Control Commission will conduct a statewide public education and enforcement initiative to encourage businesses to remove unregulated machines used for illegal gaming.
+
+regulation • Source: CryptoSlate • Jan 13, 2022
+
+#### [Revealed: 277-year-old asset class booms thanks to NFTs](https://cryptocasinomedia.com/press-releases/revealed-277-year-old-asset-class-booms-thanks-to-nfts-2022/)
+
+Recently, the ultra-rich spent more than $2.6 billion on this 277-year old asset in just 2 weeks. Why? Because while most investors are focused on the NFT craze, little did they realize there is an estimated $1.7 trillion market gaining popularity because of t
+
+regulation • Source: Focus Gaming News • Jan 13, 2022
+
+#### [AffPapa renews partnership with Betsson Group Affiliates](https://cryptocasinomedia.com/press-releases/affpapa-renews-partnership-with-betsson-group-affiliates-2022/)
+
+Directory for igaming affiliates and operators and the online affiliate program have extended their deal.
+
+regulation • Source: Focus Gaming News • Jan 12, 2022
+
+#### [Spearhead Studios secures Dutch certification](https://cryptocasinomedia.com/press-releases/spearhead-studios-secures-dutch-certification-2022/)
+
+The company expects the Netherlands to become a lucrative online gambling market in the regulated European space.
+
+regulation • Source: CryptoSlate • Jan 11, 2022
+
+#### [Can the upcoming MimbleWimble upgrade revive Litecoin’s fortunes?](https://cryptocasinomedia.com/press-releases/can-the-upcoming-mimblewimble-upgrade-revive-litecoins-fortunes-2022/)
+
+After years in the making, Litecoin’s MimbleWimble (MW) feature could be rolled out this month. Last week, Robbie Coleman, the Creative Director at the Litecoin Foundation, said MW is “now in the final code review.” Similarly, in December 2021, David Burkett,
+
 regulation • Source: ZyCrypto • Jan 11, 2022
 
 #### [Zamunda Commences Token Sale On P2PB2B Exchange](https://cryptocasinomedia.com/press-releases/zamunda-commences-token-sale-on-p2pb2b-exchange-2022/)
 
 The token sale session for ZAMU is live now on the P2PB2B exchange. It will be followed by a listing on the P2PB2B exchange. Meanwhile, here is an introduction to the project. The Kingdom of Zamunda: Its Concept Based on the 1988 blockbuster movie “Coming To A
+
+regulation • Source: Focus Gaming News • Jan 11, 2022
+
+#### [Hacksaw Gaming receives Isle of Man supplier licence](https://cryptocasinomedia.com/press-releases/hacksaw-gaming-receives-isle-of-man-supplier-licence-2022/)
+
+The new licence granted from the Isle of Man Gambling Supervision Commission will allow the firm to offer its services to operators licensed in the jurisdiction.
+
+regulation • Source: CryptoSlate • Jan 10, 2022
+
+#### [Sons of Singapore billionaires jump aboard the NFT train with ARC](https://cryptocasinomedia.com/press-releases/sons-of-singapore-billionaires-jump-aboard-the-nft-train-with-arc-2022/)
+
+Sons of two Singapore billionaires have teamed up to create ARC, a private social network based on NFTs. Kiat Lim, the son of financier Peter Lim, and Elroy Cheo, the heir of the edible oil business Mewah International, are behind the project which they believ
+
+regulation • Source: Focus Gaming News • Jan 07, 2022
+
+#### [The Mill Adventure launches flexible tournament tool for player engagement](https://cryptocasinomedia.com/press-releases/the-mill-adventure-launches-flexible-tournament-tool-for-player-engagement-2022/)
+
+The Mill Adventure has a tournament tool for white labels and operators alike to attract new players and engage current ones.
+
+regulation • Source: Focus Gaming News • Jan 06, 2022
+
+#### [Clarion Gaming confirms new April dates for ICE London](https://cryptocasinomedia.com/press-releases/clarion-gaming-confirms-new-april-dates-for-ice-london-2022/)
+
+Clarion Gaming has confirmed new April dates for its co-located ICE London, ICE VOX and iGB Affiliate London in-person events.
+
+regulation • Source: CryptoSlate • Jan 06, 2022
+
+#### [The XRP Army wants to expose the SEC via the Joe Rogan podcast](https://cryptocasinomedia.com/press-releases/the-xrp-army-wants-to-expose-the-sec-via-the-joe-rogan-podcast-2022/)
+
+In an attempt to lay bare the dealings of the SEC, the XRP Army is rallying support to get Attorney John Deaton on the Joe Rogan podcast. Attorney Deaton is a prominent figure in opposing the SEC lawsuit against Ripple. He’s primarily known for his role in ena
+
+regulation • Source: Focus Gaming News • Jan 06, 2022
+
+#### [Caleta Games live at Foliatti Casino](https://cryptocasinomedia.com/press-releases/caleta-games-live-at-foliatti-casino-2022/)
+
+Caleta Gaming announced that its full game portfolio is online at Foliatti Casino, the first online casino from Mexican Group Foliatti.
+
+regulation • Source: Focus Gaming News • Jan 06, 2022
+
+#### [Ezugi opens new chapter of growth and enters UK market](https://cryptocasinomedia.com/press-releases/ezugi-opens-new-chapter-of-growth-and-enters-uk-market-2022/)
+
+Ezugi begins operating under Evolution UKGC licence and enters the market with 11 of its best performing games.
+
+regulation • Source: Focus Gaming News • Jan 04, 2022
+
+#### [Affilka by SOFTSWISS Signs Agreement with VipSlot.club](https://cryptocasinomedia.com/press-releases/affilka-by-softswiss-signs-agreement-with-vipslotclub-2022/)
+
+The Affilka affiliate marketing platform will be used by the online casino to launch its own affiliate program.
+
+regulation • Source: Focus Gaming News • Jan 04, 2022
+
+#### [New federal law authorises Catawba casino in North Carolina](https://cryptocasinomedia.com/press-releases/new-federal-law-authorises-catawba-casino-in-north-carolina-2022/)
+
+A bill signed into law by President Joe Biden ends the legal challenge the Eastern Band of Cherokee Indians (EBCI) filed against the federal government.
+
+regulation • Source: Focus Gaming News • Jan 03, 2022
+
+#### [888 Holdings expects to acquire William Hill in Q2](https://cryptocasinomedia.com/press-releases/888-holdings-expects-to-acquire-william-hill-in-q2-2022/)
+
+The company has anticipated that it plans to close the acquisition in the second quarter of the year, a change from a previous announcement when the closure was expected to take place in Q1.
+
+regulation • Source: CryptoSlate • Dec 26, 2021
+
+#### [Will decentralized storage protocols overtake the cloud storage market?](https://cryptocasinomedia.com/press-releases/will-decentralized-storage-protocols-overtake-the-cloud-storage-market-2021/)
+
+According to IDC’s “Global Enterprise Infrastructure Quarterly Tracker: Buyer and Cloud Deployment” report, the global cloud storage market is expected to reach more than $100 billion in size between 2020 and 2025. While centralized cloud storage solutions are
+
+regulation • Source: CryptoSlate • Dec 26, 2021
+
+#### [XBE amplifies Convex & Curve for greater rewards](https://cryptocasinomedia.com/press-releases/xbe-amplifies-convex-curve-for-greater-rewards-2021/)
+
+The XBE Hive simplifies yield for Decentralised, Institutional, and Retail Finance users by increasing rewards for the $20 billion or more in liquidity presently deployed in top decentralized finance protocols such as Curve and Convex. To prepare for their tra
+
+regulation • Source: CryptoSlate • Dec 24, 2021
+
+#### [Looking into the NFT crystal ball of 2022](https://cryptocasinomedia.com/press-releases/looking-into-the-nft-crystal-ball-of-2022/)
+
+The days when NFTs were solely about cartoonish penguins and mutant apes are gone. As 2022 approaches, conversations around non-fungible tokens have extended far past the early head-scratching questions (What are NFTs Anyways?) and fire-stoking long reads (Are
+
+regulation • Source: CryptoSlate • Dec 23, 2021
+
+#### [ArtNet Launches dedicated NFT Platform with ArtNFT: Beginnings Collection](https://cryptocasinomedia.com/press-releases/artnet-launches-dedicated-nft-platform-with-artnft-beginnings-collection-2021/)
+
+Artnet, founded in 1989 and one of the world’s largest platforms for fine art with over 60 million unique annual users, has launched into the world of NFTs. With an outstanding reputation for helping people discover, research, and collect art, it was a natural
+
+regulation • Source: Focus Gaming News • Dec 22, 2021
+
+#### [SOFTSWISS Game Aggregator Obtains a Greek Licence](https://cryptocasinomedia.com/press-releases/softswiss-game-aggregator-obtains-a-greek-licence-2021/)
+
+The SOFTSWISS Game Aggregator has received a Manufacturer Suitability Licence (A.1), which will allow the company to expand its presence in the Greek market.
+
+regulation • Source: Focus Gaming News • Dec 21, 2021
+
+#### [Charlotte Miliziano: “Storytelling is what makes our content king”](https://cryptocasinomedia.com/press-releases/charlotte-miliziano-storytelling-is-what-makes-our-content-king-2021/)
+
+Charlotte Miliziano, Head of Games at Play’n GO, granted an exclusive interview to Focus Gaming News to talk about highlights of 2021 and challenges for next year.
+
+regulation • Source: Focus Gaming News • Dec 20, 2021
+
+#### [Greentube extends its reach by striking deal with Lottoland](https://cryptocasinomedia.com/press-releases/greentube-extends-its-reach-by-striking-deal-with-lottoland-2021/)
+
+The agreement between Greentube and Lottoland is a further step in Greentube’s commitment to expand its presence in the world’s most important regulated markets.
+
+regulation • Source: Focus Gaming News • Dec 20, 2021
+
+#### [Blueprint Gaming extends Italian presence with Betsson Group’s StarCasinò](https://cryptocasinomedia.com/press-releases/blueprint-gaming-extends-italian-presence-with-betsson-groups-starcasin-2021/)
+
+The operator has access to Blueprint’s full portfolio of games, which includes its range of branded titles such as The Goonies, Rick and Morty, Wubba Lubba Dub Dub and ted, as well as its Megaways themed games
+
+regulation • Source: Focus Gaming News • Dec 20, 2021
+
+#### [Fabíola Jaeger: “Brazil needs to see that the lack of gambling regulation is very harmful for Brazilians”](https://cryptocasinomedia.com/press-releases/fabola-jaeger-brazil-needs-to-see-that-the-lack-of-gambling-regulation-is-very-2021/)
+
+Fabíola Jaeger, Co-founder and CEO at the Brazilian provider of premium games Caleta Gaming, talks about the future of the company and the industry for Brazil.
+
+regulation • Source: CryptoSlate • Dec 18, 2021
+
+#### [FTX’s Sam Bankman-Fried believes billionaires should pay more taxes—including himself](https://cryptocasinomedia.com/press-releases/ftxs-sam-bankman-fried-believes-billionaires-should-pay-more-taxesincluding-hi-2021/)
+
+In an interview with CNN, Sam Bankman-Fried, the CEO of FTX, supports the newly proposed wealth tax in the United States. Speaking from FTX’s headquarters in the zero-tax Bahamas, he said that it was “reasonable” to reform the existing tax code and collect mor
+
+regulation • Source: Focus Gaming News • Dec 17, 2021
+
+#### [Evolution launches its Live Casino games portfolio in Argentina’s newly regulated Buenos Aires Province online gaming market](https://cryptocasinomedia.com/press-releases/evolution-launches-its-live-casino-games-portfolio-in-argentinas-newly-regulat-2021/)
+
+Evolution enters Argentina’s regulated Buenos Aires province online gaming market as the first live casino provider.
+
+regulation • Source: CryptoSlate • Dec 16, 2021
+
+#### [Banksy’s renowned Wharf Rat will be auctioned as an NFT](https://cryptocasinomedia.com/press-releases/banksys-renowned-wharf-rat-will-be-auctioned-as-an-nft-2021/)
+
+Banksy’s Wharf Rat was discovered for the first time in 2010 on San Francisco’s Pier 39 on Fisherman’s Wharf. The art piece features a rat digging its way out of the tunnel, painted on a metal door, right next to the Alcatraz Boat Tour station. However, the Ci
+
+sweepstakes • Source: Focus Gaming News • Dec 15, 2021
+
+#### [Greentube records impressive metrics from its B2B social casino solution](https://cryptocasinomedia.com/press-releases/greentube-records-impressive-metrics-from-its-b2b-social-casino-solution-2021/)
+
+The boosted version of Greentube’s social platform has delivered a stellar set of results after being completely rebuilt, optimised and fine-tuned from the ground up.
+
+regulation • Source: Focus Gaming News • Dec 14, 2021
+
+#### [EveryMatrix releases Interim 2021 Financial Report](https://cryptocasinomedia.com/press-releases/everymatrix-releases-interim-2021-financial-report-2021/)
+
+B2B iGaming technology provider EveryMatrix has released its Interim Financial Report covering its performance in the first nine months of 2021 (Q1 to Q3).
+
+regulation • Source: Focus Gaming News • Dec 13, 2021
+
+#### [Pronet Gaming’s growth strategy leaps forward](https://cryptocasinomedia.com/press-releases/pronet-gamings-growth-strategy-leaps-forward-2021/)
+
+The progressive provider sees massive gains in regulated markets.
+
+regulation • Source: CryptoSlate • Dec 09, 2021
+
+#### [Edward Snowden, Gavin Wood, David Chaum, and Raullen Chai warn of the risks of centralization](https://cryptocasinomedia.com/press-releases/edward-snowden-gavin-wood-david-chaum-and-raullen-chai-warn-of-the-risks-of-ce-2021/)
+
+After 9/11, “the US government for the first time was able to take control of an infrastructure that had already begun to work its way into every home, every workplace and now, every pocket,” said Snowden, referring to smartphones. Snowden said this new form o
+
+regulation • Source: Focus Gaming News • Dec 08, 2021
+
+#### [Warwick Bartlett: “So far, the record on blocking has not been good”](https://cryptocasinomedia.com/press-releases/warwick-bartlett-so-far-the-record-on-blocking-has-not-been-good-2021/)
+
+Warwick Bartlett, Chief Executive at GBGC, spoke with Focus Gaming News and analysed the performance of the industry during 2021. He also shared his views on gambling regulation.
+
+regulation • Source: Focus Gaming News • Dec 06, 2021
+
+#### [EvenBet Gaming analysed the most well-known AML/KYC/anti-fraud solutions in the iGaming industry](https://cryptocasinomedia.com/press-releases/evenbet-gaming-analysed-the-most-well-known-amlkycanti-fraud-solutions-in-the-2021/)
+
+Evenbet has shared the results of the analysis of KYC services provided by the most well-known technology suppliers in the iGaming industry.
+
+regulation • Source: CryptoSlate • Nov 30, 2021
+
+#### [CZ hints that France is in the running as the new Binance global headquarters](https://cryptocasinomedia.com/press-releases/cz-hints-that-france-is-in-the-running-as-the-new-binance-global-headquarters-2021/)
+
+Binance boss Changpeng Zhao (CZ) said France stands out as a “natural choice” to locate a regional or even global headquarters. “France will be a natural choice for a regional, and even perhaps global, head office.” Speaking to the French financial media group
+
+regulation • Source: Focus Gaming News • Nov 26, 2021
+
+#### [Digitain’s Fast Games receive go-ahead from Malta Gaming Authority](https://cryptocasinomedia.com/press-releases/digitains-fast-games-receive-go-ahead-from-malta-gaming-authority-2021/)
+
+The Malta Gaming Authority has granted Digitain a license for their full range of Fast Games.
+
+regulation • Source: CryptoSlate • Nov 26, 2021
+
+#### [Metaverse ‘land sales’ come to PolkaStarter](https://cryptocasinomedia.com/press-releases/metaverse-land-sales-come-to-polkastarter-2021/)
+
+Multi-chain launchpad platform Polkastarter announced yesterday that will begin offering real estate land sales. According to the company’s announcement, the first NFT metaverse Land Sale will take place next week on Polkastarter, enabling users to snap up rea
+
+regulation • Source: CryptoSlate • Nov 25, 2021
+
+#### [eToro cites regulatory concerns as it plans to delist Cardano and Tron for U.S users](https://cryptocasinomedia.com/press-releases/etoro-cites-regulatory-concerns-as-it-plans-to-delist-cardano-and-tron-for-us-2021/)
+
+Social trading exchange eToro said it would delist Cardano (ADA) and Tron (TRX) for U.S users. Affected users will not be able to open new positions or receive staking rewards in respect of those tokens. The company said the move was due to “considerations” re
+
+regulation • Source: Focus Gaming News • Nov 22, 2021
+
+#### [TCSJOHNHUXLEY acquires Midwest Game Supply](https://cryptocasinomedia.com/press-releases/tcsjohnhuxley-acquires-midwest-game-supply-2021/)
+
+The transaction is subject to the usual regulatory approvals, is expected to close by Q1 2022.
+
+regulation • Source: CryptoSlate • Nov 18, 2021
+
+#### [Quentin Tarantino sued after selling Pulp Fiction NFTs on Secret Network](https://cryptocasinomedia.com/press-releases/quentin-tarantino-sued-after-selling-pulp-fiction-nfts-on-secret-network-2021/)
+
+Miramax film studios have filed a lawsuit against Quentin Tarantino on Tuesday, accusing the legendary director of copyright infringement. According to the official filing, Tarantino’s plan to sell NFTs based on the screenplay for “Pulp Fiction” is a breach of
+
+regulation • Source: Focus Gaming News • Nov 17, 2021
+
+#### [GBGC: Wynn cautious of igaming gold rush](https://cryptocasinomedia.com/press-releases/gbgc-wynn-cautious-of-igaming-gold-rush-2021/)
+
+The departing Wynn Resorts CEO, Matt Maddox, talked about US Internet gambling in the presentation of the company’s Q3 results, showing a similar view with Craig Billings, the next Chief Executive.
+
+regulation • Source: CryptoSlate • Nov 13, 2021
+
+#### [Four Bored Ape Yacht Club NFTs form Gorillaz-like music group](https://cryptocasinomedia.com/press-releases/four-bored-ape-yacht-club-nfts-form-gorillaz-like-music-group-2021/)
+
+Just two weeks ago Decentraland hosted the first Metaverse Festival with musicians from far and wide taking part in the epic four-day festival of avatars, music, and NFTs. Now, just one day after the well-attended Ape Fest, Universal is getting a slice of the
+
+regulation • Source: Focus Gaming News • Nov 08, 2021
+
+#### [Play’n GO celebrates its success in the Dutch market](https://cryptocasinomedia.com/press-releases/playn-go-celebrates-its-success-in-the-dutch-market-2021/)
+
+The gaming entertainment supplier is hugely encouraged by its first month supplying more than 200 premium titles to the newly regulated Netherlands, including Holland Casino and Batavia.nl.
+
+regulation • Source: Focus Gaming News • Nov 04, 2021
+
+#### [Maria Bashkevich: “The main lesson from the Covid-19 pandemic was the necessity of online presence and diversification”](https://cryptocasinomedia.com/press-releases/maria-bashkevich-the-main-lesson-from-the-covid-19-pandemic-was-the-necessity-2021/)
+
+Maria Bashkevich, Head Of Marketing at Uplatform, sat down with Focus Gaming News for an exclusive interview to talk about the importance of the in-person shows and the main challenges the Covid-19 pandemic brought for the industry.
+
+regulation • Source: Focus Gaming News • Nov 03, 2021
+
+#### [Mark McMillan joins EveryMatrix as Board Member](https://cryptocasinomedia.com/press-releases/mark-mcmillan-joins-everymatrix-as-board-member-2021/)
+
+B2B iGaming provider EveryMatrix has welcomed Mark McMillan to its Board of Directors as of October 1.
+
+regulation • Source: CryptoSlate • Nov 02, 2021
+
+#### [Steve Wozniak to discuss the future of energy at the Inaugural EFFORCE Summit](https://cryptocasinomedia.com/press-releases/steve-wozniak-to-discuss-the-future-of-energy-at-the-inaugural-efforce-summit-2021/)
+
+This week is dominated by the climate change conversation, with authorities and activists around the world descending on Glasgow to mark what has been termed ‘the last, best hope’ to reach the 1.5C target. Alongside this, a number of online activities are taki
+
+regulation • Source: Focus Gaming News • Nov 02, 2021
+
+#### [Jan Urbanec: “The hard thing is not staying on top of new trends but identifying them correctly”](https://cryptocasinomedia.com/press-releases/jan-urbanec-the-hard-thing-is-not-staying-on-top-of-new-trends-but-identifying-2021/)
+
+Jan Urbanec, CEO of Endorphina, spoke with Focus Gaming News about the iGaming industry, the company’s attendance at the upcoming SiGMA 2021 and its plans for the future.
+
+regulation • Source: Focus Gaming News • Nov 02, 2021
+
+#### [TCSJOHNHUXLEY supplies the Palm Beach Casino in Dar Es Salaam, Tanzania](https://cryptocasinomedia.com/press-releases/tcsjohnhuxley-supplies-the-palm-beach-casino-in-dar-es-salaam-tanzania-2021/)
+
+TCSJOHNHUXLEY África worked closely with the casino to produce a variety of products ensuring all the gaming equipment was produced and installed to the casino’s exact requirements.
+
+regulation • Source: Focus Gaming News • Nov 02, 2021
+
+#### [Greentube expands Netherlands presence through Fair Play Casino deal](https://cryptocasinomedia.com/press-releases/greentube-expands-netherlands-presence-through-fair-play-casino-deal-2021/)
+
+Greentube has signed an agreement with Fair Play Casino to offer its games to the newly regulated Dutch market.
+
+regulation • Source: CryptoSlate • Nov 02, 2021
+
+#### [Police forces jump into AnubisDAO saga after $60 million ‘rug’](https://cryptocasinomedia.com/press-releases/police-forces-jump-into-anubisdao-saga-after-60-million-rug-2021/)
+
+Launched last week, in the midst of the “dog-coin” surge, AnubisDAO lost control of the project’s liquidity pool, as $60 million of investors’ funds got drained in what appears to be another rug pull incident. Following the accusations, both Hong Kong and US l
+
+regulation • Source: Focus Gaming News • Nov 01, 2021
+
+#### [Kristina Hambardzumyan: “SiGMA is one of the must-attend events for Betconstruct”](https://cryptocasinomedia.com/press-releases/kristina-hambardzumyan-sigma-is-one-of-the-must-attend-events-for-betconstruct-2021/)
+
+Kristina Hambardzumyan, Malta Regional Director at BetConstruct, spoke with Focus Gaming News about their return to SiGMA 2021.
+
+regulation • Source: Focus Gaming News • Oct 29, 2021
+
+#### [Affilka by SOFTSWISS and Club Riches announce a new partnership](https://cryptocasinomedia.com/press-releases/affilka-by-softswiss-and-club-riches-announce-a-new-partnership-2021/)
+
+Club Riches Casino joins over 100 brands using Affilka by SOFTSWISS affiliate marketing software and, as a result of this agreement, Clubriches.partners affiliate program was launched.
+
+regulation • Source: Focus Gaming News • Oct 28, 2021
+
+#### [Evolution operating revenues up 97% for Q3](https://cryptocasinomedia.com/press-releases/evolution-operating-revenues-up-97-for-q3-2021/)
+
+The results correspond to the third quarter of 2021 and to a balance that goes from the same period of the previous year.
+
+regulation • Source: Focus Gaming News • Oct 28, 2021
+
+#### [Blueprint Gaming launches its new piggy-themed slot, Bankin’ Bacon](https://cryptocasinomedia.com/press-releases/blueprint-gaming-launches-its-new-piggy-themed-slot-bankin-bacon-2021/)
+
+Blueprint Gaming’s new game release, Bankin’ Bacon is another classically themed slot that will ensure players of all tastes are catered for.
+
+regulation • Source: Focus Gaming News • Oct 27, 2021
+
+#### [SOFTSWISS to take part in SiGMA Europe](https://cryptocasinomedia.com/press-releases/softswiss-to-take-part-in-sigma-europe-2021/)
+
+The company will present its product portfolio at the Malta exhibition November 15 to 19.
+
+regulation • Source: Focus Gaming News • Oct 26, 2021
+
+#### [Warwick Bartlett: “Casinos will have to shrink until we have a clear path”](https://cryptocasinomedia.com/press-releases/warwick-bartlett-casinos-will-have-to-shrink-until-we-have-a-clear-path-2021/)
+
+Warwick Bartlett, Chief Executive at GBGC, spoke to Focus Gaming News about the challenges in the gaming industry amid the Covid-19 pandemic and Macau’s proposed changes to the city’s gaming laws.
+
+regulation • Source: Focus Gaming News • Oct 26, 2021
+
+#### [Successful recertification of Merkur Spielbanken in Saxony-Anhalt](https://cryptocasinomedia.com/press-releases/successful-recertification-of-merkur-spielbanken-in-saxony-anhalt-2021/)
+
+G4 Commission again awards certificate for responsible gaming measures.
+
+regulation • Source: Focus Gaming News • Oct 25, 2021
+
+#### [Hamza Afifi: “It was extraordinary to go back to in-person networking”](https://cryptocasinomedia.com/press-releases/hamza-afifi-it-was-extraordinary-to-go-back-to-in-person-networking-2021/)
+
+Hamza Afifi, PR Director at Soft2Bet, spoke to Focus Gaming News about the challenges in the industry during and after the Covid-19 pandemic, the next in-person shows the company will attend and its plans for the future.
+
+regulation • Source: Focus Gaming News • Oct 20, 2021
+
+#### [Greentube makes Dutch market debut with Holland Casino](https://cryptocasinomedia.com/press-releases/greentube-makes-dutch-market-debut-with-holland-casino-2021/)
+
+Greentube has signed an agreement with Holland Casino to offer its wide portfolio of games, including AWP titles that have long proven popular in the market.
+
+regulation • Source: Focus Gaming News • Oct 19, 2021
+
+#### [FBMDS and Pariplay signed a global collaboration agreement](https://cryptocasinomedia.com/press-releases/fbmds-and-pariplay-signed-a-global-collaboration-agreement-2021/)
+
+FBMDS and Pariplay signed a global collaboration agreement to address several markets across the world with new gaming experiences and customized products.
+
+regulation • Source: Focus Gaming News • Oct 18, 2021
+
+#### [Simon Westbury: “We will hope to have one of the best stands at SiGMA”](https://cryptocasinomedia.com/press-releases/simon-westbury-we-will-hope-to-have-one-of-the-best-stands-at-sigma-2021/)
+
+Simon Westbury, Chief Business Officer at Digitain, spoke with Focus Gaming News about the 2021 edition of SiGMA in Malta and the plans of the company for 2022.
+
+regulation • Source: CryptoSlate • Oct 15, 2021
+
+#### [Dogecoin co-founder Billy Markus pushes for DOGE nodes to do their part](https://cryptocasinomedia.com/press-releases/dogecoin-co-founder-billy-markus-pushes-for-doge-nodes-to-do-their-part-2021/)
+
+Recently, Billy Markus has begun actively promoting nodes on Dogecoin. The project’s co-founder jokingly said, “if you don’t run a dogecoin node, you are satan,” while distributing material on how to set one up. Markus also posted a tweetstorm recommending exi
+
+regulation • Source: Focus Gaming News • Oct 12, 2021
+
+#### [GBGC: Single Customer View poses many problems](https://cryptocasinomedia.com/press-releases/gbgc-single-customer-view-poses-many-problems-2021/)
+
+UK minister responsible for gambling Chris Philp MP have urged operators to provide a holistic view of a player´s behavior.
+
+regulation • Source: CryptoSlate • Oct 11, 2021
+
+#### [Could the proposed US ‘digital dollar’ be self-annihilating? Edward Snowden seems to say so](https://cryptocasinomedia.com/press-releases/could-the-proposed-us-digital-dollar-be-self-annihilating-edward-snowden-seems-2021/)
+
+Former Central Intelligence Agency (CIA) and National Security Agency (NSA) subcontractor and whistleblower, Edward Snowden, who recently published an opinion article concerning central bank digital currencies (CBDCs), continued to discuss the danger behind th
+
+regulation • Source: CryptoSlate • Oct 06, 2021
+
+#### [US Federal Reserve would soon release ‘detailed plans’ for a digital dollar](https://cryptocasinomedia.com/press-releases/us-federal-reserve-would-soon-release-detailed-plans-for-a-digital-dollar-2021/)
+
+In a new move that is set to change the dynamics of the financial industry in the United States, the country’s Federal Reserve is set to release detailed plans that will guide the process of reviewing the risks and benefits attached to issuing a central bank d
+
+regulation • Source: Focus Gaming News • Oct 06, 2021
+
+#### [Blueprint Gaming strengthens Netherlands regulated market presence with Holland Casino](https://cryptocasinomedia.com/press-releases/blueprint-gaming-strengthens-netherlands-regulated-market-presence-with-hollan-2021/)
+
+Government-owned casino adds developer’s content to new online offering.
+
+regulation • Source: CryptoSlate • Oct 04, 2021
+
+#### [Nigeria suspends launch of ambitious e-naira project](https://cryptocasinomedia.com/press-releases/nigeria-suspends-launch-of-ambitious-e-naira-project-2021/)
+
+The apex bank of Nigeria has announced the postponement of the launch of the country’s CBDC project, eNaira. According to a local media report, the bank cited important events lined up in preparation for the country’s 61st Independence anniversary. Nigeria sus
+
+regulation • Source: CryptoSlate • Oct 01, 2021
+
+#### [Ripple jumps on the NFT bandwagon, launches $250 million ‘Creator Fund’](https://cryptocasinomedia.com/press-releases/ripple-jumps-on-the-nft-bandwagon-launches-250-million-creator-fund-2021/)
+
+Ripple has recently announced the launching of a $250 million ‘Creator Fund’ aimed at exploring new use cases for non-fungible tokens (NFTs) on the XRP Ledger (XRPL). The hefty fund will provide financial, technical, and creative support for creators, brands,
+
+regulation • Source: CryptoSlate • Sep 30, 2021
+
+#### [1inch geofences US IP addresses, says new product for the American market is in prep](https://cryptocasinomedia.com/press-releases/1inch-geofences-us-ip-addresses-says-new-product-for-the-american-market-is-in-2021/)
+
+The popular decentralized exchange (DEX) liquidity aggregator 1inch has been restricting US trades since April, but the network has only recently added a technical layer to control its terms of use compliance. By combing through token prices across the leading
+
+regulation • Source: CryptoSlate • Sep 25, 2021
+
+#### [Iconic James Bond ‘007’ franchise jumps on the NFT bandwagon](https://cryptocasinomedia.com/press-releases/iconic-james-bond-007-franchise-jumps-on-the-nft-bandwagon-2021/)
+
+VeVe, the largest mobile-first digital collectibles platform, has partnered with leading entertainment company Metro Goldwyn Mayer Studios (MGM) to launch a series of NFTs from the iconic James Bond franchise, more specifically, the first-ever digital collecti
+
+regulation • Source: CryptoSlate • Sep 24, 2021
+
+#### [Ripple to partner with the Royal Monetary Authority of Bhutan for CBDC development](https://cryptocasinomedia.com/press-releases/ripple-to-partner-with-the-royal-monetary-authority-of-bhutan-for-cbdc-develop-2021/)
+
+Bhutan’s central bank, the Royal Monetary Authority (RMA), has partnered with Ripple to use its infrastructure to pilot a central bank digital currency. According to an announcement from Ripple, the move is set to expand the country’s financial inclusion effor
+
+regulation • Source: CryptoSlate • Sep 16, 2021
+
+#### [Ripple (XRP) v SEC gets new twist after privileged’ documents blocked](https://cryptocasinomedia.com/press-releases/ripple-xrp-v-sec-gets-new-twist-after-privileged-documents-blocked-2021/)
+
+The US Securities and Exchange Commission (SEC) recently filed a letter regarding the Court’s order to submit allegedly privileged documents requested by Ripple. In the letter, the SEC argued that all documents listed in the submission, which will be reviewed
+
+regulation • Source: CryptoSlate • Sep 07, 2021
+
+#### [US: SEC refuses Ripple’s request to disclose employees’ XRP, BTC holdings](https://cryptocasinomedia.com/press-releases/us-sec-refuses-ripples-request-to-disclose-employees-xrp-btc-holdings-2021/)
+
+The U.S. Securities and Exchange Commission (SEC) has refused to produce documentation regarding its “trading preclearance decisions” for XRP, BTC, and ETH. It has also refused to provide any documentation regarding the XRP holdings of its employees. Ripple re
+
+regulation • Source: CryptoSlate • Sep 07, 2021
+
+#### [Akon’s $6 billion ‘AkonCity’ is only a placard in a Senegalese greenland](https://cryptocasinomedia.com/press-releases/akons-6-billion-akoncity-is-only-a-placard-in-a-senegalese-greenland-2021/)
+
+A little over a year ago, Senegalese-born songwriter Akon proposed to build a new city worth around $6 billion that would be the “beacon of innovation and human development” in Senegal. At inception, the proposal was greeted with much glamor and enthusiasm, ho
+
+regulation • Source: CryptoSlate • Sep 03, 2021
+
+#### [Shiba adoption: Dallas Mavericks incentivizes Dogecoin (DOGE) use](https://cryptocasinomedia.com/press-releases/shiba-adoption-dallas-mavericks-incentivizes-dogecoin-doge-use-2021/)
+
+In a move that appears as a support for meme-coin, Mark Cuban, the owner of Dallas Mavericks, has announced incentivizing its merchandise by rewarding buyers with Dogecoin. Dogecoin rewards for Mavericks Dallas fans The reward program would be in the form of a
+
+regulation • Source: CryptoSlate • Sep 03, 2021
+
+#### [12-year-old without a bank account makes $400,000 selling ‘Weird Whales’ NFTs](https://cryptocasinomedia.com/press-releases/12-year-old-without-a-bank-account-makes-400000-selling-weird-whales-nfts-2021/)
+
+Benyamin Ahmed, a 12-year-old British Pakistani boy has made around $400,000 after launching his very own non-fungible token (NFT) project, Weird Whales. The young programmer wrapped up the project featuring 3,350 programmatically-generated pixel whales during
+
+regulation • Source: CryptoSlate • Sep 02, 2021
+
+#### [Cardano (ADA) broke $3 today. Here are the top reasons why](https://cryptocasinomedia.com/press-releases/cardano-ada-broke-3-today-here-are-the-top-reasons-why-2021/)
+
+Cardano (ADA) crossed the $3 mark for the first time in its history this morning, reaching a marketcap of as much as $99.6 billion at press time and frenzied activity on social mediums. The move came as smart contracts—a self-executing contract with the terms
+
+regulation • Source: CryptoSlate • Sep 02, 2021
+
+#### [Shiba Inu frenzy: Doge meme NFT splits into billions of tokens for ‘fractional ownership”](https://cryptocasinomedia.com/press-releases/shiba-inu-frenzy-doge-meme-nft-splits-into-billions-of-tokens-for-fractional-o-2021/)
+
+PleasrDAO announced that it will fractionalize the $6 million Doge NFT meme into billions of pieces, allowing everyone to own a piece of the image that’s become the face of Dogecoin. The NFT is a rare 1/1 original piece that pays tribute to the Doge movement s
+
+regulation • Source: CryptoSlate • Aug 19, 2021
+
+#### [Dogecoin (DOGE) gets serious by bringing on Vitalik Buterin to its Foundation](https://cryptocasinomedia.com/press-releases/dogecoin-doge-gets-serious-by-bringing-on-vitalik-buterin-to-its-foundation-2021/)
+
+Dogecoin may have started out as a joke poking fun at an industry that takes itself way too seriously. But 2021 has seen it morph into something quite serious. In part, this was driven by the dizzy heights it managed to reach in early May, when, for a brief mo
+
+regulation • Source: CryptoSlate • Aug 18, 2021
+
+#### [Creator of Pepe The Frog files DMCA claim taking down Sad Frogs NFTs](https://cryptocasinomedia.com/press-releases/creator-of-pepe-the-frog-files-dmca-claim-taking-down-sad-frogs-nfts-2021/)
+
+Matt Furie, the creator of Pepe The Frog, moved to take down a frog-based collection of NFTs on the OpenSea platform. Sad Frogs District was delisted by way of a Digital Millennium Copyright Act (DMCA) takedown notice. This refers to a U.S copyright law that p
 
 regulation • Source: SBC News • Apr 22, 2021
 
@@ -41821,6 +44179,816 @@ regulation • Source: Gambling Insider • Jan 09, 2020
 #### [Cambodia halts online gambling in 91 casinos after ban](https://cryptocasinomedia.com/press-releases/cambodia-halts-online-gambling-in-91-casinos-after-ban-2020/)
 
 Cambodian authorities have shut down online and arcade gambling operations in 91 of the country’s casinos since a ban on the industry came into effect on 1 January.
+
+regulation • Source: SBC News • Feb 25, 2019
+
+#### [The Senet Group: UK gambling responsible strategy needs collective business input](https://cryptocasinomedia.com/press-releases/the-senet-group-uk-gambling-responsible-strategy-needs-collective-business-inp-2019/)
+
+Industry independent watchdog The Senet Group has published its response to the UKGC’s stakeholder consultation on developing new policy initiatives/directives for the ‘National Responsible Gambling Strategy – NRGS’. Seeking to develop a new cooperative framew
+
+regulation • Source: SBC News • Feb 25, 2019
+
+#### [AgiproNews Italian View: Can new faces commit to Italy’s hazardous playground](https://cryptocasinomedia.com/press-releases/agipronews-italian-view-can-new-faces-commit-to-italys-hazardous-playground-2019/)
+
+Amid a frantic Italian gambling scene, in which its incumbents make drastic adjustments to a new tax regime and tougher regulatory demands imposed by the Lega-5Star coalition government, this February Italy’s ADM published its updated online licensee registry.
+
+regulation • Source: SBC News • Feb 22, 2019
+
+#### [Catena restructures board as Optimizer Invest decreases shareholding](https://cryptocasinomedia.com/press-releases/catena-restructures-board-as-optimizer-invest-decreases-shareholding-2019/)
+
+The governance of Stockholm-listed industry affiliate marketing network Catena Media has confirmed that it will put forward the appointments of Göran Blomberg and Per Widerström as new members of the board, to be voted on at the firm’s upcoming AGM scheduled f
+
+regulation • Source: SBC News • Feb 22, 2019
+
+#### [Andrew Thomas ends tenure as Playtech advisor](https://cryptocasinomedia.com/press-releases/andrew-thomas-ends-tenure-as-playtech-advisor-2019/)
+
+Further to publishing its full-year 2018 results, yesterday FTSE250 gambling technology group Playtech Plc confirmed the departure of Andrew Thomas as a corporate Independent Non-Executive Director. A seasoned executive in corporate financing, taxation and UK
+
+regulation • Source: SBC News • Feb 21, 2019
+
+#### [The attack of the killer B’s and the threat of player tracking!](https://cryptocasinomedia.com/press-releases/the-attack-of-the-killer-bs-and-the-threat-of-player-tracking-2019/)
+
+SBC America’s Chris Murphy wonders whether the gaming industry will get on track with the latest proposals around machine play and social responsibility. We can only hope that anyone from the Category B gaming machine sector was seated when they read through t
+
+regulation • Source: SBC News • Feb 21, 2019
+
+#### [UK Finance joins efforts to support responsible gambling](https://cryptocasinomedia.com/press-releases/uk-finance-joins-efforts-to-support-responsible-gambling-2019/)
+
+UK Finance, a trade association for the UK banking and financial services sector, has vowed to join the efforts in combating problem gambling, after the UK Gambling Commission had announced the launch of its consultation on using credit cards to gamble. The ga
+
+regulation • Source: SBC News • Feb 21, 2019
+
+#### [Tough 2018 sees Playtech place efficiency in scale as driver for 2019 growth](https://cryptocasinomedia.com/press-releases/tough-2018-sees-playtech-place-efficiency-in-scale-as-driver-for-2019-growth-2019/)
+
+Publishing its full-year 2018 results, FTSE250 gambling technology group Playtech Plc states that it closes a ‘year of many challenges’, as governance places returning shareholder value and capital at the top of its agenda. Operating within a much-changed glob
+
+regulation • Source: SBC News • Feb 21, 2019
+
+#### [Spelinspektionen warns Swedish operators to respect bonus offer rules](https://cryptocasinomedia.com/press-releases/spelinspektionen-warns-swedish-operators-to-respect-bonus-offer-rules-2019/)
+
+Swedish gambling regulator Spelinspektionen has issued another warning to its licensees, but this time, regarding the controls surrounding its bonus offers to customers. The regulator set out rules which state that operators within Sweden are only permitted to
+
+regulation • Source: SBC News • Feb 21, 2019
+
+#### [Two consultations launched on high prize machines and online credit card use](https://cryptocasinomedia.com/press-releases/two-consultations-launched-on-high-prize-machines-and-online-credit-card-use-2019/)
+
+The Gambling Commission is inviting members of the public, gambling businesses and other stakeholders to provide their views on two key issues as part of its work to prevent gambling-related harms. The Commission is requesting views and data on the issue of ga
+
+regulation • Source: SBC News • Feb 19, 2019
+
+#### [Dutch senate passes Remote Gaming Act after years in limbo](https://cryptocasinomedia.com/press-releases/dutch-senate-passes-remote-gaming-act-after-years-in-limbo-2019/)
+
+Two and a half years after the original bill was passed in its House of Representatives, the Dutch Senate has finally passed its Remote Gaming Act, paving the way for igaming regulation across the Netherlands. With the aim of addressing the unregulated online
+
+regulation • Source: SBC News • Feb 19, 2019
+
+#### [RGSB reveals recommendations for UKGC National Strategy](https://cryptocasinomedia.com/press-releases/rgsb-reveals-recommendations-for-ukgc-national-strategy-2019/)
+
+The UK Gambling Commission has welcomed the advice from the Responsible Gambling Strategy Board (RGSB) pertaining to its National Strategy, which is due to be published in April. The RGSB has included a compulsory levy which seeks to replace the current volunt
+
+regulation • Source: SBC News • Feb 15, 2019
+
+#### [UK Finance delays payee ‘name-check’ enforcements](https://cryptocasinomedia.com/press-releases/uk-finance-delays-payee-name-check-enforcements-2019/)
+
+UK Finance, the representative trade association for consumer banking and financial transactions, has confirmed that it will not be launching its ‘Confirmation Payee System’ in 2019. This week, Stephen Jones confirmed the delay of the Payee System to the Commo
+
+regulation • Source: SBC News • Feb 14, 2019
+
+#### [Risk mitigation sees Rightlander launch first US compliance tool](https://cryptocasinomedia.com/press-releases/risk-mitigation-sees-rightlander-launch-first-us-compliance-tool-2019/)
+
+Industry marketing compliance developer Rightlander has announced the launch of its first US-centric tool, the ‘Premium Risk Mitigation Report – PRMP’, which will allow US incumbents to identify affiliate partners promoting unlicensed online casino brands with
+
+sweepstakes • Source: SBC News • Feb 14, 2019
+
+#### [H5G to emulate US social casino success through BtoBet deal](https://cryptocasinomedia.com/press-releases/h5g-to-emulate-us-social-casino-success-through-btobet-deal-2019/)
+
+US-based social casino High 5 Games (H5G) will present its players with targeted real money online content after securing a new partnership with BtoBet. H5G, which holds a strong presence in the social casino space with over 17 million downloads worldwide, wil
+
+regulation • Source: SBC News • Feb 13, 2019
+
+#### [Tabcorp places ‘revitalising TAB’ at top of its enlarged agenda](https://cryptocasinomedia.com/press-releases/tabcorp-places-revitalising-tab-at-top-of-its-enlarged-agenda-2019/)
+
+Australia ASX-listed gambling group Tabcorp Holdings Plc, has upgraded its corporate integration and synergy targets, as governance aims to display the firm’s enlarged capacity across all product verticals and services. Publishing its interim 2018/19 results (
+
+regulation • Source: SBC News • Feb 12, 2019
+
+#### [Legislation submitted to authorise 32 casino licences across Brazil](https://cryptocasinomedia.com/press-releases/legislation-submitted-to-authorise-32-casino-licences-across-brazil-2019/)
+
+Brazilian democrat, Paulo Azi, has submitted a bill that calls for the authorisation of 32 casino licenses across the country as reported by Games Magazine Brazil. If passed, the bill would approve the opening of resort hotels with attached casinos in Brazil.
+
+regulation • Source: SBC News • Feb 07, 2019
+
+#### [LeoVegas sets 50% regulated market revenue target for 2019](https://cryptocasinomedia.com/press-releases/leovegas-sets-50-regulated-market-revenue-target-for-2019-2019/)
+
+The end of a long and ultimately successful road towards gambling market liberalisation in Sweden has put one of its own – Stockholm-listed LeoVegas AB – on target to break the 50 per cent barrier for revenues derived from regulated markets. ________________ L
+
+regulation • Source: SBC News • Jan 31, 2019
+
+#### [Rank Group focusing on efficiency to overcome tough venue adjustments](https://cryptocasinomedia.com/press-releases/rank-group-focusing-on-efficiency-to-overcome-tough-venue-adjustments-2019/)
+
+Publishing its H1 2018/19 interim results (period ending 31 December), the governance of Rank Group Plc states that it has identified a number of core efficiency-led directives that it will undertake, as part of its ongoing corporate transformation programme.
+
+regulation • Source: SBC News • Jan 30, 2019
+
+#### [GeoComply’s Anna Sainsbury appointed to AGA board of directors](https://cryptocasinomedia.com/press-releases/geocomplys-anna-sainsbury-appointed-to-aga-board-of-directors-2019/)
+
+GeoComply’s Chairman, Anna Sainsbury, has been appointed to the board of directors for the American Gaming Association (AGA) as a bid to support “understanding of regulated gaming” in a post-PASPA America. The compliance grade geo-location technology supplier
+
+regulation • Source: SBC News • Jan 29, 2019
+
+#### [BtoBet: Uberizing iGaming with a glocal approach](https://cryptocasinomedia.com/press-releases/btobet-uberizing-igaming-with-a-glocal-approach-2019/)
+
+BtoBet has recently launched its latest industry report titled ‘Uberizing iGaming with a glocal approach‘, which amongst other aspects focuses on a harmonised approach for adapting technology to the highly demanding iGaming industry. This document also takes a
+
+regulation • Source: SBC News • Jan 28, 2019
+
+#### [Winning Post – Regulation… Are We Bettor Balanced?](https://cryptocasinomedia.com/press-releases/winning-post-regulation-are-we-bettor-balanced-2019/)
+
+Publishing its latest industry opinion, strategic consultancy Regulus Partners details that sector leadership needs to carefully balance the right narrative/debate on tackling the delicate and complex matter of problem gambling… __________________ The hair shi
+
+regulation • Source: SBC News • Jan 28, 2019
+
+#### [SG Digital ups Swedish profile with fresh Svenska Spel contract](https://cryptocasinomedia.com/press-releases/sg-digital-ups-swedish-profile-with-fresh-svenska-spel-contract-2019/)
+
+SG Digital, the interactive gaming division of Nasdaq-listed Scientific Games Corporation (SGC), has significantly expanded its profile within the re-regulated Swedish online gambling marketplace after agreeing to a new exclusive partnership with state-owned o
+
+regulation • Source: SBC News • Jan 25, 2019
+
+#### [Betway faces Belgian troubles for unclear corporate structures](https://cryptocasinomedia.com/press-releases/betway-faces-belgian-troubles-for-unclear-corporate-structures-2019/)
+
+Kansspelcommissie – the Belgium Gambling Commission (BGC) is reported to be weighing up hefty sanctions against online gambling group Betway with regards to not disclosing transparency in its corporate ownership structures and further breaching BGC licensing f
+
+regulation • Source: SBC News • Jan 21, 2019
+
+#### [Gavin Isaacs: Helping SBTech to navigate key regulated markets](https://cryptocasinomedia.com/press-releases/gavin-isaacs-helping-sbtech-to-navigate-key-regulated-markets-2019/)
+
+Having joined SBTech just three weeks ago, Gavin Isaacs has already set about using his 20 years of high-level gaming experience to bolster the company’s US presence. We spoke to Isaacs about how his experience with Scientific Games, Bally and SHFL Entertainme
+
+regulation • Source: SBC News • Jan 21, 2019
+
+#### [All eyes on En Marche fulfilling its FDJ sale in 2019](https://cryptocasinomedia.com/press-releases/all-eyes-on-en-marche-fulfilling-its-fdj-sale-in-2019-2019/)
+
+Publishing its full-year 2018 accounts, French state-owned operator Francaise des Jeux (FDJ) has reported ‘a record year in business’ supported by an enhanced lottery portfolio and digital improvements. Updating the media and stakeholders, FDJ governance repor
+
+regulation • Source: SBC News • Jan 16, 2019
+
+#### [Trio of cricketers, including former Pakistan batsman, charged with bribery offences](https://cryptocasinomedia.com/press-releases/trio-of-cricketers-including-former-pakistan-batsman-charged-with-bribery-offe-2019/)
+
+A trio of cricket players, including a former batsman for Pakistan, have appeared at Manchester Magistrates’ Court charged with attempting to financially bribe a number of professional cricketers – making it the first instance of British police investigating a
+
+regulation • Source: SBC News • Jan 16, 2019
+
+#### [GamStop responds to failures highlighted in BBC report](https://cryptocasinomedia.com/press-releases/gamstop-responds-to-failures-highlighted-in-bbc-report-2019/)
+
+GamStop, a national online self-exclusion initiative, has responded to media reports that had revealed problem gamblers have been able to bypass exclusionary measures put in place to prevent gambling activity. Following the broadcast of the BBC ‘Five Live Inve
+
+regulation • Source: SBC News • Jan 15, 2019
+
+#### [Spelinspektionen warns Swedish players of red lines on self exclusion](https://cryptocasinomedia.com/press-releases/spelinspektionen-warns-swedish-players-of-red-lines-on-self-exclusion-2019/)
+
+Sweden’s new gambling regulatory authority Spelinspektionen has issued a stern warning to new online incumbents, stating that licences will be withdrawn if self-exclusion standards/policies are not met. The Swedish regulator, which revamped its operational set
+
+regulation • Source: SBC News • Jan 15, 2019
+
+#### [Zeal co-founder Marc Peters backs Lotto24 takeover as ‘best business strategy’](https://cryptocasinomedia.com/press-releases/zeal-co-founder-marc-peters-backs-lotto24-takeover-as-best-business-strategy-2019/)
+
+Issuing a corporate filing, the governance of Deutsche Borse listed Zeal Network has revealed that enterprise co-founder and active shareholder Marc Peters has declared his support for the acquisition of German market rival Lotto24 AG. Peters who founded the c
+
+regulation • Source: SBC News • Jan 14, 2019
+
+#### [JPJ Group secures 2018 targets, outlining Vera&John as standout asset](https://cryptocasinomedia.com/press-releases/jpj-group-secures-2018-targets-outlining-verajohn-as-standout-asset-2019/)
+
+Preparing to publish its 2018 full-year results, the governance of London-listed online gambling firm Jackpotjoy Group (JPJ Group) has issued a pre-close trading statement outlining expected results ‘at the upper end of current market expectations’. Updating i
+
+regulation • Source: SBC News • Jan 14, 2019
+
+#### [BBC report reveals GamStop & MOSES self-exclusion failures](https://cryptocasinomedia.com/press-releases/bbc-report-reveals-gamstop-moses-self-exclusion-failures-2019/)
+
+UK gambling has suffered an embarrassing weekend, as national media reports that the safeguards of GamStop – the sector’s online self-exclusion scheme – have been breached by problem gamblers. On Sunday 13 January, the BBC ‘Five Live Investigates’ program reve
+
+regulation • Source: SBC News • Jan 10, 2019
+
+#### [No Delay – Zeal states that vote on Lotto24 takeover must be sanctioned](https://cryptocasinomedia.com/press-releases/no-delay-zeal-states-that-vote-on-lotto24-takeover-must-be-sanctioned-2019/)
+
+The governance of Deutsche Borse-listed Zeal Network has this afternoon communicated that no postponement shall be made for its planned shareholder AGM on 19 January, in which corporate investors will vote on whether to approve the firm’s planned takeover of G
+
+regulation • Source: SBC News • Jan 09, 2019
+
+#### [UKGC reappoints Trevor Pearce to board of commissioners](https://cryptocasinomedia.com/press-releases/ukgc-reappoints-trevor-pearce-to-board-of-commissioners-2019/)
+
+Industry watchdog UK Gambling Commission has confirmed its reappointment of Trevor Pearce to the Board of Commissioners for a second term of four years, from July 1 2019 to June 30 2023. Pearce has 40 years of prior experience in law enforcement with the Kent
+
+regulation • Source: SBC News • Jan 09, 2019
+
+#### [1xBet integrates online slot and video bingo games from MGA](https://cryptocasinomedia.com/press-releases/1xbet-integrates-online-slot-and-video-bingo-games-from-mga-2019/)
+
+International operator 1xBet has increased its library of online slot and video bingo games through a new alliance with the online division of Spanish gaming company MGA. Content from MGA Games will be fully integrated into 1xBet’s product offer, specifically
+
+regulation • Source: SBC News • Jan 09, 2019
+
+#### [Red Rake secures UK remote gambling software licence](https://cryptocasinomedia.com/press-releases/red-rake-secures-uk-remote-gambling-software-licence-2019/)
+
+Valencia-based Red Rake Gaming will be offering gaming content to its UK customer base after securing a remote gambling software licence. The gaming developer plans on launching its content in the next few weeks following the success of its first batch tested
+
+regulation • Source: SBC News • Jan 09, 2019
+
+#### [UKGC’s AML guidance places high responsibility on industry officers](https://cryptocasinomedia.com/press-releases/ukgcs-aml-guidance-places-high-responsibility-on-industry-officers-2019/)
+
+The UK Gambling Commission (UKGC) begins 2019’s legislative agenda publishing its industry guidance on ‘preventing money laundering and combating the financing of terrorism – (fourth edition)’. The UKGC’s report is led by the recommendations of the Financial A
+
+regulation • Source: SBC News • Jan 09, 2019
+
+#### [SafeComply aims to deliver ‘SafeGuard – one touch compliance’ in 2019](https://cryptocasinomedia.com/press-releases/safecomply-aims-to-deliver-safeguard-one-touch-compliance-in-2019-2019/)
+
+Industry-specific, compliance software ‘SafeComply’ will launch this 2019, seeking to help industry stakeholders meet new compliance requirements and standards. The new software incumbent is founded by former Betsson AB Group Counsel Abby Rachel Cosgrave, who
+
+regulation • Source: SBC News • Jan 08, 2019
+
+#### [Industry VC Optimizer Invest splits AM & consultancy functions](https://cryptocasinomedia.com/press-releases/industry-vc-optimizer-invest-splits-am-consultancy-functions-2019/)
+
+Malta-based industry venture capital firm Optimizer Invest has moved to restructure and realign its operations, separating its asset management and consultancy divisions. In connection with the separation, Optimizer Invest informs that its corporate shares in
+
+regulation • Source: SBC News • Jan 04, 2019
+
+#### [MGA implements first phase of its Sandbox Framework](https://cryptocasinomedia.com/press-releases/mga-implements-first-phase-of-its-sandbox-framework-2019/)
+
+The Maltese Gaming Authority (MGA) has launched the first of its two-phase Sandbox Framework for the acceptance of Virtual Financial Assets (VFA) and the use of Distributed Ledger Technology (DLT) within the gaming industry. During the initial phase, the MGA w
+
+regulation • Source: SBC News • Jan 04, 2019
+
+#### [Red Tiger ups regulated market reach through EveryMatrix deal](https://cryptocasinomedia.com/press-releases/red-tiger-ups-regulated-market-reach-through-everymatrix-deal-2019/)
+
+Red Tiger Gaming has secured extra access to regulated markets including the UK and Denmark after signing a content distribution agreement with EveryMatrix’s CasinoEngine. The CasinoEngine platform, which features around 8,000 games, already includes those fro
+
+regulation • Source: SBC News • Jan 03, 2019
+
+#### [Danish regulator issues crackdown on illegal gambling sites](https://cryptocasinomedia.com/press-releases/danish-regulator-issues-crackdown-on-illegal-gambling-sites-2019/)
+
+Danish regulator Spillemyndigheden has ordered local internet service providers (ISPs) to block 18 sites found to be in violation of the Danish Act on Gambling. This was just one of the key outcomes from a report based on three web searches conducted by Spille
+
+regulation • Source: SBC News • Jan 03, 2019
+
+#### [Euro quartet demands that Andorra expel Jocs SA](https://cryptocasinomedia.com/press-releases/euro-quartet-demands-that-andorra-expel-jocs-sa-2019/)
+
+A quartet of European gambling operators’ formed by Casinos Austria, Genting Group, Partouche France and Grupo CIRSA (Spain) have confirmed a combined lawsuit against the Principality of Andorra for awarding its sole national casino licence to regional enterpr
+
+regulation • Source: SBC News • Dec 19, 2018
+
+#### [Bethard accelerates ‘Euro strategy’ gaining Irish vision for 2019](https://cryptocasinomedia.com/press-releases/bethard-accelerates-euro-strategy-gaining-irish-vision-for-2019-2018/)
+
+New industry incumbent Bethard Group (Bethard) has confirmed that it has secured an Irish ‘remote operator licence’, granted by Ireland’s Tax & Customs Revenue Department. Issuing a short market update, Malta-based Bethard confirms that its Irish remote licenc
+
+regulation • Source: SBC News • Dec 19, 2018
+
+#### [Tech focused 888 confident of delivering on 2018 expectations](https://cryptocasinomedia.com/press-releases/tech-focused-888-confident-of-delivering-on-2018-expectations-2018/)
+
+The governance of London-listed online gambling group 888 Holdings, has issued a ‘pre-close 2018’ trading statement detailing that it is confident of achieving its full-year corporate targets and expectations. “The second half of the financial year has seen 88
+
+regulation • Source: SBC News • Dec 17, 2018
+
+#### [Coljuegos – Colombia sees benefits of revamped gambling policies in 2018](https://cryptocasinomedia.com/press-releases/coljuegos-colombia-sees-benefits-of-revamped-gambling-policies-in-2018-2018/)
+
+Juan Perez Hidalgo, the President of Colombian national gambling regulator Coljuegos has hailed 2018 as a landmark first full-year for Colombia’s new regulatory frameworks and national policies governing gambling. Issuing a Coljuegos’ November update, Hidalgo
+
+regulation • Source: SBC News • Dec 17, 2018
+
+#### [Caesars recruits Juliana Chugg to board seeking ‘mass appeal’](https://cryptocasinomedia.com/press-releases/caesars-recruits-juliana-chugg-to-board-seeking-mass-appeal-2018/)
+
+Filing a corporate statement, Nasdaq-listed US gambling, leisure and entertainment group Caesars Entertainment Corporation has confirmed the appointment of Juliana Chugg to its Board of Directors (pending regulatory approvals). Updating investors, Caesars gove
+
+regulation • Source: SBC News • Dec 13, 2018
+
+#### [Alessandro Fried – BtoBet likes Buenos Aires’ fresh prospects](https://cryptocasinomedia.com/press-releases/alessandro-fried-btobet-likes-buenos-aires-fresh-prospects-2018/)
+
+BtoBet Chief Executive Alessandro Fried has stated that his firm’s executive team are monitoring Buenos Aires (Argentina) movements closely. This December, led by BA Governor Maria Eugenia Vidal, Buenos Aires’ executive secured the votes needed to revamp the p
+
+regulation • Source: SBC News • Dec 12, 2018
+
+#### [UKGC opens consultations on 2019 ‘National Responsible Gambling Strategy’](https://cryptocasinomedia.com/press-releases/ukgc-opens-consultations-on-2019-national-responsible-gambling-strategy-2018/)
+
+Looking forward to developing new 2019 initiatives on gambling protections and player safeguards, the UK Gambling Commission (UKGC) has opened discussions for its ‘National Responsible Gambling Strategy’. The UKGC’s open consultation on developing safer gambli
+
+regulation • Source: SBC News • Dec 12, 2018
+
+#### [NetEnt AB confirms job cuts at Stockholm home office](https://cryptocasinomedia.com/press-releases/netent-ab-confirms-job-cuts-at-stockholm-home-office-2018/)
+
+The governance of industry games developer NetEnt AB has confirmed that it has undertaken its first organizational streamline, which has resulted in job-losses of 55 positions within its Stockholm headquarters. The Stockholm-listed enterprise released a statem
+
+regulation • Source: SBC News • Dec 12, 2018
+
+#### [Robin Reed: GiG – Stockholm new boy will match the sector’s active opportunities](https://cryptocasinomedia.com/press-releases/robin-reed-gig-stockholm-new-boy-will-match-the-sectors-active-opportunities-2018/)
+
+Robin Reed Chief Executive and Co-Founder of Gaming Innovation Group (GiG) has detailed his firm’s strategic vision and future strategy to new investors, as GIG prepares to end 2019 by listing as a new Stockholm Nasdaq enterprise. Founded six years ago in Oslo
+
+regulation • Source: SBC News • Dec 11, 2018
+
+#### [Betsson shuts down NetPlay subsidiary TV & London profiles](https://cryptocasinomedia.com/press-releases/betsson-shuts-down-netplay-subsidiary-tv-london-profiles-2018/)
+
+Continuing its restructure/realignment of assets and divisions, Stockholm-listed online gambling group Betsson AB has confirmed that it will undertake a new strategy for its UK-centric brands in 2019. Betsson management has confirmed that it will not renew TV
+
+regulation • Source: SBC News • Dec 09, 2018
+
+#### [Tabcorp appoints Patrick Mcglinchey as group legal lead](https://cryptocasinomedia.com/press-releases/tabcorp-appoints-patrick-mcglinchey-as-group-legal-lead-2018/)
+
+Australia ASX-listed gambling group Tabcorp Holdings has confirmed the appointment of Patrick Mcglinchey as new Group General Counsel. Mcglinchey is expected to join the legacy Australian gambling group on 4 March 2019, and will act as a chief legal aid for a
+
+regulation • Source: SBC News • Dec 07, 2018
+
+#### [Slovakia outlines major gambling changes inbound for 2019](https://cryptocasinomedia.com/press-releases/slovakia-outlines-major-gambling-changes-inbound-for-2019-2018/)
+
+The government of Slovakia will move to revamp its national gambling code in 2019, liberalising its market to foreign investment and new incumbents. This week, Slovakia’s Národná (national council) approved multiple provisions of the Ministry of Finance’s legi
+
+regulation • Source: SBC News • Dec 06, 2018
+
+#### [Argentina PRO secures Buenos Aires gambling restructure](https://cryptocasinomedia.com/press-releases/argentina-pro-secures-buenos-aires-gambling-restructure-2018/)
+
+As anticipated the Executive of Buenos Aires has approved Budget Plan 2019 directives 142 and 143 sanctioning significant changes to the province’s operational gambling framework. On Tuesday, district leaders voted in favour of BA Governor Maria Eugenia Vidal’
+
+regulation • Source: SBC News • Dec 05, 2018
+
+#### [Mr Green would accelerate William Hill international growth](https://cryptocasinomedia.com/press-releases/mr-green-would-accelerate-william-hill-international-growth-2018/)
+
+William Hill has laid out some of the rationale behind its £245m offer to acquire online casino group MRG, the parent company of Mr Green in its offer document to shareholders. The company believes that the acquisition will give William Hill access to an inter
+
+regulation • Source: SBC News • Dec 04, 2018
+
+#### [Malta MGA launches new mandatory ADR player dispute scheme](https://cryptocasinomedia.com/press-releases/malta-mga-launches-new-mandatory-adr-player-dispute-scheme-2018/)
+
+Continuing to overhaul its online gambling licensing frameworks, The Malta Gaming Authority (MGA) has this week announced the launch of its Alternative Dispute Resolution (ADR) scheme directive. In place from 3 December 2018, the ADR scheme seeks to support on
+
+regulation • Source: SBC News • Nov 30, 2018
+
+#### [President’s Trust initiative added to Parimatch CSR programme](https://cryptocasinomedia.com/press-releases/presidents-trust-initiative-added-to-parimatch-csr-programme-2018/)
+
+Parimatch has today met with H.E President of Malta, Marie-Louise Coleiro Preca, to welcome the President’s Trust into its corporate social responsibility (CSR) programme. The President’s Trust is an initiative designed to empower Maltese citizens who, due to
+
+regulation • Source: SBC News • Nov 30, 2018
+
+#### [Lotteriinspektionen publishes first licences for re-regulated Swedish market](https://cryptocasinomedia.com/press-releases/lotteriinspektionen-publishes-first-licences-for-re-regulated-swedish-market-2018/)
+
+Swedish gambling regulator Lotteriinspektionen has this morning announced its first sixteen approved operators, which will be allowed to service Sweden’s re-regulated online gambling marketplace from 1 January 2019. As anticipated, established Stockholm-listed
+
+regulation • Source: SBC News • Nov 29, 2018
+
+#### [BNDES aims to complete LOTEX Brazil sale by February 2019](https://cryptocasinomedia.com/press-releases/bndes-aims-to-complete-lotex-brazil-sale-by-february-2019-2018/)
+
+BNDES – Brazil’s national development bank has further postponed the tender process for its agreed sale of LOTEX, the state-owned operator of instant win (scratch) games. The sale of LOTEX had received its original government approval on August 2017, allowing
+
+regulation • Source: SBC News • Nov 28, 2018
+
+#### [AgiproNews Italian View: Gambling left red-faced by mafia investigations](https://cryptocasinomedia.com/press-releases/agipronews-italian-view-gambling-left-red-faced-by-mafia-investigations-2018/)
+
+Italian gambling has been rocked by the anti-Mafia taskforce investigation into illegal/fraudulent gambling activities conducted across Southern Italy. This November, the anti-corruption taskforce of the financial and federal police had conducted eighty search
+
+regulation • Source: SBC News • Nov 23, 2018
+
+#### [Teddy Sagi sanctions full cash out from Playtech Plc](https://cryptocasinomedia.com/press-releases/teddy-sagi-sanctions-full-cash-out-from-playtech-plc-2018/)
+
+Representatives of Playtech enterprise founder Teddy Sagi, have today disclosed that the Israeli billionaire has sold his entire remaining shareholding in the FTSE250 technology group. The family office of Teddy Sagi informs that personal investment fund ‘Bric
+
+regulation • Source: SBC News • Nov 21, 2018
+
+#### [UKGC seeks to broaden stakeholders in reducing under-age gambling](https://cryptocasinomedia.com/press-releases/ukgc-seeks-to-broaden-stakeholders-in-reducing-under-age-gambling-2018/)
+
+Publishing its annual ‘Young People & Gambling’ report, the UK Gambling Commission (UKGC) has re-emphasised that stronger partnerships and diligence are needed by multiple stakeholders to protect under-age consumers from engaging with gambling products. Resear
+
+regulation • Source: SBC News • Nov 20, 2018
+
+#### [Dr Anna van der Gaag CBE takes charge of RGSB governance](https://cryptocasinomedia.com/press-releases/dr-anna-van-der-gaag-cbe-takes-charge-of-rgsb-governance-2018/)
+
+The UK Gambling Commission (UKGC) has confirmed the appointment of Dr Anna van der Gaag CBE as new Chair of the Responsible Gambling Strategy Board (RGSB). Dr van der Gaag will succeed Sir Christopher Kelly, who is set to finish his leadership tenure of the RG
+
+regulation • Source: SBC News • Nov 19, 2018
+
+#### [UKGC seeks ‘fresh ideas’ for National Lottery 2023 concession](https://cryptocasinomedia.com/press-releases/ukgc-seeks-fresh-ideas-for-national-lottery-2023-concession-2018/)
+
+The UK Gambling Commission (UKGC) seeks fresh ideas, new innovations and modern customer experiences, to revamp the National Lottery. Last week, the UKGC confirmed that it was seeking bidders for its National Lottery 2023 concession, challenging current incumb
+
+regulation • Source: SBC News • Nov 15, 2018
+
+#### [UKGC calls for drastic improvements in pub under-age machine monitoring](https://cryptocasinomedia.com/press-releases/ukgc-calls-for-drastic-improvements-in-pub-under-age-machine-monitoring-2018/)
+
+The UK Gambling Commission (UKGC) has sent a letter to a number of nation-wide pub and hospitality trade associations detailing its concerns that venues are not protecting under-age consumers from engaging with gaming machines. Working with local licensing aut
+
+regulation • Source: SBC News • Nov 14, 2018
+
+#### [Codere eyes Malta expansion for tax relief](https://cryptocasinomedia.com/press-releases/codere-eyes-malta-expansion-for-tax-relief-2018/)
+
+Embattled Spanish gambling group Codere SA is reported to be reviewing its financial structures, seeking to increase its operating presence within Malta, as corporate governance moves to lessen the firm’s fiscal liabilities. The Bolsa-Madrid enterprise seeks t
+
+regulation • Source: SBC News • Nov 14, 2018
+
+#### [Fast growth Rightlander recruits Andy Parsons as Sales Director](https://cryptocasinomedia.com/press-releases/fast-growth-rightlander-recruits-andy-parsons-as-sales-director-2018/)
+
+Following a period of significant growth, affiliate compliance and campaign due-diligence software provider Rightlander has confirmed the appointment of Andy Parsons as its first Sales Director. A seasoned IT commercial executive, Parsons has formerly served a
+
+regulation • Source: SBC News • Nov 13, 2018
+
+#### [UKGC hits Stride Gaming with £7m fine for consistent AML & SR failures](https://cryptocasinomedia.com/press-releases/ukgc-hits-stride-gaming-with-7m-fine-for-consistent-aml-sr-failures-2018/)
+
+Daub Alderney an online gambling subsidiary of London AIM-listed Stride Gaming Plc, has been fined £7.1 million for failing to meet UK Gambling Commission (UKGC) rules and standards on money laundering and protection of vulnerable customers. Concluding an inve
+
+regulation • Source: SBC News • Nov 13, 2018
+
+#### [Swedish regulator shows new make-up for revamped marketplace](https://cryptocasinomedia.com/press-releases/swedish-regulator-shows-new-make-up-for-revamped-marketplace-2018/)
+
+Swedish gambling authority, Lotteriinspektionen has provided a public briefing detailing the internal and external changes the organisation will undertake to service Sweden’s full ‘Gambling Act’ re-regulation in-bound for the start of 2019. Last week, Lotterii
+
+regulation • Source: SBC News • Nov 12, 2018
+
+#### [New CEO Ashish Patel to guide next “growth phase” for SingleShot](https://cryptocasinomedia.com/press-releases/new-ceo-ashish-patel-to-guide-next-growth-phase-for-singleshot-2018/)
+
+Former Merrill Lynch Director Ashish Patel has joined SingleShot Entertainment (SSE) – the Nevada-registered entertainment content firm which counts former snooker world champion Neil Robertson amongst its board of directors, as the company’s new CEO. The appo
+
+regulation • Source: SBC News • Nov 07, 2018
+
+#### [GambleAware commits to funding Leeds gambling-harm clinic](https://cryptocasinomedia.com/press-releases/gambleaware-commits-to-funding-leeds-gambling-harm-clinic-2018/)
+
+Industry charity GambleAware and the NHS have commissioned the development of a new gambling addiction treatment clinic in Leeds (Yorkshire), strengthening gambling-harm prevention, research and treatment infrastructures for the North of England. Set to open b
+
+regulation • Source: SBC News • Nov 07, 2018
+
+#### [LeoVegas rides compliance challenges to post 41% revenue gains](https://cryptocasinomedia.com/press-releases/leovegas-rides-compliance-challenges-to-post-41-revenue-gains-2018/)
+
+LeoVegas has emerged from a “challenging quarter” for its two largest markets – UK and Sweden – to post a year-on-year (YOY) revenue increase of 41% to €78.6 million, despite a focus on compliance measures to facilitate the next steps in the company’s developm
+
+regulation • Source: SBC News • Nov 06, 2018
+
+#### [Frissora leadership departure sees ‘Caesars in play’](https://cryptocasinomedia.com/press-releases/frissora-leadership-departure-sees-caesars-in-play-2018/)
+
+The confirmed departure of Mark Frissora as President & Chief Executive of Caesars Entertainment has triggered fresh rumours regarding the future of the legacy US casino operator. This morning, the New York Post reported that the governance of MGM Resorts had
+
+regulation • Source: SBC News • Nov 05, 2018
+
+#### [The Sampedro Family launches US appeal against governance dismissal](https://cryptocasinomedia.com/press-releases/the-sampedro-family-launches-us-appeal-against-governance-dismissal-2018/)
+
+Spanish business news sources report that the Sampedro Family, the enterprise founders of Grupo Codere have filed a US lawsuit against the firm’s private equity debt-holders, claiming unfair dismissal and non-representation from the firm’s corporate governance
+
+regulation • Source: SBC News • Nov 02, 2018
+
+#### [LeoVegas looks for economies of scale to counter UK tax hike](https://cryptocasinomedia.com/press-releases/leovegas-looks-for-economies-of-scale-to-counter-uk-tax-hike-2018/)
+
+LeoVegas has pointed to the tax rate in Denmark as evidence that a 21 per cent remote gaming duty on games of chance will not impact the sustainable running of its UK business. This week, Chancellor Philip Hammond confirmed to Parliament that UK Remote Gaming
+
+regulation • Source: SBC News • Nov 01, 2018
+
+#### [New Chapter – Mark Frissora confirms Caesars 2019 departure](https://cryptocasinomedia.com/press-releases/new-chapter-mark-frissora-confirms-caesars-2019-departure-2018/)
+
+Nasdaq-listed gambling and leisure group Caesars Entertainment Corporation has confirmed that President & Chief Executive Mark Frissora will depart the company in February 2019. Updating investors, Caesars governance details that it has begun its executive sea
+
+regulation • Source: SBC News • Nov 01, 2018
+
+#### [GiG Games secures UK B2C supplier licence](https://cryptocasinomedia.com/press-releases/gig-games-secures-uk-b2c-supplier-licence-2018/)
+
+Gaming innovation Group (GiG) strengthens its UK provisions, confirming that it has been approved a UK Gambling Commission ‘B2B licence’ allowing the firm to supply its proprietary online casino content. Updating the market, GiG informs that it’s in-house game
+
+regulation • Source: SBC News • Nov 01, 2018
+
+#### [Rank hires ‘transformation pro’ Bill Floydd as Group CFO](https://cryptocasinomedia.com/press-releases/rank-hires-transformation-pro-bill-floydd-as-group-cfo-2018/)
+
+The governance of Rank Group Plc has this morning disclosed the pending appointment of William ‘Bill’ Floydd as new Chief Financial Officer (CFO). Joining the company on 12 November, Floydd is set to replace Clive Jennings as group Financial lead. Floydd joins
+
+regulation • Source: SBC News • Oct 31, 2018
+
+#### [Robust quarter sees IGT adjust 2018 earnings forecast](https://cryptocasinomedia.com/press-releases/robust-quarter-sees-igt-adjust-2018-earnings-forecast-2018/)
+
+New York-listed gambling technology and lottery systems provider International Game Technology PLC (IGT) has revised its full-year 2018 earnings expectations, publishing a better than anticipated Q3 2018 trading update (period ending 30 September). Updating th
+
+regulation • Source: SBC News • Oct 31, 2018
+
+#### [Andorra confirms review of controversial casino tender](https://cryptocasinomedia.com/press-releases/andorra-confirms-review-of-controversial-casino-tender-2018/)
+
+The executive of the Principality of Andorra has confirmed that it will require a month to review the complaint placed by European gambling operators against the issuing of the nation’s sole casino license to regional enterprise Jocs SA. Yesterday, Antoni Mart
+
+regulation • Source: SBC News • Oct 30, 2018
+
+#### [SBC Bookies Corner: Grab’em by the Midterms](https://cryptocasinomedia.com/press-releases/sbc-bookies-corner-grabem-by-the-midterms-2018/)
+
+Billed as the most important midterm elections in modern US history, this 6 November US states decide their representatives for the House & Senate. Can the Democrats secure their much desired ‘Blue Wave’, or have polls underestimated President Trump yet again?
+
+regulation • Source: SBC News • Oct 30, 2018
+
+#### [No Favours expected as UK gambling prepares for its new Tax reality](https://cryptocasinomedia.com/press-releases/no-favours-expected-as-uk-gambling-prepares-for-its-new-tax-reality-2018/)
+
+The UK government has released its policy paper supporting the 2018 Budget, detailing the Treasury’s fiscal planning, monetary policies and industry/commercial duties. The update confirms that the government will implement its long-awaited FOBTs £2 stake reduc
+
+regulation • Source: SBC News • Oct 30, 2018
+
+#### [Betsson.es seeks to showcase new image revamping website](https://cryptocasinomedia.com/press-releases/betssones-seeks-to-showcase-new-image-revamping-website-2018/)
+
+Stockholm-listed Betsson AB continues to revamp its Spanish licensed online gambling property Betsson.es, confirming the effective redesign of its website for desktop and mobile utilities. Focusing on delivering an ‘adaptive user experience’ across its core ve
+
+regulation • Source: SBC News • Oct 29, 2018
+
+#### [Breaking Data seeks CAD $12m subscription round to close Oryx Gaming acquisition](https://cryptocasinomedia.com/press-releases/breaking-data-seeks-cad-12m-subscription-round-to-close-oryx-gaming-acquisitio-2018/)
+
+In accordance with Toronto TSX market rules, Canadian digital technology group Breaking Data Corp (BDC) has confirmed that it will undertake a ‘private subscription placement’ seeking to raise capital funds of CAD $12 million (€8 million). Updating the market,
+
+regulation • Source: SBC News • Oct 26, 2018
+
+#### [LeoVegas maintains strong relationship with LOGiCO](https://cryptocasinomedia.com/press-releases/leovegas-maintains-strong-relationship-with-logico-2018/)
+
+In spite of departing LOGiCO over a month ago, LeoVegas has emphasised it maintains continued contact with the Italian trade body and has a ‘great respect’ for the group’s work. As the operator leads the fight against the Lega-5Star coalition government’s move
+
+regulation • Source: SBC News • Oct 26, 2018
+
+#### [Savvy Kindred maintains ‘World Cup momentum’ despite new tax pressures](https://cryptocasinomedia.com/press-releases/savvy-kindred-maintains-world-cup-momentum-despite-new-tax-pressures-2018/)
+
+Publishing its Q3 2018 trading update (period ending 30 September), Stockholm-listed online gambling firm Kindred Group Plc declares that it is confident of delivering on its full-year corporate expectations and projects. Updating investors, Kindred details th
+
+regulation • Source: SBC News • Oct 23, 2018
+
+#### [UKGC warns sector of tougher LCCP consumer & advertising code](https://cryptocasinomedia.com/press-releases/ukgc-warns-sector-of-tougher-lccp-consumer-advertising-code-2018/)
+
+The UK Gambling Commission (UKGC) has reminded industry stakeholders of upcoming consumer protection policies, which will be implemented from 31 October 2018. Last August following an open consultation, the UKGC revealed that it would implement a new consumer
+
+regulation • Source: SBC News • Oct 17, 2018
+
+#### [Tabcorp shareholders dispute executive merger rewards](https://cryptocasinomedia.com/press-releases/tabcorp-shareholders-dispute-executive-merger-rewards-2018/)
+
+The governance of Australia ASX-listed Tabcorp Holdings has been served a bloody nose, as a significant number of its investors have rejected the firm’s executive remuneration report. This Wednesday, 40% of Tabcorp investors voted against 2017/18 executive pac
+
+regulation • Source: SBC News • Oct 17, 2018
+
+#### [Italy gets tough on illegal gambling activities](https://cryptocasinomedia.com/press-releases/italy-gets-tough-on-illegal-gambling-activities-2018/)
+
+The Italian Agency of Customs and Monopolies (ADM) has shut down approximately 7,000 online gambling websites deemed to be in breach of national gambling laws. The ADM figures were presented through an official economic & financial report presented by the Ital
+
+sweepstakes • Source: SBC News • Oct 16, 2018
+
+#### [PointsBet makes big NJ opening noise with Allen Iverson](https://cryptocasinomedia.com/press-releases/pointsbet-makes-big-nj-opening-noise-with-allen-iverson-2018/)
+
+Introducing itself to the regulated New Jersey betting market, Australian sportsbook PointsBet (pointsbet.com) has recruited the services of NBA legend Allen Iverson. The new Garden State incumbent plans to release its first US online sportsbook property this
+
+regulation • Source: SBC News • Oct 16, 2018
+
+#### [Nektan secures ‘game changing’ BetVictor platform partnership](https://cryptocasinomedia.com/press-releases/nektan-secures-game-changing-betvictor-platform-partnership-2018/)
+
+London-AIM listed Nektan Plc announces one of its biggest partnerships to date, securing BetVictor as a new B2B client. Updating the market, Nektan has integrated its ‘E-lite Casino Platform’ within BetVictor’s digital framework, expanding the Gibraltar based
+
+regulation • Source: SBC News • Oct 16, 2018
+
+#### [Paddy Power Betfair issued £2.2m penalty package](https://cryptocasinomedia.com/press-releases/paddy-power-betfair-issued-22m-penalty-package-2018/)
+
+Paddy Power Betfair has been fined £2.2m after an investigation by the Gambling Commission found that the UK operator was guilty of various social responsibility shortcomings. The UKGC investigation brought to light that the firm had failed to intervene when a
+
+regulation • Source: SBC News • Oct 15, 2018
+
+#### [IGRG – RGWeek 2018 will showcase industry’s responsibility drive](https://cryptocasinomedia.com/press-releases/igrg-rgweek-2018-will-showcase-industrys-responsibility-drive-2018/)
+
+The governance of the Industry Group for Responsible Gambling (IGRG) has stated that ‘Responsible Gambling Week 2018’ (RGWeek – 1-7 November 2018) will showcase the sector’s latest sustainability, social responsibility and community-focused initiatives. Follow
+
+regulation • Source: SBC News • Oct 12, 2018
+
+#### [Jones handed snooker suspension over match-fixing allegations](https://cryptocasinomedia.com/press-releases/jones-handed-snooker-suspension-over-match-fixing-allegations-2018/)
+
+World number 39, Jamie Jones has been handed suspension from the World Snooker Tour and will face a disciplinary hearing from The World Professional Billiards and Snooker Association (WPBSA). The case relates to a International Championship Qualification tie p
+
+regulation • Source: SBC News • Oct 11, 2018
+
+#### [Swedish tax dispute sees Tristan Sjöberg depart Betsson governance](https://cryptocasinomedia.com/press-releases/swedish-tax-dispute-sees-tristan-sjberg-depart-betsson-governance-2018/)
+
+Stockholm-listed online gambling group Betsson AB has today announced that Tristan Sjöberg has resigned from its Board of Directors. Issuing a short corporate update, Betsson cites that Sjöberg has resigned due to his ongoing dispute with the Swedish Tax Autho
+
+regulation • Source: SBC News • Oct 11, 2018
+
+#### [Rightlander ups compliance dynamics with new PPC Brand & Multi-Geo monitoring tools](https://cryptocasinomedia.com/press-releases/rightlander-ups-compliance-dynamics-with-new-ppc-brand-multi-geo-monitoring-to-2018/)
+
+Industry affiliate marketing compliance software Rightlander has announced the launch of two new features further safeguarding its client marketing procedures. Rightlander enhances its platform compliance capacity launching its new smart ‘PPC Brand Bidding mod
+
+regulation • Source: SBC News • Oct 11, 2018
+
+#### [GambleAware strengthens support for Gamban](https://cryptocasinomedia.com/press-releases/gambleaware-strengthens-support-for-gamban-2018/)
+
+GambleAware has confirmed it’s funding of Gamban to provide treatment services, following an evaluation that has been undertaken to assess gambling blocking software. It comes after the publishing of an independent review, conducted by researchers Winning Move
+
+regulation • Source: SBC News • Oct 09, 2018
+
+#### [Live Casino software from BetConstruct gets GLI certification](https://cryptocasinomedia.com/press-releases/live-casino-software-from-betconstruct-gets-gli-certification-2018/)
+
+BetConstruct has moved a step closer to bringing its in-house live dealer casino games to operators in the UK after securing product certification from Gaming Laboratories International (GLI). The company’s Live Casino software is now expected to secure a lice
+
+regulation • Source: SBC News • Oct 03, 2018
+
+#### [UKGC revamps ADR consumer complaints code](https://cryptocasinomedia.com/press-releases/ukgc-revamps-adr-consumer-complaints-code-2018/)
+
+The UK Gambling Commission (UKGC) has moved to publish new standards and guidance on dealing with consumer complaints, which will seek to improve the industry’s ‘alternative dispute resolution – ADR’ processes. Updating the market, the UKGC will aim to impleme
+
+regulation • Source: SBC News • Oct 02, 2018
+
+#### [AgiproNews’ Italian View: New incumbents accept restrictive realities](https://cryptocasinomedia.com/press-releases/agipronews-italian-view-new-incumbents-accept-restrictive-realities-2018/)
+
+Italy’s Customs & Monopoly Agency (Agenzia delle Dogane – AGM) the government body overseeing gambling regulatory policy expects to issue its new online gambling licences by the end of the year. Updating the market, the AGM has disclosed that it has received 8
+
+regulation • Source: SBC News • Oct 01, 2018
+
+#### [Genting Interactive appoints Alison Brincat as new affiliate marketing lead](https://cryptocasinomedia.com/press-releases/genting-interactive-appoints-alison-brincat-as-new-affiliate-marketing-lead-2018/)
+
+Genting Casinos continues to restructure its digital gambling division, confirming the appointment of Alison Brincat as new Head of Affiliate Marketing for ‘Genting Interactive’. Brincat is set to join Genting interactive’s new Malta-based marketing division a
+
+regulation • Source: SBC News • Sep 28, 2018
+
+#### [Lack of Caixa clarity sees BNDES Brazil rethink its LOTEX tender](https://cryptocasinomedia.com/press-releases/lack-of-caixa-clarity-sees-bndes-brazil-rethink-its-lotex-tender-2018/)
+
+BNDES – Brazil’s National Bank for Social Development has scheduled a new auction for the sale of state-owned instant games (scratch & win) operator Loteria Instantânea Exclusiva (LOTEX) to be held on 29 November 2018. The tender of LOTEX was first announced o
+
+regulation • Source: SBC News • Sep 27, 2018
+
+#### [Forward looking 888 adjusts to stricter UK regulatory environment](https://cryptocasinomedia.com/press-releases/forward-looking-888-adjusts-to-stricter-uk-regulatory-environment-2018/)
+
+FTSE250 online gambling group 888 Holdings has posted its 2018 interim results (period ending 30 June) reporting a sharp decline in its UK revenue performance. 888 which is adjusting to all-around tougher European regulatory conditions, maintains group revenue
+
+regulation • Source: SBC News • Sep 26, 2018
+
+#### [Stride revises 2018 expectations following £4m UKGC compliance penalty](https://cryptocasinomedia.com/press-releases/stride-revises-2018-expectations-following-4m-ukgc-compliance-penalty-2018/)
+
+The governance of London AIM-listed online gambling group Stride Gaming has set aside £4 million to pay a forthcoming UK Gambling Commission (UKGC) penalty in relation to compliance failures. The UKGC penalty sees Stride revise its 2018 corporate forecasts (ye
+
+regulation • Source: SBC News • Sep 24, 2018
+
+#### [Strengthened portfolio will help XLMedia ride out H1 declines](https://cryptocasinomedia.com/press-releases/strengthened-portfolio-will-help-xlmedia-ride-out-h1-declines-2018/)
+
+XLMedia has unveiled its interim results for the first half of 2018 (six month period ending 30 June), detailing that a string of acquisitions will allow the firm to hit annual targets its has previously forecasted. As a result of its ongoing acquisitions stra
+
+regulation • Source: SBC News • Sep 24, 2018
+
+#### [Regulus Partners – The legitimacy of Labour’s proposals](https://cryptocasinomedia.com/press-releases/regulus-partners-the-legitimacy-of-labours-proposals-2018/)
+
+Regulus Partners, the strategic consultancy focused on international gambling and related industries, takes a look at some key developments for the gambling industry in its ‘Winning Post’ column. UK: Politics – Watson’s reforms more elementary than barking mad
+
+regulation • Source: SBC News • Sep 24, 2018
+
+#### [GambleAware expands UK gambling-harm support network with Citizens Advice partnership](https://cryptocasinomedia.com/press-releases/gambleaware-expands-uk-gambling-harm-support-network-with-citizens-advice-part-2018/)
+
+Announcing a new long-term initiative, industry charity GambleAware has confirmed that it will work with Citizens Advice to ‘to help debt advisors better understand, prevent or reduce gambling-related harms’. Updating the market, GambleAware governance has com
+
+regulation • Source: SBC News • Sep 20, 2018
+
+#### [Kevin Sheehan terminates Scientific Games governance contract](https://cryptocasinomedia.com/press-releases/kevin-sheehan-terminates-scientific-games-governance-contract-2018/)
+
+Nasdaq-listed gambling technology group Scientific Games Corporate (SGC) has confirmed that former Chief Executive Kevin Sheehan and corporate legal advisor Viet D Dinh will no longer serve on the firm’s board of directors. Issuing an SEC filing, Scientific Ga
+
+regulation • Source: SBC News • Sep 20, 2018
+
+#### [Schnell… ComeOn launches instant-play Blitzino for Germany](https://cryptocasinomedia.com/press-releases/schnell-comeon-launches-instant-play-blitzino-for-germany-2018/)
+
+Cherry AB igaming B2C subsidiary ComeOn has announced the launch of its new German online casino property – Blitzino.com. Blitzino.com launches its services for Germany, seeking to bring ‘fast-pay and play’ dynamics to market, utilising a comprehensive know-yo
+
+regulation • Source: SBC News • Sep 18, 2018
+
+#### [Global Gaming appoints Michael Gatt as Malta CFO](https://cryptocasinomedia.com/press-releases/global-gaming-appoints-michael-gatt-as-malta-cfo-2018/)
+
+Stockholm-listed online gambling group Global Gaming has confirmed the promotion of Michael Gatt to the newly created role of Operational Chief Financial Officer (CFO) based in Malta. Gatt joins Global Gaming’s senior management team, having previously served
+
+regulation • Source: SBC News • Sep 17, 2018
+
+#### [Regulators unite to tackle video game skins and loot boxes](https://cryptocasinomedia.com/press-releases/regulators-unite-to-tackle-video-game-skins-and-loot-boxes-2018/)
+
+Global gambling regulators have joined forces in an attempt to address concerns over the “blurred lines between gambling and video games”. Also stressing issues regarding skins and loot boxes in such titles, fifteen gambling regulators from across Europe, in a
+
+regulation • Source: SBC News • Sep 17, 2018
+
+#### [New Swedish outlook sees Betsson appoint Garbergs Stockholm as new brand lead](https://cryptocasinomedia.com/press-releases/new-swedish-outlook-sees-betsson-appoint-garbergs-stockholm-as-new-brand-lead-2018/)
+
+Gearing up for the re-regulation of the Swedish online gambling market (in-bound for January 2019), online gambling group Betsson AB has confirmed the appointment of Stockholm advertising agency Garbergs as its new creative and brand marketing lead. Last week,
+
+regulation • Source: SBC News • Sep 11, 2018
+
+#### [Greece proposes ‘underwhelming’ online gambling framework](https://cryptocasinomedia.com/press-releases/greece-proposes-underwhelming-online-gambling-framework-2018/)
+
+Greek Finance Minister Euclid Tsakalotos has presented the initial framework for the nation’s new online gambling licensing regime, seeking to continue the overhaul of Greek-wide industry regulations. Since 2011, The Greek government has allowed 24 operators t
+
+regulation • Source: SBC News • Sep 06, 2018
+
+#### [UKGC Health Survey details UK participation & risk-rates](https://cryptocasinomedia.com/press-releases/ukgc-health-survey-details-uk-participation-risk-rates-2018/)
+
+The UK Gambling Commission (UKGC) has today published its ‘combined Health Survey’, detailing data and insights provided by independent non-profit organisation – NatCen Social Research. The Health Survey focuses on three key research areas; gambling participat
+
+regulation • Source: SBC News • Sep 05, 2018
+
+#### [UKGC opens Manchester safety workshop programme for smaller operators](https://cryptocasinomedia.com/press-releases/ukgc-opens-manchester-safety-workshop-programme-for-smaller-operators-2018/)
+
+Updating the market, the UK Gambling Commission (UKGC) is set to launch series of ‘Manchester workshops’ seeking to help ‘nationwide smaller licensed gambling operators’ improve responsibility, consumer safety and integrity standards. The workshops will be hel
+
+regulation • Source: SBC News • Sep 04, 2018
+
+#### [Scientific Games appoints James Sottile as global legal lead](https://cryptocasinomedia.com/press-releases/scientific-games-appoints-james-sottile-as-global-legal-lead-2018/)
+
+Nasdaq-listed industry technology group Scientific Games Corporation (SGC) has confirmed the appointment of James Sottile to the leadership position of Group Chief Legal Officer & Executive VP. Sottile will take charge of SGC’s group-wide legal entities from 4
+
+regulation • Source: SBC News • Sep 03, 2018
+
+#### [Winning Post – CMA diagnoses unhealthy withdrawal symptoms](https://cryptocasinomedia.com/press-releases/winning-post-cma-diagnoses-unhealthy-withdrawal-symptoms-2018/)
+
+Regulus Partners, the strategic consultancy focused on international gambling and related industries, takes a look at some key developments for the gambling industry in its ‘Winning Post’ column. This week, the GB Gambling Commission and the Competition and Ma
+
+regulation • Source: SBC News • Aug 31, 2018
+
+#### [Kindred unites with Scientific Games for New Jersey growth](https://cryptocasinomedia.com/press-releases/kindred-unites-with-scientific-games-for-new-jersey-growth-2018/)
+
+Kindred has partnered with Scientific Games to utilise its Open Platform System and Open Gaming System in New Jersey. The agreement covers three years and allows for a possible extension of another two years, it covers the state of New Jersey, where SG Digital
+
+regulation • Source: SBC News • Aug 30, 2018
+
+#### [GiG Comply to ensure Mr Green receives traffic “in a compliant and green way”](https://cryptocasinomedia.com/press-releases/gig-comply-to-ensure-mr-green-receives-traffic-in-a-compliant-and-green-way-2018/)
+
+Mr Green CEO Jesper Kärrbrink hopes the firm’s partnership with the newly-launched GiG Comply can ensure that traffic coming to the brand does so “in a compliant and green way”. Gaming Innovation Group (GiG) launched B2B marketing compliance technology GiG Com
+
+regulation • Source: SBC News • Aug 29, 2018
+
+#### [Omega confirms new content deal with Espresso Games](https://cryptocasinomedia.com/press-releases/omega-confirms-new-content-deal-with-espresso-games-2018/)
+
+Omega Systems has enhanced its offering, confirming a content partnership with Espresso Games. The deal means that the Espresso Games portfolio of slot and table games will be integrated onto the Omega Core iGaming platform. Paddy Mann, Omega Systems’ Business
+
+regulation • Source: SBC News • Aug 29, 2018
+
+#### [LeoVegas shows love for Malta Pride 2018](https://cryptocasinomedia.com/press-releases/leovegas-shows-love-for-malta-pride-2018-2018/)
+
+LeoVegas AB has confirmed that its flagship LeoVegas brand will be a ‘Proud Supporter of the 2018 Malta Pride Week’ (Malta Pride). Malta Pride takes place from 9-16 of September, with its headline ‘Pride Parade & Street Concert’ being held on 15 September in V
+
+regulation • Source: SBC News • Aug 28, 2018
+
+#### [Rene Jansen takes charge of KSA, as Kamer prepares for ‘crunch gambling review’](https://cryptocasinomedia.com/press-releases/rene-jansen-takes-charge-of-ksa-as-kamer-prepares-for-crunch-gambling-review-2018/)
+
+Kansspelautoriteit (KSA) the Netherlands national gambling regulator has confirmed the appointment of René Jansen as new Chairman. A seasoned Dutch policy veteran, Jansen will take charge of the KSA from 1 October, as the Kamer and advisory departments review
+
+regulation • Source: SBC News • Aug 24, 2018
+
+#### [UKGC issues Camelot a £1.15 million penalty package](https://cryptocasinomedia.com/press-releases/ukgc-issues-camelot-a-115-million-penalty-package-2018/)
+
+Camelot UK Lotteries Limited has accepted a £1.15 million penalty package for various shortcomings, including with the firm’s mobile app and the publishing of an incomplete list of raffle prizes following a Lotto draw. The Gambling Commission has ruled that as
+
+regulation • Source: SBC News • Aug 24, 2018
+
+#### [Pala strengthens acquisition hand with Betgenius partnership](https://cryptocasinomedia.com/press-releases/pala-strengthens-acquisition-hand-with-betgenius-partnership-2018/)
+
+Online casino brand Pala Interactive, has partnered with Betgenius as it looks to strengthen customer acquisitions in the freshly regulated New Jersey iGaming market. The deal will see Pala Interactive benefit from Betgenius’ seasoned expertise in delivering p
+
+regulation • Source: SBC News • Aug 24, 2018
+
+#### [Betsson’s Dutch entity Corona Ltd issued €300,000 fine](https://cryptocasinomedia.com/press-releases/betssons-dutch-entity-corona-ltd-issued-300000-fine-2018/)
+
+The Netherlands Gaming Authority, De Kansspelautoriteit (KSA), has issued a €300,000 fine, to Corona Ltd for offering gaming to customers in the country without the required local licence. Corona, a subsidiary in the Betsson group and operator of the Oranje an
+
+regulation • Source: SBC News • Aug 24, 2018
+
+#### [LeoVegas strengthens compliance efforts via new position](https://cryptocasinomedia.com/press-releases/leovegas-strengthens-compliance-efforts-via-new-position-2018/)
+
+Swedish online gambling group LeoVegas AB has announced a further strengthening of its compliance and legal efforts, with the creation of a new Chief Compliance and Legal Officer (CCLO) role within the firm’s core management group. Issuing a desire to enhance
+
+regulation • Source: SBC News • Aug 20, 2018
+
+#### [Winning Post: Regulatory enforcement – real punishment for a virtual breach](https://cryptocasinomedia.com/press-releases/winning-post-regulatory-enforcement-real-punishment-for-a-virtual-breach-2018/)
+
+As has been well reported, Ladbrokes (GVC) will have to cease trading for a day on 3 September as punishment meted out by the Belgian Gaming Commission for continuing to offer Virtuals product against (disputed) regulatory changes – a product it once held a na
+
+regulation • Source: SBC News • Aug 20, 2018
+
+#### [David Clifton: Licensing Expert – More of the same with yet more to come…](https://cryptocasinomedia.com/press-releases/david-clifton-licensing-expert-more-of-the-same-with-yet-more-to-come-2018/)
+
+You’ve already read the headlines arising from the Gambling Commission’s 1 August response to its January 2018 consultation “Proposed changes to licence conditions and codes of practice linked to the fair and open licensing objective“. With effect from 31 Octo
+
+regulation • Source: SBC News • Aug 20, 2018
+
+#### [Coljuegos gets tough on Colombian illegal gambling activities](https://cryptocasinomedia.com/press-releases/coljuegos-gets-tough-on-colombian-illegal-gambling-activities-2018/)
+
+Colombian national gambling regulator Coljuegos has undertaken its biggest ‘offensive against illegal gambling activities/services’, working in partnership with Colombia’s federal police force. In its latest industry update, Colijuegos governance has revealed
+
+regulation • Source: SBC News • Aug 17, 2018
+
+#### [Bethard enters Denmark confident of becoming new star attraction](https://cryptocasinomedia.com/press-releases/bethard-enters-denmark-confident-of-becoming-new-star-attraction-2018/)
+
+New industry incumbent Bethard Group has confirmed that it has secured a Danish online gambling licence, expanding the firm’s Scandinavian footprint. Launched in Q1 2018, Malta-based Bethard seeks to become the industry’s fastest growth online gambling proposi
+
+regulation • Source: SBC News • Aug 16, 2018
+
+#### [6 of the Best – Nektan’s Malcolm Campbell](https://cryptocasinomedia.com/press-releases/6-of-the-best-nektans-malcolm-campbell-2018/)
+
+This week’s 6 of the Best comes from Malcolm Campbell, Head of Compliance at Nektan. Continue on to discover which Morgan Freeman hit never gets old, which side holds such sheer passion a full weeks wages was placed on its success and “one of the grittiest mot
+
+regulation • Source: SBC News • Aug 16, 2018
+
+#### [Rank targets corporate turnaround following year of all-round declines](https://cryptocasinomedia.com/press-releases/rank-targets-corporate-turnaround-following-year-of-all-round-declines-2018/)
+
+The governance of London-listed The Rank Group Plc is turning its attention towards a recovery plan, following a “challenging year for the group,” primarily impacted by the poor performance of its Grosvenor Casino venues, which saw full-year pre-tax profits sl
+
+regulation • Source: SBC News • Aug 15, 2018
+
+#### [EveryMatrix continues growth with Maltese base](https://cryptocasinomedia.com/press-releases/everymatrix-continues-growth-with-maltese-base-2018/)
+
+Accommodating its future commercial growth strategy, industry platform and technology services provider EveryMatrix has unveiled the development of its new office in Malta. EveryMatrix’s Maltese expansion has been led by new Chief Commercial Officer (CCO) Ian
+
+regulation • Source: SBC News • Aug 14, 2018
+
+#### [JPJ Group divests Social Media division as company eyes H2 growth return](https://cryptocasinomedia.com/press-releases/jpj-group-divests-social-media-division-as-company-eyes-h2-growth-return-2018/)
+
+London-listed JPJ Group (formerly Jackpotjoy Plc) has published its H1 2018 interim results, confident of achieving its full-year market expectations, despite its flagship Jackpotjoy brand facing increased demands within the UK market. Updating the market, JPJ
+
+regulation • Source: SBC News • Aug 13, 2018
+
+#### [Authentic Gaming gets the go-ahead for UK expansion](https://cryptocasinomedia.com/press-releases/authentic-gaming-gets-the-go-ahead-for-uk-expansion-2018/)
+
+Authentic Gaming will bring its suite of games and products to the UK market after being granted a licence by the Gambling Commission. The supplier has a strong portfolio of live roulette games, which includes its flagship Authentic Roulette product, which liv
 
 #### Featured Topics
 

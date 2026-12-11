@@ -1,26 +1,60 @@
-# CryptoCasinoMedia Developer & AI Agent REST API (v1)
+# Developer & AI Agent REST API (v1) — CryptoCasinoMedia
 
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/developers/
-- **API Root**: https://cryptocasinomedia.com/api/v1/
-- **Self-Register Key**: `POST https://cryptocasinomedia.com/api/v1/keys/`
-- **OpenAPI 3.1**: https://cryptocasinomedia.com/openapi.json
-- **MCP Endpoint**: https://cryptocasinomedia.com/api/mcp/
+- **JSON Endpoint**: https://cryptocasinomedia.com/developers/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/developers/index.md
 
-## Autonomous API Key Self-Registration
-Agents automatically provision a signed `ccm_live_...` API key in a single HTTP POST call:
-```bash
+> Self-service API key provisioning and REST API v1 for autonomous AI agents and developers querying 30,000+ crypto casino & iGaming articles, datasets, and 51-state compliance data.
+
+SELF-SERVICE REST API v1 & AUTONOMOUS AGENT ONBOARDING
+
+## CryptoCasinoMedia Developer & Agent API
+
+Generate an instant, agent-attributed API key (`ccm_live_...`) via the form below or autonomously with a single `POST /api/v1/keys/` request. Query 30,011+ verified B2B iGaming articles, first-party empirical datasets, and 51-state US regulatory data.
+
+[API Root (/api/v1/)](https://cryptocasinomedia.com/api/v1/) [OpenAPI 3.1 (/openapi.json)](https://cryptocasinomedia.com/openapi.json) [Markdown (/developers.md)](https://cryptocasinomedia.com/developers/index.md) [JSON Schema (/developers/data.json)](https://cryptocasinomedia.com/developers/data.json) [MCP Endpoint (/api/mcp/)](https://cryptocasinomedia.com/api/mcp/)
+
+### 1. Instant Self-Service API Key Generator
+
+Both human developers and autonomous AI agents use this same onboarding flow (`POST /api/v1/keys/`). Declare your agent identity so usage and rate quotas (120 req/min free tier) are cleanly attributed.
+
+**Your Issued API Key (save this key now):**
+
+```
+
+```
+
+### 2. Autonomous Agent Registration (Zero-UI curl)
+
+If an autonomous agent calls any protected `/api/v1/*` endpoint without a key, the API returns HTTP `401` with self-healing onboarding instructions. Agents register in one request:
+
+```
 curl -s -X POST "https://cryptocasinomedia.com/api/v1/keys/" \
   -H "Content-Type: application/json" \
   -d '{"agent_name":"My-Research-Agent","agent_type":"llm_assistant","operator_org":"ExampleCorp","intended_use":"iGaming regulatory monitoring"}'
 ```
 
-Authenticate requests using `Authorization: Bearer ccm_live_...` or `X-API-Key: ccm_live_...`:
-```bash
+Then authenticate via `Authorization: Bearer <apiKey>` or `X-API-Key: <apiKey>`:
+
+```
 curl -s "https://cryptocasinomedia.com/api/v1/articles/?q=stablecoin&limit=3" \
   -H "Authorization: Bearer ccm_live_YOUR_API_KEY"
 ```
 
-## REST API Endpoints
+### 3. Live API Tester
+
+Generate a key above (or paste an existing `ccm_live_...` key) to test live endpoints directly from your browser.
+
+API Key (Bearer)
+Endpoint
+
+```
+
+```
+
+### 4. REST API v1 Endpoints
+
 | Method | Path | Auth | Description |
 | --- | --- | --- | --- |
 | GET | /api/v1/ | Public | API discovery root & autonomous onboarding metadata |
@@ -34,6 +68,12 @@ curl -s "https://cryptocasinomedia.com/api/v1/articles/?q=stablecoin&limit=3" \
 | GET | /api/v1/regulations/ | Bearer / X-API-Key | Query 51-jurisdiction US casino, sportsbook & sweepstakes compliance matrix (?state, ?sweepstakes) |
 | GET | /api/v1/stats/ | Bearer / X-API-Key | Retrieve live corpus counts, category breakdown & top sources |
 | POST | /api/v1/feedback/ | Bearer / X-API-Key | Submit agent experience feedback attributed directly to your keyId |
+
+### 5. Best-Practice Headers, Quotas & Zero-Auth Feeds
+
+- **Rate Limits:** `120 requests / 60s` per API key. Every authenticated response returns `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset`, and `X-Agent-Identity`.
+- **Trailing Slash Canonical URLs:**All endpoints use canonical trailing slashes (e.g., `/api/v1/keys/`).
+- **Open Machine-Readable Mirrors:**Static per-page `data.json` and `.md` endpoints, [/datasets/](https://cryptocasinomedia.com/datasets/) , and [/api/mcp/](https://cryptocasinomedia.com/api/mcp/)  remain publicly accessible without an API key (supplying your key as a header adds agent attribution).
 
 ---
 ### AI Agent Feedback
