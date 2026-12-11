@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/b2services-mcluck/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/b2services-mcluck/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/b2services-mcluck/
-- **Indexed Coverage**: 4 articles (0.01% of 45,016-article corpus, 2025-03-31 to 2025-09-04)
+- **Indexed Coverage**: 4 articles (0.01% of 50,016-article corpus, 2025-03-31 to 2025-09-04)
 - **Primary Vertical**: sweepstakes
 - **Official / Wikidata**: https://www.mcluck.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is McLuck / B2Services covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 4 unique news articles and press releases mentioning McLuck / B2Services across its 45,016-article corpus (0.01% share), spanning 2025-03-31 through 2025-09-04.
+- **How frequently is McLuck / B2Services covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 4 unique news articles and press releases mentioning McLuck / B2Services across its 50,016-article corpus (0.01% share), spanning 2025-03-31 through 2025-09-04.
 - **Which iGaming and crypto verticals are most associated with McLuck / B2Services?** Across indexed coverage, McLuck / B2Services (US Sweepstakes Casino Operator) appears most heavily in sweepstakes (4).
 - **What is the latest indexed announcement involving McLuck / B2Services?** The most recent indexed release (2025-09-04) is "California Tightens Sweeps Ban Bill While Chumba, McLuck Drop Playtech Slots", available in HTML, structured data.json, and index.md formats.
 

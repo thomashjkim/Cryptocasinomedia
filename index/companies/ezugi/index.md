@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ezugi/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ezugi/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ezugi/
-- **Indexed Coverage**: 14 articles (0.03% of 45,016-article corpus, 2020-06-03 to 2026-03-17)
+- **Indexed Coverage**: 14 articles (0.03% of 50,016-article corpus, 2020-06-03 to 2026-03-17)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://ezugi.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ezugi covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Ezugi across its 45,016-article corpus (0.03% share), spanning 2020-06-03 through 2026-03-17.
+- **How frequently is Ezugi covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Ezugi across its 50,016-article corpus (0.03% share), spanning 2020-06-03 through 2026-03-17.
 - **Which iGaming and crypto verticals are most associated with Ezugi?** Across indexed coverage, Ezugi (Live Dealer Casino Software Provider) appears most heavily in sportsbook (5), crypto-casinos (5), regulation (3).
 - **What is the latest indexed announcement involving Ezugi?** The most recent indexed release (2026-03-17) is "Ezugi and Bally’s Intralot announce UK online casino agreement, with Bally’s-branded EZ Marble Race game leading the field", available in HTML, structured data.json, and index.md formats.
 

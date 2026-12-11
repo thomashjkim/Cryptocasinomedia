@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/circle/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/circle/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/circle/
-- **Indexed Coverage**: 201 articles (0.45% of 45,016-article corpus, 2018-09-26 to 2026-11-30)
+- **Indexed Coverage**: 228 articles (0.46% of 50,016-article corpus, 2018-09-26 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.circle.com, https://www.wikidata.org/wiki/Q19864428
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Circle (USDC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning Circle (USDC) across its 45,016-article corpus (0.45% share), spanning 2018-09-26 through 2026-11-30.
-- **Which iGaming and crypto verticals are most associated with Circle (USDC)?** Across indexed coverage, Circle (USDC) (Regulated Stablecoin & Payment Rail) appears most heavily in payments (167), sportsbook (29), regulation (3).
+- **How frequently is Circle (USDC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 228 unique news articles and press releases mentioning Circle (USDC) across its 50,016-article corpus (0.46% share), spanning 2018-09-26 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Circle (USDC)?** Across indexed coverage, Circle (USDC) (Regulated Stablecoin & Payment Rail) appears most heavily in payments (191), sportsbook (32), regulation (3).
 - **What is the latest indexed announcement involving Circle (USDC)?** The most recent indexed release (2026-11-30) is "Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 167 | 83.1% |
-| sportsbook | 29 | 14.4% |
-| regulation | 3 | 1.5% |
-| crypto-casinos | 2 | 1.0% |
+| payments | 191 | 83.8% |
+| sportsbook | 32 | 14.0% |
+| regulation | 3 | 1.3% |
+| crypto-casinos | 2 | 0.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2023-Q4 | 8 |
 | 2023-Q3 | 1 |
 
-## Latest Indexed Releases (Top 20 of 201)
+## Latest Indexed Releases (Top 20 of 228)
 - [Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/index.md)
 - [Tether commits $14.5 million to a fintech that uses rival Circle’s USDC for Visa settlement](https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/) (2026-11-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/index.md)
 - [SBI brings Japanese stocks to Solana but investors face a five-day wait to cash out](https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/) (2026-11-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/index.md)

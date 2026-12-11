@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/codere-online/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/codere-online/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/codere-online/
-- **Indexed Coverage**: 98 articles (0.22% of 45,016-article corpus, 2016-07-05 to 2026-11-13)
+- **Indexed Coverage**: 106 articles (0.21% of 50,016-article corpus, 2015-07-02 to 2026-11-13)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.codereonline.com, https://www.wikidata.org/wiki/Q5776042
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Codere Online covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 98 unique news articles and press releases mentioning Codere Online across its 45,016-article corpus (0.22% share), spanning 2016-07-05 through 2026-11-13.
-- **Which iGaming and crypto verticals are most associated with Codere Online?** Across indexed coverage, Codere Online (Spain & LatAm Regulated iGaming Operator) appears most heavily in crypto-casinos (41), sportsbook (35), regulation (20).
+- **How frequently is Codere Online covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Codere Online across its 50,016-article corpus (0.21% share), spanning 2015-07-02 through 2026-11-13.
+- **Which iGaming and crypto verticals are most associated with Codere Online?** Across indexed coverage, Codere Online (Spain & LatAm Regulated iGaming Operator) appears most heavily in crypto-casinos (41), sportsbook (37), regulation (26).
 - **What is the latest indexed announcement involving Codere Online?** The most recent indexed release (2026-11-13) is "Codere Online lifts gaming win 30% on Mexico but flags single-digit Q4 growth", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 41 | 41.8% |
-| sportsbook | 35 | 35.7% |
-| regulation | 20 | 20.4% |
-| payments | 2 | 2.0% |
+| crypto-casinos | 41 | 38.7% |
+| sportsbook | 37 | 34.9% |
+| regulation | 26 | 24.5% |
+| payments | 2 | 1.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q2 | 8 |
 | 2025-Q1 | 7 |
 
-## Latest Indexed Releases (Top 20 of 98)
+## Latest Indexed Releases (Top 20 of 106)
 - [Codere Online lifts gaming win 30% on Mexico but flags single-digit Q4 growth](https://cryptocasinomedia.com/press-releases/codere-online-lifts-gaming-win-30-on-mexico-but-flags-single-digit-q4-growth-2026/) (2026-11-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/codere-online-lifts-gaming-win-30-on-mexico-but-flags-single-digit-q4-growth-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/codere-online-lifts-gaming-win-30-on-mexico-but-flags-single-digit-q4-growth-2026/index.md)
 - [Codere Online CEO cautious despite 30% revenue rise in Q3](https://cryptocasinomedia.com/press-releases/codere-online-ceo-cautious-despite-30-revenue-rise-in-q3-2026/) (2026-11-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/codere-online-ceo-cautious-despite-30-revenue-rise-in-q3-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/codere-online-ceo-cautious-despite-30-revenue-rise-in-q3-2026/index.md)
 - [Codere Online Q3 revenue surges 31% as Sher maintains conservative outlook](https://cryptocasinomedia.com/press-releases/codere-online-q3-revenue-surges-31-as-sher-maintains-conservative-outlook-2026/) (2026-11-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/codere-online-q3-revenue-surges-31-as-sher-maintains-conservative-outlook-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/codere-online-q3-revenue-surges-31-as-sher-maintains-conservative-outlook-2026/index.md)

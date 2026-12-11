@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/pragmatic-play/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pragmatic-play/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/pragmatic-play/
-- **Indexed Coverage**: 180 articles (0.4% of 45,016-article corpus, 2019-01-28 to 2026-11-24)
+- **Indexed Coverage**: 180 articles (0.36% of 50,016-article corpus, 2019-01-28 to 2026-11-24)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.pragmaticplay.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Pragmatic Play covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 180 unique news articles and press releases mentioning Pragmatic Play across its 45,016-article corpus (0.4% share), spanning 2019-01-28 through 2026-11-24.
+- **How frequently is Pragmatic Play covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 180 unique news articles and press releases mentioning Pragmatic Play across its 50,016-article corpus (0.36% share), spanning 2019-01-28 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Pragmatic Play?** Across indexed coverage, Pragmatic Play (iGaming Slots & Live Casino Supplier) appears most heavily in crypto-casinos (106), sportsbook (49), regulation (16).
 - **What is the latest indexed announcement involving Pragmatic Play?** The most recent indexed release (2026-11-24) is "PhilWeb secures exclusive partnership with Pragmatic Play, expanding tech-enabled gaming services in the PH", available in HTML, structured data.json, and index.md formats.
 

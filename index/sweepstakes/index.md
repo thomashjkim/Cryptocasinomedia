@@ -2,8 +2,8 @@
 
 - **Canonical URL**: https://cryptocasinomedia.com/sweepstakes/
 - **JSON Endpoint**: https://cryptocasinomedia.com/sweepstakes/data.json
-- **Indexed Articles in Vertical**: 418 (0.93% of 45,016-article corpus)
-- **Updated**: 2026-12-11T19:58:37Z
+- **Indexed Articles in Vertical**: 425 (0.85% of 50,016-article corpus)
+- **Updated**: 2026-12-11T23:42:03Z
 
 ## Recent Monthly Coverage Velocity
 | Month | Indexed Articles |
@@ -18,7 +18,7 @@
 ## Tracked Companies & Entities
 - [VGW (Chumba / Luckyland)](https://cryptocasinomedia.com/companies/vgw-holdings/) (53 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/vgw-holdings/data.json)
 - [Stake](https://cryptocasinomedia.com/companies/stake/) (6 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/stake/data.json)
-- [High 5 Games / Casino](https://cryptocasinomedia.com/companies/high-5-casino/) (12 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/high-5-casino/data.json)
+- [High 5 Games / Casino](https://cryptocasinomedia.com/companies/high-5-casino/) (13 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/high-5-casino/data.json)
 - [McLuck / B2Services](https://cryptocasinomedia.com/companies/b2services-mcluck/) (4 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/b2services-mcluck/data.json)
 - [Light & Wonder](https://cryptocasinomedia.com/companies/light-and-wonder/) (112 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/light-and-wonder/data.json)
 - [Pragmatic Play](https://cryptocasinomedia.com/companies/pragmatic-play/) (180 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/pragmatic-play/data.json)

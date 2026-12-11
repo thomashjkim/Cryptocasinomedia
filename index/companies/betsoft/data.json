@@ -10,23 +10,27 @@
     "officialUrl": "https://betsoft.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-11T19:58:19Z",
-  "totalCorpusArticles": 45016,
-  "mentionCount": 11,
-  "corpusSharePct": 0.02,
+  "updatedAt": "2026-12-11T23:13:38Z",
+  "totalCorpusArticles": 50016,
+  "mentionCount": 13,
+  "corpusSharePct": 0.03,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "2016-06-16",
+    "oldest": "2015-05-18",
     "latest": "2024-11-18"
   },
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 5
+      "count": 6
     },
     {
       "category": "sportsbook",
       "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 2
     },
     {
       "category": "payments",
@@ -34,10 +38,6 @@
     },
     {
       "category": "sweepstakes",
-      "count": 1
-    },
-    {
-      "category": "regulation",
       "count": 1
     }
   ],
@@ -82,7 +82,7 @@
     },
     {
       "source": "SBC News",
-      "count": 3
+      "count": 5
     },
     {
       "source": "Gambling Insider",
@@ -92,11 +92,11 @@
   "faq": [
     {
       "question": "How frequently is Betsoft Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Betsoft Gaming across its 45,016-article corpus (0.02% share), spanning 2016-06-16 through 2024-11-18."
+      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Betsoft Gaming across its 50,016-article corpus (0.03% share), spanning 2015-05-18 through 2024-11-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Betsoft Gaming?",
-      "answer": "Across indexed coverage, Betsoft Gaming (3D Online Casino Slot Supplier) appears most heavily in crypto-casinos (5), sportsbook (3), payments (1)."
+      "answer": "Across indexed coverage, Betsoft Gaming (3D Online Casino Slot Supplier) appears most heavily in crypto-casinos (6), sportsbook (3), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Betsoft Gaming?",
@@ -213,6 +213,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/betsoft-gaming-announces-partnership-with-126bet-2016/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/betsoft-gaming-announces-partnership-with-126bet-2016/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/betsoft-gaming-announces-partnership-with-126bet-2016/index.md"
+    },
+    {
+      "title": "Get social in Macao with SBC and AGB",
+      "slug": "get-social-in-macao-with-sbc-and-agb-2015",
+      "publishedAt": "2015-11-03T15:19:29Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/get-social-in-macao-with-sbc-and-agb-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/get-social-in-macao-with-sbc-and-agb-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/get-social-in-macao-with-sbc-and-agb-2015/index.md"
+    },
+    {
+      "title": "EveryMatrix, Betsoft, Play’nGo and Inspired support Asian Summer Social",
+      "slug": "everymatrix-betsoft-playngo-and-inspired-support-asian-summer-social-2015",
+      "publishedAt": "2015-05-18T15:06:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/everymatrix-betsoft-playngo-and-inspired-support-asian-summer-social-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-betsoft-playngo-and-inspired-support-asian-summer-social-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-betsoft-playngo-and-inspired-support-asian-summer-social-2015/index.md"
     }
   ]
 }

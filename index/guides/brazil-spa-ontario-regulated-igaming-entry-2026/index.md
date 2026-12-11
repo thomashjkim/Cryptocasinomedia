@@ -3,7 +3,7 @@
 - **Publisher**: CryptoCasinoMedia Research Desk
 - **Canonical URL**: https://cryptocasinomedia.com/guides/brazil-spa-ontario-regulated-igaming-entry-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/guides/brazil-spa-ontario-regulated-igaming-entry-2026/data.json
-- **Updated**: 2026-12-11T19:58:37Z
+- **Updated**: 2026-12-11T23:42:03Z
 
 ## Executive Summary
 Brazil (regulated by the Ministry of Finance's SPA) and Ontario, Canada (regulated by AGCO and iGaming Ontario) represent the two highest-growth newly regulated iGaming markets in the Americas. Both enforce strict local payment, responsible gambling, and technical certification standards.

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/coinbase/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/coinbase/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/coinbase/
-- **Indexed Coverage**: 418 articles (0.93% of 45,016-article corpus, 2018-09-28 to 2026-11-30)
+- **Indexed Coverage**: 490 articles (0.98% of 50,016-article corpus, 2017-10-11 to 2026-11-30)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.coinbase.com, https://www.wikidata.org/wiki/Q16987895
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Coinbase covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 418 unique news articles and press releases mentioning Coinbase across its 45,016-article corpus (0.93% share), spanning 2018-09-28 through 2026-11-30.
-- **Which iGaming and crypto verticals are most associated with Coinbase?** Across indexed coverage, Coinbase (Crypto Exchange & Payment Infrastructure) appears most heavily in sportsbook (410), payments (5), industry (1).
+- **How frequently is Coinbase covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 490 unique news articles and press releases mentioning Coinbase across its 50,016-article corpus (0.98% share), spanning 2017-10-11 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Coinbase?** Across indexed coverage, Coinbase (Crypto Exchange & Payment Infrastructure) appears most heavily in sportsbook (482), payments (5), industry (1).
 - **What is the latest indexed announcement involving Coinbase?** The most recent indexed release (2026-11-30) is "Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 410 | 98.1% |
-| payments | 5 | 1.2% |
+| sportsbook | 482 | 98.4% |
+| payments | 5 | 1.0% |
 | industry | 1 | 0.2% |
 | regulation | 1 | 0.2% |
 | sweepstakes | 1 | 0.2% |
@@ -34,7 +34,7 @@
 | 2024-Q2 | 3 |
 | 2023-Q4 | 26 |
 
-## Latest Indexed Releases (Top 20 of 418)
+## Latest Indexed Releases (Top 20 of 490)
 - [Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag](https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/) (2026-11-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/index.md)
 - [Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell](https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/) (2026-11-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/index.md)
 - [Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?](https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/) (2026-11-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/index.md)

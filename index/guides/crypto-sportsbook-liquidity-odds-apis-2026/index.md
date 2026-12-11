@@ -3,7 +3,7 @@
 - **Publisher**: CryptoCasinoMedia Research Desk
 - **Canonical URL**: https://cryptocasinomedia.com/guides/crypto-sportsbook-liquidity-odds-apis-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/guides/crypto-sportsbook-liquidity-odds-apis-2026/data.json
-- **Updated**: 2026-12-11T19:58:37Z
+- **Updated**: 2026-12-11T23:42:03Z
 
 ## Executive Summary
 Running a profitable crypto sportsbook requires sub-second official odds feeds, automated sharp-bettor profiling, and multi-currency liability hedging. Top B2B providers such as Kambi, Sportradar, Genius Sports, and EveryMatrix supply turnkey pricing and risk engines that integrate directly with crypto wallets.

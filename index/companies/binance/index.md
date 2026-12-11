@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/binance/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/binance/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/binance/
-- **Indexed Coverage**: 756 articles (1.68% of 45,016-article corpus, 2018-09-26 to 2026-11-30)
+- **Indexed Coverage**: 854 articles (1.71% of 50,016-article corpus, 2018-03-03 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.binance.com, https://www.wikidata.org/wiki/Q47528550
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Binance covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 756 unique news articles and press releases mentioning Binance across its 45,016-article corpus (1.68% share), spanning 2018-09-26 through 2026-11-30.
-- **Which iGaming and crypto verticals are most associated with Binance?** Across indexed coverage, Binance (Global Crypto Exchange & Ecosystem) appears most heavily in payments (604), sportsbook (78), regulation (39).
+- **How frequently is Binance covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 854 unique news articles and press releases mentioning Binance across its 50,016-article corpus (1.71% share), spanning 2018-03-03 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Binance?** Across indexed coverage, Binance (Global Crypto Exchange & Ecosystem) appears most heavily in payments (684), sportsbook (89), regulation (43).
 - **What is the latest indexed announcement involving Binance?** The most recent indexed release (2026-11-30) is "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 604 | 79.9% |
-| sportsbook | 78 | 10.3% |
-| regulation | 39 | 5.2% |
-| crypto-casinos | 35 | 4.6% |
+| payments | 684 | 80.1% |
+| sportsbook | 89 | 10.4% |
+| regulation | 43 | 5.0% |
+| crypto-casinos | 38 | 4.4% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2023-Q4 | 45 |
 | 2023-Q3 | 13 |
 
-## Latest Indexed Releases (Top 20 of 756)
+## Latest Indexed Releases (Top 20 of 854)
 - [Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell](https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/) (2026-11-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/index.md)
 - [Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/index.md)
 - [Binance Hackers Have Moved $600M Through THORChain: Report](https://cryptocasinomedia.com/press-releases/binance-hackers-have-moved-600m-through-thorchain-report-2026/) (2026-11-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binance-hackers-have-moved-600m-through-thorchain-report-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binance-hackers-have-moved-600m-through-thorchain-report-2026/index.md)

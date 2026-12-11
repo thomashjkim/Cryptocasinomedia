@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/roobet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/roobet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/roobet/
-- **Indexed Coverage**: 10 articles (0.02% of 45,016-article corpus, 2020-05-21 to 2026-08-11)
+- **Indexed Coverage**: 10 articles (0.02% of 50,016-article corpus, 2020-05-21 to 2026-08-11)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://roobet.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Roobet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Roobet across its 45,016-article corpus (0.02% share), spanning 2020-05-21 through 2026-08-11.
+- **How frequently is Roobet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Roobet across its 50,016-article corpus (0.02% share), spanning 2020-05-21 through 2026-08-11.
 - **Which iGaming and crypto verticals are most associated with Roobet?** Across indexed coverage, Roobet (Crypto Casino & Entertainment Platform) appears most heavily in payments (4), sweepstakes (2), sportsbook (2).
 - **What is the latest indexed announcement involving Roobet?** The most recent indexed release (2026-08-11) is "Roobet Becomes First Major Crypto Casino to Integrate Native Prediction Market for Politics and Pop Culture Events", available in HTML, structured data.json, and index.md formats.
 

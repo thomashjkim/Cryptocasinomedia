@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/prizepicks/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/prizepicks/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/prizepicks/
-- **Indexed Coverage**: 31 articles (0.07% of 45,016-article corpus, 2025-02-03 to 2026-11-19)
+- **Indexed Coverage**: 31 articles (0.06% of 50,016-article corpus, 2025-02-03 to 2026-11-19)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.prizepicks.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is PrizePicks covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 31 unique news articles and press releases mentioning PrizePicks across its 45,016-article corpus (0.07% share), spanning 2025-02-03 through 2026-11-19.
+- **How frequently is PrizePicks covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 31 unique news articles and press releases mentioning PrizePicks across its 50,016-article corpus (0.06% share), spanning 2025-02-03 through 2026-11-19.
 - **Which iGaming and crypto verticals are most associated with PrizePicks?** Across indexed coverage, PrizePicks (Daily Fantasy Sports & Pick'em Operator) appears most heavily in sportsbook (27), regulation (3), crypto-casinos (1).
 - **What is the latest indexed announcement involving PrizePicks?** The most recent indexed release (2026-11-19) is "PrizePicks Awarded Gaming License in Ohio, Expanding Jurisdictional Footprint", available in HTML, structured data.json, and index.md formats.
 

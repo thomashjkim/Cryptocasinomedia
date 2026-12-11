@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/churchill-downs/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/churchill-downs/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/churchill-downs/
-- **Indexed Coverage**: 104 articles (0.23% of 45,016-article corpus, 2016-11-21 to 2026-11-23)
+- **Indexed Coverage**: 106 articles (0.21% of 50,016-article corpus, 2015-07-16 to 2026-11-23)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.churchilldownsincorporated.com, https://www.wikidata.org/wiki/Q5118193
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Churchill Downs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 104 unique news articles and press releases mentioning Churchill Downs across its 45,016-article corpus (0.23% share), spanning 2016-11-21 through 2026-11-23.
-- **Which iGaming and crypto verticals are most associated with Churchill Downs?** Across indexed coverage, Churchill Downs (US Racing, Casino & Historical Gaming Operator) appears most heavily in sportsbook (78), regulation (15), crypto-casinos (10).
+- **How frequently is Churchill Downs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Churchill Downs across its 50,016-article corpus (0.21% share), spanning 2015-07-16 through 2026-11-23.
+- **Which iGaming and crypto verticals are most associated with Churchill Downs?** Across indexed coverage, Churchill Downs (US Racing, Casino & Historical Gaming Operator) appears most heavily in sportsbook (78), regulation (17), crypto-casinos (10).
 - **What is the latest indexed announcement involving Churchill Downs?** The most recent indexed release (2026-11-23) is "Wall Street Bets: Grandstand Limited, Churchill Downs, Bally’s, Genius Sports", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 78 | 75.0% |
-| regulation | 15 | 14.4% |
-| crypto-casinos | 10 | 9.6% |
-| payments | 1 | 1.0% |
+| sportsbook | 78 | 73.6% |
+| regulation | 17 | 16.0% |
+| crypto-casinos | 10 | 9.4% |
+| payments | 1 | 0.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q2 | 2 |
 | 2025-Q1 | 4 |
 
-## Latest Indexed Releases (Top 20 of 104)
+## Latest Indexed Releases (Top 20 of 106)
 - [Wall Street Bets: Grandstand Limited, Churchill Downs, Bally’s, Genius Sports](https://cryptocasinomedia.com/press-releases/wall-street-bets-grandstand-limited-churchill-downs-ballys-genius-sports-2026/) (2026-11-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-grandstand-limited-churchill-downs-ballys-genius-sports-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-grandstand-limited-churchill-downs-ballys-genius-sports-2026/index.md)
 - [Virginia HHRs decline in October](https://cryptocasinomedia.com/press-releases/virginia-hhrs-decline-in-october-2026/) (2026-11-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/virginia-hhrs-decline-in-october-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/virginia-hhrs-decline-in-october-2026/index.md)
 - [Wall Street Bets: Genius Sports, Churchill Downs, Rush Street, Gaming & Leisure Properties, Macau](https://cryptocasinomedia.com/press-releases/wall-street-bets-genius-sports-churchill-downs-rush-street-gaming-leisure-prop-2026/) (2026-11-02 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-genius-sports-churchill-downs-rush-street-gaming-leisure-prop-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-genius-sports-churchill-downs-rush-street-gaming-leisure-prop-2026/index.md)

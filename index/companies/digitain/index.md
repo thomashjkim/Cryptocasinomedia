@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/digitain/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/digitain/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/digitain/
-- **Indexed Coverage**: 82 articles (0.18% of 45,016-article corpus, 2016-05-27 to 2026-10-29)
+- **Indexed Coverage**: 83 articles (0.17% of 50,016-article corpus, 2016-02-03 to 2026-10-29)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.digitain.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Digitain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 82 unique news articles and press releases mentioning Digitain across its 45,016-article corpus (0.18% share), spanning 2016-05-27 through 2026-10-29.
-- **Which iGaming and crypto verticals are most associated with Digitain?** Across indexed coverage, Digitain (Sportsbook & iGaming Platform Supplier) appears most heavily in sportsbook (49), regulation (20), crypto-casinos (13).
+- **How frequently is Digitain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 83 unique news articles and press releases mentioning Digitain across its 50,016-article corpus (0.17% share), spanning 2016-02-03 through 2026-10-29.
+- **Which iGaming and crypto verticals are most associated with Digitain?** Across indexed coverage, Digitain (Sportsbook & iGaming Platform Supplier) appears most heavily in sportsbook (50), regulation (20), crypto-casinos (13).
 - **What is the latest indexed announcement involving Digitain?** The most recent indexed release (2026-10-29) is "Digitain appoints Domenico Mazzola as Head of Sales, Italy", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 49 | 59.8% |
-| regulation | 20 | 24.4% |
-| crypto-casinos | 13 | 15.9% |
+| sportsbook | 50 | 60.2% |
+| regulation | 20 | 24.1% |
+| crypto-casinos | 13 | 15.7% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -32,7 +32,7 @@
 | 2025-Q2 | 2 |
 | 2025-Q1 | 5 |
 
-## Latest Indexed Releases (Top 20 of 82)
+## Latest Indexed Releases (Top 20 of 83)
 - [Digitain appoints Domenico Mazzola as Head of Sales, Italy](https://cryptocasinomedia.com/press-releases/digitain-appoints-domenico-mazzola-as-head-of-sales-italy-2026/) (2026-10-29 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/digitain-appoints-domenico-mazzola-as-head-of-sales-italy-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/digitain-appoints-domenico-mazzola-as-head-of-sales-italy-2026/index.md)
 - [Digitain launches “We Know the Player” concept, putting player understanding at the heart of its brand](https://cryptocasinomedia.com/press-releases/digitain-launches-we-know-the-player-concept-putting-player-understanding-at-t-2026/) (2026-09-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/digitain-launches-we-know-the-player-concept-putting-player-understanding-at-t-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/digitain-launches-we-know-the-player-concept-putting-player-understanding-at-t-2026/index.md)
 - [Digitain partners with SB Software to expand RGS distribution in regulated European markets](https://cryptocasinomedia.com/press-releases/digitain-partners-with-sb-software-to-expand-rgs-distribution-in-regulated-eur-2026/) (2026-09-18 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/digitain-partners-with-sb-software-to-expand-rgs-distribution-in-regulated-eur-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/digitain-partners-with-sb-software-to-expand-rgs-distribution-in-regulated-eur-2026/index.md)

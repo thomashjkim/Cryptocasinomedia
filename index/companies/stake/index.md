@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/stake/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/stake/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/stake/
-- **Indexed Coverage**: 6 articles (0.01% of 45,016-article corpus, 2021-01-20 to 2026-08-11)
+- **Indexed Coverage**: 6 articles (0.01% of 50,016-article corpus, 2021-01-20 to 2026-08-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://stake.com, https://www.wikidata.org/wiki/Q111941279
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 6 unique news articles and press releases mentioning Stake across its 45,016-article corpus (0.01% share), spanning 2021-01-20 through 2026-08-11.
+- **How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 6 unique news articles and press releases mentioning Stake across its 50,016-article corpus (0.01% share), spanning 2021-01-20 through 2026-08-11.
 - **Which iGaming and crypto verticals are most associated with Stake?** Across indexed coverage, Stake (Crypto Casino & Sportsbook) appears most heavily in sportsbook (4), regulation (1), payments (1).
 - **What is the latest indexed announcement involving Stake?** The most recent indexed release (2026-08-11) is "Stake.com Sued in New York Supreme Court Over Alleged Minor Access and Influencer Marketing Violations", available in HTML, structured data.json, and index.md formats.
 

@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/litecoin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/litecoin/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/litecoin/
-- **Indexed Coverage**: 75 articles (0.17% of 45,016-article corpus, 2018-10-14 to 2026-03-20)
+- **Indexed Coverage**: 87 articles (0.17% of 50,016-article corpus, 2017-09-21 to 2026-03-20)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://litecoin.org, https://www.wikidata.org/wiki/Q3325243
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Litecoin (LTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 75 unique news articles and press releases mentioning Litecoin (LTC) across its 45,016-article corpus (0.17% share), spanning 2018-10-14 through 2026-03-20.
-- **Which iGaming and crypto verticals are most associated with Litecoin (LTC)?** Across indexed coverage, Litecoin (LTC) (Fast Low-Fee Crypto Casino Payment Rail) appears most heavily in payments (58), sportsbook (14), crypto-casinos (2).
+- **How frequently is Litecoin (LTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 87 unique news articles and press releases mentioning Litecoin (LTC) across its 50,016-article corpus (0.17% share), spanning 2017-09-21 through 2026-03-20.
+- **Which iGaming and crypto verticals are most associated with Litecoin (LTC)?** Across indexed coverage, Litecoin (LTC) (Fast Low-Fee Crypto Casino Payment Rail) appears most heavily in payments (69), sportsbook (15), crypto-casinos (2).
 - **What is the latest indexed announcement involving Litecoin (LTC)?** The most recent indexed release (2026-03-20) is "Litecoin Founder Regrets Selling Bitcoin at $1,000 as BTC Displaces Gold’s Safe Haven Status", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 58 | 77.3% |
-| sportsbook | 14 | 18.7% |
-| crypto-casinos | 2 | 2.7% |
-| regulation | 1 | 1.3% |
+| payments | 69 | 79.3% |
+| sportsbook | 15 | 17.2% |
+| crypto-casinos | 2 | 2.3% |
+| regulation | 1 | 1.1% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -29,11 +29,11 @@
 | 2023-Q4 | 1 |
 | 2023-Q1 | 4 |
 | 2022-Q4 | 8 |
-| 2022-Q1 | 2 |
-| 2021-Q4 | 4 |
-| 2021-Q3 | 3 |
+| 2022-Q3 | 1 |
+| 2022-Q2 | 7 |
+| 2022-Q1 | 4 |
 
-## Latest Indexed Releases (Top 20 of 75)
+## Latest Indexed Releases (Top 20 of 87)
 - [Litecoin Founder Regrets Selling Bitcoin at $1,000 as BTC Displaces Gold’s Safe Haven Status](https://cryptocasinomedia.com/press-releases/litecoin-founder-regrets-selling-bitcoin-at-1000-as-btc-displaces-golds-safe-h-2026/) (2026-03-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/litecoin-founder-regrets-selling-bitcoin-at-1000-as-btc-displaces-golds-safe-h-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/litecoin-founder-regrets-selling-bitcoin-at-1000-as-btc-displaces-golds-safe-h-2026/index.md)
 - [Coinbase Expands Its Crypto-Backed Lending Product To XRP, Dogecoin, And Cardano](https://cryptocasinomedia.com/press-releases/coinbase-expands-its-crypto-backed-lending-product-to-xrp-dogecoin-and-cardano-2026/) (2026-02-19 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/coinbase-expands-its-crypto-backed-lending-product-to-xrp-dogecoin-and-cardano-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/coinbase-expands-its-crypto-backed-lending-product-to-xrp-dogecoin-and-cardano-2026/index.md)
 - [Small Litecoin (LTC) Fishes Are ‘Jumping Ship,’ Here’s What it Means](https://cryptocasinomedia.com/press-releases/small-litecoin-ltc-fishes-are-jumping-ship-heres-what-it-means-2024/) (2024-08-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/small-litecoin-ltc-fishes-are-jumping-ship-heres-what-it-means-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/small-litecoin-ltc-fishes-are-jumping-ship-heres-what-it-means-2024/index.md)
@@ -51,6 +51,6 @@
 - [The Reasons Why Litecoin (LTC) Surged by Over 30% Hitting 6-Month High](https://cryptocasinomedia.com/press-releases/the-reasons-why-litecoin-ltc-surged-by-over-30-hitting-6-month-high-2022/) (2022-11-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/the-reasons-why-litecoin-ltc-surged-by-over-30-hitting-6-month-high-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-reasons-why-litecoin-ltc-surged-by-over-30-hitting-6-month-high-2022/index.md)
 - [Altcoin Madness: BNB Soars to $300, Litecoin Skyrockets 27% Daily (Market Watch)](https://cryptocasinomedia.com/press-releases/altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022/) (2022-11-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022/index.md)
 - [Litecoin Soars 10%, Bitcoin Sustains $20K (Market Watch)](https://cryptocasinomedia.com/press-releases/litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022/) (2022-11-02 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022/index.md)
-- [Additions to the crypto wallet – Litecoin (LTC), Decentraland (MANA), and FIREPIN Token (FRPN)](https://cryptocasinomedia.com/press-releases/additions-to-the-crypto-wallet-litecoin-ltc-decentraland-mana-and-firepin-toke-2022/) (2022-03-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/additions-to-the-crypto-wallet-litecoin-ltc-decentraland-mana-and-firepin-toke-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/additions-to-the-crypto-wallet-litecoin-ltc-decentraland-mana-and-firepin-toke-2022/index.md)
-- [Can the upcoming MimbleWimble upgrade revive Litecoin’s fortunes?](https://cryptocasinomedia.com/press-releases/can-the-upcoming-mimblewimble-upgrade-revive-litecoins-fortunes-2022/) (2022-01-11 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/can-the-upcoming-mimblewimble-upgrade-revive-litecoins-fortunes-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/can-the-upcoming-mimblewimble-upgrade-revive-litecoins-fortunes-2022/index.md)
-- [Novogratz disses Litecoin on CNBC, does he have a point?](https://cryptocasinomedia.com/press-releases/novogratz-disses-litecoin-on-cnbc-does-he-have-a-point-2021/) (2021-12-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/novogratz-disses-litecoin-on-cnbc-does-he-have-a-point-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/novogratz-disses-litecoin-on-cnbc-does-he-have-a-point-2021/index.md)
+- [Crypto Markets Lost $50B in 2 Days as BTC Slumped Towards $20K (Market Watch)](https://cryptocasinomedia.com/press-releases/crypto-markets-lost-50b-in-2-days-as-btc-slumped-towards-20k-market-watch-2022/) (2022-07-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-markets-lost-50b-in-2-days-as-btc-slumped-towards-20k-market-watch-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-markets-lost-50b-in-2-days-as-btc-slumped-towards-20k-market-watch-2022/index.md)
+- [Litecoin MimbleWimble Delisted by Several Exchanges for Being Too Privacy-Protecting](https://cryptocasinomedia.com/press-releases/litecoin-mimblewimble-delisted-by-several-exchanges-for-being-too-privacy-prot-2022/) (2022-06-13 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/litecoin-mimblewimble-delisted-by-several-exchanges-for-being-too-privacy-prot-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/litecoin-mimblewimble-delisted-by-several-exchanges-for-being-too-privacy-prot-2022/index.md)
+- [Elliptic Announces Support for MimbleWimble on Litecoin](https://cryptocasinomedia.com/press-releases/elliptic-announces-support-for-mimblewimble-on-litecoin-2022/) (2022-05-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/elliptic-announces-support-for-mimblewimble-on-litecoin-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/elliptic-announces-support-for-mimblewimble-on-litecoin-2022/index.md)

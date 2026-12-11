@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/gambling-com-group/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gambling-com-group/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/gambling-com-group/
-- **Indexed Coverage**: 31 articles (0.07% of 45,016-article corpus, 2018-11-29 to 2026-08-14)
+- **Indexed Coverage**: 31 articles (0.06% of 50,016-article corpus, 2018-11-29 to 2026-08-14)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.gambling.com/corporate
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Gambling.com Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 31 unique news articles and press releases mentioning Gambling.com Group across its 45,016-article corpus (0.07% share), spanning 2018-11-29 through 2026-08-14.
+- **How frequently is Gambling.com Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 31 unique news articles and press releases mentioning Gambling.com Group across its 50,016-article corpus (0.06% share), spanning 2018-11-29 through 2026-08-14.
 - **Which iGaming and crypto verticals are most associated with Gambling.com Group?** Across indexed coverage, Gambling.com Group (iGaming Performance Marketing & Media Group) appears most heavily in crypto-casinos (14), sportsbook (13), regulation (3).
 - **What is the latest indexed announcement involving Gambling.com Group?** The most recent indexed release (2026-08-14) is "Grandstand stands by 2026 targets to end Gambling.com profile", available in HTML, structured data.json, and index.md formats.
 

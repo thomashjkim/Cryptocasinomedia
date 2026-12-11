@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/netent/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/netent/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/netent/
-- **Indexed Coverage**: 81 articles (0.18% of 45,016-article corpus, 2016-06-10 to 2025-07-16)
+- **Indexed Coverage**: 99 articles (0.2% of 50,016-article corpus, 2015-04-02 to 2025-07-16)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.netent.com, https://www.wikidata.org/wiki/Q10599581
 
 ## Direct Answers (AEO Summary)
-- **How frequently is NetEnt covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 81 unique news articles and press releases mentioning NetEnt across its 45,016-article corpus (0.18% share), spanning 2016-06-10 through 2025-07-16.
-- **Which iGaming and crypto verticals are most associated with NetEnt?** Across indexed coverage, NetEnt (Online Casino Slot & Table Game Studio) appears most heavily in crypto-casinos (40), regulation (28), sportsbook (11).
+- **How frequently is NetEnt covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning NetEnt across its 50,016-article corpus (0.2% share), spanning 2015-04-02 through 2025-07-16.
+- **Which iGaming and crypto verticals are most associated with NetEnt?** Across indexed coverage, NetEnt (Online Casino Slot & Table Game Studio) appears most heavily in crypto-casinos (43), regulation (36), sportsbook (18).
 - **What is the latest indexed announcement involving NetEnt?** The most recent indexed release (2025-07-16) is "How to Play Starburst: Guide to Slot Paylines, Symbols & Features", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 40 | 49.4% |
-| regulation | 28 | 34.6% |
-| sportsbook | 11 | 13.6% |
-| sweepstakes | 1 | 1.2% |
-| payments | 1 | 1.2% |
+| crypto-casinos | 43 | 43.4% |
+| regulation | 36 | 36.4% |
+| sportsbook | 18 | 18.2% |
+| sweepstakes | 1 | 1.0% |
+| payments | 1 | 1.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2021-Q1 | 1 |
 | 2020-Q4 | 11 |
 
-## Latest Indexed Releases (Top 20 of 81)
+## Latest Indexed Releases (Top 20 of 99)
 - [How to Play Starburst: Guide to Slot Paylines, Symbols & Features](https://cryptocasinomedia.com/press-releases/how-to-play-starburst-guide-to-slot-paylines-symbols-features-2025/) (2025-07-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/how-to-play-starburst-guide-to-slot-paylines-symbols-features-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/how-to-play-starburst-guide-to-slot-paylines-symbols-features-2025/index.md)
 - [Lara Falzon announced as new CEO of Yolo’s B2B brands](https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/) (2025-07-11 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/index.md)
 - [Evolution Partners With Bally’s To Enter Rhode Island Online Casinos](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/) (2025-07-07 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/index.md)

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 - **CSV Download**: https://cryptocasinomedia.com/datasets/data.csv
-- **Methodology**: Direct empirical aggregation of 45,016 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2026-12-11T19:58:03Z).
+- **Methodology**: Direct empirical aggregation of 50,016 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2026-12-11T23:13:18Z).
 
 ## Specialized Benchmark Datasets
 - [Monthly iGaming & Crypto Market Trends](https://cryptocasinomedia.com/datasets/igaming-market-trends/) (`data.json`, `index.md`, `data.csv`)
@@ -21,27 +21,27 @@
 ## Coverage Distribution by Vertical
 | Vertical | Indexed Articles | Share (%) |
 | --- | --- | --- |
-| sportsbook | 16707 | 37.11% |
-| payments | 12233 | 27.17% |
-| crypto-casinos | 8183 | 18.18% |
-| regulation | 7446 | 16.54% |
-| sweepstakes | 418 | 0.93% |
-| press-releases | 25 | 0.06% |
+| sportsbook | 18862 | 37.71% |
+| payments | 14269 | 28.53% |
+| crypto-casinos | 8648 | 17.29% |
+| regulation | 7783 | 15.56% |
+| sweepstakes | 425 | 0.85% |
+| press-releases | 25 | 0.05% |
 | guides | 3 | 0.01% |
 | industry | 1 | 0.0% |
 
 ## Top Primary Wire & Editorial Sources
 | Source | Articles | Share (%) |
 | --- | --- | --- |
-| SBC News | 8906 | 19.78% |
-| CryptoPotato | 5658 | 12.57% |
-| CryptoSlate | 5570 | 12.37% |
-| Focus Gaming News | 5527 | 12.28% |
-| Gambling Insider | 4093 | 9.09% |
-| iGaming Business | 3500 | 7.78% |
-| CasinoBeats | 3279 | 7.28% |
-| CDC Gaming | 2963 | 6.58% |
-| ZyCrypto | 2151 | 4.78% |
-| PR Newswire | 1890 | 4.2% |
-| iGamingFuture | 1150 | 2.55% |
-| PR Newswire / Industry Newsroom | 75 | 0.17% |
+| SBC News | 11323 | 22.64% |
+| CryptoPotato | 8009 | 16.01% |
+| CryptoSlate | 5720 | 11.44% |
+| Focus Gaming News | 5528 | 11.05% |
+| Gambling Insider | 4093 | 8.18% |
+| iGaming Business | 3500 | 7.0% |
+| CasinoBeats | 3279 | 6.56% |
+| CDC Gaming | 3044 | 6.09% |
+| ZyCrypto | 2151 | 4.3% |
+| PR Newswire | 1890 | 3.78% |
+| iGamingFuture | 1150 | 2.3% |
+| PR Newswire / Industry Newsroom | 75 | 0.15% |

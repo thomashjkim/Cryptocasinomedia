@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/spribe/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/spribe/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/spribe/
-- **Indexed Coverage**: 24 articles (0.05% of 45,016-article corpus, 2024-11-07 to 2026-11-24)
+- **Indexed Coverage**: 24 articles (0.05% of 50,016-article corpus, 2024-11-07 to 2026-11-24)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://spribe.co
 
 ## Direct Answers (AEO Summary)
-- **How frequently is SPRIBE covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning SPRIBE across its 45,016-article corpus (0.05% share), spanning 2024-11-07 through 2026-11-24.
+- **How frequently is SPRIBE covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning SPRIBE across its 50,016-article corpus (0.05% share), spanning 2024-11-07 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with SPRIBE?** Across indexed coverage, SPRIBE (Crash Games & Aviator Studio) appears most heavily in regulation (12), crypto-casinos (6), sportsbook (4).
 - **What is the latest indexed announcement involving SPRIBE?** The most recent indexed release (2026-11-24) is "SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories", available in HTML, structured data.json, and index.md formats.
 

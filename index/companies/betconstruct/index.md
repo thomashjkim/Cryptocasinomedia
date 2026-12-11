@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betconstruct/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betconstruct/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betconstruct/
-- **Indexed Coverage**: 196 articles (0.44% of 45,016-article corpus, 2016-05-31 to 2026-11-09)
+- **Indexed Coverage**: 217 articles (0.43% of 50,016-article corpus, 2015-04-29 to 2026-11-09)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.betconstruct.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BetConstruct covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 196 unique news articles and press releases mentioning BetConstruct across its 45,016-article corpus (0.44% share), spanning 2016-05-31 through 2026-11-09.
-- **Which iGaming and crypto verticals are most associated with BetConstruct?** Across indexed coverage, BetConstruct (iGaming & Crypto Sportsbook Platform Provider) appears most heavily in sportsbook (110), crypto-casinos (60), regulation (19).
+- **How frequently is BetConstruct covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 217 unique news articles and press releases mentioning BetConstruct across its 50,016-article corpus (0.43% share), spanning 2015-04-29 through 2026-11-09.
+- **Which iGaming and crypto verticals are most associated with BetConstruct?** Across indexed coverage, BetConstruct (iGaming & Crypto Sportsbook Platform Provider) appears most heavily in sportsbook (129), crypto-casinos (60), regulation (20).
 - **What is the latest indexed announcement involving BetConstruct?** The most recent indexed release (2026-11-09) is "Next stop – Cebu: BetConstruct AI at SPiCE International 2026", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 110 | 56.1% |
-| crypto-casinos | 60 | 30.6% |
-| regulation | 19 | 9.7% |
-| payments | 5 | 2.6% |
-| sweepstakes | 2 | 1.0% |
+| sportsbook | 129 | 59.4% |
+| crypto-casinos | 60 | 27.6% |
+| regulation | 20 | 9.2% |
+| payments | 6 | 2.8% |
+| sweepstakes | 2 | 0.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2025-Q2 | 3 |
 | 2025-Q1 | 5 |
 
-## Latest Indexed Releases (Top 20 of 196)
+## Latest Indexed Releases (Top 20 of 217)
 - [Next stop – Cebu: BetConstruct AI at SPiCE International 2026](https://cryptocasinomedia.com/press-releases/next-stop-cebu-betconstruct-ai-at-spice-international-2026/) (2026-11-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/next-stop-cebu-betconstruct-ai-at-spice-international-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/next-stop-cebu-betconstruct-ai-at-spice-international-2026/index.md)
 - [A guide to AI’s iGaming power with BetConstruct AI](https://cryptocasinomedia.com/press-releases/a-guide-to-ais-igaming-power-with-betconstruct-ai-2026/) (2026-10-27 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/a-guide-to-ais-igaming-power-with-betconstruct-ai-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/a-guide-to-ais-igaming-power-with-betconstruct-ai-2026/index.md)
 - [BetConstruct AI: Brazil chaos will create scars across industry](https://cryptocasinomedia.com/press-releases/betconstruct-ai-brazil-chaos-will-create-scars-across-industry-2026/) (2026-10-19 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/betconstruct-ai-brazil-chaos-will-create-scars-across-industry-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betconstruct-ai-brazil-chaos-will-create-scars-across-industry-2026/index.md)

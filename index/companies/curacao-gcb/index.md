@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/curacao-gcb/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/curacao-gcb/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/curacao-gcb/
-- **Indexed Coverage**: 46 articles (0.1% of 45,016-article corpus, 2016-06-02 to 2026-11-06)
+- **Indexed Coverage**: 49 articles (0.1% of 50,016-article corpus, 2015-10-30 to 2026-11-06)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.gamingcontrolcuracao.org
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Curaçao Gaming Control Board covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 46 unique news articles and press releases mentioning Curaçao Gaming Control Board across its 45,016-article corpus (0.1% share), spanning 2016-06-02 through 2026-11-06.
-- **Which iGaming and crypto verticals are most associated with Curaçao Gaming Control Board?** Across indexed coverage, Curaçao Gaming Control Board (International Crypto Casino Licensing Authority) appears most heavily in regulation (29), sportsbook (12), payments (4).
+- **How frequently is Curaçao Gaming Control Board covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 49 unique news articles and press releases mentioning Curaçao Gaming Control Board across its 50,016-article corpus (0.1% share), spanning 2015-10-30 through 2026-11-06.
+- **Which iGaming and crypto verticals are most associated with Curaçao Gaming Control Board?** Across indexed coverage, Curaçao Gaming Control Board (International Crypto Casino Licensing Authority) appears most heavily in regulation (29), sportsbook (15), payments (4).
 - **What is the latest indexed announcement involving Curaçao Gaming Control Board?** The most recent indexed release (2026-11-06) is "Curaçao court dismisses lawsuit against gambling critic", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| regulation | 29 | 63.0% |
-| sportsbook | 12 | 26.1% |
-| payments | 4 | 8.7% |
-| crypto-casinos | 1 | 2.2% |
+| regulation | 29 | 59.2% |
+| sportsbook | 15 | 30.6% |
+| payments | 4 | 8.2% |
+| crypto-casinos | 1 | 2.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q1 | 3 |
 | 2024-Q4 | 8 |
 
-## Latest Indexed Releases (Top 20 of 46)
+## Latest Indexed Releases (Top 20 of 49)
 - [Curaçao court dismisses lawsuit against gambling critic](https://cryptocasinomedia.com/press-releases/curaao-court-dismisses-lawsuit-against-gambling-critic-2026/) (2026-11-06 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/curaao-court-dismisses-lawsuit-against-gambling-critic-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/curaao-court-dismisses-lawsuit-against-gambling-critic-2026/index.md)
 - [UK Gambling Commission and Curacao Gaming Control Board Sign Cross-Border Regulatory Enforcement Pact](https://cryptocasinomedia.com/press-releases/uk-gambling-commission-and-curacao-gaming-control-board-sign-cross-border-regulatory-enfor-2026/) (2026-10-31 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/uk-gambling-commission-and-curacao-gaming-control-board-sign-cross-border-regulatory-enfor-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/uk-gambling-commission-and-curacao-gaming-control-board-sign-cross-border-regulatory-enfor-2026/index.md)
 - [EU Markets in Crypto-Assets (MiCA) Enforcement Forces Curacao Licensees to Overhaul Licensing Structures](https://cryptocasinomedia.com/press-releases/eu-markets-in-crypto-assets-mica-enforcement-forces-curacao-licensees-to-overhaul-licensin-2026/) (2026-10-27 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/eu-markets-in-crypto-assets-mica-enforcement-forces-curacao-licensees-to-overhaul-licensin-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/eu-markets-in-crypto-assets-mica-enforcement-forces-curacao-licensees-to-overhaul-licensin-2026/index.md)

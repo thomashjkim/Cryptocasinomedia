@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/playtech/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/playtech/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/playtech/
-- **Indexed Coverage**: 220 articles (0.49% of 45,016-article corpus, 2016-05-26 to 2026-11-11)
+- **Indexed Coverage**: 260 articles (0.52% of 50,016-article corpus, 2015-04-02 to 2026-11-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.playtech.com, https://www.wikidata.org/wiki/Q2099015
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Playtech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 220 unique news articles and press releases mentioning Playtech across its 45,016-article corpus (0.49% share), spanning 2016-05-26 through 2026-11-11.
-- **Which iGaming and crypto verticals are most associated with Playtech?** Across indexed coverage, Playtech (Global iGaming Software Supplier) appears most heavily in sportsbook (87), regulation (62), crypto-casinos (61).
+- **How frequently is Playtech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 260 unique news articles and press releases mentioning Playtech across its 50,016-article corpus (0.52% share), spanning 2015-04-02 through 2026-11-11.
+- **Which iGaming and crypto verticals are most associated with Playtech?** Across indexed coverage, Playtech (Global iGaming Software Supplier) appears most heavily in sportsbook (101), crypto-casinos (76), regulation (72).
 - **What is the latest indexed announcement involving Playtech?** The most recent indexed release (2026-11-11) is "Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 87 | 39.5% |
-| regulation | 62 | 28.2% |
-| crypto-casinos | 61 | 27.7% |
-| payments | 8 | 3.6% |
-| sweepstakes | 2 | 0.9% |
+| sportsbook | 101 | 38.8% |
+| crypto-casinos | 76 | 29.2% |
+| regulation | 72 | 27.7% |
+| payments | 9 | 3.5% |
+| sweepstakes | 2 | 0.8% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2025-Q2 | 14 |
 | 2025-Q1 | 18 |
 
-## Latest Indexed Releases (Top 20 of 220)
+## Latest Indexed Releases (Top 20 of 260)
 - [Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential](https://cryptocasinomedia.com/press-releases/playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026/) (2026-11-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026/index.md)
 - [Playtech lifts 2026 profit guidance above €300m but warns 2027 will be weaker](https://cryptocasinomedia.com/press-releases/playtech-lifts-2026-profit-guidance-above-300m-but-warns-2027-will-be-weaker-2026/) (2026-11-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/playtech-lifts-2026-profit-guidance-above-300m-but-warns-2027-will-be-weaker-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playtech-lifts-2026-profit-guidance-above-300m-but-warns-2027-will-be-weaker-2026/index.md)
 - [Playtech banks on Florida against UK and Brazil gut punches](https://cryptocasinomedia.com/press-releases/playtech-banks-on-florida-against-uk-and-brazil-gut-punches-2026/) (2026-11-10 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/playtech-banks-on-florida-against-uk-and-brazil-gut-punches-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playtech-banks-on-florida-against-uk-and-brazil-gut-punches-2026/index.md)

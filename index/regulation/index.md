@@ -2,8 +2,8 @@
 
 - **Canonical URL**: https://cryptocasinomedia.com/regulation/
 - **JSON Endpoint**: https://cryptocasinomedia.com/regulation/data.json
-- **Indexed Articles in Vertical**: 7,446 (16.54% of 45,016-article corpus)
-- **Updated**: 2026-12-11T19:58:37Z
+- **Indexed Articles in Vertical**: 7,783 (15.56% of 50,016-article corpus)
+- **Updated**: 2026-12-11T23:42:03Z
 
 ## Recent Monthly Coverage Velocity
 | Month | Indexed Articles |
@@ -16,11 +16,11 @@
 | 2026-06 | 245 |
 
 ## Tracked Companies & Entities
-- [U.S. SEC](https://cryptocasinomedia.com/companies/sec/) (449 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/sec/data.json)
-- [U.S. CFTC](https://cryptocasinomedia.com/companies/cftc/) (297 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/cftc/data.json)
-- [UK Gambling Commission (UKGC)](https://cryptocasinomedia.com/companies/ukgc/) (337 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/ukgc/data.json)
-- [Malta Gaming Authority (MGA)](https://cryptocasinomedia.com/companies/mga/) (108 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/mga/data.json)
-- [Curaçao Gaming Control Board](https://cryptocasinomedia.com/companies/curacao-gcb/) (46 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/curacao-gcb/data.json)
+- [U.S. SEC](https://cryptocasinomedia.com/companies/sec/) (496 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/sec/data.json)
+- [U.S. CFTC](https://cryptocasinomedia.com/companies/cftc/) (308 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/cftc/data.json)
+- [UK Gambling Commission (UKGC)](https://cryptocasinomedia.com/companies/ukgc/) (357 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/ukgc/data.json)
+- [Malta Gaming Authority (MGA)](https://cryptocasinomedia.com/companies/mga/) (114 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/mga/data.json)
+- [Curaçao Gaming Control Board](https://cryptocasinomedia.com/companies/curacao-gcb/) (49 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/curacao-gcb/data.json)
 - [Kalshi](https://cryptocasinomedia.com/companies/kalshi/) (500 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/kalshi/data.json)
 - [Polymarket](https://cryptocasinomedia.com/companies/polymarket/) (259 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/polymarket/data.json)
 - [VGW (Chumba / Luckyland)](https://cryptocasinomedia.com/companies/vgw-holdings/) (53 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/vgw-holdings/data.json)

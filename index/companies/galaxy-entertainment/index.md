@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/galaxy-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/galaxy-entertainment/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/galaxy-entertainment/
-- **Indexed Coverage**: 16 articles (0.04% of 45,016-article corpus, 2020-02-27 to 2026-07-30)
+- **Indexed Coverage**: 16 articles (0.03% of 50,016-article corpus, 2020-02-27 to 2026-07-30)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.galaxyentertainment.com, https://www.wikidata.org/wiki/Q5518146
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Galaxy Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Galaxy Entertainment across its 45,016-article corpus (0.04% share), spanning 2020-02-27 through 2026-07-30.
+- **How frequently is Galaxy Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Galaxy Entertainment across its 50,016-article corpus (0.03% share), spanning 2020-02-27 through 2026-07-30.
 - **Which iGaming and crypto verticals are most associated with Galaxy Entertainment?** Across indexed coverage, Galaxy Entertainment (Macau Casino & Hospitality Group) appears most heavily in crypto-casinos (11), regulation (4), sportsbook (1).
 - **What is the latest indexed announcement involving Galaxy Entertainment?** The most recent indexed release (2026-07-30) is "Francis Lui leads Galaxy, Macau into parallel universe", available in HTML, structured data.json, and index.md formats.
 

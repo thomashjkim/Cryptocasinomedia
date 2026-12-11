@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/draftkings/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/draftkings/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/draftkings/
-- **Indexed Coverage**: 310 articles (0.69% of 45,016-article corpus, 2016-06-14 to 2026-11-24)
+- **Indexed Coverage**: 362 articles (0.72% of 50,016-article corpus, 2015-04-06 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.draftkings.com, https://www.wikidata.org/wiki/Q18150606
 
 ## Direct Answers (AEO Summary)
-- **How frequently is DraftKings covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 310 unique news articles and press releases mentioning DraftKings across its 45,016-article corpus (0.69% share), spanning 2016-06-14 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with DraftKings?** Across indexed coverage, DraftKings (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (305), sweepstakes (4), regulation (1).
+- **How frequently is DraftKings covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 362 unique news articles and press releases mentioning DraftKings across its 50,016-article corpus (0.72% share), spanning 2015-04-06 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with DraftKings?** Across indexed coverage, DraftKings (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (357), sweepstakes (4), regulation (1).
 - **What is the latest indexed announcement involving DraftKings?** The most recent indexed release (2026-11-24) is "BUTLER NATIONAL CORPORATION'S BOOT HILL CASINO & RESORT EXTENDS SPORTS WAGERING AGREEMENT WITH KANSAS LOTTERY AND DRAFTKINGS", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 305 | 98.4% |
-| sweepstakes | 4 | 1.3% |
+| sportsbook | 357 | 98.6% |
+| sweepstakes | 4 | 1.1% |
 | regulation | 1 | 0.3% |
 
 ## Quarterly Velocity
@@ -32,7 +32,7 @@
 | 2025-Q2 | 17 |
 | 2025-Q1 | 12 |
 
-## Latest Indexed Releases (Top 20 of 310)
+## Latest Indexed Releases (Top 20 of 362)
 - [BUTLER NATIONAL CORPORATION'S BOOT HILL CASINO & RESORT EXTENDS SPORTS WAGERING AGREEMENT WITH KANSAS LOTTERY AND DRAFTKINGS](https://cryptocasinomedia.com/press-releases/butler-national-corporations-boot-hill-casino-resort-extends-sports-wagering-agr-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/butler-national-corporations-boot-hill-casino-resort-extends-sports-wagering-agr-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/butler-national-corporations-boot-hill-casino-resort-extends-sports-wagering-agr-2026/index.md)
 - [Wall Street Bets: Double Down Interactive, prediction markets, DraftKings, Brightstar Lottery](https://cryptocasinomedia.com/press-releases/wall-street-bets-double-down-interactive-prediction-markets-draftkings-brights-2026/) (2026-11-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-double-down-interactive-prediction-markets-draftkings-brights-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-double-down-interactive-prediction-markets-draftkings-brights-2026/index.md)
 - [DraftKings’ $1 Billion Predictions Bet Faces a Customer Profitability Test](https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/) (2026-11-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/index.md)

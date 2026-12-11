@@ -2,8 +2,8 @@
 
 - **Canonical URL**: https://cryptocasinomedia.com/sportsbook/
 - **JSON Endpoint**: https://cryptocasinomedia.com/sportsbook/data.json
-- **Indexed Articles in Vertical**: 16,707 (37.11% of 45,016-article corpus)
-- **Updated**: 2026-12-11T19:58:37Z
+- **Indexed Articles in Vertical**: 18,862 (37.71% of 50,016-article corpus)
+- **Updated**: 2026-12-11T23:42:03Z
 
 ## Recent Monthly Coverage Velocity
 | Month | Indexed Articles |
@@ -18,14 +18,14 @@
 ## Tracked Companies & Entities
 - [Kalshi](https://cryptocasinomedia.com/companies/kalshi/) (500 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/kalshi/data.json)
 - [Polymarket](https://cryptocasinomedia.com/companies/polymarket/) (259 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/polymarket/data.json)
-- [DraftKings](https://cryptocasinomedia.com/companies/draftkings/) (310 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/draftkings/data.json)
-- [FanDuel](https://cryptocasinomedia.com/companies/fanduel/) (203 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/fanduel/data.json)
+- [DraftKings](https://cryptocasinomedia.com/companies/draftkings/) (362 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/draftkings/data.json)
+- [FanDuel](https://cryptocasinomedia.com/companies/fanduel/) (232 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/fanduel/data.json)
 - [BetMGM](https://cryptocasinomedia.com/companies/betmgm/) (162 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/betmgm/data.json)
 - [Flutter Entertainment](https://cryptocasinomedia.com/companies/flutter-entertainment/) (290 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/flutter-entertainment/data.json)
-- [bet365](https://cryptocasinomedia.com/companies/bet365/) (177 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/bet365/data.json)
-- [Sportradar](https://cryptocasinomedia.com/companies/sportradar/) (280 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/sportradar/data.json)
-- [Genius Sports](https://cryptocasinomedia.com/companies/genius-sports/) (131 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/genius-sports/data.json)
-- [Kambi Group](https://cryptocasinomedia.com/companies/kambi/) (217 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/kambi/data.json)
+- [bet365](https://cryptocasinomedia.com/companies/bet365/) (204 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/bet365/data.json)
+- [Sportradar](https://cryptocasinomedia.com/companies/sportradar/) (311 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/sportradar/data.json)
+- [Genius Sports](https://cryptocasinomedia.com/companies/genius-sports/) (137 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/genius-sports/data.json)
+- [Kambi Group](https://cryptocasinomedia.com/companies/kambi/) (220 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/kambi/data.json)
 
 ## Related First-Party Datasets
 - [Prediction Markets & Event Contracts Index](https://cryptocasinomedia.com/datasets/prediction-markets/) (`data.json`, `index.md`, `data.csv`)

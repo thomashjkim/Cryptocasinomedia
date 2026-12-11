@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/robinhood/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/robinhood/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/robinhood/
-- **Indexed Coverage**: 113 articles (0.25% of 45,016-article corpus, 2019-08-09 to 2026-11-25)
+- **Indexed Coverage**: 125 articles (0.25% of 50,016-article corpus, 2018-02-23 to 2026-11-25)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://robinhood.com, https://www.wikidata.org/wiki/Q19867166
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Robinhood covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 113 unique news articles and press releases mentioning Robinhood across its 45,016-article corpus (0.25% share), spanning 2019-08-09 through 2026-11-25.
-- **Which iGaming and crypto verticals are most associated with Robinhood?** Across indexed coverage, Robinhood (Retail Brokerage, Crypto & Event Contracts) appears most heavily in payments (53), sportsbook (44), regulation (10).
+- **How frequently is Robinhood covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 125 unique news articles and press releases mentioning Robinhood across its 50,016-article corpus (0.25% share), spanning 2018-02-23 through 2026-11-25.
+- **Which iGaming and crypto verticals are most associated with Robinhood?** Across indexed coverage, Robinhood (Retail Brokerage, Crypto & Event Contracts) appears most heavily in payments (63), sportsbook (45), regulation (10).
 - **What is the latest indexed announcement involving Robinhood?** The most recent indexed release (2026-11-25) is "OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 53 | 46.9% |
-| sportsbook | 44 | 38.9% |
-| regulation | 10 | 8.8% |
-| crypto-casinos | 5 | 4.4% |
-| sweepstakes | 1 | 0.9% |
+| payments | 63 | 50.4% |
+| sportsbook | 45 | 36.0% |
+| regulation | 10 | 8.0% |
+| crypto-casinos | 6 | 4.8% |
+| sweepstakes | 1 | 0.8% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2025-Q1 | 6 |
 | 2023-Q4 | 2 |
 
-## Latest Indexed Releases (Top 20 of 113)
+## Latest Indexed Releases (Top 20 of 125)
 - [OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/) (2026-11-25 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/index.md)
 - [Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network](https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/index.md)
 - [Trading Technologies Expands Institutional Digital Asset Access Through Bitstamp by Robinhood](https://cryptocasinomedia.com/press-releases/trading-technologies-expands-institutional-digital-asset-access-through-bitstamp-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/trading-technologies-expands-institutional-digital-asset-access-through-bitstamp-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/trading-technologies-expands-institutional-digital-asset-access-through-bitstamp-2026/index.md)

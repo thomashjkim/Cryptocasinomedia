@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ton-telegram/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ton-telegram/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ton-telegram/
-- **Indexed Coverage**: 55 articles (0.12% of 45,016-article corpus, 2019-06-12 to 2026-11-15)
+- **Indexed Coverage**: 59 articles (0.12% of 50,016-article corpus, 2018-02-21 to 2026-11-15)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ton.org, https://www.wikidata.org/wiki/Q55635293
 
 ## Direct Answers (AEO Summary)
-- **How frequently is TON / Telegram covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning TON / Telegram across its 45,016-article corpus (0.12% share), spanning 2019-06-12 through 2026-11-15.
-- **Which iGaming and crypto verticals are most associated with TON / Telegram?** Across indexed coverage, TON / Telegram (Telegram Mini-App Casino & TON Blockchain Ecosystem) appears most heavily in payments (37), crypto-casinos (12), regulation (3).
+- **How frequently is TON / Telegram covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning TON / Telegram across its 50,016-article corpus (0.12% share), spanning 2018-02-21 through 2026-11-15.
+- **Which iGaming and crypto verticals are most associated with TON / Telegram?** Across indexed coverage, TON / Telegram (Telegram Mini-App Casino & TON Blockchain Ecosystem) appears most heavily in payments (41), crypto-casinos (12), regulation (3).
 - **What is the latest indexed announcement involving TON / Telegram?** The most recent indexed release (2026-11-15) is "Telegram curbs new in-chat apps amid a no-tap hacking scare", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 37 | 67.3% |
-| crypto-casinos | 12 | 21.8% |
-| regulation | 3 | 5.5% |
-| sportsbook | 2 | 3.6% |
-| press-releases | 1 | 1.8% |
+| payments | 41 | 69.5% |
+| crypto-casinos | 12 | 20.3% |
+| regulation | 3 | 5.1% |
+| sportsbook | 2 | 3.4% |
+| press-releases | 1 | 1.7% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2023-Q4 | 12 |
 | 2023-Q2 | 1 |
 
-## Latest Indexed Releases (Top 20 of 55)
+## Latest Indexed Releases (Top 20 of 59)
 - [Telegram curbs new in-chat apps amid a no-tap hacking scare](https://cryptocasinomedia.com/press-releases/telegram-curbs-new-in-chat-apps-amid-a-no-tap-hacking-scare-2026/) (2026-11-15 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/telegram-curbs-new-in-chat-apps-amid-a-no-tap-hacking-scare-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/telegram-curbs-new-in-chat-apps-amid-a-no-tap-hacking-scare-2026/index.md)
 - [Telegram Doesn’t Need to Convert Crypto Users: 1M Wallets in 48 Hours Reveal Its Massive Distribution Advantage](https://cryptocasinomedia.com/press-releases/telegram-doesnt-need-to-convert-crypto-users-1m-wallets-in-48-hours-reveal-its-2026/) (2026-11-11 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/telegram-doesnt-need-to-convert-crypto-users-1m-wallets-in-48-hours-reveal-its-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/telegram-doesnt-need-to-convert-crypto-users-1m-wallets-in-48-hours-reveal-its-2026/index.md)
 - [Pavel Durov Calls GRAM ‘Ridiculously Undervalued’ After 8% Surge](https://cryptocasinomedia.com/press-releases/pavel-durov-calls-gram-ridiculously-undervalued-after-8-surge-2026/) (2026-11-11 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pavel-durov-calls-gram-ridiculously-undervalued-after-8-surge-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pavel-durov-calls-gram-ridiculously-undervalued-after-8-surge-2026/index.md)

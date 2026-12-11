@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/evoke-888/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/evoke-888/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/evoke-888/
-- **Indexed Coverage**: 344 articles (0.76% of 45,016-article corpus, 2016-06-06 to 2026-11-11)
+- **Indexed Coverage**: 470 articles (0.94% of 50,016-article corpus, 2015-04-07 to 2026-11-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.evokeplc.com, https://www.wikidata.org/wiki/Q274518
 
 ## Direct Answers (AEO Summary)
-- **How frequently is evoke (888 / William Hill) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 344 unique news articles and press releases mentioning evoke (888 / William Hill) across its 45,016-article corpus (0.76% share), spanning 2016-06-06 through 2026-11-11.
-- **Which iGaming and crypto verticals are most associated with evoke (888 / William Hill)?** Across indexed coverage, evoke (888 / William Hill) (UK & International Betting Group) appears most heavily in sportsbook (224), crypto-casinos (72), regulation (40).
+- **How frequently is evoke (888 / William Hill) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 470 unique news articles and press releases mentioning evoke (888 / William Hill) across its 50,016-article corpus (0.94% share), spanning 2015-04-07 through 2026-11-11.
+- **Which iGaming and crypto verticals are most associated with evoke (888 / William Hill)?** Across indexed coverage, evoke (888 / William Hill) (UK & International Betting Group) appears most heavily in sportsbook (327), crypto-casinos (84), regulation (49).
 - **What is the latest indexed announcement involving evoke (888 / William Hill)?** The most recent indexed release (2026-11-11) is "Bally’s Intralot speeds up UK online growth under 40% duty as evoke deal slips to 2027", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 224 | 65.1% |
-| crypto-casinos | 72 | 20.9% |
-| regulation | 40 | 11.6% |
-| payments | 7 | 2.0% |
-| sweepstakes | 1 | 0.3% |
+| sportsbook | 327 | 69.6% |
+| crypto-casinos | 84 | 17.9% |
+| regulation | 49 | 10.4% |
+| payments | 9 | 1.9% |
+| sweepstakes | 1 | 0.2% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2025-Q2 | 6 |
 | 2025-Q1 | 8 |
 
-## Latest Indexed Releases (Top 20 of 344)
+## Latest Indexed Releases (Top 20 of 470)
 - [Bally’s Intralot speeds up UK online growth under 40% duty as evoke deal slips to 2027](https://cryptocasinomedia.com/press-releases/ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026/) (2026-11-11 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026/index.md)
 - [Rio opens renovated sportsbook by William Hill as predictions war escalates in Nevada](https://cryptocasinomedia.com/press-releases/rio-opens-renovated-sportsbook-by-william-hill-as-predictions-war-escalates-in-2026/) (2026-11-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/rio-opens-renovated-sportsbook-by-william-hill-as-predictions-war-escalates-in-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/rio-opens-renovated-sportsbook-by-william-hill-as-predictions-war-escalates-in-2026/index.md)
 - [Nevada: William Hill expands sportsbook empire in deal with Terrible’s casinos](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/) (2026-11-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/index.md)

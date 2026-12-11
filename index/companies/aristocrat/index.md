@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/aristocrat/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/aristocrat/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/aristocrat/
-- **Indexed Coverage**: 153 articles (0.34% of 45,016-article corpus, 2016-09-13 to 2026-11-24)
+- **Indexed Coverage**: 157 articles (0.31% of 50,016-article corpus, 2015-05-08 to 2026-11-24)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.aristocrat.com, https://www.wikidata.org/wiki/Q4790944
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Aristocrat Leisure covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 153 unique news articles and press releases mentioning Aristocrat Leisure across its 45,016-article corpus (0.34% share), spanning 2016-09-13 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Aristocrat Leisure?** Across indexed coverage, Aristocrat Leisure (Global Slot, Casino & iGaming Supplier) appears most heavily in crypto-casinos (81), regulation (28), sportsbook (26).
+- **How frequently is Aristocrat Leisure covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 157 unique news articles and press releases mentioning Aristocrat Leisure across its 50,016-article corpus (0.31% share), spanning 2015-05-08 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Aristocrat Leisure?** Across indexed coverage, Aristocrat Leisure (Global Slot, Casino & iGaming Supplier) appears most heavily in crypto-casinos (84), regulation (28), sportsbook (27).
 - **What is the latest indexed announcement involving Aristocrat Leisure?** The most recent indexed release (2026-11-24) is "Aristocrat delivers strong first half result with 19% EPSA constant currency growth and market share gains in key markets", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 81 | 52.9% |
-| regulation | 28 | 18.3% |
-| sportsbook | 26 | 17.0% |
-| payments | 16 | 10.5% |
+| crypto-casinos | 84 | 53.5% |
+| regulation | 28 | 17.8% |
+| sportsbook | 27 | 17.2% |
+| payments | 16 | 10.2% |
 | sweepstakes | 2 | 1.3% |
 
 ## Quarterly Velocity
@@ -34,7 +34,7 @@
 | 2025-Q2 | 7 |
 | 2025-Q1 | 14 |
 
-## Latest Indexed Releases (Top 20 of 153)
+## Latest Indexed Releases (Top 20 of 157)
 - [Aristocrat delivers strong first half result with 19% EPSA constant currency growth and market share gains in key markets](https://cryptocasinomedia.com/press-releases/aristocrat-delivers-strong-first-half-result-with-19-epsa-constant-currency-grow-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrat-delivers-strong-first-half-result-with-19-epsa-constant-currency-grow-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrat-delivers-strong-first-half-result-with-19-epsa-constant-currency-grow-2026/index.md)
 - [Lightning Link™ by Aristocrat™ Expands Online Presence on Platforms Across North America with Release of New Game, Tiki Fire™](https://cryptocasinomedia.com/press-releases/lightning-link-by-aristocrat-expands-online-presence-on-platforms-across-north-a-2026/) (2026-11-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/lightning-link-by-aristocrat-expands-online-presence-on-platforms-across-north-a-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/lightning-link-by-aristocrat-expands-online-presence-on-platforms-across-north-a-2026/index.md)
 - [Aristocrat™ Makes $7 Million Donation to Intermountain Health Felicia and Ben Horowitz Children](https://cryptocasinomedia.com/press-releases/aristocrat-makes-7-million-donation-to-intermountain-health-felicia-and-ben-horo-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrat-makes-7-million-donation-to-intermountain-health-felicia-and-ben-horo-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrat-makes-7-million-donation-to-intermountain-health-felicia-and-ben-horo-2026/index.md)

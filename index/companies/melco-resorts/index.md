@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/melco-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/melco-resorts/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/melco-resorts/
-- **Indexed Coverage**: 33 articles (0.07% of 45,016-article corpus, 2016-08-17 to 2026-11-08)
+- **Indexed Coverage**: 35 articles (0.07% of 50,016-article corpus, 2015-06-29 to 2026-11-08)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.melco-resorts.com, https://www.wikidata.org/wiki/Q6811859
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Melco Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Melco Resorts across its 45,016-article corpus (0.07% share), spanning 2016-08-17 through 2026-11-08.
-- **Which iGaming and crypto verticals are most associated with Melco Resorts?** Across indexed coverage, Melco Resorts (Macau & Global Integrated Casino Resort Group) appears most heavily in crypto-casinos (19), regulation (11), sportsbook (2).
+- **How frequently is Melco Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 35 unique news articles and press releases mentioning Melco Resorts across its 50,016-article corpus (0.07% share), spanning 2015-06-29 through 2026-11-08.
+- **Which iGaming and crypto verticals are most associated with Melco Resorts?** Across indexed coverage, Melco Resorts (Macau & Global Integrated Casino Resort Group) appears most heavily in crypto-casinos (21), regulation (11), sportsbook (2).
 - **What is the latest indexed announcement involving Melco Resorts?** The most recent indexed release (2026-11-08) is "Melco’s Cyprus resort posts record quarter as weak Macau and poor VIP luck hit group profit", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 19 | 57.6% |
-| regulation | 11 | 33.3% |
-| sportsbook | 2 | 6.1% |
-| payments | 1 | 3.0% |
+| crypto-casinos | 21 | 60.0% |
+| regulation | 11 | 31.4% |
+| sportsbook | 2 | 5.7% |
+| payments | 1 | 2.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2020-Q4 | 1 |
 | 2020-Q3 | 7 |
 
-## Latest Indexed Releases (Top 20 of 33)
+## Latest Indexed Releases (Top 20 of 35)
 - [Melco’s Cyprus resort posts record quarter as weak Macau and poor VIP luck hit group profit](https://cryptocasinomedia.com/press-releases/melcos-cyprus-resort-posts-record-quarter-as-weak-macau-and-poor-vip-luck-hit-2026/) (2026-11-08 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/melcos-cyprus-resort-posts-record-quarter-as-weak-macau-and-poor-vip-luck-hit-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melcos-cyprus-resort-posts-record-quarter-as-weak-macau-and-poor-vip-luck-hit-2026/index.md)
 - [Melco: DICJ approves continued operation of three Mocha slot parlours](https://cryptocasinomedia.com/press-releases/melco-dicj-approves-continued-operation-of-three-mocha-slot-parlours-2025/) (2025-12-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/melco-dicj-approves-continued-operation-of-three-mocha-slot-parlours-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/melco-dicj-approves-continued-operation-of-three-mocha-slot-parlours-2025/index.md)
 - [Gaming Stock Outlook: Melco, Douyu, Wynn Soar, Huya Tanks](https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-melco-douyu-wynn-soar-huya-tanks-2025/) (2025-07-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-melco-douyu-wynn-soar-huya-tanks-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-melco-douyu-wynn-soar-huya-tanks-2025/index.md)

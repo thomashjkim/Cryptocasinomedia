@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/rollbit/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/rollbit/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/rollbit/
-- **Indexed Coverage**: 5 articles (0.01% of 45,016-article corpus, 2022-09-21 to 2026-11-02)
+- **Indexed Coverage**: 5 articles (0.01% of 50,016-article corpus, 2022-09-21 to 2026-11-02)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://rollbit.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Rollbit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Rollbit across its 45,016-article corpus (0.01% share), spanning 2022-09-21 through 2026-11-02.
+- **How frequently is Rollbit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Rollbit across its 50,016-article corpus (0.01% share), spanning 2022-09-21 through 2026-11-02.
 - **Which iGaming and crypto verticals are most associated with Rollbit?** Across indexed coverage, Rollbit (Crypto Casino & Futures Platform) appears most heavily in crypto-casinos (3), sportsbook (1), payments (1).
 - **What is the latest indexed announcement involving Rollbit?** The most recent indexed release (2026-11-02) is "Rollbit Deploys Solana-Based App-Chain to Scale High-Frequency Web3 Casino Operations", available in HTML, structured data.json, and index.md formats.
 

@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/cftc/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cftc/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/cftc/
-- **Indexed Coverage**: 297 articles (0.66% of 45,016-article corpus, 2018-10-03 to 2026-11-25)
+- **Indexed Coverage**: 308 articles (0.62% of 50,016-article corpus, 2018-02-06 to 2026-11-25)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.cftc.gov, https://www.wikidata.org/wiki/Q1115794
 
 ## Direct Answers (AEO Summary)
-- **How frequently is U.S. CFTC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 297 unique news articles and press releases mentioning U.S. CFTC across its 45,016-article corpus (0.66% share), spanning 2018-10-03 through 2026-11-25.
-- **Which iGaming and crypto verticals are most associated with U.S. CFTC?** Across indexed coverage, U.S. CFTC (US Derivatives & Prediction Market Regulator) appears most heavily in sportsbook (146), payments (85), regulation (61).
+- **How frequently is U.S. CFTC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 308 unique news articles and press releases mentioning U.S. CFTC across its 50,016-article corpus (0.62% share), spanning 2018-02-06 through 2026-11-25.
+- **Which iGaming and crypto verticals are most associated with U.S. CFTC?** Across indexed coverage, U.S. CFTC (US Derivatives & Prediction Market Regulator) appears most heavily in sportsbook (148), payments (93), regulation (62).
 - **What is the latest indexed announcement involving U.S. CFTC?** The most recent indexed release (2026-11-25) is "The CFTC opens the door to Bitcoin reserves at US exchanges with a 20% catch", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 146 | 49.2% |
-| payments | 85 | 28.6% |
-| regulation | 61 | 20.5% |
+| sportsbook | 148 | 48.1% |
+| payments | 93 | 30.2% |
+| regulation | 62 | 20.1% |
 | sweepstakes | 3 | 1.0% |
 | crypto-casinos | 1 | 0.3% |
 | press-releases | 1 | 0.3% |
@@ -35,7 +35,7 @@
 | 2025-Q2 | 18 |
 | 2025-Q1 | 7 |
 
-## Latest Indexed Releases (Top 20 of 297)
+## Latest Indexed Releases (Top 20 of 308)
 - [The CFTC opens the door to Bitcoin reserves at US exchanges with a 20% catch](https://cryptocasinomedia.com/press-releases/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch-2026/) (2026-11-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch-2026/index.md)
 - [Blockchain.com Files for CFTC Licenses to Offer Crypto Derivatives and Prediction Markets in the U.S.](https://cryptocasinomedia.com/press-releases/blockchaincom-files-for-cftc-licenses-to-offer-crypto-derivatives-and-prediction-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/blockchaincom-files-for-cftc-licenses-to-offer-crypto-derivatives-and-prediction-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/blockchaincom-files-for-cftc-licenses-to-offer-crypto-derivatives-and-prediction-2026/index.md)
 - [EDGE Pro LLC Completes CFTC Registration as an Introducing Broker and Becomes an NFA Member](https://cryptocasinomedia.com/press-releases/edge-pro-llc-completes-cftc-registration-as-an-introducing-broker-and-becomes-an-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/edge-pro-llc-completes-cftc-registration-as-an-introducing-broker-and-becomes-an-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/edge-pro-llc-completes-cftc-registration-as-an-introducing-broker-and-becomes-an-2026/index.md)

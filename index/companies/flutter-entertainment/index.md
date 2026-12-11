@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/flutter-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/flutter-entertainment/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/flutter-entertainment/
-- **Indexed Coverage**: 290 articles (0.64% of 45,016-article corpus, 2020-02-05 to 2026-11-05)
+- **Indexed Coverage**: 290 articles (0.58% of 50,016-article corpus, 2020-02-05 to 2026-11-05)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.flutter.com, https://www.wikidata.org/wiki/Q23018725
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Flutter Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 290 unique news articles and press releases mentioning Flutter Entertainment across its 45,016-article corpus (0.64% share), spanning 2020-02-05 through 2026-11-05.
+- **How frequently is Flutter Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 290 unique news articles and press releases mentioning Flutter Entertainment across its 50,016-article corpus (0.58% share), spanning 2020-02-05 through 2026-11-05.
 - **Which iGaming and crypto verticals are most associated with Flutter Entertainment?** Across indexed coverage, Flutter Entertainment (Global iGaming & Sportsbook Group) appears most heavily in sportsbook (177), crypto-casinos (56), regulation (47).
 - **What is the latest indexed announcement involving Flutter Entertainment?** The most recent indexed release (2026-11-05) is "The Gambling Wire: Arkansas Sues Kalshi and VGW Over Alleged Illegal Gambling", available in HTML, structured data.json, and index.md formats.
 

@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/entain/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/entain/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/entain/
-- **Indexed Coverage**: 304 articles (0.68% of 45,016-article corpus, 2020-11-12 to 2026-11-12)
+- **Indexed Coverage**: 305 articles (0.61% of 50,016-article corpus, 2020-11-12 to 2026-11-12)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.entaingroup.com, https://www.wikidata.org/wiki/Q5514848
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 304 unique news articles and press releases mentioning Entain across its 45,016-article corpus (0.68% share), spanning 2020-11-12 through 2026-11-12.
-- **Which iGaming and crypto verticals are most associated with Entain?** Across indexed coverage, Entain (Global Sports Betting & Gaming Group) appears most heavily in sportsbook (183), regulation (60), crypto-casinos (58).
+- **How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 305 unique news articles and press releases mentioning Entain across its 50,016-article corpus (0.61% share), spanning 2020-11-12 through 2026-11-12.
+- **Which iGaming and crypto verticals are most associated with Entain?** Across indexed coverage, Entain (Global Sports Betting & Gaming Group) appears most heavily in sportsbook (184), regulation (60), crypto-casinos (58).
 - **What is the latest indexed announcement involving Entain?** The most recent indexed release (2026-11-12) is "Ex-Entain COO takes the top job at Aristocrat Leisure", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 183 | 60.2% |
+| sportsbook | 184 | 60.3% |
 | regulation | 60 | 19.7% |
-| crypto-casinos | 58 | 19.1% |
+| crypto-casinos | 58 | 19.0% |
 | payments | 3 | 1.0% |
 
 ## Quarterly Velocity
@@ -33,7 +33,7 @@
 | 2025-Q2 | 23 |
 | 2025-Q1 | 31 |
 
-## Latest Indexed Releases (Top 20 of 304)
+## Latest Indexed Releases (Top 20 of 305)
 - [Ex-Entain COO takes the top job at Aristocrat Leisure](https://cryptocasinomedia.com/press-releases/ex-entain-coo-takes-the-top-job-at-aristocrat-leisure-2026/) (2026-11-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ex-entain-coo-takes-the-top-job-at-aristocrat-leisure-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ex-entain-coo-takes-the-top-job-at-aristocrat-leisure-2026/index.md)
 - [Aristocrat names ex-Entain COO Dafne Guisard as CEO as Interactive profit falls 6.2%](https://cryptocasinomedia.com/press-releases/aristocrat-names-ex-entain-coo-dafne-guisard-as-ceo-as-interactive-profit-fall-2026/) (2026-11-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrat-names-ex-entain-coo-dafne-guisard-as-ceo-as-interactive-profit-fall-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrat-names-ex-entain-coo-dafne-guisard-as-ceo-as-interactive-profit-fall-2026/index.md)
 - [Entain spearheads launch of racing programme in welcome boost for the sport](https://cryptocasinomedia.com/press-releases/entain-spearheads-launch-of-racing-programme-in-welcome-boost-for-the-sport-2026/) (2026-11-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/entain-spearheads-launch-of-racing-programme-in-welcome-boost-for-the-sport-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/entain-spearheads-launch-of-racing-programme-in-welcome-boost-for-the-sport-2026/index.md)

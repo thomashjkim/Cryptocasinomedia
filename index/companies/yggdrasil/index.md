@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/yggdrasil/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/yggdrasil/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/yggdrasil/
-- **Indexed Coverage**: 93 articles (0.21% of 45,016-article corpus, 2016-06-03 to 2026-09-11)
+- **Indexed Coverage**: 104 articles (0.21% of 50,016-article corpus, 2015-04-30 to 2026-09-11)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.yggdrasilgaming.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Yggdrasil Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 93 unique news articles and press releases mentioning Yggdrasil Gaming across its 45,016-article corpus (0.21% share), spanning 2016-06-03 through 2026-09-11.
-- **Which iGaming and crypto verticals are most associated with Yggdrasil Gaming?** Across indexed coverage, Yggdrasil Gaming (iGaming Slot Studio & Publishing Network) appears most heavily in crypto-casinos (48), regulation (26), sportsbook (16).
+- **How frequently is Yggdrasil Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 104 unique news articles and press releases mentioning Yggdrasil Gaming across its 50,016-article corpus (0.21% share), spanning 2015-04-30 through 2026-09-11.
+- **Which iGaming and crypto verticals are most associated with Yggdrasil Gaming?** Across indexed coverage, Yggdrasil Gaming (iGaming Slot Studio & Publishing Network) appears most heavily in crypto-casinos (56), regulation (28), sportsbook (17).
 - **What is the latest indexed announcement involving Yggdrasil Gaming?** The most recent indexed release (2026-09-11) is "How Yggdrasil is rethinking the economics of game creation", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 48 | 51.6% |
-| regulation | 26 | 28.0% |
-| sportsbook | 16 | 17.2% |
-| payments | 3 | 3.2% |
+| crypto-casinos | 56 | 53.8% |
+| regulation | 28 | 26.9% |
+| sportsbook | 17 | 16.3% |
+| payments | 3 | 2.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2021-Q1 | 5 |
 | 2020-Q4 | 3 |
 
-## Latest Indexed Releases (Top 20 of 93)
+## Latest Indexed Releases (Top 20 of 104)
 - [How Yggdrasil is rethinking the economics of game creation](https://cryptocasinomedia.com/press-releases/how-yggdrasil-is-rethinking-the-economics-of-game-creation-2026/) (2026-09-11 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/how-yggdrasil-is-rethinking-the-economics-of-game-creation-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/how-yggdrasil-is-rethinking-the-economics-of-game-creation-2026/index.md)
 - [Codere Italia Adds Yggdrasil Content in Italy](https://cryptocasinomedia.com/press-releases/codere-italia-adds-yggdrasil-content-in-italy-2026/) (2026-03-30 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/codere-italia-adds-yggdrasil-content-in-italy-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/codere-italia-adds-yggdrasil-content-in-italy-2026/index.md)
 - [Blaze, F12 and Novibet add Yggdrasil Content](https://cryptocasinomedia.com/press-releases/blaze-f12-and-novibet-add-yggdrasil-content-2026/) (2026-03-04 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/blaze-f12-and-novibet-add-yggdrasil-content-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/blaze-f12-and-novibet-add-yggdrasil-content-2026/index.md)

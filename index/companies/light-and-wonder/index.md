@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/light-and-wonder/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/light-and-wonder/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/light-and-wonder/
-- **Indexed Coverage**: 112 articles (0.25% of 45,016-article corpus, 2022-12-02 to 2026-11-11)
+- **Indexed Coverage**: 112 articles (0.22% of 50,016-article corpus, 2022-12-02 to 2026-11-11)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.lnw.com, https://www.wikidata.org/wiki/Q7433752
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Light & Wonder covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 112 unique news articles and press releases mentioning Light & Wonder across its 45,016-article corpus (0.25% share), spanning 2022-12-02 through 2026-11-11.
+- **How frequently is Light & Wonder covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 112 unique news articles and press releases mentioning Light & Wonder across its 50,016-article corpus (0.22% share), spanning 2022-12-02 through 2026-11-11.
 - **Which iGaming and crypto verticals are most associated with Light & Wonder?** Across indexed coverage, Light & Wonder (Cross-Platform Gaming & iGaming Supplier) appears most heavily in crypto-casinos (62), regulation (30), payments (9).
 - **What is the latest indexed announcement involving Light & Wonder?** The most recent indexed release (2026-11-11) is "Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential", available in HTML, structured data.json, and index.md formats.
 

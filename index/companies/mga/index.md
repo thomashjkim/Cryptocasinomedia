@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mga/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mga/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mga/
-- **Indexed Coverage**: 108 articles (0.24% of 45,016-article corpus, 2016-08-01 to 2026-11-24)
+- **Indexed Coverage**: 114 articles (0.23% of 50,016-article corpus, 2015-06-17 to 2026-11-24)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.mga.org.mt, https://www.wikidata.org/wiki/Q25053023
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Malta Gaming Authority (MGA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 108 unique news articles and press releases mentioning Malta Gaming Authority (MGA) across its 45,016-article corpus (0.24% share), spanning 2016-08-01 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Malta Gaming Authority (MGA)?** Across indexed coverage, Malta Gaming Authority (MGA) (European iGaming Licensing & Regulatory Body) appears most heavily in regulation (68), sportsbook (37), payments (3).
+- **How frequently is Malta Gaming Authority (MGA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 114 unique news articles and press releases mentioning Malta Gaming Authority (MGA) across its 50,016-article corpus (0.23% share), spanning 2015-06-17 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Malta Gaming Authority (MGA)?** Across indexed coverage, Malta Gaming Authority (MGA) (European iGaming Licensing & Regulatory Body) appears most heavily in regulation (72), sportsbook (39), payments (3).
 - **What is the latest indexed announcement involving Malta Gaming Authority (MGA)?** The most recent indexed release (2026-11-24) is "MSI MGA and Red Bull Reunite to Define a New Benchmark for Global Esports", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| regulation | 68 | 63.0% |
-| sportsbook | 37 | 34.3% |
-| payments | 3 | 2.8% |
+| regulation | 72 | 63.2% |
+| sportsbook | 39 | 34.2% |
+| payments | 3 | 2.6% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -32,7 +32,7 @@
 | 2025-Q1 | 7 |
 | 2024-Q4 | 2 |
 
-## Latest Indexed Releases (Top 20 of 108)
+## Latest Indexed Releases (Top 20 of 114)
 - [MSI MGA and Red Bull Reunite to Define a New Benchmark for Global Esports](https://cryptocasinomedia.com/press-releases/msi-mga-and-red-bull-reunite-to-define-a-new-benchmark-for-global-esports-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/msi-mga-and-red-bull-reunite-to-define-a-new-benchmark-for-global-esports-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/msi-mga-and-red-bull-reunite-to-define-a-new-benchmark-for-global-esports-2026/index.md)
 - [Malta waters down Recognition Notice reforms despite medium-high money-laundering risk rating](https://cryptocasinomedia.com/press-releases/malta-waters-down-recognition-notice-reforms-despite-medium-high-money-launder-2026/) (2026-11-03 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/malta-waters-down-recognition-notice-reforms-despite-medium-high-money-launder-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-waters-down-recognition-notice-reforms-despite-medium-high-money-launder-2026/index.md)
 - [MGA review finds low suspicious betting reports reflect tight risk controls](https://cryptocasinomedia.com/press-releases/mga-review-finds-low-suspicious-betting-reports-reflect-tight-risk-controls-2026/) (2026-10-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mga-review-finds-low-suspicious-betting-reports-reflect-tight-risk-controls-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mga-review-finds-low-suspicious-betting-reports-reflect-tight-risk-controls-2026/index.md)

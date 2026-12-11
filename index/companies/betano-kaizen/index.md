@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betano-kaizen/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betano-kaizen/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betano-kaizen/
-- **Indexed Coverage**: 73 articles (0.16% of 45,016-article corpus, 2016-06-07 to 2026-10-14)
+- **Indexed Coverage**: 73 articles (0.15% of 50,016-article corpus, 2016-06-07 to 2026-10-14)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.kaizengaming.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kaizen Gaming (Betano) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 73 unique news articles and press releases mentioning Kaizen Gaming (Betano) across its 45,016-article corpus (0.16% share), spanning 2016-06-07 through 2026-10-14.
+- **How frequently is Kaizen Gaming (Betano) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 73 unique news articles and press releases mentioning Kaizen Gaming (Betano) across its 50,016-article corpus (0.15% share), spanning 2016-06-07 through 2026-10-14.
 - **Which iGaming and crypto verticals are most associated with Kaizen Gaming (Betano)?** Across indexed coverage, Kaizen Gaming (Betano) (Global Sportsbook & Online Casino Operator) appears most heavily in sportsbook (51), crypto-casinos (14), regulation (8).
 - **What is the latest indexed announcement involving Kaizen Gaming (Betano)?** The most recent indexed release (2026-10-14) is "Kaizen Gaming makes pledge to Brazilian staff as it affirms it “remains committed” to country", available in HTML, structured data.json, and index.md formats.
 

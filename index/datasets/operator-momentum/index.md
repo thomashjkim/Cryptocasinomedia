@@ -3,23 +3,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/operator-momentum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/operator-momentum/data.csv
-- **Sample Size**: 45,016 indexed B2B articles (updated 2026-12-11T19:58:03Z)
+- **Sample Size**: 50,016 indexed B2B articles (updated 2026-12-11T23:13:18Z)
 
 | Rank | Entity | Article Mentions | Corpus Share (%) |
 | --- | --- | --- | --- |
-| 1 | Stake | 863 | 1.92% |
-| 2 | Kalshi | 669 | 1.49% |
-| 3 | Coinbase | 600 | 1.33% |
-| 4 | Evolution | 536 | 1.19% |
-| 5 | DraftKings | 484 | 1.08% |
-| 6 | Caesars | 468 | 1.04% |
-| 7 | Flutter | 425 | 0.94% |
-| 8 | Polymarket | 364 | 0.81% |
-| 9 | FanDuel | 343 | 0.76% |
-| 10 | MGM Resorts | 335 | 0.74% |
-| 11 | Bet365 | 270 | 0.6% |
-| 12 | BetMGM | 244 | 0.54% |
-| 13 | Pragmatic Play | 200 | 0.44% |
-| 14 | Soft2Bet | 144 | 0.32% |
-| 15 | BC.Game | 67 | 0.15% |
+| 1 | Stake | 960 | 1.92% |
+| 2 | Coinbase | 694 | 1.39% |
+| 3 | Kalshi | 669 | 1.34% |
+| 4 | Evolution | 556 | 1.11% |
+| 5 | DraftKings | 546 | 1.09% |
+| 6 | Caesars | 482 | 0.96% |
+| 7 | Flutter | 426 | 0.85% |
+| 8 | FanDuel | 384 | 0.77% |
+| 9 | Polymarket | 364 | 0.73% |
+| 10 | MGM Resorts | 340 | 0.68% |
+| 11 | Bet365 | 315 | 0.63% |
+| 12 | BetMGM | 244 | 0.49% |
+| 13 | Pragmatic Play | 200 | 0.4% |
+| 14 | Soft2Bet | 144 | 0.29% |
+| 15 | BC.Game | 67 | 0.13% |
 | 16 | ACR Poker | 33 | 0.07% |

@@ -2,8 +2,8 @@
 
 - **Canonical URL**: https://cryptocasinomedia.com/crypto-casinos/
 - **JSON Endpoint**: https://cryptocasinomedia.com/crypto-casinos/data.json
-- **Indexed Articles in Vertical**: 8,183 (18.18% of 45,016-article corpus)
-- **Updated**: 2026-12-11T19:58:37Z
+- **Indexed Articles in Vertical**: 8,648 (17.29% of 50,016-article corpus)
+- **Updated**: 2026-12-11T23:42:03Z
 
 ## Recent Monthly Coverage Velocity
 | Month | Indexed Articles |
@@ -16,10 +16,10 @@
 | 2026-07 | 210 |
 
 ## Tracked Companies & Entities
-- [Bitcoin (BTC)](https://cryptocasinomedia.com/companies/bitcoin/) (4,170 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/bitcoin/data.json)
-- [Ethereum (ETH)](https://cryptocasinomedia.com/companies/ethereum/) (1,384 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/ethereum/data.json)
+- [Bitcoin (BTC)](https://cryptocasinomedia.com/companies/bitcoin/) (4,925 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/bitcoin/data.json)
+- [Ethereum (ETH)](https://cryptocasinomedia.com/companies/ethereum/) (1,616 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/ethereum/data.json)
 - [Stake](https://cryptocasinomedia.com/companies/stake/) (6 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/stake/data.json)
-- [Evolution](https://cryptocasinomedia.com/companies/evolution/) (171 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/evolution/data.json)
+- [Evolution](https://cryptocasinomedia.com/companies/evolution/) (174 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/evolution/data.json)
 - [SOFTSWISS](https://cryptocasinomedia.com/companies/softswiss/) (267 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/softswiss/data.json)
 - [Pragmatic Play](https://cryptocasinomedia.com/companies/pragmatic-play/) (180 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/pragmatic-play/data.json)
 - [BC.Game](https://cryptocasinomedia.com/companies/bc-game/) (65 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/bc-game/data.json)

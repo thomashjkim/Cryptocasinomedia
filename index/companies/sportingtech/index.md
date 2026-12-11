@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sportingtech/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sportingtech/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sportingtech/
-- **Indexed Coverage**: 13 articles (0.03% of 45,016-article corpus, 2020-11-11 to 2026-04-07)
+- **Indexed Coverage**: 13 articles (0.03% of 50,016-article corpus, 2020-11-11 to 2026-04-07)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://sportingtech.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Sportingtech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Sportingtech across its 45,016-article corpus (0.03% share), spanning 2020-11-11 through 2026-04-07.
+- **How frequently is Sportingtech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Sportingtech across its 50,016-article corpus (0.03% share), spanning 2020-11-11 through 2026-04-07.
 - **Which iGaming and crypto verticals are most associated with Sportingtech?** Across indexed coverage, Sportingtech (Turnkey iGaming & LatAm Platform Supplier) appears most heavily in sportsbook (13).
 - **What is the latest indexed announcement involving Sportingtech?** The most recent indexed release (2026-04-07) is "Sportingtech enters World Cup with brand new offer", available in HTML, structured data.json, and index.md formats.
 

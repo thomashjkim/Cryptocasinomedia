@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/nolimit-city/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/nolimit-city/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/nolimit-city/
-- **Indexed Coverage**: 13 articles (0.03% of 45,016-article corpus, 2016-11-16 to 2025-02-11)
+- **Indexed Coverage**: 13 articles (0.03% of 50,016-article corpus, 2016-11-16 to 2025-02-11)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.nolimitcity.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Nolimit City covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Nolimit City across its 45,016-article corpus (0.03% share), spanning 2016-11-16 through 2025-02-11.
+- **How frequently is Nolimit City covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Nolimit City across its 50,016-article corpus (0.03% share), spanning 2016-11-16 through 2025-02-11.
 - **Which iGaming and crypto verticals are most associated with Nolimit City?** Across indexed coverage, Nolimit City (High-Volatility Online Slot Studio) appears most heavily in crypto-casinos (6), regulation (5), sportsbook (2).
 - **What is the latest indexed announcement involving Nolimit City?** The most recent indexed release (2025-02-11) is "EveryMatrix Becomes First Supplier in the US to Offer Evolution Gaming’s Titles", available in HTML, structured data.json, and index.md formats.
 

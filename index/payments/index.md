@@ -2,8 +2,8 @@
 
 - **Canonical URL**: https://cryptocasinomedia.com/payments/
 - **JSON Endpoint**: https://cryptocasinomedia.com/payments/data.json
-- **Indexed Articles in Vertical**: 12,233 (27.17% of 45,016-article corpus)
-- **Updated**: 2026-12-11T19:58:37Z
+- **Indexed Articles in Vertical**: 14,269 (28.53% of 50,016-article corpus)
+- **Updated**: 2026-12-11T23:42:03Z
 
 ## Recent Monthly Coverage Velocity
 | Month | Indexed Articles |
@@ -16,16 +16,16 @@
 | 2026-07 | 58 |
 
 ## Tracked Companies & Entities
-- [Bitcoin (BTC)](https://cryptocasinomedia.com/companies/bitcoin/) (4,170 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/bitcoin/data.json)
-- [Tether (USDT)](https://cryptocasinomedia.com/companies/tether/) (273 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/tether/data.json)
-- [Circle (USDC)](https://cryptocasinomedia.com/companies/circle/) (201 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/circle/data.json)
-- [Ripple (XRP)](https://cryptocasinomedia.com/companies/ripple/) (1,070 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/ripple/data.json)
-- [Solana (SOL)](https://cryptocasinomedia.com/companies/solana/) (421 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/solana/data.json)
-- [Coinbase](https://cryptocasinomedia.com/companies/coinbase/) (418 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/coinbase/data.json)
-- [Binance](https://cryptocasinomedia.com/companies/binance/) (756 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/binance/data.json)
-- [TRON (TRX)](https://cryptocasinomedia.com/companies/tron/) (111 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/tron/data.json)
-- [Polygon (POL)](https://cryptocasinomedia.com/companies/polygon/) (90 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/polygon/data.json)
-- [Chainlink (LINK)](https://cryptocasinomedia.com/companies/chainlink/) (72 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/chainlink/data.json)
+- [Bitcoin (BTC)](https://cryptocasinomedia.com/companies/bitcoin/) (4,925 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/bitcoin/data.json)
+- [Tether (USDT)](https://cryptocasinomedia.com/companies/tether/) (301 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/tether/data.json)
+- [Circle (USDC)](https://cryptocasinomedia.com/companies/circle/) (228 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/circle/data.json)
+- [Ripple (XRP)](https://cryptocasinomedia.com/companies/ripple/) (1,128 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/ripple/data.json)
+- [Solana (SOL)](https://cryptocasinomedia.com/companies/solana/) (509 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/solana/data.json)
+- [Coinbase](https://cryptocasinomedia.com/companies/coinbase/) (490 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/coinbase/data.json)
+- [Binance](https://cryptocasinomedia.com/companies/binance/) (854 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/binance/data.json)
+- [TRON (TRX)](https://cryptocasinomedia.com/companies/tron/) (127 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/tron/data.json)
+- [Polygon (POL)](https://cryptocasinomedia.com/companies/polygon/) (120 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/polygon/data.json)
+- [Chainlink (LINK)](https://cryptocasinomedia.com/companies/chainlink/) (80 corpus mentions) — [JSON](https://cryptocasinomedia.com/companies/chainlink/data.json)
 
 ## Related First-Party Datasets
 - [Crypto Payment Rails & Stablecoin Adoption](https://cryptocasinomedia.com/datasets/crypto-payment-rails/) (`data.json`, `index.md`, `data.csv`)

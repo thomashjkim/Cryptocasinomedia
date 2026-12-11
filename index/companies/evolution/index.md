@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/evolution/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/evolution/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/evolution/
-- **Indexed Coverage**: 171 articles (0.38% of 45,016-article corpus, 2016-06-06 to 2026-10-23)
+- **Indexed Coverage**: 174 articles (0.35% of 50,016-article corpus, 2015-07-07 to 2026-10-23)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.evolution.com, https://www.wikidata.org/wiki/Q28740748
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Evolution covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 171 unique news articles and press releases mentioning Evolution across its 45,016-article corpus (0.38% share), spanning 2016-06-06 through 2026-10-23.
-- **Which iGaming and crypto verticals are most associated with Evolution?** Across indexed coverage, Evolution (Live Casino & iGaming B2B Supplier) appears most heavily in crypto-casinos (62), regulation (57), sportsbook (42).
+- **How frequently is Evolution covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 174 unique news articles and press releases mentioning Evolution across its 50,016-article corpus (0.35% share), spanning 2015-07-07 through 2026-10-23.
+- **Which iGaming and crypto verticals are most associated with Evolution?** Across indexed coverage, Evolution (Live Casino & iGaming B2B Supplier) appears most heavily in crypto-casinos (63), regulation (58), sportsbook (43).
 - **What is the latest indexed announcement involving Evolution?** The most recent indexed release (2026-10-23) is "Evolution’s steady Q3 performance fails to excite CEO", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 62 | 36.3% |
-| regulation | 57 | 33.3% |
-| sportsbook | 42 | 24.6% |
-| payments | 7 | 4.1% |
-| sweepstakes | 3 | 1.8% |
+| crypto-casinos | 63 | 36.2% |
+| regulation | 58 | 33.3% |
+| sportsbook | 43 | 24.7% |
+| payments | 7 | 4.0% |
+| sweepstakes | 3 | 1.7% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2025-Q2 | 3 |
 | 2025-Q1 | 7 |
 
-## Latest Indexed Releases (Top 20 of 171)
+## Latest Indexed Releases (Top 20 of 174)
 - [Evolution’s steady Q3 performance fails to excite CEO](https://cryptocasinomedia.com/press-releases/evolutions-steady-q3-performance-fails-to-excite-ceo-2026/) (2026-10-23 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/evolutions-steady-q3-performance-fails-to-excite-ceo-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/evolutions-steady-q3-performance-fails-to-excite-ceo-2026/index.md)
 - [Evolution CEO ‘flabbergasted’ by Brazil betting ban as company awaits clarity](https://cryptocasinomedia.com/press-releases/evolution-ceo-flabbergasted-by-brazil-betting-ban-as-company-awaits-clarity-2026/) (2026-10-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/evolution-ceo-flabbergasted-by-brazil-betting-ban-as-company-awaits-clarity-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/evolution-ceo-flabbergasted-by-brazil-betting-ban-as-company-awaits-clarity-2026/index.md)
 - [Stake and Evolution Partner to Launch Provably Fair Live Dealer Tables for Web3 Audiences](https://cryptocasinomedia.com/press-releases/stake-and-evolution-partner-to-launch-provably-fair-live-dealer-tables-for-web3-audiences-2026/) (2026-10-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/stake-and-evolution-partner-to-launch-provably-fair-live-dealer-tables-for-web3-audiences-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/stake-and-evolution-partner-to-launch-provably-fair-live-dealer-tables-for-web3-audiences-2026/index.md)

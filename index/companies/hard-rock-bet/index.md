@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/hard-rock-bet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/hard-rock-bet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/hard-rock-bet/
-- **Indexed Coverage**: 49 articles (0.11% of 45,016-article corpus, 2023-01-04 to 2026-11-24)
+- **Indexed Coverage**: 49 articles (0.1% of 50,016-article corpus, 2023-01-04 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.hardrock.bet, https://www.wikidata.org/wiki/Q123338983
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Hard Rock Bet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 49 unique news articles and press releases mentioning Hard Rock Bet across its 45,016-article corpus (0.11% share), spanning 2023-01-04 through 2026-11-24.
+- **How frequently is Hard Rock Bet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 49 unique news articles and press releases mentioning Hard Rock Bet across its 50,016-article corpus (0.1% share), spanning 2023-01-04 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Hard Rock Bet?** Across indexed coverage, Hard Rock Bet (US Sportsbook, Casino & Hospitality Brand) appears most heavily in sportsbook (23), crypto-casinos (17), regulation (7).
 - **What is the latest indexed announcement involving Hard Rock Bet?** The most recent indexed release (2026-11-24) is "Seminole Hard Rock Casino es patrocinador oficial de la ciudad anfitriona de la Copa Mundial de Miami 2026™", available in HTML, structured data.json, and index.md formats.
 

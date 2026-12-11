@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/better-collective/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/better-collective/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/better-collective/
-- **Indexed Coverage**: 74 articles (0.16% of 45,016-article corpus, 2016-06-03 to 2026-10-20)
+- **Indexed Coverage**: 80 articles (0.16% of 50,016-article corpus, 2015-05-12 to 2026-10-20)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://bettercollective.com, https://www.wikidata.org/wiki/Q55605327
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Better Collective covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 74 unique news articles and press releases mentioning Better Collective across its 45,016-article corpus (0.16% share), spanning 2016-06-03 through 2026-10-20.
-- **Which iGaming and crypto verticals are most associated with Better Collective?** Across indexed coverage, Better Collective (Global Digital Sports Media & Betting Affiliate) appears most heavily in sportsbook (52), crypto-casinos (15), payments (4).
+- **How frequently is Better Collective covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Better Collective across its 50,016-article corpus (0.16% share), spanning 2015-05-12 through 2026-10-20.
+- **Which iGaming and crypto verticals are most associated with Better Collective?** Across indexed coverage, Better Collective (Global Digital Sports Media & Betting Affiliate) appears most heavily in sportsbook (56), crypto-casinos (17), payments (4).
 - **What is the latest indexed announcement involving Better Collective?** The most recent indexed release (2026-10-20) is "Better Collective debuts Prediction Pro ahead of US midterms", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 52 | 70.3% |
-| crypto-casinos | 15 | 20.3% |
-| payments | 4 | 5.4% |
-| regulation | 3 | 4.1% |
+| sportsbook | 56 | 70.0% |
+| crypto-casinos | 17 | 21.2% |
+| payments | 4 | 5.0% |
+| regulation | 3 | 3.8% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q2 | 3 |
 | 2025-Q1 | 8 |
 
-## Latest Indexed Releases (Top 20 of 74)
+## Latest Indexed Releases (Top 20 of 80)
 - [Better Collective debuts Prediction Pro ahead of US midterms](https://cryptocasinomedia.com/press-releases/better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026/) (2026-10-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026/index.md)
 - [Better Collective & Betsson tune to good vibes of Nordic Compass](https://cryptocasinomedia.com/press-releases/better-collective-betsson-tune-to-good-vibes-of-nordic-compass-2026/) (2026-10-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/better-collective-betsson-tune-to-good-vibes-of-nordic-compass-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/better-collective-betsson-tune-to-good-vibes-of-nordic-compass-2026/index.md)
 - [Better Collective’s US engine roars back, but is it built to last?](https://cryptocasinomedia.com/press-releases/better-collectives-us-engine-roars-back-but-is-it-built-to-last-2026/) (2026-08-25 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/better-collectives-us-engine-roars-back-but-is-it-built-to-last-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/better-collectives-us-engine-roars-back-but-is-it-built-to-last-2026/index.md)

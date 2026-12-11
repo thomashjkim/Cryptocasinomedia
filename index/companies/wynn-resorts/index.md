@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wynn-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wynn-resorts/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/wynn-resorts/
-- **Indexed Coverage**: 144 articles (0.32% of 45,016-article corpus, 2018-10-12 to 2026-11-24)
+- **Indexed Coverage**: 151 articles (0.3% of 50,016-article corpus, 2015-04-27 to 2026-11-24)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.wynnresorts.com, https://www.wikidata.org/wiki/Q2595866
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Wynn Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 144 unique news articles and press releases mentioning Wynn Resorts across its 45,016-article corpus (0.32% share), spanning 2018-10-12 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Wynn Resorts?** Across indexed coverage, Wynn Resorts (Luxury Casino & Integrated Resort Operator) appears most heavily in regulation (64), crypto-casinos (45), sportsbook (26).
+- **How frequently is Wynn Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 151 unique news articles and press releases mentioning Wynn Resorts across its 50,016-article corpus (0.3% share), spanning 2015-04-27 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Wynn Resorts?** Across indexed coverage, Wynn Resorts (Luxury Casino & Integrated Resort Operator) appears most heavily in regulation (68), crypto-casinos (47), sportsbook (27).
 - **What is the latest indexed announcement involving Wynn Resorts?** The most recent indexed release (2026-11-24) is "WYNN LAS VEGAS RECEIVES EIGHT AWARDS AT 2026 SOUTHERN NEVADA HOTEL CONCIERGE ASSOCIATION HONORS", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| regulation | 64 | 44.4% |
-| crypto-casinos | 45 | 31.2% |
-| sportsbook | 26 | 18.1% |
-| payments | 8 | 5.6% |
+| regulation | 68 | 45.0% |
+| crypto-casinos | 47 | 31.1% |
+| sportsbook | 27 | 17.9% |
+| payments | 8 | 5.3% |
 | sweepstakes | 1 | 0.7% |
 
 ## Quarterly Velocity
@@ -34,7 +34,7 @@
 | 2025-Q2 | 15 |
 | 2025-Q1 | 12 |
 
-## Latest Indexed Releases (Top 20 of 144)
+## Latest Indexed Releases (Top 20 of 151)
 - [WYNN LAS VEGAS RECEIVES EIGHT AWARDS AT 2026 SOUTHERN NEVADA HOTEL CONCIERGE ASSOCIATION HONORS](https://cryptocasinomedia.com/press-releases/wynn-las-vegas-receives-eight-awards-at-2026-southern-nevada-hotel-concierge-ass-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wynn-las-vegas-receives-eight-awards-at-2026-southern-nevada-hotel-concierge-ass-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wynn-las-vegas-receives-eight-awards-at-2026-southern-nevada-hotel-concierge-ass-2026/index.md)
 - [Wynn Resorts Announces Pricing of Private Offering of $900 Million of Wynn Resorts Finance 6.875% Senior Notes due 2035](https://cryptocasinomedia.com/press-releases/wynn-resorts-announces-pricing-of-private-offering-of-900-million-of-wynn-resort-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/wynn-resorts-announces-pricing-of-private-offering-of-900-million-of-wynn-resort-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wynn-resorts-announces-pricing-of-private-offering-of-900-million-of-wynn-resort-2026/index.md)
 - [CREATOR TV® AND WORLD POKER TOUR® RETURN WITH THE SECOND ANNUAL CREATOR POKER CHAMPIONSHIP AT WYNN LAS VEGAS](https://cryptocasinomedia.com/press-releases/creator-tv-and-world-poker-tour-return-with-the-second-annual-creator-poker-cham-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/creator-tv-and-world-poker-tour-return-with-the-second-annual-creator-poker-cham-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/creator-tv-and-world-poker-tour-return-with-the-second-annual-creator-poker-cham-2026/index.md)

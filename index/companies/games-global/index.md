@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/games-global/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/games-global/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/games-global/
-- **Indexed Coverage**: 11 articles (0.02% of 45,016-article corpus, 2023-03-23 to 2025-05-13)
+- **Indexed Coverage**: 11 articles (0.02% of 50,016-article corpus, 2023-03-23 to 2025-05-13)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.gamesglobal.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Games Global covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Games Global across its 45,016-article corpus (0.02% share), spanning 2023-03-23 through 2025-05-13.
+- **How frequently is Games Global covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Games Global across its 50,016-article corpus (0.02% share), spanning 2023-03-23 through 2025-05-13.
 - **Which iGaming and crypto verticals are most associated with Games Global?** Across indexed coverage, Games Global (Online Casino Content & Progressive Jackpot Supplier) appears most heavily in crypto-casinos (7), regulation (2), sportsbook (2).
 - **What is the latest indexed announcement involving Games Global?** The most recent indexed release (2025-05-13) is "Games Global launches exclusive slot title with Hard Rock Bet in New Jersey", available in HTML, structured data.json, and index.md formats.
 

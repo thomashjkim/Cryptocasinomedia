@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/super-group/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/super-group/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/super-group/
-- **Indexed Coverage**: 161 articles (0.36% of 45,016-article corpus, 2016-06-17 to 2026-11-09)
+- **Indexed Coverage**: 187 articles (0.37% of 50,016-article corpus, 2015-04-02 to 2026-11-09)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.supergroup.com, https://www.wikidata.org/wiki/Q4899202
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Super Group (Betway) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 161 unique news articles and press releases mentioning Super Group (Betway) across its 45,016-article corpus (0.36% share), spanning 2016-06-17 through 2026-11-09.
-- **Which iGaming and crypto verticals are most associated with Super Group (Betway)?** Across indexed coverage, Super Group (Betway) (Global Online Sportsbook & Casino Holding (SGHC)) appears most heavily in sportsbook (114), regulation (27), crypto-casinos (18).
+- **How frequently is Super Group (Betway) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 187 unique news articles and press releases mentioning Super Group (Betway) across its 50,016-article corpus (0.37% share), spanning 2015-04-02 through 2026-11-09.
+- **Which iGaming and crypto verticals are most associated with Super Group (Betway)?** Across indexed coverage, Super Group (Betway) (Global Online Sportsbook & Casino Holding (SGHC)) appears most heavily in sportsbook (135), regulation (28), crypto-casinos (21).
 - **What is the latest indexed announcement involving Super Group (Betway)?** The most recent indexed release (2026-11-09) is "Betway renews full Spanish status until 2029", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 114 | 70.8% |
-| regulation | 27 | 16.8% |
-| crypto-casinos | 18 | 11.2% |
-| payments | 2 | 1.2% |
+| sportsbook | 135 | 72.2% |
+| regulation | 28 | 15.0% |
+| crypto-casinos | 21 | 11.2% |
+| payments | 3 | 1.6% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q2 | 10 |
 | 2025-Q1 | 8 |
 
-## Latest Indexed Releases (Top 20 of 161)
+## Latest Indexed Releases (Top 20 of 187)
 - [Betway renews full Spanish status until 2029](https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/) (2026-11-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/index.md)
 - [Super Group cuts 2026 guidance after $40m sports hit as casino and UK growth hold up](https://cryptocasinomedia.com/press-releases/super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026/) (2026-11-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026/index.md)
 - [Super Group sees opportunity in UK gambling market consolidation](https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/) (2026-11-05 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/index.md)

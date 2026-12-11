@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/catena-media/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/catena-media/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/catena-media/
-- **Indexed Coverage**: 62 articles (0.14% of 45,016-article corpus, 2016-12-05 to 2026-10-19)
+- **Indexed Coverage**: 63 articles (0.13% of 50,016-article corpus, 2016-04-04 to 2026-10-19)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.catenamedia.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Catena Media covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 62 unique news articles and press releases mentioning Catena Media across its 45,016-article corpus (0.14% share), spanning 2016-12-05 through 2026-10-19.
-- **Which iGaming and crypto verticals are most associated with Catena Media?** Across indexed coverage, Catena Media (Online Sports Betting & Casino Affiliate) appears most heavily in crypto-casinos (33), sportsbook (19), payments (5).
+- **How frequently is Catena Media covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning Catena Media across its 50,016-article corpus (0.13% share), spanning 2016-04-04 through 2026-10-19.
+- **Which iGaming and crypto verticals are most associated with Catena Media?** Across indexed coverage, Catena Media (Online Sports Betting & Casino Affiliate) appears most heavily in crypto-casinos (34), sportsbook (19), payments (5).
 - **What is the latest indexed announcement involving Catena Media?** The most recent indexed release (2026-10-19) is "Catena Media withdraws double-digit growth hopes after “weak” Q3", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 33 | 53.2% |
-| sportsbook | 19 | 30.6% |
-| payments | 5 | 8.1% |
-| regulation | 4 | 6.5% |
+| crypto-casinos | 34 | 54.0% |
+| sportsbook | 19 | 30.2% |
+| payments | 5 | 7.9% |
+| regulation | 4 | 6.3% |
 | sweepstakes | 1 | 1.6% |
 
 ## Quarterly Velocity
@@ -34,7 +34,7 @@
 | 2025-Q2 | 7 |
 | 2025-Q1 | 2 |
 
-## Latest Indexed Releases (Top 20 of 62)
+## Latest Indexed Releases (Top 20 of 63)
 - [Catena Media withdraws double-digit growth hopes after “weak” Q3](https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/) (2026-10-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/index.md)
 - [Meet the Winners of the Affiliate Leaders Awards 2026](https://cryptocasinomedia.com/press-releases/meet-the-winners-of-the-affiliate-leaders-awards-2026/) (2026-10-01 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/meet-the-winners-of-the-affiliate-leaders-awards-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/meet-the-winners-of-the-affiliate-leaders-awards-2026/index.md)
 - [Catena Media hires former Accenture MD as interim CTO](https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/) (2026-09-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/index.md)

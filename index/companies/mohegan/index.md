@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mohegan/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mohegan/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mohegan/
-- **Indexed Coverage**: 59 articles (0.13% of 45,016-article corpus, 2020-01-03 to 2026-11-24)
+- **Indexed Coverage**: 59 articles (0.12% of 50,016-article corpus, 2020-01-03 to 2026-11-24)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://mohegangaming.com, https://www.wikidata.org/wiki/Q6893787
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Mohegan Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning Mohegan Gaming across its 45,016-article corpus (0.13% share), spanning 2020-01-03 through 2026-11-24.
+- **How frequently is Mohegan Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning Mohegan Gaming across its 50,016-article corpus (0.12% share), spanning 2020-01-03 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Mohegan Gaming?** Across indexed coverage, Mohegan Gaming (Tribal & International Casino Operator) appears most heavily in crypto-casinos (24), sportsbook (23), regulation (7).
 - **What is the latest indexed announcement involving Mohegan Gaming?** The most recent indexed release (2026-11-24) is "Mohegan Resorts Across North America Heat Up Summer 2026 with Hot Summer Fun", available in HTML, structured data.json, and index.md formats.
 

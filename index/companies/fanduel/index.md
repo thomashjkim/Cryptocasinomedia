@@ -4,19 +4,19 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fanduel/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fanduel/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/fanduel/
-- **Indexed Coverage**: 203 articles (0.45% of 45,016-article corpus, 2016-06-14 to 2026-11-24)
+- **Indexed Coverage**: 232 articles (0.46% of 50,016-article corpus, 2015-04-23 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.fanduel.com, https://www.wikidata.org/wiki/Q18150985
 
 ## Direct Answers (AEO Summary)
-- **How frequently is FanDuel covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 203 unique news articles and press releases mentioning FanDuel across its 45,016-article corpus (0.45% share), spanning 2016-06-14 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with FanDuel?** Across indexed coverage, FanDuel (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (203).
+- **How frequently is FanDuel covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 232 unique news articles and press releases mentioning FanDuel across its 50,016-article corpus (0.46% share), spanning 2015-04-23 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with FanDuel?** Across indexed coverage, FanDuel (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (232).
 - **What is the latest indexed announcement involving FanDuel?** The most recent indexed release (2026-11-24) is "THE NEWEST "LOVE ISLAND" SLOT HAS ENTERED THE VILLA ON FANDUEL CASINO WITH ARIANA MADIX AS LEAD AMBASSADOR", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 203 | 100.0% |
+| sportsbook | 232 | 100.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -30,7 +30,7 @@
 | 2025-Q2 | 17 |
 | 2025-Q1 | 10 |
 
-## Latest Indexed Releases (Top 20 of 203)
+## Latest Indexed Releases (Top 20 of 232)
 - [THE NEWEST "LOVE ISLAND" SLOT HAS ENTERED THE VILLA ON FANDUEL CASINO WITH ARIANA MADIX AS LEAD AMBASSADOR](https://cryptocasinomedia.com/press-releases/the-newest-love-island-slot-has-entered-the-villa-on-fanduel-casino-with-ariana-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-newest-love-island-slot-has-entered-the-villa-on-fanduel-casino-with-ariana-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-newest-love-island-slot-has-entered-the-villa-on-fanduel-casino-with-ariana-2026/index.md)
 - [FanDuel Introduces New Sportsbook Experiences to Give Customers More Value and Choice This NFL Season](https://cryptocasinomedia.com/press-releases/fanduel-introduces-new-sportsbook-experiences-to-give-customers-more-value-and-c-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanduel-introduces-new-sportsbook-experiences-to-give-customers-more-value-and-c-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanduel-introduces-new-sportsbook-experiences-to-give-customers-more-value-and-c-2026/index.md)
 - [FanDuel Expands Canadian Footprint with Planned Alberta Market Entry](https://cryptocasinomedia.com/press-releases/fanduel-expands-canadian-footprint-with-planned-alberta-market-entry-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanduel-expands-canadian-footprint-with-planned-alberta-market-entry-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanduel-expands-canadian-footprint-with-planned-alberta-market-entry-2026/index.md)

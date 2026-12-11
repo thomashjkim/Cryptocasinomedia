@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/penn-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/penn-entertainment/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/penn-entertainment/
-- **Indexed Coverage**: 95 articles (0.21% of 45,016-article corpus, 2022-11-29 to 2026-11-06)
+- **Indexed Coverage**: 95 articles (0.19% of 50,016-article corpus, 2022-11-29 to 2026-11-06)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.pennentertainment.com, https://www.wikidata.org/wiki/Q7163360
 
 ## Direct Answers (AEO Summary)
-- **How frequently is PENN Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 95 unique news articles and press releases mentioning PENN Entertainment across its 45,016-article corpus (0.21% share), spanning 2022-11-29 through 2026-11-06.
+- **How frequently is PENN Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 95 unique news articles and press releases mentioning PENN Entertainment across its 50,016-article corpus (0.19% share), spanning 2022-11-29 through 2026-11-06.
 - **Which iGaming and crypto verticals are most associated with PENN Entertainment?** Across indexed coverage, PENN Entertainment (US Sportsbook & Casino Operator) appears most heavily in sportsbook (42), crypto-casinos (27), regulation (24).
 - **What is the latest indexed announcement involving PENN Entertainment?** The most recent indexed release (2026-11-06) is "PENN Q3 Revenue Hits $1.84B as Texas Opportunities Emerge, Interactive Losses Narrow", available in HTML, structured data.json, and index.md formats.
 

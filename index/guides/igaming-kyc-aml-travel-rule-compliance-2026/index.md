@@ -3,7 +3,7 @@
 - **Publisher**: CryptoCasinoMedia Research Desk
 - **Canonical URL**: https://cryptocasinomedia.com/guides/igaming-kyc-aml-travel-rule-compliance-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/guides/igaming-kyc-aml-travel-rule-compliance-2026/data.json
-- **Updated**: 2026-12-11T19:58:37Z
+- **Updated**: 2026-12-11T23:42:03Z
 
 ## Executive Summary
 Global regulators converged in 2026 on risk-based KYC/AML standards for crypto gambling: tiered identity verification triggered by cumulative withdrawal thresholds, real-time on-chain KYT screening, EU MiCA-compliant stablecoin custody, and FATF Travel Rule messaging for VASP-to-VASP transfers.

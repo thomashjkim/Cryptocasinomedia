@@ -4,23 +4,23 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/novomatic/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/novomatic/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/novomatic/
-- **Indexed Coverage**: 168 articles (0.37% of 45,016-article corpus, 2016-06-30 to 2026-11-11)
+- **Indexed Coverage**: 174 articles (0.35% of 50,016-article corpus, 2015-09-25 to 2026-11-11)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.novomatic.com, https://www.wikidata.org/wiki/Q693221
 
 ## Direct Answers (AEO Summary)
-- **How frequently is NOVOMATIC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 168 unique news articles and press releases mentioning NOVOMATIC across its 45,016-article corpus (0.37% share), spanning 2016-06-30 through 2026-11-11.
-- **Which iGaming and crypto verticals are most associated with NOVOMATIC?** Across indexed coverage, NOVOMATIC (European Gaming Technology & Casino Group) appears most heavily in crypto-casinos (91), sportsbook (35), regulation (35).
+- **How frequently is NOVOMATIC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 174 unique news articles and press releases mentioning NOVOMATIC across its 50,016-article corpus (0.35% share), spanning 2015-09-25 through 2026-11-11.
+- **Which iGaming and crypto verticals are most associated with NOVOMATIC?** Across indexed coverage, NOVOMATIC (European Gaming Technology & Casino Group) appears most heavily in crypto-casinos (93), regulation (38), sportsbook (36).
 - **What is the latest indexed announcement involving NOVOMATIC?** The most recent indexed release (2026-11-11) is "SOFTSWISS Live Panel: “Brazil’s wake-up call for LatAm”", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 91 | 54.2% |
-| sportsbook | 35 | 20.8% |
-| regulation | 35 | 20.8% |
-| sweepstakes | 5 | 3.0% |
-| payments | 2 | 1.2% |
+| crypto-casinos | 93 | 53.4% |
+| regulation | 38 | 21.8% |
+| sportsbook | 36 | 20.7% |
+| sweepstakes | 5 | 2.9% |
+| payments | 2 | 1.1% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,7 +34,7 @@
 | 2025-Q2 | 13 |
 | 2025-Q1 | 11 |
 
-## Latest Indexed Releases (Top 20 of 168)
+## Latest Indexed Releases (Top 20 of 174)
 - [SOFTSWISS Live Panel: “Brazil’s wake-up call for LatAm”](https://cryptocasinomedia.com/press-releases/softswiss-live-panel-brazils-wake-up-call-for-latam-2026/) (2026-11-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/softswiss-live-panel-brazils-wake-up-call-for-latam-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/softswiss-live-panel-brazils-wake-up-call-for-latam-2026/index.md)
 - [Greentube launches Piggy Prizes: Ghost of Gambini](https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/) (2026-10-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/index.md)
 - [Greentube brings the house down with Highway to Bell Stack & Collect](https://cryptocasinomedia.com/press-releases/greentube-brings-the-house-down-with-highway-to-bell-stack-collect-2026/) (2026-09-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/greentube-brings-the-house-down-with-highway-to-bell-stack-collect-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/greentube-brings-the-house-down-with-highway-to-bell-stack-collect-2026/index.md)

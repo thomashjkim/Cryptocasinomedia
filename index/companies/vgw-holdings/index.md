@@ -4,12 +4,12 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/vgw-holdings/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/vgw-holdings/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/vgw-holdings/
-- **Indexed Coverage**: 53 articles (0.12% of 45,016-article corpus, 2020-08-04 to 2026-11-06)
+- **Indexed Coverage**: 53 articles (0.11% of 50,016-article corpus, 2020-08-04 to 2026-11-06)
 - **Primary Vertical**: sweepstakes
 - **Official / Wikidata**: https://www.vgw.co
 
 ## Direct Answers (AEO Summary)
-- **How frequently is VGW (Chumba / Luckyland) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning VGW (Chumba / Luckyland) across its 45,016-article corpus (0.12% share), spanning 2020-08-04 through 2026-11-06.
+- **How frequently is VGW (Chumba / Luckyland) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning VGW (Chumba / Luckyland) across its 50,016-article corpus (0.11% share), spanning 2020-08-04 through 2026-11-06.
 - **Which iGaming and crypto verticals are most associated with VGW (Chumba / Luckyland)?** Across indexed coverage, VGW (Chumba / Luckyland) (US Social & Sweepstakes Casino Operator) appears most heavily in sweepstakes (52), payments (1).
 - **What is the latest indexed announcement involving VGW (Chumba / Luckyland)?** The most recent indexed release (2026-11-06) is "Arkansas AG sues Kalshi and VGW over alleged illegal gambling", available in HTML, structured data.json, and index.md formats.
 

@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kindred-group/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kindred-group/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/kindred-group/
-- **Indexed Coverage**: 129 articles (0.29% of 45,016-article corpus, 2016-06-06 to 2026-09-22)
+- **Indexed Coverage**: 180 articles (0.36% of 50,016-article corpus, 2015-04-13 to 2026-09-22)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.kindredgroup.com, https://www.wikidata.org/wiki/Q1756019
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kindred Group (Unibet) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 129 unique news articles and press releases mentioning Kindred Group (Unibet) across its 45,016-article corpus (0.29% share), spanning 2016-06-06 through 2026-09-22.
-- **Which iGaming and crypto verticals are most associated with Kindred Group (Unibet)?** Across indexed coverage, Kindred Group (Unibet) (European Online Gambling Operator) appears most heavily in sportsbook (72), crypto-casinos (27), regulation (22).
+- **How frequently is Kindred Group (Unibet) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 180 unique news articles and press releases mentioning Kindred Group (Unibet) across its 50,016-article corpus (0.36% share), spanning 2015-04-13 through 2026-09-22.
+- **Which iGaming and crypto verticals are most associated with Kindred Group (Unibet)?** Across indexed coverage, Kindred Group (Unibet) (European Online Gambling Operator) appears most heavily in sportsbook (115), crypto-casinos (29), regulation (27).
 - **What is the latest indexed announcement involving Kindred Group (Unibet)?** The most recent indexed release (2026-09-22) is "Relax Gaming launches Dream Drop in the regulated market of Denmark with FDJ UNITED brands", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 72 | 55.8% |
-| crypto-casinos | 27 | 20.9% |
-| regulation | 22 | 17.1% |
-| payments | 8 | 6.2% |
+| sportsbook | 115 | 63.9% |
+| crypto-casinos | 29 | 16.1% |
+| regulation | 27 | 15.0% |
+| payments | 9 | 5.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2025-Q1 | 9 |
 | 2024-Q4 | 4 |
 
-## Latest Indexed Releases (Top 20 of 129)
+## Latest Indexed Releases (Top 20 of 180)
 - [Relax Gaming launches Dream Drop in the regulated market of Denmark with FDJ UNITED brands](https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026/) (2026-09-22 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026/index.md)
 - [Dutch trade body threatens Meta with EC complaint over gambling ads](https://cryptocasinomedia.com/press-releases/dutch-trade-body-threatens-meta-with-ec-complaint-over-gambling-ads-2026/) (2026-06-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/dutch-trade-body-threatens-meta-with-ec-complaint-over-gambling-ads-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/dutch-trade-body-threatens-meta-with-ec-complaint-over-gambling-ads-2026/index.md)
 - [FDJ rules out UK exit for Unibet as betting and gaming chief outlines turnaround plan](https://cryptocasinomedia.com/press-releases/fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026/) (2026-04-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026/index.md)

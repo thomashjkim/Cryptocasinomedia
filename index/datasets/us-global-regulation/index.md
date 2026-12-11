@@ -3,19 +3,19 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/us-global-regulation/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/us-global-regulation/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv
-- **Sample Size**: 45,016 articles + 51 US jurisdictions (updated 2026-12-11T19:58:03Z)
+- **Sample Size**: 50,016 articles + 51 US jurisdictions (updated 2026-12-11T23:13:18Z)
 
 ## Regulatory Coverage Mentions
 | Jurisdiction / Framework | Mentions | Share (%) |
 | --- | --- | --- |
-| US State Regulators (NJ / PA / MI / NY / etc.) | 4436 | 9.85% |
-| Brazil / LATAM Regulation | 1778 | 3.95% |
-| Curacao (GCB / LOK Reform) | 604 | 1.34% |
-| UK Gambling Commission (UKGC) | 460 | 1.02% |
-| Sweepstakes & Dual-Currency Oversight | 408 | 0.91% |
-| Ontario / Canada (AGCO / iGO) | 331 | 0.74% |
-| EU MiCA & European Compliance | 185 | 0.41% |
-| Malta Gaming Authority (MGA) | 166 | 0.37% |
+| US State Regulators (NJ / PA / MI / NY / etc.) | 4730 | 9.46% |
+| Brazil / LATAM Regulation | 1837 | 3.67% |
+| Curacao (GCB / LOK Reform) | 615 | 1.23% |
+| UK Gambling Commission (UKGC) | 489 | 0.98% |
+| Sweepstakes & Dual-Currency Oversight | 413 | 0.83% |
+| Ontario / Canada (AGCO / iGO) | 335 | 0.67% |
+| EU MiCA & European Compliance | 219 | 0.44% |
+| Malta Gaming Authority (MGA) | 173 | 0.35% |
 
 ## US 51-Jurisdiction Regulatory Matrix
 | State | Code | Online Casino | Sports Betting | Sweepstakes |

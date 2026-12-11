@@ -3,7 +3,7 @@
 - **Publisher**: CryptoCasinoMedia Research Desk
 - **Canonical URL**: https://cryptocasinomedia.com/guides/prediction-markets-kalshi-vs-polymarket-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/guides/prediction-markets-kalshi-vs-polymarket-2026/data.json
-- **Updated**: 2026-12-11T19:58:37Z
+- **Updated**: 2026-12-11T23:42:03Z
 
 ## Executive Summary
 Prediction markets became the fastest-growing vertical adjacent to US sportsbooks in 2025–2026. Kalshi operates as a CFTC-regulated Designated Contract Market (DCM) with fiat USD settlement nationwide, while Polymarket leads global on-chain volume using Polygon and USDC. Both face ongoing federal-vs-state jurisdictional disputes over sports event contracts.

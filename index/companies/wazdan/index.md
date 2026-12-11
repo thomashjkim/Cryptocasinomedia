@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wazdan/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wazdan/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/wazdan/
-- **Indexed Coverage**: 29 articles (0.06% of 45,016-article corpus, 2020-03-03 to 2026-03-27)
-- **Primary Vertical**: crypto-casinos
+- **Indexed Coverage**: 30 articles (0.06% of 50,016-article corpus, 2016-04-15 to 2026-03-27)
+- **Primary Vertical**: regulation
 - **Official / Wikidata**: https://wazdan.com
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Wazdan across its 45,016-article corpus (0.06% share), spanning 2020-03-03 through 2026-03-27.
-- **Which iGaming and crypto verticals are most associated with Wazdan?** Across indexed coverage, Wazdan (iGaming Slot & Engagement Mechanics Provider) appears most heavily in crypto-casinos (10), sportsbook (9), regulation (9).
+- **How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Wazdan across its 50,016-article corpus (0.06% share), spanning 2016-04-15 through 2026-03-27.
+- **Which iGaming and crypto verticals are most associated with Wazdan?** Across indexed coverage, Wazdan (iGaming Slot & Engagement Mechanics Provider) appears most heavily in regulation (10), crypto-casinos (10), sportsbook (9).
 - **What is the latest indexed announcement involving Wazdan?** The most recent indexed release (2026-03-27) is "win2day Adds Wazdan Titles in Austrian iGaming", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| crypto-casinos | 10 | 34.5% |
-| sportsbook | 9 | 31.0% |
-| regulation | 9 | 31.0% |
-| payments | 1 | 3.4% |
+| regulation | 10 | 33.3% |
+| crypto-casinos | 10 | 33.3% |
+| sportsbook | 9 | 30.0% |
+| payments | 1 | 3.3% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -33,7 +33,7 @@
 | 2020-Q2 | 4 |
 | 2020-Q1 | 2 |
 
-## Latest Indexed Releases (Top 20 of 29)
+## Latest Indexed Releases (Top 20 of 30)
 - [win2day Adds Wazdan Titles in Austrian iGaming](https://cryptocasinomedia.com/press-releases/win2day-adds-wazdan-titles-in-austrian-igaming-2026/) (2026-03-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/win2day-adds-wazdan-titles-in-austrian-igaming-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/win2day-adds-wazdan-titles-in-austrian-igaming-2026/index.md)
 - [Casino Interlaken Adds Wazdan iGaming Content](https://cryptocasinomedia.com/press-releases/casino-interlaken-adds-wazdan-igaming-content-2026/) (2026-03-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/casino-interlaken-adds-wazdan-igaming-content-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/casino-interlaken-adds-wazdan-igaming-content-2026/index.md)
 - [FanDuel Partners Wazdan for North America iGaming Launch](https://cryptocasinomedia.com/press-releases/fanduel-partners-wazdan-for-north-america-igaming-launch-2026/) (2026-03-03 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanduel-partners-wazdan-for-north-america-igaming-launch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanduel-partners-wazdan-for-north-america-igaming-launch-2026/index.md)

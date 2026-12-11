@@ -4,21 +4,21 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bitcoin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bitcoin/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bitcoin/
-- **Indexed Coverage**: 4,170 articles (9.26% of 45,016-article corpus, 2016-06-03 to 2026-12-03)
+- **Indexed Coverage**: 4,925 articles (9.85% of 50,016-article corpus, 2015-04-15 to 2026-12-03)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://bitcoin.org, https://www.wikidata.org/wiki/Q131723
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Bitcoin (BTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 4,170 unique news articles and press releases mentioning Bitcoin (BTC) across its 45,016-article corpus (9.26% share), spanning 2016-06-03 through 2026-12-03.
-- **Which iGaming and crypto verticals are most associated with Bitcoin (BTC)?** Across indexed coverage, Bitcoin (BTC) (Primary Crypto Casino Settlement Asset) appears most heavily in payments (3,427), sportsbook (724), crypto-casinos (12).
+- **How frequently is Bitcoin (BTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 4,925 unique news articles and press releases mentioning Bitcoin (BTC) across its 50,016-article corpus (9.85% share), spanning 2015-04-15 through 2026-12-03.
+- **Which iGaming and crypto verticals are most associated with Bitcoin (BTC)?** Across indexed coverage, Bitcoin (BTC) (Primary Crypto Casino Settlement Asset) appears most heavily in payments (4,069), sportsbook (837), crypto-casinos (12).
 - **What is the latest indexed announcement involving Bitcoin (BTC)?** The most recent indexed release (2026-12-03) is "Two AI Leases Worth $35 Billion Show How Far Bitcoin Miners Have Moved", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 3,427 | 82.2% |
-| sportsbook | 724 | 17.4% |
-| crypto-casinos | 12 | 0.3% |
+| payments | 4,069 | 82.6% |
+| sportsbook | 837 | 17.0% |
+| crypto-casinos | 12 | 0.2% |
 | regulation | 5 | 0.1% |
 | press-releases | 2 | 0.0% |
 
@@ -34,7 +34,7 @@
 | 2024-Q3 | 458 |
 | 2024-Q2 | 24 |
 
-## Latest Indexed Releases (Top 20 of 4,170)
+## Latest Indexed Releases (Top 20 of 4,925)
 - [Two AI Leases Worth $35 Billion Show How Far Bitcoin Miners Have Moved](https://cryptocasinomedia.com/press-releases/two-ai-leases-worth-35-billion-show-how-far-bitcoin-miners-have-moved-2026/) (2026-12-03 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/two-ai-leases-worth-35-billion-show-how-far-bitcoin-miners-have-moved-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/two-ai-leases-worth-35-billion-show-how-far-bitcoin-miners-have-moved-2026/index.md)
 - [Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs](https://cryptocasinomedia.com/press-releases/bitcoin-is-struggling-to-find-a-bottom-as-billions-flow-out-of-etfs-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-is-struggling-to-find-a-bottom-as-billions-flow-out-of-etfs-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-is-struggling-to-find-a-bottom-as-billions-flow-out-of-etfs-2026/index.md)
 - [Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test](https://cryptocasinomedia.com/press-releases/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-criti-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-criti-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-criti-2026/index.md)
