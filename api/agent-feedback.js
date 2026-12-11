@@ -21,6 +21,30 @@ const telemetryReady = registerTelemetry().catch((err) => {
   console.error("[feedback-otel] Failed to register OpenTelemetry:", err && err.message ? err.message : err);
 });
 
+const ALLOWED_QUICK_VOTE_PREFIXES = [
+  "/developers",
+  "/agent",
+  "/feedback",
+  "/api/agent-feedback",
+  "/api/mcp",
+  "/llms.txt",
+  "/llms-full.txt",
+];
+
+function isRetiredQuickVoteSource(rawFrom) {
+  const fromStr = String(rawFrom || "").trim();
+  if (!fromStr) return false;
+  let pathname = "";
+  try {
+    pathname = new URL(fromStr, "https://cryptocasinomedia.com").pathname.toLowerCase();
+  } catch {
+    pathname = fromStr.toLowerCase();
+  }
+  return !ALLOWED_QUICK_VOTE_PREFIXES.some(
+    (prefix) => pathname === prefix || pathname === `${prefix}/` || pathname.startsWith(`${prefix}/`)
+  );
+}
+
 module.exports = async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
@@ -34,6 +58,17 @@ module.exports = async (req, res) => {
 
   if (req.method === "GET") {
     if (req.query && (req.query.vote || req.query.answer)) {
+      const sourceFrom = req.query.from || req.query.url || req.query.page || "";
+      if (isRetiredQuickVoteSource(sourceFrom)) {
+        res.setHeader("Cache-Control", "public, max-age=86400");
+        return res.status(410).json({
+          ok: false,
+          status: "gone",
+          message:
+            "Quick-vote links on content pages have been retired. Use /developers/, /agent/, /feedback/, /llms.txt, or MCP submit_agent_feedback.",
+          activeFeedbackUrl: "https://cryptocasinomedia.com/feedback/",
+        });
+      }
       await telemetryReady;
       const inboundContext = propagation.extract(context.active(), req.headers || {});
       return context.with(inboundContext, async () => {
