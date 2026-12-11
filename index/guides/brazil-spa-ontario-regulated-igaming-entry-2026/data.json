@@ -1,0 +1,129 @@
+{
+  "url": "https://cryptocasinomedia.com/guides/brazil-spa-ontario-regulated-igaming-entry-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/guides/brazil-spa-ontario-regulated-igaming-entry-2026/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/guides/brazil-spa-ontario-regulated-igaming-entry-2026/index.md",
+  "title": "Regulated Market Entry Guide: Brazil SPA & Ontario iGO Licensing (2026) — CryptoCasinoMedia",
+  "description": "Tax structures, Pix payment mandates, local entity rules, and B2B supplier certification for Brazil and Ontario.",
+  "badge": "Regulated Markets",
+  "updatedAt": "2026-12-11T19:54:11Z",
+  "executiveSummary": "Brazil (regulated by the Ministry of Finance's SPA) and Ontario, Canada (regulated by AGCO and iGaming Ontario) represent the two highest-growth newly regulated iGaming markets in the Americas. Both enforce strict local payment, responsible gambling, and technical certification standards.",
+  "comparisonTable": {
+    "title": "Brazil SPA vs. Ontario iGO Market Comparison (2026)",
+    "headers": [
+      "Parameter",
+      "Brazil (SPA / Law 14.790)",
+      "Ontario (AGCO / iGO)"
+    ],
+    "rows": [
+      [
+        "Regulator",
+        "Secretariat of Prizes and Bets (SPA)",
+        "AGCO & iGaming Ontario (iGO)"
+      ],
+      [
+        "Primary Payment Rail",
+        "Pix (mandatory local instant rail; crypto/credit restricted)",
+        "Interac e-Transfer, cards, regulated e-wallets"
+      ],
+      [
+        "Tax / Revenue Share",
+        "12% GGR tax + federal/corporate levies + license fee",
+        "~20% gross gaming revenue share"
+      ],
+      [
+        "Local Presence",
+        "Mandatory Brazilian subsidiary & .bet.br domain",
+        "AGCO registration + iGO operating agreement"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Brazil's .bet.br Transition & Enforcement",
+      "body": "Brazil's SPA enforces domain blocking of unlicensed operators via ANATEL and prohibits credit cards and direct crypto deposits on licensed .bet.br platforms, making instant Pix integration and local KYC mandatory."
+    },
+    {
+      "heading": "Ontario's Open Competitive Model",
+      "body": "Ontario's open licensing model hosts 45+ regulated operators (including DraftKings, FanDuel, BetMGM, bet365, and BetRivers), providing a proven blueprint for other Canadian provinces such as Alberta."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can licensed Brazilian betting sites accept cryptocurrency?",
+      "answer": "Under Brazil's SPA regulations, licensed .bet.br operators must use authorized local financial institutions and Pix; direct cryptocurrency deposits are prohibited."
+    },
+    {
+      "question": "How many operators are licensed in Ontario?",
+      "answer": "Ontario maintains an open market with over 45 registered commercial operators operating dozens of regulated sportsbook and online casino sites."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "url": "https://cryptocasinomedia.com/datasets/global-licensing-index/",
+      "label": "Global Licensing Jurisdictions Dataset"
+    },
+    {
+      "url": "https://cryptocasinomedia.com/companies/flutter-entertainment/",
+      "label": "Flutter Entertainment Hub"
+    },
+    {
+      "url": "https://cryptocasinomedia.com/companies/betano-kaizen/",
+      "label": "Kaizen Gaming (Betano) Hub"
+    },
+    {
+      "url": "https://cryptocasinomedia.com/companies/rush-street-interactive/",
+      "label": "Rush Street Interactive Hub"
+    }
+  ],
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://cryptocasinomedia.com/guides/brazil-spa-ontario-regulated-igaming-entry-2026/#article",
+        "headline": "Regulated Market Entry Guide: Brazil SPA & Ontario iGO Licensing (2026)",
+        "description": "Tax structures, Pix payment mandates, local entity rules, and B2B supplier certification for Brazil and Ontario.",
+        "url": "https://cryptocasinomedia.com/guides/brazil-spa-ontario-regulated-igaming-entry-2026/",
+        "datePublished": "2026-12-11T15:00:00Z",
+        "dateModified": "2026-12-11T19:54:11Z",
+        "author": {
+          "@type": "Organization",
+          "name": "CryptoCasinoMedia Research Desk",
+          "url": "https://cryptocasinomedia.com/authors/cryptocasinomedia-research/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CryptoCasinoMedia",
+          "url": "https://cryptocasinomedia.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cryptocasinomedia.com/favicon.ico"
+          }
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://cryptocasinomedia.com/guides/brazil-spa-ontario-regulated-igaming-entry-2026/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can licensed Brazilian betting sites accept cryptocurrency?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under Brazil's SPA regulations, licensed .bet.br operators must use authorized local financial institutions and Pix; direct cryptocurrency deposits are prohibited."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many operators are licensed in Ontario?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ontario maintains an open market with over 45 registered commercial operators operating dozens of regulated sportsbook and online casino sites."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

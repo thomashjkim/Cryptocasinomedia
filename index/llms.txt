@@ -383,8 +383,8 @@ Aggregated entity dossiers across our 40,016-article corpus with Answer-First su
 CryptoCasinoMedia currently indexes **40,016 total articles** (321 active editorial + 39,695 historical archive). Every public page exposes both structured `data.json` (`<link rel="alternate" type="application/json">`) and clean Markdown `index.md` (`<link rel="alternate" type="text/markdown">`, plus `/*.md` rewrites and `Accept: text/markdown`) for zero-scraping ingestion:
 - Root JSON Index: https://cryptocasinomedia.com/data.json
 - Root Markdown Index: https://cryptocasinomedia.com/index.md
-- Complete JSON Sitemap (41418 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
-- Complete Markdown Sitemap (41418 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
+- Complete JSON Sitemap (41428 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
+- Complete Markdown Sitemap (41428 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
 - Complete Sitemap Index (90 child sitemaps including 80 split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
 - JSON Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
 - Markdown Pattern: Append `index.md` or `.md` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/index.md` or `https://cryptocasinomedia.com/press-releases/<slug>.md`)

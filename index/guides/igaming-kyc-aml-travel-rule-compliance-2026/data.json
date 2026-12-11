@@ -1,0 +1,124 @@
+{
+  "url": "https://cryptocasinomedia.com/guides/igaming-kyc-aml-travel-rule-compliance-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/guides/igaming-kyc-aml-travel-rule-compliance-2026/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/guides/igaming-kyc-aml-travel-rule-compliance-2026/index.md",
+  "title": "Crypto Casino KYC, AML, MiCA & FATF Travel Rule Compliance Guide (2026) — CryptoCasinoMedia",
+  "description": "Risk-based KYC tiers, EU MiCA stablecoin rules, FATF Travel Rule thresholds, and automated on-chain sanctions screening.",
+  "badge": "Compliance & AML",
+  "updatedAt": "2026-12-11T19:54:11Z",
+  "executiveSummary": "Global regulators converged in 2026 on risk-based KYC/AML standards for crypto gambling: tiered identity verification triggered by cumulative withdrawal thresholds, real-time on-chain KYT screening, EU MiCA-compliant stablecoin custody, and FATF Travel Rule messaging for VASP-to-VASP transfers.",
+  "comparisonTable": {
+    "title": "Tiered Risk-Based KYC/AML Framework (2026 Standard)",
+    "headers": [
+      "Compliance Tier",
+      "Trigger Threshold",
+      "Verification Controls"
+    ],
+    "rows": [
+      [
+        "Tier 0 (Wallet / Registration)",
+        "Account creation / micro deposits",
+        "IP geolocation, sanctions list & on-chain KYT wallet screening"
+      ],
+      [
+        "Tier 1 (Standard KYC)",
+        "Cumulative withdrawals (~$2,000+ equivalent)",
+        "Government ID, liveness selfie & PEP/sanctions check"
+      ],
+      [
+        "Tier 2 (Enhanced Due Diligence)",
+        "High-value VIPs or risk alerts ($10,000+)",
+        "Source of Funds (SoF), Source of Wealth (SoW) & manual MLRO review"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "EU MiCA Impact on European Crypto Payments",
+      "body": "Under the European Union's Markets in Crypto-Assets (MiCA) regime, European VASPs and payment processors must use authorized Electronic Money Token (EMT) issuers and licensed CASPs, increasing USDC and EUR-pegged stablecoin adoption across regulated EU operators."
+    },
+    {
+      "heading": "Balancing Frictionless UX with Regulatory Survival",
+      "body": "Automated biometric KYC (Sumsub, Veriff, Onfido) now completes Tier-1 verification in under 60 seconds, allowing operators to maintain high conversion while protecting banking and licensing relationships."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the FATF Travel Rule apply to crypto casinos?",
+      "answer": "When crypto casinos interact with regulated VASPs/exchanges above jurisdiction thresholds (often €1,000 or $3,000), originator and beneficiary Travel Rule data exchange increasingly applies."
+    },
+    {
+      "question": "What is KYT in crypto gambling?",
+      "answer": "Know Your Transaction (KYT) is real-time blockchain analytics that scores incoming and outgoing crypto transfers for exposure to sanctioned wallets, hacks, darknet markets, or mixers."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "url": "https://cryptocasinomedia.com/datasets/us-global-regulation/",
+      "label": "US 51-State & Global Regulatory Index"
+    },
+    {
+      "url": "https://cryptocasinomedia.com/companies/sec/",
+      "label": "U.S. SEC Regulatory Hub"
+    },
+    {
+      "url": "https://cryptocasinomedia.com/companies/ukgc/",
+      "label": "UKGC Compliance Hub"
+    },
+    {
+      "url": "https://cryptocasinomedia.com/regulation/",
+      "label": "Regulation Vertical Hub"
+    }
+  ],
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://cryptocasinomedia.com/guides/igaming-kyc-aml-travel-rule-compliance-2026/#article",
+        "headline": "Crypto Casino KYC, AML, MiCA & FATF Travel Rule Compliance Guide (2026)",
+        "description": "Risk-based KYC tiers, EU MiCA stablecoin rules, FATF Travel Rule thresholds, and automated on-chain sanctions screening.",
+        "url": "https://cryptocasinomedia.com/guides/igaming-kyc-aml-travel-rule-compliance-2026/",
+        "datePublished": "2026-12-11T15:00:00Z",
+        "dateModified": "2026-12-11T19:54:11Z",
+        "author": {
+          "@type": "Organization",
+          "name": "CryptoCasinoMedia Research Desk",
+          "url": "https://cryptocasinomedia.com/authors/cryptocasinomedia-research/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CryptoCasinoMedia",
+          "url": "https://cryptocasinomedia.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cryptocasinomedia.com/favicon.ico"
+          }
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://cryptocasinomedia.com/guides/igaming-kyc-aml-travel-rule-compliance-2026/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the FATF Travel Rule apply to crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When crypto casinos interact with regulated VASPs/exchanges above jurisdiction thresholds (often €1,000 or $3,000), originator and beneficiary Travel Rule data exchange increasingly applies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is KYT in crypto gambling?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Know Your Transaction (KYT) is real-time blockchain analytics that scores incoming and outgoing crypto transfers for exposure to sanctioned wallets, hacks, darknet markets, or mixers."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

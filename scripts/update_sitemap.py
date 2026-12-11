@@ -121,13 +121,14 @@ authors_xml_lines.append('</urlset>\n')
 guides_sitemap_path = os.path.join(PROJECT_ROOT, "index/sitemaps/guides.xml")
 guides_pages = [
     ("https://cryptocasinomedia.com/guides/", latest_date, "daily", "1.0"),
-    ("https://cryptocasinomedia.com/guides/best-crypto-casinos-2026/", latest_date, "weekly", "1.0"),
-    ("https://cryptocasinomedia.com/guides/fast-withdrawal-crypto-casinos/", latest_date, "weekly", "1.0"),
-    ("https://cryptocasinomedia.com/guides/no-kyc-crypto-casinos/", latest_date, "weekly", "1.0"),
-    ("https://cryptocasinomedia.com/guides/regulation-2026/", "2026-10-30", "monthly", "0.9"),
-    ("https://cryptocasinomedia.com/guides/sweepstakes-market/", "2026-10-30", "monthly", "0.9"),
-    ("https://cryptocasinomedia.com/guides/gamblefi-telegram/", "2026-10-30", "monthly", "0.9"),
 ]
+_guides_root = os.path.join(PROJECT_ROOT, "index", "guides")
+if os.path.isdir(_guides_root):
+    for _gslug in sorted(os.listdir(_guides_root)):
+        _gdir = os.path.join(_guides_root, _gslug)
+        if os.path.isdir(_gdir) and os.path.exists(os.path.join(_gdir, "index.html")):
+            _prio = "1.0" if _gslug in ("best-crypto-casinos-2026", "fast-withdrawal-crypto-casinos", "no-kyc-crypto-casinos") else "0.9"
+            guides_pages.append((f"https://cryptocasinomedia.com/guides/{_gslug}/", latest_date, "weekly", _prio))
 guides_xml_lines = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
