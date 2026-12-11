@@ -4,9 +4,9 @@
   "mdUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/data.csv",
   "title": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
-  "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,012 articles.",
-  "updatedAt": "2026-12-11T07:39:59Z",
-  "totalArticles": 40012,
+  "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,016 articles.",
+  "updatedAt": "2026-12-11T14:10:27Z",
+  "totalArticles": 40016,
   "operatorMomentum": [
     {
       "entity": "Stake",
@@ -85,7 +85,7 @@
     },
     {
       "entity": "ACR Poker",
-      "mentions": 32,
+      "mentions": 33,
       "sharePct": 0.08
     }
   ],
@@ -107,7 +107,7 @@
         "@id": "https://cryptocasinomedia.com/datasets/operator-momentum/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/operator-momentum/",
         "name": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
-        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,012 articles.",
+        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,016 articles.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -116,9 +116,9 @@
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/operator-momentum/#dataset",
         "name": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
-        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,012 articles.",
+        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,016 articles.",
         "url": "https://cryptocasinomedia.com/datasets/operator-momentum/",
-        "dateModified": "2026-12-11T07:39:59Z",
+        "dateModified": "2026-12-11T14:10:27Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

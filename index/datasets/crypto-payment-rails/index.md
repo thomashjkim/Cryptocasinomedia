@@ -5,22 +5,22 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md
 
-> Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 40,012 B2B articles.
+> Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 40,016 B2B articles.
 
 DATASET 03 · PAYMENTS & SETTLEMENT
 
 ## Crypto Payment Rails & Stablecoin Adoption (2026)
 
-Observed keyword and technology mention rates across all 40,012 indexed articles and the Payments vertical.
+Observed keyword and technology mention rates across all 40,016 indexed articles and the Payments vertical.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv)
 
 | Payment Rail / Technology | All-Corpus Mentions | All-Corpus Share (%) | Payments Vertical Mentions | Payments Vertical Share (%) |
 | --- | --- | --- | --- | --- |
 | Bitcoin / BTC | 3,701 | 9.25% | 2,978 | 30.16% |
-| Stablecoins (USDC / USDT) | 1,092 | 2.73% | 906 | 9.18% |
-| Ethereum / ETH | 1,883 | 4.71% | 1,531 | 15.51% |
-| Solana / SOL | 652 | 1.63% | 517 | 5.24% |
+| Stablecoins (USDC / USDT) | 1,092 | 2.73% | 906 | 9.17% |
+| Ethereum / ETH | 1,883 | 4.71% | 1,531 | 15.5% |
+| Solana / SOL | 653 | 1.63% | 517 | 5.24% |
 | Layer-2 / Rollups | 506 | 1.26% | 328 | 3.32% |
 | Fast Withdrawals / Instant Payout | 17 | 0.04% | 10 | 0.1% |
 | KYC / AML / Compliance | 532 | 1.33% | 154 | 1.56% |

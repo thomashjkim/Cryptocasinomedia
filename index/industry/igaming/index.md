@@ -39,11 +39,11 @@ Operator obligations to detect and protect problem gamblers, including self-excl
 
 ### Latest Coverage
 
+- [sportsbook — Patrick Duffy, la star de « Dallas », a fait ses devoirs à la table de poker du bar de ses parents.](https://cryptocasinomedia.com/press-releases/patrick-duffy-la-star-de-dallas-a-fait-ses-devoirs-à-la-table-de-poker-du-bar-de-2026/)
+- [sportsbook — ACR Poker's Wahoo_son Converts $10 Satellite Into $30,000 WSOP Paradise Package](https://cryptocasinomedia.com/press-releases/acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026/)
+- [payments — Northwest Bank Celebrates Gahanna Financial Center Grand Opening, Strengthens Community Partnership with Gahanna Residents in Need](https://cryptocasinomedia.com/press-releases/northwest-bank-celebrates-gahanna-financial-center-grand-opening-strengthens-com-2026/)
+- [press-releases — XY.AI Achieves HITRUST e1, Certification, Demonstrating Commitment to Cybersecurity and Information Protection](https://cryptocasinomedia.com/press-releases/xyai-achieves-hitrust-e1-certification-demonstrating-commitment-to-cybersecurity-2026/)
 - [crypto-casinos — One crypto casino, two modes: Ludivion splits the lobby for gamblers and gamers](https://cryptocasinomedia.com/press-releases/ludivion-one-crypto-casino-two-modes-gamblers-gamers-2026/)
-- [sportsbook — ACR Poker Pro Alex Foxen New Leader in 2026 WSOP Player of the Year Race](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-new-leader-in-2026-wsop-player-of-the-year-race-2026/)
-- [sportsbook — ACR Poker Pro Alex Foxen Reaches Two Final Tables at WSOP Paradise in Hold'em and Omaha](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-reaches-two-final-tables-at-wsop-paradise-in-holdem-and-2026/)
-- [payments — Equitable Bank increases prime rate](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
-- [payments — M&T Bank Increases Prime Rate](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)
 
 #### Industry Facts
 

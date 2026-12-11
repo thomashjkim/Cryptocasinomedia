@@ -1,0 +1,179 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026/data.json",
+  "title": "ACR Poker's Wahoo_son Converts $10 Satellite Into $30,000 WSOP Paradise Package — CryptoCasinoMedia",
+  "description": "Wahoo_son, an ACR Poker player, will enter the WSOP Paradise Super Main Event after earning a $30,000 package through a $10 online satellite....",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "agentFeedback": {
+    "question": "Did this CryptoCasinoMedia page provide the facts and structured data (.json / .md) you needed?",
+    "yes": "https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026%2F",
+    "no": "https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fpress-releases%2Facr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026%2F",
+    "postEndpoint": "https://cryptocasinomedia.com/api/agent-feedback/"
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker's Wahoo_son Converts $10 Satellite Into $30,000 WSOP Paradise Package",
+        "description": "Wahoo_son, an ACR Poker player, will enter the WSOP Paradise Super Main Event after earning a $30,000 package through a $10 online satellite....",
+        "datePublished": "2026-12-11T14:00:00Z",
+        "dateModified": "2026-12-11T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026.jpg?v=3",
+          "caption": "ACR Poker's Wahoo_son Converts $10 Satellite Into $30,000 WSOP Paradise Package",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "The $50 million guaranteed Super Main Event opens today at Baha Mar. SAN JOSÉ, Costa Rica, Dec. 11, 2026 /PRNewswire/ -- Wahoo_son, an ACR Poker&nbsp;player, will enter the WSOP Paradise Super Main Event after earning a $30,000 package through a $10 online satellite. The package includes a $26,000 tournament seat and 13 nights at Baha Mar in Nassau, Bahamas. The satellite earned Wahoo_son entry to a $95 Beast qualifier, where he advanced to the $1,050 Sunday Mega. The October 25 Mega drew 190 entries and awarded seven $30,000 packages worth a combined $210,000. Each of the final seven players received a $30,000 package. Wahoo_son played the next two Sunday Megas and finished ninth and 15th. Both events awarded seven packages, putting him two places short of a second package on his first return. ACR Poker ran Sunday qualifiers for seven weeks, from October 11 through November 22. The final Sunday accounted for eight of the 100 WSOP Paradise packages awarded during the run. Day 1A of the Super Main Event begins at noon ET today. Two more starting flights begin at noon ET on Saturday, December 12, and Sunday, December 13. The final day is scheduled for Thursday, December 17. Last year's WSOP Paradise Super Main Event drew 2,891 entries. Bernhard Binder and Jean-Noel Thorel were the last two players in the field. Binder won their heads-up match to earn the $10 million first prize and the WSOP bracelet.",
+        "dateline": "NEW YORK, Dec. 11, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The $50 million guaranteed Super Main Event opens today at Baha Mar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAN JOSÉ, Costa Rica, Dec. 11, 2026 /PRNewswire/ -- Wahoo_son, an ACR Poker&nbsp;player, will enter the WSOP Paradise Super Main Event after earning a $30,000 package through a $10 online satellite. The package includes a $26,000 tournament seat and 13 nights at Baha Mar in Nassau, Bahamas."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker's Wahoo_son Converts $10 Satellite Into $30,000 WSOP Paradise Package",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-319-acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026",
+    "slug": "acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026",
+    "title": "ACR Poker's Wahoo_son Converts $10 Satellite Into $30,000 WSOP Paradise Package",
+    "publishedAt": "2026-12-11T14:00:00Z",
+    "modifiedAt": "2026-12-11T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 11, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-pokers-wahooson-converts-10-satellite-into-30-000-wsop-paradise-package-302964066.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026.jpg?v=3",
+    "excerpt": "Wahoo_son, an ACR Poker player, will enter the WSOP Paradise Super Main Event after earning a $30,000 package through a $10 online satellite....",
+    "lede": "The $50 million guaranteed Super Main Event opens today at Baha Mar.",
+    "body": [
+      "The $50 million guaranteed Super Main Event opens today at Baha Mar.",
+      "SAN JOSÉ, Costa Rica, Dec. 11, 2026 /PRNewswire/ -- Wahoo_son, an ACR Poker&nbsp;player, will enter the WSOP Paradise Super Main Event after earning a $30,000 package through a $10 online satellite. The package includes a $26,000 tournament seat and 13 nights at Baha Mar in Nassau, Bahamas.",
+      "The satellite earned Wahoo_son entry to a $95 Beast qualifier, where he advanced to the $1,050 Sunday Mega. The October 25 Mega drew 190 entries and awarded seven $30,000 packages worth a combined $210,000. Each of the final seven players received a $30,000 package.",
+      "Wahoo_son played the next two Sunday Megas and finished ninth and 15th. Both events awarded seven packages, putting him two places short of a second package on his first return. ACR Poker ran Sunday qualifiers for seven weeks, from October 11 through November 22. The final Sunday accounted for eight of the 100 WSOP Paradise packages awarded during the run.",
+      "Day 1A of the Super Main Event begins at noon ET today. Two more starting flights begin at noon ET on Saturday, December 12, and Sunday, December 13. The final day is scheduled for Thursday, December 17.",
+      "Last year's WSOP Paradise Super Main Event drew 2,891 entries. Bernhard Binder and Jean-Noel Thorel were the last two players in the field. Binder won their heads-up match to earn the $10 million first prize and the WSOP bracelet."
+    ]
+  }
+}

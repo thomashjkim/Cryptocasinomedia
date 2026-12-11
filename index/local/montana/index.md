@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Lottery-operated Sports Bet Montana at licensed retailers under MCA § 23-5-801)
 - **Sweepstakes**: Prohibited (Explicit statutory definitions exclude dual-currency sweepstakes casinos under Mont. Code Ann. § 23-5-112)
 - **Regulator**: Montana Department of Justice Gambling Control Division & Montana Lottery (Mont. Code Ann. § 23-5-110 et seq.; Mont. Code Ann. § 23-5-801)
-- **Matched Press Releases in 30k Corpus**: 63
+- **Matched Press Releases in 30k Corpus**: 64
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/montana/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/montana/)
 
 ### Recent Regional Press Releases & Market Wire

@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/index.md
 
-> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,012 articles.
+> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 40,016 articles.
 
 DATASET 04 · ENTITY VELOCITY
 
 ## Operator & Supplier Coverage Momentum (2026)
 
-Tracked headline & editorial mention frequency across 40,012 indexed iGaming, crypto casino, and prediction market releases.
+Tracked headline & editorial mention frequency across 40,016 indexed iGaming, crypto casino, and prediction market releases.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/operator-momentum/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/operator-momentum/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/operator-momentum/data.csv)
 
@@ -32,7 +32,7 @@ Tracked headline & editorial mention frequency across 40,012 indexed iGaming, cr
 | 13 | Pragmatic Play | 200 | 0.5% |
 | 14 | Soft2Bet | 144 | 0.36% |
 | 15 | BC.Game | 67 | 0.17% |
-| 16 | ACR Poker | 32 | 0.08% |
+| 16 | ACR Poker | 33 | 0.08% |
 
 ---
 ### AI Agent Feedback
