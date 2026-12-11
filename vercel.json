@@ -334,20 +334,20 @@
       "destination": "/api/agent-feedback"
     },
     {
-      "source": "/api/v1/:a/:b/",
-      "destination": "/api/v1?route=:a/:b"
+      "source": "/api/v1/:seg1/:seg2/",
+      "destination": "/api/v1?route=:seg1/:seg2"
     },
     {
-      "source": "/api/v1/:a/:b",
-      "destination": "/api/v1?route=:a/:b"
+      "source": "/api/v1/:seg1/:seg2",
+      "destination": "/api/v1?route=:seg1/:seg2"
     },
     {
-      "source": "/api/v1/:a/",
-      "destination": "/api/v1?route=:a"
+      "source": "/api/v1/:seg1/",
+      "destination": "/api/v1?route=:seg1"
     },
     {
-      "source": "/api/v1/:a",
-      "destination": "/api/v1?route=:a"
+      "source": "/api/v1/:seg1",
+      "destination": "/api/v1?route=:seg1"
     },
     {
       "source": "/api/v1/",
