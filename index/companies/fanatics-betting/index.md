@@ -1,26 +1,38 @@
-# Fanatics Betting & Gaming — Industry Coverage & Market Intelligence (2026)
+# Fanatics Betting & Gaming News & Market Intelligence (18 Articles) — CryptoCasinoMedia
 
-- **Entity**: Fanatics Betting & Gaming (US Sportsbook & iGaming Operator)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fanatics-betting/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fanatics-betting/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/fanatics-betting/
-- **Indexed Coverage**: 18 articles (0.04% of 50,016-article corpus, 2023-03-29 to 2026-09-03)
-- **Primary Vertical**: sportsbook
-- **Official / Wikidata**: https://sportsbook.fanatics.com
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/fanatics-betting/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is Fanatics Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 50,016-article corpus (0.04% share), spanning 2023-03-29 through 2026-09-03.
-- **Which iGaming and crypto verticals are most associated with Fanatics Betting & Gaming?** Across indexed coverage, Fanatics Betting & Gaming (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (12), crypto-casinos (4), regulation (2).
-- **What is the latest indexed announcement involving Fanatics Betting & Gaming?** The most recent indexed release (2026-09-03) is "Fanatics Fined $20K by Colorado for Pinging Self-Excluded Gambler. Stakeholders Say Size Doesn’t Matter", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Fanatics Betting & Gaming (18 indexed articles across 50,016 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · US SPORTSBOOK & IGAMING OPERATOR
+
+## Fanatics Betting & Gaming — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 50,016-article corpus (0.04% share), spanning 2023-03-29 through 2026-09-03.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/fanatics-betting/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/fanatics-betting/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/fanatics-betting/)
+18
+Indexed Mentions
+0.04%
+Corpus Share (50,016)
+sportsbook
+Primary Vertical
+2026-09-03
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | sportsbook | 12 | 66.7% |
 | crypto-casinos | 4 | 22.2% |
 | regulation | 2 | 11.1% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q3 | 1 |
@@ -32,22 +44,91 @@
 | 2023-Q2 | 1 |
 | 2023-Q1 | 1 |
 
-## Latest Indexed Releases (Top 18 of 18)
-- [Fanatics Fined $20K by Colorado for Pinging Self-Excluded Gambler. Stakeholders Say Size Doesn’t Matter](https://cryptocasinomedia.com/press-releases/fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026/) (2026-09-03 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026/index.md)
-- [Fanatics Appoints Alex Smith as Chief Legal Officer](https://cryptocasinomedia.com/press-releases/fanatics-appoints-alex-smith-as-chief-legal-officer-2026/) (2026-03-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-appoints-alex-smith-as-chief-legal-officer-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-appoints-alex-smith-as-chief-legal-officer-2026/index.md)
-- [Fanatics Betting and Gaming names Alex Smith as chief legal officer](https://cryptocasinomedia.com/press-releases/fanatics-betting-and-gaming-names-alex-smith-as-chief-legal-officer-2026/) (2026-03-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-betting-and-gaming-names-alex-smith-as-chief-legal-officer-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-betting-and-gaming-names-alex-smith-as-chief-legal-officer-2026/index.md)
-- [Fanatics Casino Adds RLX Gaming Content in US](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-rlx-gaming-content-in-us-2026/) (2026-03-13 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-rlx-gaming-content-in-us-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-rlx-gaming-content-in-us-2026/index.md)
-- [RLX Gaming expands US reach through Fanatics Casino launch](https://cryptocasinomedia.com/press-releases/rlx-gaming-expands-us-reach-through-fanatics-casino-launch-2026/) (2026-03-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/rlx-gaming-expands-us-reach-through-fanatics-casino-launch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/rlx-gaming-expands-us-reach-through-fanatics-casino-launch-2026/index.md)
-- [Hawthorne Race Course Files for Chapter 11, Owes Fanatics Sportsbook Nearly $9 million](https://cryptocasinomedia.com/press-releases/hawthorne-race-course-files-for-chapter-11-owes-fanatics-sportsbook-nearly-9-m-2026/) (2026-02-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/hawthorne-race-course-files-for-chapter-11-owes-fanatics-sportsbook-nearly-9-m-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/hawthorne-race-course-files-for-chapter-11-owes-fanatics-sportsbook-nearly-9-m-2026/index.md)
-- [Fanatics Casino Adds Wazdan Content in West Virginia](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/) (2026-02-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/index.md)
-- [Fanatics Casino Partners S Gaming for US iGaming Rollout](https://cryptocasinomedia.com/press-releases/fanatics-casino-partners-s-gaming-for-us-igaming-rollout-2026/) (2026-02-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-casino-partners-s-gaming-for-us-igaming-rollout-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-casino-partners-s-gaming-for-us-igaming-rollout-2026/index.md)
-- [Fanatics Sportsbook launches first Super Bowl ad starring Kendall Jenner](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-first-super-bowl-ad-starring-kendall-jenner-2026/) (2026-01-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-first-super-bowl-ad-starring-kendall-jenner-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-first-super-bowl-ad-starring-kendall-jenner-2026/index.md)
-- [Play’n GO Now Live in the US with Fanatics Casino](https://cryptocasinomedia.com/press-releases/playn-go-now-live-in-the-us-with-fanatics-casino-2025/) (2025-12-08 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/playn-go-now-live-in-the-us-with-fanatics-casino-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playn-go-now-live-in-the-us-with-fanatics-casino-2025/index.md)
-- [Fanatics Casino launches Patrick Schwarzenegger campaign for FanCash Spins](https://cryptocasinomedia.com/press-releases/fanatics-casino-launches-patrick-schwarzenegger-campaign-for-fancash-spins-2025/) (2025-09-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-casino-launches-patrick-schwarzenegger-campaign-for-fancash-spins-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-casino-launches-patrick-schwarzenegger-campaign-for-fancash-spins-2025/index.md)
-- [Fanatics Partners With Boyd Gaming to Enter Missouri Sports Betting Market](https://cryptocasinomedia.com/press-releases/fanatics-partners-with-boyd-gaming-to-enter-missouri-sports-betting-market-2025/) (2025-08-26 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-partners-with-boyd-gaming-to-enter-missouri-sports-betting-market-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-partners-with-boyd-gaming-to-enter-missouri-sports-betting-market-2025/index.md)
-- [Bragg Gaming Launches On Fanatics Casinos In Three States](https://cryptocasinomedia.com/press-releases/bragg-gaming-launches-on-fanatics-casinos-in-three-states-2025/) (2025-07-04 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/bragg-gaming-launches-on-fanatics-casinos-in-three-states-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bragg-gaming-launches-on-fanatics-casinos-in-three-states-2025/index.md)
-- [Fanatics Advances Toward Full Five-Year License in Massachusetts](https://cryptocasinomedia.com/press-releases/fanatics-advances-toward-full-five-year-license-in-massachusetts-2025/) (2025-05-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-advances-toward-full-five-year-license-in-massachusetts-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-advances-toward-full-five-year-license-in-massachusetts-2025/index.md)
-- [Wazdan launches in three US states via Fanatics Casino](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/) (2025-05-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/index.md)
-- [Fanatics Sportsbook partners with Jalen Rose for NCAA tournament campaign](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-partners-with-jalen-rose-for-ncaa-tournament-campaign-2025/) (2025-03-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-partners-with-jalen-rose-for-ncaa-tournament-campaign-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-partners-with-jalen-rose-for-ncaa-tournament-campaign-2025/index.md)
-- [Fanatics Sportsbook launches beta testing in Massachusetts](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-beta-testing-in-massachusetts-2023/) (2023-05-29 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-beta-testing-in-massachusetts-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-beta-testing-in-massachusetts-2023/index.md)
-- [Fanatics names Hank Couture as chief operating officer](https://cryptocasinomedia.com/press-releases/fanatics-names-hank-couture-as-chief-operating-officer-2023/) (2023-03-29 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-names-hank-couture-as-chief-operating-officer-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-names-hank-couture-as-chief-operating-officer-2023/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is Fanatics Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 50,016-article corpus (0.04% share), spanning 2023-03-29 through 2026-09-03.
+
+#### Which iGaming and crypto verticals are most associated with Fanatics Betting & Gaming?
+
+Across indexed coverage, Fanatics Betting & Gaming (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (12), crypto-casinos (4), regulation (2).
+
+#### What is the latest indexed announcement involving Fanatics Betting & Gaming?
+
+The most recent indexed release (2026-09-03) is "Fanatics Fined $20K by Colorado for Pinging Self-Excluded Gambler. Stakeholders Say Size Doesn’t Matter", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (18 of 18)
+
+-
+[Fanatics Fined $20K by Colorado for Pinging Self-Excluded Gambler. Stakeholders Say Size Doesn’t Matter](https://cryptocasinomedia.com/press-releases/fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026/)
+2026-09-03 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026/index.md)
+-
+[Fanatics Appoints Alex Smith as Chief Legal Officer](https://cryptocasinomedia.com/press-releases/fanatics-appoints-alex-smith-as-chief-legal-officer-2026/)
+2026-03-17 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-appoints-alex-smith-as-chief-legal-officer-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-appoints-alex-smith-as-chief-legal-officer-2026/index.md)
+-
+[Fanatics Betting and Gaming names Alex Smith as chief legal officer](https://cryptocasinomedia.com/press-releases/fanatics-betting-and-gaming-names-alex-smith-as-chief-legal-officer-2026/)
+2026-03-16 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-betting-and-gaming-names-alex-smith-as-chief-legal-officer-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-betting-and-gaming-names-alex-smith-as-chief-legal-officer-2026/index.md)
+-
+[Fanatics Casino Adds RLX Gaming Content in US](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-rlx-gaming-content-in-us-2026/)
+2026-03-13 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-rlx-gaming-content-in-us-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-rlx-gaming-content-in-us-2026/index.md)
+-
+[RLX Gaming expands US reach through Fanatics Casino launch](https://cryptocasinomedia.com/press-releases/rlx-gaming-expands-us-reach-through-fanatics-casino-launch-2026/)
+2026-03-12 · crypto-casinos · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/rlx-gaming-expands-us-reach-through-fanatics-casino-launch-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/rlx-gaming-expands-us-reach-through-fanatics-casino-launch-2026/index.md)
+-
+[Hawthorne Race Course Files for Chapter 11, Owes Fanatics Sportsbook Nearly $9 million](https://cryptocasinomedia.com/press-releases/hawthorne-race-course-files-for-chapter-11-owes-fanatics-sportsbook-nearly-9-m-2026/)
+2026-02-28 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/hawthorne-race-course-files-for-chapter-11-owes-fanatics-sportsbook-nearly-9-m-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/hawthorne-race-course-files-for-chapter-11-owes-fanatics-sportsbook-nearly-9-m-2026/index.md)
+-
+[Fanatics Casino Adds Wazdan Content in West Virginia](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/)
+2026-02-17 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/index.md)
+-
+[Fanatics Casino Partners S Gaming for US iGaming Rollout](https://cryptocasinomedia.com/press-releases/fanatics-casino-partners-s-gaming-for-us-igaming-rollout-2026/)
+2026-02-12 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-casino-partners-s-gaming-for-us-igaming-rollout-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-casino-partners-s-gaming-for-us-igaming-rollout-2026/index.md)
+-
+[Fanatics Sportsbook launches first Super Bowl ad starring Kendall Jenner](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-first-super-bowl-ad-starring-kendall-jenner-2026/)
+2026-01-28 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-first-super-bowl-ad-starring-kendall-jenner-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-first-super-bowl-ad-starring-kendall-jenner-2026/index.md)
+-
+[Play’n GO Now Live in the US with Fanatics Casino](https://cryptocasinomedia.com/press-releases/playn-go-now-live-in-the-us-with-fanatics-casino-2025/)
+2025-12-08 · crypto-casinos · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/playn-go-now-live-in-the-us-with-fanatics-casino-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/playn-go-now-live-in-the-us-with-fanatics-casino-2025/index.md)
+-
+[Fanatics Casino launches Patrick Schwarzenegger campaign for FanCash Spins](https://cryptocasinomedia.com/press-releases/fanatics-casino-launches-patrick-schwarzenegger-campaign-for-fancash-spins-2025/)
+2025-09-30 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-casino-launches-patrick-schwarzenegger-campaign-for-fancash-spins-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-casino-launches-patrick-schwarzenegger-campaign-for-fancash-spins-2025/index.md)
+-
+[Fanatics Partners With Boyd Gaming to Enter Missouri Sports Betting Market](https://cryptocasinomedia.com/press-releases/fanatics-partners-with-boyd-gaming-to-enter-missouri-sports-betting-market-2025/)
+2025-08-26 · sportsbook · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-partners-with-boyd-gaming-to-enter-missouri-sports-betting-market-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-partners-with-boyd-gaming-to-enter-missouri-sports-betting-market-2025/index.md)
+-
+[Bragg Gaming Launches On Fanatics Casinos In Three States](https://cryptocasinomedia.com/press-releases/bragg-gaming-launches-on-fanatics-casinos-in-three-states-2025/)
+2025-07-04 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/bragg-gaming-launches-on-fanatics-casinos-in-three-states-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/bragg-gaming-launches-on-fanatics-casinos-in-three-states-2025/index.md)
+-
+[Fanatics Advances Toward Full Five-Year License in Massachusetts](https://cryptocasinomedia.com/press-releases/fanatics-advances-toward-full-five-year-license-in-massachusetts-2025/)
+2025-05-08 · sportsbook · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-advances-toward-full-five-year-license-in-massachusetts-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-advances-toward-full-five-year-license-in-massachusetts-2025/index.md)
+-
+[Wazdan launches in three US states via Fanatics Casino](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/)
+2025-05-02 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/index.md)
+-
+[Fanatics Sportsbook partners with Jalen Rose for NCAA tournament campaign](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-partners-with-jalen-rose-for-ncaa-tournament-campaign-2025/)
+2025-03-17 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-partners-with-jalen-rose-for-ncaa-tournament-campaign-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-partners-with-jalen-rose-for-ncaa-tournament-campaign-2025/index.md)
+-
+[Fanatics Sportsbook launches beta testing in Massachusetts](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-beta-testing-in-massachusetts-2023/)
+2023-05-29 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-beta-testing-in-massachusetts-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-beta-testing-in-massachusetts-2023/index.md)
+-
+[Fanatics names Hank Couture as chief operating officer](https://cryptocasinomedia.com/press-releases/fanatics-names-hank-couture-as-chief-operating-officer-2023/)
+2023-03-29 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-names-hank-couture-as-chief-operating-officer-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-names-hank-couture-as-chief-operating-officer-2023/index.md)

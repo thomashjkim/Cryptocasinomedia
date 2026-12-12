@@ -1,19 +1,30 @@
-# NetEnt — Industry Coverage & Market Intelligence (2026)
+# NetEnt News & Market Intelligence (99 Articles) — CryptoCasinoMedia
 
-- **Entity**: NetEnt (Online Casino Slot & Table Game Studio)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/netent/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/netent/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/netent/
-- **Indexed Coverage**: 99 articles (0.2% of 50,016-article corpus, 2015-04-02 to 2025-07-16)
-- **Primary Vertical**: crypto-casinos
-- **Official / Wikidata**: https://www.netent.com, https://www.wikidata.org/wiki/Q10599581
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/netent/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is NetEnt covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning NetEnt across its 50,016-article corpus (0.2% share), spanning 2015-04-02 through 2025-07-16.
-- **Which iGaming and crypto verticals are most associated with NetEnt?** Across indexed coverage, NetEnt (Online Casino Slot & Table Game Studio) appears most heavily in crypto-casinos (43), regulation (36), sportsbook (18).
-- **What is the latest indexed announcement involving NetEnt?** The most recent indexed release (2025-07-16) is "How to Play Starburst: Guide to Slot Paylines, Symbols & Features", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for NetEnt (99 indexed articles across 50,016 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · ONLINE CASINO SLOT & TABLE GAME STUDIO
+
+## NetEnt — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning NetEnt across its 50,016-article corpus (0.2% share), spanning 2015-04-02 through 2025-07-16.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/netent/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/netent/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/netent/)
+99
+Indexed Mentions
+0.2%
+Corpus Share (50,016)
+crypto-casinos
+Primary Vertical
+2025-07-16
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | crypto-casinos | 43 | 43.4% |
@@ -22,7 +33,8 @@
 | sweepstakes | 1 | 1.0% |
 | payments | 1 | 1.0% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2025-Q3 | 3 |
@@ -34,24 +46,99 @@
 | 2021-Q1 | 1 |
 | 2020-Q4 | 11 |
 
-## Latest Indexed Releases (Top 20 of 99)
-- [How to Play Starburst: Guide to Slot Paylines, Symbols & Features](https://cryptocasinomedia.com/press-releases/how-to-play-starburst-guide-to-slot-paylines-symbols-features-2025/) (2025-07-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/how-to-play-starburst-guide-to-slot-paylines-symbols-features-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/how-to-play-starburst-guide-to-slot-paylines-symbols-features-2025/index.md)
-- [Lara Falzon announced as new CEO of Yolo’s B2B brands](https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/) (2025-07-11 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/index.md)
-- [Evolution Partners With Bally’s To Enter Rhode Island Online Casinos](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/) (2025-07-07 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/index.md)
-- [Swintt appoints Anthony Dalla-Giacoma as CCO](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/) (2025-03-10 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/index.md)
-- [Revolver Gaming enlists Simon Hammon as board advisor for strategic expansion](https://cryptocasinomedia.com/press-releases/revolver-gaming-enlists-simon-hammon-as-board-advisor-for-strategic-expansion-2024/) (2024-12-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/revolver-gaming-enlists-simon-hammon-as-board-advisor-for-strategic-expansion-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/revolver-gaming-enlists-simon-hammon-as-board-advisor-for-strategic-expansion-2024/index.md)
-- [NetEnt summons The Wish Master Megaways in magical sequel](https://cryptocasinomedia.com/press-releases/netent-summons-the-wish-master-megaways-in-magical-sequel-2023/) (2023-06-08 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/netent-summons-the-wish-master-megaways-in-magical-sequel-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-summons-the-wish-master-megaways-in-magical-sequel-2023/index.md)
-- [NetEnt launches Taco FuryTM XXXtreme and takes players to a post-apocalyptic, zombie-filled world](https://cryptocasinomedia.com/press-releases/netent-launches-taco-furytm-xxxtreme-and-takes-players-to-a-post-apocalyptic-z-2023/) (2023-05-09 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/netent-launches-taco-furytm-xxxtreme-and-takes-players-to-a-post-apocalyptic-z-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-launches-taco-furytm-xxxtreme-and-takes-players-to-a-post-apocalyptic-z-2023/index.md)
-- [NetEnt launches Buster’s BonesTM video slot](https://cryptocasinomedia.com/press-releases/netent-launches-busters-bonestm-video-slot-2023/) (2023-04-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/netent-launches-busters-bonestm-video-slot-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-launches-busters-bonestm-video-slot-2023/index.md)
-- [NetEnt serves Milkshake XXXtreme to players with a sweet tooth](https://cryptocasinomedia.com/press-releases/netent-serves-milkshake-xxxtreme-to-players-with-a-sweet-tooth-2023/) (2023-02-23 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/netent-serves-milkshake-xxxtreme-to-players-with-a-sweet-tooth-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-serves-milkshake-xxxtreme-to-players-with-a-sweet-tooth-2023/index.md)
-- [NetEnt launches its brand new game Silverback Gold™](https://cryptocasinomedia.com/press-releases/netent-launches-its-brand-new-game-silverback-gold-2021/) (2021-12-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/netent-launches-its-brand-new-game-silverback-gold-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-launches-its-brand-new-game-silverback-gold-2021/index.md)
-- [NetEnt unveils Gonzo’s Gold™, the latest addition in its Gonzo series](https://cryptocasinomedia.com/press-releases/netent-unveils-gonzos-gold-the-latest-addition-in-its-gonzo-series-2021/) (2021-10-14 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/netent-unveils-gonzos-gold-the-latest-addition-in-its-gonzo-series-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-unveils-gonzos-gold-the-latest-addition-in-its-gonzo-series-2021/index.md)
-- [Videoslots appoints Ulle Skottling as Deputy CEO](https://cryptocasinomedia.com/press-releases/videoslots-appoints-ulle-skottling-as-deputy-ceo-2021/) (2021-03-05 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/videoslots-appoints-ulle-skottling-as-deputy-ceo-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/videoslots-appoints-ulle-skottling-as-deputy-ceo-2021/index.md)
-- [Whow Games and NetEnt sign casino games partnership](https://cryptocasinomedia.com/press-releases/whow-games-and-netent-sign-casino-games-partnership-2020/) (2020-12-09 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/whow-games-and-netent-sign-casino-games-partnership-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/whow-games-and-netent-sign-casino-games-partnership-2020/index.md)
-- [SBC News 90: NetEnt Live shut down as Evolution takeover takes hold](https://cryptocasinomedia.com/press-releases/sbc-news-90-netent-live-shut-down-as-evolution-takeover-takes-hold-2020/) (2020-12-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/sbc-news-90-netent-live-shut-down-as-evolution-takeover-takes-hold-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sbc-news-90-netent-live-shut-down-as-evolution-takeover-takes-hold-2020/index.md)
-- [Evolution takes full control of NetEnt](https://cryptocasinomedia.com/press-releases/evolution-takes-full-control-of-netent-2020/) (2020-12-02 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/evolution-takes-full-control-of-netent-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/evolution-takes-full-control-of-netent-2020/index.md)
-- [NetEnt to cut hundreds of Malta jobs ahead of Evolution merger](https://cryptocasinomedia.com/press-releases/netent-to-cut-hundreds-of-malta-jobs-ahead-of-evolution-merger-2020/) (2020-12-02 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/netent-to-cut-hundreds-of-malta-jobs-ahead-of-evolution-merger-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-to-cut-hundreds-of-malta-jobs-ahead-of-evolution-merger-2020/index.md)
-- [CMA gives the green light to Evolution’s proposed NetEnt acquisition](https://cryptocasinomedia.com/press-releases/cma-gives-the-green-light-to-evolutions-proposed-netent-acquisition-2020/) (2020-11-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/cma-gives-the-green-light-to-evolutions-proposed-netent-acquisition-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cma-gives-the-green-light-to-evolutions-proposed-netent-acquisition-2020/index.md)
-- [CMA gives Evolution go ahead to complete NetEnt acquisition](https://cryptocasinomedia.com/press-releases/cma-gives-evolution-go-ahead-to-complete-netent-acquisition-2020/) (2020-11-16 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/cma-gives-evolution-go-ahead-to-complete-netent-acquisition-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cma-gives-evolution-go-ahead-to-complete-netent-acquisition-2020/index.md)
-- [NetEnt Q3 revenue reaches $60m](https://cryptocasinomedia.com/press-releases/netent-q3-revenue-reaches-60m-2020/) (2020-10-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/netent-q3-revenue-reaches-60m-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-q3-revenue-reaches-60m-2020/index.md)
-- [NetEnt Live exec: Live casino can be key differentiator in uncertain times](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/) (2020-10-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is NetEnt covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning NetEnt across its 50,016-article corpus (0.2% share), spanning 2015-04-02 through 2025-07-16.
+
+#### Which iGaming and crypto verticals are most associated with NetEnt?
+
+Across indexed coverage, NetEnt (Online Casino Slot & Table Game Studio) appears most heavily in crypto-casinos (43), regulation (36), sportsbook (18).
+
+#### What is the latest indexed announcement involving NetEnt?
+
+The most recent indexed release (2025-07-16) is "How to Play Starburst: Guide to Slot Paylines, Symbols & Features", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (20 of 99)
+
+-
+[How to Play Starburst: Guide to Slot Paylines, Symbols & Features](https://cryptocasinomedia.com/press-releases/how-to-play-starburst-guide-to-slot-paylines-symbols-features-2025/)
+2025-07-16 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/how-to-play-starburst-guide-to-slot-paylines-symbols-features-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/how-to-play-starburst-guide-to-slot-paylines-symbols-features-2025/index.md)
+-
+[Lara Falzon announced as new CEO of Yolo’s B2B brands](https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/)
+2025-07-11 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/index.md)
+-
+[Evolution Partners With Bally’s To Enter Rhode Island Online Casinos](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/)
+2025-07-07 · regulation · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/index.md)
+-
+[Swintt appoints Anthony Dalla-Giacoma as CCO](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/)
+2025-03-10 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/index.md)
+-
+[Revolver Gaming enlists Simon Hammon as board advisor for strategic expansion](https://cryptocasinomedia.com/press-releases/revolver-gaming-enlists-simon-hammon-as-board-advisor-for-strategic-expansion-2024/)
+2024-12-19 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/revolver-gaming-enlists-simon-hammon-as-board-advisor-for-strategic-expansion-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/revolver-gaming-enlists-simon-hammon-as-board-advisor-for-strategic-expansion-2024/index.md)
+-
+[NetEnt summons The Wish Master Megaways in magical sequel](https://cryptocasinomedia.com/press-releases/netent-summons-the-wish-master-megaways-in-magical-sequel-2023/)
+2023-06-08 · crypto-casinos · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/netent-summons-the-wish-master-megaways-in-magical-sequel-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-summons-the-wish-master-megaways-in-magical-sequel-2023/index.md)
+-
+[NetEnt launches Taco FuryTM XXXtreme and takes players to a post-apocalyptic, zombie-filled world](https://cryptocasinomedia.com/press-releases/netent-launches-taco-furytm-xxxtreme-and-takes-players-to-a-post-apocalyptic-z-2023/)
+2023-05-09 · crypto-casinos · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/netent-launches-taco-furytm-xxxtreme-and-takes-players-to-a-post-apocalyptic-z-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-launches-taco-furytm-xxxtreme-and-takes-players-to-a-post-apocalyptic-z-2023/index.md)
+-
+[NetEnt launches Buster’s BonesTM video slot](https://cryptocasinomedia.com/press-releases/netent-launches-busters-bonestm-video-slot-2023/)
+2023-04-20 · crypto-casinos · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/netent-launches-busters-bonestm-video-slot-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-launches-busters-bonestm-video-slot-2023/index.md)
+-
+[NetEnt serves Milkshake XXXtreme to players with a sweet tooth](https://cryptocasinomedia.com/press-releases/netent-serves-milkshake-xxxtreme-to-players-with-a-sweet-tooth-2023/)
+2023-02-23 · crypto-casinos · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/netent-serves-milkshake-xxxtreme-to-players-with-a-sweet-tooth-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-serves-milkshake-xxxtreme-to-players-with-a-sweet-tooth-2023/index.md)
+-
+[NetEnt launches its brand new game Silverback Gold™](https://cryptocasinomedia.com/press-releases/netent-launches-its-brand-new-game-silverback-gold-2021/)
+2021-12-16 · crypto-casinos · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/netent-launches-its-brand-new-game-silverback-gold-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-launches-its-brand-new-game-silverback-gold-2021/index.md)
+-
+[NetEnt unveils Gonzo’s Gold™, the latest addition in its Gonzo series](https://cryptocasinomedia.com/press-releases/netent-unveils-gonzos-gold-the-latest-addition-in-its-gonzo-series-2021/)
+2021-10-14 · crypto-casinos · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/netent-unveils-gonzos-gold-the-latest-addition-in-its-gonzo-series-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-unveils-gonzos-gold-the-latest-addition-in-its-gonzo-series-2021/index.md)
+-
+[Videoslots appoints Ulle Skottling as Deputy CEO](https://cryptocasinomedia.com/press-releases/videoslots-appoints-ulle-skottling-as-deputy-ceo-2021/)
+2021-03-05 · regulation · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/videoslots-appoints-ulle-skottling-as-deputy-ceo-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/videoslots-appoints-ulle-skottling-as-deputy-ceo-2021/index.md)
+-
+[Whow Games and NetEnt sign casino games partnership](https://cryptocasinomedia.com/press-releases/whow-games-and-netent-sign-casino-games-partnership-2020/)
+2020-12-09 · sweepstakes · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/whow-games-and-netent-sign-casino-games-partnership-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/whow-games-and-netent-sign-casino-games-partnership-2020/index.md)
+-
+[SBC News 90: NetEnt Live shut down as Evolution takeover takes hold](https://cryptocasinomedia.com/press-releases/sbc-news-90-netent-live-shut-down-as-evolution-takeover-takes-hold-2020/)
+2020-12-02 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/sbc-news-90-netent-live-shut-down-as-evolution-takeover-takes-hold-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/sbc-news-90-netent-live-shut-down-as-evolution-takeover-takes-hold-2020/index.md)
+-
+[Evolution takes full control of NetEnt](https://cryptocasinomedia.com/press-releases/evolution-takes-full-control-of-netent-2020/)
+2020-12-02 · regulation · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/evolution-takes-full-control-of-netent-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/evolution-takes-full-control-of-netent-2020/index.md)
+-
+[NetEnt to cut hundreds of Malta jobs ahead of Evolution merger](https://cryptocasinomedia.com/press-releases/netent-to-cut-hundreds-of-malta-jobs-ahead-of-evolution-merger-2020/)
+2020-12-02 · regulation · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/netent-to-cut-hundreds-of-malta-jobs-ahead-of-evolution-merger-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-to-cut-hundreds-of-malta-jobs-ahead-of-evolution-merger-2020/index.md)
+-
+[CMA gives the green light to Evolution’s proposed NetEnt acquisition](https://cryptocasinomedia.com/press-releases/cma-gives-the-green-light-to-evolutions-proposed-netent-acquisition-2020/)
+2020-11-16 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/cma-gives-the-green-light-to-evolutions-proposed-netent-acquisition-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/cma-gives-the-green-light-to-evolutions-proposed-netent-acquisition-2020/index.md)
+-
+[CMA gives Evolution go ahead to complete NetEnt acquisition](https://cryptocasinomedia.com/press-releases/cma-gives-evolution-go-ahead-to-complete-netent-acquisition-2020/)
+2020-11-16 · regulation · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/cma-gives-evolution-go-ahead-to-complete-netent-acquisition-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/cma-gives-evolution-go-ahead-to-complete-netent-acquisition-2020/index.md)
+-
+[NetEnt Q3 revenue reaches $60m](https://cryptocasinomedia.com/press-releases/netent-q3-revenue-reaches-60m-2020/)
+2020-10-22 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/netent-q3-revenue-reaches-60m-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-q3-revenue-reaches-60m-2020/index.md)
+-
+[NetEnt Live exec: Live casino can be key differentiator in uncertain times](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/)
+2020-10-19 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/index.md)

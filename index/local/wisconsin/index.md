@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Tribal retail on sovereign lands under amended compacts; statewide commercial mobile unauthorized)
 - **Sweepstakes**: Available (Standard promotional rules under Wis. Stat. § 945.01)
 - **Regulator**: Wisconsin Department of Administration - Division of Gaming (Wis. Stat. Chapter 565; Wis. Stat. § 945.01 et seq.)
-- **Matched Press Releases in 30k Corpus**: 88
+- **Matched Press Releases in 30k Corpus**: 94
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/wisconsin/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/wisconsin/)
 
 ### Recent Regional Press Releases & Market Wire

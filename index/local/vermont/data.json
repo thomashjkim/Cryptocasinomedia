@@ -67,11 +67,12 @@
     "lastVerified": "2026-09-17"
   },
   "regionalCorpusStats": {
-    "matchedArticleCount": 29,
+    "matchedArticleCount": 34,
     "categoryBreakdown": {
       "sportsbook": 25,
-      "payments": 3,
-      "regulation": 1
+      "payments": 6,
+      "crypto-casinos": 1,
+      "regulation": 2
     },
     "latestPublishedAt": "2026-03-03T13:24:21Z"
   },
@@ -122,6 +123,30 @@
       "url": "https://cryptocasinomedia.com/press-releases/group-commissioned-by-legislature-says-vermont-should-legalize-sports-betting-2022/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/group-commissioned-by-legislature-says-vermont-should-legalize-sports-betting-2022/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/group-commissioned-by-legislature-says-vermont-should-legalize-sports-betting-2022/index.md",
+      "relevanceScore": 11
+    },
+    {
+      "title": "Celsius Engaged in an Unregistered Securities Offering, Alleged Vermont’s Financial Regulator",
+      "slug": "celsius-engaged-in-an-unregistered-securities-offering-alleged-vermonts-financ-2022",
+      "publishedAt": "2022-07-13T14:24:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "imageUrl": "https://cryptopotato.com/wp-content/uploads/2022/07/Vermont_Celsius.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/celsius-engaged-in-an-unregistered-securities-offering-alleged-vermonts-financ-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/celsius-engaged-in-an-unregistered-securities-offering-alleged-vermonts-financ-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/celsius-engaged-in-an-unregistered-securities-offering-alleged-vermonts-financ-2022/index.md",
+      "relevanceScore": 11
+    },
+    {
+      "title": "INTRALOT signs new deal in Vermont",
+      "slug": "intralot-signs-new-deal-in-vermont-2020",
+      "publishedAt": "2020-07-21T11:04:52Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "imageUrl": "https://focusgn.com/wp-content/uploads/2020/07/intralot-signs-new-deal-in-vermont.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/intralot-signs-new-deal-in-vermont-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/intralot-signs-new-deal-in-vermont-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/intralot-signs-new-deal-in-vermont-2020/index.md",
       "relevanceScore": 11
     },
     {
@@ -231,30 +256,6 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/vermont-senate-starts-working-on-changes-to-sports-betting-bill-2023/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/vermont-senate-starts-working-on-changes-to-sports-betting-bill-2023/index.md",
       "relevanceScore": 8
-    },
-    {
-      "title": "DraftKings Sportsbook Tests Crypto-to-Cash Funding in Four States",
-      "slug": "draftkings-sportsbook-tests-crypto-to-cash-funding-in-four-states-2026",
-      "publishedAt": "2026-02-02T21:27:11Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/02/crypto_Traxer_unsplash.jpg",
-      "url": "https://cryptocasinomedia.com/press-releases/draftkings-sportsbook-tests-crypto-to-cash-funding-in-four-states-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-sportsbook-tests-crypto-to-cash-funding-in-four-states-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-sportsbook-tests-crypto-to-cash-funding-in-four-states-2026/index.md",
-      "relevanceScore": 5
-    },
-    {
-      "title": "Arthur Hayes Says AI Glut Could Lower Compute Costs and Boost Crypto",
-      "slug": "arthur-hayes-says-ai-glut-could-lower-compute-costs-and-boost-crypto-2026",
-      "publishedAt": "2026-09-22T15:47:09Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "imageUrl": "https://cryptopotato.com/wp-content/uploads/2025/08/Arthur_Hayes.jpg",
-      "url": "https://cryptocasinomedia.com/press-releases/arthur-hayes-says-ai-glut-could-lower-compute-costs-and-boost-crypto-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-says-ai-glut-could-lower-compute-costs-and-boost-crypto-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-says-ai-glut-could-lower-compute-costs-and-boost-crypto-2026/index.md",
-      "relevanceScore": 2
     }
   ],
   "synergyEndpoints": {

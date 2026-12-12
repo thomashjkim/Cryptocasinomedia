@@ -1,19 +1,30 @@
-# Catena Media — Industry Coverage & Market Intelligence (2026)
+# Catena Media News & Market Intelligence (63 Articles) — CryptoCasinoMedia
 
-- **Entity**: Catena Media (Online Sports Betting & Casino Affiliate)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/catena-media/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/catena-media/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/catena-media/
-- **Indexed Coverage**: 63 articles (0.13% of 50,016-article corpus, 2016-04-04 to 2026-10-19)
-- **Primary Vertical**: crypto-casinos
-- **Official / Wikidata**: https://www.catenamedia.com
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/catena-media/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is Catena Media covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning Catena Media across its 50,016-article corpus (0.13% share), spanning 2016-04-04 through 2026-10-19.
-- **Which iGaming and crypto verticals are most associated with Catena Media?** Across indexed coverage, Catena Media (Online Sports Betting & Casino Affiliate) appears most heavily in crypto-casinos (34), sportsbook (19), payments (5).
-- **What is the latest indexed announcement involving Catena Media?** The most recent indexed release (2026-10-19) is "Catena Media withdraws double-digit growth hopes after “weak” Q3", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Catena Media (63 indexed articles across 50,016 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · ONLINE SPORTS BETTING & CASINO AFFILIATE
+
+## Catena Media — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning Catena Media across its 50,016-article corpus (0.13% share), spanning 2016-04-04 through 2026-10-19.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/catena-media/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/catena-media/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/catena-media/)
+63
+Indexed Mentions
+0.13%
+Corpus Share (50,016)
+crypto-casinos
+Primary Vertical
+2026-10-19
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | crypto-casinos | 34 | 54.0% |
@@ -22,7 +33,8 @@
 | regulation | 4 | 6.3% |
 | sweepstakes | 1 | 1.6% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 2 |
@@ -34,24 +46,99 @@
 | 2025-Q2 | 7 |
 | 2025-Q1 | 2 |
 
-## Latest Indexed Releases (Top 20 of 63)
-- [Catena Media withdraws double-digit growth hopes after “weak” Q3](https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/) (2026-10-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/index.md)
-- [Meet the Winners of the Affiliate Leaders Awards 2026](https://cryptocasinomedia.com/press-releases/meet-the-winners-of-the-affiliate-leaders-awards-2026/) (2026-10-01 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/meet-the-winners-of-the-affiliate-leaders-awards-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/meet-the-winners-of-the-affiliate-leaders-awards-2026/index.md)
-- [Catena Media hires former Accenture MD as interim CTO](https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/) (2026-09-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/index.md)
-- [Catena Media Q2 Results: Lack Of Growth Sparks More Layoffs & Business Pivot](https://cryptocasinomedia.com/press-releases/catena-media-q2-results-lack-of-growth-sparks-more-layoffs-business-pivot-2026/) (2026-08-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-q2-results-lack-of-growth-sparks-more-layoffs-business-pivot-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-q2-results-lack-of-growth-sparks-more-layoffs-business-pivot-2026/index.md)
-- [Catena Media H1 recovery hit by SEO headwinds](https://cryptocasinomedia.com/press-releases/catena-media-h1-recovery-hit-by-seo-headwinds-2026/) (2026-08-11 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-h1-recovery-hit-by-seo-headwinds-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-h1-recovery-hit-by-seo-headwinds-2026/index.md)
-- [Catena Media Q1 Earnings Beat, But SEO Risks Weigh on Stock](https://cryptocasinomedia.com/press-releases/catena-media-q1-earnings-beat-but-seo-risks-weigh-on-stock-2026/) (2026-05-13 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-q1-earnings-beat-but-seo-risks-weigh-on-stock-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-q1-earnings-beat-but-seo-risks-weigh-on-stock-2026/index.md)
-- [Catena Media Reports iGaming Margin Recovery](https://cryptocasinomedia.com/press-releases/catena-media-reports-igaming-margin-recovery-2026/) (2026-03-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-reports-igaming-margin-recovery-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-reports-igaming-margin-recovery-2026/index.md)
-- [Are Catena Media’s restructuring efforts starting to pay off?](https://cryptocasinomedia.com/press-releases/are-catena-medias-restructuring-efforts-starting-to-pay-off-2026/) (2026-02-11 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/are-catena-medias-restructuring-efforts-starting-to-pay-off-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/are-catena-medias-restructuring-efforts-starting-to-pay-off-2026/index.md)
-- [MetaBet and Catena Media Enhance Collaboration with Renewed Partnership](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-enhance-collaboration-with-renewed-partnership-2026/) (2026-02-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-enhance-collaboration-with-renewed-partnership-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-enhance-collaboration-with-renewed-partnership-2026/index.md)
-- [Catena Media Posts Q4 iGaming Growth, Launches MRKTPLAYS+](https://cryptocasinomedia.com/press-releases/catena-media-posts-q4-igaming-growth-launches-mrktplays-2026/) (2026-02-11 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-posts-q4-igaming-growth-launches-mrktplays-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-posts-q4-igaming-growth-launches-mrktplays-2026/index.md)
-- [Catena confident in US-only focus but Q3 shows lingering difficulties](https://cryptocasinomedia.com/press-releases/catena-confident-in-us-only-focus-but-q3-shows-lingering-difficulties-2025/) (2025-11-05 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-confident-in-us-only-focus-but-q3-shows-lingering-difficulties-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-confident-in-us-only-focus-but-q3-shows-lingering-difficulties-2025/index.md)
-- [Catena Media Reports Strong Q3 with Higher Earnings](https://cryptocasinomedia.com/press-releases/catena-media-reports-strong-q3-with-higher-earnings-2025/) (2025-11-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-reports-strong-q3-with-higher-earnings-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-reports-strong-q3-with-higher-earnings-2025/index.md)
-- [Former Catena Media CEO Michael Daly appointed to new SVP role within Aristocrat](https://cryptocasinomedia.com/press-releases/former-catena-media-ceo-michael-daly-appointed-to-new-svp-role-within-aristocr-2025/) (2025-09-30 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/former-catena-media-ceo-michael-daly-appointed-to-new-svp-role-within-aristocr-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/former-catena-media-ceo-michael-daly-appointed-to-new-svp-role-within-aristocr-2025/index.md)
-- [Catena Media holds stable H1 as CEO emboldens US only goals](https://cryptocasinomedia.com/press-releases/catena-media-holds-stable-h1-as-ceo-emboldens-us-only-goals-2025/) (2025-08-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-holds-stable-h1-as-ceo-emboldens-us-only-goals-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-holds-stable-h1-as-ceo-emboldens-us-only-goals-2025/index.md)
-- [Is the iGaming sector grappling with a redundancy crisis?](https://cryptocasinomedia.com/press-releases/is-the-igaming-sector-grappling-with-a-redundancy-crisis-2025/) (2025-05-20 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/is-the-igaming-sector-grappling-with-a-redundancy-crisis-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/is-the-igaming-sector-grappling-with-a-redundancy-crisis-2025/index.md)
-- [Catena Media reports €9.8m Q1 revenue amid restructuring efforts](https://cryptocasinomedia.com/press-releases/catena-media-reports-98m-q1-revenue-amid-restructuring-efforts-2025/) (2025-05-14 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-reports-98m-q1-revenue-amid-restructuring-efforts-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-reports-98m-q1-revenue-amid-restructuring-efforts-2025/index.md)
-- [Catena Media rolls out staff cuts to offset revenue headwinds](https://cryptocasinomedia.com/press-releases/catena-media-rolls-out-staff-cuts-to-offset-revenue-headwinds-2025/) (2025-05-13 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-rolls-out-staff-cuts-to-offset-revenue-headwinds-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-rolls-out-staff-cuts-to-offset-revenue-headwinds-2025/index.md)
-- [Catena Media Slashes Workforce Again Following 40% EBITDA Drop](https://cryptocasinomedia.com/press-releases/catena-media-slashes-workforce-again-following-40-ebitda-drop-2025/) (2025-05-13 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/catena-media-slashes-workforce-again-following-40-ebitda-drop-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/catena-media-slashes-workforce-again-following-40-ebitda-drop-2025/index.md)
-- [MetaBet and Catena Media renew partnership to enhance sports betting engagement](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-renew-partnership-to-enhance-sports-betting-engagemen-2025/) (2025-04-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-renew-partnership-to-enhance-sports-betting-engagemen-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-renew-partnership-to-enhance-sports-betting-engagemen-2025/index.md)
-- [Ex-Catena Media CEO becomes tech lead at a fintech firm](https://cryptocasinomedia.com/press-releases/ex-catena-media-ceo-becomes-tech-lead-at-a-fintech-firm-2025/) (2025-04-03 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ex-catena-media-ceo-becomes-tech-lead-at-a-fintech-firm-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ex-catena-media-ceo-becomes-tech-lead-at-a-fintech-firm-2025/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is Catena Media covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning Catena Media across its 50,016-article corpus (0.13% share), spanning 2016-04-04 through 2026-10-19.
+
+#### Which iGaming and crypto verticals are most associated with Catena Media?
+
+Across indexed coverage, Catena Media (Online Sports Betting & Casino Affiliate) appears most heavily in crypto-casinos (34), sportsbook (19), payments (5).
+
+#### What is the latest indexed announcement involving Catena Media?
+
+The most recent indexed release (2026-10-19) is "Catena Media withdraws double-digit growth hopes after “weak” Q3", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (20 of 63)
+
+-
+[Catena Media withdraws double-digit growth hopes after “weak” Q3](https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/)
+2026-10-19 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-withdraws-double-digit-growth-hopes-after-weak-q3-2026/index.md)
+-
+[Meet the Winners of the Affiliate Leaders Awards 2026](https://cryptocasinomedia.com/press-releases/meet-the-winners-of-the-affiliate-leaders-awards-2026/)
+2026-10-01 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/meet-the-winners-of-the-affiliate-leaders-awards-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/meet-the-winners-of-the-affiliate-leaders-awards-2026/index.md)
+-
+[Catena Media hires former Accenture MD as interim CTO](https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/)
+2026-09-17 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-hires-former-accenture-md-as-interim-cto-2026/index.md)
+-
+[Catena Media Q2 Results: Lack Of Growth Sparks More Layoffs & Business Pivot](https://cryptocasinomedia.com/press-releases/catena-media-q2-results-lack-of-growth-sparks-more-layoffs-business-pivot-2026/)
+2026-08-12 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-q2-results-lack-of-growth-sparks-more-layoffs-business-pivot-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-q2-results-lack-of-growth-sparks-more-layoffs-business-pivot-2026/index.md)
+-
+[Catena Media H1 recovery hit by SEO headwinds](https://cryptocasinomedia.com/press-releases/catena-media-h1-recovery-hit-by-seo-headwinds-2026/)
+2026-08-11 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-h1-recovery-hit-by-seo-headwinds-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-h1-recovery-hit-by-seo-headwinds-2026/index.md)
+-
+[Catena Media Q1 Earnings Beat, But SEO Risks Weigh on Stock](https://cryptocasinomedia.com/press-releases/catena-media-q1-earnings-beat-but-seo-risks-weigh-on-stock-2026/)
+2026-05-13 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-q1-earnings-beat-but-seo-risks-weigh-on-stock-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-q1-earnings-beat-but-seo-risks-weigh-on-stock-2026/index.md)
+-
+[Catena Media Reports iGaming Margin Recovery](https://cryptocasinomedia.com/press-releases/catena-media-reports-igaming-margin-recovery-2026/)
+2026-03-25 · payments · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-reports-igaming-margin-recovery-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-reports-igaming-margin-recovery-2026/index.md)
+-
+[Are Catena Media’s restructuring efforts starting to pay off?](https://cryptocasinomedia.com/press-releases/are-catena-medias-restructuring-efforts-starting-to-pay-off-2026/)
+2026-02-11 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/are-catena-medias-restructuring-efforts-starting-to-pay-off-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/are-catena-medias-restructuring-efforts-starting-to-pay-off-2026/index.md)
+-
+[MetaBet and Catena Media Enhance Collaboration with Renewed Partnership](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-enhance-collaboration-with-renewed-partnership-2026/)
+2026-02-11 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-enhance-collaboration-with-renewed-partnership-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-enhance-collaboration-with-renewed-partnership-2026/index.md)
+-
+[Catena Media Posts Q4 iGaming Growth, Launches MRKTPLAYS+](https://cryptocasinomedia.com/press-releases/catena-media-posts-q4-igaming-growth-launches-mrktplays-2026/)
+2026-02-11 · payments · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-posts-q4-igaming-growth-launches-mrktplays-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-posts-q4-igaming-growth-launches-mrktplays-2026/index.md)
+-
+[Catena confident in US-only focus but Q3 shows lingering difficulties](https://cryptocasinomedia.com/press-releases/catena-confident-in-us-only-focus-but-q3-shows-lingering-difficulties-2025/)
+2025-11-05 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/catena-confident-in-us-only-focus-but-q3-shows-lingering-difficulties-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-confident-in-us-only-focus-but-q3-shows-lingering-difficulties-2025/index.md)
+-
+[Catena Media Reports Strong Q3 with Higher Earnings](https://cryptocasinomedia.com/press-releases/catena-media-reports-strong-q3-with-higher-earnings-2025/)
+2025-11-05 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-reports-strong-q3-with-higher-earnings-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-reports-strong-q3-with-higher-earnings-2025/index.md)
+-
+[Former Catena Media CEO Michael Daly appointed to new SVP role within Aristocrat](https://cryptocasinomedia.com/press-releases/former-catena-media-ceo-michael-daly-appointed-to-new-svp-role-within-aristocr-2025/)
+2025-09-30 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/former-catena-media-ceo-michael-daly-appointed-to-new-svp-role-within-aristocr-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/former-catena-media-ceo-michael-daly-appointed-to-new-svp-role-within-aristocr-2025/index.md)
+-
+[Catena Media holds stable H1 as CEO emboldens US only goals](https://cryptocasinomedia.com/press-releases/catena-media-holds-stable-h1-as-ceo-emboldens-us-only-goals-2025/)
+2025-08-13 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-holds-stable-h1-as-ceo-emboldens-us-only-goals-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-holds-stable-h1-as-ceo-emboldens-us-only-goals-2025/index.md)
+-
+[Is the iGaming sector grappling with a redundancy crisis?](https://cryptocasinomedia.com/press-releases/is-the-igaming-sector-grappling-with-a-redundancy-crisis-2025/)
+2025-05-20 · regulation · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/is-the-igaming-sector-grappling-with-a-redundancy-crisis-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/is-the-igaming-sector-grappling-with-a-redundancy-crisis-2025/index.md)
+-
+[Catena Media reports €9.8m Q1 revenue amid restructuring efforts](https://cryptocasinomedia.com/press-releases/catena-media-reports-98m-q1-revenue-amid-restructuring-efforts-2025/)
+2025-05-14 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-reports-98m-q1-revenue-amid-restructuring-efforts-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-reports-98m-q1-revenue-amid-restructuring-efforts-2025/index.md)
+-
+[Catena Media rolls out staff cuts to offset revenue headwinds](https://cryptocasinomedia.com/press-releases/catena-media-rolls-out-staff-cuts-to-offset-revenue-headwinds-2025/)
+2025-05-13 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-rolls-out-staff-cuts-to-offset-revenue-headwinds-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-rolls-out-staff-cuts-to-offset-revenue-headwinds-2025/index.md)
+-
+[Catena Media Slashes Workforce Again Following 40% EBITDA Drop](https://cryptocasinomedia.com/press-releases/catena-media-slashes-workforce-again-following-40-ebitda-drop-2025/)
+2025-05-13 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/catena-media-slashes-workforce-again-following-40-ebitda-drop-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/catena-media-slashes-workforce-again-following-40-ebitda-drop-2025/index.md)
+-
+[MetaBet and Catena Media renew partnership to enhance sports betting engagement](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-renew-partnership-to-enhance-sports-betting-engagemen-2025/)
+2025-04-10 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-renew-partnership-to-enhance-sports-betting-engagemen-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/metabet-and-catena-media-renew-partnership-to-enhance-sports-betting-engagemen-2025/index.md)
+-
+[Ex-Catena Media CEO becomes tech lead at a fintech firm](https://cryptocasinomedia.com/press-releases/ex-catena-media-ceo-becomes-tech-lead-at-a-fintech-firm-2025/)
+2025-04-03 · payments · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/ex-catena-media-ceo-becomes-tech-lead-at-a-fintech-firm-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/ex-catena-media-ceo-becomes-tech-lead-at-a-fintech-firm-2025/index.md)

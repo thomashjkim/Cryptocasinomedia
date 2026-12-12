@@ -1,27 +1,57 @@
-# Bally's Corporation — Industry Coverage & Market Intelligence (2026)
+# Bally's Corporation News & Market Intelligence (1 Articles) — CryptoCasinoMedia
 
-- **Entity**: Bally's Corporation (Omnichannel Casino & Interactive Gaming Operator)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ballys-corporation/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ballys-corporation/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/ballys-corporation/
-- **Indexed Coverage**: 1 articles (0.0% of 50,016-article corpus, 2026-11-24 to 2026-11-24)
-- **Primary Vertical**: payments
-- **Official / Wikidata**: https://www.ballys.com, https://www.wikidata.org/wiki/Q7858380
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ballys-corporation/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is Bally's Corporation covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1 unique news articles and press releases mentioning Bally's Corporation across its 50,016-article corpus (0.0% share), spanning 2026-11-24 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Bally's Corporation?** Across indexed coverage, Bally's Corporation (Omnichannel Casino & Interactive Gaming Operator) appears most heavily in payments (1).
-- **What is the latest indexed announcement involving Bally's Corporation?** The most recent indexed release (2026-11-24) is "BOYD GAMING TO SELL SAM'S TOWN SHREVEPORT TO BALLY'S CORPORATION", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bally's Corporation (1 indexed articles across 50,016 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · OMNICHANNEL CASINO & INTERACTIVE GAMING OPERATOR
+
+## Bally's Corporation — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 1 unique news articles and press releases mentioning Bally's Corporation across its 50,016-article corpus (0.0% share), spanning 2026-11-24 through 2026-11-24.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/ballys-corporation/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/ballys-corporation/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/ballys-corporation/)
+1
+Indexed Mentions
+0.0%
+Corpus Share (50,016)
+payments
+Primary Vertical
+2026-11-24
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | payments | 1 | 100.0% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 1 |
 
-## Latest Indexed Releases (Top 1 of 1)
-- [BOYD GAMING TO SELL SAM'S TOWN SHREVEPORT TO BALLY'S CORPORATION](https://cryptocasinomedia.com/press-releases/boyd-gaming-to-sell-sams-town-shreveport-to-ballys-corporation-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/boyd-gaming-to-sell-sams-town-shreveport-to-ballys-corporation-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/boyd-gaming-to-sell-sams-town-shreveport-to-ballys-corporation-2026/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is Bally's Corporation covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 1 unique news articles and press releases mentioning Bally's Corporation across its 50,016-article corpus (0.0% share), spanning 2026-11-24 through 2026-11-24.
+
+#### Which iGaming and crypto verticals are most associated with Bally's Corporation?
+
+Across indexed coverage, Bally's Corporation (Omnichannel Casino & Interactive Gaming Operator) appears most heavily in payments (1).
+
+#### What is the latest indexed announcement involving Bally's Corporation?
+
+The most recent indexed release (2026-11-24) is "BOYD GAMING TO SELL SAM'S TOWN SHREVEPORT TO BALLY'S CORPORATION", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (1 of 1)
+
+-
+[BOYD GAMING TO SELL SAM'S TOWN SHREVEPORT TO BALLY'S CORPORATION](https://cryptocasinomedia.com/press-releases/boyd-gaming-to-sell-sams-town-shreveport-to-ballys-corporation-2026/)
+2026-11-24 · payments · PR Newswire
+[.json](https://cryptocasinomedia.com/press-releases/boyd-gaming-to-sell-sams-town-shreveport-to-ballys-corporation-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/boyd-gaming-to-sell-sams-town-shreveport-to-ballys-corporation-2026/index.md)

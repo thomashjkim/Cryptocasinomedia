@@ -1,24 +1,36 @@
-# Sportingtech — Industry Coverage & Market Intelligence (2026)
+# Sportingtech News & Market Intelligence (13 Articles) — CryptoCasinoMedia
 
-- **Entity**: Sportingtech (Turnkey iGaming & LatAm Platform Supplier)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sportingtech/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sportingtech/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/sportingtech/
-- **Indexed Coverage**: 13 articles (0.03% of 50,016-article corpus, 2020-11-11 to 2026-04-07)
-- **Primary Vertical**: sportsbook
-- **Official / Wikidata**: https://sportingtech.com
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/sportingtech/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is Sportingtech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Sportingtech across its 50,016-article corpus (0.03% share), spanning 2020-11-11 through 2026-04-07.
-- **Which iGaming and crypto verticals are most associated with Sportingtech?** Across indexed coverage, Sportingtech (Turnkey iGaming & LatAm Platform Supplier) appears most heavily in sportsbook (13).
-- **What is the latest indexed announcement involving Sportingtech?** The most recent indexed release (2026-04-07) is "Sportingtech enters World Cup with brand new offer", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Sportingtech (13 indexed articles across 50,016 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · TURNKEY IGAMING & LATAM PLATFORM SUPPLIER
+
+## Sportingtech — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Sportingtech across its 50,016-article corpus (0.03% share), spanning 2020-11-11 through 2026-04-07.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/sportingtech/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/sportingtech/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/sportingtech/)
+13
+Indexed Mentions
+0.03%
+Corpus Share (50,016)
+sportsbook
+Primary Vertical
+2026-04-07
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | sportsbook | 13 | 100.0% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q2 | 1 |
@@ -30,17 +42,71 @@
 | 2023-Q2 | 1 |
 | 2020-Q4 | 1 |
 
-## Latest Indexed Releases (Top 13 of 13)
-- [Sportingtech enters World Cup with brand new offer](https://cryptocasinomedia.com/press-releases/sportingtech-enters-world-cup-with-brand-new-offer-2026/) (2026-04-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportingtech-enters-world-cup-with-brand-new-offer-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportingtech-enters-world-cup-with-brand-new-offer-2026/index.md)
-- [Sportingtech Refreshes Brand with ‘Winning Edge’](https://cryptocasinomedia.com/press-releases/sportingtech-refreshes-brand-with-winning-edge-2026/) (2026-01-15 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportingtech-refreshes-brand-with-winning-edge-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportingtech-refreshes-brand-with-winning-edge-2026/index.md)
-- [Sportingtech adopts ‘Winning Age’ as it drives ahead with Europe and LatAm vision](https://cryptocasinomedia.com/press-releases/sportingtech-adopts-winning-age-as-it-drives-ahead-with-europe-and-latam-visio-2026/) (2026-01-15 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportingtech-adopts-winning-age-as-it-drives-ahead-with-europe-and-latam-visio-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportingtech-adopts-winning-age-as-it-drives-ahead-with-europe-and-latam-visio-2026/index.md)
-- [Sportingtech: Brazil market has matured much faster than anticipated](https://cryptocasinomedia.com/press-releases/sportingtech-brazil-market-has-matured-much-faster-than-anticipated-2025/) (2025-10-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportingtech-brazil-market-has-matured-much-faster-than-anticipated-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportingtech-brazil-market-has-matured-much-faster-than-anticipated-2025/index.md)
-- [Oleybet going for local growth in Brazil with Sportingtech partnership](https://cryptocasinomedia.com/press-releases/oleybet-going-for-local-growth-in-brazil-with-sportingtech-partnership-2025/) (2025-09-04 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/oleybet-going-for-local-growth-in-brazil-with-sportingtech-partnership-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/oleybet-going-for-local-growth-in-brazil-with-sportingtech-partnership-2025/index.md)
-- [Sportingtech achieves ISO certification to safeguard operations](https://cryptocasinomedia.com/press-releases/sportingtech-achieves-iso-certification-to-safeguard-operations-2025/) (2025-08-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportingtech-achieves-iso-certification-to-safeguard-operations-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportingtech-achieves-iso-certification-to-safeguard-operations-2025/index.md)
-- [Kenyan betting sector continues to grow with JUICEBET joining market](https://cryptocasinomedia.com/press-releases/kenyan-betting-sector-continues-to-grow-with-juicebet-joining-market-2025/) (2025-08-19 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kenyan-betting-sector-continues-to-grow-with-juicebet-joining-market-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kenyan-betting-sector-continues-to-grow-with-juicebet-joining-market-2025/index.md)
-- [Sportingtech renews 888Africa deal to solidify market ambitions](https://cryptocasinomedia.com/press-releases/sportingtech-renews-888africa-deal-to-solidify-market-ambitions-2025/) (2025-07-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportingtech-renews-888africa-deal-to-solidify-market-ambitions-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportingtech-renews-888africa-deal-to-solidify-market-ambitions-2025/index.md)
-- [Sportingtech partners with Continent 8 for VMware-to-Nutanix cloud migration](https://cryptocasinomedia.com/press-releases/sportingtech-partners-with-continent-8-for-vmware-to-nutanix-cloud-migration-2025/) (2025-05-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportingtech-partners-with-continent-8-for-vmware-to-nutanix-cloud-migration-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportingtech-partners-with-continent-8-for-vmware-to-nutanix-cloud-migration-2025/index.md)
-- [Sportingtech adds live casino games via CreedRoomz partnership](https://cryptocasinomedia.com/press-releases/sportingtech-adds-live-casino-games-via-creedroomz-partnership-2024/) (2024-12-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportingtech-adds-live-casino-games-via-creedroomz-partnership-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportingtech-adds-live-casino-games-via-creedroomz-partnership-2024/index.md)
-- [Sportingtech praises Alea’s ‘dynamic game library’ in aggregation move](https://cryptocasinomedia.com/press-releases/sportingtech-praises-aleas-dynamic-game-library-in-aggregation-move-2024/) (2024-11-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportingtech-praises-aleas-dynamic-game-library-in-aggregation-move-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportingtech-praises-aleas-dynamic-game-library-in-aggregation-move-2024/index.md)
-- [Jhuana Lamas, Sportingtech: “Local knowledge and flexibility are essential for success whatever the market”](https://cryptocasinomedia.com/press-releases/jhuana-lamas-sportingtech-local-knowledge-and-flexibility-are-essential-for-su-2023/) (2023-05-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/jhuana-lamas-sportingtech-local-knowledge-and-flexibility-are-essential-for-su-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/jhuana-lamas-sportingtech-local-knowledge-and-flexibility-are-essential-for-su-2023/index.md)
-- [Pulse raiser: Golden Race integrates with Sportingtech platform](https://cryptocasinomedia.com/press-releases/pulse-raiser-golden-race-integrates-with-sportingtech-platform-2020/) (2020-11-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/pulse-raiser-golden-race-integrates-with-sportingtech-platform-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pulse-raiser-golden-race-integrates-with-sportingtech-platform-2020/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is Sportingtech covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Sportingtech across its 50,016-article corpus (0.03% share), spanning 2020-11-11 through 2026-04-07.
+
+#### Which iGaming and crypto verticals are most associated with Sportingtech?
+
+Across indexed coverage, Sportingtech (Turnkey iGaming & LatAm Platform Supplier) appears most heavily in sportsbook (13).
+
+#### What is the latest indexed announcement involving Sportingtech?
+
+The most recent indexed release (2026-04-07) is "Sportingtech enters World Cup with brand new offer", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (13 of 13)
+
+-
+[Sportingtech enters World Cup with brand new offer](https://cryptocasinomedia.com/press-releases/sportingtech-enters-world-cup-with-brand-new-offer-2026/)
+2026-04-07 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/sportingtech-enters-world-cup-with-brand-new-offer-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingtech-enters-world-cup-with-brand-new-offer-2026/index.md)
+-
+[Sportingtech Refreshes Brand with ‘Winning Edge’](https://cryptocasinomedia.com/press-releases/sportingtech-refreshes-brand-with-winning-edge-2026/)
+2026-01-15 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/sportingtech-refreshes-brand-with-winning-edge-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingtech-refreshes-brand-with-winning-edge-2026/index.md)
+-
+[Sportingtech adopts ‘Winning Age’ as it drives ahead with Europe and LatAm vision](https://cryptocasinomedia.com/press-releases/sportingtech-adopts-winning-age-as-it-drives-ahead-with-europe-and-latam-visio-2026/)
+2026-01-15 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/sportingtech-adopts-winning-age-as-it-drives-ahead-with-europe-and-latam-visio-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingtech-adopts-winning-age-as-it-drives-ahead-with-europe-and-latam-visio-2026/index.md)
+-
+[Sportingtech: Brazil market has matured much faster than anticipated](https://cryptocasinomedia.com/press-releases/sportingtech-brazil-market-has-matured-much-faster-than-anticipated-2025/)
+2025-10-16 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/sportingtech-brazil-market-has-matured-much-faster-than-anticipated-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingtech-brazil-market-has-matured-much-faster-than-anticipated-2025/index.md)
+-
+[Oleybet going for local growth in Brazil with Sportingtech partnership](https://cryptocasinomedia.com/press-releases/oleybet-going-for-local-growth-in-brazil-with-sportingtech-partnership-2025/)
+2025-09-04 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/oleybet-going-for-local-growth-in-brazil-with-sportingtech-partnership-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/oleybet-going-for-local-growth-in-brazil-with-sportingtech-partnership-2025/index.md)
+-
+[Sportingtech achieves ISO certification to safeguard operations](https://cryptocasinomedia.com/press-releases/sportingtech-achieves-iso-certification-to-safeguard-operations-2025/)
+2025-08-27 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/sportingtech-achieves-iso-certification-to-safeguard-operations-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingtech-achieves-iso-certification-to-safeguard-operations-2025/index.md)
+-
+[Kenyan betting sector continues to grow with JUICEBET joining market](https://cryptocasinomedia.com/press-releases/kenyan-betting-sector-continues-to-grow-with-juicebet-joining-market-2025/)
+2025-08-19 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/kenyan-betting-sector-continues-to-grow-with-juicebet-joining-market-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/kenyan-betting-sector-continues-to-grow-with-juicebet-joining-market-2025/index.md)
+-
+[Sportingtech renews 888Africa deal to solidify market ambitions](https://cryptocasinomedia.com/press-releases/sportingtech-renews-888africa-deal-to-solidify-market-ambitions-2025/)
+2025-07-10 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/sportingtech-renews-888africa-deal-to-solidify-market-ambitions-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingtech-renews-888africa-deal-to-solidify-market-ambitions-2025/index.md)
+-
+[Sportingtech partners with Continent 8 for VMware-to-Nutanix cloud migration](https://cryptocasinomedia.com/press-releases/sportingtech-partners-with-continent-8-for-vmware-to-nutanix-cloud-migration-2025/)
+2025-05-08 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/sportingtech-partners-with-continent-8-for-vmware-to-nutanix-cloud-migration-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingtech-partners-with-continent-8-for-vmware-to-nutanix-cloud-migration-2025/index.md)
+-
+[Sportingtech adds live casino games via CreedRoomz partnership](https://cryptocasinomedia.com/press-releases/sportingtech-adds-live-casino-games-via-creedroomz-partnership-2024/)
+2024-12-10 · sportsbook · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/sportingtech-adds-live-casino-games-via-creedroomz-partnership-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingtech-adds-live-casino-games-via-creedroomz-partnership-2024/index.md)
+-
+[Sportingtech praises Alea’s ‘dynamic game library’ in aggregation move](https://cryptocasinomedia.com/press-releases/sportingtech-praises-aleas-dynamic-game-library-in-aggregation-move-2024/)
+2024-11-20 · sportsbook · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/sportingtech-praises-aleas-dynamic-game-library-in-aggregation-move-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingtech-praises-aleas-dynamic-game-library-in-aggregation-move-2024/index.md)
+-
+[Jhuana Lamas, Sportingtech: “Local knowledge and flexibility are essential for success whatever the market”](https://cryptocasinomedia.com/press-releases/jhuana-lamas-sportingtech-local-knowledge-and-flexibility-are-essential-for-su-2023/)
+2023-05-23 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/jhuana-lamas-sportingtech-local-knowledge-and-flexibility-are-essential-for-su-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/jhuana-lamas-sportingtech-local-knowledge-and-flexibility-are-essential-for-su-2023/index.md)
+-
+[Pulse raiser: Golden Race integrates with Sportingtech platform](https://cryptocasinomedia.com/press-releases/pulse-raiser-golden-race-integrates-with-sportingtech-platform-2020/)
+2020-11-11 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/pulse-raiser-golden-race-integrates-with-sportingtech-platform-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/pulse-raiser-golden-race-integrates-with-sportingtech-platform-2020/index.md)

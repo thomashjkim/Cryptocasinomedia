@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Tribal retail on sovereign tribal lands only; statewide mobile unauthorized under RCW 9.46.0368)
 - **Sweepstakes**: Prohibited (Explicit statutory prohibitions under RCW 9.46.240 ban online chance games; operators universally geoblock Washington)
 - **Regulator**: Washington State Gambling Commission (WSGC) (RCW 9.46.010 et seq.; RCW 9.46.240; RCW 19.86.020 (CPA))
-- **Matched Press Releases in 30k Corpus**: 292
+- **Matched Press Releases in 30k Corpus**: 348
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/washington/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/washington/)
 
 ### Recent Regional Press Releases & Market Wire

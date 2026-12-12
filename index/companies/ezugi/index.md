@@ -1,19 +1,30 @@
-# Ezugi — Industry Coverage & Market Intelligence (2026)
+# Ezugi News & Market Intelligence (14 Articles) — CryptoCasinoMedia
 
-- **Entity**: Ezugi (Live Dealer Casino Software Provider)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ezugi/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ezugi/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/ezugi/
-- **Indexed Coverage**: 14 articles (0.03% of 50,016-article corpus, 2020-06-03 to 2026-03-17)
-- **Primary Vertical**: sportsbook
-- **Official / Wikidata**: https://ezugi.com
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ezugi/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is Ezugi covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Ezugi across its 50,016-article corpus (0.03% share), spanning 2020-06-03 through 2026-03-17.
-- **Which iGaming and crypto verticals are most associated with Ezugi?** Across indexed coverage, Ezugi (Live Dealer Casino Software Provider) appears most heavily in sportsbook (5), crypto-casinos (5), regulation (3).
-- **What is the latest indexed announcement involving Ezugi?** The most recent indexed release (2026-03-17) is "Ezugi and Bally’s Intralot announce UK online casino agreement, with Bally’s-branded EZ Marble Race game leading the field", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Ezugi (14 indexed articles across 50,016 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · LIVE DEALER CASINO SOFTWARE PROVIDER
+
+## Ezugi — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Ezugi across its 50,016-article corpus (0.03% share), spanning 2020-06-03 through 2026-03-17.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/ezugi/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/ezugi/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/ezugi/)
+14
+Indexed Mentions
+0.03%
+Corpus Share (50,016)
+sportsbook
+Primary Vertical
+2026-03-17
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | sportsbook | 5 | 35.7% |
@@ -21,7 +32,8 @@
 | regulation | 3 | 21.4% |
 | payments | 1 | 7.1% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q1 | 2 |
@@ -33,18 +45,75 @@
 | 2020-Q4 | 1 |
 | 2020-Q3 | 4 |
 
-## Latest Indexed Releases (Top 14 of 14)
-- [Ezugi and Bally’s Intralot announce UK online casino agreement, with Bally’s-branded EZ Marble Race game leading the field](https://cryptocasinomedia.com/press-releases/ezugi-and-ballys-intralot-announce-uk-online-casino-agreement-with-ballys-bran-2026/) (2026-03-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-and-ballys-intralot-announce-uk-online-casino-agreement-with-ballys-bran-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-and-ballys-intralot-announce-uk-online-casino-agreement-with-ballys-bran-2026/index.md)
-- [Ezugi partners with Metropolitan Gaming](https://cryptocasinomedia.com/press-releases/ezugi-partners-with-metropolitan-gaming-2026/) (2026-01-19 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-partners-with-metropolitan-gaming-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-partners-with-metropolitan-gaming-2026/index.md)
-- [Ezugi strikes deal with PokerStars](https://cryptocasinomedia.com/press-releases/ezugi-strikes-deal-with-pokerstars-2025/) (2025-09-25 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-strikes-deal-with-pokerstars-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-strikes-deal-with-pokerstars-2025/index.md)
-- [Ezugi launches EZ Dealer Roleta Brasileira](https://cryptocasinomedia.com/press-releases/ezugi-launches-ez-dealer-roleta-brasileira-2023/) (2023-05-08 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-launches-ez-dealer-roleta-brasileira-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-launches-ez-dealer-roleta-brasileira-2023/index.md)
-- [Ezugi launches its first live game show, Ultimate Roulette, with unique multipliers](https://cryptocasinomedia.com/press-releases/ezugi-launches-its-first-live-game-show-ultimate-roulette-with-unique-multipli-2023/) (2023-03-30 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-launches-its-first-live-game-show-ultimate-roulette-with-unique-multipli-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-launches-its-first-live-game-show-ultimate-roulette-with-unique-multipli-2023/index.md)
-- [Ezugi opens new chapter of growth and enters UK market](https://cryptocasinomedia.com/press-releases/ezugi-opens-new-chapter-of-growth-and-enters-uk-market-2022/) (2022-01-06 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-opens-new-chapter-of-growth-and-enters-uk-market-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-opens-new-chapter-of-growth-and-enters-uk-market-2022/index.md)
-- [The jewel of Ezugi now launched: exclusive Blackjack Salon Privé](https://cryptocasinomedia.com/press-releases/the-jewel-of-ezugi-now-launched-exclusive-blackjack-salon-priv-2021/) (2021-11-18 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-jewel-of-ezugi-now-launched-exclusive-blackjack-salon-priv-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-jewel-of-ezugi-now-launched-exclusive-blackjack-salon-priv-2021/index.md)
-- [Ezugi expands in New Jersey through Caesars deal](https://cryptocasinomedia.com/press-releases/ezugi-expands-in-new-jersey-through-caesars-deal-2020/) (2020-11-26 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-expands-in-new-jersey-through-caesars-deal-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-expands-in-new-jersey-through-caesars-deal-2020/index.md)
-- [Evolution expands South African gaming offer](https://cryptocasinomedia.com/press-releases/evolution-expands-south-african-gaming-offer-2020/) (2020-09-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/evolution-expands-south-african-gaming-offer-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/evolution-expands-south-african-gaming-offer-2020/index.md)
-- [Ezugi outlines Estonian ambition alongside Slots.io](https://cryptocasinomedia.com/press-releases/ezugi-outlines-estonian-ambition-alongside-slotsio-2020/) (2020-08-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-outlines-estonian-ambition-alongside-slotsio-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-outlines-estonian-ambition-alongside-slotsio-2020/index.md)
-- [Ezugi eyes expansion after Indian themed studio debut](https://cryptocasinomedia.com/press-releases/ezugi-eyes-expansion-after-indian-themed-studio-debut-2020/) (2020-08-18 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-eyes-expansion-after-indian-themed-studio-debut-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-eyes-expansion-after-indian-themed-studio-debut-2020/index.md)
-- [Ezugi certification secures Lithuanian lift-off](https://cryptocasinomedia.com/press-releases/ezugi-certification-secures-lithuanian-lift-off-2020/) (2020-08-14 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-certification-secures-lithuanian-lift-off-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-certification-secures-lithuanian-lift-off-2020/index.md)
-- [Ezugi expansion plans ‘in full swing’ with 20/20 Teen Patti launch](https://cryptocasinomedia.com/press-releases/ezugi-expansion-plans-in-full-swing-with-2020-teen-patti-launch-2020/) (2020-06-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-expansion-plans-in-full-swing-with-2020-teen-patti-launch-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-expansion-plans-in-full-swing-with-2020-teen-patti-launch-2020/index.md)
-- [Trio of approvals extends Ezugi’s European reach](https://cryptocasinomedia.com/press-releases/trio-of-approvals-extends-ezugis-european-reach-2020/) (2020-06-03 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/trio-of-approvals-extends-ezugis-european-reach-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/trio-of-approvals-extends-ezugis-european-reach-2020/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is Ezugi covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Ezugi across its 50,016-article corpus (0.03% share), spanning 2020-06-03 through 2026-03-17.
+
+#### Which iGaming and crypto verticals are most associated with Ezugi?
+
+Across indexed coverage, Ezugi (Live Dealer Casino Software Provider) appears most heavily in sportsbook (5), crypto-casinos (5), regulation (3).
+
+#### What is the latest indexed announcement involving Ezugi?
+
+The most recent indexed release (2026-03-17) is "Ezugi and Bally’s Intralot announce UK online casino agreement, with Bally’s-branded EZ Marble Race game leading the field", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (14 of 14)
+
+-
+[Ezugi and Bally’s Intralot announce UK online casino agreement, with Bally’s-branded EZ Marble Race game leading the field](https://cryptocasinomedia.com/press-releases/ezugi-and-ballys-intralot-announce-uk-online-casino-agreement-with-ballys-bran-2026/)
+2026-03-17 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-and-ballys-intralot-announce-uk-online-casino-agreement-with-ballys-bran-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-and-ballys-intralot-announce-uk-online-casino-agreement-with-ballys-bran-2026/index.md)
+-
+[Ezugi partners with Metropolitan Gaming](https://cryptocasinomedia.com/press-releases/ezugi-partners-with-metropolitan-gaming-2026/)
+2026-01-19 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-partners-with-metropolitan-gaming-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-partners-with-metropolitan-gaming-2026/index.md)
+-
+[Ezugi strikes deal with PokerStars](https://cryptocasinomedia.com/press-releases/ezugi-strikes-deal-with-pokerstars-2025/)
+2025-09-25 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-strikes-deal-with-pokerstars-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-strikes-deal-with-pokerstars-2025/index.md)
+-
+[Ezugi launches EZ Dealer Roleta Brasileira](https://cryptocasinomedia.com/press-releases/ezugi-launches-ez-dealer-roleta-brasileira-2023/)
+2023-05-08 · crypto-casinos · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-launches-ez-dealer-roleta-brasileira-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-launches-ez-dealer-roleta-brasileira-2023/index.md)
+-
+[Ezugi launches its first live game show, Ultimate Roulette, with unique multipliers](https://cryptocasinomedia.com/press-releases/ezugi-launches-its-first-live-game-show-ultimate-roulette-with-unique-multipli-2023/)
+2023-03-30 · crypto-casinos · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-launches-its-first-live-game-show-ultimate-roulette-with-unique-multipli-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-launches-its-first-live-game-show-ultimate-roulette-with-unique-multipli-2023/index.md)
+-
+[Ezugi opens new chapter of growth and enters UK market](https://cryptocasinomedia.com/press-releases/ezugi-opens-new-chapter-of-growth-and-enters-uk-market-2022/)
+2022-01-06 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-opens-new-chapter-of-growth-and-enters-uk-market-2022/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-opens-new-chapter-of-growth-and-enters-uk-market-2022/index.md)
+-
+[The jewel of Ezugi now launched: exclusive Blackjack Salon Privé](https://cryptocasinomedia.com/press-releases/the-jewel-of-ezugi-now-launched-exclusive-blackjack-salon-priv-2021/)
+2021-11-18 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/the-jewel-of-ezugi-now-launched-exclusive-blackjack-salon-priv-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/the-jewel-of-ezugi-now-launched-exclusive-blackjack-salon-priv-2021/index.md)
+-
+[Ezugi expands in New Jersey through Caesars deal](https://cryptocasinomedia.com/press-releases/ezugi-expands-in-new-jersey-through-caesars-deal-2020/)
+2020-11-26 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-expands-in-new-jersey-through-caesars-deal-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-expands-in-new-jersey-through-caesars-deal-2020/index.md)
+-
+[Evolution expands South African gaming offer](https://cryptocasinomedia.com/press-releases/evolution-expands-south-african-gaming-offer-2020/)
+2020-09-16 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/evolution-expands-south-african-gaming-offer-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/evolution-expands-south-african-gaming-offer-2020/index.md)
+-
+[Ezugi outlines Estonian ambition alongside Slots.io](https://cryptocasinomedia.com/press-releases/ezugi-outlines-estonian-ambition-alongside-slotsio-2020/)
+2020-08-24 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-outlines-estonian-ambition-alongside-slotsio-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-outlines-estonian-ambition-alongside-slotsio-2020/index.md)
+-
+[Ezugi eyes expansion after Indian themed studio debut](https://cryptocasinomedia.com/press-releases/ezugi-eyes-expansion-after-indian-themed-studio-debut-2020/)
+2020-08-18 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-eyes-expansion-after-indian-themed-studio-debut-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-eyes-expansion-after-indian-themed-studio-debut-2020/index.md)
+-
+[Ezugi certification secures Lithuanian lift-off](https://cryptocasinomedia.com/press-releases/ezugi-certification-secures-lithuanian-lift-off-2020/)
+2020-08-14 · regulation · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-certification-secures-lithuanian-lift-off-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-certification-secures-lithuanian-lift-off-2020/index.md)
+-
+[Ezugi expansion plans ‘in full swing’ with 20/20 Teen Patti launch](https://cryptocasinomedia.com/press-releases/ezugi-expansion-plans-in-full-swing-with-2020-teen-patti-launch-2020/)
+2020-06-17 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/ezugi-expansion-plans-in-full-swing-with-2020-teen-patti-launch-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/ezugi-expansion-plans-in-full-swing-with-2020-teen-patti-launch-2020/index.md)
+-
+[Trio of approvals extends Ezugi’s European reach](https://cryptocasinomedia.com/press-releases/trio-of-approvals-extends-ezugis-european-reach-2020/)
+2020-06-03 · payments · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/trio-of-approvals-extends-ezugis-european-reach-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/trio-of-approvals-extends-ezugis-european-reach-2020/index.md)

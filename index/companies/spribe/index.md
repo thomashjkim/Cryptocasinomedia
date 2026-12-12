@@ -1,19 +1,30 @@
-# SPRIBE — Industry Coverage & Market Intelligence (2026)
+# SPRIBE News & Market Intelligence (24 Articles) — CryptoCasinoMedia
 
-- **Entity**: SPRIBE (Crash Games & Aviator Studio)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/spribe/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/spribe/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/spribe/
-- **Indexed Coverage**: 24 articles (0.05% of 50,016-article corpus, 2024-11-07 to 2026-11-24)
-- **Primary Vertical**: regulation
-- **Official / Wikidata**: https://spribe.co
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/spribe/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is SPRIBE covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning SPRIBE across its 50,016-article corpus (0.05% share), spanning 2024-11-07 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with SPRIBE?** Across indexed coverage, SPRIBE (Crash Games & Aviator Studio) appears most heavily in regulation (12), crypto-casinos (6), sportsbook (4).
-- **What is the latest indexed announcement involving SPRIBE?** The most recent indexed release (2026-11-24) is "SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for SPRIBE (24 indexed articles across 50,016 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · CRASH GAMES & AVIATOR STUDIO
+
+## SPRIBE — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning SPRIBE across its 50,016-article corpus (0.05% share), spanning 2024-11-07 through 2026-11-24.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/spribe/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/spribe/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/spribe/)
+24
+Indexed Mentions
+0.05%
+Corpus Share (50,016)
+regulation
+Primary Vertical
+2026-11-24
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | regulation | 12 | 50.0% |
@@ -21,7 +32,8 @@
 | sportsbook | 4 | 16.7% |
 | payments | 2 | 8.3% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 2 |
@@ -33,24 +45,99 @@
 | 2025-Q1 | 9 |
 | 2024-Q4 | 2 |
 
-## Latest Indexed Releases (Top 20 of 24)
-- [SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories](https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/) (2026-11-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/index.md)
-- [UK High Court extends interim protection to Spribe in Aviator game dispute](https://cryptocasinomedia.com/press-releases/uk-high-court-extends-interim-protection-to-spribe-in-aviator-game-dispute-2026/) (2026-11-09 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/uk-high-court-extends-interim-protection-to-spribe-in-aviator-game-dispute-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/uk-high-court-extends-interim-protection-to-spribe-in-aviator-game-dispute-2026/index.md)
-- [Brazilian court revokes preliminary injunction granted to Spribe](https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/) (2026-07-08 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/index.md)
-- [Spribe wins case against Betnacional as brand ordered to cease use of Aviator name](https://cryptocasinomedia.com/press-releases/spribe-wins-case-against-betnacional-as-brand-ordered-to-cease-use-of-aviator-2026/) (2026-04-16 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/spribe-wins-case-against-betnacional-as-brand-ordered-to-cease-use-of-aviator-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/spribe-wins-case-against-betnacional-as-brand-ordered-to-cease-use-of-aviator-2026/index.md)
-- [SPRIBE wins Aviator trademark dispute against Flutter’s Brazil brand](https://cryptocasinomedia.com/press-releases/spribe-wins-aviator-trademark-dispute-against-flutters-brazil-brand-2026/) (2026-04-16 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/spribe-wins-aviator-trademark-dispute-against-flutters-brazil-brand-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/spribe-wins-aviator-trademark-dispute-against-flutters-brazil-brand-2026/index.md)
-- [SPRIBE on why crash games are here to stay](https://cryptocasinomedia.com/press-releases/spribe-on-why-crash-games-are-here-to-stay-2026/) (2026-01-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/spribe-on-why-crash-games-are-here-to-stay-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/spribe-on-why-crash-games-are-here-to-stay-2026/index.md)
-- [Zenith integrates OneAPI with SPRIBE’s Broadway Platform to expand content reach](https://cryptocasinomedia.com/press-releases/zenith-integrates-oneapi-with-spribes-broadway-platform-to-expand-content-reac-2026/) (2026-01-14 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/zenith-integrates-oneapi-with-spribes-broadway-platform-to-expand-content-reac-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/zenith-integrates-oneapi-with-spribes-broadway-platform-to-expand-content-reac-2026/index.md)
-- [A long-awaited takeoff: The popular Aviator game of SPRIBE is now available on Totogaming.am](https://cryptocasinomedia.com/press-releases/a-long-awaited-takeoff-the-popular-aviator-game-of-spribe-is-now-available-on-2026/) (2026-01-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/a-long-awaited-takeoff-the-popular-aviator-game-of-spribe-is-now-available-on-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/a-long-awaited-takeoff-the-popular-aviator-game-of-spribe-is-now-available-on-2026/index.md)
-- [Alexandre Pantoja Named Aviator Brand Ambassador](https://cryptocasinomedia.com/press-releases/alexandre-pantoja-named-aviator-brand-ambassador-2025/) (2025-11-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/alexandre-pantoja-named-aviator-brand-ambassador-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/alexandre-pantoja-named-aviator-brand-ambassador-2025/index.md)
-- [Spribe vows Aviator will take off again in aftermath of licence suspension](https://cryptocasinomedia.com/press-releases/spribe-vows-aviator-will-take-off-again-in-aftermath-of-licence-suspension-2025/) (2025-10-31 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/spribe-vows-aviator-will-take-off-again-in-aftermath-of-licence-suspension-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/spribe-vows-aviator-will-take-off-again-in-aftermath-of-licence-suspension-2025/index.md)
-- [Gambling Commission suspends Spribe’s licence](https://cryptocasinomedia.com/press-releases/gambling-commission-suspends-spribes-licence-2025/) (2025-10-30 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/gambling-commission-suspends-spribes-licence-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gambling-commission-suspends-spribes-licence-2025/index.md)
-- [Spribe suspension shows Commission is turning attention to B2B firms](https://cryptocasinomedia.com/press-releases/spribe-suspension-shows-commission-is-turning-attention-to-b2b-firms-2025/) (2025-10-30 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/spribe-suspension-shows-commission-is-turning-attention-to-b2b-firms-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/spribe-suspension-shows-commission-is-turning-attention-to-b2b-firms-2025/index.md)
-- [UK High Court Sides with Games Developer Spribe in Landmark IP Case Against Rival Aviator LLC](https://cryptocasinomedia.com/press-releases/uk-high-court-sides-with-games-developer-spribe-in-landmark-ip-case-against-ri-2025/) (2025-08-05 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/uk-high-court-sides-with-games-developer-spribe-in-landmark-ip-case-against-ri-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/uk-high-court-sides-with-games-developer-spribe-in-landmark-ip-case-against-ri-2025/index.md)
-- [Suresh Raina joins Spribe as Aviator brand ambassador](https://cryptocasinomedia.com/press-releases/suresh-raina-joins-spribe-as-aviator-brand-ambassador-2025/) (2025-03-06 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/suresh-raina-joins-spribe-as-aviator-brand-ambassador-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/suresh-raina-joins-spribe-as-aviator-brand-ambassador-2025/index.md)
-- [Tom Aspinall joins Spribe as Aviator brand ambassador](https://cryptocasinomedia.com/press-releases/tom-aspinall-joins-spribe-as-aviator-brand-ambassador-2025/) (2025-03-04 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/tom-aspinall-joins-spribe-as-aviator-brand-ambassador-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tom-aspinall-joins-spribe-as-aviator-brand-ambassador-2025/index.md)
-- [Crash, Bang, Wallop… The stakes are high on Spribe vs Aviator](https://cryptocasinomedia.com/press-releases/crash-bang-wallop-the-stakes-are-high-on-spribe-vs-aviator-2025/) (2025-02-14 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/crash-bang-wallop-the-stakes-are-high-on-spribe-vs-aviator-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crash-bang-wallop-the-stakes-are-high-on-spribe-vs-aviator-2025/index.md)
-- [Legal Battle Looms as Spribe Calls Out PopOK Gaming for Alleged IP Violation](https://cryptocasinomedia.com/press-releases/legal-battle-looms-as-spribe-calls-out-popok-gaming-for-alleged-ip-violation-2025/) (2025-02-06 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/legal-battle-looms-as-spribe-calls-out-popok-gaming-for-alleged-ip-violation-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/legal-battle-looms-as-spribe-calls-out-popok-gaming-for-alleged-ip-violation-2025/index.md)
-- [Will crash games ever overcome the dominance of slots?](https://cryptocasinomedia.com/press-releases/will-crash-games-ever-overcome-the-dominance-of-slots-2025/) (2025-02-05 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/will-crash-games-ever-overcome-the-dominance-of-slots-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/will-crash-games-ever-overcome-the-dominance-of-slots-2025/index.md)
-- [Post-Flutter settlement, Aviator LLC continues to pursue litigation against Spribe](https://cryptocasinomedia.com/press-releases/post-flutter-settlement-aviator-llc-continues-to-pursue-litigation-against-spr-2025/) (2025-02-05 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/post-flutter-settlement-aviator-llc-continues-to-pursue-litigation-against-spr-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/post-flutter-settlement-aviator-llc-continues-to-pursue-litigation-against-spr-2025/index.md)
-- [Aviator owner Spribe claims PopOK Gaming infringed trademark](https://cryptocasinomedia.com/press-releases/aviator-owner-spribe-claims-popok-gaming-infringed-trademark-2025/) (2025-02-04 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/aviator-owner-spribe-claims-popok-gaming-infringed-trademark-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aviator-owner-spribe-claims-popok-gaming-infringed-trademark-2025/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is SPRIBE covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning SPRIBE across its 50,016-article corpus (0.05% share), spanning 2024-11-07 through 2026-11-24.
+
+#### Which iGaming and crypto verticals are most associated with SPRIBE?
+
+Across indexed coverage, SPRIBE (Crash Games & Aviator Studio) appears most heavily in regulation (12), crypto-casinos (6), sportsbook (4).
+
+#### What is the latest indexed announcement involving SPRIBE?
+
+The most recent indexed release (2026-11-24) is "SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (20 of 24)
+
+-
+[SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories](https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/)
+2026-11-24 · regulation · PR Newswire
+[.json](https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/index.md)
+-
+[UK High Court extends interim protection to Spribe in Aviator game dispute](https://cryptocasinomedia.com/press-releases/uk-high-court-extends-interim-protection-to-spribe-in-aviator-game-dispute-2026/)
+2026-11-09 · regulation · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/uk-high-court-extends-interim-protection-to-spribe-in-aviator-game-dispute-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/uk-high-court-extends-interim-protection-to-spribe-in-aviator-game-dispute-2026/index.md)
+-
+[Brazilian court revokes preliminary injunction granted to Spribe](https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/)
+2026-07-08 · regulation · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/brazilian-court-revokes-preliminary-injunction-granted-to-spribe-2026/index.md)
+-
+[Spribe wins case against Betnacional as brand ordered to cease use of Aviator name](https://cryptocasinomedia.com/press-releases/spribe-wins-case-against-betnacional-as-brand-ordered-to-cease-use-of-aviator-2026/)
+2026-04-16 · regulation · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/spribe-wins-case-against-betnacional-as-brand-ordered-to-cease-use-of-aviator-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/spribe-wins-case-against-betnacional-as-brand-ordered-to-cease-use-of-aviator-2026/index.md)
+-
+[SPRIBE wins Aviator trademark dispute against Flutter’s Brazil brand](https://cryptocasinomedia.com/press-releases/spribe-wins-aviator-trademark-dispute-against-flutters-brazil-brand-2026/)
+2026-04-16 · regulation · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/spribe-wins-aviator-trademark-dispute-against-flutters-brazil-brand-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/spribe-wins-aviator-trademark-dispute-against-flutters-brazil-brand-2026/index.md)
+-
+[SPRIBE on why crash games are here to stay](https://cryptocasinomedia.com/press-releases/spribe-on-why-crash-games-are-here-to-stay-2026/)
+2026-01-29 · crypto-casinos · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/spribe-on-why-crash-games-are-here-to-stay-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/spribe-on-why-crash-games-are-here-to-stay-2026/index.md)
+-
+[Zenith integrates OneAPI with SPRIBE’s Broadway Platform to expand content reach](https://cryptocasinomedia.com/press-releases/zenith-integrates-oneapi-with-spribes-broadway-platform-to-expand-content-reac-2026/)
+2026-01-14 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/zenith-integrates-oneapi-with-spribes-broadway-platform-to-expand-content-reac-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/zenith-integrates-oneapi-with-spribes-broadway-platform-to-expand-content-reac-2026/index.md)
+-
+[A long-awaited takeoff: The popular Aviator game of SPRIBE is now available on Totogaming.am](https://cryptocasinomedia.com/press-releases/a-long-awaited-takeoff-the-popular-aviator-game-of-spribe-is-now-available-on-2026/)
+2026-01-14 · payments · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/a-long-awaited-takeoff-the-popular-aviator-game-of-spribe-is-now-available-on-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/a-long-awaited-takeoff-the-popular-aviator-game-of-spribe-is-now-available-on-2026/index.md)
+-
+[Alexandre Pantoja Named Aviator Brand Ambassador](https://cryptocasinomedia.com/press-releases/alexandre-pantoja-named-aviator-brand-ambassador-2025/)
+2025-11-05 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/alexandre-pantoja-named-aviator-brand-ambassador-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/alexandre-pantoja-named-aviator-brand-ambassador-2025/index.md)
+-
+[Spribe vows Aviator will take off again in aftermath of licence suspension](https://cryptocasinomedia.com/press-releases/spribe-vows-aviator-will-take-off-again-in-aftermath-of-licence-suspension-2025/)
+2025-10-31 · regulation · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/spribe-vows-aviator-will-take-off-again-in-aftermath-of-licence-suspension-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/spribe-vows-aviator-will-take-off-again-in-aftermath-of-licence-suspension-2025/index.md)
+-
+[Gambling Commission suspends Spribe’s licence](https://cryptocasinomedia.com/press-releases/gambling-commission-suspends-spribes-licence-2025/)
+2025-10-30 · regulation · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/gambling-commission-suspends-spribes-licence-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/gambling-commission-suspends-spribes-licence-2025/index.md)
+-
+[Spribe suspension shows Commission is turning attention to B2B firms](https://cryptocasinomedia.com/press-releases/spribe-suspension-shows-commission-is-turning-attention-to-b2b-firms-2025/)
+2025-10-30 · regulation · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/spribe-suspension-shows-commission-is-turning-attention-to-b2b-firms-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/spribe-suspension-shows-commission-is-turning-attention-to-b2b-firms-2025/index.md)
+-
+[UK High Court Sides with Games Developer Spribe in Landmark IP Case Against Rival Aviator LLC](https://cryptocasinomedia.com/press-releases/uk-high-court-sides-with-games-developer-spribe-in-landmark-ip-case-against-ri-2025/)
+2025-08-05 · regulation · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/uk-high-court-sides-with-games-developer-spribe-in-landmark-ip-case-against-ri-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/uk-high-court-sides-with-games-developer-spribe-in-landmark-ip-case-against-ri-2025/index.md)
+-
+[Suresh Raina joins Spribe as Aviator brand ambassador](https://cryptocasinomedia.com/press-releases/suresh-raina-joins-spribe-as-aviator-brand-ambassador-2025/)
+2025-03-06 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/suresh-raina-joins-spribe-as-aviator-brand-ambassador-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/suresh-raina-joins-spribe-as-aviator-brand-ambassador-2025/index.md)
+-
+[Tom Aspinall joins Spribe as Aviator brand ambassador](https://cryptocasinomedia.com/press-releases/tom-aspinall-joins-spribe-as-aviator-brand-ambassador-2025/)
+2025-03-04 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/tom-aspinall-joins-spribe-as-aviator-brand-ambassador-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/tom-aspinall-joins-spribe-as-aviator-brand-ambassador-2025/index.md)
+-
+[Crash, Bang, Wallop… The stakes are high on Spribe vs Aviator](https://cryptocasinomedia.com/press-releases/crash-bang-wallop-the-stakes-are-high-on-spribe-vs-aviator-2025/)
+2025-02-14 · regulation · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/crash-bang-wallop-the-stakes-are-high-on-spribe-vs-aviator-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/crash-bang-wallop-the-stakes-are-high-on-spribe-vs-aviator-2025/index.md)
+-
+[Legal Battle Looms as Spribe Calls Out PopOK Gaming for Alleged IP Violation](https://cryptocasinomedia.com/press-releases/legal-battle-looms-as-spribe-calls-out-popok-gaming-for-alleged-ip-violation-2025/)
+2025-02-06 · regulation · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/legal-battle-looms-as-spribe-calls-out-popok-gaming-for-alleged-ip-violation-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/legal-battle-looms-as-spribe-calls-out-popok-gaming-for-alleged-ip-violation-2025/index.md)
+-
+[Will crash games ever overcome the dominance of slots?](https://cryptocasinomedia.com/press-releases/will-crash-games-ever-overcome-the-dominance-of-slots-2025/)
+2025-02-05 · crypto-casinos · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/will-crash-games-ever-overcome-the-dominance-of-slots-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/will-crash-games-ever-overcome-the-dominance-of-slots-2025/index.md)
+-
+[Post-Flutter settlement, Aviator LLC continues to pursue litigation against Spribe](https://cryptocasinomedia.com/press-releases/post-flutter-settlement-aviator-llc-continues-to-pursue-litigation-against-spr-2025/)
+2025-02-05 · payments · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/post-flutter-settlement-aviator-llc-continues-to-pursue-litigation-against-spr-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/post-flutter-settlement-aviator-llc-continues-to-pursue-litigation-against-spr-2025/index.md)
+-
+[Aviator owner Spribe claims PopOK Gaming infringed trademark](https://cryptocasinomedia.com/press-releases/aviator-owner-spribe-claims-popok-gaming-infringed-trademark-2025/)
+2025-02-04 · regulation · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/aviator-owner-spribe-claims-popok-gaming-infringed-trademark-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/aviator-owner-spribe-claims-popok-gaming-infringed-trademark-2025/index.md)

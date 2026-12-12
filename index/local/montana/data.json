@@ -67,13 +67,13 @@
     "lastVerified": "2026-09-17"
   },
   "regionalCorpusStats": {
-    "matchedArticleCount": 64,
+    "matchedArticleCount": 83,
     "categoryBreakdown": {
-      "crypto-casinos": 18,
+      "crypto-casinos": 19,
       "sweepstakes": 20,
-      "payments": 6,
-      "sportsbook": 16,
-      "regulation": 4
+      "payments": 12,
+      "regulation": 6,
+      "sportsbook": 26
     },
     "latestPublishedAt": "2026-05-06T18:00:54Z"
   },
@@ -148,6 +148,30 @@
       "url": "https://cryptocasinomedia.com/press-releases/scientific-games-continues-as-montana-lottery-supplier-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/scientific-games-continues-as-montana-lottery-supplier-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/scientific-games-continues-as-montana-lottery-supplier-2020/index.md",
+      "relevanceScore": 11
+    },
+    {
+      "title": "Casinos, restaurants, bars open as Montana lifts more virus Closures",
+      "slug": "casinos-restaurants-bars-open-as-montana-lifts-more-virus-closures-2020",
+      "publishedAt": "2020-05-04T19:35:07Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "imageUrl": "https://cdcgaming.com/wp-content/uploads/2020/05/Blue-Moon-Casino-Montana.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/casinos-restaurants-bars-open-as-montana-lifts-more-virus-closures-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/casinos-restaurants-bars-open-as-montana-lifts-more-virus-closures-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/casinos-restaurants-bars-open-as-montana-lifts-more-virus-closures-2020/index.md",
+      "relevanceScore": 11
+    },
+    {
+      "title": "Sports wagering in Montana moves forward",
+      "slug": "sports-wagering-in-montana-moves-forward-2019",
+      "publishedAt": "2019-10-30T10:52:49Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "imageUrl": "https://cdcgaming.com/wp-content/uploads/2019/03/Montana-State-Capitol-House.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/sports-wagering-in-montana-moves-forward-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sports-wagering-in-montana-moves-forward-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sports-wagering-in-montana-moves-forward-2019/index.md",
       "relevanceScore": 11
     },
     {
@@ -233,30 +257,6 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-targets-prediction-markets-as-montana-pauses-kalshi-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-targets-prediction-markets-as-montana-pauses-kalshi-2026/index.md",
       "relevanceScore": 6
-    },
-    {
-      "title": "Prediction Markets Weekly Roundup: Kalshi’s State Battles Grow as Industry Expands",
-      "slug": "prediction-markets-weekly-roundup-kalshis-state-battles-grow-as-industry-expan-2026",
-      "publishedAt": "2026-08-28T12:14:50Z",
-      "category": "crypto-casinos",
-      "sourceName": "Gambling Insider",
-      "imageUrl": "https://www.gamblinginsider.com/wp-content/uploads/2026/08/prediction-markets-weekly-roundup-legal-deals-.jpg",
-      "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-kalshis-state-battles-grow-as-industry-expan-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-kalshis-state-battles-grow-as-industry-expan-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-weekly-roundup-kalshis-state-battles-grow-as-industry-expan-2026/index.md",
-      "relevanceScore": 5
-    },
-    {
-      "title": "Dozens of Sweepstakes Casinos Exit as States Crack Down",
-      "slug": "dozens-of-sweepstakes-casinos-exit-as-states-crack-down-2025",
-      "publishedAt": "2025-09-02T13:46:53Z",
-      "category": "sweepstakes",
-      "sourceName": "CasinoBeats",
-      "imageUrl": "https://casinobeats.com/wp-content/uploads/2025/09/exit-road-sign.jpg.jpg",
-      "url": "https://cryptocasinomedia.com/press-releases/dozens-of-sweepstakes-casinos-exit-as-states-crack-down-2025/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dozens-of-sweepstakes-casinos-exit-as-states-crack-down-2025/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/dozens-of-sweepstakes-casinos-exit-as-states-crack-down-2025/index.md",
-      "relevanceScore": 5
     }
   ],
   "synergyEndpoints": {

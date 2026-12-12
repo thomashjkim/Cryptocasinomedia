@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Prohibited (Compact negotiation disputes ongoing)
 - **Sweepstakes**: Pending Implementation / High Scrutiny (21 O.S. § 941; statutory clarity bills pending)
 - **Regulator**: Oklahoma Indian Gaming Association / Oklahoma Office of Management and Enterprise Services (OMES) (21 O.S. § 941 et seq.; 3A O.S. § 261 et seq.)
-- **Matched Press Releases in 30k Corpus**: 144
+- **Matched Press Releases in 30k Corpus**: 161
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/oklahoma/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/oklahoma/)
 
 ### Recent Regional Press Releases & Market Wire

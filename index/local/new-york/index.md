@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under N.Y. PML § 1367)
 - **Sweepstakes**: Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited)
 - **Regulator**: New York State Gaming Commission (NYSGC) & New York Attorney General (N.Y. PML § 1367; N.Y. Penal Law § 225.00; N.Y. General Business Law § 349/350; S5935-A)
-- **Matched Press Releases in 30k Corpus**: 580
+- **Matched Press Releases in 30k Corpus**: 709
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/new-york/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/new-york/)
 
 ### Recent Regional Press Releases & Market Wire

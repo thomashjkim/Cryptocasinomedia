@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile operated via Wabanaki Nations under 8 M.R.S. § 1201)
 - **Sweepstakes**: Available (Standard promotional rules under 17 M.R.S. § 1831)
 - **Regulator**: Maine Gambling Control Unit (MGCU) (8 M.R.S. § 1201 et seq.; 17 M.R.S. § 1831)
-- **Matched Press Releases in 30k Corpus**: 81
+- **Matched Press Releases in 30k Corpus**: 84
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/maine/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/maine/)
 
 ### Recent Regional Press Releases & Market Wire

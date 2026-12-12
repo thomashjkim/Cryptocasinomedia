@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Retail on casino premises only; statewide mobile unauthorized under Miss. Code Ann. § 75-76-89)
 - **Sweepstakes**: Available (Standard promotional sweepstakes under Miss. Code Ann. § 97-33-1)
 - **Regulator**: Mississippi Gaming Commission (MGC) (Miss. Code Ann. § 75-76-1 et seq.; Miss. Code Ann. § 97-33-1)
-- **Matched Press Releases in 30k Corpus**: 197
+- **Matched Press Releases in 30k Corpus**: 212
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/mississippi/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/mississippi/)
 
 ### Recent Regional Press Releases & Market Wire

@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile only under T.C.A. § 4-49-101; no retail casinos)
 - **Sweepstakes**: Prohibited (SB 2136 / HB 1885 enacted May 2026 explicitly bans online dual-currency sweepstakes casinos; AG Skrmetti issued cease-and-desists to ~40 operators)
 - **Regulator**: Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General (T.C.A. § 4-49-101 et seq.; T.C.A. § 39-17-501; T.C.A. § 47-18-101; SB 2136)
-- **Matched Press Releases in 30k Corpus**: 136
+- **Matched Press Releases in 30k Corpus**: 143
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/tennessee/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/tennessee/)
 
 ### Recent Regional Press Releases & Market Wire

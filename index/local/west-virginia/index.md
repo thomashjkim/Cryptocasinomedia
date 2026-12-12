@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Regulated (Mobile & Retail under W. Va. Code § 29-22D-1 et seq.)
 - **Sweepstakes**: Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly)
 - **Regulator**: West Virginia Lottery Commission (W. Va. Code § 29-22D-1 et seq.; W. Va. Code § 29-22E-1 et seq.; W. Va. Code § 61-10-1)
-- **Matched Press Releases in 30k Corpus**: 163
+- **Matched Press Releases in 30k Corpus**: 172
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/west-virginia/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/west-virginia/)
 
 ### Recent Regional Press Releases & Market Wire

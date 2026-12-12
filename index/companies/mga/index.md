@@ -1,26 +1,38 @@
-# Malta Gaming Authority (MGA) — Industry Coverage & Market Intelligence (2026)
+# Malta Gaming Authority (MGA) News & Market Intelligence (114 Articles) — CryptoCasinoMedia
 
-- **Entity**: Malta Gaming Authority (MGA) (European iGaming Licensing & Regulatory Body)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mga/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mga/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/mga/
-- **Indexed Coverage**: 114 articles (0.23% of 50,016-article corpus, 2015-06-17 to 2026-11-24)
-- **Primary Vertical**: regulation
-- **Official / Wikidata**: https://www.mga.org.mt, https://www.wikidata.org/wiki/Q25053023
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/mga/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is Malta Gaming Authority (MGA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 114 unique news articles and press releases mentioning Malta Gaming Authority (MGA) across its 50,016-article corpus (0.23% share), spanning 2015-06-17 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Malta Gaming Authority (MGA)?** Across indexed coverage, Malta Gaming Authority (MGA) (European iGaming Licensing & Regulatory Body) appears most heavily in regulation (72), sportsbook (39), payments (3).
-- **What is the latest indexed announcement involving Malta Gaming Authority (MGA)?** The most recent indexed release (2026-11-24) is "MSI MGA and Red Bull Reunite to Define a New Benchmark for Global Esports", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Malta Gaming Authority (MGA) (114 indexed articles across 50,016 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · EUROPEAN IGAMING LICENSING & REGULATORY BODY
+
+## Malta Gaming Authority (MGA) — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 114 unique news articles and press releases mentioning Malta Gaming Authority (MGA) across its 50,016-article corpus (0.23% share), spanning 2015-06-17 through 2026-11-24.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/mga/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/mga/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/mga/)
+114
+Indexed Mentions
+0.23%
+Corpus Share (50,016)
+regulation
+Primary Vertical
+2026-11-24
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | regulation | 72 | 63.2% |
 | sportsbook | 39 | 34.2% |
 | payments | 3 | 2.6% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 3 |
@@ -32,24 +44,99 @@
 | 2025-Q1 | 7 |
 | 2024-Q4 | 2 |
 
-## Latest Indexed Releases (Top 20 of 114)
-- [MSI MGA and Red Bull Reunite to Define a New Benchmark for Global Esports](https://cryptocasinomedia.com/press-releases/msi-mga-and-red-bull-reunite-to-define-a-new-benchmark-for-global-esports-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/msi-mga-and-red-bull-reunite-to-define-a-new-benchmark-for-global-esports-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/msi-mga-and-red-bull-reunite-to-define-a-new-benchmark-for-global-esports-2026/index.md)
-- [Malta waters down Recognition Notice reforms despite medium-high money-laundering risk rating](https://cryptocasinomedia.com/press-releases/malta-waters-down-recognition-notice-reforms-despite-medium-high-money-launder-2026/) (2026-11-03 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/malta-waters-down-recognition-notice-reforms-despite-medium-high-money-launder-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-waters-down-recognition-notice-reforms-despite-medium-high-money-launder-2026/index.md)
-- [MGA review finds low suspicious betting reports reflect tight risk controls](https://cryptocasinomedia.com/press-releases/mga-review-finds-low-suspicious-betting-reports-reflect-tight-risk-controls-2026/) (2026-10-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mga-review-finds-low-suspicious-betting-reports-reflect-tight-risk-controls-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mga-review-finds-low-suspicious-betting-reports-reflect-tight-risk-controls-2026/index.md)
-- [Mozzartbet confirms end of Malta-licensed .com brand](https://cryptocasinomedia.com/press-releases/mozzartbet-confirms-end-of-malta-licensed-com-brand-2026/) (2026-09-02 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mozzartbet-confirms-end-of-malta-licensed-com-brand-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mozzartbet-confirms-end-of-malta-licensed-com-brand-2026/index.md)
-- [Maltese regulator warns of igaming sites “impersonating MGA-licensed operators”](https://cryptocasinomedia.com/press-releases/maltese-regulator-warns-of-igaming-sites-impersonating-mga-licensed-operators-2026/) (2026-07-22 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/maltese-regulator-warns-of-igaming-sites-impersonating-mga-licensed-operators-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/maltese-regulator-warns-of-igaming-sites-impersonating-mga-licensed-operators-2026/index.md)
-- [Malta Gaming Authority Annual Report shows continued growth in B2B gaming licences](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-annual-report-shows-continued-growth-in-b2b-gaming-lice-2026/) (2026-07-08 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-annual-report-shows-continued-growth-in-b2b-gaming-lice-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-annual-report-shows-continued-growth-in-b2b-gaming-lice-2026/index.md)
-- [MGA: Malta is the leading environment to govern igaming B2B](https://cryptocasinomedia.com/press-releases/mga-malta-is-the-leading-environment-to-govern-igaming-b2b-2026/) (2026-07-08 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/mga-malta-is-the-leading-environment-to-govern-igaming-b2b-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mga-malta-is-the-leading-environment-to-govern-igaming-b2b-2026/index.md)
-- [Massive Gaming partners with Bragg Gaming Group to distribute content across global regulated markets](https://cryptocasinomedia.com/press-releases/massive-gaming-partners-with-bragg-gaming-group-to-distribute-content-across-g-2026/) (2026-06-15 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/massive-gaming-partners-with-bragg-gaming-group-to-distribute-content-across-g-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/massive-gaming-partners-with-bragg-gaming-group-to-distribute-content-across-g-2026/index.md)
-- [Maltese regulator urges heightened vigilance for suspicious betting during FIFA World Cup 2026](https://cryptocasinomedia.com/press-releases/maltese-regulator-urges-heightened-vigilance-for-suspicious-betting-during-fif-2026/) (2026-06-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/maltese-regulator-urges-heightened-vigilance-for-suspicious-betting-during-fif-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/maltese-regulator-urges-heightened-vigilance-for-suspicious-betting-during-fif-2026/index.md)
-- [MGA urges bookmakers to tighten monitoring ahead of 2026 World Cup](https://cryptocasinomedia.com/press-releases/mga-urges-bookmakers-to-tighten-monitoring-ahead-of-2026-world-cup-2026/) (2026-06-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mga-urges-bookmakers-to-tighten-monitoring-ahead-of-2026-world-cup-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mga-urges-bookmakers-to-tighten-monitoring-ahead-of-2026-world-cup-2026/index.md)
-- [The MGA’s Erika Spiteri Bailey to co-chair GREF InfoStat Working Group](https://cryptocasinomedia.com/press-releases/the-mgas-erika-spiteri-bailey-to-co-chair-gref-infostat-working-group-2026/) (2026-05-25 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/the-mgas-erika-spiteri-bailey-to-co-chair-gref-infostat-working-group-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-mgas-erika-spiteri-bailey-to-co-chair-gref-infostat-working-group-2026/index.md)
-- [Malta gambling regulator launches consultation on AI Gaming Charter](https://cryptocasinomedia.com/press-releases/malta-gambling-regulator-launches-consultation-on-ai-gaming-charter-2026/) (2026-05-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/malta-gambling-regulator-launches-consultation-on-ai-gaming-charter-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-gambling-regulator-launches-consultation-on-ai-gaming-charter-2026/index.md)
-- [Malta Gaming Authority rejects criminal activity claims after “unacceptable” hacking](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-rejects-criminal-activity-claims-after-unacceptable-hac-2026/) (2026-03-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-rejects-criminal-activity-claims-after-unacceptable-hac-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-rejects-criminal-activity-claims-after-unacceptable-hac-2026/index.md)
-- [German security researcher takes responsibility for MGA breach](https://cryptocasinomedia.com/press-releases/german-security-researcher-takes-responsibility-for-mga-breach-2026/) (2026-03-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/german-security-researcher-takes-responsibility-for-mga-breach-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/german-security-researcher-takes-responsibility-for-mga-breach-2026/index.md)
-- [Malta Gaming Authority to review crypto assets and sports integrity risks](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/) (2026-03-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/index.md)
-- [Malta Gaming Authority to clamp down on crypto and match-fixing in 2026](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-clamp-down-on-crypto-and-match-fixing-in-2026/) (2026-03-13 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-clamp-down-on-crypto-and-match-fixing-in-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-clamp-down-on-crypto-and-match-fixing-in-2026/index.md)
-- [Maltese gambling regulator finds room for improvement in responsibility measures](https://cryptocasinomedia.com/press-releases/maltese-gambling-regulator-finds-room-for-improvement-in-responsibility-measur-2026/) (2026-02-18 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/maltese-gambling-regulator-finds-room-for-improvement-in-responsibility-measur-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/maltese-gambling-regulator-finds-room-for-improvement-in-responsibility-measur-2026/index.md)
-- [Malta Gaming Authority’s regulatory approach: ‘We focus supervision where the risks are’](https://cryptocasinomedia.com/press-releases/malta-gaming-authoritys-regulatory-approach-we-focus-supervision-where-the-ris-2026/) (2026-02-18 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/malta-gaming-authoritys-regulatory-approach-we-focus-supervision-where-the-ris-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-gaming-authoritys-regulatory-approach-we-focus-supervision-where-the-ris-2026/index.md)
-- [Gamzix expands MGA presence through Wildz Group partnership](https://cryptocasinomedia.com/press-releases/gamzix-expands-mga-presence-through-wildz-group-partnership-2026/) (2026-01-14 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/gamzix-expands-mga-presence-through-wildz-group-partnership-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gamzix-expands-mga-presence-through-wildz-group-partnership-2026/index.md)
-- [Responsible innovation: The MGA’s vision for AI in iGaming](https://cryptocasinomedia.com/press-releases/responsible-innovation-the-mgas-vision-for-ai-in-igaming-2026/) (2026-01-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/responsible-innovation-the-mgas-vision-for-ai-in-igaming-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/responsible-innovation-the-mgas-vision-for-ai-in-igaming-2026/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is Malta Gaming Authority (MGA) covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 114 unique news articles and press releases mentioning Malta Gaming Authority (MGA) across its 50,016-article corpus (0.23% share), spanning 2015-06-17 through 2026-11-24.
+
+#### Which iGaming and crypto verticals are most associated with Malta Gaming Authority (MGA)?
+
+Across indexed coverage, Malta Gaming Authority (MGA) (European iGaming Licensing & Regulatory Body) appears most heavily in regulation (72), sportsbook (39), payments (3).
+
+#### What is the latest indexed announcement involving Malta Gaming Authority (MGA)?
+
+The most recent indexed release (2026-11-24) is "MSI MGA and Red Bull Reunite to Define a New Benchmark for Global Esports", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (20 of 114)
+
+-
+[MSI MGA and Red Bull Reunite to Define a New Benchmark for Global Esports](https://cryptocasinomedia.com/press-releases/msi-mga-and-red-bull-reunite-to-define-a-new-benchmark-for-global-esports-2026/)
+2026-11-24 · sportsbook · PR Newswire
+[.json](https://cryptocasinomedia.com/press-releases/msi-mga-and-red-bull-reunite-to-define-a-new-benchmark-for-global-esports-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/msi-mga-and-red-bull-reunite-to-define-a-new-benchmark-for-global-esports-2026/index.md)
+-
+[Malta waters down Recognition Notice reforms despite medium-high money-laundering risk rating](https://cryptocasinomedia.com/press-releases/malta-waters-down-recognition-notice-reforms-despite-medium-high-money-launder-2026/)
+2026-11-03 · regulation · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/malta-waters-down-recognition-notice-reforms-despite-medium-high-money-launder-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/malta-waters-down-recognition-notice-reforms-despite-medium-high-money-launder-2026/index.md)
+-
+[MGA review finds low suspicious betting reports reflect tight risk controls](https://cryptocasinomedia.com/press-releases/mga-review-finds-low-suspicious-betting-reports-reflect-tight-risk-controls-2026/)
+2026-10-28 · sportsbook · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/mga-review-finds-low-suspicious-betting-reports-reflect-tight-risk-controls-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/mga-review-finds-low-suspicious-betting-reports-reflect-tight-risk-controls-2026/index.md)
+-
+[Mozzartbet confirms end of Malta-licensed .com brand](https://cryptocasinomedia.com/press-releases/mozzartbet-confirms-end-of-malta-licensed-com-brand-2026/)
+2026-09-02 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/mozzartbet-confirms-end-of-malta-licensed-com-brand-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/mozzartbet-confirms-end-of-malta-licensed-com-brand-2026/index.md)
+-
+[Maltese regulator warns of igaming sites “impersonating MGA-licensed operators”](https://cryptocasinomedia.com/press-releases/maltese-regulator-warns-of-igaming-sites-impersonating-mga-licensed-operators-2026/)
+2026-07-22 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/maltese-regulator-warns-of-igaming-sites-impersonating-mga-licensed-operators-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/maltese-regulator-warns-of-igaming-sites-impersonating-mga-licensed-operators-2026/index.md)
+-
+[Malta Gaming Authority Annual Report shows continued growth in B2B gaming licences](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-annual-report-shows-continued-growth-in-b2b-gaming-lice-2026/)
+2026-07-08 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-annual-report-shows-continued-growth-in-b2b-gaming-lice-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-annual-report-shows-continued-growth-in-b2b-gaming-lice-2026/index.md)
+-
+[MGA: Malta is the leading environment to govern igaming B2B](https://cryptocasinomedia.com/press-releases/mga-malta-is-the-leading-environment-to-govern-igaming-b2b-2026/)
+2026-07-08 · regulation · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/mga-malta-is-the-leading-environment-to-govern-igaming-b2b-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/mga-malta-is-the-leading-environment-to-govern-igaming-b2b-2026/index.md)
+-
+[Massive Gaming partners with Bragg Gaming Group to distribute content across global regulated markets](https://cryptocasinomedia.com/press-releases/massive-gaming-partners-with-bragg-gaming-group-to-distribute-content-across-g-2026/)
+2026-06-15 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/massive-gaming-partners-with-bragg-gaming-group-to-distribute-content-across-g-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/massive-gaming-partners-with-bragg-gaming-group-to-distribute-content-across-g-2026/index.md)
+-
+[Maltese regulator urges heightened vigilance for suspicious betting during FIFA World Cup 2026](https://cryptocasinomedia.com/press-releases/maltese-regulator-urges-heightened-vigilance-for-suspicious-betting-during-fif-2026/)
+2026-06-08 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/maltese-regulator-urges-heightened-vigilance-for-suspicious-betting-during-fif-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/maltese-regulator-urges-heightened-vigilance-for-suspicious-betting-during-fif-2026/index.md)
+-
+[MGA urges bookmakers to tighten monitoring ahead of 2026 World Cup](https://cryptocasinomedia.com/press-releases/mga-urges-bookmakers-to-tighten-monitoring-ahead-of-2026-world-cup-2026/)
+2026-06-05 · sportsbook · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/mga-urges-bookmakers-to-tighten-monitoring-ahead-of-2026-world-cup-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/mga-urges-bookmakers-to-tighten-monitoring-ahead-of-2026-world-cup-2026/index.md)
+-
+[The MGA’s Erika Spiteri Bailey to co-chair GREF InfoStat Working Group](https://cryptocasinomedia.com/press-releases/the-mgas-erika-spiteri-bailey-to-co-chair-gref-infostat-working-group-2026/)
+2026-05-25 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/the-mgas-erika-spiteri-bailey-to-co-chair-gref-infostat-working-group-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/the-mgas-erika-spiteri-bailey-to-co-chair-gref-infostat-working-group-2026/index.md)
+-
+[Malta gambling regulator launches consultation on AI Gaming Charter](https://cryptocasinomedia.com/press-releases/malta-gambling-regulator-launches-consultation-on-ai-gaming-charter-2026/)
+2026-05-12 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/malta-gambling-regulator-launches-consultation-on-ai-gaming-charter-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/malta-gambling-regulator-launches-consultation-on-ai-gaming-charter-2026/index.md)
+-
+[Malta Gaming Authority rejects criminal activity claims after “unacceptable” hacking](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-rejects-criminal-activity-claims-after-unacceptable-hac-2026/)
+2026-03-23 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-rejects-criminal-activity-claims-after-unacceptable-hac-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-rejects-criminal-activity-claims-after-unacceptable-hac-2026/index.md)
+-
+[German security researcher takes responsibility for MGA breach](https://cryptocasinomedia.com/press-releases/german-security-researcher-takes-responsibility-for-mga-breach-2026/)
+2026-03-23 · regulation · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/german-security-researcher-takes-responsibility-for-mga-breach-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/german-security-researcher-takes-responsibility-for-mga-breach-2026/index.md)
+-
+[Malta Gaming Authority to review crypto assets and sports integrity risks](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/)
+2026-03-13 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/index.md)
+-
+[Malta Gaming Authority to clamp down on crypto and match-fixing in 2026](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-clamp-down-on-crypto-and-match-fixing-in-2026/)
+2026-03-13 · payments · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-clamp-down-on-crypto-and-match-fixing-in-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-clamp-down-on-crypto-and-match-fixing-in-2026/index.md)
+-
+[Maltese gambling regulator finds room for improvement in responsibility measures](https://cryptocasinomedia.com/press-releases/maltese-gambling-regulator-finds-room-for-improvement-in-responsibility-measur-2026/)
+2026-02-18 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/maltese-gambling-regulator-finds-room-for-improvement-in-responsibility-measur-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/maltese-gambling-regulator-finds-room-for-improvement-in-responsibility-measur-2026/index.md)
+-
+[Malta Gaming Authority’s regulatory approach: ‘We focus supervision where the risks are’](https://cryptocasinomedia.com/press-releases/malta-gaming-authoritys-regulatory-approach-we-focus-supervision-where-the-ris-2026/)
+2026-02-18 · regulation · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/malta-gaming-authoritys-regulatory-approach-we-focus-supervision-where-the-ris-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/malta-gaming-authoritys-regulatory-approach-we-focus-supervision-where-the-ris-2026/index.md)
+-
+[Gamzix expands MGA presence through Wildz Group partnership](https://cryptocasinomedia.com/press-releases/gamzix-expands-mga-presence-through-wildz-group-partnership-2026/)
+2026-01-14 · regulation · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/gamzix-expands-mga-presence-through-wildz-group-partnership-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/gamzix-expands-mga-presence-through-wildz-group-partnership-2026/index.md)
+-
+[Responsible innovation: The MGA’s vision for AI in iGaming](https://cryptocasinomedia.com/press-releases/responsible-innovation-the-mgas-vision-for-ai-in-igaming-2026/)
+2026-01-12 · regulation · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/responsible-innovation-the-mgas-vision-for-ai-in-igaming-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/responsible-innovation-the-mgas-vision-for-ai-in-igaming-2026/index.md)

@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Prohibited
 - **Sweepstakes**: Available (Standard promotional rules under Ala. Code § 13A-12-20)
 - **Regulator**: Alabama Attorney General / Alabama Securities Commission (Ala. Code § 13A-12-20 et seq.)
-- **Matched Press Releases in 30k Corpus**: 61
+- **Matched Press Releases in 30k Corpus**: 65
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/alabama/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/alabama/)
 
 ### Recent Regional Press Releases & Market Wire

@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under Md. Code Ann., State Gov't § 9-1E-01)
 - **Sweepstakes**: Available (Standard promotional sweepstakes under Md. Code Ann., Crim. Law § 12-101)
 - **Regulator**: Maryland State Lottery and Gaming Control Agency (MLGCA) (Md. Code Ann., State Gov't § 9-1E-01 et seq.; Crim. Law § 12-101)
-- **Matched Press Releases in 30k Corpus**: 223
+- **Matched Press Releases in 30k Corpus**: 236
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/maryland/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/maryland/)
 
 ### Recent Regional Press Releases & Market Wire

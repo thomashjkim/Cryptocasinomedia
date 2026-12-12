@@ -1,26 +1,38 @@
-# Swintt — Industry Coverage & Market Intelligence (2026)
+# Swintt News & Market Intelligence (33 Articles) — CryptoCasinoMedia
 
-- **Entity**: Swintt (iGaming Slot Content Supplier)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/swintt/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/swintt/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/swintt/
-- **Indexed Coverage**: 33 articles (0.07% of 50,016-article corpus, 2020-03-04 to 2026-08-18)
-- **Primary Vertical**: crypto-casinos
-- **Official / Wikidata**: https://www.swintt.com
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/swintt/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is Swintt covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Swintt across its 50,016-article corpus (0.07% share), spanning 2020-03-04 through 2026-08-18.
-- **Which iGaming and crypto verticals are most associated with Swintt?** Across indexed coverage, Swintt (iGaming Slot Content Supplier) appears most heavily in crypto-casinos (17), regulation (12), sportsbook (4).
-- **What is the latest indexed announcement involving Swintt?** The most recent indexed release (2026-08-18) is "Swintt: how to stand out in an always evolving online casino space", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Swintt (33 indexed articles across 50,016 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · IGAMING SLOT CONTENT SUPPLIER
+
+## Swintt — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Swintt across its 50,016-article corpus (0.07% share), spanning 2020-03-04 through 2026-08-18.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/swintt/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/swintt/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/swintt/)
+33
+Indexed Mentions
+0.07%
+Corpus Share (50,016)
+crypto-casinos
+Primary Vertical
+2026-08-18
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | crypto-casinos | 17 | 51.5% |
 | regulation | 12 | 36.4% |
 | sportsbook | 4 | 12.1% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q3 | 1 |
@@ -32,24 +44,99 @@
 | 2020-Q2 | 6 |
 | 2020-Q1 | 3 |
 
-## Latest Indexed Releases (Top 20 of 33)
-- [Swintt: how to stand out in an always evolving online casino space](https://cryptocasinomedia.com/press-releases/swintt-how-to-stand-out-in-an-always-evolving-online-casino-space-2026/) (2026-08-18 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-how-to-stand-out-in-an-always-evolving-online-casino-space-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-how-to-stand-out-in-an-always-evolving-online-casino-space-2026/index.md)
-- [SkillOnNet Goes Live with Swintt Games](https://cryptocasinomedia.com/press-releases/skillonnet-goes-live-with-swintt-games-2026/) (2026-02-25 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/skillonnet-goes-live-with-swintt-games-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/skillonnet-goes-live-with-swintt-games-2026/index.md)
-- [Starcasino.it Adds Swintt Games in Italy](https://cryptocasinomedia.com/press-releases/starcasinoit-adds-swintt-games-in-italy-2026/) (2026-01-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/starcasinoit-adds-swintt-games-in-italy-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/starcasinoit-adds-swintt-games-in-italy-2026/index.md)
-- [Entain Expands German iGaming Content with Swintt](https://cryptocasinomedia.com/press-releases/entain-expands-german-igaming-content-with-swintt-2026/) (2026-01-06 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/entain-expands-german-igaming-content-with-swintt-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/entain-expands-german-igaming-content-with-swintt-2026/index.md)
-- [bet365 Adds Swintt Casino Content Across iGaming Platforms](https://cryptocasinomedia.com/press-releases/bet365-adds-swintt-casino-content-across-igaming-platforms-2025/) (2025-12-19 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bet365-adds-swintt-casino-content-across-igaming-platforms-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bet365-adds-swintt-casino-content-across-igaming-platforms-2025/index.md)
-- [Eurobet Expands Swintt Portfolio After Strong Italy Debut](https://cryptocasinomedia.com/press-releases/eurobet-expands-swintt-portfolio-after-strong-italy-debut-2025/) (2025-11-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/eurobet-expands-swintt-portfolio-after-strong-italy-debut-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/eurobet-expands-swintt-portfolio-after-strong-italy-debut-2025/index.md)
-- [Swintt Gains ADM Approval to Launch Games in Italy](https://cryptocasinomedia.com/press-releases/swintt-gains-adm-approval-to-launch-games-in-italy-2025/) (2025-11-10 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-gains-adm-approval-to-launch-games-in-italy-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-gains-adm-approval-to-launch-games-in-italy-2025/index.md)
-- [Swintt rolls out slot portfolio on OneCasino following Glitnor Group acquisition](https://cryptocasinomedia.com/press-releases/swintt-rolls-out-slot-portfolio-on-onecasino-following-glitnor-group-acquisiti-2025/) (2025-03-25 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-rolls-out-slot-portfolio-on-onecasino-following-glitnor-group-acquisiti-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-rolls-out-slot-portfolio-on-onecasino-following-glitnor-group-acquisiti-2025/index.md)
-- [Swintt expands presence in Scandinavia and Ontario with Lucky7 partnership](https://cryptocasinomedia.com/press-releases/swintt-expands-presence-in-scandinavia-and-ontario-with-lucky7-partnership-2025/) (2025-03-18 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-expands-presence-in-scandinavia-and-ontario-with-lucky7-partnership-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-expands-presence-in-scandinavia-and-ontario-with-lucky7-partnership-2025/index.md)
-- [Swintt appoints Anthony Dalla-Giacoma as CCO](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/) (2025-03-10 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/index.md)
-- [NetBet UK partners with Swintt to expand library of casino games](https://cryptocasinomedia.com/press-releases/netbet-uk-partners-with-swintt-to-expand-library-of-casino-games-2025/) (2025-03-03 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/netbet-uk-partners-with-swintt-to-expand-library-of-casino-games-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netbet-uk-partners-with-swintt-to-expand-library-of-casino-games-2025/index.md)
-- [Swintt expands UK presence with MrQ Casino partnership](https://cryptocasinomedia.com/press-releases/swintt-expands-uk-presence-with-mrq-casino-partnership-2025/) (2025-02-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-expands-uk-presence-with-mrq-casino-partnership-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-expands-uk-presence-with-mrq-casino-partnership-2025/index.md)
-- [Swintt grows igaming presence in Germany with Jokerstar](https://cryptocasinomedia.com/press-releases/swintt-grows-igaming-presence-in-germany-with-jokerstar-2025/) (2025-01-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-grows-igaming-presence-in-germany-with-jokerstar-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-grows-igaming-presence-in-germany-with-jokerstar-2025/index.md)
-- [Swintt expands German Market reach through partnership with Jokerstar.de](https://cryptocasinomedia.com/press-releases/swintt-expands-german-market-reach-through-partnership-with-jokerstarde-2025/) (2025-01-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-expands-german-market-reach-through-partnership-with-jokerstarde-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-expands-german-market-reach-through-partnership-with-jokerstarde-2025/index.md)
-- [Hommerson.nl lauds Swintt’s ‘diverse’ games in Dutch deal](https://cryptocasinomedia.com/press-releases/hommersonnl-lauds-swintts-diverse-games-in-dutch-deal-2024/) (2024-12-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/hommersonnl-lauds-swintts-diverse-games-in-dutch-deal-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/hommersonnl-lauds-swintts-diverse-games-in-dutch-deal-2024/index.md)
-- [Swintt partners with Hommerson.nl to expand Dutch market presence](https://cryptocasinomedia.com/press-releases/swintt-partners-with-hommersonnl-to-expand-dutch-market-presence-2024/) (2024-12-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-partners-with-hommersonnl-to-expand-dutch-market-presence-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-partners-with-hommersonnl-to-expand-dutch-market-presence-2024/index.md)
-- [Lars Kollind, Swintt: the challenge of changing with the seasons](https://cryptocasinomedia.com/press-releases/lars-kollind-swintt-the-challenge-of-changing-with-the-seasons-2024/) (2024-11-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/lars-kollind-swintt-the-challenge-of-changing-with-the-seasons-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/lars-kollind-swintt-the-challenge-of-changing-with-the-seasons-2024/index.md)
-- [Swintt, Relax Gaming and Thunderkick: on the spin](https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/) (2024-10-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/index.md)
-- [ELYSIUM Studios & Swintt’s storytelling slot sensation claims SOTW](https://cryptocasinomedia.com/press-releases/elysium-studios-swintts-storytelling-slot-sensation-claims-sotw-2024/) (2024-10-25 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/elysium-studios-swintts-storytelling-slot-sensation-claims-sotw-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/elysium-studios-swintts-storytelling-slot-sensation-claims-sotw-2024/index.md)
-- [Swintt unveils White Hat Gaming distribution deal](https://cryptocasinomedia.com/press-releases/swintt-unveils-white-hat-gaming-distribution-deal-2020/) (2020-08-14 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-unveils-white-hat-gaming-distribution-deal-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-unveils-white-hat-gaming-distribution-deal-2020/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is Swintt covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Swintt across its 50,016-article corpus (0.07% share), spanning 2020-03-04 through 2026-08-18.
+
+#### Which iGaming and crypto verticals are most associated with Swintt?
+
+Across indexed coverage, Swintt (iGaming Slot Content Supplier) appears most heavily in crypto-casinos (17), regulation (12), sportsbook (4).
+
+#### What is the latest indexed announcement involving Swintt?
+
+The most recent indexed release (2026-08-18) is "Swintt: how to stand out in an always evolving online casino space", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (20 of 33)
+
+-
+[Swintt: how to stand out in an always evolving online casino space](https://cryptocasinomedia.com/press-releases/swintt-how-to-stand-out-in-an-always-evolving-online-casino-space-2026/)
+2026-08-18 · regulation · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/swintt-how-to-stand-out-in-an-always-evolving-online-casino-space-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-how-to-stand-out-in-an-always-evolving-online-casino-space-2026/index.md)
+-
+[SkillOnNet Goes Live with Swintt Games](https://cryptocasinomedia.com/press-releases/skillonnet-goes-live-with-swintt-games-2026/)
+2026-02-25 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/skillonnet-goes-live-with-swintt-games-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/skillonnet-goes-live-with-swintt-games-2026/index.md)
+-
+[Starcasino.it Adds Swintt Games in Italy](https://cryptocasinomedia.com/press-releases/starcasinoit-adds-swintt-games-in-italy-2026/)
+2026-01-12 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/starcasinoit-adds-swintt-games-in-italy-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/starcasinoit-adds-swintt-games-in-italy-2026/index.md)
+-
+[Entain Expands German iGaming Content with Swintt](https://cryptocasinomedia.com/press-releases/entain-expands-german-igaming-content-with-swintt-2026/)
+2026-01-06 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/entain-expands-german-igaming-content-with-swintt-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/entain-expands-german-igaming-content-with-swintt-2026/index.md)
+-
+[bet365 Adds Swintt Casino Content Across iGaming Platforms](https://cryptocasinomedia.com/press-releases/bet365-adds-swintt-casino-content-across-igaming-platforms-2025/)
+2025-12-19 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/bet365-adds-swintt-casino-content-across-igaming-platforms-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/bet365-adds-swintt-casino-content-across-igaming-platforms-2025/index.md)
+-
+[Eurobet Expands Swintt Portfolio After Strong Italy Debut](https://cryptocasinomedia.com/press-releases/eurobet-expands-swintt-portfolio-after-strong-italy-debut-2025/)
+2025-11-24 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/eurobet-expands-swintt-portfolio-after-strong-italy-debut-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/eurobet-expands-swintt-portfolio-after-strong-italy-debut-2025/index.md)
+-
+[Swintt Gains ADM Approval to Launch Games in Italy](https://cryptocasinomedia.com/press-releases/swintt-gains-adm-approval-to-launch-games-in-italy-2025/)
+2025-11-10 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/swintt-gains-adm-approval-to-launch-games-in-italy-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-gains-adm-approval-to-launch-games-in-italy-2025/index.md)
+-
+[Swintt rolls out slot portfolio on OneCasino following Glitnor Group acquisition](https://cryptocasinomedia.com/press-releases/swintt-rolls-out-slot-portfolio-on-onecasino-following-glitnor-group-acquisiti-2025/)
+2025-03-25 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/swintt-rolls-out-slot-portfolio-on-onecasino-following-glitnor-group-acquisiti-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-rolls-out-slot-portfolio-on-onecasino-following-glitnor-group-acquisiti-2025/index.md)
+-
+[Swintt expands presence in Scandinavia and Ontario with Lucky7 partnership](https://cryptocasinomedia.com/press-releases/swintt-expands-presence-in-scandinavia-and-ontario-with-lucky7-partnership-2025/)
+2025-03-18 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/swintt-expands-presence-in-scandinavia-and-ontario-with-lucky7-partnership-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-expands-presence-in-scandinavia-and-ontario-with-lucky7-partnership-2025/index.md)
+-
+[Swintt appoints Anthony Dalla-Giacoma as CCO](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/)
+2025-03-10 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/index.md)
+-
+[NetBet UK partners with Swintt to expand library of casino games](https://cryptocasinomedia.com/press-releases/netbet-uk-partners-with-swintt-to-expand-library-of-casino-games-2025/)
+2025-03-03 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/netbet-uk-partners-with-swintt-to-expand-library-of-casino-games-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/netbet-uk-partners-with-swintt-to-expand-library-of-casino-games-2025/index.md)
+-
+[Swintt expands UK presence with MrQ Casino partnership](https://cryptocasinomedia.com/press-releases/swintt-expands-uk-presence-with-mrq-casino-partnership-2025/)
+2025-02-24 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/swintt-expands-uk-presence-with-mrq-casino-partnership-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-expands-uk-presence-with-mrq-casino-partnership-2025/index.md)
+-
+[Swintt grows igaming presence in Germany with Jokerstar](https://cryptocasinomedia.com/press-releases/swintt-grows-igaming-presence-in-germany-with-jokerstar-2025/)
+2025-01-06 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/swintt-grows-igaming-presence-in-germany-with-jokerstar-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-grows-igaming-presence-in-germany-with-jokerstar-2025/index.md)
+-
+[Swintt expands German Market reach through partnership with Jokerstar.de](https://cryptocasinomedia.com/press-releases/swintt-expands-german-market-reach-through-partnership-with-jokerstarde-2025/)
+2025-01-06 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/swintt-expands-german-market-reach-through-partnership-with-jokerstarde-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-expands-german-market-reach-through-partnership-with-jokerstarde-2025/index.md)
+-
+[Hommerson.nl lauds Swintt’s ‘diverse’ games in Dutch deal](https://cryptocasinomedia.com/press-releases/hommersonnl-lauds-swintts-diverse-games-in-dutch-deal-2024/)
+2024-12-17 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/hommersonnl-lauds-swintts-diverse-games-in-dutch-deal-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/hommersonnl-lauds-swintts-diverse-games-in-dutch-deal-2024/index.md)
+-
+[Swintt partners with Hommerson.nl to expand Dutch market presence](https://cryptocasinomedia.com/press-releases/swintt-partners-with-hommersonnl-to-expand-dutch-market-presence-2024/)
+2024-12-17 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/swintt-partners-with-hommersonnl-to-expand-dutch-market-presence-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-partners-with-hommersonnl-to-expand-dutch-market-presence-2024/index.md)
+-
+[Lars Kollind, Swintt: the challenge of changing with the seasons](https://cryptocasinomedia.com/press-releases/lars-kollind-swintt-the-challenge-of-changing-with-the-seasons-2024/)
+2024-11-29 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/lars-kollind-swintt-the-challenge-of-changing-with-the-seasons-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/lars-kollind-swintt-the-challenge-of-changing-with-the-seasons-2024/index.md)
+-
+[Swintt, Relax Gaming and Thunderkick: on the spin](https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/)
+2024-10-28 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/index.md)
+-
+[ELYSIUM Studios & Swintt’s storytelling slot sensation claims SOTW](https://cryptocasinomedia.com/press-releases/elysium-studios-swintts-storytelling-slot-sensation-claims-sotw-2024/)
+2024-10-25 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/elysium-studios-swintts-storytelling-slot-sensation-claims-sotw-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/elysium-studios-swintts-storytelling-slot-sensation-claims-sotw-2024/index.md)
+-
+[Swintt unveils White Hat Gaming distribution deal](https://cryptocasinomedia.com/press-releases/swintt-unveils-white-hat-gaming-distribution-deal-2020/)
+2020-08-14 · regulation · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/swintt-unveils-white-hat-gaming-distribution-deal-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/swintt-unveils-white-hat-gaming-distribution-deal-2020/index.md)

@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (State lottery monopoly via Sportsbook Rhode Island)
 - **Sweepstakes**: Available (Standard promotional rules under R.I. Gen. Laws § 11-19-1)
 - **Regulator**: Rhode Island Lottery & Department of Business Regulation (R.I. Gen. Laws § 42-61.2-1 et seq.; R.I. Gen. Laws § 11-19-1)
-- **Matched Press Releases in 30k Corpus**: 91
+- **Matched Press Releases in 30k Corpus**: 116
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/rhode-island/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/rhode-island/)
 
 ### Recent Regional Press Releases & Market Wire
