@@ -11,7 +11,7 @@ DATASET 01 · TIME SERIES
 
 ## Monthly Crypto Casino & iGaming Market Trends
 
-Empirical monthly release breakdown from CryptoCasinoMedia's 50,018-article corpus (updated 2026-12-12).
+Empirical monthly release breakdown from CryptoCasinoMedia's 50,018-article corpus (updated 2026-12-13).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv)
 

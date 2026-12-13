@@ -11,7 +11,7 @@ FIRST-PARTY EMPIRICAL BENCHMARKS
 
 ## Crypto Casino & iGaming Industry Statistics (2026)
 
-Quantitative industry datasets aggregated directly from **50,018 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-12).
+Quantitative industry datasets aggregated directly from **50,018 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-13).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/data.csv)
 50,018
