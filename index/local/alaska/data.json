@@ -67,12 +67,12 @@
     "lastVerified": "2026-09-17"
   },
   "regionalCorpusStats": {
-    "matchedArticleCount": 19,
+    "matchedArticleCount": 20,
     "categoryBreakdown": {
       "regulation": 3,
       "payments": 7,
       "crypto-casinos": 3,
-      "sportsbook": 6
+      "sportsbook": 7
     },
     "latestPublishedAt": "2026-06-09T16:15:38Z"
   },
@@ -256,10 +256,74 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/nexo-reaches-45m-settlement-with-sec-others-2023/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/nexo-reaches-45m-settlement-with-sec-others-2023/index.md",
       "relevanceScore": 2
+    },
+    {
+      "title": "Exxon Plans Using Excess Natural Gas to Mine Bitcoin",
+      "slug": "exxon-plans-using-excess-natural-gas-to-mine-bitcoin-2022",
+      "publishedAt": "2022-03-25T00:18:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "imageUrl": "https://cryptopotato.com/wp-content/uploads/2021/01/bitcoin_mining_cover.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/exxon-plans-using-excess-natural-gas-to-mine-bitcoin-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/exxon-plans-using-excess-natural-gas-to-mine-bitcoin-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/exxon-plans-using-excess-natural-gas-to-mine-bitcoin-2022/index.md",
+      "relevanceScore": 2
+    },
+    {
+      "title": "Binance U.S. Receives Its Money Transmitter License In Wyoming",
+      "slug": "binance-us-receives-its-money-transmitter-license-in-wyoming-2022",
+      "publishedAt": "2022-03-11T18:49:13Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "imageUrl": "https://zycrypto.com/wp-content/uploads/2022/02/Why-Binance-Is-Splashing-200-Million-On-A-Strategic-Investment-In-104-Year-Old-Magazine-Forbes.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-us-receives-its-money-transmitter-license-in-wyoming-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-us-receives-its-money-transmitter-license-in-wyoming-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-us-receives-its-money-transmitter-license-in-wyoming-2022/index.md",
+      "relevanceScore": 2
+    },
+    {
+      "title": "Facebook Partners With Coinbase to Launch Its Cryptocurrency Wallet Novi, US Regulators Fight Back",
+      "slug": "facebook-partners-with-coinbase-to-launch-its-cryptocurrency-wallet-novi-us-re-2021",
+      "publishedAt": "2021-10-20T03:31:54Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "imageUrl": "https://cryptopotato.com/wp-content/uploads/2020/05/novi-logo.png",
+      "url": "https://cryptocasinomedia.com/press-releases/facebook-partners-with-coinbase-to-launch-its-cryptocurrency-wallet-novi-us-re-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/facebook-partners-with-coinbase-to-launch-its-cryptocurrency-wallet-novi-us-re-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/facebook-partners-with-coinbase-to-launch-its-cryptocurrency-wallet-novi-us-re-2021/index.md",
+      "relevanceScore": 2
+    },
+    {
+      "title": "Nevada to count $39bn cost due to tourism downfall",
+      "slug": "nevada-to-count-39bn-cost-due-to-tourism-downfall-2020",
+      "publishedAt": "2020-03-23T12:00:08Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "imageUrl": "https://casinobeats.com/wp-content/uploads/2023/05/default-image.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/nevada-to-count-39bn-cost-due-to-tourism-downfall-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-to-count-39bn-cost-due-to-tourism-downfall-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-to-count-39bn-cost-due-to-tourism-downfall-2020/index.md",
+      "relevanceScore": 2
+    },
+    {
+      "title": "Binance.US opens account deposits in preparation for trading, adds BNB",
+      "slug": "binanceus-opens-account-deposits-in-preparation-for-trading-adds-bnb-2019",
+      "publishedAt": "2019-09-18T17:59:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "imageUrl": "https://cryptoslate.com/wp-content/uploads/2019/09/binance-us-cover-1.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/binanceus-opens-account-deposits-in-preparation-for-trading-adds-bnb-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binanceus-opens-account-deposits-in-preparation-for-trading-adds-bnb-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binanceus-opens-account-deposits-in-preparation-for-trading-adds-bnb-2019/index.md",
+      "relevanceScore": 2
     }
   ],
   "synergyEndpoints": {
     "sweepstakesGuideUrl": "https://cryptocasinomedia.com/sweepstakes/alaska/",
+    "sweepstakesDatasetUrl": "https://cryptocasinomedia.com/datasets/sweepstakes-casinos/",
+    "regulationDatasetUrl": "https://cryptocasinomedia.com/datasets/us-global-regulation/",
+    "sweepstakes2026GuideUrl": "https://cryptocasinomedia.com/guides/us-sweepstakes-casino-legal-states-2026/",
+    "companiesDirectoryUrl": "https://cryptocasinomedia.com/companies/",
     "restApiLocalUrl": "https://cryptocasinomedia.com/api/v1/local/alaska/",
     "restApiArticlesUrl": "https://cryptocasinomedia.com/api/v1/articles/?state=AK",
     "nlwebAskUrl": "https://cryptocasinomedia.com/api/ask/?query=Alaska+crypto+casino+regulation",

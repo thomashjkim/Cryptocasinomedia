@@ -1,27 +1,17 @@
-# Prediction Markets & Sports Event Contracts Benchmark (2026) — CryptoCasinoMedia
+# Prediction Markets & Event Contracts Index (2026)
 
-- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/prediction-markets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/prediction-markets/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/prediction-markets/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/prediction-markets/data.csv
+- **Sample Size**: 55,022 indexed B2B articles (updated 2026-12-15T15:12:27Z)
 
-> Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 50,022 articles.
-
-DATASET 06 · PREDICTION MARKETS & EVENT CONTRACTS
-
-## Prediction Markets & Event Contracts Index (2026)
-
-Coverage density across CFTC-regulated exchanges, on-chain prediction protocols, and US state gaming disputes in 50,022 indexed articles.
-
-[JSON (data.json)](https://cryptocasinomedia.com/datasets/prediction-markets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/prediction-markets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/prediction-markets/data.csv)
-
-| Prediction Market Segment / Platform | Article Mentions | Corpus Share (%) |
+| Segment / Platform | Mentions | Corpus Share (%) |
 | --- | --- | --- |
-| Prediction Markets (Overall) | 1,240 | 2.48% |
-| Kalshi | 509 | 1.02% |
-| CFTC Oversight & Rulings | 319 | 0.64% |
-| Sports Event Contracts / Litigation | 295 | 0.59% |
-| Polymarket | 270 | 0.54% |
-| Robinhood Event Contracts | 128 | 0.26% |
-| Crypto.com Sports Contracts | 80 | 0.16% |
-| Election / Political Contracts | 40 | 0.08% |
+| Prediction Markets (Overall) | 1242 | 2.26% |
+| Kalshi | 509 | 0.93% |
+| CFTC Oversight & Rulings | 328 | 0.6% |
+| Sports Event Contracts / Litigation | 295 | 0.54% |
+| Polymarket | 271 | 0.49% |
+| Robinhood Event Contracts | 144 | 0.26% |
+| Crypto.com Sports Contracts | 85 | 0.15% |
+| Election / Political Contracts | 40 | 0.07% |

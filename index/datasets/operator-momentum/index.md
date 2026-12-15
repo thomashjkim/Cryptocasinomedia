@@ -1,35 +1,25 @@
-# Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia
+# Operator & Supplier Coverage Momentum (2026)
 
-- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/operator-momentum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/operator-momentum/data.csv
+- **Sample Size**: 55,022 indexed B2B articles (updated 2026-12-15T15:12:27Z)
 
-> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 50,022 articles.
-
-DATASET 04 · ENTITY VELOCITY
-
-## Operator & Supplier Coverage Momentum (2026)
-
-Tracked headline & editorial mention frequency across 50,022 indexed iGaming, crypto casino, and prediction market releases.
-
-[JSON (data.json)](https://cryptocasinomedia.com/datasets/operator-momentum/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/operator-momentum/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/operator-momentum/data.csv)
-
-| Rank | Operator / Platform / Supplier | Article Mentions | Corpus Share (%) |
+| Rank | Entity | Article Mentions | Corpus Share (%) |
 | --- | --- | --- | --- |
-| 1 | Stake | 960 | 1.92% |
-| 2 | Coinbase | 694 | 1.39% |
-| 3 | Kalshi | 669 | 1.34% |
-| 4 | Evolution | 556 | 1.11% |
-| 5 | DraftKings | 546 | 1.09% |
-| 6 | Caesars | 482 | 0.96% |
-| 7 | Flutter | 426 | 0.85% |
-| 8 | FanDuel | 384 | 0.77% |
-| 9 | Polymarket | 364 | 0.73% |
-| 10 | MGM Resorts | 340 | 0.68% |
-| 11 | Bet365 | 315 | 0.63% |
-| 12 | BetMGM | 244 | 0.49% |
-| 13 | Pragmatic Play | 200 | 0.4% |
-| 14 | Soft2Bet | 144 | 0.29% |
-| 15 | BC.Game | 67 | 0.13% |
-| 16 | ACR Poker | 33 | 0.07% |
+| 1 | Stake | 1035 | 1.88% |
+| 2 | Coinbase | 827 | 1.5% |
+| 3 | Kalshi | 669 | 1.22% |
+| 4 | Evolution | 579 | 1.05% |
+| 5 | DraftKings | 549 | 1.0% |
+| 6 | Caesars | 490 | 0.89% |
+| 7 | Flutter | 426 | 0.77% |
+| 8 | FanDuel | 388 | 0.71% |
+| 9 | Polymarket | 365 | 0.66% |
+| 10 | MGM Resorts | 340 | 0.62% |
+| 11 | Bet365 | 330 | 0.6% |
+| 12 | BetMGM | 244 | 0.44% |
+| 13 | Pragmatic Play | 200 | 0.36% |
+| 14 | Soft2Bet | 144 | 0.26% |
+| 15 | BC.Game | 67 | 0.12% |
+| 16 | ACR Poker | 33 | 0.06% |

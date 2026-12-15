@@ -4,9 +4,9 @@
   "mdUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv",
   "title": "Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia",
-  "description": "Monthly B2B publication velocity across 50,022 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
-  "updatedAt": "2026-12-15T15:05:10Z",
-  "totalArticles": 50022,
+  "description": "Monthly B2B publication velocity across 55,022 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
+  "updatedAt": "2026-12-15T15:12:27Z",
+  "totalArticles": 55022,
   "monthlyTrends": [
     {
       "month": "2026-01",
@@ -120,47 +120,47 @@
   "topTopics": [
     {
       "topic": "Market Intelligence",
-      "count": 27349
+      "count": 28915
     },
     {
       "topic": "Sportsbook",
-      "count": 18824
+      "count": 20131
     },
     {
       "topic": "Sports Betting",
-      "count": 18406
+      "count": 19713
     },
     {
       "topic": "Payments",
-      "count": 14220
+      "count": 17422
     },
     {
       "topic": "Settlement",
-      "count": 14205
+      "count": 17407
     },
     {
       "topic": "Crypto Infrastructure",
-      "count": 13601
+      "count": 16803
     },
     {
       "topic": "Crypto Casinos",
-      "count": 8689
+      "count": 8948
     },
     {
       "topic": "iGaming",
-      "count": 8650
+      "count": 8909
     },
     {
       "topic": "Compliance",
-      "count": 8171
+      "count": 8403
     },
     {
       "topic": "Regulation",
-      "count": 7776
+      "count": 8000
     },
     {
       "topic": "Licensing",
-      "count": 7752
+      "count": 7976
     },
     {
       "topic": "Web3 Infrastructure",
@@ -168,15 +168,15 @@
     },
     {
       "topic": "Sweepstakes",
-      "count": 413
+      "count": 421
+    },
+    {
+      "topic": "Social Gaming",
+      "count": 411
     },
     {
       "topic": "Micro-Betting",
       "count": 404
-    },
-    {
-      "topic": "Social Gaming",
-      "count": 403
     }
   ],
   "schema": {
@@ -197,7 +197,7 @@
         "@id": "https://cryptocasinomedia.com/datasets/igaming-market-trends/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/igaming-market-trends/",
         "name": "Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia",
-        "description": "Monthly B2B publication velocity across 50,022 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
+        "description": "Monthly B2B publication velocity across 55,022 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -206,9 +206,9 @@
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/igaming-market-trends/#dataset",
         "name": "Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia",
-        "description": "Monthly B2B publication velocity across 50,022 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
+        "description": "Monthly B2B publication velocity across 55,022 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
         "url": "https://cryptocasinomedia.com/datasets/igaming-market-trends/",
-        "dateModified": "2026-12-15T15:05:10Z",
+        "dateModified": "2026-12-15T15:12:27Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

@@ -1,9 +1,9 @@
 {
   "name": "CryptoCasinoMedia Unified Knowledge Graph",
   "url": "https://cryptocasinomedia.com/data/knowledge-graph.json",
-  "updatedAt": "2026-12-11T23:42:04Z",
+  "updatedAt": "2026-12-15T15:13:09Z",
   "corpusStats": {
-    "totalIndexedArticles": 50016,
+    "totalIndexedArticles": 55022,
     "trackedEntities": 101,
     "usJurisdictions": 51,
     "benchmarkDatasets": 8,
@@ -22,8 +22,8 @@
       "slug": "bitcoin",
       "name": "Bitcoin (BTC)",
       "role": "Primary Crypto Casino Settlement Asset",
-      "mentionCount": 4925,
-      "corpusSharePct": 9.85,
+      "mentionCount": 6859,
+      "corpusSharePct": 12.47,
       "primaryCategory": "payments",
       "officialUrl": "https://bitcoin.org",
       "sameAs": [
@@ -36,8 +36,8 @@
       "slug": "ethereum",
       "name": "Ethereum (ETH)",
       "role": "Smart Contract & Web3 Gaming Network",
-      "mentionCount": 1616,
-      "corpusSharePct": 3.23,
+      "mentionCount": 2048,
+      "corpusSharePct": 3.72,
       "primaryCategory": "payments",
       "officialUrl": "https://ethereum.org",
       "sameAs": [
@@ -50,8 +50,8 @@
       "slug": "ripple",
       "name": "Ripple (XRP)",
       "role": "Enterprise Blockchain & Payments",
-      "mentionCount": 1128,
-      "corpusSharePct": 2.26,
+      "mentionCount": 1302,
+      "corpusSharePct": 2.37,
       "primaryCategory": "payments",
       "officialUrl": "https://ripple.com",
       "sameAs": [
@@ -64,8 +64,8 @@
       "slug": "binance",
       "name": "Binance",
       "role": "Global Crypto Exchange & Ecosystem",
-      "mentionCount": 854,
-      "corpusSharePct": 1.71,
+      "mentionCount": 1024,
+      "corpusSharePct": 1.86,
       "primaryCategory": "payments",
       "officialUrl": "https://www.binance.com",
       "sameAs": [
@@ -78,8 +78,8 @@
       "slug": "cardano",
       "name": "Cardano (ADA)",
       "role": "Proof-of-Stake Blockchain Network",
-      "mentionCount": 586,
-      "corpusSharePct": 1.17,
+      "mentionCount": 746,
+      "corpusSharePct": 1.36,
       "primaryCategory": "payments",
       "officialUrl": "https://cardano.org",
       "sameAs": [
@@ -92,8 +92,8 @@
       "slug": "solana",
       "name": "Solana (SOL)",
       "role": "High-Throughput Crypto Payment Network",
-      "mentionCount": 509,
-      "corpusSharePct": 1.02,
+      "mentionCount": 604,
+      "corpusSharePct": 1.1,
       "primaryCategory": "payments",
       "officialUrl": "https://solana.com",
       "sameAs": [
@@ -103,25 +103,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/solana/data.json"
     },
     {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "mentionCount": 500,
-      "corpusSharePct": 1.0,
-      "primaryCategory": "sportsbook",
-      "officialUrl": "https://kalshi.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q109535432"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/kalshi/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/kalshi/data.json"
-    },
-    {
       "slug": "sec",
       "name": "U.S. SEC",
       "role": "US Securities & Digital Asset Regulator",
-      "mentionCount": 496,
-      "corpusSharePct": 0.99,
+      "mentionCount": 604,
+      "corpusSharePct": 1.1,
       "primaryCategory": "payments",
       "officialUrl": "https://www.sec.gov",
       "sameAs": [
@@ -134,8 +120,8 @@
       "slug": "coinbase",
       "name": "Coinbase",
       "role": "Crypto Exchange & Payment Infrastructure",
-      "mentionCount": 490,
-      "corpusSharePct": 0.98,
+      "mentionCount": 583,
+      "corpusSharePct": 1.06,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.coinbase.com",
       "sameAs": [
@@ -148,8 +134,8 @@
       "slug": "evoke-888",
       "name": "evoke (888 / William Hill)",
       "role": "UK & International Betting Group",
-      "mentionCount": 470,
-      "corpusSharePct": 0.94,
+      "mentionCount": 521,
+      "corpusSharePct": 0.95,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.evokeplc.com",
       "sameAs": [
@@ -159,25 +145,25 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/evoke-888/data.json"
     },
     {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "mentionCount": 362,
-      "corpusSharePct": 0.72,
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "mentionCount": 500,
+      "corpusSharePct": 0.91,
       "primaryCategory": "sportsbook",
-      "officialUrl": "https://www.draftkings.com",
+      "officialUrl": "https://kalshi.com",
       "sameAs": [
-        "https://www.wikidata.org/wiki/Q18150606"
+        "https://www.wikidata.org/wiki/Q109535432"
       ],
-      "url": "https://cryptocasinomedia.com/companies/draftkings/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/draftkings/data.json"
+      "url": "https://cryptocasinomedia.com/companies/kalshi/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/kalshi/data.json"
     },
     {
       "slug": "ukgc",
       "name": "UK Gambling Commission (UKGC)",
       "role": "United Kingdom Gambling Regulatory Authority",
-      "mentionCount": 357,
-      "corpusSharePct": 0.71,
+      "mentionCount": 373,
+      "corpusSharePct": 0.68,
       "primaryCategory": "regulation",
       "officialUrl": "https://www.gamblingcommission.gov.uk",
       "sameAs": [
@@ -187,25 +173,39 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/ukgc/data.json"
     },
     {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "mentionCount": 318,
-      "corpusSharePct": 0.64,
-      "primaryCategory": "sportsbook",
-      "officialUrl": "https://www.caesars.com",
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "mentionCount": 371,
+      "corpusSharePct": 0.67,
+      "primaryCategory": "payments",
+      "officialUrl": "https://dogecoin.com",
       "sameAs": [
-        "https://www.wikidata.org/wiki/Q1025461"
+        "https://www.wikidata.org/wiki/Q15301334"
       ],
-      "url": "https://cryptocasinomedia.com/companies/caesars-entertainment/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/data.json"
+      "url": "https://cryptocasinomedia.com/companies/dogecoin/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/dogecoin/data.json"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "mentionCount": 363,
+      "corpusSharePct": 0.66,
+      "primaryCategory": "sportsbook",
+      "officialUrl": "https://www.draftkings.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q18150606"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/draftkings/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/draftkings/data.json"
     },
     {
       "slug": "sportradar",
       "name": "Sportradar",
       "role": "Sports Data & Betting Integrity Provider",
-      "mentionCount": 311,
-      "corpusSharePct": 0.62,
+      "mentionCount": 335,
+      "corpusSharePct": 0.61,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://sportradar.com",
       "sameAs": [
@@ -215,11 +215,39 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/sportradar/data.json"
     },
     {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "mentionCount": 334,
+      "corpusSharePct": 0.61,
+      "primaryCategory": "payments",
+      "officialUrl": "https://tether.to",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q51881548"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/tether/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/tether/data.json"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "mentionCount": 324,
+      "corpusSharePct": 0.59,
+      "primaryCategory": "sportsbook",
+      "officialUrl": "https://www.caesars.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q1025461"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/caesars-entertainment/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/data.json"
+    },
+    {
       "slug": "cftc",
       "name": "U.S. CFTC",
       "role": "US Derivatives & Prediction Market Regulator",
-      "mentionCount": 308,
-      "corpusSharePct": 0.62,
+      "mentionCount": 317,
+      "corpusSharePct": 0.58,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.cftc.gov",
       "sameAs": [
@@ -233,7 +261,7 @@
       "name": "Entain",
       "role": "Global Sports Betting & Gaming Group",
       "mentionCount": 305,
-      "corpusSharePct": 0.61,
+      "corpusSharePct": 0.55,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.entaingroup.com",
       "sameAs": [
@@ -243,25 +271,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/entain/data.json"
     },
     {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "mentionCount": 301,
-      "corpusSharePct": 0.6,
-      "primaryCategory": "payments",
-      "officialUrl": "https://tether.to",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q51881548"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/tether/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/tether/data.json"
-    },
-    {
       "slug": "flutter-entertainment",
       "name": "Flutter Entertainment",
       "role": "Global iGaming & Sportsbook Group",
       "mentionCount": 290,
-      "corpusSharePct": 0.58,
+      "corpusSharePct": 0.53,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.flutter.com",
       "sameAs": [
@@ -271,11 +285,25 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/data.json"
     },
     {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "mentionCount": 276,
+      "corpusSharePct": 0.5,
+      "primaryCategory": "sportsbook",
+      "officialUrl": "https://www.playtech.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q2099015"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/playtech/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/playtech/data.json"
+    },
+    {
       "slug": "mgm-resorts",
       "name": "MGM Resorts",
       "role": "Global Casino & Hospitality Operator",
-      "mentionCount": 274,
-      "corpusSharePct": 0.55,
+      "mentionCount": 275,
+      "corpusSharePct": 0.5,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.mgmresorts.com",
       "sameAs": [
@@ -288,8 +316,8 @@
       "slug": "softswiss",
       "name": "SOFTSWISS",
       "role": "Crypto Casino Platform & Aggregator",
-      "mentionCount": 267,
-      "corpusSharePct": 0.53,
+      "mentionCount": 268,
+      "corpusSharePct": 0.49,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.softswiss.com",
       "sameAs": [],
@@ -297,25 +325,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/softswiss/data.json"
     },
     {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "mentionCount": 260,
-      "corpusSharePct": 0.52,
-      "primaryCategory": "sportsbook",
-      "officialUrl": "https://www.playtech.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q2099015"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/playtech/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/playtech/data.json"
-    },
-    {
       "slug": "polymarket",
       "name": "Polymarket",
       "role": "Crypto Prediction Market",
-      "mentionCount": 259,
-      "corpusSharePct": 0.52,
+      "mentionCount": 260,
+      "corpusSharePct": 0.47,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://polymarket.com",
       "sameAs": [
@@ -325,39 +339,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/polymarket/data.json"
     },
     {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "mentionCount": 244,
-      "corpusSharePct": 0.49,
-      "primaryCategory": "payments",
-      "officialUrl": "https://dogecoin.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q15301334"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/dogecoin/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/dogecoin/data.json"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "mentionCount": 232,
-      "corpusSharePct": 0.46,
-      "primaryCategory": "sportsbook",
-      "officialUrl": "https://www.fanduel.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q18150985"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/fanduel/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/fanduel/data.json"
-    },
-    {
       "slug": "circle",
       "name": "Circle (USDC)",
       "role": "Regulated Stablecoin & Payment Rail",
-      "mentionCount": 228,
-      "corpusSharePct": 0.46,
+      "mentionCount": 250,
+      "corpusSharePct": 0.45,
       "primaryCategory": "payments",
       "officialUrl": "https://www.circle.com",
       "sameAs": [
@@ -370,8 +356,8 @@
       "slug": "everymatrix",
       "name": "EveryMatrix",
       "role": "Modular iGaming B2B Platform Provider",
-      "mentionCount": 225,
-      "corpusSharePct": 0.45,
+      "mentionCount": 239,
+      "corpusSharePct": 0.43,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://everymatrix.com",
       "sameAs": [],
@@ -379,11 +365,25 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/everymatrix/data.json"
     },
     {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "mentionCount": 235,
+      "corpusSharePct": 0.43,
+      "primaryCategory": "sportsbook",
+      "officialUrl": "https://www.fanduel.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q18150985"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/fanduel/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/fanduel/data.json"
+    },
+    {
       "slug": "igt",
       "name": "IGT",
       "role": "Global Gaming & Lottery Technology Supplier",
-      "mentionCount": 224,
-      "corpusSharePct": 0.45,
+      "mentionCount": 234,
+      "corpusSharePct": 0.43,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.igt.com",
       "sameAs": [
@@ -393,25 +393,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/igt/data.json"
     },
     {
-      "slug": "kambi",
-      "name": "Kambi Group",
-      "role": "B2B Sportsbook Technology Provider",
-      "mentionCount": 220,
-      "corpusSharePct": 0.44,
-      "primaryCategory": "sportsbook",
-      "officialUrl": "https://www.kambi.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q28135484"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/kambi/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/kambi/data.json"
-    },
-    {
       "slug": "betsson",
       "name": "Betsson Group",
       "role": "International Online Casino & Sportsbook",
-      "mentionCount": 219,
-      "corpusSharePct": 0.44,
+      "mentionCount": 223,
+      "corpusSharePct": 0.41,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.betssongroup.com",
       "sameAs": [
@@ -421,11 +407,25 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/betsson/data.json"
     },
     {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "mentionCount": 222,
+      "corpusSharePct": 0.4,
+      "primaryCategory": "sportsbook",
+      "officialUrl": "https://www.kambi.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q28135484"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/kambi/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/kambi/data.json"
+    },
+    {
       "slug": "betconstruct",
       "name": "BetConstruct",
       "role": "iGaming & Crypto Sportsbook Platform Provider",
-      "mentionCount": 217,
-      "corpusSharePct": 0.43,
+      "mentionCount": 222,
+      "corpusSharePct": 0.4,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.betconstruct.com",
       "sameAs": [],
@@ -436,8 +436,8 @@
       "slug": "bet365",
       "name": "bet365",
       "role": "Global Online Sportsbook & Casino Operator",
-      "mentionCount": 204,
-      "corpusSharePct": 0.41,
+      "mentionCount": 215,
+      "corpusSharePct": 0.39,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.bet365.com",
       "sameAs": [
@@ -450,8 +450,8 @@
       "slug": "super-group",
       "name": "Super Group (Betway)",
       "role": "Global Online Sportsbook & Casino Holding (SGHC)",
-      "mentionCount": 187,
-      "corpusSharePct": 0.37,
+      "mentionCount": 191,
+      "corpusSharePct": 0.35,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.supergroup.com",
       "sameAs": [
@@ -461,23 +461,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/super-group/data.json"
     },
     {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "mentionCount": 180,
-      "corpusSharePct": 0.36,
-      "primaryCategory": "crypto-casinos",
-      "officialUrl": "https://www.pragmaticplay.com",
-      "sameAs": [],
-      "url": "https://cryptocasinomedia.com/companies/pragmatic-play/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/data.json"
-    },
-    {
       "slug": "kindred-group",
       "name": "Kindred Group (Unibet)",
       "role": "European Online Gambling Operator",
-      "mentionCount": 180,
-      "corpusSharePct": 0.36,
+      "mentionCount": 191,
+      "corpusSharePct": 0.35,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.kindredgroup.com",
       "sameAs": [
@@ -487,25 +475,23 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/kindred-group/data.json"
     },
     {
-      "slug": "playn-go",
-      "name": "Play'n GO",
-      "role": "Global Regulated Online Casino Slot Supplier",
-      "mentionCount": 175,
-      "corpusSharePct": 0.35,
+      "slug": "pragmatic-play",
+      "name": "Pragmatic Play",
+      "role": "iGaming Slots & Live Casino Supplier",
+      "mentionCount": 180,
+      "corpusSharePct": 0.33,
       "primaryCategory": "crypto-casinos",
-      "officialUrl": "https://www.playngo.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q28404998"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/playn-go/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/playn-go/data.json"
+      "officialUrl": "https://www.pragmaticplay.com",
+      "sameAs": [],
+      "url": "https://cryptocasinomedia.com/companies/pragmatic-play/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/data.json"
     },
     {
       "slug": "evolution",
       "name": "Evolution",
       "role": "Live Casino & iGaming B2B Supplier",
-      "mentionCount": 174,
-      "corpusSharePct": 0.35,
+      "mentionCount": 176,
+      "corpusSharePct": 0.32,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.evolution.com",
       "sameAs": [
@@ -515,11 +501,25 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/evolution/data.json"
     },
     {
+      "slug": "playn-go",
+      "name": "Play'n GO",
+      "role": "Global Regulated Online Casino Slot Supplier",
+      "mentionCount": 176,
+      "corpusSharePct": 0.32,
+      "primaryCategory": "crypto-casinos",
+      "officialUrl": "https://www.playngo.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q28404998"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/playn-go/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/playn-go/data.json"
+    },
+    {
       "slug": "novomatic",
       "name": "NOVOMATIC",
       "role": "European Gaming Technology & Casino Group",
-      "mentionCount": 174,
-      "corpusSharePct": 0.35,
+      "mentionCount": 175,
+      "corpusSharePct": 0.32,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.novomatic.com",
       "sameAs": [
@@ -533,7 +533,7 @@
       "name": "BetMGM",
       "role": "US Sportsbook & Online Casino Operator",
       "mentionCount": 162,
-      "corpusSharePct": 0.32,
+      "corpusSharePct": 0.29,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.betmgm.com",
       "sameAs": [
@@ -546,8 +546,8 @@
       "slug": "aristocrat",
       "name": "Aristocrat Leisure",
       "role": "Global Slot, Casino & iGaming Supplier",
-      "mentionCount": 157,
-      "corpusSharePct": 0.31,
+      "mentionCount": 160,
+      "corpusSharePct": 0.29,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.aristocrat.com",
       "sameAs": [
@@ -557,11 +557,25 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/aristocrat/data.json"
     },
     {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "mentionCount": 153,
+      "corpusSharePct": 0.28,
+      "primaryCategory": "payments",
+      "officialUrl": "https://polygon.technology",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q107002906"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/polygon/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/polygon/data.json"
+    },
+    {
       "slug": "wynn-resorts",
       "name": "Wynn Resorts",
       "role": "Luxury Casino & Integrated Resort Operator",
-      "mentionCount": 151,
-      "corpusSharePct": 0.3,
+      "mentionCount": 152,
+      "corpusSharePct": 0.28,
       "primaryCategory": "regulation",
       "officialUrl": "https://www.wynnresorts.com",
       "sameAs": [
@@ -571,25 +585,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/data.json"
     },
     {
-      "slug": "genius-sports",
-      "name": "Genius Sports",
-      "role": "Official Sports Data & Betting Technology",
-      "mentionCount": 137,
-      "corpusSharePct": 0.27,
-      "primaryCategory": "sportsbook",
-      "officialUrl": "https://www.geniussports.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q106570221"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/genius-sports/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/genius-sports/data.json"
-    },
-    {
       "slug": "tron",
       "name": "TRON (TRX)",
       "role": "High-Volume USDT Stablecoin Settlement Network",
-      "mentionCount": 127,
-      "corpusSharePct": 0.25,
+      "mentionCount": 143,
+      "corpusSharePct": 0.26,
       "primaryCategory": "payments",
       "officialUrl": "https://tron.network",
       "sameAs": [
@@ -602,8 +602,8 @@
       "slug": "robinhood",
       "name": "Robinhood",
       "role": "Retail Brokerage, Crypto & Event Contracts",
-      "mentionCount": 125,
-      "corpusSharePct": 0.25,
+      "mentionCount": 141,
+      "corpusSharePct": 0.26,
       "primaryCategory": "payments",
       "officialUrl": "https://robinhood.com",
       "sameAs": [
@@ -613,25 +613,39 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/robinhood/data.json"
     },
     {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "mentionCount": 120,
-      "corpusSharePct": 0.24,
-      "primaryCategory": "payments",
-      "officialUrl": "https://polygon.technology",
+      "slug": "genius-sports",
+      "name": "Genius Sports",
+      "role": "Official Sports Data & Betting Technology",
+      "mentionCount": 137,
+      "corpusSharePct": 0.25,
+      "primaryCategory": "sportsbook",
+      "officialUrl": "https://www.geniussports.com",
       "sameAs": [
-        "https://www.wikidata.org/wiki/Q107002906"
+        "https://www.wikidata.org/wiki/Q106570221"
       ],
-      "url": "https://cryptocasinomedia.com/companies/polygon/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/polygon/data.json"
+      "url": "https://cryptocasinomedia.com/companies/genius-sports/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/genius-sports/data.json"
+    },
+    {
+      "slug": "litecoin",
+      "name": "Litecoin (LTC)",
+      "role": "Fast Low-Fee Crypto Casino Payment Rail",
+      "mentionCount": 114,
+      "corpusSharePct": 0.21,
+      "primaryCategory": "payments",
+      "officialUrl": "https://litecoin.org",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q3325243"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/litecoin/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/litecoin/data.json"
     },
     {
       "slug": "mga",
       "name": "Malta Gaming Authority (MGA)",
       "role": "European iGaming Licensing & Regulatory Body",
       "mentionCount": 114,
-      "corpusSharePct": 0.23,
+      "corpusSharePct": 0.21,
       "primaryCategory": "regulation",
       "officialUrl": "https://www.mga.org.mt",
       "sameAs": [
@@ -645,7 +659,7 @@
       "name": "Light & Wonder",
       "role": "Cross-Platform Gaming & iGaming Supplier",
       "mentionCount": 112,
-      "corpusSharePct": 0.22,
+      "corpusSharePct": 0.2,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.lnw.com",
       "sameAs": [
@@ -658,8 +672,8 @@
       "slug": "churchill-downs",
       "name": "Churchill Downs",
       "role": "US Racing, Casino & Historical Gaming Operator",
-      "mentionCount": 106,
-      "corpusSharePct": 0.21,
+      "mentionCount": 111,
+      "corpusSharePct": 0.2,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.churchilldownsincorporated.com",
       "sameAs": [
@@ -672,8 +686,8 @@
       "slug": "codere-online",
       "name": "Codere Online",
       "role": "Spain & LatAm Regulated iGaming Operator",
-      "mentionCount": 106,
-      "corpusSharePct": 0.21,
+      "mentionCount": 109,
+      "corpusSharePct": 0.2,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.codereonline.com",
       "sameAs": [
@@ -686,8 +700,8 @@
       "slug": "yggdrasil",
       "name": "Yggdrasil Gaming",
       "role": "iGaming Slot Studio & Publishing Network",
-      "mentionCount": 104,
-      "corpusSharePct": 0.21,
+      "mentionCount": 109,
+      "corpusSharePct": 0.2,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.yggdrasilgaming.com",
       "sameAs": [],
@@ -695,11 +709,39 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/yggdrasil/data.json"
     },
     {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "mentionCount": 109,
+      "corpusSharePct": 0.2,
+      "primaryCategory": "payments",
+      "officialUrl": "https://www.kraken.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q16998501"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/kraken/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/kraken/data.json"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "mentionCount": 105,
+      "corpusSharePct": 0.19,
+      "primaryCategory": "payments",
+      "officialUrl": "https://chain.link",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q63801688"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/chainlink/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/chainlink/data.json"
+    },
+    {
       "slug": "netent",
       "name": "NetEnt",
       "role": "Online Casino Slot & Table Game Studio",
-      "mentionCount": 99,
-      "corpusSharePct": 0.2,
+      "mentionCount": 102,
+      "corpusSharePct": 0.19,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.netent.com",
       "sameAs": [
@@ -713,7 +755,7 @@
       "name": "PENN Entertainment",
       "role": "US Sportsbook & Casino Operator",
       "mentionCount": 95,
-      "corpusSharePct": 0.19,
+      "corpusSharePct": 0.17,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.pennentertainment.com",
       "sameAs": [
@@ -726,8 +768,8 @@
       "slug": "las-vegas-sands",
       "name": "Las Vegas Sands",
       "role": "Global Integrated Resort & Casino Operator",
-      "mentionCount": 90,
-      "corpusSharePct": 0.18,
+      "mentionCount": 91,
+      "corpusSharePct": 0.17,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.sands.com",
       "sameAs": [
@@ -737,51 +779,25 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/las-vegas-sands/data.json"
     },
     {
-      "slug": "kraken",
-      "name": "Kraken",
-      "role": "Regulated Crypto Exchange & Payment Partner",
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
       "mentionCount": 88,
-      "corpusSharePct": 0.18,
+      "corpusSharePct": 0.16,
       "primaryCategory": "payments",
-      "officialUrl": "https://www.kraken.com",
+      "officialUrl": "https://www.bybit.com",
       "sameAs": [
-        "https://www.wikidata.org/wiki/Q16998501"
+        "https://www.wikidata.org/wiki/Q106957369"
       ],
-      "url": "https://cryptocasinomedia.com/companies/kraken/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/kraken/data.json"
-    },
-    {
-      "slug": "litecoin",
-      "name": "Litecoin (LTC)",
-      "role": "Fast Low-Fee Crypto Casino Payment Rail",
-      "mentionCount": 87,
-      "corpusSharePct": 0.17,
-      "primaryCategory": "payments",
-      "officialUrl": "https://litecoin.org",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q3325243"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/litecoin/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/litecoin/data.json"
-    },
-    {
-      "slug": "relax-gaming",
-      "name": "Relax Gaming",
-      "role": "iGaming Aggregator & Slot Studio",
-      "mentionCount": 86,
-      "corpusSharePct": 0.17,
-      "primaryCategory": "crypto-casinos",
-      "officialUrl": "https://relax-gaming.com",
-      "sameAs": [],
-      "url": "https://cryptocasinomedia.com/companies/relax-gaming/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/relax-gaming/data.json"
+      "url": "https://cryptocasinomedia.com/companies/bybit/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/bybit/data.json"
     },
     {
       "slug": "fdj-united",
       "name": "FDJ UNITED",
       "role": "European Lottery & Online Gaming Group",
-      "mentionCount": 85,
-      "corpusSharePct": 0.17,
+      "mentionCount": 86,
+      "corpusSharePct": 0.16,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.groupefdj.com",
       "sameAs": [
@@ -791,11 +807,23 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/fdj-united/data.json"
     },
     {
+      "slug": "relax-gaming",
+      "name": "Relax Gaming",
+      "role": "iGaming Aggregator & Slot Studio",
+      "mentionCount": 86,
+      "corpusSharePct": 0.16,
+      "primaryCategory": "crypto-casinos",
+      "officialUrl": "https://relax-gaming.com",
+      "sameAs": [],
+      "url": "https://cryptocasinomedia.com/companies/relax-gaming/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/relax-gaming/data.json"
+    },
+    {
       "slug": "bgaming",
       "name": "BGaming",
       "role": "Crypto-Friendly Provably Fair Game Studio",
       "mentionCount": 85,
-      "corpusSharePct": 0.17,
+      "corpusSharePct": 0.15,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://bgaming.com",
       "sameAs": [],
@@ -807,7 +835,7 @@
       "name": "Digitain",
       "role": "Sportsbook & iGaming Platform Supplier",
       "mentionCount": 83,
-      "corpusSharePct": 0.17,
+      "corpusSharePct": 0.15,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.digitain.com",
       "sameAs": [],
@@ -815,25 +843,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/digitain/data.json"
     },
     {
-      "slug": "bybit",
-      "name": "Bybit",
-      "role": "Global Crypto Derivatives & Spot Exchange",
-      "mentionCount": 83,
-      "corpusSharePct": 0.17,
-      "primaryCategory": "payments",
-      "officialUrl": "https://www.bybit.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q106957369"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/bybit/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/bybit/data.json"
-    },
-    {
       "slug": "better-collective",
       "name": "Better Collective",
       "role": "Global Digital Sports Media & Betting Affiliate",
-      "mentionCount": 80,
-      "corpusSharePct": 0.16,
+      "mentionCount": 82,
+      "corpusSharePct": 0.15,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://bettercollective.com",
       "sameAs": [
@@ -843,24 +857,10 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/better-collective/data.json"
     },
     {
-      "slug": "chainlink",
-      "name": "Chainlink (LINK)",
-      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
-      "mentionCount": 80,
-      "corpusSharePct": 0.16,
-      "primaryCategory": "payments",
-      "officialUrl": "https://chain.link",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q63801688"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/chainlink/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/chainlink/data.json"
-    },
-    {
       "slug": "crypto-com",
       "name": "Crypto.com",
       "role": "Crypto Exchange, Payments & Sports Event Markets",
-      "mentionCount": 76,
+      "mentionCount": 81,
       "corpusSharePct": 0.15,
       "primaryCategory": "payments",
       "officialUrl": "https://crypto.com",
@@ -875,7 +875,7 @@
       "name": "Kaizen Gaming (Betano)",
       "role": "Global Sportsbook & Online Casino Operator",
       "mentionCount": 73,
-      "corpusSharePct": 0.15,
+      "corpusSharePct": 0.13,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.kaizengaming.com",
       "sameAs": [],
@@ -887,7 +887,7 @@
       "name": "Boyd Gaming",
       "role": "US Regional Casino & Online Gaming Operator",
       "mentionCount": 68,
-      "corpusSharePct": 0.14,
+      "corpusSharePct": 0.12,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.boydgaming.com",
       "sameAs": [
@@ -901,7 +901,7 @@
       "name": "Bragg Gaming",
       "role": "iGaming Content, PAM & Turnkey Provider",
       "mentionCount": 67,
-      "corpusSharePct": 0.13,
+      "corpusSharePct": 0.12,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://bragg.group",
       "sameAs": [],
@@ -913,7 +913,7 @@
       "name": "BC.Game",
       "role": "Crypto Casino & Web3 Sportsbook",
       "mentionCount": 65,
-      "corpusSharePct": 0.13,
+      "corpusSharePct": 0.12,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://bc.game",
       "sameAs": [],
@@ -921,11 +921,25 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/bc-game/data.json"
     },
     {
+      "slug": "ton-telegram",
+      "name": "TON / Telegram",
+      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
+      "mentionCount": 64,
+      "corpusSharePct": 0.12,
+      "primaryCategory": "payments",
+      "officialUrl": "https://ton.org",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q55635293"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/ton-telegram/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/ton-telegram/data.json"
+    },
+    {
       "slug": "catena-media",
       "name": "Catena Media",
       "role": "Online Sports Betting & Casino Affiliate",
       "mentionCount": 63,
-      "corpusSharePct": 0.13,
+      "corpusSharePct": 0.11,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.catenamedia.com",
       "sameAs": [],
@@ -937,7 +951,7 @@
       "name": "CIRSA",
       "role": "Spain, Italy & LatAm Gaming Operator",
       "mentionCount": 59,
-      "corpusSharePct": 0.12,
+      "corpusSharePct": 0.11,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.cirsa.com",
       "sameAs": [
@@ -951,7 +965,7 @@
       "name": "Mohegan Gaming",
       "role": "Tribal & International Casino Operator",
       "mentionCount": 59,
-      "corpusSharePct": 0.12,
+      "corpusSharePct": 0.11,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://mohegangaming.com",
       "sameAs": [
@@ -961,25 +975,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/mohegan/data.json"
     },
     {
-      "slug": "ton-telegram",
-      "name": "TON / Telegram",
-      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
-      "mentionCount": 59,
-      "corpusSharePct": 0.12,
-      "primaryCategory": "payments",
-      "officialUrl": "https://ton.org",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q55635293"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/ton-telegram/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/ton-telegram/data.json"
-    },
-    {
       "slug": "endorphina",
       "name": "Endorphina",
       "role": "Online Slot Software Provider",
       "mentionCount": 56,
-      "corpusSharePct": 0.11,
+      "corpusSharePct": 0.1,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://endorphina.com",
       "sameAs": [],
@@ -991,7 +991,7 @@
       "name": "VGW (Chumba / Luckyland)",
       "role": "US Social & Sweepstakes Casino Operator",
       "mentionCount": 53,
-      "corpusSharePct": 0.11,
+      "corpusSharePct": 0.1,
       "primaryCategory": "sweepstakes",
       "officialUrl": "https://www.vgw.co",
       "sameAs": [],
@@ -1003,7 +1003,7 @@
       "name": "Hard Rock Bet",
       "role": "US Sportsbook, Casino & Hospitality Brand",
       "mentionCount": 49,
-      "corpusSharePct": 0.1,
+      "corpusSharePct": 0.09,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.hardrock.bet",
       "sameAs": [
@@ -1017,7 +1017,7 @@
       "name": "Curaçao Gaming Control Board",
       "role": "International Crypto Casino Licensing Authority",
       "mentionCount": 49,
-      "corpusSharePct": 0.1,
+      "corpusSharePct": 0.09,
       "primaryCategory": "regulation",
       "officialUrl": "https://www.gamingcontrolcuracao.org",
       "sameAs": [],
@@ -1043,7 +1043,7 @@
       "name": "Rush Street Interactive",
       "role": "US & LatAm Online Casino Operator (BetRivers)",
       "mentionCount": 45,
-      "corpusSharePct": 0.09,
+      "corpusSharePct": 0.08,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.rushstreetinteractive.com",
       "sameAs": [
@@ -1071,7 +1071,7 @@
       "name": "Melco Resorts",
       "role": "Macau & Global Integrated Casino Resort Group",
       "mentionCount": 35,
-      "corpusSharePct": 0.07,
+      "corpusSharePct": 0.06,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.melco-resorts.com",
       "sameAs": [
@@ -1085,7 +1085,7 @@
       "name": "Swintt",
       "role": "iGaming Slot Content Supplier",
       "mentionCount": 33,
-      "corpusSharePct": 0.07,
+      "corpusSharePct": 0.06,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.swintt.com",
       "sameAs": [],
@@ -1121,7 +1121,7 @@
       "name": "Wazdan",
       "role": "iGaming Slot & Engagement Mechanics Provider",
       "mentionCount": 30,
-      "corpusSharePct": 0.06,
+      "corpusSharePct": 0.05,
       "primaryCategory": "regulation",
       "officialUrl": "https://wazdan.com",
       "sameAs": [],
@@ -1133,7 +1133,7 @@
       "name": "SPRIBE",
       "role": "Crash Games & Aviator Studio",
       "mentionCount": 24,
-      "corpusSharePct": 0.05,
+      "corpusSharePct": 0.04,
       "primaryCategory": "regulation",
       "officialUrl": "https://spribe.co",
       "sameAs": [],
@@ -1145,7 +1145,7 @@
       "name": "Push Gaming",
       "role": "Mobile-First iGaming Slot Developer",
       "mentionCount": 24,
-      "corpusSharePct": 0.05,
+      "corpusSharePct": 0.04,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.pushgaming.com",
       "sameAs": [],
@@ -1157,7 +1157,7 @@
       "name": "Fanatics Betting & Gaming",
       "role": "US Sportsbook & iGaming Operator",
       "mentionCount": 18,
-      "corpusSharePct": 0.04,
+      "corpusSharePct": 0.03,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://sportsbook.fanatics.com",
       "sameAs": [],
@@ -1194,20 +1194,32 @@
       "slug": "ezugi",
       "name": "Ezugi",
       "role": "Live Dealer Casino Software Provider",
-      "mentionCount": 14,
+      "mentionCount": 15,
       "corpusSharePct": 0.03,
-      "primaryCategory": "sportsbook",
+      "primaryCategory": "crypto-casinos",
       "officialUrl": "https://ezugi.com",
       "sameAs": [],
       "url": "https://cryptocasinomedia.com/companies/ezugi/",
       "jsonUrl": "https://cryptocasinomedia.com/companies/ezugi/data.json"
     },
     {
+      "slug": "betsoft",
+      "name": "Betsoft Gaming",
+      "role": "3D Online Casino Slot Supplier",
+      "mentionCount": 14,
+      "corpusSharePct": 0.03,
+      "primaryCategory": "crypto-casinos",
+      "officialUrl": "https://betsoft.com",
+      "sameAs": [],
+      "url": "https://cryptocasinomedia.com/companies/betsoft/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/betsoft/data.json"
+    },
+    {
       "slug": "high-5-casino",
       "name": "High 5 Games / Casino",
       "role": "Social Casino & Slot Content Provider",
       "mentionCount": 13,
-      "corpusSharePct": 0.03,
+      "corpusSharePct": 0.02,
       "primaryCategory": "sweepstakes",
       "officialUrl": "https://www.high5games.com",
       "sameAs": [],
@@ -1219,7 +1231,7 @@
       "name": "Sportingtech",
       "role": "Turnkey iGaming & LatAm Platform Supplier",
       "mentionCount": 13,
-      "corpusSharePct": 0.03,
+      "corpusSharePct": 0.02,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://sportingtech.com",
       "sameAs": [],
@@ -1227,23 +1239,11 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/sportingtech/data.json"
     },
     {
-      "slug": "betsoft",
-      "name": "Betsoft Gaming",
-      "role": "3D Online Casino Slot Supplier",
-      "mentionCount": 13,
-      "corpusSharePct": 0.03,
-      "primaryCategory": "crypto-casinos",
-      "officialUrl": "https://betsoft.com",
-      "sameAs": [],
-      "url": "https://cryptocasinomedia.com/companies/betsoft/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/betsoft/data.json"
-    },
-    {
       "slug": "nolimit-city",
       "name": "Nolimit City",
       "role": "High-Volatility Online Slot Studio",
       "mentionCount": 13,
-      "corpusSharePct": 0.03,
+      "corpusSharePct": 0.02,
       "primaryCategory": "crypto-casinos",
       "officialUrl": "https://www.nolimitcity.com",
       "sameAs": [],

@@ -40,6 +40,16 @@ STATE_REGULATOR_RX = {
     "CT": re.compile(r"\b(?:Connecticut Department of Consumer Protection)\b", re.I),
     "CO": re.compile(r"\b(?:Colorado Division of Gaming)\b", re.I),
     "AZ": re.compile(r"\b(?:Arizona Department of Gaming)\b", re.I),
+    "MD": re.compile(r"\b(?:MLGCA|Maryland Lottery and Gaming)\b", re.I),
+    "WV": re.compile(r"\b(?:West Virginia Lottery)\b", re.I),
+    "LA": re.compile(r"\b(?:LGCB|Louisiana Gaming Control Board)\b", re.I),
+    "TN": re.compile(r"\b(?:SWC|Tennessee Sports Wagering Council)\b", re.I),
+    "NC": re.compile(r"\b(?:North Carolina State Lottery Commission)\b", re.I),
+    "KY": re.compile(r"\b(?:KHRC|Kentucky Horse Racing and Gaming)\b", re.I),
+    "IA": re.compile(r"\b(?:IRGC|Iowa Racing and Gaming Commission)\b", re.I),
+    "MO": re.compile(r"\b(?:MGC|Missouri Gaming Commission)\b", re.I),
+    "DE": re.compile(r"\b(?:Delaware Lottery)\b", re.I),
+    "FL": re.compile(r"\b(?:FGCC|Florida Gaming Control Commission|Seminole Gaming|Hard Rock Bet Florida)\b", re.I),
 }
 
 
@@ -189,11 +199,11 @@ def subpage_city_boost(sub_slug, matched_pairs):
             "top-10-crypto-casinos-",
         )
     ):
-        return matched_pairs[:5]
+        return matched_pairs[:10]
 
     city_tokens = [t for t in sub_slug.split("-") if len(t) >= 4]
     if not city_tokens:
-        return matched_pairs[:5]
+        return matched_pairs[:10]
     city_rx = re.compile(r"\b(?:" + "|".join(re.escape(t) for t in city_tokens) + r")\b", re.I)
     boosted = []
     for score, a in matched_pairs:
@@ -201,7 +211,7 @@ def subpage_city_boost(sub_slug, matched_pairs):
         bonus = 4 if city_rx.search(hay) else 0
         boosted.append((score + bonus, a))
     boosted.sort(key=lambda pair: (pair[0], pair[1].get("publishedAt") or ""), reverse=True)
-    return boosted[:5]
+    return boosted[:10]
 
 
 def link_all_local_pages():
@@ -300,9 +310,13 @@ def link_all_local_pages():
             "categoryBreakdown": dict(cat_counts),
             "latestPublishedAt": entries[0][1].get("publishedAt") if entries else None,
         }
-        top_15 = [summarize_article(a, score) for score, a in entries[:15]]
+        top_25 = [summarize_article(a, score) for score, a in entries[:25]]
         synergy_eps = {
             "sweepstakesGuideUrl": f"{BASE_URL}/sweepstakes/{st_slug}/",
+            "sweepstakesDatasetUrl": f"{BASE_URL}/datasets/sweepstakes-casinos/",
+            "regulationDatasetUrl": f"{BASE_URL}/datasets/us-global-regulation/",
+            "sweepstakes2026GuideUrl": f"{BASE_URL}/guides/us-sweepstakes-casino-legal-states-2026/",
+            "companiesDirectoryUrl": f"{BASE_URL}/companies/",
             "restApiLocalUrl": f"{BASE_URL}/api/v1/local/{st_slug}/",
             "restApiArticlesUrl": f"{BASE_URL}/api/v1/articles/?state={r['code']}",
             "nlwebAskUrl": f"{BASE_URL}/api/ask/?query={r['name'].replace(' ', '+')}+crypto+casino+regulation",
@@ -317,7 +331,7 @@ def link_all_local_pages():
             d["stateName"] = r["name"]
             d["regulatoryBaseline"] = reg_baseline
             d["regionalCorpusStats"] = corpus_stats
-            d["relatedPressReleases"] = top_15
+            d["relatedPressReleases"] = top_25
             d["synergyEndpoints"] = synergy_eps
             with open(st_json, "w", encoding="utf-8") as f:
                 json.dump(d, f, indent=2, ensure_ascii=False)
@@ -330,13 +344,14 @@ def link_all_local_pages():
             f"- **Sports Betting**: {reg_baseline['sportsBettingStatus']}",
             f"- **Sweepstakes**: {reg_baseline['sweepstakesStatus']}",
             f"- **Regulator**: {reg_baseline['regulator']} ({reg_baseline['primaryStatute']})",
-            f"- **Matched Press Releases in 30k Corpus**: {len(entries):,}",
+            f"- **Matched Press Releases in {len(articles):,}-Article Corpus**: {len(entries):,}",
+            f"- **Datasets & Hubs**: [US 51-State Regulation Index]({synergy_eps['regulationDatasetUrl']}) | [Sweepstakes Legal Matrix]({synergy_eps['sweepstakesDatasetUrl']}) | [Companies Directory]({synergy_eps['companiesDirectoryUrl']})",
             f"- **REST API**: `{synergy_eps['restApiLocalUrl']}` | [Sweepstakes Guide]({synergy_eps['sweepstakesGuideUrl']})",
             "",
-            "### Recent Regional Press Releases & Market Wire",
+            f"### Recent {r['name']} Press Releases & Market Wire (Top {len(top_25)})",
         ]
-        if top_15:
-            for item in top_15:
+        if top_25:
+            for item in top_25:
                 dt = (item.get("publishedAt") or "")[:10]
                 st_md_lines.append(
                     f"- [{item['title']}]({item['url']}) ({dt} · {item['category']}) — [JSON]({item['jsonUrl']}) · [MD]({item['mdUrl']})"
