@@ -39,11 +39,11 @@ Decentralized finance protocols integrated with gambling mechanics, enabling on-
 
 ### Latest Coverage
 
+- [payments — Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
+- [payments — Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.](https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/)
 - [payments — RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank](https://cryptocasinomedia.com/press-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026/)
 - [payments — Infinite Integrates Socure RiskOS to Enhance Identity Verification and Risk Decisioning for Stablecoin Payments](https://cryptocasinomedia.com/press-releases/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-2026/)
 - [crypto-casinos — Coushatta Casino Resort Names Scott Freeman as New General Manager](https://cryptocasinomedia.com/press-releases/coushatta-casino-resort-names-scott-freeman-as-new-general-manager-2026/)
-- [sportsbook — FAMILIES AND FRIENDS OF GAMBLERS (FFOG) TO HOST WORLD PREMIERE OF "THE PUBLIC FIGHTS BACK," A NEW VIDEO ON THE HUMAN COST OF SPORTS BETTING](https://cryptocasinomedia.com/press-releases/families-and-friends-of-gamblers-ffog-to-host-world-premiere-of-quotthe-public-f-2026/)
-- [sportsbook — Patrick Duffy, la star de « Dallas », a fait ses devoirs à la table de poker du bar de ses parents.](https://cryptocasinomedia.com/press-releases/patrick-duffy-la-star-de-dallas-a-fait-ses-devoirs-à-la-table-de-poker-du-bar-de-2026/)
 
 #### Industry Facts
 

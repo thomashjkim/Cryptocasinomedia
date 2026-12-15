@@ -15,6 +15,8 @@ Payment processing infrastructure, blockchain integrations, and stablecoin trend
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Payments**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [payments | Dec 15, 2026• PR Newswire / Industry Newsroom Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier Rabobank, the leading provider of mortgages in the Netherlands, and Cognizant (NASDAQ: CTSH) announced a decade-long agreement that commits...](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
+- [payments | Dec 15, 2026• PR Newswire / Industry Newsroom Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution. Occupi, the digital payment platform for rent and other recurring housing payments, and Rent Butter, the resident screening platform for...](https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/)
 - [payments | Dec 15, 2026• PR Newswire / Industry Newsroom RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank The multi-year contract supports the integration of business conduct risk data into banking and investment workflows, powered by advanced AI with humans in the...](https://cryptocasinomedia.com/press-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026/)
 - [payments | Dec 15, 2026• PR Newswire / Industry Newsroom Infinite Integrates Socure RiskOS to Enhance Identity Verification and Risk Decisioning for Stablecoin Payments Infinite, the AI-native compliance and payments platform, and Socure today announced that Infinite is integrating Socure RiskOS™ to enhance...](https://cryptocasinomedia.com/press-releases/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-2026/)
 - [payments | Dec 11, 2026• PR Newswire / Northwest Bank Celebrates Gahanna Financial Center Grand Opening, Strengthens Community Northwest Bank Celebrates Gahanna Financial Center Grand Opening, Strengthens Community Partnership with Gahanna Residents in Need Northwest Bank leaders, local community partners and civic leaders celebrated the grand opening of the bank's newly renovated financial center...](https://cryptocasinomedia.com/press-releases/northwest-bank-celebrates-gahanna-financial-center-grand-opening-strengthens-com-2026/)
@@ -34,9 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Payments**. This archive
 - [payments | Nov 30, 2026• CryptoPotato Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs November was a difficult month for Bitcoin, as liquidity dried up, losses mounted, and sellers continued to weigh on any attempt at a recovery.](https://cryptocasinomedia.com/press-releases/bitcoin-is-struggling-to-find-a-bottom-as-billions-flow-out-of-etfs-2026/)
 - [payments | Nov 30, 2026• CryptoSlate Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test CryptoQuant found that the 1,000-to-10,000-BTC address group’s unrealized margin fell to 5.7% by Nov. 21, ahead of Friday’s U.S. jobs report.](https://cryptocasinomedia.com/press-releases/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-criti-2026/)
 - [payments | Nov 30, 2026• CryptoSlate Russia’s 22% USDT tax threatens to undermine its new regulated crypto market Buying clearing members pay the tax to the clearinghouse in rubles at settlement, and brokers’ terms will determine what reaches customers.](https://cryptocasinomedia.com/press-releases/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market-2026/)
-- [payments | Nov 30, 2026• CryptoSlate Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC The roughly $10 million buy added 3.7 million shares, and the voting estimate uses Bitdeer’s September 30 share counts.](https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/)
-- [payments | Nov 30, 2026• CryptoPotato Important Cardano News and ADA Price Update: November 30 The cryptocurrency project inked another strategic partnership, while its ecosystem continues to advance.](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/)
-Showing page 1 of 714 (**14271**releases)
+Showing page 1 of 714 (**14273**releases)
 Per page:
 
 ### Section Filter
@@ -49,24 +49,24 @@ Sort By Newest
 01
 payments | Dec 15, 2026• PR Newswire / Industry Newsroom
 
-#### [RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank](https://cryptocasinomedia.com/press-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026/)
+#### [Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
 
 02
 payments | Dec 15, 2026• PR Newswire / Industry Newsroom
 
-#### [Infinite Integrates Socure RiskOS to Enhance Identity Verification and Risk Decisioning for Stablecoin Payments](https://cryptocasinomedia.com/press-releases/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-2026/)
+#### [Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.](https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/)
 
 03
+payments | Dec 15, 2026• PR Newswire / Industry Newsroom
+
+#### [RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank](https://cryptocasinomedia.com/press-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026/)
+
+04
+payments | Dec 15, 2026• PR Newswire / Industry Newsroom
+
+#### [Infinite Integrates Socure RiskOS to Enhance Identity Verification and Risk Decisioning for Stablecoin Payments](https://cryptocasinomedia.com/press-releases/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-2026/)
+
+05
 payments | Dec 11, 2026• PR Newswire / Northwest Bank Celebrates Gahanna Financial Center Grand Opening, Strengthens Community
 
 #### [Northwest Bank Celebrates Gahanna Financial Center Grand Opening, Strengthens Community Partnership with Gahanna Residents in Need](https://cryptocasinomedia.com/press-releases/northwest-bank-celebrates-gahanna-financial-center-grand-opening-strengthens-com-2026/)
-
-04
-payments | Dec 10, 2026• PR Newswire / Industry Newsroom
-
-#### [Equitable Bank increases prime rate](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
-
-05
-payments | Dec 10, 2026• PR Newswire / Industry Newsroom
-
-#### [M&T Bank Increases Prime Rate](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)

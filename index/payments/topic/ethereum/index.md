@@ -30,24 +30,24 @@ Sort By Newest
 01
 payments | Dec 15, 2026• PR Newswire / Industry Newsroom
 
-#### [RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank](https://cryptocasinomedia.com/press-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026/)
+#### [Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
 
 02
 payments | Dec 15, 2026• PR Newswire / Industry Newsroom
 
-#### [Infinite Integrates Socure RiskOS to Enhance Identity Verification and Risk Decisioning for Stablecoin Payments](https://cryptocasinomedia.com/press-releases/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-2026/)
+#### [Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.](https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/)
 
 03
+payments | Dec 15, 2026• PR Newswire / Industry Newsroom
+
+#### [RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank](https://cryptocasinomedia.com/press-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026/)
+
+04
+payments | Dec 15, 2026• PR Newswire / Industry Newsroom
+
+#### [Infinite Integrates Socure RiskOS to Enhance Identity Verification and Risk Decisioning for Stablecoin Payments](https://cryptocasinomedia.com/press-releases/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-2026/)
+
+05
 payments | Dec 11, 2026• PR Newswire / Northwest Bank Celebrates Gahanna Financial Center Grand Opening, Strengthens Community
 
 #### [Northwest Bank Celebrates Gahanna Financial Center Grand Opening, Strengthens Community Partnership with Gahanna Residents in Need](https://cryptocasinomedia.com/press-releases/northwest-bank-celebrates-gahanna-financial-center-grand-opening-strengthens-com-2026/)
-
-04
-payments | Dec 10, 2026• PR Newswire / Industry Newsroom
-
-#### [Equitable Bank increases prime rate](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
-
-05
-payments | Dec 10, 2026• PR Newswire / Industry Newsroom
-
-#### [M&T Bank Increases Prime Rate](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)

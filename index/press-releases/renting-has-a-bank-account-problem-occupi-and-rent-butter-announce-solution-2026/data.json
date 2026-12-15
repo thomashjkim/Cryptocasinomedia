@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/data.json",
+  "title": "Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution. — CryptoCasinoMedia",
+  "description": "Occupi, the digital payment platform for rent and other recurring housing payments, and Rent Butter, the resident screening platform for...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.",
+        "description": "Occupi, the digital payment platform for rent and other recurring housing payments, and Rent Butter, the resident screening platform for...",
+        "datePublished": "2026-12-15T14:00:00Z",
+        "dateModified": "2026-12-15T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026.jpg?v=3",
+          "caption": "Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "Occupi and Rent Butter Partner to Help Renters Beyond Credit Score and Checking Account Challenges. BIRMINGHAM, Ala. and CHICAGO, Dec. 15, 2026 /PRNewswire/ -- Occupi, the digital payment platform for rent and other recurring housing payments, and Rent Butter, the resident screening platform for manufactured, affordable and workforce housing, today announced a direct integration. Rent Butter clients can now collect application fees through Occupi, and Occupi clients can add Rent Butter screening to their application process. Occupi and Rent Butter Partner to Help Renters Beyond Credit Score and Checking Account Challenges. For many renters, the application has two hurdles before anyone looks at their history: a credit score that misses how they manage money, and a payment step built around a checking account. Nearly one in three renter households (30.6%) is unbanked or underbanked, according to the FDIC's 2023 national survey. Rent Butter adds bank transaction history and credit behavior to eviction, criminal and bankruptcy checks, so operators can approve qualified applicants with thin or no credit files.",
+        "dateline": "NEW YORK, Dec. 15, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Occupi and Rent Butter Partner to Help Renters Beyond Credit Score and Checking Account Challenges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BIRMINGHAM, Ala. and CHICAGO, Dec. 15, 2026 /PRNewswire/ -- Occupi, the digital payment platform for rent and other recurring housing payments, and Rent Butter, the resident screening platform for manufactured, affordable and workforce housing, today announced a direct integration."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.",
+            "item": "https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-327-renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026",
+    "slug": "renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026",
+    "title": "Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.",
+    "publishedAt": "2026-12-15T14:00:00Z",
+    "modifiedAt": "2026-12-15T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 15, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-302966147.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026.jpg?v=3",
+    "excerpt": "Occupi, the digital payment platform for rent and other recurring housing payments, and Rent Butter, the resident screening platform for...",
+    "lede": "Occupi and Rent Butter Partner to Help Renters Beyond Credit Score and Checking Account Challenges.",
+    "body": [
+      "Occupi and Rent Butter Partner to Help Renters Beyond Credit Score and Checking Account Challenges.",
+      "BIRMINGHAM, Ala. and CHICAGO, Dec. 15, 2026 /PRNewswire/ -- Occupi, the digital payment platform for rent and other recurring housing payments, and Rent Butter, the resident screening platform for manufactured, affordable and workforce housing, today announced a direct integration.",
+      "Rent Butter clients can now collect application fees through Occupi, and Occupi clients can add Rent Butter screening to their application process.",
+      "Occupi and Rent Butter Partner to Help Renters Beyond Credit Score and Checking Account Challenges.",
+      "For many renters, the application has two hurdles before anyone looks at their history: a credit score that misses how they manage money, and a payment step built around a checking account. Nearly one in three renter households (30.6%) is unbanked or underbanked, according to the FDIC's 2023 national survey.",
+      "Rent Butter adds bank transaction history and credit behavior to eviction, criminal and bankruptcy checks, so operators can approve qualified applicants with thin or no credit files."
+    ]
+  }
+}

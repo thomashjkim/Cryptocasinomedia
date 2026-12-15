@@ -1,20 +1,20 @@
-# iGaming & Crypto Casino Industry Statistics & Datasets (50,020 Articles) — CryptoCasinoMedia
+# iGaming & Crypto Casino Industry Statistics & Datasets (50,022 Articles) — CryptoCasinoMedia
 
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 
-> First-party empirical benchmarks derived from 50,020 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
+> First-party empirical benchmarks derived from 50,022 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
 
 FIRST-PARTY EMPIRICAL BENCHMARKS
 
 ## Crypto Casino & iGaming Industry Statistics (2026)
 
-Quantitative industry datasets aggregated directly from **50,020 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-15).
+Quantitative industry datasets aggregated directly from **50,022 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-15).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/data.csv)
-50,020
+50,022
 Unique Articles Analyzed
 51
 US Jurisdictions Tracked
@@ -41,12 +41,12 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 
 [Explore /companies/ →](https://cryptocasinomedia.com/companies/)
 
-### Coverage Distribution by Vertical (50,020 Articles)
+### Coverage Distribution by Vertical (50,022 Articles)
 
 | Vertical | Indexed Articles | Share (%) |
 | --- | --- | --- |
 | sportsbook | 18,863 | 37.71% |
-| payments | 14,271 | 28.53% |
+| payments | 14,273 | 28.53% |
 | crypto-casinos | 8,649 | 17.29% |
 | regulation | 7,783 | 15.56% |
 | sweepstakes | 425 | 0.85% |
@@ -60,7 +60,7 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 | --- | --- | --- |
 | SBC News | 11,323 | 22.64% |
 | CryptoPotato | 8,009 | 16.01% |
-| CryptoSlate | 5,720 | 11.44% |
+| CryptoSlate | 5,720 | 11.43% |
 | Focus Gaming News | 5,528 | 11.05% |
 | Gambling Insider | 4,093 | 8.18% |
 | iGaming Business | 3,500 | 7.0% |
@@ -69,4 +69,4 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 | ZyCrypto | 2,151 | 4.3% |
 | PR Newswire | 1,890 | 3.78% |
 | iGamingFuture | 1,150 | 2.3% |
-| PR Newswire / Industry Newsroom | 79 | 0.16% |
+| PR Newswire / Industry Newsroom | 81 | 0.16% |

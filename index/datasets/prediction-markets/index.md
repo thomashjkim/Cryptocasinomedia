@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/prediction-markets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/prediction-markets/index.md
 
-> Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 50,020 articles.
+> Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 50,022 articles.
 
 DATASET 06 · PREDICTION MARKETS & EVENT CONTRACTS
 
 ## Prediction Markets & Event Contracts Index (2026)
 
-Coverage density across CFTC-regulated exchanges, on-chain prediction protocols, and US state gaming disputes in 50,020 indexed articles.
+Coverage density across CFTC-regulated exchanges, on-chain prediction protocols, and US state gaming disputes in 50,022 indexed articles.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/prediction-markets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/prediction-markets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/prediction-markets/data.csv)
 

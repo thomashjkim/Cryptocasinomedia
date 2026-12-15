@@ -30,7 +30,19 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (41787)
+### Articles & Coverage (41789)
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 15, 2026
+
+#### [Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
+
+Rabobank, the leading provider of mortgages in the Netherlands, and Cognizant (NASDAQ: CTSH) announced a decade-long agreement that commits...
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 15, 2026
+
+#### [Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.](https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/)
+
+Occupi, the digital payment platform for rent and other recurring housing payments, and Rent Butter, the resident screening platform for...
 
 payments • Source: PR Newswire / Industry Newsroom • Dec 15, 2026
 
