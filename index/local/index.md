@@ -69,7 +69,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 [View Distribution Plans](https://cryptocasinomedia.com/submit/)
 
 <!-- SYNERGY_LOCAL_START -->
-## 51-Jurisdiction Wire & Regulatory Synergy (50,018 Articles Indexed)
+## 51-Jurisdiction Wire & Regulatory Synergy (50,020 Articles Indexed)
 - **Matched Regional Press Releases**: 7,312 unique articles mapped across US state regulatory hubs (wire datelines filtered).
 - **REST API v1**: `GET https://cryptocasinomedia.com/api/v1/local/` · `GET https://cryptocasinomedia.com/api/v1/local/{state}/`
 - **NLWeb Q&A**: `GET https://cryptocasinomedia.com/api/ask/?query=is+sweepstakes+legal+in+California`

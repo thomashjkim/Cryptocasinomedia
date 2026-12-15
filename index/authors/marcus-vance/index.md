@@ -30,7 +30,19 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (41785)
+### Articles & Coverage (41787)
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 15, 2026
+
+#### [RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank](https://cryptocasinomedia.com/press-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026/)
+
+The multi-year contract supports the integration of business conduct risk data into banking and investment workflows, powered by advanced AI with humans in the...
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 15, 2026
+
+#### [Infinite Integrates Socure RiskOS to Enhance Identity Verification and Risk Decisioning for Stablecoin Payments](https://cryptocasinomedia.com/press-releases/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-2026/)
+
+Infinite, the AI-native compliance and payments platform, and Socure today announced that Infinite is integrating Socure RiskOS™ to enhance...
 
 crypto casinos • Source: PR Newswire / Industry Newsroom • Dec 12, 2026
 
