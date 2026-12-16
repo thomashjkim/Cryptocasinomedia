@@ -1,0 +1,78 @@
+{
+  "url": "https://cryptocasinomedia.com/compare/kalshi-vs-polymarket/",
+  "jsonUrl": "https://cryptocasinomedia.com/compare/kalshi-vs-polymarket/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/compare/kalshi-vs-polymarket/index.md",
+  "slug": "kalshi-vs-polymarket",
+  "title": "Kalshi vs Polymarket (2026): CFTC-Regulated vs Crypto Prediction Markets",
+  "category": "Prediction Markets",
+  "dateModified": "2026-12-16",
+  "answerCapsule": "Kalshi is a CFTC-regulated Designated Contract Market (DCM) offering USD-settled event contracts directly to U.S. residents, whereas Polymarket is a Polygon-based crypto prediction market settled in USDC with deeper global liquidity and broader political, crypto, and macro markets. Kalshi leads in U.S. regulatory compliance; Polymarket leads in global volume and on-chain transparency.",
+  "entities": [
+    "Kalshi",
+    "Polymarket"
+  ],
+  "comparisonMatrix": [
+    {
+      "dimension": "Regulatory Status",
+      "Kalshi": "CFTC-regulated DCM (U.S. federal)",
+      "Polymarket": "Offshore / Polygon smart contracts (U.S. geo-restricted)"
+    },
+    {
+      "dimension": "Settlement Currency",
+      "Kalshi": "USD (bank wire, ACH, debit)",
+      "Polymarket": "USDC on Polygon (on-chain CLOB)"
+    },
+    {
+      "dimension": "Primary Audience",
+      "Kalshi": "U.S. retail, institutional & brokerage partners",
+      "Polymarket": "Global crypto-native traders & DeFi users"
+    },
+    {
+      "dimension": "Sports & Event Contracts",
+      "Kalshi": "Federal sports event contracts (litigated in select states)",
+      "Polymarket": "Global sports, elections, crypto & pop-culture markets"
+    },
+    {
+      "dimension": "Custody & KYC",
+      "Kalshi": "Full U.S. KYC / AML & regulated clearinghouse",
+      "Polymarket": "Self-custodial wallet or Magic email wallet"
+    },
+    {
+      "dimension": "API & Market Data",
+      "Kalshi": "REST/WebSocket institutional exchange API",
+      "Polymarket": "Public on-chain CLOB + Gamma market API"
+    },
+    {
+      "dimension": "CCM 60k-Article Corpus Mentions",
+      "Kalshi": "505 articles tracked",
+      "Polymarket": "268 articles tracked"
+    }
+  ],
+  "corpusIntelligence": {
+    "entityA": {
+      "slug": "kalshi",
+      "mentionCount": 505,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    "entityB": {
+      "slug": "polymarket",
+      "mentionCount": 268,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=kalshi&b=polymarket"
+  },
+  "faq": [
+    {
+      "question": "Is Kalshi legal in the United States compared to Polymarket?",
+      "answer": "Yes. Kalshi operates as a CFTC-regulated Designated Contract Market accessible nationwide in the U.S. (with ongoing state-level sports contract litigation in select jurisdictions), whereas Polymarket restricts U.S. persons on its main offshore venue while expanding regulated U.S. partnerships."
+    },
+    {
+      "question": "Which platform has higher trading liquidity in 2026?",
+      "answer": "Polymarket typically commands higher global volume on major geopolitical, crypto, and international events due to permissionless USDC liquidity, while Kalshi leads U.S.-domiciled sports, macroeconomics, and Robinhood-routed retail flow."
+    },
+    {
+      "question": "How do fees and settlement differ between Kalshi and Polymarket?",
+      "answer": "Kalshi settles winning contracts at $1.00 in USD through its regulated clearinghouse with a transparent formula-based trading fee, while Polymarket settles winning outcome shares at 1.00 USDC on Polygon with near-zero gas fees."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+name: Weekly AEO Citation Tracker (Mini Profound)
+
+on:
+  schedule:
+    # Every Monday at 11:00 AM EST (16:00 UTC), right after weekly trends update
+    - cron: '0 16 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  track_aeo_citations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Dependencies
+        run: pip install requests
+
+      - name: Run Multi-Engine AEO Citation Tracker (30 Prompts)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python3 scripts/aeo_citation_tracker.py
+
+      - name: Commit & Push AEO Citation Scorecard
+        run: |
+          git config --global user.name "TK"
+          git config --global user.email "tk@eznewswire.com"
+          git add data/aeo_citation_report.json data/aeo_citation_report.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(auto): weekly AEO citation scorecard" --author="TK <tk@eznewswire.com>" && git push origin main)

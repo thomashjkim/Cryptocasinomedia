@@ -1,0 +1,69 @@
+{
+  "url": "https://cryptocasinomedia.com/compare/usdt-vs-usdc-igaming/",
+  "jsonUrl": "https://cryptocasinomedia.com/compare/usdt-vs-usdc-igaming/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/compare/usdt-vs-usdc-igaming/index.md",
+  "slug": "usdt-vs-usdc-igaming",
+  "title": "Tether (USDT) vs Circle (USDC) for iGaming & Crypto Casino Payments (2026)",
+  "category": "Crypto Payments",
+  "dateModified": "2026-12-16",
+  "answerCapsule": "Tether (USDT) accounts for the majority of global offshore crypto casino deposit volume—especially on TRON (TRC-20) and Ethereum—due to unmatched emerging-market liquidity across Asia and LatAm. Circle (USDC) is preferred for U.S.-adjacent, institutional, and regulated Web3 payment rails (Base, Solana, Polygon) due to MiCA compliance and transparent reserve attestations.",
+  "entities": [
+    "Tether (USDT)",
+    "Circle (USDC)"
+  ],
+  "comparisonMatrix": [
+    {
+      "dimension": "iGaming Deposit Share",
+      "Tether (USDT)": "Dominant share of global offshore crypto casino volume",
+      "Circle (USDC)": "Fast-growing share in North America, EU & prediction markets"
+    },
+    {
+      "dimension": "Primary Low-Fee Chains",
+      "Tether (USDT)": "TRON (TRC-20), TON, Solana, Arbitrum, Polygon",
+      "Circle (USDC)": "Solana, Base, Polygon (Polymarket), Arbitrum, Ethereum"
+    },
+    {
+      "dimension": "Regulatory Posture",
+      "Tether (USDT)": "Offshore issuer; expanding U.S. Treasury reserve reporting",
+      "Circle (USDC)": "U.S.-regulated entity; EU MiCA-compliant e-money token"
+    },
+    {
+      "dimension": "Typical Settlement Time",
+      "Tether (USDT)": "3–60 seconds (TRON/Solana/L2)",
+      "Circle (USDC)": "1–30 seconds (Solana/Base/Polygon)"
+    },
+    {
+      "dimension": "Best Use Case",
+      "Tether (USDT)": "Global retail casino deposits & LatAm/APAC player payouts",
+      "Circle (USDC)": "Institutional settlement, prediction markets & EU/U.S. rails"
+    },
+    {
+      "dimension": "CCM 60k-Article Corpus Mentions",
+      "Tether (USDT)": "418 articles tracked",
+      "Circle (USDC)": "270 articles tracked"
+    }
+  ],
+  "corpusIntelligence": {
+    "entityA": {
+      "slug": "tether",
+      "mentionCount": 418,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    "entityB": {
+      "slug": "circle",
+      "mentionCount": 270,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=tether&b=circle"
+  },
+  "faq": [
+    {
+      "question": "Why is USDT more widely used than USDC on crypto casinos?",
+      "answer": "USDT enjoys deeper retail liquidity across Asia, Latin America, and Eastern Europe—particularly over low-fee TRON (TRC-20) rails—making it the default stablecoin deposit option on most international crypto casinos."
+    },
+    {
+      "question": "Where does USDC beat USDT in gaming and betting?",
+      "answer": "USDC dominates regulated institutional settlement, EU MiCA-compliant platforms, and on-chain prediction markets like Polymarket (which settles exclusively in USDC on Polygon)."
+    }
+  ]
+}

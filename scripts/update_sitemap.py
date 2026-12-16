@@ -173,7 +173,14 @@ static_pages = [
     ("https://cryptocasinomedia.com/agent/", "2026-09-15", "weekly", "0.7"),
     ("https://cryptocasinomedia.com/developers/", latest_date, "weekly", "0.9"),
     ("https://cryptocasinomedia.com/companies/", latest_date, "daily", "0.9"),
+    ("https://cryptocasinomedia.com/compare/", latest_date, "weekly", "0.9"),
 ]
+_compare_root = os.path.join(PROJECT_ROOT, "index", "compare")
+if os.path.isdir(_compare_root):
+    for _cslug in sorted(os.listdir(_compare_root)):
+        _cdir = os.path.join(_compare_root, _cslug)
+        if os.path.isdir(_cdir) and os.path.exists(os.path.join(_cdir, "index.html")):
+            static_pages.append((f"https://cryptocasinomedia.com/compare/{_cslug}/", latest_date, "weekly", "0.9"))
 _comp_idx_path = os.path.join(PROJECT_ROOT, "data", "company_entities_index.json")
 if os.path.exists(_comp_idx_path):
     try:

@@ -1,0 +1,69 @@
+{
+  "url": "https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/",
+  "jsonUrl": "https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/index.md",
+  "slug": "draftkings-vs-fanduel",
+  "title": "DraftKings vs FanDuel (2026): U.S. Sportsbook & iGaming Market Intelligence",
+  "category": "Sportsbook",
+  "dateModified": "2026-12-16",
+  "answerCapsule": "FanDuel (Flutter Entertainment) leads U.S. online sports betting GGR share through industry-leading Same Game Parlay (SGP) pricing and higher hold rates, while DraftKings leads in iGaming cross-sell, Jackpocket digital lottery integration, and standalone technology ownership. Together they control roughly 70%+ of regulated U.S. online sports betting handle.",
+  "entities": [
+    "DraftKings",
+    "FanDuel"
+  ],
+  "comparisonMatrix": [
+    {
+      "dimension": "Parent Company",
+      "DraftKings": "DraftKings Inc. (NASDAQ: DKNG)",
+      "FanDuel": "Flutter Entertainment plc (NYSE: FLUT)"
+    },
+    {
+      "dimension": "Core Edge",
+      "DraftKings": "iGaming share, Jackpocket lottery, proprietary tech",
+      "FanDuel": "SGP pricing engine, highest U.S. OSB hold %, brand scale"
+    },
+    {
+      "dimension": "U.S. State Footprint",
+      "DraftKings": "25+ regulated sportsbook states; 5+ iGaming states",
+      "FanDuel": "23+ regulated sportsbook states; 5+ iGaming states"
+    },
+    {
+      "dimension": "Prediction Market Stance",
+      "DraftKings": "Exploring federal event contracts & acquisitions",
+      "FanDuel": "Monitoring CFTC framework alongside Flutter global Betfair tech"
+    },
+    {
+      "dimension": "Payment Rails",
+      "DraftKings": "Debit, ACH, PayPal, Venmo, Apple Pay (regulated fiat)",
+      "FanDuel": "Debit, ACH, PayPal, Venmo, Play+ (regulated fiat)"
+    },
+    {
+      "dimension": "CCM 60k-Article Corpus Mentions",
+      "DraftKings": "363 articles tracked",
+      "FanDuel": "235 articles tracked"
+    }
+  ],
+  "corpusIntelligence": {
+    "entityA": {
+      "slug": "draftkings",
+      "mentionCount": 363,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    "entityB": {
+      "slug": "fanduel",
+      "mentionCount": 235,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=draftkings&b=fanduel"
+  },
+  "faq": [
+    {
+      "question": "Who has higher U.S. market share in 2026: FanDuel or DraftKings?",
+      "answer": "FanDuel consistently leads U.S. online sportsbook revenue share due to superior parlay hold margins, while DraftKings frequently rivals or leads FanDuel in U.S. online casino (iGaming) GGR and total handle in several states."
+    },
+    {
+      "question": "Do DraftKings or FanDuel accept cryptocurrency deposits?",
+      "answer": "No. Because both operate under state-by-state U.S. gaming licenses (NJ DGE, PA PGCB, MI MGCB, NYSGC, etc.), deposits and withdrawals are strictly processed in USD via regulated banking and e-wallet rails."
+    }
+  ]
+}

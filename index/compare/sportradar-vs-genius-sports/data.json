@@ -1,0 +1,69 @@
+{
+  "url": "https://cryptocasinomedia.com/compare/sportradar-vs-genius-sports/",
+  "jsonUrl": "https://cryptocasinomedia.com/compare/sportradar-vs-genius-sports/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/compare/sportradar-vs-genius-sports/index.md",
+  "slug": "sportradar-vs-genius-sports",
+  "title": "Sportradar vs Genius Sports (2026): Official Sports Betting Data & Integrity",
+  "category": "Sports Data B2B",
+  "dateModified": "2026-12-16",
+  "answerCapsule": "Sportradar (NASDAQ: SRAD) is the larger, profitable global sports data leader holding exclusive betting data rights for the NBA, NHL, MLB, UEFA, and ATP, while Genius Sports (NYSE: GENI) holds exclusive NFL official data and English Premier League tracking rights with a strong focus on computer-vision BetVision streaming.",
+  "entities": [
+    "Sportradar",
+    "Genius Sports"
+  ],
+  "comparisonMatrix": [
+    {
+      "dimension": "Flagship League Rights",
+      "Sportradar": "NBA, MLB, NHL, UEFA, ATP, Bundesliga",
+      "Genius Sports": "NFL (exclusive), English Premier League, NCAA"
+    },
+    {
+      "dimension": "Public Ticker",
+      "Sportradar": "NASDAQ: SRAD",
+      "Genius Sports": "NYSE: GENI"
+    },
+    {
+      "dimension": "Core Innovation",
+      "Sportradar": "Managed Trading Services (MTS), 4Sight live overlays",
+      "Genius Sports": "BetVision in-stream betting, Second Spectrum optical tracking"
+    },
+    {
+      "dimension": "Client Footprint",
+      "Sportradar": "800+ sportsbooks & 400+ leagues globally",
+      "Genius Sports": "650+ sportsbooks, media & league partners"
+    },
+    {
+      "dimension": "Integrity Services",
+      "Sportradar": "UFDS global match-fixing monitoring",
+      "Genius Sports": "Genius Sports Integrity & league compliance"
+    },
+    {
+      "dimension": "CCM 60k-Article Corpus Mentions",
+      "Sportradar": "338 articles tracked",
+      "Genius Sports": "138 articles tracked"
+    }
+  ],
+  "corpusIntelligence": {
+    "entityA": {
+      "slug": "sportradar",
+      "mentionCount": 338,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    "entityB": {
+      "slug": "genius-sports",
+      "mentionCount": 138,
+      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
+    },
+    "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=sportradar&b=genius-sports"
+  },
+  "faq": [
+    {
+      "question": "Which company holds official NFL betting data rights?",
+      "answer": "Genius Sports holds the exclusive official NFL play-by-play betting data and Watch & Bet streaming distribution rights, while Sportradar holds exclusive rights for the NBA, MLB, NHL, and ATP."
+    },
+    {
+      "question": "Do crypto sportsbooks use Sportradar or Genius Sports feeds?",
+      "answer": "Major global crypto sportsbooks license official or sub-licensed odds and Managed Trading Services (MTS) feeds from both ecosystems to price live in-play markets accurately."
+    }
+  ]
+}
