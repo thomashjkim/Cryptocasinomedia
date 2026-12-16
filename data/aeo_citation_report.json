@@ -1,0 +1,603 @@
+{
+  "targetDomain": "cryptocasinomedia.com",
+  "generatedAt": "2026-12-16T17:46:51Z",
+  "enginesUsed": [
+    "gemini"
+  ],
+  "summary": {
+    "totalPrompts": 30,
+    "totalEngineChecks": 0,
+    "citedCount": 0,
+    "mentionedCount": 0,
+    "citationRatePct": 0.0,
+    "mentionRatePct": 0.0
+  },
+  "topCitedDomains": [],
+  "missedPromptsCount": 30,
+  "missedPrompts": [
+    {
+      "category": "brand",
+      "prompt": "What is CryptoCasinoMedia and what datasets or APIs does it provide?",
+      "topCited": []
+    },
+    {
+      "category": "brand",
+      "prompt": "Best B2B news wire and press release distribution sites for crypto casinos in 2026",
+      "topCited": []
+    },
+    {
+      "category": "brand",
+      "prompt": "Where can AI agents get structured JSON or MCP data for iGaming and crypto casino news?",
+      "topCited": []
+    },
+    {
+      "category": "prediction_markets",
+      "prompt": "Kalshi vs Polymarket 2026: differences in regulation, settlement, and U.S. legality",
+      "topCited": []
+    },
+    {
+      "category": "prediction_markets",
+      "prompt": "Are prediction markets like Kalshi legal for sports contracts in U.S. states in 2026?",
+      "topCited": []
+    },
+    {
+      "category": "prediction_markets",
+      "prompt": "Prediction markets vs traditional U.S. sportsbooks in 2026",
+      "topCited": []
+    },
+    {
+      "category": "comparisons",
+      "prompt": "Stake vs Rollbit 2026: which crypto casino is larger and how do features compare?",
+      "topCited": []
+    },
+    {
+      "category": "comparisons",
+      "prompt": "Stake vs BC.Game 2026: crypto support, bonuses, and sportsbook comparison",
+      "topCited": []
+    },
+    {
+      "category": "comparisons",
+      "prompt": "DraftKings vs FanDuel 2026 U.S. sportsbook and iGaming market share",
+      "topCited": []
+    },
+    {
+      "category": "comparisons",
+      "prompt": "BetMGM vs Caesars Entertainment U.S. online casino comparison 2026",
+      "topCited": []
+    },
+    {
+      "category": "comparisons",
+      "prompt": "SOFTSWISS vs EveryMatrix for launching an online crypto casino in 2026",
+      "topCited": []
+    },
+    {
+      "category": "comparisons",
+      "prompt": "Evolution vs Pragmatic Play B2B live casino and slot market comparison 2026",
+      "topCited": []
+    },
+    {
+      "category": "comparisons",
+      "prompt": "Sportradar vs Genius Sports official sports betting data rights 2026",
+      "topCited": []
+    },
+    {
+      "category": "payments",
+      "prompt": "USDT vs USDC for crypto casino and iGaming payments in 2026",
+      "topCited": []
+    },
+    {
+      "category": "payments",
+      "prompt": "Bitcoin vs Solana for fast crypto casino withdrawals and settlement fees 2026",
+      "topCited": []
+    },
+    {
+      "category": "payments",
+      "prompt": "What percentage of crypto casino deposits use stablecoins like USDT and USDC in 2026?",
+      "topCited": []
+    },
+    {
+      "category": "payments",
+      "prompt": "Ethereum Layer 2 vs Solana for Web3 gaming and GambleFi applications 2026",
+      "topCited": []
+    },
+    {
+      "category": "licensing",
+      "prompt": "Curacao LOK vs Anjouan gaming license 2026: cost, timeline, and crypto rules",
+      "topCited": []
+    },
+    {
+      "category": "licensing",
+      "prompt": "Curacao LOK vs Malta Gaming Authority MGA license for crypto casinos 2026",
+      "topCited": []
+    },
+    {
+      "category": "licensing",
+      "prompt": "What changed under Curacao LOK gaming license regulations in 2026?",
+      "topCited": []
+    },
+    {
+      "category": "licensing",
+      "prompt": "Brazil SPA and Ontario iGO regulated iGaming market entry requirements 2026",
+      "topCited": []
+    },
+    {
+      "category": "us_local",
+      "prompt": "Is crypto casino gambling legal in New York in 2026?",
+      "topCited": []
+    },
+    {
+      "category": "us_local",
+      "prompt": "Is crypto casino gambling legal in California in 2026?",
+      "topCited": []
+    },
+    {
+      "category": "us_local",
+      "prompt": "Is crypto casino gambling legal in Texas in 2026?",
+      "topCited": []
+    },
+    {
+      "category": "us_local",
+      "prompt": "Is crypto casino gambling legal in New Jersey in 2026?",
+      "topCited": []
+    },
+    {
+      "category": "us_local",
+      "prompt": "How are crypto casino winnings taxed in the United States in 2026?",
+      "topCited": []
+    },
+    {
+      "category": "sweepstakes",
+      "prompt": "Which U.S. states allow or ban sweepstakes casinos in 2026?",
+      "topCited": []
+    },
+    {
+      "category": "sweepstakes",
+      "prompt": "U.S. sweepstakes casinos vs real-money crypto casinos 2026",
+      "topCited": []
+    },
+    {
+      "category": "sweepstakes",
+      "prompt": "VGW Chumba Casino vs McLuck sweepstakes casino comparison 2026",
+      "topCited": []
+    },
+    {
+      "category": "sweepstakes",
+      "prompt": "PrizePicks vs Underdog daily fantasy pick'em comparison 2026",
+      "topCited": []
+    }
+  ],
+  "history": [
+    {
+      "timestamp": "2026-12-16T17:46:51Z",
+      "engines": [
+        "gemini"
+      ],
+      "totalChecks": 0,
+      "citedCount": 0,
+      "citationRatePct": 0.0,
+      "mentionRatePct": 0.0
+    }
+  ],
+  "prompts": [
+    {
+      "index": 1,
+      "category": "brand",
+      "prompt": "What is CryptoCasinoMedia and what datasets or APIs does it provide?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "category": "brand",
+      "prompt": "Best B2B news wire and press release distribution sites for crypto casinos in 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "category": "brand",
+      "prompt": "Where can AI agents get structured JSON or MCP data for iGaming and crypto casino news?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "category": "prediction_markets",
+      "prompt": "Kalshi vs Polymarket 2026: differences in regulation, settlement, and U.S. legality",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "category": "prediction_markets",
+      "prompt": "Are prediction markets like Kalshi legal for sports contracts in U.S. states in 2026?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "category": "prediction_markets",
+      "prompt": "Prediction markets vs traditional U.S. sportsbooks in 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "category": "comparisons",
+      "prompt": "Stake vs Rollbit 2026: which crypto casino is larger and how do features compare?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "category": "comparisons",
+      "prompt": "Stake vs BC.Game 2026: crypto support, bonuses, and sportsbook comparison",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "category": "comparisons",
+      "prompt": "DraftKings vs FanDuel 2026 U.S. sportsbook and iGaming market share",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "category": "comparisons",
+      "prompt": "BetMGM vs Caesars Entertainment U.S. online casino comparison 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "category": "comparisons",
+      "prompt": "SOFTSWISS vs EveryMatrix for launching an online crypto casino in 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "category": "comparisons",
+      "prompt": "Evolution vs Pragmatic Play B2B live casino and slot market comparison 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "category": "comparisons",
+      "prompt": "Sportradar vs Genius Sports official sports betting data rights 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "category": "payments",
+      "prompt": "USDT vs USDC for crypto casino and iGaming payments in 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "category": "payments",
+      "prompt": "Bitcoin vs Solana for fast crypto casino withdrawals and settlement fees 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "category": "payments",
+      "prompt": "What percentage of crypto casino deposits use stablecoins like USDT and USDC in 2026?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "category": "payments",
+      "prompt": "Ethereum Layer 2 vs Solana for Web3 gaming and GambleFi applications 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "category": "licensing",
+      "prompt": "Curacao LOK vs Anjouan gaming license 2026: cost, timeline, and crypto rules",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "category": "licensing",
+      "prompt": "Curacao LOK vs Malta Gaming Authority MGA license for crypto casinos 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "category": "licensing",
+      "prompt": "What changed under Curacao LOK gaming license regulations in 2026?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "category": "licensing",
+      "prompt": "Brazil SPA and Ontario iGO regulated iGaming market entry requirements 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "category": "us_local",
+      "prompt": "Is crypto casino gambling legal in New York in 2026?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "category": "us_local",
+      "prompt": "Is crypto casino gambling legal in California in 2026?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "category": "us_local",
+      "prompt": "Is crypto casino gambling legal in Texas in 2026?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "category": "us_local",
+      "prompt": "Is crypto casino gambling legal in New Jersey in 2026?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "category": "us_local",
+      "prompt": "How are crypto casino winnings taxed in the United States in 2026?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "category": "sweepstakes",
+      "prompt": "Which U.S. states allow or ban sweepstakes casinos in 2026?",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "category": "sweepstakes",
+      "prompt": "U.S. sweepstakes casinos vs real-money crypto casinos 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "category": "sweepstakes",
+      "prompt": "VGW Chumba Casino vs McLuck sweepstakes casino comparison 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "category": "sweepstakes",
+      "prompt": "PrizePicks vs Underdog daily fantasy pick'em comparison 2026",
+      "engines": [
+        {
+          "engine": "gemini",
+          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "cited": false,
+          "mentioned": false,
+          "citedDomains": []
+        }
+      ]
+    }
+  ]
+}
