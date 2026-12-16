@@ -82,10 +82,17 @@ def extract_domain(url):
 
 
 def resolve_gemini_model(api_key):
-    """Auto-select the latest available Gemini Flash model via x-goog-api-key header."""
+    """Auto-select the newest working Gemini Flash model with Google Search grounding."""
     override = os.environ.get("GEMINI_MODEL", "").strip()
     if override:
         return override
+    candidates = [
+        "gemini-3.5-flash",
+        "gemini-3.0-flash",
+        "gemini-flash-latest",
+        "gemini-2.5-flash",
+        "gemini-2.0-flash",
+    ]
     try:
         r = requests.get(
             "https://generativelanguage.googleapis.com/v1beta/models",
@@ -93,20 +100,39 @@ def resolve_gemini_model(api_key):
             timeout=15,
         )
         if r.status_code == 200:
-            models = [
+            avail = [
                 m.get("name", "").replace("models/", "")
                 for m in r.json().get("models", [])
                 if "generateContent" in (m.get("supportedGenerationMethods") or [])
+                and "flash" in m.get("name", "")
+                and "lite" not in m.get("name", "")
+                and "tts" not in m.get("name", "")
+                and "image" not in m.get("name", "")
+                and "audio" not in m.get("name", "")
             ]
-            for preferred in ("gemini-2.5-flash", "gemini-3.5-flash", "gemini-3.0-flash", "gemini-2.0-flash", "gemini-flash-latest"):
-                if preferred in models:
-                    return preferred
-            flash_models = [m for m in models if "flash" in m and "lite" not in m and "exp" not in m]
-            if flash_models:
-                return sorted(flash_models)[-1]
+            for m in sorted(avail, reverse=True):
+                if m not in candidates:
+                    candidates.append(m)
     except Exception:
         pass
-    return "gemini-2.0-flash"
+
+    for model in candidates:
+        try:
+            probe = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+                json={
+                    "contents": [{"parts": [{"text": "Reply OK"}]}],
+                    "tools": [{"google_search": {}}],
+                    "generationConfig": {"maxOutputTokens": 16},
+                },
+                timeout=20,
+            )
+            if probe.status_code == 200:
+                return model
+        except Exception:
+            continue
+    return "gemini-flash-latest"
 
 
 _CACHED_GEMINI_MODEL = None
