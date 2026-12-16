@@ -15,6 +15,7 @@ Browse the latest crypto casino press releases and iGaming industry announcement
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Press Releases**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [crypto casinos | Dec 16, 2026• Formula Spin Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win The latest release from Formula Spin combines Christmas familiarity with coin-collection mechanics, four jackpots, and a dedicated bonus feature.](https://cryptocasinomedia.com/press-releases/formula-spin-santa-hyper-coin-hold-to-win-2026/)
 - [payments | Dec 16, 2026• PR Newswire / Industry Newsroom KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026 Today, KeyBank (NYSE: KEY) announced it ranked among the top 20 lenders nationally for total approved loans by the Small Business...](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)
 - [sportsbook | Dec 16, 2026• PR Newswire / Industry Newsroom ACR Poker's Sunday Recap Highlights 3,137 Mini OSS Main Event Entries The latest Sunday Recap from ACR Poker covers a weekend that brought the $500,000 guaranteed Mini Online Super Series Main Event to 3,137...](https://cryptocasinomedia.com/press-releases/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026/)
 - [payments | Dec 16, 2026• PR Newswire / Industry Newsroom Royal Bank of Canada completes acquisition of Yarra Capital Management /CNW/ -- Royal Bank of Canada (RBC) (TSX:RY) (NYSE:RY) today announced it has completed the acquisition of Yarra Capital Management Limited (Yarra), an...](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/)
@@ -35,8 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Press Releases**. This a
 - [payments | Dec 10, 2026• PR Newswire / Industry Newsroom Equitable Bank increases prime rate Equitable Bank today announced it is increasing its prime lending rate by 25 basis points to 4.95% from 4.70%. Equitable Bank's wholly owned...](https://cryptocasinomedia.com/press-releases/equitable-bank-increases-prime-rate-2026/)
 - [payments | Dec 10, 2026• PR Newswire / Industry Newsroom M&T Bank Increases Prime Rate Effective Thursday, December 10, 2026, M&T Bank Corporation ("M&T") (NYSE: MTB) will increase its prime lending rate from 7.00% to 7.25%. About...](https://cryptocasinomedia.com/press-releases/mampt-bank-increases-prime-rate-2026/)
 - [press releases | Dec 09, 2026• PR Newswire / Industry Newsroom ACR Poker Pro Alex Foxen Takes Second in $250,000 WSOP Paradise Pro-Am ACR Poker Pro Alex Foxen finished second to Christoph Vogelsang in the $250,000 World Series of Poker Pro-Am at Baha Mar in Nassau, Bahamas....](https://cryptocasinomedia.com/press-releases/acr-poker-pro-alex-foxen-takes-second-in-250000-wsop-paradise-pro-am-2026/)
-- [sportsbook | Dec 09, 2026• PR Newswire / Million MOSS Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two ACR Poker's $4 million GTD Mini Online Super Series (MOSS) entered its second week on December 6, with large fields in two lower-buy-in...](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4-million-moss-enters-week-two-2026/)
-Showing page 1 of 3002 (**60026**releases)
+Showing page 1 of 3002 (**60027**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+crypto casinos | Dec 16, 2026• Formula Spin
+
+#### [Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win](https://cryptocasinomedia.com/press-releases/formula-spin-santa-hyper-coin-hold-to-win-2026/)
+
+02
 crypto casinos | Dec 10, 2026• Ludivion
 
 #### [One crypto casino, two modes: Ludivion splits the lobby for gamblers and gamers](https://cryptocasinomedia.com/press-releases/ludivion-one-crypto-casino-two-modes-gamblers-gamers-2026/)
 
-02
+03
 crypto casinos | Dec 07, 2026• Formula Spin / Alea
 
 #### [Formula Spin Signs Partnership with Alea](https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/)
 
-03
+04
 crypto casinos | Nov 04, 2026• PR Newswire / SOFTSWISS Newsroom
 
 #### [SOFTSWISS Releases 2026 iGaming Trends Report: Crypto Casino Market Maturation, AI Personalization, and Stricter Global Regulatory Frameworks](https://cryptocasinomedia.com/press-releases/softswiss-2026-igaming-trends-report-shows-crypto-adoption-and-regulatory-maturation-2026/)
 
-04
+05
 sportsbook | Nov 04, 2026• PR Newswire / DATA.BET Corporate Communications
 
 #### [DATA.BET 2026 Sportsbook Report: Tier-2 Sports and Esports Wagering Drive 34% Surge in Digital Asset Cashier Turnover](https://cryptocasinomedia.com/press-releases/databet-2026-sportsbook-report-highlights-rapid-expansion-esports-crypto-settlements-2026/)
-
-05
-crypto casinos | Nov 04, 2026• PR Newswire / Casino.TG Media Relations
-
-#### [Casino.TG Launches Native Telegram Web3 Casino App Featuring Zero-KYC Micro-Wagering and Instant TON Blockchain Payouts](https://cryptocasinomedia.com/press-releases/casinotg-launches-next-gen-telegram-crypto-casino-app-instant-ton-settlements-2026/)

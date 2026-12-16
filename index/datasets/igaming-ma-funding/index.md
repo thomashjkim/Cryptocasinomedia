@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/index.md
 
-> Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 60,026 indexed articles.
+> Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 60,027 indexed articles.
 
 DATASET 08 · CORPORATE DEAL FLOW
 
 ## iGaming & Crypto Casino M&A & Funding Index (2026)
 
-Commercial announcement frequency across M&A, venture funding, earnings, IPOs, and B2B partnerships in 60,026 indexed articles.
+Commercial announcement frequency across M&A, venture funding, earnings, IPOs, and B2B partnerships in 60,027 indexed articles.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/igaming-ma-funding/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.csv)
 

@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md
 
-> Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 60,026 B2B articles.
+> Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 60,027 B2B articles.
 
 DATASET 03 · PAYMENTS & SETTLEMENT
 
 ## Crypto Payment Rails & Stablecoin Adoption (2026)
 
-Observed keyword and technology mention rates across all 60,026 indexed articles and the Payments vertical.
+Observed keyword and technology mention rates across all 60,027 indexed articles and the Payments vertical.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv)
 

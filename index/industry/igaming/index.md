@@ -39,11 +39,11 @@ Operator obligations to detect and protect problem gamblers, including self-excl
 
 ### Latest Coverage
 
+- [crypto-casinos — Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win](https://cryptocasinomedia.com/press-releases/formula-spin-santa-hyper-coin-hold-to-win-2026/)
 - [payments — KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)
 - [sportsbook — ACR Poker's Sunday Recap Highlights 3,137 Mini OSS Main Event Entries](https://cryptocasinomedia.com/press-releases/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026/)
 - [payments — Royal Bank of Canada completes acquisition of Yarra Capital Management](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/)
 - [payments — Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions](https://cryptocasinomedia.com/press-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-commu-2026/)
-- [payments — Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
 
 #### Industry Facts
 

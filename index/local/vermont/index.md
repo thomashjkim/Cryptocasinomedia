@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile only under 31 V.S.A. § 1301)
 - **Sweepstakes**: Available (Standard promotional rules under 13 V.S.A. § 2141)
 - **Regulator**: Vermont Department of Liquor and Lottery (DLL) (31 V.S.A. § 1301 et seq.; 13 V.S.A. § 2141; 9 V.S.A. § 2453)
-- **Matched Press Releases in 60,026-Article Corpus**: 34
+- **Matched Press Releases in 60,027-Article Corpus**: 34
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/vermont/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/vermont/)
 

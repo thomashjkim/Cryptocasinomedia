@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Tribal retail on sovereign lands under tribal-state gaming compacts; mobile unauthorized)
 - **Sweepstakes**: Available (Standard promotional sweepstakes under NMSA § 30-19-1)
 - **Regulator**: New Mexico Gaming Control Board (NMGCB) (NMSA § 60-2E-1 et seq.; NMSA § 30-19-1 et seq.)
-- **Matched Press Releases in 60,026-Article Corpus**: 52
+- **Matched Press Releases in 60,027-Article Corpus**: 52
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/new-mexico/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/new-mexico/)
 

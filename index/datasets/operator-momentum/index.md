@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/index.md
 
-> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 60,026 articles.
+> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 60,027 articles.
 
 DATASET 04 · ENTITY VELOCITY
 
 ## Operator & Supplier Coverage Momentum (2026)
 
-Tracked headline & editorial mention frequency across 60,026 indexed iGaming, crypto casino, and prediction market releases.
+Tracked headline & editorial mention frequency across 60,027 indexed iGaming, crypto casino, and prediction market releases.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/operator-momentum/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/operator-momentum/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/operator-momentum/data.csv)
 

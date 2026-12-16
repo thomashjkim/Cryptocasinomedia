@@ -30,7 +30,13 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (51401)
+### Articles & Coverage (51402)
+
+crypto casinos • Source: Formula Spin • Dec 16, 2026
+
+#### [Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win](https://cryptocasinomedia.com/press-releases/formula-spin-santa-hyper-coin-hold-to-win-2026/)
+
+The latest release from Formula Spin combines Christmas familiarity with coin-collection mechanics, four jackpots, and a dedicated bonus feature.
 
 payments • Source: PR Newswire / Industry Newsroom • Dec 16, 2026
 

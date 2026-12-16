@@ -11,11 +11,11 @@ DATASET 02 · REGULATORY COMPLIANCE
 
 ## US 51-State & Global Regulatory Index (2026)
 
-Regulatory signal density across 60,026 indexed articles combined with CryptoCasinoMedia's 51-jurisdiction US legal tracker.
+Regulatory signal density across 60,027 indexed articles combined with CryptoCasinoMedia's 51-jurisdiction US legal tracker.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/us-global-regulation/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/us-global-regulation/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv)
 
-### Regulatory Coverage & Mentions (60,026 Articles)
+### Regulatory Coverage & Mentions (60,027 Articles)
 
 | Jurisdiction / Framework | Article Mentions | Share of Corpus (%) |
 | --- | --- | --- |

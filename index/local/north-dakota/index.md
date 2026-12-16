@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Tribal retail only; statewide mobile unauthorized)
 - **Sweepstakes**: Available (Standard promotional rules under N.D.C.C. § 12.1-28-01)
 - **Regulator**: Office of Attorney General - Gaming Division (N.D.C.C. § 53-06.1 et seq.; N.D.C.C. § 12.1-28-01)
-- **Matched Press Releases in 60,026-Article Corpus**: 30
+- **Matched Press Releases in 60,027-Article Corpus**: 30
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/north-dakota/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/north-dakota/)
 
