@@ -1,13 +1,23 @@
-# Operator & Supplier Coverage Momentum (2026)
+# Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia
 
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/operator-momentum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
-- **CSV Download**: https://cryptocasinomedia.com/datasets/operator-momentum/data.csv
-- **Sample Size**: 60,026 indexed B2B articles (updated 2026-12-16T14:44:07Z)
+- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/index.md
 
-| Rank | Entity | Article Mentions | Corpus Share (%) |
+> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 60,026 articles.
+
+DATASET 04 · ENTITY VELOCITY
+
+## Operator & Supplier Coverage Momentum (2026)
+
+Tracked headline & editorial mention frequency across 60,026 indexed iGaming, crypto casino, and prediction market releases.
+
+[JSON (data.json)](https://cryptocasinomedia.com/datasets/operator-momentum/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/operator-momentum/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/operator-momentum/data.csv)
+
+| Rank | Operator / Platform / Supplier | Article Mentions | Corpus Share (%) |
 | --- | --- | --- | --- |
-| 1 | Stake | 1101 | 1.83% |
+| 1 | Stake | 1,101 | 1.83% |
 | 2 | Coinbase | 972 | 1.62% |
 | 3 | Kalshi | 674 | 1.12% |
 | 4 | Evolution | 597 | 0.99% |

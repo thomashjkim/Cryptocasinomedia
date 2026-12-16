@@ -32,21 +32,21 @@ regulation | Nov 30, 2026• CDC Gaming
 #### [California: Seven tribes form Cahuilla Tribal Coalition](https://cryptocasinomedia.com/press-releases/california-seven-tribes-form-cahuilla-tribal-coalition-2026/)
 
 02
+regulation | Nov 30, 2026• DailyCoin
+
+#### [HBAR Touches Staking Record. Activity Climbs High](https://cryptocasinomedia.com/press-releases/hbar-touches-staking-record-activity-climbs-high-2026/)
+
+03
 regulation | Nov 30, 2026• CDC Gaming
 
 #### [Nevada gaming revenue mixed as convention attendance drives October visitation](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/)
 
-03
+04
 regulation | Nov 29, 2026• CryptoSlate
 
 #### [A 27-billion-parameter AI model runs faster on some PCs without a graphics card](https://cryptocasinomedia.com/press-releases/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-car-2026/)
 
-04
+05
 regulation | Nov 29, 2026• CryptoPotato
 
 #### [EU Targets €50B Fund for AI and Quantum to Close Gap With US and China](https://cryptocasinomedia.com/press-releases/eu-targets-50b-fund-for-ai-and-quantum-to-close-gap-with-us-and-china-2026/)
-
-05
-regulation | Nov 29, 2026• CryptoSlate
-
-#### [European banks are buying protection against loan losses from investors they also lend money to](https://cryptocasinomedia.com/press-releases/european-banks-are-buying-protection-against-loan-losses-from-investors-they-a-2026/)
