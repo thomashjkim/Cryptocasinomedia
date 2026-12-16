@@ -7,6 +7,58 @@ const DATA_DIR = path.join(process.cwd(), "data");
 let articleMap = null;
 let categoryTotals = null;
 let entityIndexCache = null;
+let trendsIndexCache = null;
+
+const COMPARE_HUBS_BY_ENTITY = {
+  kalshi: { slug: "kalshi-vs-polymarket", title: "Kalshi vs Polymarket (2026)" },
+  polymarket: { slug: "kalshi-vs-polymarket", title: "Kalshi vs Polymarket (2026)" },
+  stake: { slug: "stake-vs-rollbit", title: "Stake vs Rollbit (2026)" },
+  rollbit: { slug: "stake-vs-rollbit", title: "Stake vs Rollbit (2026)" },
+  "bc-game": { slug: "stake-vs-bc-game", title: "Stake vs BC.Game (2026)" },
+  roobet: { slug: "stake-vs-roobet", title: "Stake vs Roobet (2026)" },
+  draftkings: { slug: "draftkings-vs-fanduel", title: "DraftKings vs FanDuel (2026)" },
+  fanduel: { slug: "draftkings-vs-fanduel", title: "DraftKings vs FanDuel (2026)" },
+  betmgm: { slug: "betmgm-vs-caesars", title: "BetMGM vs Caesars (2026)" },
+  "caesars-entertainment": { slug: "betmgm-vs-caesars", title: "BetMGM vs Caesars (2026)" },
+  softswiss: { slug: "softswiss-vs-everymatrix", title: "SOFTSWISS vs EveryMatrix (2026)" },
+  everymatrix: { slug: "softswiss-vs-everymatrix", title: "SOFTSWISS vs EveryMatrix (2026)" },
+  evolution: { slug: "evolution-vs-pragmatic-play", title: "Evolution vs Pragmatic Play (2026)" },
+  "pragmatic-play": { slug: "evolution-vs-pragmatic-play", title: "Evolution vs Pragmatic Play (2026)" },
+  sportradar: { slug: "sportradar-vs-genius-sports", title: "Sportradar vs Genius Sports (2026)" },
+  "genius-sports": { slug: "sportradar-vs-genius-sports", title: "Sportradar vs Genius Sports (2026)" },
+  kambi: { slug: "kambi-vs-betconstruct", title: "Kambi vs BetConstruct (2026)" },
+  betconstruct: { slug: "kambi-vs-betconstruct", title: "Kambi vs BetConstruct (2026)" },
+  tether: { slug: "usdt-vs-usdc-igaming", title: "Tether (USDT) vs Circle (USDC) for iGaming (2026)" },
+  circle: { slug: "usdt-vs-usdc-igaming", title: "Tether (USDT) vs Circle (USDC) for iGaming (2026)" },
+  bitcoin: { slug: "bitcoin-vs-solana-crypto-casinos", title: "Bitcoin (BTC) vs Solana (SOL) for Crypto Casinos (2026)" },
+  solana: { slug: "bitcoin-vs-solana-crypto-casinos", title: "Bitcoin (BTC) vs Solana (SOL) for Crypto Casinos (2026)" },
+  ethereum: { slug: "ethereum-vs-solana-web3-gaming", title: "Ethereum (ETH) vs Solana (SOL) for Web3 Gaming (2026)" },
+  prizepicks: { slug: "prizepicks-vs-underdog", title: "PrizePicks vs Underdog (2026)" },
+  "underdog-fantasy": { slug: "prizepicks-vs-underdog", title: "PrizePicks vs Underdog (2026)" },
+  "vgw-holdings": { slug: "vgw-chumba-vs-mcluck", title: "VGW (Chumba) vs McLuck (2026)" },
+  "b2services-mcluck": { slug: "vgw-chumba-vs-mcluck", title: "VGW (Chumba) vs McLuck (2026)" },
+};
+
+const COMPARE_HUBS_BY_CATEGORY = {
+  "crypto-casinos": { slug: "stake-vs-rollbit", title: "Stake vs Rollbit (2026)" },
+  sportsbook: { slug: "prediction-markets-vs-sportsbooks", title: "Prediction Markets vs Sportsbooks (2026)" },
+  regulation: { slug: "curacao-vs-anjouan-crypto-license", title: "Curacao LOK vs Anjouan Gaming License (2026)" },
+  payments: { slug: "usdt-vs-usdc-igaming", title: "Tether (USDT) vs Circle (USDC) for iGaming (2026)" },
+  sweepstakes: { slug: "sweepstakes-vs-real-money-crypto-casinos", title: "U.S. Sweepstakes vs Real-Money Crypto Casinos (2026)" },
+};
+
+function loadTrendsIndex() {
+  if (trendsIndexCache) return trendsIndexCache;
+  const fp = path.join(DATA_DIR, "google_trends_12w.json");
+  try {
+    if (fs.existsSync(fp)) {
+      trendsIndexCache = JSON.parse(fs.readFileSync(fp, "utf8"));
+      return trendsIndexCache;
+    }
+  } catch (_) {}
+  trendsIndexCache = { updatedAt: null, verifiedDate: null, usBenchmark12W: [], states: {} };
+  return trendsIndexCache;
+}
 
 function loadArticleMap() {
   if (articleMap) return articleMap;
@@ -104,8 +156,68 @@ function buildInformationGain(article, map, regionalCoverage = []) {
   }
 
   const keyFigures = extractKeyFigures(article);
-  const pubDate = (article.publishedAt || "").slice(0, 10) || "2026";
+  const pubIso = article.publishedAt || "2026-01-01T00:00:00Z";
+  const pubDate = pubIso.slice(0, 10) || "2026";
   const sourceName = article.sourceName || article.company || "Wire Archive";
+  const trends = loadTrendsIndex();
+
+  // Match relevant /compare/ hubs from matched entities or category
+  const relatedComparisons = [];
+  const seenComp = new Set();
+  for (const e of matchedEntities) {
+    const ch = COMPARE_HUBS_BY_ENTITY[e.slug];
+    if (ch && !seenComp.has(ch.slug)) {
+      seenComp.add(ch.slug);
+      relatedComparisons.push({
+        slug: ch.slug,
+        title: ch.title,
+        url: `https://cryptocasinomedia.com/compare/${ch.slug}/`,
+        jsonUrl: `https://cryptocasinomedia.com/compare/${ch.slug}/data.json`,
+        mdUrl: `https://cryptocasinomedia.com/compare/${ch.slug}/index.md`,
+      });
+      if (relatedComparisons.length >= 2) break;
+    }
+  }
+  if (relatedComparisons.length === 0 && COMPARE_HUBS_BY_CATEGORY[cat]) {
+    const ch = COMPARE_HUBS_BY_CATEGORY[cat];
+    relatedComparisons.push({
+      slug: ch.slug,
+      title: ch.title,
+      url: `https://cryptocasinomedia.com/compare/${ch.slug}/`,
+      jsonUrl: `https://cryptocasinomedia.com/compare/${ch.slug}/data.json`,
+      mdUrl: `https://cryptocasinomedia.com/compare/${ch.slug}/index.md`,
+    });
+  }
+
+  // Attach live Google Trends signal for matched state (or US benchmark)
+  let liveTrendSignal = null;
+  const usBenchArr = Array.isArray(trends.usBenchmark12W) ? trends.usBenchmark12W : [];
+  const usLatest = usBenchArr.length ? usBenchArr[usBenchArr.length - 1] : null;
+  if (regionalCoverage.length > 0 && trends.states) {
+    const st = regionalCoverage[0];
+    const stSlug = String(st.localUrl || "").replace(/^.*\/local\/([^/]+)\/.*$/, "$1");
+    const stTrend = trends.states[stSlug];
+    if (stTrend) {
+      liveTrendSignal = {
+        market: st.stateName,
+        stateCode: st.stateCode,
+        latestScore: stTrend.latestScore,
+        avgScore12W: stTrend.avgScore,
+        usBenchmark: usLatest,
+        verifiedDate: trends.verifiedDate,
+      };
+    }
+  }
+  if (!liveTrendSignal && usLatest !== null) {
+    liveTrendSignal = {
+      market: "United States",
+      stateCode: "US",
+      latestScore: usLatest,
+      avgScore12W: Math.round((usBenchArr.reduce((a, b) => a + b, 0) / usBenchArr.length) * 10) / 10,
+      usBenchmark: usLatest,
+      verifiedDate: trends.verifiedDate,
+    };
+  }
 
   const contextParts = [
     `Part of CryptoCasinoMedia's ${totalCorpus.toLocaleString("en-US")}-article B2B database (${catCount.toLocaleString("en-US")} indexed ${cat} releases).`,
@@ -123,9 +235,15 @@ function buildInformationGain(article, map, regionalCoverage = []) {
       `US market context (${st.stateName}): Online Casino ${st.onlineCasinoStatus || "Tracked"}, Sportsbook ${st.sportsBettingStatus || "Tracked"}, Sweepstakes ${st.sweepstakesStatus || "Tracked"}.`
     );
   }
+  if (liveTrendSignal && liveTrendSignal.verifiedDate) {
+    contextParts.push(
+      `Live Google Trends attention (${liveTrendSignal.market}, verified ${liveTrendSignal.verifiedDate}): ${liveTrendSignal.latestScore}/100 (12-week avg ${liveTrendSignal.avgScore12W}/100).`
+    );
+  }
   const corpusContext = contextParts.join(" ");
 
-  // Fast bounded scan for up to 3 related articles in our first-party corpus
+  // Bounded scan separating NEWER follow-up developments (published AFTER this article) from general related coverage
+  const subsequentDevelopments = [];
   const relatedCoverage = [];
   const primaryEntityRx = matchedEntities[0]
     ? entityIndex.entities.find((e) => e.slug === matchedEntities[0].slug)?._rx
@@ -138,19 +256,51 @@ function buildInformationGain(article, map, regionalCoverage = []) {
       ? primaryEntityRx.test(`${item.title || ""} ${item.company || ""}`)
       : (item.primaryCategory || "press-releases") === cat;
     if (isMatch) {
-      relatedCoverage.push({
+      const itemIso = item.publishedAt || "";
+      const entry = {
         slug: s,
         title: item.title,
-        publishedAt: (item.publishedAt || "").slice(0, 10),
+        publishedAt: itemIso.slice(0, 10),
+        _iso: itemIso,
         category: item.primaryCategory || "press-releases",
         url: `https://cryptocasinomedia.com/press-releases/${s}/`,
         jsonUrl: `https://cryptocasinomedia.com/press-releases/${s}/data.json`,
         mdUrl: `https://cryptocasinomedia.com/press-releases/${s}/index.md`,
-      });
-      if (relatedCoverage.length >= 3) break;
+      };
+      if (itemIso && itemIso > pubIso) {
+        subsequentDevelopments.push(entry);
+      } else if (relatedCoverage.length < 3) {
+        relatedCoverage.push(entry);
+      }
+      if (subsequentDevelopments.length >= 6 && relatedCoverage.length >= 3) break;
     }
-    if (scanned >= 1800 && relatedCoverage.length >= 1) break;
+    if (scanned >= 3000 && (subsequentDevelopments.length >= 3 || relatedCoverage.length >= 3)) break;
   }
+  subsequentDevelopments.sort((a, b) => (b._iso || "").localeCompare(a._iso || ""));
+  const topSubsequent = subsequentDevelopments.slice(0, 3).map(({ _iso, ...rest }) => rest);
+  const topRelated = relatedCoverage.slice(0, 3).map(({ _iso, ...rest }) => rest);
+
+  // Genuine contextUpdatedAt: max(article date, newest follow-up date, live Google Trends snapshot date)
+  let contextUpdatedAt = article.modifiedAt || pubIso;
+  if (topSubsequent.length > 0 && `${topSubsequent[0].publishedAt}T12:00:00Z` > contextUpdatedAt) {
+    contextUpdatedAt = `${topSubsequent[0].publishedAt}T12:00:00Z`;
+  }
+  if (trends.updatedAt && trends.updatedAt > contextUpdatedAt) {
+    contextUpdatedAt = trends.updatedAt;
+  }
+
+  const answerCapsule = [
+    article.excerpt || article.lede || article.title,
+    keyFigures.length ? `Key figures: ${keyFigures.join(", ")}.` : "",
+    topSubsequent.length
+      ? `Latest follow-up (${topSubsequent[0].publishedAt}): "${topSubsequent[0].title}".`
+      : "",
+    liveTrendSignal
+      ? `Current ${liveTrendSignal.market} search attention index: ${liveTrendSignal.latestScore}/100.`
+      : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
 
   const faq = [
     {
@@ -158,18 +308,41 @@ function buildInformationGain(article, map, regionalCoverage = []) {
       answer: `${article.excerpt || article.lede || article.title}${keyFigures.length ? ` Key figures cited: ${keyFigures.join(", ")}.` : ""} (Published ${pubDate}, source: ${sourceName}.)`,
     },
     {
-      question: `How does this release fit into CryptoCasinoMedia's ${cat} market coverage?`,
-      answer: corpusContext,
+      question:
+        topSubsequent.length > 0
+          ? `What developments have occurred since "${article.title}" (${pubDate})?`
+          : `How does this release fit into CryptoCasinoMedia's ${cat} market coverage?`,
+      answer:
+        topSubsequent.length > 0
+          ? `Since ${pubDate}, CryptoCasinoMedia has tracked newer related updates including "${topSubsequent[0].title}" (${topSubsequent[0].publishedAt})${topSubsequent[1] ? ` and "${topSubsequent[1].title}" (${topSubsequent[1].publishedAt})` : ""}. ${corpusContext}`
+          : corpusContext,
+    },
+    {
+      question:
+        regionalCoverage.length > 0
+          ? `What is the 2026 regulatory and search-trend status in ${regionalCoverage[0].stateName}?`
+          : `Where can I compare the companies or technologies mentioned in this ${cat} release?`,
+      answer:
+        regionalCoverage.length > 0
+          ? `In 2026, ${regionalCoverage[0].stateName} (${regionalCoverage[0].stateCode}) status is: Online Casino ${regionalCoverage[0].onlineCasinoStatus || "Tracked"}, Sports Betting ${regionalCoverage[0].sportsBettingStatus || "Tracked"}, Sweepstakes ${regionalCoverage[0].sweepstakesStatus || "Tracked"}.${liveTrendSignal ? ` Live Google Trends search attention stands at ${liveTrendSignal.latestScore}/100 (verified ${liveTrendSignal.verifiedDate}).` : ""}`
+          : relatedComparisons.length > 0
+          ? `See CryptoCasinoMedia's side-by-side 2026 comparison matrix: ${relatedComparisons.map((c) => `${c.title} (${c.url})`).join(" and ")}.`
+          : corpusContext,
     },
   ];
 
   return {
     totalCorpusArticles: totalCorpus,
     categoryArticleCount: catCount,
+    contextUpdatedAt,
+    answerCapsule,
     keyFigures,
     corpusContext,
+    liveTrendSignal,
     matchedEntities,
-    relatedCoverage,
+    relatedComparisons,
+    subsequentDevelopments: topSubsequent,
+    relatedCoverage: topSubsequent.length > 0 ? topSubsequent : topRelated,
     faq,
   };
 }
@@ -185,7 +358,7 @@ function escHtml(str) {
 function buildSchema(a, canonicalUrl, infoGain = null) {
   const imgUrl = a.imageUrl || a.thumbnailUrl || "https://cryptocasinomedia.com/og-image.jpg";
   const pubIso = a.publishedAt || "2026-10-01T12:00:00Z";
-  const modIso = a.modifiedAt || pubIso;
+  const modIso = (infoGain && infoGain.contextUpdatedAt) || a.modifiedAt || pubIso;
   const cat = a.primaryCategory || "press-releases";
   const mentions =
     infoGain && Array.isArray(infoGain.matchedEntities) && infoGain.matchedEntities.length > 0
@@ -224,6 +397,7 @@ function buildSchema(a, canonicalUrl, infoGain = null) {
       url: canonicalUrl,
       name: `${a.title} — CryptoCasinoMedia`,
       description: a.excerpt || a.lede || a.title,
+      dateModified: modIso,
       isPartOf: { "@id": "https://cryptocasinomedia.com/#website" },
       publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
     },
@@ -327,14 +501,27 @@ function renderHtml(a, infoGain = null, regionalCoverage = []) {
           .map((s) => `<a href="${escHtml(s.localUrl)}" class="text-blue-700 hover:underline">${escHtml(s.stateName)} (${escHtml(s.stateCode)})</a>`)
           .join(" · ")}</div>`
       : "";
+  const compareLinksHtml =
+    infoGain && infoGain.relatedComparisons && infoGain.relatedComparisons.length > 0
+      ? `<div class="text-xs text-gray-600 mt-1.5"><strong>2026 Comparison Matrices:</strong> ${infoGain.relatedComparisons
+          .map((c) => `<a href="${escHtml(c.url)}" class="text-blue-700 hover:underline font-medium">${escHtml(c.title)} &rarr;</a>`)
+          .join(" · ")}</div>`
+      : "";
+  const trendStatHtml =
+    infoGain && infoGain.liveTrendSignal
+      ? `<div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Live Search Trend (${escHtml(infoGain.liveTrendSignal.stateCode)})</div><div class="font-semibold text-gray-900 mt-0.5">${escHtml(String(infoGain.liveTrendSignal.latestScore))}/100 <span class="text-gray-500 font-normal">(12w avg ${escHtml(String(infoGain.liveTrendSignal.avgScore12W))})</span></div></div>`
+      : "";
+  const contextUpdatedDate = infoGain && infoGain.contextUpdatedAt ? infoGain.contextUpdatedAt.slice(0, 10) : pubDate;
   const intelBoxHtml = infoGain
-    ? `<aside class="bg-gray-50 border border-gray-200 p-4 mb-6 rounded-sm"><div class="text-[11px] font-mono uppercase tracking-wider text-blue-700 font-semibold mb-1">CryptoCasinoMedia Market Intelligence Context</div><p class="text-sm text-gray-700 leading-relaxed m-0">${escHtml(
-        infoGain.corpusContext
-      )}</p>${figuresHtml}${stateLinksHtml}${entityLinksHtml}</aside>`
+    ? `<aside aria-label="2026 Market Intelligence Summary" class="bg-blue-50/50 border border-gray-200 border-l-4 border-l-blue-700 p-5 mb-6 rounded-sm"><div class="flex flex-wrap items-center justify-between gap-2 mb-2"><div class="text-[11px] font-mono uppercase tracking-wider text-blue-800 font-semibold">Executive Quick Summary &amp; 2026 Live Context</div><div class="text-[11px] font-mono text-gray-500">Context Updated: ${escHtml(contextUpdatedDate)}</div></div><p class="text-sm text-gray-900 leading-relaxed mb-3">${escHtml(
+        infoGain.answerCapsule || infoGain.corpusContext
+      )}</p><div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-gray-200/80 text-xs mb-2"><div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Original Release</div><div class="font-semibold text-gray-900 mt-0.5">${escHtml(pubDate)}</div></div><div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Corpus Coverage</div><div class="font-semibold text-gray-900 mt-0.5">${infoGain.categoryArticleCount.toLocaleString("en-US")} ${escHtml(cat)}</div></div>${trendStatHtml}<div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Key Figures</div><div class="font-semibold text-gray-900 mt-0.5 truncate">${escHtml(infoGain.keyFigures.length ? infoGain.keyFigures.slice(0, 2).join(" · ") : "Qualitative Update")}</div></div></div>${figuresHtml}${stateLinksHtml}${compareLinksHtml}${entityLinksHtml}</aside>`
     : "";
+  const hasSubsequent = infoGain && Array.isArray(infoGain.subsequentDevelopments) && infoGain.subsequentDevelopments.length > 0;
+  const relatedHeading = hasSubsequent ? "Latest Developments Since This Release (2026 Context)" : "Related First-Party Coverage";
   const relatedHtml =
     infoGain && infoGain.relatedCoverage.length > 0
-      ? `<section class="mt-8 pt-6 border-t border-gray-200"><h2 class="text-base font-semibold text-gray-900 mb-3">Related First-Party Coverage</h2><ul class="space-y-2 text-sm">${infoGain.relatedCoverage
+      ? `<section class="mt-8 pt-6 border-t border-gray-200"><h2 class="text-base font-semibold text-gray-900 mb-3">${relatedHeading}</h2><ul class="space-y-2 text-sm">${infoGain.relatedCoverage
           .map(
             (r) =>
               `<li><a href="${escHtml(r.url)}" class="text-blue-700 hover:underline font-medium">${escHtml(
@@ -470,21 +657,35 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = [], 
     infoGain && infoGain.keyFigures.length > 0
       ? `- **Key Figures**: ${infoGain.keyFigures.join(" · ")}`
       : null;
+  const compareLine =
+    infoGain && infoGain.relatedComparisons && infoGain.relatedComparisons.length > 0
+      ? `- **2026 Comparison Matrices**: ${infoGain.relatedComparisons.map((c) => `[${c.title}](${c.mdUrl})`).join(" · ")}`
+      : null;
+  const trendLine =
+    infoGain && infoGain.liveTrendSignal
+      ? `- **Live Google Trends (${infoGain.liveTrendSignal.market})**: ${infoGain.liveTrendSignal.latestScore}/100 (12-week avg ${infoGain.liveTrendSignal.avgScore12W}/100, verified ${infoGain.liveTrendSignal.verifiedDate})`
+      : null;
   const intelBlock = infoGain
     ? [
         "",
-        "## Key Facts & Corpus Intelligence (First-Party Context)",
+        "## Quick Answer & 2026 Live Market Context",
+        infoGain.answerCapsule || infoGain.corpusContext,
+        "",
+        `- **Context Last Updated**: ${infoGain.contextUpdatedAt || pubDate}`,
         `- **Corpus Context**: ${infoGain.corpusContext}`,
+        trendLine,
         figuresLine,
         entityLine,
         regionalLine,
+        compareLine,
       ].filter((l) => l !== null)
     : [];
+  const hasSubMd = infoGain && Array.isArray(infoGain.subsequentDevelopments) && infoGain.subsequentDevelopments.length > 0;
   const relatedBlock =
     infoGain && infoGain.relatedCoverage.length > 0
       ? [
           "",
-          "## Related First-Party Coverage",
+          hasSubMd ? "## Latest Developments Since This Release" : "## Related First-Party Coverage",
           ...infoGain.relatedCoverage.map(
             (r) => `- [${r.title}](${r.url}) (${r.publishedAt}) — [JSON](${r.jsonUrl}) · [MD](${r.mdUrl})`
           ),
@@ -593,9 +794,16 @@ module.exports = (req, res) => {
   res.setHeader("Content-Signal", "ai-train=yes, search=yes, ai-input=yes");
   const regionalCoverage = detectArticleStates(article, 3);
   const infoGain = buildInformationGain(article, map, regionalCoverage);
+  if (infoGain && infoGain.contextUpdatedAt) {
+    const modDateObj = new Date(infoGain.contextUpdatedAt);
+    if (!Number.isNaN(modDateObj.getTime())) {
+      res.setHeader("Last-Modified", modDateObj.toUTCString());
+    }
+  }
   const relatedLinksHeader = [
     ...regionalCoverage.map((s) => `<${safeHeaderUrl(s.localUrl)}>; rel="related"`),
     ...infoGain.matchedEntities.slice(0, 2).map((e) => `<${safeHeaderUrl(e.hubUrl)}>; rel="related"`),
+    ...(infoGain.relatedComparisons || []).slice(0, 1).map((c) => `<${safeHeaderUrl(c.url)}>; rel="related"`),
   ].join(", ");
   const safeCanonical = safeHeaderUrl(canonicalUrl);
   const safeJson = safeHeaderUrl(jsonUrl);
@@ -636,7 +844,7 @@ module.exports = (req, res) => {
         slug: article.slug,
         title: article.title,
         publishedAt: article.publishedAt,
-        modifiedAt: article.modifiedAt || article.publishedAt,
+        modifiedAt: (infoGain && infoGain.contextUpdatedAt) || article.modifiedAt || article.publishedAt,
         dateline: article.dateline,
         company: article.company,
         sourceName: article.sourceName,
