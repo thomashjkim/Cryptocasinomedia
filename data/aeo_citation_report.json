@@ -1,6 +1,6 @@
 {
   "targetDomain": "cryptocasinomedia.com",
-  "generatedAt": "2026-12-16T17:46:51Z",
+  "generatedAt": "2026-12-16T17:49:08Z",
   "enginesUsed": [
     "gemini"
   ],
@@ -176,6 +176,16 @@
       "citedCount": 0,
       "citationRatePct": 0.0,
       "mentionRatePct": 0.0
+    },
+    {
+      "timestamp": "2026-12-16T17:49:08Z",
+      "engines": [
+        "gemini"
+      ],
+      "totalChecks": 0,
+      "citedCount": 0,
+      "citationRatePct": 0.0,
+      "mentionRatePct": 0.0
     }
   ],
   "prompts": [
@@ -186,7 +196,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -200,7 +210,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -214,7 +224,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -228,7 +238,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -242,7 +252,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -256,7 +266,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -270,7 +280,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -284,7 +294,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -298,7 +308,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -312,7 +322,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -326,7 +336,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -340,7 +350,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -354,7 +364,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -368,7 +378,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -382,7 +392,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -396,7 +406,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -410,7 +420,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -424,7 +434,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -438,7 +448,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -452,7 +462,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -466,7 +476,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -480,7 +490,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -494,7 +504,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -508,7 +518,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -522,7 +532,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -536,7 +546,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -550,7 +560,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -564,7 +574,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -578,7 +588,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []
@@ -592,7 +602,7 @@
       "engines": [
         {
           "engine": "gemini",
-          "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+          "error": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
           "cited": false,
           "mentioned": false,
           "citedDomains": []

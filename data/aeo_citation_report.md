@@ -1,6 +1,6 @@
 # CryptoCasinoMedia AEO Citation Scorecard (Mini Profound)
 
-- **Generated At**: 2026-12-16T17:46:51Z
+- **Generated At**: 2026-12-16T17:49:08Z
 - **Engines**: gemini
 - **Citation Rate**: **0.0%** (0/0 checks)
 - **Brand Mention Rate**: **0.0%** (0/0 checks)
