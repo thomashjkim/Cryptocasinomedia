@@ -82,57 +82,8 @@ def extract_domain(url):
 
 
 def resolve_gemini_model(api_key):
-    """Auto-select the newest working Gemini Flash model with Google Search grounding."""
-    override = os.environ.get("GEMINI_MODEL", "").strip()
-    if override:
-        return override
-    candidates = [
-        "gemini-3.5-flash",
-        "gemini-3.0-flash",
-        "gemini-flash-latest",
-        "gemini-2.5-flash",
-        "gemini-2.0-flash",
-    ]
-    try:
-        r = requests.get(
-            "https://generativelanguage.googleapis.com/v1beta/models",
-            headers={"x-goog-api-key": api_key},
-            timeout=15,
-        )
-        if r.status_code == 200:
-            avail = [
-                m.get("name", "").replace("models/", "")
-                for m in r.json().get("models", [])
-                if "generateContent" in (m.get("supportedGenerationMethods") or [])
-                and "flash" in m.get("name", "")
-                and "lite" not in m.get("name", "")
-                and "tts" not in m.get("name", "")
-                and "image" not in m.get("name", "")
-                and "audio" not in m.get("name", "")
-            ]
-            for m in sorted(avail, reverse=True):
-                if m not in candidates:
-                    candidates.append(m)
-    except Exception:
-        pass
-
-    for model in candidates:
-        try:
-            probe = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-                json={
-                    "contents": [{"parts": [{"text": "Reply OK"}]}],
-                    "tools": [{"google_search": {}}],
-                    "generationConfig": {"maxOutputTokens": 16},
-                },
-                timeout=20,
-            )
-            if probe.status_code == 200:
-                return model
-        except Exception:
-            continue
-    return "gemini-flash-latest"
+    """Return Gemini Flash model without burning free-tier RPM on probe bursts."""
+    return os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest"
 
 
 _CACHED_GEMINI_MODEL = None
@@ -149,12 +100,17 @@ def query_gemini_grounded(prompt, api_key):
         "tools": [{"google_search": {}}],
         "generationConfig": {"temperature": 0.1, "maxOutputTokens": 600},
     }
-    r = requests.post(
-        url,
-        headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-        json=payload,
-        timeout=45,
-    )
+    r = None
+    for attempt in range(3):
+        r = requests.post(
+            url,
+            headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+            json=payload,
+            timeout=45,
+        )
+        if r.status_code != 429:
+            break
+        time.sleep(15 * (attempt + 1))
     r.raise_for_status()
     data = r.json()
     cand = (data.get("candidates") or [{}])[0]
@@ -295,7 +251,7 @@ def main():
                 safe_err = re.sub(r"(key=|AIza)[A-Za-z0-9_\-]+", "REDACTED", str(e))
                 prompt_entry["engines"].append({"engine": eng_name, "error": safe_err, "cited": False, "mentioned": False, "citedDomains": []})
                 print(f"  [{idx:02d}/{len(PROMPT_LIBRARY)}] ({eng_name}) ERROR     | {safe_err}")
-            time.sleep(0.8)
+            time.sleep(4.5 if eng_name == "gemini" else 0.8)
         results.append(prompt_entry)
 
     citation_rate = round((cited_count / total_checks) * 100, 1) if total_checks else 0.0
