@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Charleston SC (Charleston SC)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **59/100**with primary search focus on **"prediction market"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Charleston SC (Charleston SC)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **68/100**with primary search focus on **"prediction market"**.
 
 [View Charleston SC Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/south-carolina/charleston-sc/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Charleston SC metro
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Charleston SC or South Carolina is experiencing gaming-related concerns, free and confidential support is available 24/7 via **South Carolina Problem Gambling Support: 1-800-522-4700**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Charleston SC DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Charleston SC this week Search-trend analysis for Charleston SC recorded a relative attention index of 59/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/south-carolina/charleston-sc/how-crypto-gaming-search-trends-changed-charleston-sc-last-week/)
+- [Charleston SC DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Charleston SC this week Search-trend analysis for Charleston SC recorded a relative attention index of 68/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/south-carolina/charleston-sc/how-crypto-gaming-search-trends-changed-charleston-sc-last-week/)
 - [Charleston SC LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Charleston SC (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Charleston SC. Read legal guide →](https://cryptocasinomedia.com/local/south-carolina/charleston-sc/crypto-gambling-and-advertising-legal-regulatory-guide-charleston-sc-2026/)
 
 #### 12-Week Search Attention Trend — Charleston SC
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 45 | 45 | 0 |
-| W2 | Jun 28 – Jul 4, 2026 | 48 | 48 | 0 |
-| W3 | Jul 5 – Jul 11, 2026 | 54 | 50 | +4 |
-| W4 | Jul 12 – Jul 18, 2026 | 53 | 49 | +4 |
-| W5 | Jul 19 – Jul 25, 2026 | 53 | 52 | +1 |
-| W6 | Jul 26 – Aug 1, 2026 | 51 | 51 | 0 |
-| W7 | Aug 2 – Aug 8, 2026 | 56 | 53 | +3 |
-| W8 | Aug 9 – Aug 15, 2026 | 56 | 54 | +2 |
-| W9 | Aug 16 – Aug 22, 2026 | 54 | 52 | +2 |
-| W10 | Aug 23 – Aug 29, 2026 | 59 | 55 | +4 |
-| W11 | Aug 30 – Sep 5, 2026 | 59 | 54 | +5 |
-| W12 | Sep 6 – Sep 12, 2026 | 59 | 56 | +3 |
+| W1 | Sep 20 – Sep 26, 2026 | 56 | 55 | +1 |
+| W2 | Sep 27 – Oct 3, 2026 | 49 | 47 | +2 |
+| W3 | Oct 4 – Oct 10, 2026 | 50 | 49 | +1 |
+| W4 | Oct 11 – Oct 17, 2026 | 40 | 36 | +4 |
+| W5 | Oct 18 – Oct 24, 2026 | 46 | 42 | +4 |
+| W6 | Oct 25 – Oct 31, 2026 | 50 | 48 | +2 |
+| W7 | Nov 1 – Nov 7, 2026 | 49 | 45 | +4 |
+| W8 | Nov 8 – Nov 14, 2026 | 38 | 33 | +5 |
+| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
+| W10 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
+| W11 | Nov 29 – Dec 5, 2026 | 59 | 57 | +2 |
+| W12 | Dec 6 – Dec 12, 2026 | 68 | 64 | +4 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Charleston SC, South Carolina**increased from 45/100 in W1 to 59/100 in W12, averaging 53.9/100 (12-week high: 59, low: 45) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Charleston SC, South Carolina**increased from 56/100 in W1 to 68/100 in W12, averaging 52.2/100 (12-week high: 73, low: 38) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More South Carolina Markets
 

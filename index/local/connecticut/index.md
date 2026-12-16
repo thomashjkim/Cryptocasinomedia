@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Connecticut 
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Connecticut**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **29/100**with primary search focus on **"bitcoin casino"**across 2 tracked Nielsen DMAs in Connecticut. For state compliance metrics, see the [Connecticut regulatory framework](https://cryptocasinomedia.com/regulation/us/connecticut/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Connecticut**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"bitcoin casino"**across 2 tracked Nielsen DMAs in Connecticut. For state compliance metrics, see the [Connecticut regulatory framework](https://cryptocasinomedia.com/regulation/us/connecticut/) .
 
-- [Connecticut DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Connecticut this week Search-trend analysis for Connecticut recorded a relative attention index of 29/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/connecticut/how-crypto-gaming-search-trends-changed-connecticut-last-week/)
+### Is Crypto Casino Gambling Legal in Connecticut in 2026?
+
+In 2026, regulated online casino gambling in Connecticut is Legal & Regulated (Operational via Mashantucket Pequot & Mohegan tribal agreements under C.G.S. § 12-850), sports betting is Legal & Operational (Mobile & Retail under C.G.S. § 12-850), and social sweepstakes casinos are Restricted / Active Scrutiny (DCP Gaming Division regulatory monitoring) under oversight of the Connecticut Department of Consumer Protection (DCP) Gaming Division (C.G.S. § 12-850 et seq.; CUTPA C.G.S. § 42-110a). Regulated operators must conduct wagering in fiat; Department of Banking regulates digital asset transmitters. Live Google Trends search attention in Connecticut currently stands at 63/100, with 231 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Legal & Regulated (Operational via Mashantucket Pequot & Mohegan tribal agreements under C.G.S. § 12-850)
+Sports Betting
+Legal & Operational (Mobile & Retail under C.G.S. § 12-850)
+Sweepstakes
+Restricted / Active Scrutiny (DCP Gaming Division regulatory monitoring)
+Regulator
+Connecticut Department of Consumer Protection (DCP) Gaming Division
+- [Connecticut DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Connecticut this week Search-trend analysis for Connecticut recorded a relative attention index of 63/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/connecticut/how-crypto-gaming-search-trends-changed-connecticut-last-week/)
 - [Connecticut RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Connecticut by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Connecticut, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/connecticut/top-10-crypto-casinos-connecticut/)
 - [Connecticut LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Connecticut (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Connecticut. Read legal guide →](https://cryptocasinomedia.com/local/connecticut/crypto-gambling-and-advertising-legal-regulatory-guide-connecticut-2026/)
 - [CONNECTICUT TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Connecticut: Gambling Winnings & State Rules (2026) Authoritative breakdown of Connecticut Department of Revenue Services (DRS) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Connecticut. Read tax guide →](https://cryptocasinomedia.com/local/connecticut/crypto-casino-taxes-connecticut/)
+
+### LATEST CONNECTICUT PRESS RELEASES
+
+231 matched in CT
+sportsbook | Aug 27, 2026 • Gambling Insider
+[Connecticut-Kalshi Fight Deepens With New Enforcement Lawsuit](https://cryptocasinomedia.com/press-releases/connecticut-kalshi-fight-deepens-with-new-enforcement-lawsuit-2026/)
+sportsbook | Aug 11, 2026 • Gambling Insider
+[Connecticut Judge Finds Kalshi Sports Contracts Are Not Swaps, Rejects Preemption Bid](https://cryptocasinomedia.com/press-releases/connecticut-judge-finds-kalshi-sports-contracts-are-not-swaps-rejects-preempti-2026/)
+sportsbook | Jul 11, 2025 • CasinoBeats
+[DraftKings Agrees to Return $3M to Connecticut Players Over Misleading Marketing Practices](https://cryptocasinomedia.com/press-releases/draftkings-agrees-to-return-3m-to-connecticut-players-over-misleading-marketin-2025/)
+regulation | May 30, 2025 • CasinoBeats
+[High 5 Games Settles in Connecticut Over Unlicensed Casino Operations](https://cryptocasinomedia.com/press-releases/high-5-games-settles-in-connecticut-over-unlicensed-casino-operations-2025/)
+sweepstakes | May 08, 2025 • CasinoBeats
+[Connecticut Bill to Ban Online Sweepstakes Casinos Heads to Senate](https://cryptocasinomedia.com/press-releases/connecticut-bill-to-ban-online-sweepstakes-casinos-heads-to-senate-2025/)
+sweepstakes | Mar 20, 2025 • iGaming Business
+[Will Connecticut suspension of High 5 Games have spillover effect in other states?](https://cryptocasinomedia.com/press-releases/will-connecticut-suspension-of-high-5-games-have-spillover-effect-in-other-sta-2025/)
+sportsbook | May 22, 2023 • Focus Gaming News
+[Connecticut sports betting handle reaches $126m in April](https://cryptocasinomedia.com/press-releases/connecticut-sports-betting-handle-reaches-126m-in-april-2023/)
+sportsbook | Apr 19, 2023 • Focus Gaming News
+[Connecticut sports betting handle reaches $160m in March](https://cryptocasinomedia.com/press-releases/connecticut-sports-betting-handle-reaches-160m-in-march-2023/)
+regulation | Nov 24, 2026 • PR Newswire
+[IDEMIA Public Security Partners with the Connecticut Department of Motor Vehicles to Launch the Next-Generation of Mobile ID](https://cryptocasinomedia.com/press-releases/idemia-public-security-partners-with-the-connecticut-department-of-motor-vehicle-2026/)
+crypto casinos | Oct 13, 2026 • CDC Gaming
+[Connecticut: Mohegan Sun celebrates 30th birthday with concerts](https://cryptocasinomedia.com/press-releases/connecticut-mohegan-sun-celebrates-30th-birthday-with-concerts-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/connecticut/data.json) · [Markdown](https://cryptocasinomedia.com/local/connecticut/index.md)
 
 #### 12-Week Search Attention Trend — Connecticut
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 17 | 45 | -28 |
-| W2 | Jun 28 – Jul 4, 2026 | 19 | 48 | -29 |
-| W3 | Jul 5 – Jul 11, 2026 | 22 | 50 | -28 |
-| W4 | Jul 12 – Jul 18, 2026 | 21 | 49 | -28 |
-| W5 | Jul 19 – Jul 25, 2026 | 24 | 52 | -28 |
-| W6 | Jul 26 – Aug 1, 2026 | 22 | 51 | -29 |
-| W7 | Aug 2 – Aug 8, 2026 | 24 | 53 | -29 |
-| W8 | Aug 9 – Aug 15, 2026 | 27 | 54 | -27 |
-| W9 | Aug 16 – Aug 22, 2026 | 25 | 52 | -27 |
-| W10 | Aug 23 – Aug 29, 2026 | 27 | 55 | -28 |
-| W11 | Aug 30 – Sep 5, 2026 | 28 | 54 | -26 |
-| W12 | Sep 6 – Sep 12, 2026 | 29 | 56 | -27 |
+| W1 | Sep 20 – Sep 26, 2026 | 56 | 55 | +1 |
+| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
+| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
+| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
+| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
+| W7 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
+| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
+| W9 | Nov 15 – Nov 21, 2026 | 48 | 47 | +1 |
+| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
+| W12 | Dec 6 – Dec 12, 2026 | 63 | 64 | -1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Connecticut**increased from 17/100 in W1 to 29/100 in W12, averaging 23.8/100 (12-week high: 29, low: 17) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Connecticut**increased from 56/100 in W1 to 63/100 in W12, averaging 49.8/100 (12-week high: 72, low: 35) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Connecticut Markets (2 DMAs)
 

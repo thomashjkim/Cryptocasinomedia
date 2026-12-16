@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Greenville-New Bern-Washington (Greenville NC)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **0/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Greenville-New Bern-Washington (Greenville NC)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"None Detected"**.
 
 [View Greenville-New Bern-Washington Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/north-carolina/greenville-new-bern-washington/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Greenville New Bern
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Greenville New Bern Washington or North Carolina is experiencing gaming-related concerns, free and confidential support is available 24/7 via **North Carolina Problem Gambling Program: 1-877-718-5543**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Greenville-New Bern-Washington DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Greenville-New Bern-Washington this week Search-trend analysis for Greenville-New Bern-Washington recorded a relative attention index of 0/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/north-carolina/greenville-new-bern-washington/how-crypto-gaming-search-trends-changed-greenville-new-bern-washington-last-week/)
+- [Greenville-New Bern-Washington DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Greenville-New Bern-Washington this week Search-trend analysis for Greenville-New Bern-Washington recorded a relative attention index of 71/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/north-carolina/greenville-new-bern-washington/how-crypto-gaming-search-trends-changed-greenville-new-bern-washington-last-week/)
 - [Greenville-New Bern-Washington LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Greenville-New Bern-Washington (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Greenville-New Bern-Washington. Read legal guide →](https://cryptocasinomedia.com/local/north-carolina/greenville-new-bern-washington/crypto-gambling-and-advertising-legal-regulatory-guide-greenville-new-bern-washington-2026/)
 
 #### 12-Week Search Attention Trend — Greenville-New Bern-Washington
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 0 | 45 | -45 |
-| W2 | Jun 28 – Jul 4, 2026 | 0 | 48 | -48 |
-| W3 | Jul 5 – Jul 11, 2026 | 0 | 50 | -50 |
-| W4 | Jul 12 – Jul 18, 2026 | 0 | 49 | -49 |
-| W5 | Jul 19 – Jul 25, 2026 | 0 | 52 | -52 |
-| W6 | Jul 26 – Aug 1, 2026 | 0 | 51 | -51 |
-| W7 | Aug 2 – Aug 8, 2026 | 0 | 53 | -53 |
-| W8 | Aug 9 – Aug 15, 2026 | 0 | 54 | -54 |
-| W9 | Aug 16 – Aug 22, 2026 | 0 | 52 | -52 |
-| W10 | Aug 23 – Aug 29, 2026 | 0 | 55 | -55 |
-| W11 | Aug 30 – Sep 5, 2026 | 0 | 54 | -54 |
-| W12 | Sep 6 – Sep 12, 2026 | 0 | 56 | -56 |
+| W1 | Sep 20 – Sep 26, 2026 | 9 | 55 | -46 |
+| W2 | Sep 27 – Oct 3, 2026 | 9 | 47 | -38 |
+| W3 | Oct 4 – Oct 10, 2026 | 14 | 49 | -35 |
+| W4 | Oct 11 – Oct 17, 2026 | 27 | 36 | -9 |
+| W5 | Oct 18 – Oct 24, 2026 | 8 | 42 | -34 |
+| W6 | Oct 25 – Oct 31, 2026 | 29 | 48 | -19 |
+| W7 | Nov 1 – Nov 7, 2026 | 19 | 45 | -26 |
+| W8 | Nov 8 – Nov 14, 2026 | 30 | 33 | -3 |
+| W9 | Nov 15 – Nov 21, 2026 | 8 | 47 | -39 |
+| W10 | Nov 22 – Nov 28, 2026 | 64 | 72 | -8 |
+| W11 | Nov 29 – Dec 5, 2026 | 42 | 57 | -15 |
+| W12 | Dec 6 – Dec 12, 2026 | 71 | 64 | +7 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Greenville New Bern Washington, North Carolina**held steady from 0/100 in W1 to 0/100 in W12, averaging 0.0/100 (12-week high: 0, low: 0) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Greenville New Bern Washington, North Carolina**increased from 9/100 in W1 to 71/100 in W12, averaging 27.5/100 (12-week high: 71, low: 8) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More North Carolina Markets
 

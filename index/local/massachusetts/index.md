@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Massachusett
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Massachusetts**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **28/100**with primary search focus on **"sports betting"**across 3 tracked Nielsen DMAs in Massachusetts. For state compliance metrics, see the [Massachusetts regulatory framework](https://cryptocasinomedia.com/regulation/us/massachusetts/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Massachusetts**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"sports betting"**across 3 tracked Nielsen DMAs in Massachusetts. For state compliance metrics, see the [Massachusetts regulatory framework](https://cryptocasinomedia.com/regulation/us/massachusetts/) .
 
-- [Massachusetts DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Massachusetts this week Search-trend analysis for Massachusetts recorded a relative attention index of 28/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/massachusetts/how-crypto-gaming-search-trends-changed-massachusetts-last-week/)
+### Is Crypto Casino Gambling Legal in Massachusetts in 2026?
+
+In 2026, regulated online casino gambling in Massachusetts is Unauthorized (Commercial resort casinos & slots parlor operational), sports betting is Legal & Operational (Mobile & Retail under M.G.L. c. 23N), and social sweepstakes casinos are Available (Standard promotional rules under M.G.L. c. 271 § 7) under oversight of the Massachusetts Gaming Commission (MGC) (M.G.L. c. 23N; M.G.L. c. 271 § 7 et seq.; M.G.L. c. 93A). Division of Banks oversees money transmission; MGC enforces strict consumer protection and fiat-only sports betting rules. Live Google Trends search attention in Massachusetts currently stands at 72/100, with 314 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Commercial resort casinos & slots parlor operational)
+Sports Betting
+Legal & Operational (Mobile & Retail under M.G.L. c. 23N)
+Sweepstakes
+Available (Standard promotional rules under M.G.L. c. 271 § 7)
+Regulator
+Massachusetts Gaming Commission (MGC)
+- [Massachusetts DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Massachusetts this week Search-trend analysis for Massachusetts recorded a relative attention index of 72/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/massachusetts/how-crypto-gaming-search-trends-changed-massachusetts-last-week/)
 - [Massachusetts RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Massachusetts by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Massachusetts, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/massachusetts/top-10-crypto-casinos-massachusetts/)
 - [Massachusetts LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Massachusetts (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Massachusetts. Read legal guide →](https://cryptocasinomedia.com/local/massachusetts/crypto-gambling-and-advertising-legal-regulatory-guide-massachusetts-2026/)
 - [MASSACHUSETTS TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Massachusetts: Gambling Winnings & State Rules (2026) Authoritative breakdown of Massachusetts Department of Revenue (DOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Massachusetts. Read tax guide →](https://cryptocasinomedia.com/local/massachusetts/crypto-casino-taxes-massachusetts/)
+
+### LATEST MASSACHUSETTS PRESS RELEASES
+
+314 matched in MA
+regulation | Nov 23, 2026 • CDC Gaming
+[Massachusetts casino revenue falls 6.8% to $90.3 million in October](https://cryptocasinomedia.com/press-releases/massachusetts-casino-revenue-falls-68-to-903-million-in-october-2026/)
+sportsbook | Nov 11, 2026 • Gambling Insider
+[Massachusetts Regulator Reports Dozens Of Prediction Market Inquiries From Consumers](https://cryptocasinomedia.com/press-releases/massachusetts-regulator-reports-dozens-of-prediction-market-inquiries-from-con-2026/)
+sportsbook | Nov 09, 2026 • Focus Gaming News
+[Massachusetts to hold hearing on FanDuel over proxy bets](https://cryptocasinomedia.com/press-releases/massachusetts-to-hold-hearing-on-fanduel-over-proxy-bets-2026/)
+sportsbook | Nov 06, 2026 • CDC Gaming
+[Massachusetts: Proxy betting, limiting violations on regulatory agenda](https://cryptocasinomedia.com/press-releases/massachusetts-proxy-betting-limiting-violations-on-regulatory-agenda-2026/)
+sportsbook | Oct 18, 2026 • CasinoBeats
+[Massachusetts Questions AI-Driven Sportsbook Promotions](https://cryptocasinomedia.com/press-releases/massachusetts-questions-ai-driven-sportsbook-promotions-2026/)
+sportsbook | Oct 15, 2026 • CasinoBeats
+[Massachusetts sportsbooks face MGC scrutiny over AI promotions](https://cryptocasinomedia.com/press-releases/massachusetts-sportsbooks-face-mgc-scrutiny-over-ai-promotions-2026/)
+sportsbook | Oct 14, 2026 • CDC Gaming
+[Massachusetts: Sports betting operators face deadline to respond to AI letter](https://cryptocasinomedia.com/press-releases/massachusetts-sports-betting-operators-face-deadline-to-respond-to-ai-letter-2026/)
+sportsbook | Sep 24, 2026 • CDC Gaming
+[Massachusetts: Gaming regulators to evaluate AI use in sports betting](https://cryptocasinomedia.com/press-releases/massachusetts-gaming-regulators-to-evaluate-ai-use-in-sports-betting-2026/)
+sportsbook | Sep 21, 2026 • CDC Gaming
+[Massachusetts gaming revenue tops $100 million in August](https://cryptocasinomedia.com/press-releases/massachusetts-gaming-revenue-tops-100-million-in-august-2026/)
+regulation | Sep 10, 2026 • CDC Gaming
+[Massachusetts: Regulators opt to stay with NCPG, for now](https://cryptocasinomedia.com/press-releases/massachusetts-regulators-opt-to-stay-with-ncpg-for-now-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/massachusetts/data.json) · [Markdown](https://cryptocasinomedia.com/local/massachusetts/index.md)
 
 #### 12-Week Search Attention Trend — Massachusetts
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 16 | 45 | -29 |
-| W2 | Jun 28 – Jul 4, 2026 | 17 | 48 | -31 |
-| W3 | Jul 5 – Jul 11, 2026 | 22 | 50 | -28 |
-| W4 | Jul 12 – Jul 18, 2026 | 22 | 49 | -27 |
-| W5 | Jul 19 – Jul 25, 2026 | 24 | 52 | -28 |
-| W6 | Jul 26 – Aug 1, 2026 | 20 | 51 | -31 |
-| W7 | Aug 2 – Aug 8, 2026 | 26 | 53 | -27 |
-| W8 | Aug 9 – Aug 15, 2026 | 28 | 54 | -26 |
-| W9 | Aug 16 – Aug 22, 2026 | 23 | 52 | -29 |
-| W10 | Aug 23 – Aug 29, 2026 | 28 | 55 | -27 |
-| W11 | Aug 30 – Sep 5, 2026 | 28 | 54 | -26 |
-| W12 | Sep 6 – Sep 12, 2026 | 28 | 56 | -28 |
+| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
+| W2 | Sep 27 – Oct 3, 2026 | 10 | 47 | -37 |
+| W3 | Oct 4 – Oct 10, 2026 | 10 | 49 | -39 |
+| W4 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
+| W5 | Oct 18 – Oct 24, 2026 | 20 | 42 | -22 |
+| W6 | Oct 25 – Oct 31, 2026 | 31 | 48 | -17 |
+| W7 | Nov 1 – Nov 7, 2026 | 18 | 45 | -27 |
+| W8 | Nov 8 – Nov 14, 2026 | 53 | 33 | +20 |
+| W9 | Nov 15 – Nov 21, 2026 | 10 | 47 | -37 |
+| W10 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
+| W11 | Nov 29 – Dec 5, 2026 | 49 | 57 | -8 |
+| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Massachusetts**increased from 16/100 in W1 to 28/100 in W12, averaging 23.5/100 (12-week high: 28, low: 16) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Massachusetts**increased from 10/100 in W1 to 72/100 in W12, averaging 25.2/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Massachusetts Markets (3 DMAs)
 

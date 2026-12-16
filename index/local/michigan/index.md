@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Michigan med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Michigan**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **44/100**with primary search focus on **"solana casino"**across 7 tracked Nielsen DMAs in Michigan. For state compliance metrics, see the [Michigan regulatory framework](https://cryptocasinomedia.com/regulation/us/michigan/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Michigan**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **60/100**with primary search focus on **"solana casino"**across 7 tracked Nielsen DMAs in Michigan. For state compliance metrics, see the [Michigan regulatory framework](https://cryptocasinomedia.com/regulation/us/michigan/) .
 
-- [Michigan DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Michigan this week Search-trend analysis for Michigan recorded a relative attention index of 44/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/michigan/how-crypto-gaming-search-trends-changed-michigan-last-week/)
+### Is Crypto Casino Gambling Legal in Michigan in 2026?
+
+In 2026, regulated online casino gambling in Michigan is Legal & Regulated (Lawful Internet Gaming Act, MCL 432.301 et seq.), sports betting is Legal & Regulated (Lawful Sports Betting Act, MCL 432.401 et seq.), and social sweepstakes casinos are Prohibited (MGCB cease-and-desist enforcement against unlicensed dual-currency operators under MCL § 750.372) under oversight of the Michigan Gaming Control Board (MGCB) (MCL 432.301 et seq. (iGaming); MCL 432.401 et seq. (Sports); MCL § 750.372). Licensed iGaming operators must conduct transactions through verified fiat channels; crypto payments not directly integrated under MGCB rules. Live Google Trends search attention in Michigan currently stands at 60/100, with 462 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Legal & Regulated (Lawful Internet Gaming Act, MCL 432.301 et seq.)
+Sports Betting
+Legal & Regulated (Lawful Sports Betting Act, MCL 432.401 et seq.)
+Sweepstakes
+Prohibited (MGCB cease-and-desist enforcement against unlicensed dual-currency operators under MCL § 750.372)
+Regulator
+Michigan Gaming Control Board (MGCB)
+- [Michigan DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Michigan this week Search-trend analysis for Michigan recorded a relative attention index of 60/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/michigan/how-crypto-gaming-search-trends-changed-michigan-last-week/)
 - [Michigan RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Michigan by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Michigan, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/michigan/top-10-crypto-casinos-michigan/)
 - [Michigan LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Michigan (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Michigan. Read legal guide →](https://cryptocasinomedia.com/local/michigan/crypto-gambling-and-advertising-legal-regulatory-guide-michigan-2026/)
 - [MICHIGAN TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Michigan: Gambling Winnings & State Rules (2026) Authoritative breakdown of Michigan Department of Treasury policies, IRS federal reporting, loss deductions, and digital asset capital gains for Michigan. Read tax guide →](https://cryptocasinomedia.com/local/michigan/crypto-casino-taxes-michigan/)
+
+### LATEST MICHIGAN PRESS RELEASES
+
+462 matched in MI
+sweepstakes | Nov 13, 2026 • CDC Gaming
+[Michigan: Gaming regulator highlights crackdown on illegal gambling](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/)
+sweepstakes | Nov 02, 2026 • CDC Gaming
+[Updated: Michigan gaming regulators target 32 illegal offshore operators](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/)
+sportsbook | Oct 30, 2026 • CDC Gaming
+[Michigan: Regulators add fixed-odds horse racing to online sports betting options](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/)
+sweepstakes | Oct 09, 2026 • CasinoBeats
+[Michigan Players Face Gaps on Unlicensed Gambling Sites](https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/)
+sportsbook | Oct 07, 2026 • CDC Gaming
+[Michigan: Coinbase halts sports-event contracts in settlement with regulators](https://cryptocasinomedia.com/press-releases/michigan-coinbase-halts-sports-event-contracts-in-settlement-with-regulators-2026/)
+sportsbook | Oct 07, 2026 • Focus Gaming News
+[Coinbase exits Michigan sports contracts pending appeal](https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/)
+sportsbook | Sep 09, 2026 • Focus Gaming News
+[Robinhood to halt sports event contracts for Michigan customers](https://cryptocasinomedia.com/press-releases/robinhood-to-halt-sports-event-contracts-for-michigan-customers-2026/)
+sportsbook | Sep 08, 2026 • CDC Gaming
+[Michigan: Robinhood pulls sports event contracts as court cases continue](https://cryptocasinomedia.com/press-releases/michigan-robinhood-pulls-sports-event-contracts-as-court-cases-continue-2026/)
+sportsbook | Sep 03, 2026 • Focus Gaming News
+[Michigan court orders Kalshi to halt sports contracts](https://cryptocasinomedia.com/press-releases/michigan-court-orders-kalshi-to-halt-sports-contracts-2026/)
+sportsbook | Sep 03, 2026 • Gambling Insider
+[Michigan Extends Kalshi Sports Contract Ban, Sets $500K Daily Penalty](https://cryptocasinomedia.com/press-releases/michigan-extends-kalshi-sports-contract-ban-sets-500k-daily-penalty-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/michigan/data.json) · [Markdown](https://cryptocasinomedia.com/local/michigan/index.md)
 
 #### 12-Week Search Attention Trend — Michigan
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 32 | 45 | -13 |
-| W2 | Jun 28 – Jul 4, 2026 | 32 | 48 | -16 |
-| W3 | Jul 5 – Jul 11, 2026 | 36 | 50 | -14 |
-| W4 | Jul 12 – Jul 18, 2026 | 36 | 49 | -13 |
-| W5 | Jul 19 – Jul 25, 2026 | 40 | 52 | -12 |
-| W6 | Jul 26 – Aug 1, 2026 | 36 | 51 | -15 |
-| W7 | Aug 2 – Aug 8, 2026 | 39 | 53 | -14 |
-| W8 | Aug 9 – Aug 15, 2026 | 42 | 54 | -12 |
-| W9 | Aug 16 – Aug 22, 2026 | 38 | 52 | -14 |
-| W10 | Aug 23 – Aug 29, 2026 | 42 | 55 | -13 |
-| W11 | Aug 30 – Sep 5, 2026 | 43 | 54 | -11 |
-| W12 | Sep 6 – Sep 12, 2026 | 44 | 56 | -12 |
+| W1 | Sep 20 – Sep 26, 2026 | 40 | 55 | -15 |
+| W2 | Sep 27 – Oct 3, 2026 | 69 | 47 | +22 |
+| W3 | Oct 4 – Oct 10, 2026 | 71 | 49 | +22 |
+| W4 | Oct 11 – Oct 17, 2026 | 47 | 36 | +11 |
+| W5 | Oct 18 – Oct 24, 2026 | 71 | 42 | +29 |
+| W6 | Oct 25 – Oct 31, 2026 | 53 | 48 | +5 |
+| W7 | Nov 1 – Nov 7, 2026 | 70 | 45 | +25 |
+| W8 | Nov 8 – Nov 14, 2026 | 53 | 33 | +20 |
+| W9 | Nov 15 – Nov 21, 2026 | 59 | 47 | +12 |
+| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W11 | Nov 29 – Dec 5, 2026 | 64 | 57 | +7 |
+| W12 | Dec 6 – Dec 12, 2026 | 60 | 64 | -4 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Michigan**increased from 32/100 in W1 to 44/100 in W12, averaging 38.3/100 (12-week high: 44, low: 32) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Michigan**increased from 40/100 in W1 to 60/100 in W12, averaging 60.8/100 (12-week high: 72, low: 40) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Michigan Markets (7 DMAs)
 

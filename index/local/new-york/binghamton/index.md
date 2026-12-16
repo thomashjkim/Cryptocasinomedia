@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Binghamton (Binghamton NY)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **0/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Binghamton (Binghamton NY)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **36/100**with primary search focus on **"None Detected"**.
 
 [View Binghamton Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/new-york/binghamton/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Binghamton metro ar
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Binghamton or New York is experiencing gaming-related concerns, free and confidential support is available 24/7 via **New York State Problem Gambling Resource Centers: 1-877-8-HOPENY (Text HOPENY to 467369)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Binghamton DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Binghamton this week Search-trend analysis for Binghamton recorded a relative attention index of 0/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/new-york/binghamton/how-crypto-gaming-search-trends-changed-binghamton-last-week/)
+- [Binghamton DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Binghamton this week Search-trend analysis for Binghamton recorded a relative attention index of 36/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/new-york/binghamton/how-crypto-gaming-search-trends-changed-binghamton-last-week/)
 - [Binghamton LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Binghamton (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Binghamton. Read legal guide →](https://cryptocasinomedia.com/local/new-york/binghamton/crypto-gambling-and-advertising-legal-regulatory-guide-binghamton-2026/)
 
 #### 12-Week Search Attention Trend — Binghamton
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 0 | 45 | -45 |
-| W2 | Jun 28 – Jul 4, 2026 | 0 | 48 | -48 |
-| W3 | Jul 5 – Jul 11, 2026 | 0 | 50 | -50 |
-| W4 | Jul 12 – Jul 18, 2026 | 0 | 49 | -49 |
-| W5 | Jul 19 – Jul 25, 2026 | 0 | 52 | -52 |
-| W6 | Jul 26 – Aug 1, 2026 | 0 | 51 | -51 |
-| W7 | Aug 2 – Aug 8, 2026 | 0 | 53 | -53 |
-| W8 | Aug 9 – Aug 15, 2026 | 0 | 54 | -54 |
-| W9 | Aug 16 – Aug 22, 2026 | 0 | 52 | -52 |
-| W10 | Aug 23 – Aug 29, 2026 | 0 | 55 | -55 |
-| W11 | Aug 30 – Sep 5, 2026 | 0 | 54 | -54 |
-| W12 | Sep 6 – Sep 12, 2026 | 0 | 56 | -56 |
+| W1 | Sep 20 – Sep 26, 2026 | 72 | 55 | +17 |
+| W2 | Sep 27 – Oct 3, 2026 | 32 | 47 | -15 |
+| W3 | Oct 4 – Oct 10, 2026 | 49 | 49 | 0 |
+| W4 | Oct 11 – Oct 17, 2026 | 39 | 36 | +3 |
+| W5 | Oct 18 – Oct 24, 2026 | 38 | 42 | -4 |
+| W6 | Oct 25 – Oct 31, 2026 | 36 | 48 | -12 |
+| W7 | Nov 1 – Nov 7, 2026 | 34 | 45 | -11 |
+| W8 | Nov 8 – Nov 14, 2026 | 23 | 33 | -10 |
+| W9 | Nov 15 – Nov 21, 2026 | 29 | 47 | -18 |
+| W10 | Nov 22 – Nov 28, 2026 | 33 | 72 | -39 |
+| W11 | Nov 29 – Dec 5, 2026 | 30 | 57 | -27 |
+| W12 | Dec 6 – Dec 12, 2026 | 36 | 64 | -28 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Binghamton, New York**held steady from 0/100 in W1 to 0/100 in W12, averaging 0.0/100 (12-week high: 0, low: 0) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Binghamton, New York**eased from 72/100 in W1 to 36/100 in W12, averaging 37.6/100 (12-week high: 72, low: 23) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More New York Markets
 

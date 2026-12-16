@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across North Dakota
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **North Dakota**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"sweepstakes casino"**across 2 tracked Nielsen DMAs in North Dakota. For state compliance metrics, see the [North Dakota regulatory framework](https://cryptocasinomedia.com/regulation/us/north-dakota/) .
+Welcome to the CryptoCasinoMedia coverage hub for **North Dakota**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"sweepstakes casino"**across 2 tracked Nielsen DMAs in North Dakota. For state compliance metrics, see the [North Dakota regulatory framework](https://cryptocasinomedia.com/regulation/us/north-dakota/) .
 
-- [North Dakota DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in North Dakota this week Search-trend analysis for North Dakota recorded a relative attention index of 66/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/north-dakota/how-crypto-gaming-search-trends-changed-north-dakota-last-week/)
+### Is Crypto Casino Gambling Legal in North Dakota in 2026?
+
+In 2026, regulated online casino gambling in North Dakota is Unauthorized / Prohibited (Charitable and tribal gaming operational), sports betting is Legal (Tribal retail only; statewide mobile unauthorized), and social sweepstakes casinos are Available (Standard promotional rules under N.D.C.C. § 12.1-28-01) under oversight of the Office of Attorney General - Gaming Division (N.D.C.C. § 53-06.1 et seq.; N.D.C.C. § 12.1-28-01). Department of Financial Institutions regulates digital asset transmissions; online gambling unauthorized. Live Google Trends search attention in North Dakota currently stands at 65/100, with 30 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited (Charitable and tribal gaming operational)
+Sports Betting
+Legal (Tribal retail only; statewide mobile unauthorized)
+Sweepstakes
+Available (Standard promotional rules under N.D.C.C. § 12.1-28-01)
+Regulator
+Office of Attorney General - Gaming Division
+- [North Dakota DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in North Dakota this week Search-trend analysis for North Dakota recorded a relative attention index of 65/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/north-dakota/how-crypto-gaming-search-trends-changed-north-dakota-last-week/)
 - [North Dakota RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in North Dakota by Search Interest See which tracked crypto-casino brands are attracting the most search attention in North Dakota, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/north-dakota/top-10-crypto-casinos-north-dakota/)
 - [North Dakota LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: North Dakota (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for North Dakota. Read legal guide →](https://cryptocasinomedia.com/local/north-dakota/crypto-gambling-and-advertising-legal-regulatory-guide-north-dakota-2026/)
 - [NORTH DAKOTA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in North Dakota: Gambling Winnings & State Rules (2026) Authoritative breakdown of North Dakota Office of State Tax Commissioner policies, IRS federal reporting, loss deductions, and digital asset capital gains for North Dakota. Read tax guide →](https://cryptocasinomedia.com/local/north-dakota/crypto-casino-taxes-north-dakota/)
+
+### LATEST NORTH DAKOTA PRESS RELEASES
+
+30 matched in ND
+payments | Oct 02, 2026 • CryptoPotato
+[North Dakota’s Roughrider Coin Goes Live on Fiserv and Solana](https://cryptocasinomedia.com/press-releases/north-dakotas-roughrider-coin-goes-live-on-fiserv-and-solana-2026/)
+regulation | Jan 29, 2025 • CasinoBeats
+[North Dakota Bill Seeks to Abolish the State’s Gambling Commission](https://cryptocasinomedia.com/press-releases/north-dakota-bill-seeks-to-abolish-the-states-gambling-commission-2025/)
+sportsbook | Jul 11, 2023 • CDC Gaming
+[Settlement stands in North Dakota gambling case after company retracts scrutinized email](https://cryptocasinomedia.com/press-releases/settlement-stands-in-north-dakota-gambling-case-after-company-retracts-scrutin-2023/)
+sportsbook | Jul 07, 2023 • CDC Gaming
+[North Dakota: Settlement reached in gambling violations case, but email draws Attorney General’s scrutiny](https://cryptocasinomedia.com/press-releases/north-dakota-settlement-reached-in-gambling-violations-case-but-email-draws-at-2023/)
+sportsbook | Jan 13, 2023 • CDC Gaming
+[North Dakota House passes measure to put sports betting legalization off tribal casinos before voters](https://cryptocasinomedia.com/press-releases/north-dakota-house-passes-measure-to-put-sports-betting-legalization-off-triba-2023/)
+sportsbook | Jan 10, 2023 • CDC Gaming
+[North Dakota considers legal sports betting outside of tribal casinos](https://cryptocasinomedia.com/press-releases/north-dakota-considers-legal-sports-betting-outside-of-tribal-casinos-2023/)
+payments | Dec 05, 2022 • CDC Gaming
+[North Dakota: Panel keeps electronic pull tab moratorium in place](https://cryptocasinomedia.com/press-releases/north-dakota-panel-keeps-electronic-pull-tab-moratorium-in-place-2022/)
+sportsbook | Dec 02, 2022 • CDC Gaming
+[Gov. Burgum, North Dakota tribes sign gambling compacts](https://cryptocasinomedia.com/press-releases/gov-burgum-north-dakota-tribes-sign-gambling-compacts-2022/)
+payments | May 16, 2021 • CryptoPotato
+[North Dakota City to Accept Cryptocurrencies for Utility Bill Payments](https://cryptocasinomedia.com/press-releases/north-dakota-city-to-accept-cryptocurrencies-for-utility-bill-payments-2021/)
+sportsbook | Sep 25, 2020 • Gambling Insider
+[IGT expands into North Dakota with Turtle Mountain deal](https://cryptocasinomedia.com/press-releases/igt-expands-into-north-dakota-with-turtle-mountain-deal-2020/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/north-dakota/data.json) · [Markdown](https://cryptocasinomedia.com/local/north-dakota/index.md)
 
 #### 12-Week Search Attention Trend — North Dakota
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 52 | 45 | +7 |
-| W2 | Jun 28 – Jul 4, 2026 | 57 | 48 | +9 |
-| W3 | Jul 5 – Jul 11, 2026 | 58 | 50 | +8 |
-| W4 | Jul 12 – Jul 18, 2026 | 58 | 49 | +9 |
-| W5 | Jul 19 – Jul 25, 2026 | 60 | 52 | +8 |
-| W6 | Jul 26 – Aug 1, 2026 | 60 | 51 | +9 |
-| W7 | Aug 2 – Aug 8, 2026 | 62 | 53 | +9 |
-| W8 | Aug 9 – Aug 15, 2026 | 64 | 54 | +10 |
-| W9 | Aug 16 – Aug 22, 2026 | 63 | 52 | +11 |
-| W10 | Aug 23 – Aug 29, 2026 | 64 | 55 | +9 |
-| W11 | Aug 30 – Sep 5, 2026 | 66 | 54 | +12 |
-| W12 | Sep 6 – Sep 12, 2026 | 66 | 56 | +10 |
+| W1 | Sep 20 – Sep 26, 2026 | 54 | 55 | -1 |
+| W2 | Sep 27 – Oct 3, 2026 | 46 | 47 | -1 |
+| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
+| W4 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
+| W5 | Oct 18 – Oct 24, 2026 | 42 | 42 | 0 |
+| W6 | Oct 25 – Oct 31, 2026 | 49 | 48 | +1 |
+| W7 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W9 | Nov 15 – Nov 21, 2026 | 46 | 47 | -1 |
+| W10 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
+| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **North Dakota**increased from 52/100 in W1 to 66/100 in W12, averaging 60.8/100 (12-week high: 66, low: 52) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **North Dakota**increased from 54/100 in W1 to 65/100 in W12, averaging 49.2/100 (12-week high: 71, low: 32) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore North Dakota Markets (2 DMAs)
 

@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Kansas media
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Kansas**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **35/100**with primary search focus on **"bitcoin casino"**across 4 tracked Nielsen DMAs in Kansas. For state compliance metrics, see the [Kansas regulatory framework](https://cryptocasinomedia.com/regulation/us/kansas/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Kansas**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"bitcoin casino"**across 4 tracked Nielsen DMAs in Kansas. For state compliance metrics, see the [Kansas regulatory framework](https://cryptocasinomedia.com/regulation/us/kansas/) .
 
-- [Kansas DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Kansas this week Search-trend analysis for Kansas recorded a relative attention index of 35/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/kansas/how-crypto-gaming-search-trends-changed-kansas-last-week/)
+### Is Crypto Casino Gambling Legal in Kansas in 2026?
+
+In 2026, regulated online casino gambling in Kansas is Unauthorized (State-owned commercial casinos & tribal gaming operational), sports betting is Legal & Operational (Mobile & Retail under K.S.A. § 74-8836), and social sweepstakes casinos are Available (Standard promotional sweepstakes under K.S.A. § 21-6403) under oversight of the Kansas Racing and Gaming Commission (KRGC) & Kansas Lottery (K.S.A. § 74-8781 et seq.; K.S.A. § 21-6403). Office of the State Bank Commissioner regulates money transmission; sportsbooks operate under Kansas Lottery and KRGC oversight in USD. Live Google Trends search attention in Kansas currently stands at 65/100, with 164 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (State-owned commercial casinos & tribal gaming operational)
+Sports Betting
+Legal & Operational (Mobile & Retail under K.S.A. § 74-8836)
+Sweepstakes
+Available (Standard promotional sweepstakes under K.S.A. § 21-6403)
+Regulator
+Kansas Racing and Gaming Commission (KRGC) & Kansas Lottery
+- [Kansas DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Kansas this week Search-trend analysis for Kansas recorded a relative attention index of 65/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/kansas/how-crypto-gaming-search-trends-changed-kansas-last-week/)
 - [Kansas RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Kansas by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Kansas, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/kansas/top-10-crypto-casinos-kansas/)
 - [Kansas LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Kansas (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Kansas. Read legal guide →](https://cryptocasinomedia.com/local/kansas/crypto-gambling-and-advertising-legal-regulatory-guide-kansas-2026/)
 - [KANSAS TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Kansas: Gambling Winnings & State Rules (2026) Authoritative breakdown of Kansas Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Kansas. Read tax guide →](https://cryptocasinomedia.com/local/kansas/crypto-casino-taxes-kansas/)
+
+### LATEST KANSAS PRESS RELEASES
+
+164 matched in KS
+crypto casinos | Nov 24, 2026 • PR Newswire
+[Sunlife and Kansas City Royals help students build healthy habits through Royal Moves fitness program](https://cryptocasinomedia.com/press-releases/sunlife-and-kansas-city-royals-help-students-build-healthy-habits-through-royal-2026/)
+sportsbook | Nov 17, 2026 • CDC Gaming
+[Kansas casino revenue rises to $36.4 million in October, up 1.5% year-over-year](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-to-364-million-in-october-up-15-year-over-year-2026/)
+sportsbook | Oct 19, 2026 • CDC Gaming
+[Kansas casino revenue rises 3.8% to $34.4 million in September](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-38-to-344-million-in-september-2026/)
+sportsbook | Sep 15, 2026 • CDC Gaming
+[Kansas casino revenue falls 1.8% to $36.7 million in August](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-falls-18-to-367-million-in-august-2026/)
+sportsbook | Aug 17, 2026 • CDC Gaming
+[Kansas casino revenue rises 3.2% to $37.3 million in July](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-32-to-373-million-in-july-2026/)
+sportsbook | Jul 22, 2026 • CDC Gaming
+[Kansas casino revenue down 0.4% to $34.1 million in June](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-down-04-to-341-million-in-june-2026/)
+sportsbook | Jul 08, 2026 • DailyCoin
+[XRP Scores Big With Kansas Jayhawks Partnership](https://cryptocasinomedia.com/press-releases/xrp-scores-big-with-kansas-jayhawks-partnership-2026/)
+regulation | Jun 26, 2026 • CDC Gaming
+[Kansas: Class 2 Gathering Charity Golf Tournament raises $129,300 for Boys & Girls Club of the Prairie Band Potawatomi Nation](https://cryptocasinomedia.com/press-releases/kansas-class-2-gathering-charity-golf-tournament-raises-129300-for-boys-girls-2026/)
+sportsbook | Jun 15, 2026 • CDC Gaming
+[Kansas casino revenue hits $39.8 million in May, up 5.5%](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-hits-398-million-in-may-up-55-2026/)
+payments | Jun 03, 2026 • CDC Gaming
+[Kansas: Everi deploys mobile gaming solution Vi at Prairie Band Casino & Resort](https://cryptocasinomedia.com/press-releases/kansas-everi-deploys-mobile-gaming-solution-vi-at-prairie-band-casino-resort-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/kansas/data.json) · [Markdown](https://cryptocasinomedia.com/local/kansas/index.md)
 
 #### 12-Week Search Attention Trend — Kansas
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 24 | 45 | -21 |
-| W2 | Jun 28 – Jul 4, 2026 | 25 | 48 | -23 |
-| W3 | Jul 5 – Jul 11, 2026 | 28 | 50 | -22 |
-| W4 | Jul 12 – Jul 18, 2026 | 27 | 49 | -22 |
-| W5 | Jul 19 – Jul 25, 2026 | 32 | 52 | -20 |
-| W6 | Jul 26 – Aug 1, 2026 | 28 | 51 | -23 |
-| W7 | Aug 2 – Aug 8, 2026 | 30 | 53 | -23 |
-| W8 | Aug 9 – Aug 15, 2026 | 36 | 54 | -18 |
-| W9 | Aug 16 – Aug 22, 2026 | 31 | 52 | -21 |
-| W10 | Aug 23 – Aug 29, 2026 | 33 | 55 | -22 |
-| W11 | Aug 30 – Sep 5, 2026 | 35 | 54 | -19 |
-| W12 | Sep 6 – Sep 12, 2026 | 35 | 56 | -21 |
+| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
+| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
+| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
+| W4 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
+| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
+| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
+| W7 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
+| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
+| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
+| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Kansas**increased from 24/100 in W1 to 35/100 in W12, averaging 30.3/100 (12-week high: 36, low: 24) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Kansas**increased from 57/100 in W1 to 65/100 in W12, averaging 49.9/100 (12-week high: 72, low: 32) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Kansas Markets (4 DMAs)
 

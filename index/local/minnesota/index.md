@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Minnesota me
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Minnesota**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **47/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in Minnesota. For state compliance metrics, see the [Minnesota regulatory framework](https://cryptocasinomedia.com/regulation/us/minnesota/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Minnesota**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in Minnesota. For state compliance metrics, see the [Minnesota regulatory framework](https://cryptocasinomedia.com/regulation/us/minnesota/) .
 
-- [Minnesota DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Minnesota this week Search-trend analysis for Minnesota recorded a relative attention index of 47/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/minnesota/how-crypto-gaming-search-trends-changed-minnesota-last-week/)
+### Is Crypto Casino Gambling Legal in Minnesota in 2026?
+
+In 2026, regulated online casino gambling in Minnesota is Unauthorized / Prohibited (Tribal retail casinos only), sports betting is Unauthorized / Prohibited, and social sweepstakes casinos are Available (Standard promotional rules under Minn. Stat. § 609.75) under oversight of the Minnesota Alcohol and Gambling Enforcement Division (AGED) / Minnesota Attorney General (Minn. Stat. § 609.75 et seq.; Minn. Stat. § 325F.69). Department of Commerce regulates money transmitters; online gambling contracts void under state law. Live Google Trends search attention in Minnesota currently stands at 65/100, with 107 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited (Tribal retail casinos only)
+Sports Betting
+Unauthorized / Prohibited
+Sweepstakes
+Available (Standard promotional rules under Minn. Stat. § 609.75)
+Regulator
+Minnesota Alcohol and Gambling Enforcement Division (AGED) / Minnesota Attorney General
+- [Minnesota DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Minnesota this week Search-trend analysis for Minnesota recorded a relative attention index of 65/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/minnesota/how-crypto-gaming-search-trends-changed-minnesota-last-week/)
 - [Minnesota RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Minnesota by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Minnesota, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/minnesota/top-10-crypto-casinos-minnesota/)
 - [Minnesota LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Minnesota (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Minnesota. Read legal guide →](https://cryptocasinomedia.com/local/minnesota/crypto-gambling-and-advertising-legal-regulatory-guide-minnesota-2026/)
 - [MINNESOTA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Minnesota: Gambling Winnings & State Rules (2026) Authoritative breakdown of Minnesota Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Minnesota. Read tax guide →](https://cryptocasinomedia.com/local/minnesota/crypto-casino-taxes-minnesota/)
+
+### LATEST MINNESOTA PRESS RELEASES
+
+107 matched in MN
+crypto casinos | Nov 24, 2026 • PR Newswire
+[Scientific Games Technology to Power the Minnesota Lottery's Omnichannel Sales](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/)
+regulation | Aug 25, 2026 • CDC Gaming
+[Minnesota: Mike Heavner named General Manager at Treasure Island Resort & Casino](https://cryptocasinomedia.com/press-releases/minnesota-mike-heavner-named-general-manager-at-treasure-island-resort-casino-2026/)
+regulation | Aug 05, 2026 • CDC Gaming
+[Minnesota lawmaker asks NCPG to end ‘unholy alliance’ with Kalshi](https://cryptocasinomedia.com/press-releases/minnesota-lawmaker-asks-ncpg-to-end-unholy-alliance-with-kalshi-2026/)
+regulation | Jun 04, 2026 • Gambling Insider
+[Polymarket Follows Kalshi, CFTC With Lawsuit Against Minnesota](https://cryptocasinomedia.com/press-releases/polymarket-follows-kalshi-cftc-with-lawsuit-against-minnesota-2026/)
+regulation | May 29, 2026 • Gambling Insider
+[Minnesota Prediction Market Ban, New York Regulation Proposal Lead Gambling Bills That Mattered This Week](https://cryptocasinomedia.com/press-releases/minnesota-prediction-market-ban-new-york-regulation-proposal-lead-gambling-bil-2026/)
+regulation | May 28, 2026 • Gambling Insider
+[Kalshi Sues Minnesota After State Enacts New Prediction Market Ban](https://cryptocasinomedia.com/press-releases/kalshi-sues-minnesota-after-state-enacts-new-prediction-market-ban-2026/)
+regulation | May 22, 2026 • Gambling Insider
+[Minnesota Lawsuit, Louisiana Sweeps Bills Lead Gambling Bills This Week](https://cryptocasinomedia.com/press-releases/minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026/)
+regulation | May 20, 2026 • Gambling Insider
+[CFTC Sues Minnesota Over Prediction Market Ban, Calling Law “Most Aggressive” State Crackdown Yet](https://cryptocasinomedia.com/press-releases/cftc-sues-minnesota-over-prediction-market-ban-calling-law-most-aggressive-sta-2026/)
+sportsbook | May 15, 2026 • CDC Gaming
+[Minnesota: Treasure Island Resort & Casino opens new poker room](https://cryptocasinomedia.com/press-releases/minnesota-treasure-island-resort-casino-opens-new-poker-room-2026/)
+sweepstakes | May 15, 2026 • Gambling Insider
+[Oklahoma Override, Minnesota Prediction Market Ban Lead This Week’s Gambling Bills That Mattered](https://cryptocasinomedia.com/press-releases/oklahoma-override-minnesota-prediction-market-ban-lead-this-weeks-gambling-bil-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/minnesota/data.json) · [Markdown](https://cryptocasinomedia.com/local/minnesota/index.md)
 
 #### 12-Week Search Attention Trend — Minnesota
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 35 | 45 | -10 |
-| W2 | Jun 28 – Jul 4, 2026 | 38 | 48 | -10 |
-| W3 | Jul 5 – Jul 11, 2026 | 41 | 50 | -9 |
-| W4 | Jul 12 – Jul 18, 2026 | 41 | 49 | -8 |
-| W5 | Jul 19 – Jul 25, 2026 | 43 | 52 | -9 |
-| W6 | Jul 26 – Aug 1, 2026 | 41 | 51 | -10 |
-| W7 | Aug 2 – Aug 8, 2026 | 44 | 53 | -9 |
-| W8 | Aug 9 – Aug 15, 2026 | 46 | 54 | -8 |
-| W9 | Aug 16 – Aug 22, 2026 | 44 | 52 | -8 |
-| W10 | Aug 23 – Aug 29, 2026 | 47 | 55 | -8 |
-| W11 | Aug 30 – Sep 5, 2026 | 47 | 54 | -7 |
-| W12 | Sep 6 – Sep 12, 2026 | 47 | 56 | -9 |
+| W1 | Sep 20 – Sep 26, 2026 | 56 | 55 | +1 |
+| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
+| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
+| W4 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
+| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
+| W6 | Oct 25 – Oct 31, 2026 | 50 | 48 | +2 |
+| W7 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
+| W8 | Nov 8 – Nov 14, 2026 | 33 | 33 | 0 |
+| W9 | Nov 15 – Nov 21, 2026 | 48 | 47 | +1 |
+| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
+| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Minnesota**increased from 35/100 in W1 to 47/100 in W12, averaging 42.8/100 (12-week high: 47, low: 35) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Minnesota**increased from 56/100 in W1 to 65/100 in W12, averaging 50.2/100 (12-week high: 72, low: 33) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Minnesota Markets (6 DMAs)
 

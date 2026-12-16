@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across California m
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **California**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"crypto casino"**across 10 tracked Nielsen DMAs in California. For state compliance metrics, see the [California regulatory framework](https://cryptocasinomedia.com/regulation/us/california/) .
+Welcome to the CryptoCasinoMedia coverage hub for **California**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"crypto casino"**across 10 tracked Nielsen DMAs in California. For state compliance metrics, see the [California regulatory framework](https://cryptocasinomedia.com/regulation/us/california/) .
 
-- [California DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in California this week Search-trend analysis for California recorded a relative attention index of 65/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/california/how-crypto-gaming-search-trends-changed-california-last-week/)
+### Is Crypto Casino Gambling Legal in California in 2026?
+
+In 2026, regulated online casino gambling in California is Unauthorized / Illegal (Cal. Penal Code § 337a), sports betting is Unauthorized / Illegal (Cal. Penal Code § 337a), and social sweepstakes casinos are Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o) under oversight of the California Gambling Control Commission (CGCC) & Bureau of Gambling Control (Cal. Penal Code § 330, § 337a; Cal. Bus. & Prof. Code § 17500, § 17539.1; UCL § 17200). California Digital Financial Assets Act (DFPI oversight) and Money Transmitter Act (Cal. Fin. Code § 2000); commercial online crypto gaming strictly illegal. Live Google Trends search attention in California currently stands at 66/100, with 779 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Illegal (Cal. Penal Code § 337a)
+Sports Betting
+Unauthorized / Illegal (Cal. Penal Code § 337a)
+Sweepstakes
+Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o)
+Regulator
+California Gambling Control Commission (CGCC) & Bureau of Gambling Control
+- [California DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in California this week Search-trend analysis for California recorded a relative attention index of 66/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/california/how-crypto-gaming-search-trends-changed-california-last-week/)
 - [California RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in California by Search Interest See which tracked crypto-casino brands are attracting the most search attention in California, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/california/top-10-crypto-casinos-california/)
 - [California LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: California (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for California. Read legal guide →](https://cryptocasinomedia.com/local/california/crypto-gambling-and-advertising-legal-regulatory-guide-california-2026/)
 - [CALIFORNIA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in California: Gambling Winnings & State Rules (2026) Authoritative breakdown of California Franchise Tax Board (FTB) policies, IRS federal reporting, loss deductions, and digital asset capital gains for California. Read tax guide →](https://cryptocasinomedia.com/local/california/crypto-casino-taxes-california/)
+
+### LATEST CALIFORNIA PRESS RELEASES
+
+779 matched in CA
+regulation | May 22, 2026 • iGaming Business
+[California card rooms secure preliminary injunction for blackjack and player-dealer rules, but fight far from over](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/)
+regulation | Nov 30, 2026 • CDC Gaming
+[California: Seven tribes form Cahuilla Tribal Coalition](https://cryptocasinomedia.com/press-releases/california-seven-tribes-form-cahuilla-tribal-coalition-2026/)
+regulation | Nov 24, 2026 • PR Newswire
+[The Swansons Music to Represent Team USA in High-Energy Halftime Performance at Toyota Arena in Ontario, California](https://cryptocasinomedia.com/press-releases/the-swansons-music-to-represent-team-usa-in-high-energy-halftime-performance-at-2026/)
+regulation | Nov 24, 2026 • PR Newswire
+[California Unveils Draft Emergency Regulation to Prohibit Artificial Stone Fabrication](https://cryptocasinomedia.com/press-releases/california-unveils-draft-emergency-regulation-to-prohibit-artificial-stone-fabri-2026/)
+payments | Nov 24, 2026 • PR Newswire
+[TEAMSTERS CALIFORNIA SUES DMV TO PROTECT PUBLIC FROM DRIVERLESS TRUCK DANGERS](https://cryptocasinomedia.com/press-releases/teamsters-california-sues-dmv-to-protect-public-from-driverless-truck-dangers-2026/)
+regulation | Nov 23, 2026 • CDC Gaming
+[California: Morongo Casino name Damon Sandoval as CEO](https://cryptocasinomedia.com/press-releases/california-morongo-casino-name-damon-sandoval-as-ceo-2026/)
+sportsbook | Nov 14, 2026 • Gambling Insider
+[California Tribe Opens Sportsbook Despite Statewide Betting Ban](https://cryptocasinomedia.com/press-releases/california-tribe-opens-sportsbook-despite-statewide-betting-ban-2026/)
+sportsbook | Nov 06, 2026 • Gambling Insider
+[The Gambling Wire: California Tribes Win Kalshi Injunction as CFTC Challenges Geographic Restrictions](https://cryptocasinomedia.com/press-releases/the-gambling-wire-california-tribes-win-kalshi-injunction-as-cftc-challenges-g-2026/)
+crypto casinos | Oct 28, 2026 • CDC Gaming
+[California: North Fork Mono Casino opens a day earlier than expected](https://cryptocasinomedia.com/press-releases/california-north-fork-mono-casino-opens-a-day-earlier-than-expected-2026/)
+payments | Sep 29, 2026 • CDC Gaming
+[IGT to provide ADVANTAGE X management system to California casino](https://cryptocasinomedia.com/press-releases/igt-to-provide-advantage-x-management-system-to-california-casino-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/california/data.json) · [Markdown](https://cryptocasinomedia.com/local/california/index.md)
 
 #### 12-Week Search Attention Trend — California
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 54 | 45 | +9 |
-| W2 | Jun 28 – Jul 4, 2026 | 54 | 48 | +6 |
-| W3 | Jul 5 – Jul 11, 2026 | 58 | 50 | +8 |
-| W4 | Jul 12 – Jul 18, 2026 | 59 | 49 | +10 |
-| W5 | Jul 19 – Jul 25, 2026 | 62 | 52 | +10 |
-| W6 | Jul 26 – Aug 1, 2026 | 57 | 51 | +6 |
-| W7 | Aug 2 – Aug 8, 2026 | 62 | 53 | +9 |
-| W8 | Aug 9 – Aug 15, 2026 | 65 | 54 | +11 |
-| W9 | Aug 16 – Aug 22, 2026 | 60 | 52 | +8 |
-| W10 | Aug 23 – Aug 29, 2026 | 65 | 55 | +10 |
-| W11 | Aug 30 – Sep 5, 2026 | 65 | 54 | +11 |
-| W12 | Sep 6 – Sep 12, 2026 | 65 | 56 | +9 |
+| W1 | Sep 20 – Sep 26, 2026 | 47 | 55 | -8 |
+| W2 | Sep 27 – Oct 3, 2026 | 54 | 47 | +7 |
+| W3 | Oct 4 – Oct 10, 2026 | 72 | 49 | +23 |
+| W4 | Oct 11 – Oct 17, 2026 | 58 | 36 | +22 |
+| W5 | Oct 18 – Oct 24, 2026 | 48 | 42 | +6 |
+| W6 | Oct 25 – Oct 31, 2026 | 54 | 48 | +6 |
+| W7 | Nov 1 – Nov 7, 2026 | 57 | 45 | +12 |
+| W8 | Nov 8 – Nov 14, 2026 | 48 | 33 | +15 |
+| W9 | Nov 15 – Nov 21, 2026 | 62 | 47 | +15 |
+| W10 | Nov 22 – Nov 28, 2026 | 64 | 72 | -8 |
+| W11 | Nov 29 – Dec 5, 2026 | 64 | 57 | +7 |
+| W12 | Dec 6 – Dec 12, 2026 | 66 | 64 | +2 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **California**increased from 54/100 in W1 to 65/100 in W12, averaging 60.5/100 (12-week high: 65, low: 54) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **California**increased from 47/100 in W1 to 66/100 in W12, averaging 57.8/100 (12-week high: 72, low: 47) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore California Markets (10 DMAs)
 

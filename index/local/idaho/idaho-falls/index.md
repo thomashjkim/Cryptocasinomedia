@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Idaho Falls-Pocatello (Idaho Falls ID)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"crypto casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Idaho Falls-Pocatello (Idaho Falls ID)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"crypto casino"**.
 
 [View Idaho Falls-Pocatello Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/idaho/idaho-falls/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Idaho Falls metro a
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Idaho Falls or Idaho is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Idaho Council on Problem Gambling: 1-800-GAMBLER**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Idaho Falls-Pocatello DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Idaho Falls-Pocatello this week Search-trend analysis for Idaho Falls-Pocatello recorded a relative attention index of 63/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/idaho/idaho-falls/how-crypto-gaming-search-trends-changed-idaho-falls-last-week/)
+- [Idaho Falls-Pocatello DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Idaho Falls-Pocatello this week Search-trend analysis for Idaho Falls-Pocatello recorded a relative attention index of 63/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/idaho/idaho-falls/how-crypto-gaming-search-trends-changed-idaho-falls-last-week/)
 - [Idaho Falls-Pocatello LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Idaho Falls-Pocatello (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Idaho Falls-Pocatello. Read legal guide →](https://cryptocasinomedia.com/local/idaho/idaho-falls/crypto-gambling-and-advertising-legal-regulatory-guide-idaho-falls-2026/)
 
 #### 12-Week Search Attention Trend — Idaho Falls-Pocatello
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 53 | 45 | +8 |
-| W2 | Jun 28 – Jul 4, 2026 | 52 | 48 | +4 |
-| W3 | Jul 5 – Jul 11, 2026 | 58 | 50 | +8 |
-| W4 | Jul 12 – Jul 18, 2026 | 57 | 49 | +8 |
-| W5 | Jul 19 – Jul 25, 2026 | 61 | 52 | +9 |
-| W6 | Jul 26 – Aug 1, 2026 | 55 | 51 | +4 |
-| W7 | Aug 2 – Aug 8, 2026 | 60 | 53 | +7 |
-| W8 | Aug 9 – Aug 15, 2026 | 64 | 54 | +10 |
-| W9 | Aug 16 – Aug 22, 2026 | 58 | 52 | +6 |
-| W10 | Aug 23 – Aug 29, 2026 | 63 | 55 | +8 |
-| W11 | Aug 30 – Sep 5, 2026 | 63 | 54 | +9 |
-| W12 | Sep 6 – Sep 12, 2026 | 63 | 56 | +7 |
+| W1 | Sep 20 – Sep 26, 2026 | 53 | 55 | -2 |
+| W2 | Sep 27 – Oct 3, 2026 | 46 | 47 | -1 |
+| W3 | Oct 4 – Oct 10, 2026 | 50 | 49 | +1 |
+| W4 | Oct 11 – Oct 17, 2026 | 34 | 36 | -2 |
+| W5 | Oct 18 – Oct 24, 2026 | 41 | 42 | -1 |
+| W6 | Oct 25 – Oct 31, 2026 | 49 | 48 | +1 |
+| W7 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
+| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W9 | Nov 15 – Nov 21, 2026 | 45 | 47 | -2 |
+| W10 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W11 | Nov 29 – Dec 5, 2026 | 58 | 57 | +1 |
+| W12 | Dec 6 – Dec 12, 2026 | 63 | 64 | -1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Idaho Falls, Idaho**increased from 53/100 in W1 to 63/100 in W12, averaging 58.9/100 (12-week high: 64, low: 52) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Idaho Falls, Idaho**increased from 53/100 in W1 to 63/100 in W12, averaging 49.2/100 (12-week high: 71, low: 34) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Idaho Markets
 

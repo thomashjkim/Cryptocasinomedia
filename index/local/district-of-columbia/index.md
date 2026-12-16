@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across District of 
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **District of Columbia**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **0/100**with primary search focus on **"None Detected"**across 1 tracked Nielsen DMAs in District of Columbia. For state compliance metrics, see the [District of Columbia regulatory framework](https://cryptocasinomedia.com/regulation/us/district-of-columbia/) .
+Welcome to the CryptoCasinoMedia coverage hub for **District of Columbia**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"None Detected"**across 1 tracked Nielsen DMAs in District of Columbia. For state compliance metrics, see the [District of Columbia regulatory framework](https://cryptocasinomedia.com/regulation/us/district-of-columbia/) .
 
-- [District of Columbia DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in District of Columbia this week Search-trend analysis for District of Columbia recorded a relative attention index of 0/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/district-of-columbia/how-crypto-gaming-search-trends-changed-district-of-columbia-last-week/)
+### Is Crypto Casino Gambling Legal in District of Columbia in 2026?
+
+In 2026, regulated online casino gambling in District of Columbia is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile & Retail under D.C. Code § 36-621.01), and social sweepstakes casinos are Available (Standard promotional sweepstakes under D.C. Code § 22-1701) under oversight of the Office of Lottery and Gaming (OLG) (D.C. Code § 36-621.01 et seq.; D.C. Code § 22-1701). DISB regulates money transmission; sportsbooks operate under strict fiat settlement requirements. Live Google Trends search attention in District of Columbia currently stands at 63/100, with 175 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited
+Sports Betting
+Legal & Operational (Mobile & Retail under D.C. Code § 36-621.01)
+Sweepstakes
+Available (Standard promotional sweepstakes under D.C. Code § 22-1701)
+Regulator
+Office of Lottery and Gaming (OLG)
+- [District of Columbia DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in District of Columbia this week Search-trend analysis for District of Columbia recorded a relative attention index of 63/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/district-of-columbia/how-crypto-gaming-search-trends-changed-district-of-columbia-last-week/)
 - [District of Columbia RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in District of Columbia by Search Interest See which tracked crypto-casino brands are attracting the most search attention in District of Columbia, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/district-of-columbia/top-10-crypto-casinos-district-of-columbia/)
 - [District of Columbia LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: District of Columbia (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for District of Columbia. Read legal guide →](https://cryptocasinomedia.com/local/district-of-columbia/crypto-gambling-and-advertising-legal-regulatory-guide-district-of-columbia-2026/)
 - [DISTRICT OF COLUMBIA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in District of Columbia: Gambling Winnings & State Rules (2026) Authoritative breakdown of District of Columbia Office of Tax and Revenue (OTR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for District of Columbia. Read tax guide →](https://cryptocasinomedia.com/local/district-of-columbia/crypto-casino-taxes-district-of-columbia/)
+
+### LATEST DISTRICT OF COLUMBIA PRESS RELEASES
+
+175 matched in DC
+sportsbook | Sep 08, 2026 • CDC Gaming
+[Washington, D.C.: Bet365 expands footprint with launch in district](https://cryptocasinomedia.com/press-releases/washington-dc-bet365-expands-footprint-with-launch-in-district-2026/)
+sportsbook | Sep 08, 2026 • SBC News
+[bet365 announces Washington D.C. launch](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/)
+sportsbook | Jun 25, 2026 • Gambling Insider
+[No Betting Allowed at 2027 NFL Draft in Washington, DC](https://cryptocasinomedia.com/press-releases/no-betting-allowed-at-2027-nfl-draft-in-washington-dc-2026/)
+sweepstakes | Apr 15, 2026 • Gambling Insider
+[Washington D.C. Moves to Legalize Online Casinos and Ban Sweepstakes Gaming](https://cryptocasinomedia.com/press-releases/washington-dc-moves-to-legalize-online-casinos-and-ban-sweepstakes-gaming-2026/)
+sportsbook | Jan 22, 2025 • Gambling Insider
+[ESPN Bet launches in Washington DC through new partnership](https://cryptocasinomedia.com/press-releases/espn-bet-launches-in-washington-dc-through-new-partnership-2025/)
+sportsbook | May 20, 2023 • Focus Gaming News
+[Washington DC sports betting handle drops in April](https://cryptocasinomedia.com/press-releases/washington-dc-sports-betting-handle-drops-in-april-2023/)
+payments | Sep 22, 2021 • CryptoSlate
+[Cardano’s Charles Hoskinson heads to Washington DC to sort out Infrastructure Bill](https://cryptocasinomedia.com/press-releases/cardanos-charles-hoskinson-heads-to-washington-dc-to-sort-out-infrastructure-b-2021/)
+payments | Jul 01, 2020 • CryptoPotato
+[Washington DC Lawyers Can Accept Cryptocurrency Payments, The District Of Columbia’s Bar Says](https://cryptocasinomedia.com/press-releases/washington-dc-lawyers-can-accept-cryptocurrency-payments-the-district-of-colum-2020/)
+sportsbook | Jan 22, 2025 • iGaming Business
+[ESPN Bet enters 20th market with Washington DC launch](https://cryptocasinomedia.com/press-releases/espn-bet-enters-20th-market-with-washington-dc-launch-2025/)
+sportsbook | Mar 22, 2023 • CDC Gaming
+[Sports-betting exec Joe Asher named to chair board of Washington, D.C., think tank](https://cryptocasinomedia.com/press-releases/sports-betting-exec-joe-asher-named-to-chair-board-of-washington-dc-think-tank-2023/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/district-of-columbia/data.json) · [Markdown](https://cryptocasinomedia.com/local/district-of-columbia/index.md)
 
 #### 12-Week Search Attention Trend — District of Columbia
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 0 | 45 | -45 |
-| W2 | Jun 28 – Jul 4, 2026 | 0 | 48 | -48 |
-| W3 | Jul 5 – Jul 11, 2026 | 0 | 50 | -50 |
-| W4 | Jul 12 – Jul 18, 2026 | 0 | 49 | -49 |
-| W5 | Jul 19 – Jul 25, 2026 | 0 | 52 | -52 |
-| W6 | Jul 26 – Aug 1, 2026 | 0 | 51 | -51 |
-| W7 | Aug 2 – Aug 8, 2026 | 0 | 53 | -53 |
-| W8 | Aug 9 – Aug 15, 2026 | 0 | 54 | -54 |
-| W9 | Aug 16 – Aug 22, 2026 | 0 | 52 | -52 |
-| W10 | Aug 23 – Aug 29, 2026 | 0 | 55 | -55 |
-| W11 | Aug 30 – Sep 5, 2026 | 0 | 54 | -54 |
-| W12 | Sep 6 – Sep 12, 2026 | 0 | 56 | -56 |
+| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
+| W2 | Sep 27 – Oct 3, 2026 | 49 | 47 | +2 |
+| W3 | Oct 4 – Oct 10, 2026 | 49 | 49 | 0 |
+| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W5 | Oct 18 – Oct 24, 2026 | 41 | 42 | -1 |
+| W6 | Oct 25 – Oct 31, 2026 | 49 | 48 | +1 |
+| W7 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
+| W10 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W11 | Nov 29 – Dec 5, 2026 | 57 | 57 | 0 |
+| W12 | Dec 6 – Dec 12, 2026 | 63 | 64 | -1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **District of Columbia**held steady from 0/100 in W1 to 0/100 in W12, averaging 0.0/100 (12-week high: 0, low: 0) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **District of Columbia**increased from 57/100 in W1 to 63/100 in W12, averaging 50.2/100 (12-week high: 74, low: 34) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore District of Columbia Markets (1 DMAs)
 

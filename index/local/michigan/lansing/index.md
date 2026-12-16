@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Lansing (Lansing MI)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **22/100**with primary search focus on **"sports betting"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Lansing (Lansing MI)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **59/100**with primary search focus on **"sports betting"**.
 
 [View Lansing Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/michigan/lansing/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Lansing metro are m
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Lansing or Michigan is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Michigan Department of Health & Human Services Gambling Helpline: 1-800-270-7117**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Lansing DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Lansing this week Search-trend analysis for Lansing recorded a relative attention index of 22/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/michigan/lansing/how-crypto-gaming-search-trends-changed-lansing-last-week/)
+- [Lansing DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Lansing this week Search-trend analysis for Lansing recorded a relative attention index of 59/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/michigan/lansing/how-crypto-gaming-search-trends-changed-lansing-last-week/)
 - [Lansing LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Lansing (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Lansing. Read legal guide →](https://cryptocasinomedia.com/local/michigan/lansing/crypto-gambling-and-advertising-legal-regulatory-guide-lansing-2026/)
 
 #### 12-Week Search Attention Trend — Lansing
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 11 | 45 | -34 |
-| W2 | Jun 28 – Jul 4, 2026 | 10 | 48 | -38 |
-| W3 | Jul 5 – Jul 11, 2026 | 12 | 50 | -38 |
-| W4 | Jul 12 – Jul 18, 2026 | 14 | 49 | -35 |
-| W5 | Jul 19 – Jul 25, 2026 | 19 | 52 | -33 |
-| W6 | Jul 26 – Aug 1, 2026 | 13 | 51 | -38 |
-| W7 | Aug 2 – Aug 8, 2026 | 17 | 53 | -36 |
-| W8 | Aug 9 – Aug 15, 2026 | 22 | 54 | -32 |
-| W9 | Aug 16 – Aug 22, 2026 | 16 | 52 | -36 |
-| W10 | Aug 23 – Aug 29, 2026 | 20 | 55 | -35 |
-| W11 | Aug 30 – Sep 5, 2026 | 21 | 54 | -33 |
-| W12 | Sep 6 – Sep 12, 2026 | 22 | 56 | -34 |
+| W1 | Sep 20 – Sep 26, 2026 | 39 | 55 | -16 |
+| W2 | Sep 27 – Oct 3, 2026 | 68 | 47 | +21 |
+| W3 | Oct 4 – Oct 10, 2026 | 71 | 49 | +22 |
+| W4 | Oct 11 – Oct 17, 2026 | 47 | 36 | +11 |
+| W5 | Oct 18 – Oct 24, 2026 | 71 | 42 | +29 |
+| W6 | Oct 25 – Oct 31, 2026 | 52 | 48 | +4 |
+| W7 | Nov 1 – Nov 7, 2026 | 69 | 45 | +24 |
+| W8 | Nov 8 – Nov 14, 2026 | 52 | 33 | +19 |
+| W9 | Nov 15 – Nov 21, 2026 | 58 | 47 | +11 |
+| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W11 | Nov 29 – Dec 5, 2026 | 64 | 57 | +7 |
+| W12 | Dec 6 – Dec 12, 2026 | 59 | 64 | -5 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Lansing, Michigan**increased from 11/100 in W1 to 22/100 in W12, averaging 16.4/100 (12-week high: 22, low: 10) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Lansing, Michigan**increased from 39/100 in W1 to 59/100 in W12, averaging 60.2/100 (12-week high: 72, low: 39) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Michigan Markets
 

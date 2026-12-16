@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across New Mexico m
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **New Mexico**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **28/100**with primary search focus on **"crypto casino"**across 1 tracked Nielsen DMAs in New Mexico. For state compliance metrics, see the [New Mexico regulatory framework](https://cryptocasinomedia.com/regulation/us/new-mexico/) .
+Welcome to the CryptoCasinoMedia coverage hub for **New Mexico**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"crypto casino"**across 1 tracked Nielsen DMAs in New Mexico. For state compliance metrics, see the [New Mexico regulatory framework](https://cryptocasinomedia.com/regulation/us/new-mexico/) .
 
-- [New Mexico DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in New Mexico this week Search-trend analysis for New Mexico recorded a relative attention index of 28/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/new-mexico/how-crypto-gaming-search-trends-changed-new-mexico-last-week/)
+### Is Crypto Casino Gambling Legal in New Mexico in 2026?
+
+In 2026, regulated online casino gambling in New Mexico is Unauthorized / Prohibited (Tribal retail casinos operational under compacts), sports betting is Legal (Tribal retail on sovereign lands under tribal-state gaming compacts; mobile unauthorized), and social sweepstakes casinos are Available (Standard promotional sweepstakes under NMSA § 30-19-1) under oversight of the New Mexico Gaming Control Board (NMGCB) (NMSA § 60-2E-1 et seq.; NMSA § 30-19-1 et seq.). Financial Institutions Division regulates money transmission; online commercial crypto gambling unauthorized. Live Google Trends search attention in New Mexico currently stands at 63/100, with 52 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited (Tribal retail casinos operational under compacts)
+Sports Betting
+Legal (Tribal retail on sovereign lands under tribal-state gaming compacts; mobile unauthorized)
+Sweepstakes
+Available (Standard promotional sweepstakes under NMSA § 30-19-1)
+Regulator
+New Mexico Gaming Control Board (NMGCB)
+- [New Mexico DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in New Mexico this week Search-trend analysis for New Mexico recorded a relative attention index of 63/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/new-mexico/how-crypto-gaming-search-trends-changed-new-mexico-last-week/)
 - [New Mexico RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in New Mexico by Search Interest See which tracked crypto-casino brands are attracting the most search attention in New Mexico, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/new-mexico/top-10-crypto-casinos-new-mexico/)
 - [New Mexico LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: New Mexico (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for New Mexico. Read legal guide →](https://cryptocasinomedia.com/local/new-mexico/crypto-gambling-and-advertising-legal-regulatory-guide-new-mexico-2026/)
 - [NEW MEXICO TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in New Mexico: Gambling Winnings & State Rules (2026) Authoritative breakdown of New Mexico Taxation and Revenue Department policies, IRS federal reporting, loss deductions, and digital asset capital gains for New Mexico. Read tax guide →](https://cryptocasinomedia.com/local/new-mexico/crypto-casino-taxes-new-mexico/)
+
+### LATEST NEW MEXICO PRESS RELEASES
+
+52 matched in NM
+sportsbook | Aug 26, 2026 • Focus Gaming News
+[Novig prediction market cases paused in Massachusetts and New Mexico](https://cryptocasinomedia.com/press-releases/novig-prediction-market-cases-paused-in-massachusetts-and-new-mexico-2026/)
+sportsbook | Aug 26, 2026 • Gambling Insider
+[Novig Gets Massachusetts Stay, Seeks Same in New Mexico](https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/)
+payments | Jul 27, 2026 • CDC Gaming
+[New Mexico: Route 66 Casino Hotel to hold celebration to commemorate highway’s centennial](https://cryptocasinomedia.com/press-releases/new-mexico-route-66-casino-hotel-to-hold-celebration-to-commemorate-highways-c-2026/)
+regulation | Jun 16, 2026 • Focus Gaming News
+[CFTC sues New Mexico over attempt to apply state gaming laws to prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-over-attempt-to-apply-state-gaming-laws-to-prediction-mar-2026/)
+sportsbook | Jun 05, 2026 • Gambling Insider
+[New Mexico Sues Kalshi, Says It ‘Looks and Quacks Like a Sportsbook’](https://cryptocasinomedia.com/press-releases/new-mexico-sues-kalshi-says-it-looks-and-quacks-like-a-sportsbook-2026/)
+crypto casinos | Apr 23, 2026 • CDC Gaming
+[New Mexico: Mike Apachee appointed Lead Casino Shift Manager at Fire Rock Navajo Casino](https://cryptocasinomedia.com/press-releases/new-mexico-mike-apachee-appointed-lead-casino-shift-manager-at-fire-rock-navaj-2026/)
+sportsbook | Jul 18, 2025 • CasinoBeats
+[Mescalero Tribe Calls For New Mexico To Curb Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/mescalero-tribe-calls-for-new-mexico-to-curb-sports-prediction-markets-2025/)
+crypto casinos | May 23, 2023 • CDC Gaming
+[New Mexico: Dynamic Games Solutions opens new office in Albuquerque](https://cryptocasinomedia.com/press-releases/new-mexico-dynamic-games-solutions-opens-new-office-in-albuquerque-2023/)
+sportsbook | Jan 07, 2023 • CDC Gaming
+[Regulators focus on future of New Mexico horse racing](https://cryptocasinomedia.com/press-releases/regulators-focus-on-future-of-new-mexico-horse-racing-2023/)
+sportsbook | Apr 17, 2020 • CDC Gaming
+[New Mexico horse owners push for lifting live racing ban](https://cryptocasinomedia.com/press-releases/new-mexico-horse-owners-push-for-lifting-live-racing-ban-2020/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/new-mexico/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-mexico/index.md)
 
 #### 12-Week Search Attention Trend — New Mexico
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 18 | 45 | -27 |
-| W2 | Jun 28 – Jul 4, 2026 | 16 | 48 | -32 |
-| W3 | Jul 5 – Jul 11, 2026 | 18 | 50 | -32 |
-| W4 | Jul 12 – Jul 18, 2026 | 20 | 49 | -29 |
-| W5 | Jul 19 – Jul 25, 2026 | 26 | 52 | -26 |
-| W6 | Jul 26 – Aug 1, 2026 | 19 | 51 | -32 |
-| W7 | Aug 2 – Aug 8, 2026 | 23 | 53 | -30 |
-| W8 | Aug 9 – Aug 15, 2026 | 29 | 54 | -25 |
-| W9 | Aug 16 – Aug 22, 2026 | 22 | 52 | -30 |
-| W10 | Aug 23 – Aug 29, 2026 | 26 | 55 | -29 |
-| W11 | Aug 30 – Sep 5, 2026 | 27 | 54 | -27 |
-| W12 | Sep 6 – Sep 12, 2026 | 28 | 56 | -28 |
+| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
+| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
+| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
+| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
+| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
+| W7 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
+| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
+| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
+| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
+| W12 | Dec 6 – Dec 12, 2026 | 63 | 64 | -1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **New Mexico**increased from 18/100 in W1 to 28/100 in W12, averaging 22.7/100 (12-week high: 29, low: 16) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **New Mexico**increased from 57/100 in W1 to 63/100 in W12, averaging 49.9/100 (12-week high: 72, low: 35) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore New Mexico Markets (1 DMAs)
 

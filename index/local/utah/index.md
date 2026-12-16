@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Utah media m
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Utah**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **62/100**with primary search focus on **"solana casino"**across 1 tracked Nielsen DMAs in Utah. For state compliance metrics, see the [Utah regulatory framework](https://cryptocasinomedia.com/regulation/us/utah/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Utah**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"solana casino"**across 1 tracked Nielsen DMAs in Utah. For state compliance metrics, see the [Utah regulatory framework](https://cryptocasinomedia.com/regulation/us/utah/) .
 
-- [Utah DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Utah this week Search-trend analysis for Utah recorded a relative attention index of 62/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/utah/how-crypto-gaming-search-trends-changed-utah-last-week/)
+### Is Crypto Casino Gambling Legal in Utah in 2026?
+
+In 2026, regulated online casino gambling in Utah is Unauthorized / Strictly Prohibited (Complete constitutional and statutory ban under Utah Const. Art. VI § 27), sports betting is Unauthorized / Strictly Prohibited, and social sweepstakes casinos are Prohibited (Utah Code § 76-10-1102; explicit constitutional ban prohibits all gambling and simulated sweepstakes with prizes) under oversight of the Utah Attorney General (Utah Const. Art. VI § 27; Utah Code § 76-10-1101 et seq.). Department of Financial Institutions oversees financial transmitters; all gambling agreements and transactions void and criminalized. Live Google Trends search attention in Utah currently stands at 64/100, with 63 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Strictly Prohibited (Complete constitutional and statutory ban under Utah Const. Art. VI § 27)
+Sports Betting
+Unauthorized / Strictly Prohibited
+Sweepstakes
+Prohibited (Utah Code § 76-10-1102; explicit constitutional ban prohibits all gambling and simulated sweepstakes with prizes)
+Regulator
+Utah Attorney General
+- [Utah DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Utah this week Search-trend analysis for Utah recorded a relative attention index of 64/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/utah/how-crypto-gaming-search-trends-changed-utah-last-week/)
 - [Utah RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Utah by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Utah, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/utah/top-10-crypto-casinos-utah/)
 - [Utah LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Utah (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Utah. Read legal guide →](https://cryptocasinomedia.com/local/utah/crypto-gambling-and-advertising-legal-regulatory-guide-utah-2026/)
 - [UTAH TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Utah: Gambling Winnings & State Rules (2026) Authoritative breakdown of Utah State Tax Commission policies, IRS federal reporting, loss deductions, and digital asset capital gains for Utah. Read tax guide →](https://cryptocasinomedia.com/local/utah/crypto-casino-taxes-utah/)
+
+### LATEST UTAH PRESS RELEASES
+
+63 matched in UT
+crypto casinos | Nov 26, 2026 • CryptoSlate
+[Utah drops 14 criminal charges against Kalshi but threatens to bring them back if trading resumes](https://cryptocasinomedia.com/press-releases/utah-drops-14-criminal-charges-against-kalshi-but-threatens-to-bring-them-back-2026/)
+sportsbook | Nov 24, 2026 • CryptoPotato
+[177,000 Users Hit as Kalshi Suspends Utah Operations Over Gambling Dispute](https://cryptocasinomedia.com/press-releases/177000-users-hit-as-kalshi-suspends-utah-operations-over-gambling-dispute-2026/)
+sportsbook | Nov 18, 2026 • CDC Gaming
+[Utah, Florida attorneys general take their gambling messages to social media](https://cryptocasinomedia.com/press-releases/utah-florida-attorneys-general-take-their-gambling-messages-to-social-media-2026/)
+regulation | Nov 09, 2026 • Gambling Insider
+[The Gambling Wire: Utah Court Expedites CFTC Challenge as Underdog Sues Missouri](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-court-expedites-cftc-challenge-as-underdog-sues-missour-2026/)
+regulation | Nov 06, 2026 • Gambling Insider
+[Did Kalshi’s Federal Court Strategy Push Utah Toward Criminal Prosecution?](https://cryptocasinomedia.com/press-releases/did-kalshis-federal-court-strategy-push-utah-toward-criminal-prosecution-2026/)
+sweepstakes | Nov 02, 2026 • Gambling Insider
+[The Gambling Wire: Illinois Blocked From Enforcing Prediction Market Laws, Operators Exit Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-illinois-blocked-from-enforcing-prediction-market-laws-opera-2026/)
+sportsbook | Nov 01, 2026 • Gambling Insider
+[Federal Government Asks Court To Halt Utah’s Criminal Case Against Kalshi](https://cryptocasinomedia.com/press-releases/federal-government-asks-court-to-halt-utahs-criminal-case-against-kalshi-2026/)
+sportsbook | Oct 30, 2026 • CryptoSlate
+[A $10 sports bet helped trigger 13 felony charges against Kalshi in Utah](https://cryptocasinomedia.com/press-releases/a-10-sports-bet-helped-trigger-13-felony-charges-against-kalshi-in-utah-2026/)
+sportsbook | Oct 29, 2026 • Focus Gaming News
+[Utah charges Kalshi founders over sports betting](https://cryptocasinomedia.com/press-releases/utah-charges-kalshi-founders-over-sports-betting-2026/)
+regulation | Oct 29, 2026 • Gambling Insider
+[The Gambling Wire: Utah Charges Kalshi Founders as Rutgers Flags Teen Gambling Risks](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-charges-kalshi-founders-as-rutgers-flags-teen-gambling-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/utah/data.json) · [Markdown](https://cryptocasinomedia.com/local/utah/index.md)
 
 #### 12-Week Search Attention Trend — Utah
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 51 | 45 | +6 |
-| W2 | Jun 28 – Jul 4, 2026 | 50 | 48 | +2 |
-| W3 | Jul 5 – Jul 11, 2026 | 52 | 50 | +2 |
-| W4 | Jul 12 – Jul 18, 2026 | 54 | 49 | +5 |
-| W5 | Jul 19 – Jul 25, 2026 | 59 | 52 | +7 |
-| W6 | Jul 26 – Aug 1, 2026 | 53 | 51 | +2 |
-| W7 | Aug 2 – Aug 8, 2026 | 57 | 53 | +4 |
-| W8 | Aug 9 – Aug 15, 2026 | 62 | 54 | +8 |
-| W9 | Aug 16 – Aug 22, 2026 | 56 | 52 | +4 |
-| W10 | Aug 23 – Aug 29, 2026 | 60 | 55 | +5 |
-| W11 | Aug 30 – Sep 5, 2026 | 61 | 54 | +7 |
-| W12 | Sep 6 – Sep 12, 2026 | 62 | 56 | +6 |
+| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
+| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
+| W3 | Oct 4 – Oct 10, 2026 | 50 | 49 | +1 |
+| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
+| W5 | Oct 18 – Oct 24, 2026 | 41 | 42 | -1 |
+| W6 | Oct 25 – Oct 31, 2026 | 49 | 48 | +1 |
+| W7 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
+| W8 | Nov 8 – Nov 14, 2026 | 33 | 33 | 0 |
+| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
+| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W11 | Nov 29 – Dec 5, 2026 | 58 | 57 | +1 |
+| W12 | Dec 6 – Dec 12, 2026 | 64 | 64 | 0 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Utah**increased from 51/100 in W1 to 62/100 in W12, averaging 56.4/100 (12-week high: 62, low: 50) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Utah**increased from 57/100 in W1 to 64/100 in W12, averaging 50.2/100 (12-week high: 72, low: 33) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Utah Markets (1 DMAs)
 

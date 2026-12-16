@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **New Orleans (New Orleans LA)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **29/100**with primary search focus on **"sports betting"**.
+Welcome to the CryptoCasinoMedia coverage hub for **New Orleans (New Orleans LA)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"sports betting"**.
 
 [View New Orleans Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/louisiana/new-orleans/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the New Orleans metro a
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in New Orleans or Louisiana is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Louisiana Problem Gambling Helpline: 1-877-770-STOP (1-877-770-7867)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [New Orleans DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in New Orleans this week Search-trend analysis for New Orleans recorded a relative attention index of 29/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/louisiana/new-orleans/how-crypto-gaming-search-trends-changed-new-orleans-last-week/)
+- [New Orleans DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in New Orleans this week Search-trend analysis for New Orleans recorded a relative attention index of 66/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/louisiana/new-orleans/how-crypto-gaming-search-trends-changed-new-orleans-last-week/)
 - [New Orleans LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: New Orleans (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for New Orleans. Read legal guide →](https://cryptocasinomedia.com/local/louisiana/new-orleans/crypto-gambling-and-advertising-legal-regulatory-guide-new-orleans-2026/)
 
 #### 12-Week Search Attention Trend — New Orleans
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 15 | 45 | -30 |
-| W2 | Jun 28 – Jul 4, 2026 | 18 | 48 | -30 |
-| W3 | Jul 5 – Jul 11, 2026 | 24 | 50 | -26 |
-| W4 | Jul 12 – Jul 18, 2026 | 23 | 49 | -26 |
-| W5 | Jul 19 – Jul 25, 2026 | 23 | 52 | -29 |
-| W6 | Jul 26 – Aug 1, 2026 | 21 | 51 | -30 |
-| W7 | Aug 2 – Aug 8, 2026 | 26 | 53 | -27 |
-| W8 | Aug 9 – Aug 15, 2026 | 26 | 54 | -28 |
-| W9 | Aug 16 – Aug 22, 2026 | 24 | 52 | -28 |
-| W10 | Aug 23 – Aug 29, 2026 | 29 | 55 | -26 |
-| W11 | Aug 30 – Sep 5, 2026 | 29 | 54 | -25 |
-| W12 | Sep 6 – Sep 12, 2026 | 29 | 56 | -27 |
+| W1 | Sep 20 – Sep 26, 2026 | 61 | 55 | +6 |
+| W2 | Sep 27 – Oct 3, 2026 | 53 | 47 | +6 |
+| W3 | Oct 4 – Oct 10, 2026 | 53 | 49 | +4 |
+| W4 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
+| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
+| W6 | Oct 25 – Oct 31, 2026 | 50 | 48 | +2 |
+| W7 | Nov 1 – Nov 7, 2026 | 48 | 45 | +3 |
+| W8 | Nov 8 – Nov 14, 2026 | 36 | 33 | +3 |
+| W9 | Nov 15 – Nov 21, 2026 | 53 | 47 | +6 |
+| W10 | Nov 22 – Nov 28, 2026 | 77 | 72 | +5 |
+| W11 | Nov 29 – Dec 5, 2026 | 61 | 57 | +4 |
+| W12 | Dec 6 – Dec 12, 2026 | 66 | 64 | +2 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **New Orleans, Louisiana**increased from 15/100 in W1 to 29/100 in W12, averaging 23.9/100 (12-week high: 29, low: 15) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **New Orleans, Louisiana**increased from 61/100 in W1 to 66/100 in W12, averaging 53.3/100 (12-week high: 77, low: 36) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Louisiana Markets
 

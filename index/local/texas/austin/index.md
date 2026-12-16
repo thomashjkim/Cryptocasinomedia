@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Austin (Austin TX)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **54/100**with primary search focus on **"sweepstakes casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Austin (Austin TX)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"sweepstakes casino"**.
 
 [View Austin Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/texas/austin/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Austin metro are mo
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Austin or Texas is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Texas Council on Problem Gambling: 1-888-BETS-OFF (or 1-800-522-4700)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Austin DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Austin this week Search-trend analysis for Austin recorded a relative attention index of 54/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/texas/austin/how-crypto-gaming-search-trends-changed-austin-last-week/)
+- [Austin DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Austin this week Search-trend analysis for Austin recorded a relative attention index of 71/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/texas/austin/how-crypto-gaming-search-trends-changed-austin-last-week/)
 - [Austin LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Austin (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Austin. Read legal guide →](https://cryptocasinomedia.com/local/texas/austin/crypto-gambling-and-advertising-legal-regulatory-guide-austin-2026/)
 
 #### 12-Week Search Attention Trend — Austin
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 40 | 45 | -5 |
-| W2 | Jun 28 – Jul 4, 2026 | 42 | 48 | -6 |
-| W3 | Jul 5 – Jul 11, 2026 | 46 | 50 | -4 |
-| W4 | Jul 12 – Jul 18, 2026 | 48 | 49 | -1 |
-| W5 | Jul 19 – Jul 25, 2026 | 48 | 52 | -4 |
-| W6 | Jul 26 – Aug 1, 2026 | 45 | 51 | -6 |
-| W7 | Aug 2 – Aug 8, 2026 | 51 | 53 | -2 |
-| W8 | Aug 9 – Aug 15, 2026 | 51 | 54 | -3 |
-| W9 | Aug 16 – Aug 22, 2026 | 48 | 52 | -4 |
-| W10 | Aug 23 – Aug 29, 2026 | 54 | 55 | -1 |
-| W11 | Aug 30 – Sep 5, 2026 | 53 | 54 | -1 |
-| W12 | Sep 6 – Sep 12, 2026 | 54 | 56 | -2 |
+| W1 | Sep 20 – Sep 26, 2026 | 74 | 55 | +19 |
+| W2 | Sep 27 – Oct 3, 2026 | 67 | 47 | +20 |
+| W3 | Oct 4 – Oct 10, 2026 | 70 | 49 | +21 |
+| W4 | Oct 11 – Oct 17, 2026 | 65 | 36 | +29 |
+| W5 | Oct 18 – Oct 24, 2026 | 64 | 42 | +22 |
+| W6 | Oct 25 – Oct 31, 2026 | 61 | 48 | +13 |
+| W7 | Nov 1 – Nov 7, 2026 | 65 | 45 | +20 |
+| W8 | Nov 8 – Nov 14, 2026 | 62 | 33 | +29 |
+| W9 | Nov 15 – Nov 21, 2026 | 60 | 47 | +13 |
+| W10 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W11 | Nov 29 – Dec 5, 2026 | 73 | 57 | +16 |
+| W12 | Dec 6 – Dec 12, 2026 | 71 | 64 | +7 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Austin, Texas**increased from 40/100 in W1 to 54/100 in W12, averaging 48.3/100 (12-week high: 54, low: 40) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Austin, Texas**eased from 74/100 in W1 to 71/100 in W12, averaging 66.9/100 (12-week high: 74, low: 60) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Texas Markets
 

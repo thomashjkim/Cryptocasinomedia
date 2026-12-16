@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across South Caroli
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **South Carolina**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **52/100**with primary search focus on **"sweepstakes casino"**across 5 tracked Nielsen DMAs in South Carolina. For state compliance metrics, see the [South Carolina regulatory framework](https://cryptocasinomedia.com/regulation/us/south-carolina/) .
+Welcome to the CryptoCasinoMedia coverage hub for **South Carolina**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"sweepstakes casino"**across 5 tracked Nielsen DMAs in South Carolina. For state compliance metrics, see the [South Carolina regulatory framework](https://cryptocasinomedia.com/regulation/us/south-carolina/) .
 
-- [South Carolina DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in South Carolina this week Search-trend analysis for South Carolina recorded a relative attention index of 52/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/south-carolina/how-crypto-gaming-search-trends-changed-south-carolina-last-week/)
+### Is Crypto Casino Gambling Legal in South Carolina in 2026?
+
+In 2026, regulated online casino gambling in South Carolina is Unauthorized / Strictly Prohibited, sports betting is Unauthorized / Strictly Prohibited, and social sweepstakes casinos are Restricted / High Scrutiny (S.C. Code Ann. § 16-19-10; severe anti-gambling statutes) under oversight of the South Carolina Attorney General (S.C. Code Ann. § 16-19-10 et seq.; S.C. Code Ann. § 39-5-10). Attorney General enforces gambling bans; commercial digital asset gambling strictly unauthorized. Live Google Trends search attention in South Carolina currently stands at 65/100, with 30 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Strictly Prohibited
+Sports Betting
+Unauthorized / Strictly Prohibited
+Sweepstakes
+Restricted / High Scrutiny (S.C. Code Ann. § 16-19-10; severe anti-gambling statutes)
+Regulator
+South Carolina Attorney General
+- [South Carolina DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in South Carolina this week Search-trend analysis for South Carolina recorded a relative attention index of 65/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/south-carolina/how-crypto-gaming-search-trends-changed-south-carolina-last-week/)
 - [South Carolina RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in South Carolina by Search Interest See which tracked crypto-casino brands are attracting the most search attention in South Carolina, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/south-carolina/top-10-crypto-casinos-south-carolina/)
 - [South Carolina LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: South Carolina (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for South Carolina. Read legal guide →](https://cryptocasinomedia.com/local/south-carolina/crypto-gambling-and-advertising-legal-regulatory-guide-south-carolina-2026/)
 - [SOUTH CAROLINA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in South Carolina: Gambling Winnings & State Rules (2026) Authoritative breakdown of South Carolina Department of Revenue (SCDOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for South Carolina. Read tax guide →](https://cryptocasinomedia.com/local/south-carolina/crypto-casino-taxes-south-carolina/)
+
+### LATEST SOUTH CAROLINA PRESS RELEASES
+
+30 matched in SC
+sportsbook | Apr 02, 2026 • Gambling Insider
+[South Carolina GOP Governor Candidates Split on Gambling as I-95 Casino Debate Emerges](https://cryptocasinomedia.com/press-releases/south-carolina-gop-governor-candidates-split-on-gambling-as-i-95-casino-debate-2026/)
+sportsbook | Feb 18, 2026 • iGaming Business
+[South Carolina legislators mull online sports betting, governor still a roadblock](https://cryptocasinomedia.com/press-releases/south-carolina-legislators-mull-online-sports-betting-governor-still-a-roadblo-2026/)
+regulation | May 13, 2025 • CasinoBeats
+[Lawmakers Advance Casino Bill in South Carolina Despite Governor’s Opposition](https://cryptocasinomedia.com/press-releases/lawmakers-advance-casino-bill-in-south-carolina-despite-governors-opposition-2025/)
+sportsbook | Apr 06, 2023 • CDC Gaming
+[South Carolina: Horse gambling beats long odds; passes House](https://cryptocasinomedia.com/press-releases/south-carolina-horse-gambling-beats-long-odds-passes-house-2023/)
+crypto casinos | Apr 21, 2020 • CasinoBeats
+[Scientific Games secures six-year South Carolina deal](https://cryptocasinomedia.com/press-releases/scientific-games-secures-six-year-south-carolina-deal-2020/)
+sportsbook | Mar 23, 2026 • Focus Gaming News
+[South Carolina Senate committee approves online wagering on horse races](https://cryptocasinomedia.com/press-releases/south-carolina-senate-committee-approves-online-wagering-on-horse-races-2026/)
+sportsbook | Mar 19, 2026 • iGaming Business
+[South Carolina advances bill for on-site horse racing wagers](https://cryptocasinomedia.com/press-releases/south-carolina-advances-bill-for-on-site-horse-racing-wagers-2026/)
+crypto casinos | Nov 24, 2026 • PR Newswire
+[Century Complete Celebrates Model Home Grand Opening at Cates Bay Crossing in Conway, South Carolina](https://cryptocasinomedia.com/press-releases/century-complete-celebrates-model-home-grand-opening-at-cates-bay-crossing-in-co-2026/)
+sweepstakes | Feb 02, 2026 • iGaming Business
+[Legislative roundup: SC, SD lawmakers look to discuss online sports betting](https://cryptocasinomedia.com/press-releases/legislative-roundup-sc-sd-lawmakers-look-to-discuss-online-sports-betting-2026/)
+regulation | Jan 27, 2026 • Gambling Insider
+[Casino Clash Looms as Catawba and Lumbee Tribes Compete for I-95 Casino Rights](https://cryptocasinomedia.com/press-releases/casino-clash-looms-as-catawba-and-lumbee-tribes-compete-for-i-95-casino-rights-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/south-carolina/data.json) · [Markdown](https://cryptocasinomedia.com/local/south-carolina/index.md)
 
 #### 12-Week Search Attention Trend — South Carolina
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 39 | 45 | -6 |
-| W2 | Jun 28 – Jul 4, 2026 | 41 | 48 | -7 |
-| W3 | Jul 5 – Jul 11, 2026 | 44 | 50 | -6 |
-| W4 | Jul 12 – Jul 18, 2026 | 45 | 49 | -4 |
-| W5 | Jul 19 – Jul 25, 2026 | 47 | 52 | -5 |
-| W6 | Jul 26 – Aug 1, 2026 | 44 | 51 | -7 |
-| W7 | Aug 2 – Aug 8, 2026 | 48 | 53 | -5 |
-| W8 | Aug 9 – Aug 15, 2026 | 50 | 54 | -4 |
-| W9 | Aug 16 – Aug 22, 2026 | 47 | 52 | -5 |
-| W10 | Aug 23 – Aug 29, 2026 | 51 | 55 | -4 |
-| W11 | Aug 30 – Sep 5, 2026 | 52 | 54 | -2 |
-| W12 | Sep 6 – Sep 12, 2026 | 52 | 56 | -4 |
+| W1 | Sep 20 – Sep 26, 2026 | 54 | 55 | -1 |
+| W2 | Sep 27 – Oct 3, 2026 | 46 | 47 | -1 |
+| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
+| W4 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
+| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
+| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
+| W7 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
+| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
+| W9 | Nov 15 – Nov 21, 2026 | 46 | 47 | -1 |
+| W10 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
+| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **South Carolina**increased from 39/100 in W1 to 52/100 in W12, averaging 46.7/100 (12-week high: 52, low: 39) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **South Carolina**increased from 54/100 in W1 to 65/100 in W12, averaging 49.7/100 (12-week high: 71, low: 35) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore South Carolina Markets (5 DMAs)
 

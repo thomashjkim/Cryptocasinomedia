@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Chicago (Chicago IL)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **20/100**with primary search focus on **"sports betting"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Chicago (Chicago IL)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"sports betting"**.
 
 [View Chicago Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/illinois/chicago/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Chicago metro are m
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Chicago or Illinois is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Illinois Department of Human Services Problem Gambling: 1-800-GAMBLER (Text 'ILGAMB' to 53342)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Chicago DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Chicago this week Search-trend analysis for Chicago recorded a relative attention index of 20/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/illinois/chicago/how-crypto-gaming-search-trends-changed-chicago-last-week/)
+- [Chicago DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Chicago this week Search-trend analysis for Chicago recorded a relative attention index of 71/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/illinois/chicago/how-crypto-gaming-search-trends-changed-chicago-last-week/)
 - [Chicago LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Chicago (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Chicago. Read legal guide →](https://cryptocasinomedia.com/local/illinois/chicago/crypto-gambling-and-advertising-legal-regulatory-guide-chicago-2026/)
 
 #### 12-Week Search Attention Trend — Chicago
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 6 | 45 | -39 |
-| W2 | Jun 28 – Jul 4, 2026 | 10 | 48 | -38 |
-| W3 | Jul 5 – Jul 11, 2026 | 12 | 50 | -38 |
-| W4 | Jul 12 – Jul 18, 2026 | 14 | 49 | -35 |
-| W5 | Jul 19 – Jul 25, 2026 | 14 | 52 | -38 |
-| W6 | Jul 26 – Aug 1, 2026 | 13 | 51 | -38 |
-| W7 | Aug 2 – Aug 8, 2026 | 17 | 53 | -36 |
-| W8 | Aug 9 – Aug 15, 2026 | 17 | 54 | -37 |
-| W9 | Aug 16 – Aug 22, 2026 | 16 | 52 | -36 |
-| W10 | Aug 23 – Aug 29, 2026 | 20 | 55 | -35 |
-| W11 | Aug 30 – Sep 5, 2026 | 19 | 54 | -35 |
-| W12 | Sep 6 – Sep 12, 2026 | 20 | 56 | -36 |
+| W1 | Sep 20 – Sep 26, 2026 | 8 | 55 | -47 |
+| W2 | Sep 27 – Oct 3, 2026 | 22 | 47 | -25 |
+| W3 | Oct 4 – Oct 10, 2026 | 37 | 49 | -12 |
+| W4 | Oct 11 – Oct 17, 2026 | 9 | 36 | -27 |
+| W5 | Oct 18 – Oct 24, 2026 | 37 | 42 | -5 |
+| W6 | Oct 25 – Oct 31, 2026 | 8 | 48 | -40 |
+| W7 | Nov 1 – Nov 7, 2026 | 29 | 45 | -16 |
+| W8 | Nov 8 – Nov 14, 2026 | 51 | 33 | +18 |
+| W9 | Nov 15 – Nov 21, 2026 | 19 | 47 | -28 |
+| W10 | Nov 22 – Nov 28, 2026 | 35 | 72 | -37 |
+| W11 | Nov 29 – Dec 5, 2026 | 53 | 57 | -4 |
+| W12 | Dec 6 – Dec 12, 2026 | 71 | 64 | +7 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Chicago, Illinois**increased from 6/100 in W1 to 20/100 in W12, averaging 14.8/100 (12-week high: 20, low: 6) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Chicago, Illinois**increased from 8/100 in W1 to 71/100 in W12, averaging 31.6/100 (12-week high: 71, low: 8) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Illinois Markets
 

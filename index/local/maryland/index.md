@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Maryland med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Maryland**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **46/100**with primary search focus on **"stake casino"**across 3 tracked Nielsen DMAs in Maryland. For state compliance metrics, see the [Maryland regulatory framework](https://cryptocasinomedia.com/regulation/us/maryland/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Maryland**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **23/100**with primary search focus on **"stake casino"**across 3 tracked Nielsen DMAs in Maryland. For state compliance metrics, see the [Maryland regulatory framework](https://cryptocasinomedia.com/regulation/us/maryland/) .
 
-- [Maryland DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Maryland this week Search-trend analysis for Maryland recorded a relative attention index of 46/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/maryland/how-crypto-gaming-search-trends-changed-maryland-last-week/)
+### Is Crypto Casino Gambling Legal in Maryland in 2026?
+
+In 2026, regulated online casino gambling in Maryland is Unauthorized (Retail commercial casinos operational; iGaming referendum pending), sports betting is Legal & Operational (Mobile & Retail under Md. Code Ann., State Gov't § 9-1E-01), and social sweepstakes casinos are Available (Standard promotional sweepstakes under Md. Code Ann., Crim. Law § 12-101) under oversight of the Maryland State Lottery and Gaming Control Agency (MLGCA) (Md. Code Ann., State Gov't § 9-1E-01 et seq.; Crim. Law § 12-101). Office of the Commissioner of Financial Regulation oversees money transmitters; MLGCA mandates fiat transactions. Live Google Trends search attention in Maryland currently stands at 23/100, with 239 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Retail commercial casinos operational; iGaming referendum pending)
+Sports Betting
+Legal & Operational (Mobile & Retail under Md. Code Ann., State Gov't § 9-1E-01)
+Sweepstakes
+Available (Standard promotional sweepstakes under Md. Code Ann., Crim. Law § 12-101)
+Regulator
+Maryland State Lottery and Gaming Control Agency (MLGCA)
+- [Maryland DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Maryland this week Search-trend analysis for Maryland recorded a relative attention index of 23/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/maryland/how-crypto-gaming-search-trends-changed-maryland-last-week/)
 - [Maryland RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Maryland by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Maryland, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/maryland/top-10-crypto-casinos-maryland/)
 - [Maryland LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Maryland (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Maryland. Read legal guide →](https://cryptocasinomedia.com/local/maryland/crypto-gambling-and-advertising-legal-regulatory-guide-maryland-2026/)
 - [MARYLAND TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Maryland: Gambling Winnings & State Rules (2026) Authoritative breakdown of Comptroller of Maryland policies, IRS federal reporting, loss deductions, and digital asset capital gains for Maryland. Read tax guide →](https://cryptocasinomedia.com/local/maryland/crypto-casino-taxes-maryland/)
+
+### LATEST MARYLAND PRESS RELEASES
+
+239 matched in MD
+crypto casinos | Jan 07, 2026 • CDC Gaming
+[Maryland: Horseshoe sees double-digit revenue increase in December, but state down 2.6% overall](https://cryptocasinomedia.com/press-releases/maryland-horseshoe-sees-double-digit-revenue-increase-in-december-but-state-do-2026/)
+sportsbook | Aug 04, 2025 • CasinoBeats
+[Maryland Judge Rules Against Kalshi in Potential Landmark Case for Prediction Markets](https://cryptocasinomedia.com/press-releases/maryland-judge-rules-against-kalshi-in-potential-landmark-case-for-prediction-2025/)
+sportsbook | Jun 06, 2025 • CasinoBeats
+[Maryland Federal Court Challenges Kalshi’s Inconsistent Sports Events Contract Claims](https://cryptocasinomedia.com/press-releases/maryland-federal-court-challenges-kalshis-inconsistent-sports-events-contract-2025/)
+payments | Apr 28, 2025 • CasinoBeats
+[Crypto.com Joins Kalshi in Legal Fight Against Maryland Gaming Regulator](https://cryptocasinomedia.com/press-releases/cryptocom-joins-kalshi-in-legal-fight-against-maryland-gaming-regulator-2025/)
+sportsbook | Apr 22, 2025 • CasinoBeats
+[Kalshi Files Lawsuit Against Maryland Lottery After C&D Order](https://cryptocasinomedia.com/press-releases/kalshi-files-lawsuit-against-maryland-lottery-after-cd-order-2025/)
+sportsbook | Apr 09, 2025 • CasinoBeats
+[Maryland Joins Montana in Issuing Kalshi With Cease and Desist Orders](https://cryptocasinomedia.com/press-releases/maryland-joins-montana-in-issuing-kalshi-with-cease-and-desist-orders-2025/)
+sweepstakes | Mar 24, 2025 • CasinoBeats
+[Maryland Takes Steps to Curb Sweepstakes Gaming](https://cryptocasinomedia.com/press-releases/maryland-takes-steps-to-curb-sweepstakes-gaming-2025/)
+sportsbook | Jun 14, 2023 • Focus Gaming News
+[Maryland sports wagering handle totals $320m in May](https://cryptocasinomedia.com/press-releases/maryland-sports-wagering-handle-totals-320m-in-may-2023/)
+sportsbook | Jun 04, 2023 • Focus Gaming News
+[Fanatics launches mobile sports betting in Maryland](https://cryptocasinomedia.com/press-releases/fanatics-launches-mobile-sports-betting-in-maryland-2023/)
+sportsbook | May 22, 2023 • Focus Gaming News
+[Maryland AG raises awareness of potential online sports betting scams](https://cryptocasinomedia.com/press-releases/maryland-ag-raises-awareness-of-potential-online-sports-betting-scams-2023/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/maryland/data.json) · [Markdown](https://cryptocasinomedia.com/local/maryland/index.md)
 
 #### 12-Week Search Attention Trend — Maryland
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 34 | 45 | -11 |
-| W2 | Jun 28 – Jul 4, 2026 | 35 | 48 | -13 |
-| W3 | Jul 5 – Jul 11, 2026 | 37 | 50 | -13 |
-| W4 | Jul 12 – Jul 18, 2026 | 39 | 49 | -10 |
-| W5 | Jul 19 – Jul 25, 2026 | 42 | 52 | -10 |
-| W6 | Jul 26 – Aug 1, 2026 | 38 | 51 | -13 |
-| W7 | Aug 2 – Aug 8, 2026 | 42 | 53 | -11 |
-| W8 | Aug 9 – Aug 15, 2026 | 45 | 54 | -9 |
-| W9 | Aug 16 – Aug 22, 2026 | 41 | 52 | -11 |
-| W10 | Aug 23 – Aug 29, 2026 | 45 | 55 | -10 |
-| W11 | Aug 30 – Sep 5, 2026 | 45 | 54 | -9 |
-| W12 | Sep 6 – Sep 12, 2026 | 46 | 56 | -10 |
+| W1 | Sep 20 – Sep 26, 2026 | 72 | 55 | +17 |
+| W2 | Sep 27 – Oct 3, 2026 | 10 | 47 | -37 |
+| W3 | Oct 4 – Oct 10, 2026 | 10 | 49 | -39 |
+| W4 | Oct 11 – Oct 17, 2026 | 11 | 36 | -25 |
+| W5 | Oct 18 – Oct 24, 2026 | 10 | 42 | -32 |
+| W6 | Oct 25 – Oct 31, 2026 | 10 | 48 | -38 |
+| W7 | Nov 1 – Nov 7, 2026 | 49 | 45 | +4 |
+| W8 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
+| W9 | Nov 15 – Nov 21, 2026 | 10 | 47 | -37 |
+| W10 | Nov 22 – Nov 28, 2026 | 38 | 72 | -34 |
+| W11 | Nov 29 – Dec 5, 2026 | 12 | 57 | -45 |
+| W12 | Dec 6 – Dec 12, 2026 | 23 | 64 | -41 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Maryland**increased from 34/100 in W1 to 46/100 in W12, averaging 40.8/100 (12-week high: 46, low: 34) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Maryland**eased from 72/100 in W1 to 23/100 in W12, averaging 22.1/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Maryland Markets (3 DMAs)
 

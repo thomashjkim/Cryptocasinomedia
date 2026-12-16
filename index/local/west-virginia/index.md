@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across West Virgini
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **West Virginia**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **19/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in West Virginia. For state compliance metrics, see the [West Virginia regulatory framework](https://cryptocasinomedia.com/regulation/us/west-virginia/) .
+Welcome to the CryptoCasinoMedia coverage hub for **West Virginia**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in West Virginia. For state compliance metrics, see the [West Virginia regulatory framework](https://cryptocasinomedia.com/regulation/us/west-virginia/) .
 
-- [West Virginia DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in West Virginia this week Search-trend analysis for West Virginia recorded a relative attention index of 19/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/west-virginia/how-crypto-gaming-search-trends-changed-west-virginia-last-week/)
+### Is Crypto Casino Gambling Legal in West Virginia in 2026?
+
+In 2026, regulated online casino gambling in West Virginia is Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.), sports betting is Legal & Regulated (Mobile & Retail under W. Va. Code § 29-22D-1 et seq.), and social sweepstakes casinos are Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly) under oversight of the West Virginia Lottery Commission (W. Va. Code § 29-22D-1 et seq.; W. Va. Code § 29-22E-1 et seq.; W. Va. Code § 61-10-1). Division of Financial Institutions regulates money transmitters; state-licensed iGaming and sportsbook accounts operate in USD. Live Google Trends search attention in West Virginia currently stands at 64/100, with 176 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.)
+Sports Betting
+Legal & Regulated (Mobile & Retail under W. Va. Code § 29-22D-1 et seq.)
+Sweepstakes
+Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly)
+Regulator
+West Virginia Lottery Commission
+- [West Virginia DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in West Virginia this week Search-trend analysis for West Virginia recorded a relative attention index of 64/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/west-virginia/how-crypto-gaming-search-trends-changed-west-virginia-last-week/)
 - [West Virginia RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in West Virginia by Search Interest See which tracked crypto-casino brands are attracting the most search attention in West Virginia, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/west-virginia/top-10-crypto-casinos-west-virginia/)
 - [West Virginia LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: West Virginia (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for West Virginia. Read legal guide →](https://cryptocasinomedia.com/local/west-virginia/crypto-gambling-and-advertising-legal-regulatory-guide-west-virginia-2026/)
 - [WEST VIRGINIA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in West Virginia: Gambling Winnings & State Rules (2026) Authoritative breakdown of West Virginia State Tax Department policies, IRS federal reporting, loss deductions, and digital asset capital gains for West Virginia. Read tax guide →](https://cryptocasinomedia.com/local/west-virginia/crypto-casino-taxes-west-virginia/)
+
+### LATEST WEST VIRGINIA PRESS RELEASES
+
+176 matched in WV
+sportsbook | Aug 30, 2018 • CDC Gaming
+[Sports betting debuts in West Virginia](https://cryptocasinomedia.com/press-releases/sports-betting-debuts-in-west-virginia-2018/)
+sportsbook | Jun 26, 2018 • CDC Gaming
+[In West Virginia, FanDuel makes first sports wagering deal](https://cryptocasinomedia.com/press-releases/in-west-virginia-fanduel-makes-first-sports-wagering-deal-2018/)
+regulation | Aug 27, 2026 • Focus Gaming News
+[West Virginia approves Greenbrier casino licence under new ownership](https://cryptocasinomedia.com/press-releases/west-virginia-approves-greenbrier-casino-licence-under-new-ownership-2026/)
+sweepstakes | Jan 30, 2025 • iGaming Business
+[West Virginia AG prepping to battle unregulated sweepstakes operators](https://cryptocasinomedia.com/press-releases/west-virginia-ag-prepping-to-battle-unregulated-sweepstakes-operators-2025/)
+sportsbook | May 27, 2023 • Focus Gaming News
+[West Virginia sports betting handle reaches $38.5m in April](https://cryptocasinomedia.com/press-releases/west-virginia-sports-betting-handle-reaches-385m-in-april-2023/)
+payments | Nov 24, 2026 • PR Newswire
+[West Virginia University Health System Selects Waystar's AI-Powered Platform to Transform End-to-End Revenue Cycle Operations](https://cryptocasinomedia.com/press-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026/)
+payments | Nov 24, 2026 • PR Newswire
+[FIGHT FOR CONTROL OF PROFITABLE WEST VIRGINIA POWER PLANT ESCALATES WITH MOTION TO DISMISS BANKRUPTCY](https://cryptocasinomedia.com/press-releases/fight-for-control-of-profitable-west-virginia-power-plant-escalates-with-motion-2026/)
+regulation | Mar 30, 2026 • iGamingFuture
+[RubyPlay Enters West Virginia iGaming Market](https://cryptocasinomedia.com/press-releases/rubyplay-enters-west-virginia-igaming-market-2026/)
+sportsbook | Feb 17, 2026 • iGamingFuture
+[Fanatics Casino Adds Wazdan Content in West Virginia](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/)
+regulation | Feb 09, 2026 • CDC Gaming
+[West Virginia: Mountaineer Casino Resort installs JCM Global technology](https://cryptocasinomedia.com/press-releases/west-virginia-mountaineer-casino-resort-installs-jcm-global-technology-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/west-virginia/data.json) · [Markdown](https://cryptocasinomedia.com/local/west-virginia/index.md)
 
 #### 12-Week Search Attention Trend — West Virginia
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 9 | 45 | -36 |
-| W2 | Jun 28 – Jul 4, 2026 | 9 | 48 | -39 |
-| W3 | Jul 5 – Jul 11, 2026 | 10 | 50 | -40 |
-| W4 | Jul 12 – Jul 18, 2026 | 11 | 49 | -38 |
-| W5 | Jul 19 – Jul 25, 2026 | 14 | 52 | -38 |
-| W6 | Jul 26 – Aug 1, 2026 | 12 | 51 | -39 |
-| W7 | Aug 2 – Aug 8, 2026 | 14 | 53 | -39 |
-| W8 | Aug 9 – Aug 15, 2026 | 17 | 54 | -37 |
-| W9 | Aug 16 – Aug 22, 2026 | 15 | 52 | -37 |
-| W10 | Aug 23 – Aug 29, 2026 | 17 | 55 | -38 |
-| W11 | Aug 30 – Sep 5, 2026 | 18 | 54 | -36 |
-| W12 | Sep 6 – Sep 12, 2026 | 19 | 56 | -37 |
+| W1 | Sep 20 – Sep 26, 2026 | 55 | 55 | 0 |
+| W2 | Sep 27 – Oct 3, 2026 | 46 | 47 | -1 |
+| W3 | Oct 4 – Oct 10, 2026 | 50 | 49 | +1 |
+| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
+| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
+| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
+| W7 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
+| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W9 | Nov 15 – Nov 21, 2026 | 47 | 47 | 0 |
+| W10 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W11 | Nov 29 – Dec 5, 2026 | 58 | 57 | +1 |
+| W12 | Dec 6 – Dec 12, 2026 | 64 | 64 | 0 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **West Virginia**increased from 9/100 in W1 to 19/100 in W12, averaging 13.8/100 (12-week high: 19, low: 9) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **West Virginia**increased from 55/100 in W1 to 64/100 in W12, averaging 49.5/100 (12-week high: 71, low: 32) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore West Virginia Markets (6 DMAs)
 

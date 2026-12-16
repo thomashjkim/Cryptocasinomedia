@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across New York med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **New York**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **42/100**with primary search focus on **"bitcoin casino"**across 10 tracked Nielsen DMAs in New York. For state compliance metrics, see the [New York regulatory framework](https://cryptocasinomedia.com/regulation/us/new-york/) .
+Welcome to the CryptoCasinoMedia coverage hub for **New York**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **35/100**with primary search focus on **"bitcoin casino"**across 10 tracked Nielsen DMAs in New York. For state compliance metrics, see the [New York regulatory framework](https://cryptocasinomedia.com/regulation/us/new-york/) .
 
-- [New York DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in New York this week Search-trend analysis for New York recorded a relative attention index of 42/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/new-york/how-crypto-gaming-search-trends-changed-new-york-last-week/)
+### Is Crypto Casino Gambling Legal in New York in 2026?
+
+In 2026, regulated online casino gambling in New York is Unauthorized / Prohibited under state law, sports betting is Legal & Operational (Mobile & Retail under N.Y. PML § 1367), and social sweepstakes casinos are Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited) under oversight of the New York State Gaming Commission (NYSGC) & New York Attorney General (N.Y. PML § 1367; N.Y. Penal Law § 225.00; N.Y. General Business Law § 349/350; S5935-A). BitLicense required under 23 NYCRR Part 200 from NY DFS for virtual currency businesses; online crypto gambling unauthorized. Live Google Trends search attention in New York currently stands at 35/100, with 801 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited under state law
+Sports Betting
+Legal & Operational (Mobile & Retail under N.Y. PML § 1367)
+Sweepstakes
+Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited)
+Regulator
+New York State Gaming Commission (NYSGC) & New York Attorney General
+- [New York DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in New York this week Search-trend analysis for New York recorded a relative attention index of 35/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/new-york/how-crypto-gaming-search-trends-changed-new-york-last-week/)
 - [New York RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in New York by Search Interest See which tracked crypto-casino brands are attracting the most search attention in New York, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/new-york/top-10-crypto-casinos-new-york/)
 - [New York LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: New York (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for New York. Read legal guide →](https://cryptocasinomedia.com/local/new-york/crypto-gambling-and-advertising-legal-regulatory-guide-new-york-2026/)
 - [NEW YORK TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in New York: Gambling Winnings & State Rules (2026) Authoritative breakdown of New York State Department of Taxation and Finance policies, IRS federal reporting, loss deductions, and digital asset capital gains for New York. Read tax guide →](https://cryptocasinomedia.com/local/new-york/crypto-casino-taxes-new-york/)
+
+### LATEST NEW YORK PRESS RELEASES
+
+801 matched in NY
+sportsbook | Nov 09, 2026 • CDC Gaming
+[New York casino revenue climbs 248% to $194.9 million in October](https://cryptocasinomedia.com/press-releases/new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026/)
+sportsbook | Oct 25, 2026 • Gambling Insider
+[New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas](https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/)
+sportsbook | Oct 21, 2026 • CDC Gaming
+[Resorts World expansion sends New York casino revenue soaring 220% in September](https://cryptocasinomedia.com/press-releases/resorts-world-expansion-sends-new-york-casino-revenue-soaring-220-in-september-2026/)
+sportsbook | Oct 12, 2026 • CasinoBeats
+[New York sportsbooks face proposed AI, intervention limits](https://cryptocasinomedia.com/press-releases/new-york-sportsbooks-face-proposed-ai-intervention-limits-2026/)
+sportsbook | Oct 11, 2026 • CDC Gaming
+[New York regulators seek to close problem gambling gaps, establish AI regulations](https://cryptocasinomedia.com/press-releases/new-york-regulators-seek-to-close-problem-gambling-gaps-establish-ai-regulatio-2026/)
+sportsbook | Sep 24, 2026 • CryptoSlate
+[New York sues Polymarket, seeks triple gains and $100,000 penalties over prediction markets](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-seeks-triple-gains-and-100000-penalties-over-predicti-2026/)
+sportsbook | Sep 24, 2026 • CryptoPotato
+[New York Sues Polymarket Over Alleged Unlicensed Gambling and Underage Trading](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-over-alleged-unlicensed-gambling-and-underage-trading-2026/)
+sportsbook | Jul 28, 2026 • Gambling Insider
+[New York Federal Judge Denies Kalshi an Injunction for Second Time This Month](https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/)
+sportsbook | Jun 05, 2026 • CDC Gaming
+[Resorts World praises New York decision on horse racing subsidies](https://cryptocasinomedia.com/press-releases/resorts-world-praises-new-york-decision-on-horse-racing-subsidies-2026/)
+sportsbook | Apr 13, 2026 • CDC Gaming
+[New York’s full-service commercial casinos generate $62M in March revenue](https://cryptocasinomedia.com/press-releases/new-yorks-full-service-commercial-casinos-generate-62m-in-march-revenue-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/new-york/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-york/index.md)
 
 #### 12-Week Search Attention Trend — New York
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 30 | 45 | -15 |
-| W2 | Jun 28 – Jul 4, 2026 | 32 | 48 | -16 |
-| W3 | Jul 5 – Jul 11, 2026 | 35 | 50 | -15 |
-| W4 | Jul 12 – Jul 18, 2026 | 35 | 49 | -14 |
-| W5 | Jul 19 – Jul 25, 2026 | 38 | 52 | -14 |
-| W6 | Jul 26 – Aug 1, 2026 | 35 | 51 | -16 |
-| W7 | Aug 2 – Aug 8, 2026 | 38 | 53 | -15 |
-| W8 | Aug 9 – Aug 15, 2026 | 41 | 54 | -13 |
-| W9 | Aug 16 – Aug 22, 2026 | 38 | 52 | -14 |
-| W10 | Aug 23 – Aug 29, 2026 | 41 | 55 | -14 |
-| W11 | Aug 30 – Sep 5, 2026 | 42 | 54 | -12 |
-| W12 | Sep 6 – Sep 12, 2026 | 42 | 56 | -14 |
+| W1 | Sep 20 – Sep 26, 2026 | 72 | 55 | +17 |
+| W2 | Sep 27 – Oct 3, 2026 | 32 | 47 | -15 |
+| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
+| W4 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
+| W5 | Oct 18 – Oct 24, 2026 | 37 | 42 | -5 |
+| W6 | Oct 25 – Oct 31, 2026 | 35 | 48 | -13 |
+| W7 | Nov 1 – Nov 7, 2026 | 33 | 45 | -12 |
+| W8 | Nov 8 – Nov 14, 2026 | 23 | 33 | -10 |
+| W9 | Nov 15 – Nov 21, 2026 | 28 | 47 | -19 |
+| W10 | Nov 22 – Nov 28, 2026 | 32 | 72 | -40 |
+| W11 | Nov 29 – Dec 5, 2026 | 30 | 57 | -27 |
+| W12 | Dec 6 – Dec 12, 2026 | 35 | 64 | -29 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **New York**increased from 30/100 in W1 to 42/100 in W12, averaging 37.2/100 (12-week high: 42, low: 30) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **New York**eased from 72/100 in W1 to 35/100 in W12, averaging 36.9/100 (12-week high: 72, low: 23) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore New York Markets (10 DMAs)
 

@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Arkansas med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Arkansas**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **37/100**with primary search focus on **"bitcoin casino"**across 4 tracked Nielsen DMAs in Arkansas. For state compliance metrics, see the [Arkansas regulatory framework](https://cryptocasinomedia.com/regulation/us/arkansas/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Arkansas**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"bitcoin casino"**across 4 tracked Nielsen DMAs in Arkansas. For state compliance metrics, see the [Arkansas regulatory framework](https://cryptocasinomedia.com/regulation/us/arkansas/) .
 
-- [Arkansas DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Arkansas this week Search-trend analysis for Arkansas recorded a relative attention index of 37/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/arkansas/how-crypto-gaming-search-trends-changed-arkansas-last-week/)
+### Is Crypto Casino Gambling Legal in Arkansas in 2026?
+
+In 2026, regulated online casino gambling in Arkansas is Unauthorized (Retail casino gaming authorized at 3 commercial casinos), sports betting is Legal & Operational (Mobile & Retail under Rule 14), and social sweepstakes casinos are Available (Standard promotional models under Ark. Code Ann. § 5-66-101) under oversight of the Arkansas Racing Commission (ARC) (Arkansas Constitutional Amendment 100; Rule 14). State casino licensees restricted from direct crypto wagering; Securities Department oversees crypto transmitters. Live Google Trends search attention in Arkansas currently stands at 65/100, with 61 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Retail casino gaming authorized at 3 commercial casinos)
+Sports Betting
+Legal & Operational (Mobile & Retail under Rule 14)
+Sweepstakes
+Available (Standard promotional models under Ark. Code Ann. § 5-66-101)
+Regulator
+Arkansas Racing Commission (ARC)
+- [Arkansas DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Arkansas this week Search-trend analysis for Arkansas recorded a relative attention index of 65/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/arkansas/how-crypto-gaming-search-trends-changed-arkansas-last-week/)
 - [Arkansas RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Arkansas by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Arkansas, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/arkansas/top-10-crypto-casinos-arkansas/)
 - [Arkansas LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Arkansas (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Arkansas. Read legal guide →](https://cryptocasinomedia.com/local/arkansas/crypto-gambling-and-advertising-legal-regulatory-guide-arkansas-2026/)
 - [ARKANSAS TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Arkansas: Gambling Winnings & State Rules (2026) Authoritative breakdown of Arkansas Department of Finance and Administration (DFA) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Arkansas. Read tax guide →](https://cryptocasinomedia.com/local/arkansas/crypto-casino-taxes-arkansas/)
+
+### LATEST ARKANSAS PRESS RELEASES
+
+61 matched in AR
+regulation | Nov 13, 2026 • CDC Gaming
+[CFTC sues Arkansas as agency defends its jurisdiction over prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-arkansas-as-agency-defends-its-jurisdiction-over-prediction-markets-2026/)
+regulation | Nov 13, 2026 • Focus Gaming News
+[DOJ and CFTC sue Arkansas over Kalshi event contract action](https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/)
+sportsbook | Nov 13, 2026 • Gambling Insider
+[The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/)
+sweepstakes | Nov 05, 2026 • Gambling Insider
+[The Gambling Wire: Arkansas Sues Kalshi and VGW Over Alleged Illegal Gambling](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/)
+sportsbook | Mar 02, 2026 • iGamingFuture
+[DraftKings Gains Arkansas Licence with Southland](https://cryptocasinomedia.com/press-releases/draftkings-gains-arkansas-licence-with-southland-2026/)
+sportsbook | Feb 27, 2026 • Focus Gaming News
+[DraftKings receives OK for online sportsbook in Arkansas](https://cryptocasinomedia.com/press-releases/draftkings-receives-ok-for-online-sportsbook-in-arkansas-2026/)
+sportsbook | Feb 19, 2026 • Gambling Insider
+[DraftKings, FanDuel Apply for Mobile Sports Betting Licenses in Arkansas](https://cryptocasinomedia.com/press-releases/draftkings-fanduel-apply-for-mobile-sports-betting-licenses-in-arkansas-2026/)
+sportsbook | Dec 18, 2025 • CDC Gaming
+[Arkansas: Southland Casino hotel donates $180,000 to support food pantries](https://cryptocasinomedia.com/press-releases/arkansas-southland-casino-hotel-donates-180000-to-support-food-pantries-2025/)
+regulation | Sep 09, 2025 • CasinoBeats
+[Faith-Driven Effort to Block Arkansas Casino Funded by Rival Gambling Group](https://cryptocasinomedia.com/press-releases/faith-driven-effort-to-block-arkansas-casino-funded-by-rival-gambling-group-2025/)
+sportsbook | Aug 06, 2025 • CasinoBeats
+[Arkansas Senator Asks Attorney General for Formal Opinion on Prediction Markets](https://cryptocasinomedia.com/press-releases/arkansas-senator-asks-attorney-general-for-formal-opinion-on-prediction-market-2025/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/arkansas/data.json) · [Markdown](https://cryptocasinomedia.com/local/arkansas/index.md)
 
 #### 12-Week Search Attention Trend — Arkansas
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 24 | 45 | -21 |
-| W2 | Jun 28 – Jul 4, 2026 | 26 | 48 | -22 |
-| W3 | Jul 5 – Jul 11, 2026 | 29 | 50 | -21 |
-| W4 | Jul 12 – Jul 18, 2026 | 29 | 49 | -20 |
-| W5 | Jul 19 – Jul 25, 2026 | 32 | 52 | -20 |
-| W6 | Jul 26 – Aug 1, 2026 | 29 | 51 | -22 |
-| W7 | Aug 2 – Aug 8, 2026 | 32 | 53 | -21 |
-| W8 | Aug 9 – Aug 15, 2026 | 35 | 54 | -19 |
-| W9 | Aug 16 – Aug 22, 2026 | 32 | 52 | -20 |
-| W10 | Aug 23 – Aug 29, 2026 | 35 | 55 | -20 |
-| W11 | Aug 30 – Sep 5, 2026 | 36 | 54 | -18 |
-| W12 | Sep 6 – Sep 12, 2026 | 37 | 56 | -19 |
+| W1 | Sep 20 – Sep 26, 2026 | 56 | 55 | +1 |
+| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
+| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
+| W4 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
+| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
+| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
+| W7 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
+| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
+| W9 | Nov 15 – Nov 21, 2026 | 48 | 47 | +1 |
+| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
+| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Arkansas**increased from 24/100 in W1 to 37/100 in W12, averaging 31.3/100 (12-week high: 37, low: 24) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Arkansas**increased from 56/100 in W1 to 65/100 in W12, averaging 50.2/100 (12-week high: 72, low: 35) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Arkansas Markets (4 DMAs)
 

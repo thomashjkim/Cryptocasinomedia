@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Monterey-Salinas (Monterey CA)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **0/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Monterey-Salinas (Monterey CA)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"None Detected"**.
 
 [View Monterey-Salinas Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/california/monterey-salinas/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Monterey Salinas me
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Monterey Salinas or California is experiencing gaming-related concerns, free and confidential support is available 24/7 via **California Council on Problem Gambling: 1-800-GAMBLER (Text 'SUPPORT' to 53342)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Monterey-Salinas DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Monterey-Salinas this week Search-trend analysis for Monterey-Salinas recorded a relative attention index of 0/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/california/monterey-salinas/how-crypto-gaming-search-trends-changed-monterey-salinas-last-week/)
+- [Monterey-Salinas DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Monterey-Salinas this week Search-trend analysis for Monterey-Salinas recorded a relative attention index of 65/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/california/monterey-salinas/how-crypto-gaming-search-trends-changed-monterey-salinas-last-week/)
 - [Monterey-Salinas LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Monterey-Salinas (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Monterey-Salinas. Read legal guide →](https://cryptocasinomedia.com/local/california/monterey-salinas/crypto-gambling-and-advertising-legal-regulatory-guide-monterey-salinas-2026/)
 
 #### 12-Week Search Attention Trend — Monterey-Salinas
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 0 | 45 | -45 |
-| W2 | Jun 28 – Jul 4, 2026 | 0 | 48 | -48 |
-| W3 | Jul 5 – Jul 11, 2026 | 0 | 50 | -50 |
-| W4 | Jul 12 – Jul 18, 2026 | 0 | 49 | -49 |
-| W5 | Jul 19 – Jul 25, 2026 | 0 | 52 | -52 |
-| W6 | Jul 26 – Aug 1, 2026 | 0 | 51 | -51 |
-| W7 | Aug 2 – Aug 8, 2026 | 0 | 53 | -53 |
-| W8 | Aug 9 – Aug 15, 2026 | 0 | 54 | -54 |
-| W9 | Aug 16 – Aug 22, 2026 | 0 | 52 | -52 |
-| W10 | Aug 23 – Aug 29, 2026 | 0 | 55 | -55 |
-| W11 | Aug 30 – Sep 5, 2026 | 0 | 54 | -54 |
-| W12 | Sep 6 – Sep 12, 2026 | 0 | 56 | -56 |
+| W1 | Sep 20 – Sep 26, 2026 | 46 | 55 | -9 |
+| W2 | Sep 27 – Oct 3, 2026 | 54 | 47 | +7 |
+| W3 | Oct 4 – Oct 10, 2026 | 71 | 49 | +22 |
+| W4 | Oct 11 – Oct 17, 2026 | 58 | 36 | +22 |
+| W5 | Oct 18 – Oct 24, 2026 | 47 | 42 | +5 |
+| W6 | Oct 25 – Oct 31, 2026 | 54 | 48 | +6 |
+| W7 | Nov 1 – Nov 7, 2026 | 57 | 45 | +12 |
+| W8 | Nov 8 – Nov 14, 2026 | 48 | 33 | +15 |
+| W9 | Nov 15 – Nov 21, 2026 | 62 | 47 | +15 |
+| W10 | Nov 22 – Nov 28, 2026 | 63 | 72 | -9 |
+| W11 | Nov 29 – Dec 5, 2026 | 63 | 57 | +6 |
+| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Monterey Salinas, California**held steady from 0/100 in W1 to 0/100 in W12, averaging 0.0/100 (12-week high: 0, low: 0) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Monterey Salinas, California**increased from 46/100 in W1 to 65/100 in W12, averaging 57.3/100 (12-week high: 71, low: 46) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More California Markets
 

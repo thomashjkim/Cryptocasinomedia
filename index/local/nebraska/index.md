@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Nebraska med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Nebraska**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **50/100**with primary search focus on **"bitcoin casino"**across 5 tracked Nielsen DMAs in Nebraska. For state compliance metrics, see the [Nebraska regulatory framework](https://cryptocasinomedia.com/regulation/us/nebraska/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Nebraska**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"bitcoin casino"**across 5 tracked Nielsen DMAs in Nebraska. For state compliance metrics, see the [Nebraska regulatory framework](https://cryptocasinomedia.com/regulation/us/nebraska/) .
 
-- [Nebraska DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Nebraska this week Search-trend analysis for Nebraska recorded a relative attention index of 50/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/nebraska/how-crypto-gaming-search-trends-changed-nebraska-last-week/)
+### Is Crypto Casino Gambling Legal in Nebraska in 2026?
+
+In 2026, regulated online casino gambling in Nebraska is Unauthorized (Retail racinos operational under Initiative 430), sports betting is Legal (Retail at licensed racinos only; mobile unauthorized under Neb. Rev. Stat. § 9-1101), and social sweepstakes casinos are Available (Standard promotional rules under Neb. Rev. Stat. § 28-1101) under oversight of the Nebraska Racing and Gaming Commission (NRGC) (Neb. Rev. Stat. § 9-1101 et seq.; Neb. Rev. Stat. § 28-1101). Nebraska Department of Banking and Finance regulates digital asset depository institutions (NDFI Act); gambling in crypto unauthorized. Live Google Trends search attention in Nebraska currently stands at 64/100, with 76 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Retail racinos operational under Initiative 430)
+Sports Betting
+Legal (Retail at licensed racinos only; mobile unauthorized under Neb. Rev. Stat. § 9-1101)
+Sweepstakes
+Available (Standard promotional rules under Neb. Rev. Stat. § 28-1101)
+Regulator
+Nebraska Racing and Gaming Commission (NRGC)
+- [Nebraska DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Nebraska this week Search-trend analysis for Nebraska recorded a relative attention index of 64/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/nebraska/how-crypto-gaming-search-trends-changed-nebraska-last-week/)
 - [Nebraska RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Nebraska by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Nebraska, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/nebraska/top-10-crypto-casinos-nebraska/)
 - [Nebraska LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Nebraska (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Nebraska. Read legal guide →](https://cryptocasinomedia.com/local/nebraska/crypto-gambling-and-advertising-legal-regulatory-guide-nebraska-2026/)
 - [NEBRASKA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Nebraska: Gambling Winnings & State Rules (2026) Authoritative breakdown of Nebraska Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Nebraska. Read tax guide →](https://cryptocasinomedia.com/local/nebraska/crypto-casino-taxes-nebraska/)
+
+### LATEST NEBRASKA PRESS RELEASES
+
+76 matched in NE
+sportsbook | Nov 04, 2026 • Focus Gaming News
+[Nebraska voters reject online sports betting](https://cryptocasinomedia.com/press-releases/nebraska-voters-reject-online-sports-betting-2026/)
+sportsbook | Nov 04, 2026 • Gambling Insider
+[The Gambling Wire: Nebraska Voters Reject Online Sports Betting](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/)
+sportsbook | Nov 03, 2026 • iGaming Business
+[US midterm elections 2026 ballot measures to watch: Nebraska, Virginia, Indiana](https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/)
+sportsbook | Nov 02, 2026 • CDC Gaming
+[Voters in Nebraska, Indiana, and Virginia to decide gaming ballot measures](https://cryptocasinomedia.com/press-releases/voters-in-nebraska-indiana-and-virginia-to-decide-gaming-ballot-measures-2026/)
+sportsbook | Oct 21, 2026 • CDC Gaming
+[Nebraska casino revenue rises 17.9% to $25.9 million in September](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-179-to-259-million-in-september-2026/)
+sportsbook | Sep 24, 2026 • CDC Gaming
+[Nebraska casino revenue rises 16.5% to $27.5 million in August](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-165-to-275-million-in-august-2026/)
+sportsbook | Aug 28, 2026 • Gambling Insider
+[Nebraska Voters Will Consider Online Sports Betting After Petition Drives Succeed](https://cryptocasinomedia.com/press-releases/nebraska-voters-will-consider-online-sports-betting-after-petition-drives-succ-2026/)
+sportsbook | Aug 25, 2026 • Focus Gaming News
+[Nebraska voters to decide on online sports betting in November](https://cryptocasinomedia.com/press-releases/nebraska-voters-to-decide-on-online-sports-betting-in-november-2026/)
+sportsbook | Aug 18, 2026 • CDC Gaming
+[Nebraska casino revenue rises 31.8% to $28.1 million in July](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-318-to-281-million-in-july-2026/)
+sportsbook | Jul 22, 2026 • CDC Gaming
+[Nebraska casino revenue rises 20.1% to $24.9 million in June](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-201-to-249-million-in-june-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/nebraska/data.json) · [Markdown](https://cryptocasinomedia.com/local/nebraska/index.md)
 
 #### 12-Week Search Attention Trend — Nebraska
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 40 | 45 | -5 |
-| W2 | Jun 28 – Jul 4, 2026 | 39 | 48 | -9 |
-| W3 | Jul 5 – Jul 11, 2026 | 44 | 50 | -6 |
-| W4 | Jul 12 – Jul 18, 2026 | 43 | 49 | -6 |
-| W5 | Jul 19 – Jul 25, 2026 | 48 | 52 | -4 |
-| W6 | Jul 26 – Aug 1, 2026 | 42 | 51 | -9 |
-| W7 | Aug 2 – Aug 8, 2026 | 46 | 53 | -7 |
-| W8 | Aug 9 – Aug 15, 2026 | 50 | 54 | -4 |
-| W9 | Aug 16 – Aug 22, 2026 | 45 | 52 | -7 |
-| W10 | Aug 23 – Aug 29, 2026 | 49 | 55 | -6 |
-| W11 | Aug 30 – Sep 5, 2026 | 49 | 54 | -5 |
-| W12 | Sep 6 – Sep 12, 2026 | 50 | 56 | -6 |
+| W1 | Sep 20 – Sep 26, 2026 | 54 | 55 | -1 |
+| W2 | Sep 27 – Oct 3, 2026 | 48 | 47 | +1 |
+| W3 | Oct 4 – Oct 10, 2026 | 51 | 49 | +2 |
+| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
+| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
+| W6 | Oct 25 – Oct 31, 2026 | 50 | 48 | +2 |
+| W7 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W9 | Nov 15 – Nov 21, 2026 | 46 | 47 | -1 |
+| W10 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
+| W11 | Nov 29 – Dec 5, 2026 | 59 | 57 | +2 |
+| W12 | Dec 6 – Dec 12, 2026 | 64 | 64 | 0 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Nebraska**increased from 40/100 in W1 to 50/100 in W12, averaging 45.4/100 (12-week high: 50, low: 39) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Nebraska**increased from 54/100 in W1 to 64/100 in W12, averaging 50.1/100 (12-week high: 73, low: 32) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Nebraska Markets (5 DMAs)
 

@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Washington m
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Washington**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **30/100**with primary search focus on **"crypto casino"**across 3 tracked Nielsen DMAs in Washington. For state compliance metrics, see the [Washington regulatory framework](https://cryptocasinomedia.com/regulation/us/washington/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Washington**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"crypto casino"**across 3 tracked Nielsen DMAs in Washington. For state compliance metrics, see the [Washington regulatory framework](https://cryptocasinomedia.com/regulation/us/washington/) .
 
-- [Washington DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Washington this week Search-trend analysis for Washington recorded a relative attention index of 30/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/washington/how-crypto-gaming-search-trends-changed-washington-last-week/)
+### Is Crypto Casino Gambling Legal in Washington in 2026?
+
+In 2026, regulated online casino gambling in Washington is Unauthorized / Strictly Prohibited (RCW 9.46.240 classifies transmission of online gambling information as a Class C felony), sports betting is Legal (Tribal retail on sovereign tribal lands only; statewide mobile unauthorized under RCW 9.46.0368), and social sweepstakes casinos are Prohibited (Explicit statutory prohibitions under RCW 9.46.240 ban online chance games; operators universally geoblock Washington) under oversight of the Washington State Gambling Commission (WSGC) (RCW 9.46.010 et seq.; RCW 9.46.240; RCW 19.86.020 (CPA)). Department of Financial Institutions regulates digital asset money transmission; online gambling transactions strictly illegal under state felony statutes. Live Google Trends search attention in Washington currently stands at 72/100, with 404 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Strictly Prohibited (RCW 9.46.240 classifies transmission of online gambling information as a Class C felony)
+Sports Betting
+Legal (Tribal retail on sovereign tribal lands only; statewide mobile unauthorized under RCW 9.46.0368)
+Sweepstakes
+Prohibited (Explicit statutory prohibitions under RCW 9.46.240 ban online chance games; operators universally geoblock Washington)
+Regulator
+Washington State Gambling Commission (WSGC)
+- [Washington DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Washington this week Search-trend analysis for Washington recorded a relative attention index of 72/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/washington/how-crypto-gaming-search-trends-changed-washington-last-week/)
 - [Washington RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Washington by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Washington, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/washington/top-10-crypto-casinos-washington/)
 - [Washington LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Washington (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Washington. Read legal guide →](https://cryptocasinomedia.com/local/washington/crypto-gambling-and-advertising-legal-regulatory-guide-washington-2026/)
 - [WASHINGTON TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Washington: Gambling Winnings & State Rules (2026) Authoritative breakdown of Washington State Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Washington. Read tax guide →](https://cryptocasinomedia.com/local/washington/crypto-casino-taxes-washington/)
+
+### LATEST WASHINGTON PRESS RELEASES
+
+404 matched in WA
+payments | Nov 26, 2026 • CryptoPotato
+[Washington’s Crypto Policy Showdown: 3 Battles to Watch, Including the Bitcoin Reserve Bill](https://cryptocasinomedia.com/press-releases/washingtons-crypto-policy-showdown-3-battles-to-watch-including-the-bitcoin-re-2026/)
+crypto casinos | Nov 24, 2026 • CDC Gaming
+[Washington: Maverick Gaming closes acquisition of eight cardrooms](https://cryptocasinomedia.com/press-releases/washington-maverick-gaming-closes-acquisition-of-eight-cardrooms-2026/)
+payments | Nov 24, 2026 • PR Newswire
+[Sound Credit Union and Washington Trails Association Announce Partnership to Support Washington Trails](https://cryptocasinomedia.com/press-releases/sound-credit-union-and-washington-trails-association-announce-partnership-to-sup-2026/)
+crypto casinos | Nov 24, 2026 • PR Newswire
+[GovCIO Announces Partnership with the Washington Commanders to Honor Those Who Serve](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/)
+payments | Sep 26, 2026 • CryptoSlate
+[Washington has $114 billion reasons to want Tether around](https://cryptocasinomedia.com/press-releases/washington-has-114-billion-reasons-to-want-tether-around-2026/)
+sportsbook | Aug 14, 2026 • Focus Gaming News
+[Kalshi ordered to restrict operations in Washington state](https://cryptocasinomedia.com/press-releases/kalshi-ordered-to-restrict-operations-in-washington-state-2026/)
+sportsbook | Aug 14, 2026 • CDC Gaming
+[Tribes expect Supreme Court intervention after Kalshi ordered to block Washington bets](https://cryptocasinomedia.com/press-releases/tribes-expect-supreme-court-intervention-after-kalshi-ordered-to-block-washing-2026/)
+sportsbook | Aug 14, 2026 • CasinoBeats
+[Washington Judge Orders Kalshi to Block Access as Baltimore Also Sues Company](https://cryptocasinomedia.com/press-releases/washington-judge-orders-kalshi-to-block-access-as-baltimore-also-sues-company-2026/)
+crypto casinos | Aug 05, 2026 • CDC Gaming
+[Washington: Emerald Queen Casino names Chris Casella General Manager of Slahal Steakhouse](https://cryptocasinomedia.com/press-releases/washington-emerald-queen-casino-names-chris-casella-general-manager-of-slahal-2026/)
+sportsbook | Jul 24, 2026 • Focus Gaming News
+[Crypto.com’s OG sues Washington state after Kalshi injunction](https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-state-after-kalshi-injunction-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/washington/data.json) · [Markdown](https://cryptocasinomedia.com/local/washington/index.md)
 
 #### 12-Week Search Attention Trend — Washington
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 19 | 45 | -26 |
-| W2 | Jun 28 – Jul 4, 2026 | 20 | 48 | -28 |
-| W3 | Jul 5 – Jul 11, 2026 | 24 | 50 | -26 |
-| W4 | Jul 12 – Jul 18, 2026 | 24 | 49 | -25 |
-| W5 | Jul 19 – Jul 25, 2026 | 26 | 52 | -26 |
-| W6 | Jul 26 – Aug 1, 2026 | 23 | 51 | -28 |
-| W7 | Aug 2 – Aug 8, 2026 | 27 | 53 | -26 |
-| W8 | Aug 9 – Aug 15, 2026 | 29 | 54 | -25 |
-| W9 | Aug 16 – Aug 22, 2026 | 26 | 52 | -26 |
-| W10 | Aug 23 – Aug 29, 2026 | 30 | 55 | -25 |
-| W11 | Aug 30 – Sep 5, 2026 | 30 | 54 | -24 |
-| W12 | Sep 6 – Sep 12, 2026 | 30 | 56 | -26 |
+| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
+| W2 | Sep 27 – Oct 3, 2026 | 23 | 47 | -24 |
+| W3 | Oct 4 – Oct 10, 2026 | 26 | 49 | -23 |
+| W4 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
+| W5 | Oct 18 – Oct 24, 2026 | 10 | 42 | -32 |
+| W6 | Oct 25 – Oct 31, 2026 | 25 | 48 | -23 |
+| W7 | Nov 1 – Nov 7, 2026 | 21 | 45 | -24 |
+| W8 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
+| W9 | Nov 15 – Nov 21, 2026 | 10 | 47 | -37 |
+| W10 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
+| W11 | Nov 29 – Dec 5, 2026 | 45 | 57 | -12 |
+| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Washington**increased from 19/100 in W1 to 30/100 in W12, averaging 25.7/100 (12-week high: 30, low: 19) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Washington**increased from 10/100 in W1 to 72/100 in W12, averaging 22.7/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Washington Markets (3 DMAs)
 

@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Illinois med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Illinois**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **23/100**with primary search focus on **"sports betting"**across 6 tracked Nielsen DMAs in Illinois. For state compliance metrics, see the [Illinois regulatory framework](https://cryptocasinomedia.com/regulation/us/illinois/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Illinois**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"sports betting"**across 6 tracked Nielsen DMAs in Illinois. For state compliance metrics, see the [Illinois regulatory framework](https://cryptocasinomedia.com/regulation/us/illinois/) .
 
-- [Illinois DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Illinois this week Search-trend analysis for Illinois recorded a relative attention index of 23/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/illinois/how-crypto-gaming-search-trends-changed-illinois-last-week/)
+### Is Crypto Casino Gambling Legal in Illinois in 2026?
+
+In 2026, regulated online casino gambling in Illinois is Unauthorized (Retail casino gaming authorized; iGaming legislation pending), sports betting is Legal & Operational (Mobile & Retail under 230 ILCS 45/), and social sweepstakes casinos are Available (Standard promotional rules under 720 ILCS 5/28-1) under oversight of the Illinois Gaming Board (IGB) (230 ILCS 45/ (Sports Wagering Act); 720 ILCS 5/28-1 et seq.). IDFPR oversees digital currency money transmitters; licensed sportsbooks operate strictly in fiat. Live Google Trends search attention in Illinois currently stands at 72/100, with 375 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Retail casino gaming authorized; iGaming legislation pending)
+Sports Betting
+Legal & Operational (Mobile & Retail under 230 ILCS 45/)
+Sweepstakes
+Available (Standard promotional rules under 720 ILCS 5/28-1)
+Regulator
+Illinois Gaming Board (IGB)
+- [Illinois DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Illinois this week Search-trend analysis for Illinois recorded a relative attention index of 72/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/illinois/how-crypto-gaming-search-trends-changed-illinois-last-week/)
 - [Illinois RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Illinois by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Illinois, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/illinois/top-10-crypto-casinos-illinois/)
 - [Illinois LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Illinois (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Illinois. Read legal guide →](https://cryptocasinomedia.com/local/illinois/crypto-gambling-and-advertising-legal-regulatory-guide-illinois-2026/)
 - [ILLINOIS TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Illinois: Gambling Winnings & State Rules (2026) Authoritative breakdown of Illinois Department of Revenue (IDOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Illinois. Read tax guide →](https://cryptocasinomedia.com/local/illinois/crypto-casino-taxes-illinois/)
+
+### LATEST ILLINOIS PRESS RELEASES
+
+375 matched in IL
+crypto casinos | Nov 10, 2026 • CDC Gaming
+[Illinois casino revenue increases 10.4% to $182.9 million in October](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-increases-104-to-1829-million-in-october-2026/)
+sportsbook | Oct 25, 2026 • CDC Gaming
+[Illinois: Regulators to bring video gaming terminals under self-exclusion program](https://cryptocasinomedia.com/press-releases/illinois-regulators-to-bring-video-gaming-terminals-under-self-exclusion-progr-2026/)
+crypto casinos | Oct 08, 2026 • CDC Gaming
+[Illinois casino revenue rises 12.7% to $178.2 million in September](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-127-to-1782-million-in-september-2026/)
+crypto casinos | Sep 10, 2026 • CDC Gaming
+[Illinois casino revenue rises 10.8% to $192.8 million in August](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-108-to-1928-million-in-august-2026/)
+crypto casinos | Aug 12, 2026 • CDC Gaming
+[Illinois casino revenue rises 15% to $192.7 million in July](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-15-to-1927-million-in-july-2026/)
+crypto casinos | Aug 10, 2026 • CasinoBeats
+[Illinois’ Hollywood Casino Aurora Rakes in Over $17M in First Month of Operations](https://cryptocasinomedia.com/press-releases/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026/)
+crypto casinos | Jul 13, 2026 • CDC Gaming
+[Illinois casino revenue rises 9.1% to $173.6 million in June](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-91-to-1736-million-in-june-2026/)
+crypto casinos | Jun 11, 2026 • CDC Gaming
+[Illinois casino revenue up 9.2% to $192.8 million in May](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-up-92-to-1928-million-in-may-2026/)
+crypto casinos | May 11, 2026 • CDC Gaming
+[Illinois casino revenue grows 11.3% year-over-year in April to $181 million](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-grows-113-year-over-year-in-april-to-181-million-2026/)
+regulation | Apr 17, 2026 • CDC Gaming
+[Light & Wonder awarded contract with Illinois Gaming Board for VGT support](https://cryptocasinomedia.com/press-releases/light-wonder-awarded-contract-with-illinois-gaming-board-for-vgt-support-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/illinois/data.json) · [Markdown](https://cryptocasinomedia.com/local/illinois/index.md)
 
 #### 12-Week Search Attention Trend — Illinois
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 10 | 45 | -35 |
-| W2 | Jun 28 – Jul 4, 2026 | 13 | 48 | -35 |
-| W3 | Jul 5 – Jul 11, 2026 | 15 | 50 | -35 |
-| W4 | Jul 12 – Jul 18, 2026 | 17 | 49 | -32 |
-| W5 | Jul 19 – Jul 25, 2026 | 18 | 52 | -34 |
-| W6 | Jul 26 – Aug 1, 2026 | 16 | 51 | -35 |
-| W7 | Aug 2 – Aug 8, 2026 | 20 | 53 | -33 |
-| W8 | Aug 9 – Aug 15, 2026 | 21 | 54 | -33 |
-| W9 | Aug 16 – Aug 22, 2026 | 19 | 52 | -33 |
-| W10 | Aug 23 – Aug 29, 2026 | 23 | 55 | -32 |
-| W11 | Aug 30 – Sep 5, 2026 | 22 | 54 | -32 |
-| W12 | Sep 6 – Sep 12, 2026 | 23 | 56 | -33 |
+| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
+| W2 | Sep 27 – Oct 3, 2026 | 24 | 47 | -23 |
+| W3 | Oct 4 – Oct 10, 2026 | 38 | 49 | -11 |
+| W4 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
+| W5 | Oct 18 – Oct 24, 2026 | 38 | 42 | -4 |
+| W6 | Oct 25 – Oct 31, 2026 | 10 | 48 | -38 |
+| W7 | Nov 1 – Nov 7, 2026 | 31 | 45 | -14 |
+| W8 | Nov 8 – Nov 14, 2026 | 52 | 33 | +19 |
+| W9 | Nov 15 – Nov 21, 2026 | 21 | 47 | -26 |
+| W10 | Nov 22 – Nov 28, 2026 | 36 | 72 | -36 |
+| W11 | Nov 29 – Dec 5, 2026 | 55 | 57 | -2 |
+| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Illinois**increased from 10/100 in W1 to 23/100 in W12, averaging 18.1/100 (12-week high: 23, low: 10) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Illinois**increased from 10/100 in W1 to 72/100 in W12, averaging 33.1/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Illinois Markets (6 DMAs)
 

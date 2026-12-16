@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Little Rock-Pine Bluff (Little Rock AR)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **30/100**with primary search focus on **"bitcoin casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Little Rock-Pine Bluff (Little Rock AR)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"bitcoin casino"**.
 
 [View Little Rock-Pine Bluff Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/arkansas/little-rock/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Little Rock metro a
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Little Rock or Arkansas is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Arkansas Problem Gambling Helpline: 1-800-522-4700**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Little Rock-Pine Bluff DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Little Rock-Pine Bluff this week Search-trend analysis for Little Rock-Pine Bluff recorded a relative attention index of 30/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/arkansas/little-rock/how-crypto-gaming-search-trends-changed-little-rock-last-week/)
+- [Little Rock-Pine Bluff DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Little Rock-Pine Bluff this week Search-trend analysis for Little Rock-Pine Bluff recorded a relative attention index of 63/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/arkansas/little-rock/how-crypto-gaming-search-trends-changed-little-rock-last-week/)
 - [Little Rock-Pine Bluff LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Little Rock-Pine Bluff (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Little Rock-Pine Bluff. Read legal guide →](https://cryptocasinomedia.com/local/arkansas/little-rock/crypto-gambling-and-advertising-legal-regulatory-guide-little-rock-2026/)
 
 #### 12-Week Search Attention Trend — Little Rock-Pine Bluff
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 17 | 45 | -28 |
-| W2 | Jun 28 – Jul 4, 2026 | 20 | 48 | -28 |
-| W3 | Jul 5 – Jul 11, 2026 | 20 | 50 | -30 |
-| W4 | Jul 12 – Jul 18, 2026 | 22 | 49 | -27 |
-| W5 | Jul 19 – Jul 25, 2026 | 25 | 52 | -27 |
-| W6 | Jul 26 – Aug 1, 2026 | 23 | 51 | -28 |
-| W7 | Aug 2 – Aug 8, 2026 | 25 | 53 | -28 |
-| W8 | Aug 9 – Aug 15, 2026 | 28 | 54 | -26 |
-| W9 | Aug 16 – Aug 22, 2026 | 26 | 52 | -26 |
-| W10 | Aug 23 – Aug 29, 2026 | 28 | 55 | -27 |
-| W11 | Aug 30 – Sep 5, 2026 | 29 | 54 | -25 |
-| W12 | Sep 6 – Sep 12, 2026 | 30 | 56 | -26 |
+| W1 | Sep 20 – Sep 26, 2026 | 54 | 55 | -1 |
+| W2 | Sep 27 – Oct 3, 2026 | 45 | 47 | -2 |
+| W3 | Oct 4 – Oct 10, 2026 | 46 | 49 | -3 |
+| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
+| W6 | Oct 25 – Oct 31, 2026 | 47 | 48 | -1 |
+| W7 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W9 | Nov 15 – Nov 21, 2026 | 47 | 47 | 0 |
+| W10 | Nov 22 – Nov 28, 2026 | 70 | 72 | -2 |
+| W11 | Nov 29 – Dec 5, 2026 | 55 | 57 | -2 |
+| W12 | Dec 6 – Dec 12, 2026 | 63 | 64 | -1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Little Rock, Arkansas**increased from 17/100 in W1 to 30/100 in W12, averaging 24.4/100 (12-week high: 30, low: 17) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Little Rock, Arkansas**increased from 54/100 in W1 to 63/100 in W12, averaging 48.7/100 (12-week high: 70, low: 34) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Arkansas Markets
 

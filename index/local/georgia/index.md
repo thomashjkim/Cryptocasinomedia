@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Georgia medi
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Georgia**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **23/100**with primary search focus on **"prediction market"**across 7 tracked Nielsen DMAs in Georgia. For state compliance metrics, see the [Georgia regulatory framework](https://cryptocasinomedia.com/regulation/us/georgia/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Georgia**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"prediction market"**across 7 tracked Nielsen DMAs in Georgia. For state compliance metrics, see the [Georgia regulatory framework](https://cryptocasinomedia.com/regulation/us/georgia/) .
 
-- [Georgia DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Georgia this week Search-trend analysis for Georgia recorded a relative attention index of 23/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/georgia/how-crypto-gaming-search-trends-changed-georgia-last-week/)
+### Is Crypto Casino Gambling Legal in Georgia in 2026?
+
+In 2026, regulated online casino gambling in Georgia is Unauthorized / Prohibited, sports betting is Unauthorized / Prohibited (Constitutional restriction; legislative proposals failed), and social sweepstakes casinos are Active Enforcement / High Risk (O.C.G.A. § 16-12-20; AG review of promotional coin models) under oversight of the Georgia Lottery Corporation / Georgia Attorney General (O.C.G.A. § 16-12-20 et seq.; O.C.G.A. § 10-1-390 (FBPA)). Department of Banking and Finance regulates digital asset transmissions; gambling activities broadly illegal. Live Google Trends search attention in Georgia currently stands at 72/100, with 215 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited
+Sports Betting
+Unauthorized / Prohibited (Constitutional restriction; legislative proposals failed)
+Sweepstakes
+Active Enforcement / High Risk (O.C.G.A. § 16-12-20; AG review of promotional coin models)
+Regulator
+Georgia Lottery Corporation / Georgia Attorney General
+- [Georgia DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Georgia this week Search-trend analysis for Georgia recorded a relative attention index of 72/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/georgia/how-crypto-gaming-search-trends-changed-georgia-last-week/)
 - [Georgia RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Georgia by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Georgia, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/georgia/top-10-crypto-casinos-georgia/)
 - [Georgia LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Georgia (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Georgia. Read legal guide →](https://cryptocasinomedia.com/local/georgia/crypto-gambling-and-advertising-legal-regulatory-guide-georgia-2026/)
 - [GEORGIA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Georgia: Gambling Winnings & State Rules (2026) Authoritative breakdown of Georgia Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Georgia. Read tax guide →](https://cryptocasinomedia.com/local/georgia/crypto-casino-taxes-georgia/)
+
+### LATEST GEORGIA PRESS RELEASES
+
+215 matched in GA
+payments | Nov 24, 2026 • PR Newswire
+[Unlock Makes Home Equity Agreements Available to Georgia Homeowners](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/)
+payments | Nov 24, 2026 • PR Newswire
+[The Georgia High School Association Brings Avive Connect AED®s to Member Schools](https://cryptocasinomedia.com/press-releases/the-georgia-high-school-association-brings-avive-connect-aeds-to-member-schools-2026/)
+payments | Sep 29, 2026 • Focus Gaming News
+[Georgia igaming licensing framework launched in bid to attract international operators](https://cryptocasinomedia.com/press-releases/georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026/)
+payments | Sep 29, 2026 • SBC News
+[Georgia unlocks all utilities for full launch of International iGaming Licence regime](https://cryptocasinomedia.com/press-releases/georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026/)
+regulation | Sep 02, 2026 • CDC Gaming
+[Are Georgia skill games paying enough? Lawmaker says no](https://cryptocasinomedia.com/press-releases/are-georgia-skill-games-paying-enough-lawmaker-says-no-2026/)
+sportsbook | Aug 20, 2026 • CasinoBeats
+[Sports Betting Advocates Splash Cash on Georgia Elections](https://cryptocasinomedia.com/press-releases/sports-betting-advocates-splash-cash-on-georgia-elections-2026/)
+regulation | Jul 16, 2026 • SBC News
+[Georgia to reveal its iGaming export regime in August](https://cryptocasinomedia.com/press-releases/georgia-to-reveal-its-igaming-export-regime-in-august-2026/)
+sportsbook | Jun 24, 2026 • SBC News
+[Georgia sets out to offer dedicated foreign licences with 5% gambling tax](https://cryptocasinomedia.com/press-releases/georgia-sets-out-to-offer-dedicated-foreign-licences-with-5-gambling-tax-2026/)
+crypto casinos | Apr 14, 2026 • Gambling Insider
+[Georgia Gubernatorial Candidate Bottoms Proposes Casino Revenue as Means To Fund Education](https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/)
+sportsbook | Mar 09, 2026 • Gambling Insider
+[Georgia Sports Betting Measure Derailed as NCLGS Official and HR 450 Co-sponsor Votes No](https://cryptocasinomedia.com/press-releases/georgia-sports-betting-measure-derailed-as-nclgs-official-and-hr-450-co-sponso-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/georgia/data.json) · [Markdown](https://cryptocasinomedia.com/local/georgia/index.md)
 
 #### 12-Week Search Attention Trend — Georgia
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 11 | 45 | -34 |
-| W2 | Jun 28 – Jul 4, 2026 | 12 | 48 | -36 |
-| W3 | Jul 5 – Jul 11, 2026 | 16 | 50 | -34 |
-| W4 | Jul 12 – Jul 18, 2026 | 16 | 49 | -33 |
-| W5 | Jul 19 – Jul 25, 2026 | 18 | 52 | -34 |
-| W6 | Jul 26 – Aug 1, 2026 | 15 | 51 | -36 |
-| W7 | Aug 2 – Aug 8, 2026 | 20 | 53 | -33 |
-| W8 | Aug 9 – Aug 15, 2026 | 22 | 54 | -32 |
-| W9 | Aug 16 – Aug 22, 2026 | 18 | 52 | -34 |
-| W10 | Aug 23 – Aug 29, 2026 | 22 | 55 | -33 |
-| W11 | Aug 30 – Sep 5, 2026 | 22 | 54 | -32 |
-| W12 | Sep 6 – Sep 12, 2026 | 23 | 56 | -33 |
+| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
+| W2 | Sep 27 – Oct 3, 2026 | 39 | 47 | -8 |
+| W3 | Oct 4 – Oct 10, 2026 | 65 | 49 | +16 |
+| W4 | Oct 11 – Oct 17, 2026 | 32 | 36 | -4 |
+| W5 | Oct 18 – Oct 24, 2026 | 14 | 42 | -28 |
+| W6 | Oct 25 – Oct 31, 2026 | 10 | 48 | -38 |
+| W7 | Nov 1 – Nov 7, 2026 | 29 | 45 | -16 |
+| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W9 | Nov 15 – Nov 21, 2026 | 15 | 47 | -32 |
+| W10 | Nov 22 – Nov 28, 2026 | 30 | 72 | -42 |
+| W11 | Nov 29 – Dec 5, 2026 | 37 | 57 | -20 |
+| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Georgia**increased from 11/100 in W1 to 23/100 in W12, averaging 17.9/100 (12-week high: 23, low: 11) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Georgia**increased from 10/100 in W1 to 72/100 in W12, averaging 32.1/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Georgia Markets (7 DMAs)
 

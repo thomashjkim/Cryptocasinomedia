@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Baton Rouge (Baton Rouge LA)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **38/100**with primary search focus on **"prediction market"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Baton Rouge (Baton Rouge LA)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"prediction market"**.
 
 [View Baton Rouge Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/louisiana/baton-rouge/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Baton Rouge metro a
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Baton Rouge or Louisiana is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Louisiana Problem Gambling Helpline: 1-877-770-STOP (1-877-770-7867)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Baton Rouge DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Baton Rouge this week Search-trend analysis for Baton Rouge recorded a relative attention index of 38/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/louisiana/baton-rouge/how-crypto-gaming-search-trends-changed-baton-rouge-last-week/)
+- [Baton Rouge DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Baton Rouge this week Search-trend analysis for Baton Rouge recorded a relative attention index of 64/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/louisiana/baton-rouge/how-crypto-gaming-search-trends-changed-baton-rouge-last-week/)
 - [Baton Rouge LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Baton Rouge (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Baton Rouge. Read legal guide →](https://cryptocasinomedia.com/local/louisiana/baton-rouge/crypto-gambling-and-advertising-legal-regulatory-guide-baton-rouge-2026/)
 
 #### 12-Week Search Attention Trend — Baton Rouge
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 28 | 45 | -17 |
-| W2 | Jun 28 – Jul 4, 2026 | 26 | 48 | -22 |
-| W3 | Jul 5 – Jul 11, 2026 | 30 | 50 | -20 |
-| W4 | Jul 12 – Jul 18, 2026 | 32 | 49 | -17 |
-| W5 | Jul 19 – Jul 25, 2026 | 36 | 52 | -16 |
-| W6 | Jul 26 – Aug 1, 2026 | 29 | 51 | -22 |
-| W7 | Aug 2 – Aug 8, 2026 | 35 | 53 | -18 |
-| W8 | Aug 9 – Aug 15, 2026 | 39 | 54 | -15 |
-| W9 | Aug 16 – Aug 22, 2026 | 32 | 52 | -20 |
-| W10 | Aug 23 – Aug 29, 2026 | 38 | 55 | -17 |
-| W11 | Aug 30 – Sep 5, 2026 | 37 | 54 | -17 |
-| W12 | Sep 6 – Sep 12, 2026 | 38 | 56 | -18 |
+| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
+| W2 | Sep 27 – Oct 3, 2026 | 50 | 47 | +3 |
+| W3 | Oct 4 – Oct 10, 2026 | 50 | 49 | +1 |
+| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
+| W5 | Oct 18 – Oct 24, 2026 | 42 | 42 | 0 |
+| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
+| W7 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
+| W8 | Nov 8 – Nov 14, 2026 | 33 | 33 | 0 |
+| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
+| W10 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W11 | Nov 29 – Dec 5, 2026 | 58 | 57 | +1 |
+| W12 | Dec 6 – Dec 12, 2026 | 64 | 64 | 0 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Baton Rouge, Louisiana**increased from 28/100 in W1 to 38/100 in W12, averaging 33.3/100 (12-week high: 39, low: 26) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Baton Rouge, Louisiana**increased from 57/100 in W1 to 64/100 in W12, averaging 50.4/100 (12-week high: 74, low: 33) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Louisiana Markets
 

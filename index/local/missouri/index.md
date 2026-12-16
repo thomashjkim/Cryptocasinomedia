@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Missouri med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Missouri**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **47/100**with primary search focus on **"stake casino"**across 6 tracked Nielsen DMAs in Missouri. For state compliance metrics, see the [Missouri regulatory framework](https://cryptocasinomedia.com/regulation/us/missouri/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Missouri**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"stake casino"**across 6 tracked Nielsen DMAs in Missouri. For state compliance metrics, see the [Missouri regulatory framework](https://cryptocasinomedia.com/regulation/us/missouri/) .
 
-- [Missouri DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Missouri this week Search-trend analysis for Missouri recorded a relative attention index of 47/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/missouri/how-crypto-gaming-search-trends-changed-missouri-last-week/)
+### Is Crypto Casino Gambling Legal in Missouri in 2026?
+
+In 2026, regulated online casino gambling in Missouri is Unauthorized (Commercial riverboat casinos operational), sports betting is Legal (Amendment 2 approved by voters Nov 2024; implementation underway under MGC), and social sweepstakes casinos are Available (Standard promotional rules under Mo. Rev. Stat. § 572.010) under oversight of the Missouri Gaming Commission (MGC) (Mo. Rev. Stat. Chapter 313; Mo. Rev. Stat. § 572.010). Division of Finance regulates money transmission; sports wagering framework establishes fiat-only licensed channels. Live Google Trends search attention in Missouri currently stands at 66/100, with 239 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Commercial riverboat casinos operational)
+Sports Betting
+Legal (Amendment 2 approved by voters Nov 2024; implementation underway under MGC)
+Sweepstakes
+Available (Standard promotional rules under Mo. Rev. Stat. § 572.010)
+Regulator
+Missouri Gaming Commission (MGC)
+- [Missouri DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Missouri this week Search-trend analysis for Missouri recorded a relative attention index of 66/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/missouri/how-crypto-gaming-search-trends-changed-missouri-last-week/)
 - [Missouri RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Missouri by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Missouri, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/missouri/top-10-crypto-casinos-missouri/)
 - [Missouri LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Missouri (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Missouri. Read legal guide →](https://cryptocasinomedia.com/local/missouri/crypto-gambling-and-advertising-legal-regulatory-guide-missouri-2026/)
 - [MISSOURI TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Missouri: Gambling Winnings & State Rules (2026) Authoritative breakdown of Missouri Department of Revenue (DOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Missouri. Read tax guide →](https://cryptocasinomedia.com/local/missouri/crypto-casino-taxes-missouri/)
+
+### LATEST MISSOURI PRESS RELEASES
+
+239 matched in MO
+sportsbook | Oct 28, 2026 • Gambling Insider
+[The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/)
+regulation | Oct 20, 2026 • CDC Gaming
+[Missouri casino revenue rises 5.5% to $165.1 million in September](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/)
+sportsbook | Sep 22, 2026 • Focus Gaming News
+[Missouri orders six prediction markets to stop offering sports contracts](https://cryptocasinomedia.com/press-releases/missouri-orders-six-prediction-markets-to-stop-offering-sports-contracts-2026/)
+regulation | Sep 11, 2026 • CDC Gaming
+[Missouri casino revenue falls 3.5% to $171.4 million in August](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-falls-35-to-1714-million-in-august-2026/)
+regulation | Aug 13, 2026 • CDC Gaming
+[Missouri casino revenue up 5.4% to $176.8 million in July](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-up-54-to-1768-million-in-july-2026/)
+regulation | Jul 13, 2026 • CDC Gaming
+[Missouri casino revenue hits $164.2 million in June, up 1.8%](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-hits-1642-million-in-june-up-18-2026/)
+regulation | Jun 11, 2026 • CDC Gaming
+[Missouri casinos record $183.3 million in revenue for May, up 3.2%](https://cryptocasinomedia.com/press-releases/missouri-casinos-record-1833-million-in-revenue-for-may-up-32-2026/)
+regulation | May 12, 2026 • CDC Gaming
+[Missouri casinos report $170.9 million in revenue for April, up 1.1%](https://cryptocasinomedia.com/press-releases/missouri-casinos-report-1709-million-in-revenue-for-april-up-11-2026/)
+regulation | Apr 13, 2026 • CDC Gaming
+[Missouri casinos generate $175M in March revenue, down 1.6%](https://cryptocasinomedia.com/press-releases/missouri-casinos-generate-175m-in-march-revenue-down-16-2026/)
+regulation | Mar 13, 2026 • CDC Gaming
+[Missouri casinos generate $160.6 million in revenue in February, up 7.6% year-over-year](https://cryptocasinomedia.com/press-releases/missouri-casinos-generate-1606-million-in-revenue-in-february-up-76-year-over-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/missouri/data.json) · [Markdown](https://cryptocasinomedia.com/local/missouri/index.md)
 
 #### 12-Week Search Attention Trend — Missouri
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 35 | 45 | -10 |
-| W2 | Jun 28 – Jul 4, 2026 | 37 | 48 | -11 |
-| W3 | Jul 5 – Jul 11, 2026 | 41 | 50 | -9 |
-| W4 | Jul 12 – Jul 18, 2026 | 41 | 49 | -8 |
-| W5 | Jul 19 – Jul 25, 2026 | 43 | 52 | -9 |
-| W6 | Jul 26 – Aug 1, 2026 | 40 | 51 | -11 |
-| W7 | Aug 2 – Aug 8, 2026 | 44 | 53 | -9 |
-| W8 | Aug 9 – Aug 15, 2026 | 46 | 54 | -8 |
-| W9 | Aug 16 – Aug 22, 2026 | 43 | 52 | -9 |
-| W10 | Aug 23 – Aug 29, 2026 | 47 | 55 | -8 |
-| W11 | Aug 30 – Sep 5, 2026 | 47 | 54 | -7 |
-| W12 | Sep 6 – Sep 12, 2026 | 47 | 56 | -9 |
+| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
+| W2 | Sep 27 – Oct 3, 2026 | 49 | 47 | +2 |
+| W3 | Oct 4 – Oct 10, 2026 | 51 | 49 | +2 |
+| W4 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
+| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
+| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
+| W7 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
+| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
+| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
+| W10 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W11 | Nov 29 – Dec 5, 2026 | 59 | 57 | +2 |
+| W12 | Dec 6 – Dec 12, 2026 | 66 | 64 | +2 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Missouri**increased from 35/100 in W1 to 47/100 in W12, averaging 42.6/100 (12-week high: 47, low: 35) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Missouri**increased from 57/100 in W1 to 66/100 in W12, averaging 51.3/100 (12-week high: 74, low: 35) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Missouri Markets (6 DMAs)
 

@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Columbia SC (Columbia SC)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **35/100**with primary search focus on **"crypto casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Columbia SC (Columbia SC)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **62/100**with primary search focus on **"crypto casino"**.
 
 [View Columbia SC Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/south-carolina/columbia-sc/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Columbia SC metro a
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Columbia SC or South Carolina is experiencing gaming-related concerns, free and confidential support is available 24/7 via **South Carolina Problem Gambling Support: 1-800-522-4700**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Columbia SC DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Columbia SC this week Search-trend analysis for Columbia SC recorded a relative attention index of 35/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/south-carolina/columbia-sc/how-crypto-gaming-search-trends-changed-columbia-sc-last-week/)
+- [Columbia SC DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Columbia SC this week Search-trend analysis for Columbia SC recorded a relative attention index of 62/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/south-carolina/columbia-sc/how-crypto-gaming-search-trends-changed-columbia-sc-last-week/)
 - [Columbia SC LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Columbia SC (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Columbia SC. Read legal guide →](https://cryptocasinomedia.com/local/south-carolina/columbia-sc/crypto-gambling-and-advertising-legal-regulatory-guide-columbia-sc-2026/)
 
 #### 12-Week Search Attention Trend — Columbia SC
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 22 | 45 | -23 |
-| W2 | Jun 28 – Jul 4, 2026 | 26 | 48 | -22 |
-| W3 | Jul 5 – Jul 11, 2026 | 26 | 50 | -24 |
-| W4 | Jul 12 – Jul 18, 2026 | 28 | 49 | -21 |
-| W5 | Jul 19 – Jul 25, 2026 | 30 | 52 | -22 |
-| W6 | Jul 26 – Aug 1, 2026 | 29 | 51 | -22 |
-| W7 | Aug 2 – Aug 8, 2026 | 31 | 53 | -22 |
-| W8 | Aug 9 – Aug 15, 2026 | 33 | 54 | -21 |
-| W9 | Aug 16 – Aug 22, 2026 | 32 | 52 | -20 |
-| W10 | Aug 23 – Aug 29, 2026 | 34 | 55 | -21 |
-| W11 | Aug 30 – Sep 5, 2026 | 35 | 54 | -19 |
-| W12 | Sep 6 – Sep 12, 2026 | 35 | 56 | -21 |
+| W1 | Sep 20 – Sep 26, 2026 | 52 | 55 | -3 |
+| W2 | Sep 27 – Oct 3, 2026 | 43 | 47 | -4 |
+| W3 | Oct 4 – Oct 10, 2026 | 45 | 49 | -4 |
+| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W5 | Oct 18 – Oct 24, 2026 | 42 | 42 | 0 |
+| W6 | Oct 25 – Oct 31, 2026 | 45 | 48 | -3 |
+| W7 | Nov 1 – Nov 7, 2026 | 43 | 45 | -2 |
+| W8 | Nov 8 – Nov 14, 2026 | 33 | 33 | 0 |
+| W9 | Nov 15 – Nov 21, 2026 | 43 | 47 | -4 |
+| W10 | Nov 22 – Nov 28, 2026 | 69 | 72 | -3 |
+| W11 | Nov 29 – Dec 5, 2026 | 53 | 57 | -4 |
+| W12 | Dec 6 – Dec 12, 2026 | 62 | 64 | -2 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Columbia SC, South Carolina**increased from 22/100 in W1 to 35/100 in W12, averaging 30.1/100 (12-week high: 35, low: 22) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Columbia SC, South Carolina**increased from 52/100 in W1 to 62/100 in W12, averaging 47.1/100 (12-week high: 69, low: 33) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More South Carolina Markets
 

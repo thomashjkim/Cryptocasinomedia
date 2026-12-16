@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Charlotte (Charlotte NC)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **49/100**with primary search focus on **"crypto casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Charlotte (Charlotte NC)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **74/100**with primary search focus on **"crypto casino"**.
 
 [View Charlotte Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/north-carolina/charlotte/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Charlotte metro are
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Charlotte or North Carolina is experiencing gaming-related concerns, free and confidential support is available 24/7 via **North Carolina Problem Gambling Program: 1-877-718-5543**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Charlotte DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Charlotte this week Search-trend analysis for Charlotte recorded a relative attention index of 49/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/north-carolina/charlotte/how-crypto-gaming-search-trends-changed-charlotte-last-week/)
+- [Charlotte DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Charlotte this week Search-trend analysis for Charlotte recorded a relative attention index of 74/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/north-carolina/charlotte/how-crypto-gaming-search-trends-changed-charlotte-last-week/)
 - [Charlotte LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Charlotte (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Charlotte. Read legal guide →](https://cryptocasinomedia.com/local/north-carolina/charlotte/crypto-gambling-and-advertising-legal-regulatory-guide-charlotte-2026/)
 
 #### 12-Week Search Attention Trend — Charlotte
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 35 | 45 | -10 |
-| W2 | Jun 28 – Jul 4, 2026 | 38 | 48 | -10 |
-| W3 | Jul 5 – Jul 11, 2026 | 42 | 50 | -8 |
-| W4 | Jul 12 – Jul 18, 2026 | 41 | 49 | -8 |
-| W5 | Jul 19 – Jul 25, 2026 | 43 | 52 | -9 |
-| W6 | Jul 26 – Aug 1, 2026 | 41 | 51 | -10 |
-| W7 | Aug 2 – Aug 8, 2026 | 44 | 53 | -9 |
-| W8 | Aug 9 – Aug 15, 2026 | 46 | 54 | -8 |
-| W9 | Aug 16 – Aug 22, 2026 | 44 | 52 | -8 |
-| W10 | Aug 23 – Aug 29, 2026 | 47 | 55 | -8 |
-| W11 | Aug 30 – Sep 5, 2026 | 49 | 54 | -5 |
-| W12 | Sep 6 – Sep 12, 2026 | 49 | 56 | -7 |
+| W1 | Sep 20 – Sep 26, 2026 | 12 | 55 | -43 |
+| W2 | Sep 27 – Oct 3, 2026 | 13 | 47 | -34 |
+| W3 | Oct 4 – Oct 10, 2026 | 17 | 49 | -32 |
+| W4 | Oct 11 – Oct 17, 2026 | 32 | 36 | -4 |
+| W5 | Oct 18 – Oct 24, 2026 | 12 | 42 | -30 |
+| W6 | Oct 25 – Oct 31, 2026 | 32 | 48 | -16 |
+| W7 | Nov 1 – Nov 7, 2026 | 23 | 45 | -22 |
+| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W9 | Nov 15 – Nov 21, 2026 | 13 | 47 | -34 |
+| W10 | Nov 22 – Nov 28, 2026 | 68 | 72 | -4 |
+| W11 | Nov 29 – Dec 5, 2026 | 47 | 57 | -10 |
+| W12 | Dec 6 – Dec 12, 2026 | 74 | 64 | +10 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Charlotte, North Carolina**increased from 35/100 in W1 to 49/100 in W12, averaging 43.2/100 (12-week high: 49, low: 35) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Charlotte, North Carolina**increased from 12/100 in W1 to 74/100 in W12, averaging 31.4/100 (12-week high: 74, low: 12) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More North Carolina Markets
 

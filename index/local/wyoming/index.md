@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Wyoming medi
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Wyoming**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **43/100**with primary search focus on **"prediction market"**across 0 tracked Nielsen DMAs in Wyoming. For state compliance metrics, see the [Wyoming regulatory framework](https://cryptocasinomedia.com/regulation/us/wyoming/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Wyoming**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"prediction market"**across 0 tracked Nielsen DMAs in Wyoming. For state compliance metrics, see the [Wyoming regulatory framework](https://cryptocasinomedia.com/regulation/us/wyoming/) .
 
-- [Wyoming DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Wyoming this week Search-trend analysis for Wyoming recorded a relative attention index of 43/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/wyoming/how-crypto-gaming-search-trends-changed-wyoming-last-week/)
+### Is Crypto Casino Gambling Legal in Wyoming in 2026?
+
+In 2026, regulated online casino gambling in Wyoming is Unauthorized (Tribal retail gaming operational), sports betting is Legal & Operational (Mobile only under Wyo. Stat. Ann. § 11-25-101; first state to expressly authorize cryptocurrency deposits via conversion), and social sweepstakes casinos are Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101) under oversight of the Wyoming Gaming Commission (WGC) (Wyo. Stat. Ann. § 11-25-101 et seq.; Wyo. Stat. Ann. § 6-7-101). HB 133 expressly authorizes licensed sports wagering operators to accept digital assets, virtual currencies, and crypto through conversion to USD; Division of Banking regulates SPDI charter institutions. Live Google Trends search attention in Wyoming currently stands at 64/100, with 85 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Tribal retail gaming operational)
+Sports Betting
+Legal & Operational (Mobile only under Wyo. Stat. Ann. § 11-25-101; first state to expressly authorize cryptocurrency deposits via conversion)
+Sweepstakes
+Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101)
+Regulator
+Wyoming Gaming Commission (WGC)
+- [Wyoming DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Wyoming this week Search-trend analysis for Wyoming recorded a relative attention index of 64/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/wyoming/how-crypto-gaming-search-trends-changed-wyoming-last-week/)
 - [Wyoming RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Wyoming by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Wyoming, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/wyoming/top-10-crypto-casinos-wyoming/)
 - [Wyoming LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Wyoming (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Wyoming. Read legal guide →](https://cryptocasinomedia.com/local/wyoming/crypto-gambling-and-advertising-legal-regulatory-guide-wyoming-2026/)
 - [WYOMING TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Wyoming: Gambling Winnings & State Rules (2026) Authoritative breakdown of Wyoming Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Wyoming. Read tax guide →](https://cryptocasinomedia.com/local/wyoming/crypto-casino-taxes-wyoming/)
+
+### LATEST WYOMING PRESS RELEASES
+
+85 matched in WY
+payments | Nov 24, 2026 • PR Newswire
+[Wyoming Stable Token Commission Adopts Chainlink Proof of Reserve To Set New U.S. Standard for Digital Asset Transparency](https://cryptocasinomedia.com/press-releases/wyoming-stable-token-commission-adopts-chainlink-proof-of-reserve-to-set-new-us-2026/)
+sweepstakes | Oct 08, 2026 • CasinoBeats
+[Wyoming Gaming Review Leaves Sweepstakes Casino Path Unsettled](https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/)
+sportsbook | Aug 04, 2026 • CDC Gaming
+[Development sites near Wyoming’s borders with Colorado and Utah up for bid by gaming operators](https://cryptocasinomedia.com/press-releases/development-sites-near-wyomings-borders-with-colorado-and-utah-up-for-bid-by-g-2026/)
+sportsbook | Apr 29, 2026 • CDC Gaming
+[Wyoming: Joint venture will invest $180 million in new gaming facilities and renovations to properties](https://cryptocasinomedia.com/press-releases/wyoming-joint-venture-will-invest-180-million-in-new-gaming-facilities-and-ren-2026/)
+sportsbook | Sep 08, 2025 • CasinoBeats
+[Wyoming Faces Criticism for Investing in Gambling Stocks, Despite Practice Being Commonplace](https://cryptocasinomedia.com/press-releases/wyoming-faces-criticism-for-investing-in-gambling-stocks-despite-practice-bein-2025/)
+sportsbook | Jun 17, 2025 • CasinoBeats
+[Wyoming Sports Betting Tax Could Double Under New Proposal](https://cryptocasinomedia.com/press-releases/wyoming-sports-betting-tax-could-double-under-new-proposal-2025/)
+regulation | Feb 05, 2025 • CasinoBeats
+[HB 162 Stalls: Wyoming’s Online Casino Hopes on Hold Once Again](https://cryptocasinomedia.com/press-releases/hb-162-stalls-wyomings-online-casino-hopes-on-hold-once-again-2025/)
+payments | Feb 03, 2025 • iGaming Business
+[Wyoming committee fails to move legal igaming forward](https://cryptocasinomedia.com/press-releases/wyoming-committee-fails-to-move-legal-igaming-forward-2025/)
+sportsbook | May 27, 2023 • Focus Gaming News
+[Wyoming sports betting handle reports $12.62m in April](https://cryptocasinomedia.com/press-releases/wyoming-sports-betting-handle-reports-1262m-in-april-2023/)
+sportsbook | Jan 11, 2023 • CDC Gaming
+[Exacta Systems to provide historical horse racing to Wyoming Downs](https://cryptocasinomedia.com/press-releases/exacta-systems-to-provide-historical-horse-racing-to-wyoming-downs-2023/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/wyoming/data.json) · [Markdown](https://cryptocasinomedia.com/local/wyoming/index.md)
 
 #### 12-Week Search Attention Trend — Wyoming
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 30 | 45 | -15 |
-| W2 | Jun 28 – Jul 4, 2026 | 34 | 48 | -14 |
-| W3 | Jul 5 – Jul 11, 2026 | 36 | 50 | -14 |
-| W4 | Jul 12 – Jul 18, 2026 | 35 | 49 | -14 |
-| W5 | Jul 19 – Jul 25, 2026 | 38 | 52 | -14 |
-| W6 | Jul 26 – Aug 1, 2026 | 37 | 51 | -14 |
-| W7 | Aug 2 – Aug 8, 2026 | 38 | 53 | -15 |
-| W8 | Aug 9 – Aug 15, 2026 | 42 | 54 | -12 |
-| W9 | Aug 16 – Aug 22, 2026 | 40 | 52 | -12 |
-| W10 | Aug 23 – Aug 29, 2026 | 41 | 55 | -14 |
-| W11 | Aug 30 – Sep 5, 2026 | 43 | 54 | -11 |
-| W12 | Sep 6 – Sep 12, 2026 | 43 | 56 | -13 |
+| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
+| W2 | Sep 27 – Oct 3, 2026 | 49 | 47 | +2 |
+| W3 | Oct 4 – Oct 10, 2026 | 51 | 49 | +2 |
+| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
+| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
+| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
+| W7 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
+| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
+| W10 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W11 | Nov 29 – Dec 5, 2026 | 59 | 57 | +2 |
+| W12 | Dec 6 – Dec 12, 2026 | 64 | 64 | 0 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Wyoming**increased from 30/100 in W1 to 43/100 in W12, averaging 38.1/100 (12-week high: 43, low: 30) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Wyoming**increased from 57/100 in W1 to 64/100 in W12, averaging 50.7/100 (12-week high: 74, low: 34) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ##### Methodology & Source Disclosure
 

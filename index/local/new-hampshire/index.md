@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across New Hampshir
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **New Hampshire**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **45/100**with primary search focus on **"prediction market"**across 2 tracked Nielsen DMAs in New Hampshire. For state compliance metrics, see the [New Hampshire regulatory framework](https://cryptocasinomedia.com/regulation/us/new-hampshire/) .
+Welcome to the CryptoCasinoMedia coverage hub for **New Hampshire**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"prediction market"**across 2 tracked Nielsen DMAs in New Hampshire. For state compliance metrics, see the [New Hampshire regulatory framework](https://cryptocasinomedia.com/regulation/us/new-hampshire/) .
 
-- [New Hampshire DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in New Hampshire this week Search-trend analysis for New Hampshire recorded a relative attention index of 45/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/new-hampshire/how-crypto-gaming-search-trends-changed-new-hampshire-last-week/)
+### Is Crypto Casino Gambling Legal in New Hampshire in 2026?
+
+In 2026, regulated online casino gambling in New Hampshire is Unauthorized / Prohibited (Charitable gaming facilities operational), sports betting is Legal & Operational (Exclusive mobile lottery partnership with DraftKings under RSA 284:41), and social sweepstakes casinos are Available (Standard promotional rules under RSA 647:2) under oversight of the New Hampshire Lottery Commission (NHLC) (RSA 284:41 et seq.; RSA 647:2; RSA 358-A). New Hampshire Banking Department regulates money transmission; sports wagering operates strictly in fiat. Live Google Trends search attention in New Hampshire currently stands at 65/100, with 91 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited (Charitable gaming facilities operational)
+Sports Betting
+Legal & Operational (Exclusive mobile lottery partnership with DraftKings under RSA 284:41)
+Sweepstakes
+Available (Standard promotional rules under RSA 647:2)
+Regulator
+New Hampshire Lottery Commission (NHLC)
+- [New Hampshire DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in New Hampshire this week Search-trend analysis for New Hampshire recorded a relative attention index of 65/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/new-hampshire/how-crypto-gaming-search-trends-changed-new-hampshire-last-week/)
 - [New Hampshire RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in New Hampshire by Search Interest See which tracked crypto-casino brands are attracting the most search attention in New Hampshire, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/new-hampshire/top-10-crypto-casinos-new-hampshire/)
 - [New Hampshire LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: New Hampshire (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for New Hampshire. Read legal guide →](https://cryptocasinomedia.com/local/new-hampshire/crypto-gambling-and-advertising-legal-regulatory-guide-new-hampshire-2026/)
 - [NEW HAMPSHIRE TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in New Hampshire: Gambling Winnings & State Rules (2026) Authoritative breakdown of New Hampshire Department of Revenue Administration (NHDRA) policies, IRS federal reporting, loss deductions, and digital asset capital gains for New Hampshire. Read tax guide →](https://cryptocasinomedia.com/local/new-hampshire/crypto-casino-taxes-new-hampshire/)
+
+### LATEST NEW HAMPSHIRE PRESS RELEASES
+
+91 matched in NH
+crypto casinos | Nov 24, 2026 • PR Newswire
+[Tickets Now on Sale for Ice Castles New Hampshire and Ice Castles Montréal](https://cryptocasinomedia.com/press-releases/tickets-now-on-sale-for-ice-castles-new-hampshire-and-ice-castles-montral-2026/)
+sportsbook | Oct 01, 2026 • CDC Gaming
+[New Hampshire casino revenue up 27.3% to $47.9 million in August](https://cryptocasinomedia.com/press-releases/new-hampshire-casino-revenue-up-273-to-479-million-in-august-2026/)
+regulation | Aug 04, 2026 • CDC Gaming
+[New Hampshire’s gaming revenue up 31% in June to $42.4 million](https://cryptocasinomedia.com/press-releases/new-hampshires-gaming-revenue-up-31-in-june-to-424-million-2026/)
+sportsbook | Jul 09, 2026 • CDC Gaming
+[New Hampshire charitable casino revenue rises 30.2% to $46.9 million in May](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-casino-revenue-rises-302-to-469-million-in-may-2026/)
+sportsbook | Jun 01, 2026 • CDC Gaming
+[New Hampshire charitable casino revenue up 25.7% to $42.3 million in April](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-casino-revenue-up-257-to-423-million-in-april-2026/)
+sportsbook | May 19, 2026 • CDC Gaming
+[New Hampshire charitable gaming revenue reaches $44.9 million in March, up 21.9%, boosted by VLTs](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-gaming-revenue-reaches-449-million-in-march-up-219-bo-2026/)
+crypto casinos | Apr 30, 2026 • CDC Gaming
+[New Hampshire: Granite State plans to build new casino](https://cryptocasinomedia.com/press-releases/new-hampshire-granite-state-plans-to-build-new-casino-2026/)
+crypto casinos | Apr 16, 2026 • Gambling Insider
+[Arizona, New Hampshire Announce New Responsible Gambling Initiatives](https://cryptocasinomedia.com/press-releases/arizona-new-hampshire-announce-new-responsible-gambling-initiatives-2026/)
+sportsbook | Mar 27, 2026 • CDC Gaming
+[New Hampshire charitable gaming revenue grows 64.4% year-over-year in February](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-gaming-revenue-grows-644-year-over-year-in-february-2026/)
+sportsbook | Mar 01, 2026 • CDC Gaming
+[Addition of VLTs helps boost New Hampshire’s January casino revenue 71%](https://cryptocasinomedia.com/press-releases/addition-of-vlts-helps-boost-new-hampshires-january-casino-revenue-71-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/new-hampshire/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-hampshire/index.md)
 
 #### 12-Week Search Attention Trend — New Hampshire
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 32 | 45 | -13 |
-| W2 | Jun 28 – Jul 4, 2026 | 36 | 48 | -12 |
-| W3 | Jul 5 – Jul 11, 2026 | 36 | 50 | -14 |
-| W4 | Jul 12 – Jul 18, 2026 | 38 | 49 | -11 |
-| W5 | Jul 19 – Jul 25, 2026 | 40 | 52 | -12 |
-| W6 | Jul 26 – Aug 1, 2026 | 39 | 51 | -12 |
-| W7 | Aug 2 – Aug 8, 2026 | 41 | 53 | -12 |
-| W8 | Aug 9 – Aug 15, 2026 | 43 | 54 | -11 |
-| W9 | Aug 16 – Aug 22, 2026 | 42 | 52 | -10 |
-| W10 | Aug 23 – Aug 29, 2026 | 44 | 55 | -11 |
-| W11 | Aug 30 – Sep 5, 2026 | 45 | 54 | -9 |
-| W12 | Sep 6 – Sep 12, 2026 | 45 | 56 | -11 |
+| W1 | Sep 20 – Sep 26, 2026 | 56 | 55 | +1 |
+| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
+| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
+| W4 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
+| W5 | Oct 18 – Oct 24, 2026 | 42 | 42 | 0 |
+| W6 | Oct 25 – Oct 31, 2026 | 49 | 48 | +1 |
+| W7 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W9 | Nov 15 – Nov 21, 2026 | 48 | 47 | +1 |
+| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
+| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **New Hampshire**increased from 32/100 in W1 to 45/100 in W12, averaging 40.1/100 (12-week high: 45, low: 32) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **New Hampshire**increased from 56/100 in W1 to 65/100 in W12, averaging 49.8/100 (12-week high: 72, low: 32) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore New Hampshire Markets (2 DMAs)
 

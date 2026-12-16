@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Delaware med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Delaware**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **52/100**with primary search focus on **"sports betting"**across 3 tracked Nielsen DMAs in Delaware. For state compliance metrics, see the [Delaware regulatory framework](https://cryptocasinomedia.com/regulation/us/delaware/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Delaware**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **34/100**with primary search focus on **"sports betting"**across 3 tracked Nielsen DMAs in Delaware. For state compliance metrics, see the [Delaware regulatory framework](https://cryptocasinomedia.com/regulation/us/delaware/) .
 
-- [Delaware DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Delaware this week Search-trend analysis for Delaware recorded a relative attention index of 52/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/delaware/how-crypto-gaming-search-trends-changed-delaware-last-week/)
+### Is Crypto Casino Gambling Legal in Delaware in 2026?
+
+In 2026, regulated online casino gambling in Delaware is Legal & Regulated (Delaware Lottery / BetRivers monopoly under 29 Del. C. § 4826), sports betting is Legal & Operational (Mobile & Retail under Delaware Lottery), and social sweepstakes casinos are Restricted / Operator Self-Exclusion (Operators restrict dual-currency play due to lottery monopoly) under oversight of the Delaware Lottery / Delaware Division of Gaming Enforcement (DGE) (29 Del. C. § 4826; 11 Del. C. § 1401 et seq.). Delaware Lottery exclusively operates fiat-only online gaming; Office of the State Bank Commissioner regulates money transmitters. Live Google Trends search attention in Delaware currently stands at 34/100, with 177 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Legal & Regulated (Delaware Lottery / BetRivers monopoly under 29 Del. C. § 4826)
+Sports Betting
+Legal & Operational (Mobile & Retail under Delaware Lottery)
+Sweepstakes
+Restricted / Operator Self-Exclusion (Operators restrict dual-currency play due to lottery monopoly)
+Regulator
+Delaware Lottery / Delaware Division of Gaming Enforcement (DGE)
+- [Delaware DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Delaware this week Search-trend analysis for Delaware recorded a relative attention index of 34/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/delaware/how-crypto-gaming-search-trends-changed-delaware-last-week/)
 - [Delaware RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Delaware by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Delaware, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/delaware/top-10-crypto-casinos-delaware/)
 - [Delaware LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Delaware (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Delaware. Read legal guide →](https://cryptocasinomedia.com/local/delaware/crypto-gambling-and-advertising-legal-regulatory-guide-delaware-2026/)
 - [DELAWARE TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Delaware: Gambling Winnings & State Rules (2026) Authoritative breakdown of Delaware Division of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Delaware. Read tax guide →](https://cryptocasinomedia.com/local/delaware/crypto-casino-taxes-delaware/)
+
+### LATEST DELAWARE PRESS RELEASES
+
+177 matched in DE
+regulation | Nov 10, 2026 • CDC Gaming
+[Delaware casino revenue dips 1.4% to $38.4 million in October](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-dips-14-to-384-million-in-october-2026/)
+regulation | Oct 07, 2026 • CDC Gaming
+[Delaware casino revenue drops 5.4% to $34.4 million in September](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-drops-54-to-344-million-in-september-2026/)
+regulation | Sep 09, 2026 • CDC Gaming
+[Delaware casino revenue drops 2.6% to $43.8 million in August](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-drops-26-to-438-million-in-august-2026/)
+regulation | Aug 13, 2026 • CDC Gaming
+[Delaware casino revenue falls 3.7% to $33.4 million in July](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-falls-37-to-334-million-in-july-2026/)
+regulation | Jul 22, 2026 • CDC Gaming
+[Delaware casino revenue falls 21% to $37.5 million in June](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-falls-21-to-375-million-in-june-2026/)
+regulation | Jun 09, 2026 • CDC Gaming
+[Delaware casino revenue grows 26.5% to $47.3 million in May](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-grows-265-to-473-million-in-may-2026/)
+regulation | May 11, 2026 • CDC Gaming
+[Delaware casino revenue hits $37 million in April, up 0.8%](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-hits-37-million-in-april-up-08-2026/)
+regulation | Apr 20, 2026 • CDC Gaming
+[Delaware casinos post revenues of $48.1 million in March, down 2.3% year-over-year](https://cryptocasinomedia.com/press-releases/delaware-casinos-post-revenues-of-481-million-in-march-down-23-year-over-year-2026/)
+regulation | Mar 12, 2026 • CDC Gaming
+[Delaware casino revenue declines 0.8% year-over-year to $33.7 million in February](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-declines-08-year-over-year-to-337-million-in-february-2026/)
+regulation | Feb 11, 2026 • CDC Gaming
+[Revenue at Delaware’s three casinos up 1.9% in January](https://cryptocasinomedia.com/press-releases/revenue-at-delawares-three-casinos-up-19-in-january-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/delaware/data.json) · [Markdown](https://cryptocasinomedia.com/local/delaware/index.md)
 
 #### 12-Week Search Attention Trend — Delaware
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 38 | 45 | -7 |
-| W2 | Jun 28 – Jul 4, 2026 | 42 | 48 | -6 |
-| W3 | Jul 5 – Jul 11, 2026 | 46 | 50 | -4 |
-| W4 | Jul 12 – Jul 18, 2026 | 45 | 49 | -4 |
-| W5 | Jul 19 – Jul 25, 2026 | 46 | 52 | -6 |
-| W6 | Jul 26 – Aug 1, 2026 | 45 | 51 | -6 |
-| W7 | Aug 2 – Aug 8, 2026 | 48 | 53 | -5 |
-| W8 | Aug 9 – Aug 15, 2026 | 48 | 54 | -6 |
-| W9 | Aug 16 – Aug 22, 2026 | 48 | 52 | -4 |
-| W10 | Aug 23 – Aug 29, 2026 | 51 | 55 | -4 |
-| W11 | Aug 30 – Sep 5, 2026 | 51 | 54 | -3 |
-| W12 | Sep 6 – Sep 12, 2026 | 52 | 56 | -4 |
+| W1 | Sep 20 – Sep 26, 2026 | 31 | 55 | -24 |
+| W2 | Sep 27 – Oct 3, 2026 | 26 | 47 | -21 |
+| W3 | Oct 4 – Oct 10, 2026 | 26 | 49 | -23 |
+| W4 | Oct 11 – Oct 17, 2026 | 19 | 36 | -17 |
+| W5 | Oct 18 – Oct 24, 2026 | 22 | 42 | -20 |
+| W6 | Oct 25 – Oct 31, 2026 | 27 | 48 | -21 |
+| W7 | Nov 1 – Nov 7, 2026 | 27 | 45 | -18 |
+| W8 | Nov 8 – Nov 14, 2026 | 20 | 33 | -13 |
+| W9 | Nov 15 – Nov 21, 2026 | 27 | 47 | -20 |
+| W10 | Nov 22 – Nov 28, 2026 | 40 | 72 | -32 |
+| W11 | Nov 29 – Dec 5, 2026 | 30 | 57 | -27 |
+| W12 | Dec 6 – Dec 12, 2026 | 34 | 64 | -30 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Delaware**increased from 38/100 in W1 to 52/100 in W12, averaging 46.7/100 (12-week high: 52, low: 38) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Delaware**increased from 31/100 in W1 to 34/100 in W12, averaging 27.4/100 (12-week high: 40, low: 19) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Delaware Markets (3 DMAs)
 

@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Pennsylvania
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Pennsylvania**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **50/100**with primary search focus on **"prediction market"**across 6 tracked Nielsen DMAs in Pennsylvania. For state compliance metrics, see the [Pennsylvania regulatory framework](https://cryptocasinomedia.com/regulation/us/pennsylvania/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Pennsylvania**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **56/100**with primary search focus on **"prediction market"**across 6 tracked Nielsen DMAs in Pennsylvania. For state compliance metrics, see the [Pennsylvania regulatory framework](https://cryptocasinomedia.com/regulation/us/pennsylvania/) .
 
-- [Pennsylvania DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Pennsylvania this week Search-trend analysis for Pennsylvania recorded a relative attention index of 50/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/pennsylvania/how-crypto-gaming-search-trends-changed-pennsylvania-last-week/)
+### Is Crypto Casino Gambling Legal in Pennsylvania in 2026?
+
+In 2026, regulated online casino gambling in Pennsylvania is Legal & Regulated (Comprehensive real-money iGaming under 4 Pa.C.S. § 1101 et seq.), sports betting is Legal & Regulated (Mobile & Retail under 4 Pa.C.S. § 13C01 et seq.), and social sweepstakes casinos are Restricted / High Scrutiny (PGCB regulatory oversight; licensed real-money operators compete directly) under oversight of the Pennsylvania Gaming Control Board (PGCB) (4 Pa.C.S. § 1101 et seq.; 18 Pa.C.S. § 5513). Department of Banking and Securities regulates digital assets; PGCB licensed iGaming accounts must settle in USD. Live Google Trends search attention in Pennsylvania currently stands at 56/100, with 553 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Legal & Regulated (Comprehensive real-money iGaming under 4 Pa.C.S. § 1101 et seq.)
+Sports Betting
+Legal & Regulated (Mobile & Retail under 4 Pa.C.S. § 13C01 et seq.)
+Sweepstakes
+Restricted / High Scrutiny (PGCB regulatory oversight; licensed real-money operators compete directly)
+Regulator
+Pennsylvania Gaming Control Board (PGCB)
+- [Pennsylvania DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Pennsylvania this week Search-trend analysis for Pennsylvania recorded a relative attention index of 56/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/pennsylvania/how-crypto-gaming-search-trends-changed-pennsylvania-last-week/)
 - [Pennsylvania RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Pennsylvania by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Pennsylvania, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/pennsylvania/top-10-crypto-casinos-pennsylvania/)
 - [Pennsylvania LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Pennsylvania (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Pennsylvania. Read legal guide →](https://cryptocasinomedia.com/local/pennsylvania/crypto-gambling-and-advertising-legal-regulatory-guide-pennsylvania-2026/)
 - [PENNSYLVANIA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Pennsylvania: Gambling Winnings & State Rules (2026) Authoritative breakdown of Pennsylvania Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Pennsylvania. Read tax guide →](https://cryptocasinomedia.com/local/pennsylvania/crypto-casino-taxes-pennsylvania/)
+
+### LATEST PENNSYLVANIA PRESS RELEASES
+
+553 matched in PA
+payments | Nov 18, 2026 • CDC Gaming
+[Pennsylvania Gaming Control Board fines Live! Casino & Hotel Philadelphia $26,500](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026/)
+regulation | Nov 17, 2026 • CDC Gaming
+[Pennsylvania gaming revenue reaches record $634.4 million](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-record-6344-million-2026/)
+regulation | Oct 19, 2026 • CDC Gaming
+[Pennsylvania gaming revenue reaches $555 million in September, up 4.1%](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-555-million-in-september-up-41-2026/)
+regulation | Oct 16, 2026 • CasinoBeats
+[Pennsylvania Skill Games Put Businesses in Enforcement Spotlight](https://cryptocasinomedia.com/press-releases/pennsylvania-skill-games-put-businesses-in-enforcement-spotlight-2026/)
+regulation | Oct 15, 2026 • CDC Gaming
+[Pennsylvania Gaming Control Board renews Live! Casino’s license, places players on exclusion list](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-renews-live-casinos-license-places-players-o-2026/)
+regulation | Oct 06, 2026 • CasinoBeats
+[Pennsylvania gambling exclusions top 30,000 amid record revenue](https://cryptocasinomedia.com/press-releases/pennsylvania-gambling-exclusions-top-30000-amid-record-revenue-2026/)
+regulation | Sep 24, 2026 • CDC Gaming
+[Pennsylvania: Gaming regulators fine MGM Resorts, CountR GmbH](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulators-fine-mgm-resorts-countr-gmbh-2026/)
+crypto casinos | Sep 17, 2026 • CDC Gaming
+[Pennsylvania revenue down 2.2% to $569.7 million in August](https://cryptocasinomedia.com/press-releases/pennsylvania-revenue-down-22-to-5697-million-in-august-2026/)
+regulation | Sep 11, 2026 • CDC Gaming
+[Pennsylvania: Authorities release skill games guidance ahead of deadline](https://cryptocasinomedia.com/press-releases/pennsylvania-authorities-release-skill-games-guidance-ahead-of-deadline-2026/)
+crypto casinos | Aug 19, 2026 • CDC Gaming
+[Pennsylvania gaming revenue reaches $591 million in July, up 6%](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-591-million-in-july-up-6-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/pennsylvania/data.json) · [Markdown](https://cryptocasinomedia.com/local/pennsylvania/index.md)
 
 #### 12-Week Search Attention Trend — Pennsylvania
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 38 | 45 | -7 |
-| W2 | Jun 28 – Jul 4, 2026 | 40 | 48 | -8 |
-| W3 | Jul 5 – Jul 11, 2026 | 42 | 50 | -8 |
-| W4 | Jul 12 – Jul 18, 2026 | 44 | 49 | -5 |
-| W5 | Jul 19 – Jul 25, 2026 | 46 | 52 | -6 |
-| W6 | Jul 26 – Aug 1, 2026 | 42 | 51 | -9 |
-| W7 | Aug 2 – Aug 8, 2026 | 46 | 53 | -7 |
-| W8 | Aug 9 – Aug 15, 2026 | 49 | 54 | -5 |
-| W9 | Aug 16 – Aug 22, 2026 | 46 | 52 | -6 |
-| W10 | Aug 23 – Aug 29, 2026 | 50 | 55 | -5 |
-| W11 | Aug 30 – Sep 5, 2026 | 50 | 54 | -4 |
-| W12 | Sep 6 – Sep 12, 2026 | 50 | 56 | -6 |
+| W1 | Sep 20 – Sep 26, 2026 | 37 | 55 | -18 |
+| W2 | Sep 27 – Oct 3, 2026 | 51 | 47 | +4 |
+| W3 | Oct 4 – Oct 10, 2026 | 61 | 49 | +12 |
+| W4 | Oct 11 – Oct 17, 2026 | 72 | 36 | +36 |
+| W5 | Oct 18 – Oct 24, 2026 | 58 | 42 | +16 |
+| W6 | Oct 25 – Oct 31, 2026 | 51 | 48 | +3 |
+| W7 | Nov 1 – Nov 7, 2026 | 55 | 45 | +10 |
+| W8 | Nov 8 – Nov 14, 2026 | 49 | 33 | +16 |
+| W9 | Nov 15 – Nov 21, 2026 | 64 | 47 | +17 |
+| W10 | Nov 22 – Nov 28, 2026 | 66 | 72 | -6 |
+| W11 | Nov 29 – Dec 5, 2026 | 54 | 57 | -3 |
+| W12 | Dec 6 – Dec 12, 2026 | 56 | 64 | -8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Pennsylvania**increased from 38/100 in W1 to 50/100 in W12, averaging 45.2/100 (12-week high: 50, low: 38) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Pennsylvania**increased from 37/100 in W1 to 56/100 in W12, averaging 56.2/100 (12-week high: 72, low: 37) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Pennsylvania Markets (6 DMAs)
 

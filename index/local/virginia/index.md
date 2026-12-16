@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Virginia med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Virginia**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"stake casino"**across 7 tracked Nielsen DMAs in Virginia. For state compliance metrics, see the [Virginia regulatory framework](https://cryptocasinomedia.com/regulation/us/virginia/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Virginia**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"stake casino"**across 7 tracked Nielsen DMAs in Virginia. For state compliance metrics, see the [Virginia regulatory framework](https://cryptocasinomedia.com/regulation/us/virginia/) .
 
-- [Virginia DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Virginia this week Search-trend analysis for Virginia recorded a relative attention index of 66/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/virginia/how-crypto-gaming-search-trends-changed-virginia-last-week/)
+### Is Crypto Casino Gambling Legal in Virginia in 2026?
+
+In 2026, regulated online casino gambling in Virginia is Unauthorized (Retail commercial casinos authorized in select host cities), sports betting is Legal & Operational (Mobile & Retail under Va. Code § 58.1-4030), and social sweepstakes casinos are Available (Standard promotional rules under Va. Code § 18.2-325) under oversight of the Virginia Lottery (Va. Code § 58.1-4030 et seq.; Va. Code § 18.2-325; Va. Code § 59.1-196). Bureau of Financial Institutions oversees digital asset transmissions; Virginia Lottery mandates fiat sports betting accounts. Live Google Trends search attention in Virginia currently stands at 72/100, with 429 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Retail commercial casinos authorized in select host cities)
+Sports Betting
+Legal & Operational (Mobile & Retail under Va. Code § 58.1-4030)
+Sweepstakes
+Available (Standard promotional rules under Va. Code § 18.2-325)
+Regulator
+Virginia Lottery
+- [Virginia DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Virginia this week Search-trend analysis for Virginia recorded a relative attention index of 72/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/virginia/how-crypto-gaming-search-trends-changed-virginia-last-week/)
 - [Virginia RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Virginia by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Virginia, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/virginia/top-10-crypto-casinos-virginia/)
 - [Virginia LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Virginia (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Virginia. Read legal guide →](https://cryptocasinomedia.com/local/virginia/crypto-gambling-and-advertising-legal-regulatory-guide-virginia-2026/)
 - [VIRGINIA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Virginia: Gambling Winnings & State Rules (2026) Authoritative breakdown of Virginia Department of Taxation policies, IRS federal reporting, loss deductions, and digital asset capital gains for Virginia. Read tax guide →](https://cryptocasinomedia.com/local/virginia/crypto-casino-taxes-virginia/)
+
+### LATEST VIRGINIA PRESS RELEASES
+
+429 matched in VA
+sportsbook | Mar 05, 2026 • Gambling Insider
+[Virginia House and Senate Pass Competing iGaming and Gambling Bills, Sending Them to Conference](https://cryptocasinomedia.com/press-releases/virginia-house-and-senate-pass-competing-igaming-and-gambling-bills-sending-th-2026/)
+regulation | Feb 25, 2026 • Gambling Insider
+[Virginia House Committee Advances SB 118, Delays iGaming to 2028 With Two-Session Requirement](https://cryptocasinomedia.com/press-releases/virginia-house-committee-advances-sb-118-delays-igaming-to-2028-with-two-sessi-2026/)
+sportsbook | Feb 18, 2026 • Gambling Insider
+[Virginia House Passes iGaming Measure, Still Must Confer With Senate Over Final Version](https://cryptocasinomedia.com/press-releases/virginia-house-passes-igaming-measure-still-must-confer-with-senate-over-final-2026/)
+regulation | Feb 17, 2026 • Gambling Insider
+[Virginia Senate Narrowly Passes iGaming Bill SB 118, Sets July 2027 Launch Date](https://cryptocasinomedia.com/press-releases/virginia-senate-narrowly-passes-igaming-bill-sb-118-sets-july-2027-launch-date-2026/)
+sportsbook | Jan 28, 2026 • Gambling Insider
+[Virginia Advances 10% DFS Tax as Lawmakers Move to Rein In Fantasy Sports](https://cryptocasinomedia.com/press-releases/virginia-advances-10-dfs-tax-as-lawmakers-move-to-rein-in-fantasy-sports-2026/)
+regulation | Jan 26, 2026 • Gambling Insider
+[Virginia Gaming Subcommittee Advances Regulatory Bills, Blocks iGaming and Skill Games](https://cryptocasinomedia.com/press-releases/virginia-gaming-subcommittee-advances-regulatory-bills-blocks-igaming-and-skil-2026/)
+sportsbook | Jan 08, 2026 • iGaming Business
+[Virginia eyes online casino legalisation, gambling commission in 2026 session](https://cryptocasinomedia.com/press-releases/virginia-eyes-online-casino-legalisation-gambling-commission-in-2026-session-2026/)
+sportsbook | Jan 05, 2026 • iGaming Business
+[Virginia smashes sports betting revenue record in November](https://cryptocasinomedia.com/press-releases/virginia-smashes-sports-betting-revenue-record-in-november-2026/)
+crypto casinos | Dec 16, 2025 • CDC Gaming
+[Virginia: New casinos boost casino revenue year-over-year in November](https://cryptocasinomedia.com/press-releases/virginia-new-casinos-boost-casino-revenue-year-over-year-in-november-2025/)
+sportsbook | Dec 02, 2025 • iGaming Business
+[Virginia sports betting handle hits record $831.6 million in October](https://cryptocasinomedia.com/press-releases/virginia-sports-betting-handle-hits-record-8316-million-in-october-2025/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/virginia/data.json) · [Markdown](https://cryptocasinomedia.com/local/virginia/index.md)
 
 #### 12-Week Search Attention Trend — Virginia
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 55 | 45 | +10 |
-| W2 | Jun 28 – Jul 4, 2026 | 56 | 48 | +8 |
-| W3 | Jul 5 – Jul 11, 2026 | 58 | 50 | +8 |
-| W4 | Jul 12 – Jul 18, 2026 | 59 | 49 | +10 |
-| W5 | Jul 19 – Jul 25, 2026 | 63 | 52 | +11 |
-| W6 | Jul 26 – Aug 1, 2026 | 58 | 51 | +7 |
-| W7 | Aug 2 – Aug 8, 2026 | 62 | 53 | +9 |
-| W8 | Aug 9 – Aug 15, 2026 | 66 | 54 | +12 |
-| W9 | Aug 16 – Aug 22, 2026 | 62 | 52 | +10 |
-| W10 | Aug 23 – Aug 29, 2026 | 65 | 55 | +10 |
-| W11 | Aug 30 – Sep 5, 2026 | 66 | 54 | +12 |
-| W12 | Sep 6 – Sep 12, 2026 | 66 | 56 | +10 |
+| W1 | Sep 20 – Sep 26, 2026 | 33 | 55 | -22 |
+| W2 | Sep 27 – Oct 3, 2026 | 10 | 47 | -37 |
+| W3 | Oct 4 – Oct 10, 2026 | 10 | 49 | -39 |
+| W4 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
+| W5 | Oct 18 – Oct 24, 2026 | 10 | 42 | -32 |
+| W6 | Oct 25 – Oct 31, 2026 | 19 | 48 | -29 |
+| W7 | Nov 1 – Nov 7, 2026 | 55 | 45 | +10 |
+| W8 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
+| W9 | Nov 15 – Nov 21, 2026 | 19 | 47 | -28 |
+| W10 | Nov 22 – Nov 28, 2026 | 38 | 72 | -34 |
+| W11 | Nov 29 – Dec 5, 2026 | 44 | 57 | -13 |
+| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Virginia**increased from 55/100 in W1 to 66/100 in W12, averaging 61.3/100 (12-week high: 66, low: 55) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Virginia**increased from 33/100 in W1 to 72/100 in W12, averaging 27.5/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Virginia Markets (7 DMAs)
 

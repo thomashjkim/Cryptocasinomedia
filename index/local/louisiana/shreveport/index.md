@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Shreveport (Shreveport LA)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **26/100**with primary search focus on **"sweepstakes casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Shreveport (Shreveport LA)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"sweepstakes casino"**.
 
 [View Shreveport Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/louisiana/shreveport/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Shreveport metro ar
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Shreveport or Louisiana is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Louisiana Problem Gambling Helpline: 1-877-770-STOP (1-877-770-7867)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Shreveport DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Shreveport this week Search-trend analysis for Shreveport recorded a relative attention index of 26/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/louisiana/shreveport/how-crypto-gaming-search-trends-changed-shreveport-last-week/)
+- [Shreveport DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Shreveport this week Search-trend analysis for Shreveport recorded a relative attention index of 66/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/louisiana/shreveport/how-crypto-gaming-search-trends-changed-shreveport-last-week/)
 - [Shreveport LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Shreveport (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Shreveport. Read legal guide →](https://cryptocasinomedia.com/local/louisiana/shreveport/crypto-gambling-and-advertising-legal-regulatory-guide-shreveport-2026/)
 
 #### 12-Week Search Attention Trend — Shreveport
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 14 | 45 | -31 |
-| W2 | Jun 28 – Jul 4, 2026 | 16 | 48 | -32 |
-| W3 | Jul 5 – Jul 11, 2026 | 20 | 50 | -30 |
-| W4 | Jul 12 – Jul 18, 2026 | 19 | 49 | -30 |
-| W5 | Jul 19 – Jul 25, 2026 | 22 | 52 | -30 |
-| W6 | Jul 26 – Aug 1, 2026 | 19 | 51 | -32 |
-| W7 | Aug 2 – Aug 8, 2026 | 22 | 53 | -31 |
-| W8 | Aug 9 – Aug 15, 2026 | 25 | 54 | -29 |
-| W9 | Aug 16 – Aug 22, 2026 | 22 | 52 | -30 |
-| W10 | Aug 23 – Aug 29, 2026 | 25 | 55 | -30 |
-| W11 | Aug 30 – Sep 5, 2026 | 25 | 54 | -29 |
-| W12 | Sep 6 – Sep 12, 2026 | 26 | 56 | -30 |
+| W1 | Sep 20 – Sep 26, 2026 | 61 | 55 | +6 |
+| W2 | Sep 27 – Oct 3, 2026 | 52 | 47 | +5 |
+| W3 | Oct 4 – Oct 10, 2026 | 53 | 49 | +4 |
+| W4 | Oct 11 – Oct 17, 2026 | 39 | 36 | +3 |
+| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
+| W6 | Oct 25 – Oct 31, 2026 | 51 | 48 | +3 |
+| W7 | Nov 1 – Nov 7, 2026 | 48 | 45 | +3 |
+| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
+| W9 | Nov 15 – Nov 21, 2026 | 52 | 47 | +5 |
+| W10 | Nov 22 – Nov 28, 2026 | 78 | 72 | +6 |
+| W11 | Nov 29 – Dec 5, 2026 | 61 | 57 | +4 |
+| W12 | Dec 6 – Dec 12, 2026 | 66 | 64 | +2 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Shreveport, Louisiana**increased from 14/100 in W1 to 26/100 in W12, averaging 21.2/100 (12-week high: 26, low: 14) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Shreveport, Louisiana**increased from 61/100 in W1 to 66/100 in W12, averaging 53.3/100 (12-week high: 78, low: 35) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Louisiana Markets
 

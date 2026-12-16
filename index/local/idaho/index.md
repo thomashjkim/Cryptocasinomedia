@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Idaho media 
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Idaho**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"sports betting"**across 4 tracked Nielsen DMAs in Idaho. For state compliance metrics, see the [Idaho regulatory framework](https://cryptocasinomedia.com/regulation/us/idaho/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Idaho**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"sports betting"**across 4 tracked Nielsen DMAs in Idaho. For state compliance metrics, see the [Idaho regulatory framework](https://cryptocasinomedia.com/regulation/us/idaho/) .
 
-- [Idaho DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Idaho this week Search-trend analysis for Idaho recorded a relative attention index of 66/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/idaho/how-crypto-gaming-search-trends-changed-idaho-last-week/)
+### Is Crypto Casino Gambling Legal in Idaho in 2026?
+
+In 2026, regulated online casino gambling in Idaho is Unauthorized / Strictly Prohibited (Idaho Const. Art. III § 20), sports betting is Unauthorized / Strictly Prohibited, and social sweepstakes casinos are Prohibited (Explicit constitutional ban excludes dual-currency casino sweepstakes under Idaho Code § 18-3801) under oversight of the Idaho State Lottery Commission / Idaho Attorney General (Idaho Const. Art. III § 20; Idaho Code § 18-3801 et seq.). Idaho Department of Finance enforces Money Transmitters Act; gambling contracts void under state law. Live Google Trends search attention in Idaho currently stands at 64/100, with 31 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Strictly Prohibited (Idaho Const. Art. III § 20)
+Sports Betting
+Unauthorized / Strictly Prohibited
+Sweepstakes
+Prohibited (Explicit constitutional ban excludes dual-currency casino sweepstakes under Idaho Code § 18-3801)
+Regulator
+Idaho State Lottery Commission / Idaho Attorney General
+- [Idaho DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Idaho this week Search-trend analysis for Idaho recorded a relative attention index of 64/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/idaho/how-crypto-gaming-search-trends-changed-idaho-last-week/)
 - [Idaho RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Idaho by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Idaho, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/idaho/top-10-crypto-casinos-idaho/)
 - [Idaho LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Idaho (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Idaho. Read legal guide →](https://cryptocasinomedia.com/local/idaho/crypto-gambling-and-advertising-legal-regulatory-guide-idaho-2026/)
 - [IDAHO TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Idaho: Gambling Winnings & State Rules (2026) Authoritative breakdown of Idaho State Tax Commission policies, IRS federal reporting, loss deductions, and digital asset capital gains for Idaho. Read tax guide →](https://cryptocasinomedia.com/local/idaho/crypto-casino-taxes-idaho/)
+
+### LATEST IDAHO PRESS RELEASES
+
+31 matched in ID
+regulation | Sep 03, 2026 • CDC Gaming
+[Idaho: Nautice Pham named chief financial officer of Coeur d’Alene Casino Resort Hotel](https://cryptocasinomedia.com/press-releases/idaho-nautice-pham-named-chief-financial-officer-of-coeur-dalene-casino-resort-2026/)
+regulation | Mar 09, 2026 • CDC Gaming
+[Idaho: Coeur d’Alene Casino Resort Hotel names Rod Centers as Director of Strategic Initiatives](https://cryptocasinomedia.com/press-releases/idaho-coeur-dalene-casino-resort-hotel-names-rod-centers-as-director-of-strate-2026/)
+sportsbook | Sep 05, 2018 • CDC Gaming
+[Idaho coalition to fight ‘historical horse racing’](https://cryptocasinomedia.com/press-releases/idaho-coalition-to-fight-historical-horse-racing-2018/)
+sportsbook | Jun 22, 2018 • CDC Gaming
+[‘Historical horse racing’ expected to qualify for Idaho ballot](https://cryptocasinomedia.com/press-releases/historical-horse-racing-expected-to-qualify-for-idaho-ballot-2018/)
+sportsbook | Mar 24, 2026 • iGaming Business
+[Idaho joins 39-state coalition challenging CFTC expansion over sports betting](https://cryptocasinomedia.com/press-releases/idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026/)
+sportsbook | Feb 16, 2026 • CDC Gaming
+[Two sportsbooks open in Nevada, and gaming regulators consider prediction market impact on Super Bowl betting](https://cryptocasinomedia.com/press-releases/two-sportsbooks-open-in-nevada-and-gaming-regulators-consider-prediction-marke-2026/)
+sweepstakes | Jun 25, 2025 • CasinoBeats
+[Sweepstakes Casinos Exit Multiple States Amid Crackdowns in CT, LA, MD, NY, and NV](https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-exit-multiple-states-amid-crackdowns-in-ct-la-md-ny-and-nv-2025/)
+sportsbook | Apr 23, 2018 • CDC Gaming
+[Horse racing initiative backers accuse tribe of breaking law](https://cryptocasinomedia.com/press-releases/horse-racing-initiative-backers-accuse-tribe-of-breaking-law-2018/)
+sportsbook | Nov 24, 2026 • PR Newswire
+[From Courtroom to TikTok: New Alcatraz East Exhibit Explores How Social Media Is Changing Crime Coverage](https://cryptocasinomedia.com/press-releases/from-courtroom-to-tiktok-new-alcatraz-east-exhibit-explores-how-social-media-is-2026/)
+crypto casinos | Nov 24, 2026 • PR Newswire
+[IBHS Inaugural Wildfire Codes Assessment Finds Gaps and Opportunities for Wildfire-Resistant New Construction Across 13 States](https://cryptocasinomedia.com/press-releases/ibhs-inaugural-wildfire-codes-assessment-finds-gaps-and-opportunities-for-wildfi-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/idaho/data.json) · [Markdown](https://cryptocasinomedia.com/local/idaho/index.md)
 
 #### 12-Week Search Attention Trend — Idaho
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 55 | 45 | +10 |
-| W2 | Jun 28 – Jul 4, 2026 | 56 | 48 | +8 |
-| W3 | Jul 5 – Jul 11, 2026 | 59 | 50 | +9 |
-| W4 | Jul 12 – Jul 18, 2026 | 59 | 49 | +10 |
-| W5 | Jul 19 – Jul 25, 2026 | 63 | 52 | +11 |
-| W6 | Jul 26 – Aug 1, 2026 | 59 | 51 | +8 |
-| W7 | Aug 2 – Aug 8, 2026 | 62 | 53 | +9 |
-| W8 | Aug 9 – Aug 15, 2026 | 66 | 54 | +12 |
-| W9 | Aug 16 – Aug 22, 2026 | 62 | 52 | +10 |
-| W10 | Aug 23 – Aug 29, 2026 | 65 | 55 | +10 |
-| W11 | Aug 30 – Sep 5, 2026 | 66 | 54 | +12 |
-| W12 | Sep 6 – Sep 12, 2026 | 66 | 56 | +10 |
+| W1 | Sep 20 – Sep 26, 2026 | 54 | 55 | -1 |
+| W2 | Sep 27 – Oct 3, 2026 | 48 | 47 | +1 |
+| W3 | Oct 4 – Oct 10, 2026 | 51 | 49 | +2 |
+| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
+| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
+| W6 | Oct 25 – Oct 31, 2026 | 50 | 48 | +2 |
+| W7 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
+| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
+| W9 | Nov 15 – Nov 21, 2026 | 46 | 47 | -1 |
+| W10 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
+| W11 | Nov 29 – Dec 5, 2026 | 59 | 57 | +2 |
+| W12 | Dec 6 – Dec 12, 2026 | 64 | 64 | 0 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Idaho**increased from 55/100 in W1 to 66/100 in W12, averaging 61.5/100 (12-week high: 66, low: 55) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Idaho**increased from 54/100 in W1 to 64/100 in W12, averaging 50.5/100 (12-week high: 73, low: 35) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Idaho Markets (4 DMAs)
 

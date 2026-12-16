@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across North Caroli
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **North Carolina**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **36/100**with primary search focus on **"crypto casino"**across 5 tracked Nielsen DMAs in North Carolina. For state compliance metrics, see the [North Carolina regulatory framework](https://cryptocasinomedia.com/regulation/us/north-carolina/) .
+Welcome to the CryptoCasinoMedia coverage hub for **North Carolina**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"crypto casino"**across 5 tracked Nielsen DMAs in North Carolina. For state compliance metrics, see the [North Carolina regulatory framework](https://cryptocasinomedia.com/regulation/us/north-carolina/) .
 
-- [North Carolina DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in North Carolina this week Search-trend analysis for North Carolina recorded a relative attention index of 36/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/north-carolina/how-crypto-gaming-search-trends-changed-north-carolina-last-week/)
+### Is Crypto Casino Gambling Legal in North Carolina in 2026?
+
+In 2026, regulated online casino gambling in North Carolina is Unauthorized (Tribal retail casinos operational), sports betting is Legal & Operational (Mobile & Retail under N.C.G.S. § 18C-901), and social sweepstakes casinos are Active Enforcement / High Risk (N.C.G.S. § 14-306.4 bans electronic machines promoting sweepstakes; AG scrutiny) under oversight of the North Carolina State Lottery Commission (NCSLC) (N.C.G.S. § 18C-901 et seq.; N.C.G.S. § 14-306.4). North Carolina Money Transmitters Act regulates digital currency businesses; sports betting licensees restricted to USD transactions. Live Google Trends search attention in North Carolina currently stands at 72/100, with 165 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Tribal retail casinos operational)
+Sports Betting
+Legal & Operational (Mobile & Retail under N.C.G.S. § 18C-901)
+Sweepstakes
+Active Enforcement / High Risk (N.C.G.S. § 14-306.4 bans electronic machines promoting sweepstakes; AG scrutiny)
+Regulator
+North Carolina State Lottery Commission (NCSLC)
+- [North Carolina DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in North Carolina this week Search-trend analysis for North Carolina recorded a relative attention index of 72/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/north-carolina/how-crypto-gaming-search-trends-changed-north-carolina-last-week/)
 - [North Carolina RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in North Carolina by Search Interest See which tracked crypto-casino brands are attracting the most search attention in North Carolina, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/north-carolina/top-10-crypto-casinos-north-carolina/)
 - [North Carolina LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: North Carolina (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for North Carolina. Read legal guide →](https://cryptocasinomedia.com/local/north-carolina/crypto-gambling-and-advertising-legal-regulatory-guide-north-carolina-2026/)
 - [NORTH CAROLINA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in North Carolina: Gambling Winnings & State Rules (2026) Authoritative breakdown of North Carolina Department of Revenue (NCDOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for North Carolina. Read tax guide →](https://cryptocasinomedia.com/local/north-carolina/crypto-casino-taxes-north-carolina/)
+
+### LATEST NORTH CAROLINA PRESS RELEASES
+
+165 matched in NC
+sportsbook | Feb 10, 2026 • iGaming Business
+[North Carolina reports year-on-year sports betting growth in January](https://cryptocasinomedia.com/press-releases/north-carolina-reports-year-on-year-sports-betting-growth-in-january-2026/)
+sportsbook | Dec 09, 2025 • iGaming Business
+[North Carolina achieves sports betting handle record in November](https://cryptocasinomedia.com/press-releases/north-carolina-achieves-sports-betting-handle-record-in-november-2025/)
+sportsbook | Nov 13, 2025 • iGaming Business
+[North Carolina sets $811.4 million sports betting handle record in October](https://cryptocasinomedia.com/press-releases/north-carolina-sets-8114-million-sports-betting-handle-record-in-october-2025/)
+sportsbook | Sep 22, 2025 • iGaming Business
+[North Carolina bounces back in August as sports betting revenue tops $54.1 million](https://cryptocasinomedia.com/press-releases/north-carolina-bounces-back-in-august-as-sports-betting-revenue-tops-541-milli-2025/)
+sportsbook | Jul 09, 2025 • iGaming Business
+[North Carolina sports betting handle reached $6.64 billion in FY25](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-handle-reached-664-billion-in-fy25-2025/)
+sportsbook | Jun 10, 2025 • iGaming Business
+[North Carolina sports betting hold hits 11.65% in May](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-hold-hits-1165-in-may-2025/)
+sportsbook | May 13, 2025 • iGaming Business
+[North Carolina sports betting market shrinks year-on-year in April](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-market-shrinks-year-on-year-in-april-2025/)
+sportsbook | Apr 08, 2025 • iGaming Business
+[North Carolina sports betting handle hits record $685 million in March](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-handle-hits-record-685-million-in-march-2025/)
+sportsbook | Mar 11, 2025 • iGaming Business
+[Happy anniversary! North Carolina’s first year of sports betting in line with other states its size](https://cryptocasinomedia.com/press-releases/happy-anniversary-north-carolinas-first-year-of-sports-betting-in-line-with-ot-2025/)
+sportsbook | Mar 11, 2025 • iGaming Business
+[North Carolina sports betting handle drops to six-month low in February](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-handle-drops-to-six-month-low-in-february-2025/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/north-carolina/data.json) · [Markdown](https://cryptocasinomedia.com/local/north-carolina/index.md)
 
 #### 12-Week Search Attention Trend — North Carolina
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 24 | 45 | -21 |
-| W2 | Jun 28 – Jul 4, 2026 | 26 | 48 | -22 |
-| W3 | Jul 5 – Jul 11, 2026 | 28 | 50 | -22 |
-| W4 | Jul 12 – Jul 18, 2026 | 28 | 49 | -21 |
-| W5 | Jul 19 – Jul 25, 2026 | 32 | 52 | -20 |
-| W6 | Jul 26 – Aug 1, 2026 | 28 | 51 | -23 |
-| W7 | Aug 2 – Aug 8, 2026 | 32 | 53 | -21 |
-| W8 | Aug 9 – Aug 15, 2026 | 35 | 54 | -19 |
-| W9 | Aug 16 – Aug 22, 2026 | 32 | 52 | -20 |
-| W10 | Aug 23 – Aug 29, 2026 | 34 | 55 | -21 |
-| W11 | Aug 30 – Sep 5, 2026 | 35 | 54 | -19 |
-| W12 | Sep 6 – Sep 12, 2026 | 36 | 56 | -20 |
+| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
+| W2 | Sep 27 – Oct 3, 2026 | 10 | 47 | -37 |
+| W3 | Oct 4 – Oct 10, 2026 | 15 | 49 | -34 |
+| W4 | Oct 11 – Oct 17, 2026 | 29 | 36 | -7 |
+| W5 | Oct 18 – Oct 24, 2026 | 10 | 42 | -32 |
+| W6 | Oct 25 – Oct 31, 2026 | 30 | 48 | -18 |
+| W7 | Nov 1 – Nov 7, 2026 | 20 | 45 | -25 |
+| W8 | Nov 8 – Nov 14, 2026 | 31 | 33 | -2 |
+| W9 | Nov 15 – Nov 21, 2026 | 10 | 47 | -37 |
+| W10 | Nov 22 – Nov 28, 2026 | 66 | 72 | -6 |
+| W11 | Nov 29 – Dec 5, 2026 | 44 | 57 | -13 |
+| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **North Carolina**increased from 24/100 in W1 to 36/100 in W12, averaging 30.8/100 (12-week high: 36, low: 24) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **North Carolina**increased from 10/100 in W1 to 72/100 in W12, averaging 28.9/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore North Carolina Markets (5 DMAs)
 

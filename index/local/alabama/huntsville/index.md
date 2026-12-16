@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Huntsville-Decatur (Huntsville AL)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **45/100**with primary search focus on **"prediction market"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Huntsville-Decatur (Huntsville AL)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"prediction market"**.
 
 [View Huntsville-Decatur Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/alabama/huntsville/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Huntsville metro ar
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Huntsville or Alabama is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Alabama Council on Compulsive Gambling: 1-334-279-8601 (or 1-800-GAMBLER)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Huntsville-Decatur DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Huntsville-Decatur this week Search-trend analysis for Huntsville-Decatur recorded a relative attention index of 45/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/alabama/huntsville/how-crypto-gaming-search-trends-changed-huntsville-last-week/)
+- [Huntsville-Decatur DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Huntsville-Decatur this week Search-trend analysis for Huntsville-Decatur recorded a relative attention index of 61/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/alabama/huntsville/how-crypto-gaming-search-trends-changed-huntsville-last-week/)
 - [Huntsville-Decatur LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Huntsville-Decatur (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Huntsville-Decatur. Read legal guide →](https://cryptocasinomedia.com/local/alabama/huntsville/crypto-gambling-and-advertising-legal-regulatory-guide-huntsville-2026/)
 
 #### 12-Week Search Attention Trend — Huntsville-Decatur
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 32 | 45 | -13 |
-| W2 | Jun 28 – Jul 4, 2026 | 34 | 48 | -14 |
-| W3 | Jul 5 – Jul 11, 2026 | 36 | 50 | -14 |
-| W4 | Jul 12 – Jul 18, 2026 | 38 | 49 | -11 |
-| W5 | Jul 19 – Jul 25, 2026 | 40 | 52 | -12 |
-| W6 | Jul 26 – Aug 1, 2026 | 37 | 51 | -14 |
-| W7 | Aug 2 – Aug 8, 2026 | 41 | 53 | -12 |
-| W8 | Aug 9 – Aug 15, 2026 | 43 | 54 | -11 |
-| W9 | Aug 16 – Aug 22, 2026 | 40 | 52 | -12 |
-| W10 | Aug 23 – Aug 29, 2026 | 44 | 55 | -11 |
-| W11 | Aug 30 – Sep 5, 2026 | 45 | 54 | -9 |
-| W12 | Sep 6 – Sep 12, 2026 | 45 | 56 | -11 |
+| W1 | Sep 20 – Sep 26, 2026 | 52 | 55 | -3 |
+| W2 | Sep 27 – Oct 3, 2026 | 44 | 47 | -3 |
+| W3 | Oct 4 – Oct 10, 2026 | 46 | 49 | -3 |
+| W4 | Oct 11 – Oct 17, 2026 | 34 | 36 | -2 |
+| W5 | Oct 18 – Oct 24, 2026 | 40 | 42 | -2 |
+| W6 | Oct 25 – Oct 31, 2026 | 45 | 48 | -3 |
+| W7 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W9 | Nov 15 – Nov 21, 2026 | 45 | 47 | -2 |
+| W10 | Nov 22 – Nov 28, 2026 | 70 | 72 | -2 |
+| W11 | Nov 29 – Dec 5, 2026 | 54 | 57 | -3 |
+| W12 | Dec 6 – Dec 12, 2026 | 61 | 64 | -3 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Huntsville, Alabama**increased from 32/100 in W1 to 45/100 in W12, averaging 39.6/100 (12-week high: 45, low: 32) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Huntsville, Alabama**increased from 52/100 in W1 to 61/100 in W12, averaging 47.5/100 (12-week high: 70, low: 34) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Alabama Markets
 

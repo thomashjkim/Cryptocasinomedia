@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Ohio media m
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Ohio**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **52/100**with primary search focus on **"sports betting"**across 9 tracked Nielsen DMAs in Ohio. For state compliance metrics, see the [Ohio regulatory framework](https://cryptocasinomedia.com/regulation/us/ohio/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Ohio**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"sports betting"**across 9 tracked Nielsen DMAs in Ohio. For state compliance metrics, see the [Ohio regulatory framework](https://cryptocasinomedia.com/regulation/us/ohio/) .
 
-- [Ohio DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Ohio this week Search-trend analysis for Ohio recorded a relative attention index of 52/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/ohio/how-crypto-gaming-search-trends-changed-ohio-last-week/)
+### Is Crypto Casino Gambling Legal in Ohio in 2026?
+
+In 2026, regulated online casino gambling in Ohio is Unauthorized (Retail commercial casinos and racinos operational), sports betting is Legal & Operational (Mobile & Retail under O.R.C. § 3775.01), and social sweepstakes casinos are Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices) under oversight of the Ohio Casino Control Commission (OCCC) (O.R.C. Chapter 3772; O.R.C. Chapter 3775; O.R.C. § 2915.01). Division of Financial Institutions regulates money transmission; sports wagering rules mandate fiat settlement. Live Google Trends search attention in Ohio currently stands at 72/100, with 292 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Retail commercial casinos and racinos operational)
+Sports Betting
+Legal & Operational (Mobile & Retail under O.R.C. § 3775.01)
+Sweepstakes
+Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices)
+Regulator
+Ohio Casino Control Commission (OCCC)
+- [Ohio DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Ohio this week Search-trend analysis for Ohio recorded a relative attention index of 72/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/ohio/how-crypto-gaming-search-trends-changed-ohio-last-week/)
 - [Ohio RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Ohio by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Ohio, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/ohio/top-10-crypto-casinos-ohio/)
 - [Ohio LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Ohio (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Ohio. Read legal guide →](https://cryptocasinomedia.com/local/ohio/crypto-gambling-and-advertising-legal-regulatory-guide-ohio-2026/)
 - [OHIO TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Ohio: Gambling Winnings & State Rules (2026) Authoritative breakdown of Ohio Department of Taxation policies, IRS federal reporting, loss deductions, and digital asset capital gains for Ohio. Read tax guide →](https://cryptocasinomedia.com/local/ohio/crypto-casino-taxes-ohio/)
+
+### LATEST OHIO PRESS RELEASES
+
+292 matched in OH
+sportsbook | Nov 08, 2026 • Gambling Insider
+[Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts](https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/)
+regulation | Nov 02, 2026 • CDC Gaming
+[Ohio casino revenue surges 12.6% to $87.7 million in September](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-surges-126-to-877-million-in-september-2026/)
+sportsbook | Oct 22, 2026 • Gambling Insider
+[The Gambling Wire: Ohio Warns Gaming Licensees Over Prediction Market Ties](https://cryptocasinomedia.com/press-releases/the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026/)
+sportsbook | Oct 21, 2026 • CDC Gaming
+[Ohio: Licensees providing services to prediction markets may impact suitability](https://cryptocasinomedia.com/press-releases/ohio-licensees-providing-services-to-prediction-markets-may-impact-suitability-2026/)
+sportsbook | Oct 20, 2026 • Focus Gaming News
+[Ohio escalates enforcement against prediction markets](https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/)
+regulation | Oct 01, 2026 • CDC Gaming
+[Ohio casino revenue rises 5.5% to $93.9 million in August](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-rises-55-to-939-million-in-august-2026/)
+sportsbook | Sep 17, 2026 • Gambling Insider
+[Opinion: NCPG Needs to Reassess Its Industry Funding Model After Ohio’s Exit](https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/)
+regulation | Sep 01, 2026 • CDC Gaming
+[Ohio casino revenue rises 6.8% to $94.9 million in July](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-rises-68-to-949-million-in-july-2026/)
+regulation | Aug 03, 2026 • CDC Gaming
+[Ohio casino revenue rises 3.5% to $84.9 million in June](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-rises-35-to-849-million-in-june-2026/)
+sportsbook | Jul 15, 2026 • Gambling Insider
+[Plannatech Gets Approval to Operate Prime Sports in Ohio](https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/ohio/data.json) · [Markdown](https://cryptocasinomedia.com/local/ohio/index.md)
 
 #### 12-Week Search Attention Trend — Ohio
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 40 | 45 | -5 |
-| W2 | Jun 28 – Jul 4, 2026 | 41 | 48 | -7 |
-| W3 | Jul 5 – Jul 11, 2026 | 44 | 50 | -6 |
-| W4 | Jul 12 – Jul 18, 2026 | 45 | 49 | -4 |
-| W5 | Jul 19 – Jul 25, 2026 | 48 | 52 | -4 |
-| W6 | Jul 26 – Aug 1, 2026 | 44 | 51 | -7 |
-| W7 | Aug 2 – Aug 8, 2026 | 48 | 53 | -5 |
-| W8 | Aug 9 – Aug 15, 2026 | 51 | 54 | -3 |
-| W9 | Aug 16 – Aug 22, 2026 | 47 | 52 | -5 |
-| W10 | Aug 23 – Aug 29, 2026 | 51 | 55 | -4 |
-| W11 | Aug 30 – Sep 5, 2026 | 51 | 54 | -3 |
-| W12 | Sep 6 – Sep 12, 2026 | 52 | 56 | -4 |
+| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
+| W2 | Sep 27 – Oct 3, 2026 | 17 | 47 | -30 |
+| W3 | Oct 4 – Oct 10, 2026 | 18 | 49 | -31 |
+| W4 | Oct 11 – Oct 17, 2026 | 34 | 36 | -2 |
+| W5 | Oct 18 – Oct 24, 2026 | 31 | 42 | -11 |
+| W6 | Oct 25 – Oct 31, 2026 | 37 | 48 | -11 |
+| W7 | Nov 1 – Nov 7, 2026 | 53 | 45 | +8 |
+| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W9 | Nov 15 – Nov 21, 2026 | 36 | 47 | -11 |
+| W10 | Nov 22 – Nov 28, 2026 | 31 | 72 | -41 |
+| W11 | Nov 29 – Dec 5, 2026 | 44 | 57 | -13 |
+| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Ohio**increased from 40/100 in W1 to 52/100 in W12, averaging 46.8/100 (12-week high: 52, low: 40) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Ohio**increased from 10/100 in W1 to 72/100 in W12, averaging 34.8/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Ohio Markets (9 DMAs)
 

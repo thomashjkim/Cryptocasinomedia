@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Colorado Springs-Pueblo (Colorado Springs CO)**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **25/100**with primary search focus on **"stake casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Colorado Springs-Pueblo (Colorado Springs CO)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **76/100**with primary search focus on **"stake casino"**.
 
 [View Colorado Springs-Pueblo Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/colorado/colorado-springs/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Colorado Springs me
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Colorado Springs or Colorado is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Problem Gambling Coalition of Colorado: 1-800-GAMBLER**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Colorado Springs-Pueblo DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Colorado Springs-Pueblo this week Search-trend analysis for Colorado Springs-Pueblo recorded a relative attention index of 25/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/colorado/colorado-springs/how-crypto-gaming-search-trends-changed-colorado-springs-last-week/)
+- [Colorado Springs-Pueblo DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Colorado Springs-Pueblo this week Search-trend analysis for Colorado Springs-Pueblo recorded a relative attention index of 76/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/colorado/colorado-springs/how-crypto-gaming-search-trends-changed-colorado-springs-last-week/)
 - [Colorado Springs-Pueblo LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Colorado Springs-Pueblo (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Colorado Springs-Pueblo. Read legal guide →](https://cryptocasinomedia.com/local/colorado/colorado-springs/crypto-gambling-and-advertising-legal-regulatory-guide-colorado-springs-2026/)
 
 #### 12-Week Search Attention Trend — Colorado Springs-Pueblo
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 12 | 45 | -33 |
-| W2 | Jun 28 – Jul 4, 2026 | 16 | 48 | -32 |
-| W3 | Jul 5 – Jul 11, 2026 | 16 | 50 | -34 |
-| W4 | Jul 12 – Jul 18, 2026 | 18 | 49 | -31 |
-| W5 | Jul 19 – Jul 25, 2026 | 20 | 52 | -32 |
-| W6 | Jul 26 – Aug 1, 2026 | 19 | 51 | -32 |
-| W7 | Aug 2 – Aug 8, 2026 | 21 | 53 | -32 |
-| W8 | Aug 9 – Aug 15, 2026 | 23 | 54 | -31 |
-| W9 | Aug 16 – Aug 22, 2026 | 22 | 52 | -30 |
-| W10 | Aug 23 – Aug 29, 2026 | 24 | 55 | -31 |
-| W11 | Aug 30 – Sep 5, 2026 | 25 | 54 | -29 |
-| W12 | Sep 6 – Sep 12, 2026 | 25 | 56 | -31 |
+| W1 | Sep 20 – Sep 26, 2026 | 13 | 55 | -42 |
+| W2 | Sep 27 – Oct 3, 2026 | 53 | 47 | +6 |
+| W3 | Oct 4 – Oct 10, 2026 | 25 | 49 | -24 |
+| W4 | Oct 11 – Oct 17, 2026 | 14 | 36 | -22 |
+| W5 | Oct 18 – Oct 24, 2026 | 23 | 42 | -19 |
+| W6 | Oct 25 – Oct 31, 2026 | 34 | 48 | -14 |
+| W7 | Nov 1 – Nov 7, 2026 | 14 | 45 | -31 |
+| W8 | Nov 8 – Nov 14, 2026 | 14 | 33 | -19 |
+| W9 | Nov 15 – Nov 21, 2026 | 13 | 47 | -34 |
+| W10 | Nov 22 – Nov 28, 2026 | 13 | 72 | -59 |
+| W11 | Nov 29 – Dec 5, 2026 | 43 | 57 | -14 |
+| W12 | Dec 6 – Dec 12, 2026 | 76 | 64 | +12 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Colorado Springs, Colorado**increased from 12/100 in W1 to 25/100 in W12, averaging 20.1/100 (12-week high: 25, low: 12) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Colorado Springs, Colorado**increased from 13/100 in W1 to 76/100 in W12, averaging 27.9/100 (12-week high: 76, low: 13) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Colorado Markets
 

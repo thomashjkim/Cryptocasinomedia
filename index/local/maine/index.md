@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Maine media 
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Maine**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"solana casino"**across 3 tracked Nielsen DMAs in Maine. For state compliance metrics, see the [Maine regulatory framework](https://cryptocasinomedia.com/regulation/us/maine/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Maine**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **37/100**with primary search focus on **"solana casino"**across 3 tracked Nielsen DMAs in Maine. For state compliance metrics, see the [Maine regulatory framework](https://cryptocasinomedia.com/regulation/us/maine/) .
 
-- [Maine DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Maine this week Search-trend analysis for Maine recorded a relative attention index of 63/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/maine/how-crypto-gaming-search-trends-changed-maine-last-week/)
+### Is Crypto Casino Gambling Legal in Maine in 2026?
+
+In 2026, regulated online casino gambling in Maine is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile operated via Wabanaki Nations under 8 M.R.S. § 1201), and social sweepstakes casinos are Available (Standard promotional rules under 17 M.R.S. § 1831) under oversight of the Maine Gambling Control Unit (MGCU) (8 M.R.S. § 1201 et seq.; 17 M.R.S. § 1831). Bureau of Consumer Credit Protection regulates money transmission; sportsbooks operate in fiat. Live Google Trends search attention in Maine currently stands at 37/100, with 84 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited
+Sports Betting
+Legal & Operational (Mobile operated via Wabanaki Nations under 8 M.R.S. § 1201)
+Sweepstakes
+Available (Standard promotional rules under 17 M.R.S. § 1831)
+Regulator
+Maine Gambling Control Unit (MGCU)
+- [Maine DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Maine this week Search-trend analysis for Maine recorded a relative attention index of 37/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/maine/how-crypto-gaming-search-trends-changed-maine-last-week/)
 - [Maine RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Maine by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Maine, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/maine/top-10-crypto-casinos-maine/)
 - [Maine LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Maine (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Maine. Read legal guide →](https://cryptocasinomedia.com/local/maine/crypto-gambling-and-advertising-legal-regulatory-guide-maine-2026/)
 - [MAINE TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Maine: Gambling Winnings & State Rules (2026) Authoritative breakdown of Maine Revenue Services (MRS) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Maine. Read tax guide →](https://cryptocasinomedia.com/local/maine/crypto-casino-taxes-maine/)
+
+### LATEST MAINE PRESS RELEASES
+
+84 matched in ME
+regulation | Nov 24, 2026 • PR Newswire
+[Berman & Simmons Attorneys Secure Record $23.1 Million Medical Malpractice Verdict in Maine](https://cryptocasinomedia.com/press-releases/berman-simmons-attorneys-secure-record-231-million-medical-malpractice-verdict-i-2026/)
+crypto casinos | Nov 13, 2026 • CDC Gaming
+[Maine casino revenue increases 3.7% to $14.5 million in October](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-increases-37-to-145-million-in-october-2026/)
+crypto casinos | Oct 16, 2026 • CDC Gaming
+[Maine casino revenue rises 7.5% to $15.4 million in September](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-75-to-154-million-in-september-2026/)
+regulation | Oct 08, 2026 • Gambling Insider
+[Maine Gaming Regulator Points to Q1 2027 iGaming Launch](https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/)
+crypto casinos | Sep 17, 2026 • CDC Gaming
+[Maine casino revenue rises 3.6% to $16 million in August](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-36-to-16-million-in-august-2026/)
+crypto casinos | Aug 18, 2026 • CDC Gaming
+[Maine casino revenue rises 3.5% to $15.6 million in July](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-35-to-156-million-in-july-2026/)
+crypto casinos | Jul 14, 2026 • CDC Gaming
+[Maine casino revenue up 1.1% to $13.8 million in June](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-up-11-to-138-million-in-june-2026/)
+sportsbook | Jun 25, 2026 • Gambling Insider
+[Caesars Lands Deals for Three of Maine’s Four iGaming Skins](https://cryptocasinomedia.com/press-releases/caesars-lands-deals-for-three-of-maines-four-igaming-skins-2026/)
+crypto casinos | Jun 12, 2026 • CDC Gaming
+[Maine casino revenue remains steady in May with $14.9 million](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-remains-steady-in-may-with-149-million-2026/)
+crypto casinos | May 14, 2026 • CDC Gaming
+[Maine casinos generate $14.2 million in revenue for April, down 0.9%](https://cryptocasinomedia.com/press-releases/maine-casinos-generate-142-million-in-revenue-for-april-down-09-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/maine/data.json) · [Markdown](https://cryptocasinomedia.com/local/maine/index.md)
 
 #### 12-Week Search Attention Trend — Maine
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 52 | 45 | +7 |
-| W2 | Jun 28 – Jul 4, 2026 | 53 | 48 | +5 |
-| W3 | Jul 5 – Jul 11, 2026 | 55 | 50 | +5 |
-| W4 | Jul 12 – Jul 18, 2026 | 55 | 49 | +6 |
-| W5 | Jul 19 – Jul 25, 2026 | 60 | 52 | +8 |
-| W6 | Jul 26 – Aug 1, 2026 | 56 | 51 | +5 |
-| W7 | Aug 2 – Aug 8, 2026 | 58 | 53 | +5 |
-| W8 | Aug 9 – Aug 15, 2026 | 63 | 54 | +9 |
-| W9 | Aug 16 – Aug 22, 2026 | 59 | 52 | +7 |
-| W10 | Aug 23 – Aug 29, 2026 | 61 | 55 | +6 |
-| W11 | Aug 30 – Sep 5, 2026 | 63 | 54 | +9 |
-| W12 | Sep 6 – Sep 12, 2026 | 63 | 56 | +7 |
+| W1 | Sep 20 – Sep 26, 2026 | 31 | 55 | -24 |
+| W2 | Sep 27 – Oct 3, 2026 | 26 | 47 | -21 |
+| W3 | Oct 4 – Oct 10, 2026 | 28 | 49 | -21 |
+| W4 | Oct 11 – Oct 17, 2026 | 22 | 36 | -14 |
+| W5 | Oct 18 – Oct 24, 2026 | 23 | 42 | -19 |
+| W6 | Oct 25 – Oct 31, 2026 | 27 | 48 | -21 |
+| W7 | Nov 1 – Nov 7, 2026 | 25 | 45 | -20 |
+| W8 | Nov 8 – Nov 14, 2026 | 17 | 33 | -16 |
+| W9 | Nov 15 – Nov 21, 2026 | 27 | 47 | -20 |
+| W10 | Nov 22 – Nov 28, 2026 | 40 | 72 | -32 |
+| W11 | Nov 29 – Dec 5, 2026 | 32 | 57 | -25 |
+| W12 | Dec 6 – Dec 12, 2026 | 37 | 64 | -27 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Maine**increased from 52/100 in W1 to 63/100 in W12, averaging 58.2/100 (12-week high: 63, low: 52) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Maine**increased from 31/100 in W1 to 37/100 in W12, averaging 27.9/100 (12-week high: 40, low: 17) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Maine Markets (3 DMAs)
 

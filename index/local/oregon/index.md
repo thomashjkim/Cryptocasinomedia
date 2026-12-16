@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Oregon media
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Oregon**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **40/100**with primary search focus on **"crypto casino"**across 4 tracked Nielsen DMAs in Oregon. For state compliance metrics, see the [Oregon regulatory framework](https://cryptocasinomedia.com/regulation/us/oregon/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Oregon**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"crypto casino"**across 4 tracked Nielsen DMAs in Oregon. For state compliance metrics, see the [Oregon regulatory framework](https://cryptocasinomedia.com/regulation/us/oregon/) .
 
-- [Oregon DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Oregon this week Search-trend analysis for Oregon recorded a relative attention index of 40/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/oregon/how-crypto-gaming-search-trends-changed-oregon-last-week/)
+### Is Crypto Casino Gambling Legal in Oregon in 2026?
+
+In 2026, regulated online casino gambling in Oregon is Unauthorized (Tribal retail casinos operational), sports betting is Legal & Operational (Oregon Lottery monopoly via DraftKings under ORS 461.215), and social sweepstakes casinos are Available (Standard promotional rules under ORS 167.117) under oversight of the Oregon State Lottery Commission & Oregon State Police Gaming Division (ORS Chapter 461; ORS § 167.117 et seq.). Division of Financial Regulation oversees digital asset transmissions; state lottery conducts fiat-only wagering. Live Google Trends search attention in Oregon currently stands at 66/100, with 78 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Tribal retail casinos operational)
+Sports Betting
+Legal & Operational (Oregon Lottery monopoly via DraftKings under ORS 461.215)
+Sweepstakes
+Available (Standard promotional rules under ORS 167.117)
+Regulator
+Oregon State Lottery Commission & Oregon State Police Gaming Division
+- [Oregon DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Oregon this week Search-trend analysis for Oregon recorded a relative attention index of 66/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/oregon/how-crypto-gaming-search-trends-changed-oregon-last-week/)
 - [Oregon RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Oregon by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Oregon, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/oregon/top-10-crypto-casinos-oregon/)
 - [Oregon LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Oregon (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Oregon. Read legal guide →](https://cryptocasinomedia.com/local/oregon/crypto-gambling-and-advertising-legal-regulatory-guide-oregon-2026/)
 - [OREGON TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Oregon: Gambling Winnings & State Rules (2026) Authoritative breakdown of Oregon Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Oregon. Read tax guide →](https://cryptocasinomedia.com/local/oregon/crypto-casino-taxes-oregon/)
+
+### LATEST OREGON PRESS RELEASES
+
+78 matched in OR
+crypto casinos | Nov 23, 2026 • CDC Gaming
+[Oregon: Wipfil modernizing Ko-Kwel gaming’s finance and accounting capabilities](https://cryptocasinomedia.com/press-releases/oregon-wipfil-modernizing-ko-kwel-gamings-finance-and-accounting-capabilities-2026/)
+crypto casinos | Jun 24, 2026 • CDC Gaming
+[Brightstar Lottery extends agreement with Oregon Lottery](https://cryptocasinomedia.com/press-releases/brightstar-lottery-extends-agreement-with-oregon-lottery-2026/)
+regulation | Jun 22, 2026 • CDC Gaming
+[Oregon: Three Rivers Foundation donates $850,000 to community groups](https://cryptocasinomedia.com/press-releases/oregon-three-rivers-foundation-donates-850000-to-community-groups-2026/)
+sportsbook | May 27, 2026 • CDC Gaming
+[Oregon: Couple hits consecutive jackpots at Three Card Poker](https://cryptocasinomedia.com/press-releases/oregon-couple-hits-consecutive-jackpots-at-three-card-poker-2026/)
+crypto casinos | May 26, 2026 • CDC Gaming
+[Oregon: Wildhorse Foundation awards $495,000 to charities and non-profits](https://cryptocasinomedia.com/press-releases/oregon-wildhorse-foundation-awards-495000-to-charities-and-non-profits-2026/)
+sportsbook | Mar 30, 2026 • Gambling Insider
+[DraftKings to Adjust DK Replay in Oregon After Lottery Review](https://cryptocasinomedia.com/press-releases/draftkings-to-adjust-dk-replay-in-oregon-after-lottery-review-2026/)
+crypto casinos | Jan 28, 2026 • CDC Gaming
+[Oregon: Three Rivers Casino Resort initiates program for charities](https://cryptocasinomedia.com/press-releases/oregon-three-rivers-casino-resort-initiates-program-for-charities-2026/)
+regulation | May 02, 2025 • CasinoBeats
+[Oregon Lottery Winners May Soon Gain Anonymity](https://cryptocasinomedia.com/press-releases/oregon-lottery-winners-may-soon-gain-anonymity-2025/)
+regulation | Jun 02, 2023 • CDC Gaming
+[Play Synergy obtains licensing approval in Oregon](https://cryptocasinomedia.com/press-releases/play-synergy-obtains-licensing-approval-in-oregon-2023/)
+regulation | Feb 21, 2023 • CDC Gaming
+[Oregon: Tribal Three Rivers Foundation awards $1.1 million in charitable grants](https://cryptocasinomedia.com/press-releases/oregon-tribal-three-rivers-foundation-awards-11-million-in-charitable-grants-2023/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/oregon/data.json) · [Markdown](https://cryptocasinomedia.com/local/oregon/index.md)
 
 #### 12-Week Search Attention Trend — Oregon
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 28 | 45 | -17 |
-| W2 | Jun 28 – Jul 4, 2026 | 29 | 48 | -19 |
-| W3 | Jul 5 – Jul 11, 2026 | 33 | 50 | -17 |
-| W4 | Jul 12 – Jul 18, 2026 | 33 | 49 | -16 |
-| W5 | Jul 19 – Jul 25, 2026 | 36 | 52 | -16 |
-| W6 | Jul 26 – Aug 1, 2026 | 32 | 51 | -19 |
-| W7 | Aug 2 – Aug 8, 2026 | 36 | 53 | -17 |
-| W8 | Aug 9 – Aug 15, 2026 | 39 | 54 | -15 |
-| W9 | Aug 16 – Aug 22, 2026 | 35 | 52 | -17 |
-| W10 | Aug 23 – Aug 29, 2026 | 39 | 55 | -16 |
-| W11 | Aug 30 – Sep 5, 2026 | 40 | 54 | -14 |
-| W12 | Sep 6 – Sep 12, 2026 | 40 | 56 | -16 |
+| W1 | Sep 20 – Sep 26, 2026 | 54 | 55 | -1 |
+| W2 | Sep 27 – Oct 3, 2026 | 48 | 47 | +1 |
+| W3 | Oct 4 – Oct 10, 2026 | 51 | 49 | +2 |
+| W4 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
+| W5 | Oct 18 – Oct 24, 2026 | 42 | 42 | 0 |
+| W6 | Oct 25 – Oct 31, 2026 | 49 | 48 | +1 |
+| W7 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
+| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
+| W9 | Nov 15 – Nov 21, 2026 | 46 | 47 | -1 |
+| W10 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
+| W11 | Nov 29 – Dec 5, 2026 | 59 | 57 | +2 |
+| W12 | Dec 6 – Dec 12, 2026 | 66 | 64 | +2 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Oregon**increased from 28/100 in W1 to 40/100 in W12, averaging 35.0/100 (12-week high: 40, low: 28) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Oregon**increased from 54/100 in W1 to 66/100 in W12, averaging 50.7/100 (12-week high: 73, low: 35) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Oregon Markets (4 DMAs)
 

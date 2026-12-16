@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Indiana medi
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Indiana**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **60/100**with primary search focus on **"sports betting"**across 9 tracked Nielsen DMAs in Indiana. For state compliance metrics, see the [Indiana regulatory framework](https://cryptocasinomedia.com/regulation/us/indiana/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Indiana**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"sports betting"**across 9 tracked Nielsen DMAs in Indiana. For state compliance metrics, see the [Indiana regulatory framework](https://cryptocasinomedia.com/regulation/us/indiana/) .
 
-- [Indiana DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Indiana this week Search-trend analysis for Indiana recorded a relative attention index of 60/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/indiana/how-crypto-gaming-search-trends-changed-indiana-last-week/)
+### Is Crypto Casino Gambling Legal in Indiana in 2026?
+
+In 2026, regulated online casino gambling in Indiana is Unauthorized / Prohibited under IC 4-33 & IC 4-35, sports betting is Legal & Operational (Mobile & Retail under IC 4-38), and social sweepstakes casinos are Prohibited (House Bill 1052 effective July 1, 2026 explicitly prohibits dual-currency online sweepstakes casinos; penalties up to k) under oversight of the Indiana Gaming Commission (IGC) (Ind. Code § 4-38 et seq.; Ind. Code § 35-45-5-1; Ind. Code § 24-5-0.5; HB 1052). DFI regulates money transmitters under IC 28-8-4.1; sportsbooks restricted to USD settlement; crypto casino wagering prohibited. Live Google Trends search attention in Indiana currently stands at 72/100, with 242 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited under IC 4-33 & IC 4-35
+Sports Betting
+Legal & Operational (Mobile & Retail under IC 4-38)
+Sweepstakes
+Prohibited (House Bill 1052 effective July 1, 2026 explicitly prohibits dual-currency online sweepstakes casinos; penalties up to k)
+Regulator
+Indiana Gaming Commission (IGC)
+- [Indiana DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Indiana this week Search-trend analysis for Indiana recorded a relative attention index of 72/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/indiana/how-crypto-gaming-search-trends-changed-indiana-last-week/)
 - [Indiana RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Indiana by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Indiana, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/indiana/top-10-crypto-casinos-indiana/)
 - [Indiana LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Indiana (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Indiana. Read legal guide →](https://cryptocasinomedia.com/local/indiana/crypto-gambling-and-advertising-legal-regulatory-guide-indiana-2026/)
 - [INDIANA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Indiana: Gambling Winnings & State Rules (2026) Authoritative breakdown of Indiana Department of Revenue (DOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Indiana. Read tax guide →](https://cryptocasinomedia.com/local/indiana/crypto-casino-taxes-indiana/)
+
+### LATEST INDIANA PRESS RELEASES
+
+242 matched in IN
+sportsbook | Jun 26, 2026 • Gambling Insider
+[Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/)
+sportsbook | Jun 22, 2026 • Gambling Insider
+[Indiana Gaming Commission to Consider NCAA Request for College Athlete Prop Bet Ban](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-to-consider-ncaa-request-for-college-athlete-prop-be-2026/)
+regulation | Mar 16, 2026 • CDC Gaming
+[Indiana casinos generate $195.2 million in revenue for February, up 2.8%](https://cryptocasinomedia.com/press-releases/indiana-casinos-generate-1952-million-in-revenue-for-february-up-28-2026/)
+regulation | Mar 10, 2026 • iGaming Business
+[Casino expansion bills in Indiana, Virginia could resolve multi-year sagas in unlikely ways](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/)
+sweepstakes | Feb 27, 2026 • iGaming Business
+[Indiana legislature sends sweepstakes casino ban to Governor Braun](https://cryptocasinomedia.com/press-releases/indiana-legislature-sends-sweepstakes-casino-ban-to-governor-braun-2026/)
+sweepstakes | Feb 18, 2026 • Gambling Insider
+[Indiana Senate Passes HB 1052, Including Sweepstakes Casino Ban, Sends Amended Bill Back to House](https://cryptocasinomedia.com/press-releases/indiana-senate-passes-hb-1052-including-sweepstakes-casino-ban-sends-amended-b-2026/)
+regulation | Feb 03, 2026 • Gambling Insider
+[Indiana House Approves Measure to Relocate Rising Star Casino](https://cryptocasinomedia.com/press-releases/indiana-house-approves-measure-to-relocate-rising-star-casino-2026/)
+regulation | Jan 23, 2026 • CDC Gaming
+[Indiana: Wayne County united as it lobbies for bill for casino relocation](https://cryptocasinomedia.com/press-releases/indiana-wayne-county-united-as-it-lobbies-for-bill-for-casino-relocation-2026/)
+sweepstakes | Jan 22, 2026 • iGaming Business
+[Indiana House committee sends sweepstakes casinos ban forward](https://cryptocasinomedia.com/press-releases/indiana-house-committee-sends-sweepstakes-casinos-ban-forward-2026/)
+regulation | Jan 13, 2026 • CDC Gaming
+[Indiana casino revenue takes a hit in December, with only two venues seeing gains year-over-year](https://cryptocasinomedia.com/press-releases/indiana-casino-revenue-takes-a-hit-in-december-with-only-two-venues-seeing-gai-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/indiana/data.json) · [Markdown](https://cryptocasinomedia.com/local/indiana/index.md)
 
 #### 12-Week Search Attention Trend — Indiana
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 46 | 45 | +1 |
-| W2 | Jun 28 – Jul 4, 2026 | 50 | 48 | +2 |
-| W3 | Jul 5 – Jul 11, 2026 | 52 | 50 | +2 |
-| W4 | Jul 12 – Jul 18, 2026 | 53 | 49 | +4 |
-| W5 | Jul 19 – Jul 25, 2026 | 54 | 52 | +2 |
-| W6 | Jul 26 – Aug 1, 2026 | 52 | 51 | +1 |
-| W7 | Aug 2 – Aug 8, 2026 | 56 | 53 | +3 |
-| W8 | Aug 9 – Aug 15, 2026 | 57 | 54 | +3 |
-| W9 | Aug 16 – Aug 22, 2026 | 56 | 52 | +4 |
-| W10 | Aug 23 – Aug 29, 2026 | 59 | 55 | +4 |
-| W11 | Aug 30 – Sep 5, 2026 | 59 | 54 | +5 |
-| W12 | Sep 6 – Sep 12, 2026 | 60 | 56 | +4 |
+| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
+| W2 | Sep 27 – Oct 3, 2026 | 10 | 47 | -37 |
+| W3 | Oct 4 – Oct 10, 2026 | 10 | 49 | -39 |
+| W4 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
+| W5 | Oct 18 – Oct 24, 2026 | 24 | 42 | -18 |
+| W6 | Oct 25 – Oct 31, 2026 | 10 | 48 | -38 |
+| W7 | Nov 1 – Nov 7, 2026 | 10 | 45 | -35 |
+| W8 | Nov 8 – Nov 14, 2026 | 20 | 33 | -13 |
+| W9 | Nov 15 – Nov 21, 2026 | 10 | 47 | -37 |
+| W10 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
+| W11 | Nov 29 – Dec 5, 2026 | 39 | 57 | -18 |
+| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Indiana**increased from 46/100 in W1 to 60/100 in W12, averaging 54.5/100 (12-week high: 60, low: 46) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Indiana**increased from 10/100 in W1 to 72/100 in W12, averaging 19.6/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Indiana Markets (9 DMAs)
 

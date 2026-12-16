@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Louisiana me
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Louisiana**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **32/100**with primary search focus on **"sports betting"**across 7 tracked Nielsen DMAs in Louisiana. For state compliance metrics, see the [Louisiana regulatory framework](https://cryptocasinomedia.com/regulation/us/louisiana/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Louisiana**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"sports betting"**across 7 tracked Nielsen DMAs in Louisiana. For state compliance metrics, see the [Louisiana regulatory framework](https://cryptocasinomedia.com/regulation/us/louisiana/) .
 
-- [Louisiana DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Louisiana this week Search-trend analysis for Louisiana recorded a relative attention index of 32/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/louisiana/how-crypto-gaming-search-trends-changed-louisiana-last-week/)
+### Is Crypto Casino Gambling Legal in Louisiana in 2026?
+
+In 2026, regulated online casino gambling in Louisiana is Unauthorized (Retail commercial riverboat, land-based, and tribal casinos operational), sports betting is Legal & Operational (Mobile & Retail in 55 of 64 parishes under La. R.S. § 27:601), and social sweepstakes casinos are Active Enforcement / High Risk (La. R.S. § 14:90; strict statutory definitions of illegal gambling) under oversight of the Louisiana Gaming Control Board (LGCB) (La. R.S. § 27:601 et seq.; La. R.S. § 14:90 et seq.). Office of Financial Institutions (OFI) licenses virtual currency business activity (VCBA); gaming wagers must settle in fiat. Live Google Trends search attention in Louisiana currently stands at 63/100, with 201 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized (Retail commercial riverboat, land-based, and tribal casinos operational)
+Sports Betting
+Legal & Operational (Mobile & Retail in 55 of 64 parishes under La. R.S. § 27:601)
+Sweepstakes
+Active Enforcement / High Risk (La. R.S. § 14:90; strict statutory definitions of illegal gambling)
+Regulator
+Louisiana Gaming Control Board (LGCB)
+- [Louisiana DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Louisiana this week Search-trend analysis for Louisiana recorded a relative attention index of 63/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/louisiana/how-crypto-gaming-search-trends-changed-louisiana-last-week/)
 - [Louisiana RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Louisiana by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Louisiana, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/louisiana/top-10-crypto-casinos-louisiana/)
 - [Louisiana LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Louisiana (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Louisiana. Read legal guide →](https://cryptocasinomedia.com/local/louisiana/crypto-gambling-and-advertising-legal-regulatory-guide-louisiana-2026/)
 - [LOUISIANA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Louisiana: Gambling Winnings & State Rules (2026) Authoritative breakdown of Louisiana Department of Revenue (LDR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Louisiana. Read tax guide →](https://cryptocasinomedia.com/local/louisiana/crypto-casino-taxes-louisiana/)
+
+### LATEST LOUISIANA PRESS RELEASES
+
+201 matched in LA
+sportsbook | Oct 26, 2026 • Gambling Insider
+[The Gambling Wire: Kalshi Sues Louisiana as Alberta Reports First iGaming Revenue](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-louisiana-as-alberta-reports-first-igaming-reven-2026/)
+sportsbook | Oct 16, 2026 • Gambling Insider
+[The Gambling Wire: Louisiana Delays DraftKings License Renewal as Polymarket Trading Raises Questions](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/)
+sportsbook | Oct 16, 2026 • CasinoBeats
+[DraftKings gets conditional Louisiana licence extension through Feb 19](https://cryptocasinomedia.com/press-releases/draftkings-gets-conditional-louisiana-licence-extension-through-feb-19-2026/)
+sportsbook | Oct 16, 2026 • CDC Gaming
+[Louisiana regulators delay DraftKings license renewal over AI concerns](https://cryptocasinomedia.com/press-releases/louisiana-regulators-delay-draftkings-license-renewal-over-ai-concerns-2026/)
+sportsbook | Sep 18, 2026 • CDC Gaming
+[Louisiana gaming revenue falls 6.4% in August to $201 million](https://cryptocasinomedia.com/press-releases/louisiana-gaming-revenue-falls-64-in-august-to-201-million-2026/)
+sportsbook | Aug 21, 2026 • CDC Gaming
+[Louisiana gaming revenue reaches $212 million in July, up 7%](https://cryptocasinomedia.com/press-releases/louisiana-gaming-revenue-reaches-212-million-in-july-up-7-2026/)
+sweepstakes | Aug 01, 2026 • Focus Gaming News
+[Louisiana’s sweepstakes casino ban takes effect alongside increase in penalties for illegal gambling](https://cryptocasinomedia.com/press-releases/louisianas-sweepstakes-casino-ban-takes-effect-alongside-increase-in-penalties-2026/)
+sportsbook | Jul 17, 2026 • CDC Gaming
+[Louisiana gaming revenue up 7.6% in June](https://cryptocasinomedia.com/press-releases/louisiana-gaming-revenue-up-76-in-june-2026/)
+sportsbook | Jun 25, 2026 • CDC Gaming
+[Louisiana casino revenue reaches $246.2 million in May, up 8%](https://cryptocasinomedia.com/press-releases/louisiana-casino-revenue-reaches-2462-million-in-may-up-8-2026/)
+sportsbook | May 20, 2026 • CDC Gaming
+[Louisiana reports $223 million in gaming revenue during April, up 11.3%](https://cryptocasinomedia.com/press-releases/louisiana-reports-223-million-in-gaming-revenue-during-april-up-113-2026/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/louisiana/data.json) · [Markdown](https://cryptocasinomedia.com/local/louisiana/index.md)
 
 #### 12-Week Search Attention Trend — Louisiana
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 20 | 45 | -25 |
-| W2 | Jun 28 – Jul 4, 2026 | 21 | 48 | -27 |
-| W3 | Jul 5 – Jul 11, 2026 | 26 | 50 | -24 |
-| W4 | Jul 12 – Jul 18, 2026 | 26 | 49 | -23 |
-| W5 | Jul 19 – Jul 25, 2026 | 28 | 52 | -24 |
-| W6 | Jul 26 – Aug 1, 2026 | 24 | 51 | -27 |
-| W7 | Aug 2 – Aug 8, 2026 | 29 | 53 | -24 |
-| W8 | Aug 9 – Aug 15, 2026 | 31 | 54 | -23 |
-| W9 | Aug 16 – Aug 22, 2026 | 27 | 52 | -25 |
-| W10 | Aug 23 – Aug 29, 2026 | 32 | 55 | -23 |
-| W11 | Aug 30 – Sep 5, 2026 | 32 | 54 | -22 |
-| W12 | Sep 6 – Sep 12, 2026 | 32 | 56 | -24 |
+| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
+| W2 | Sep 27 – Oct 3, 2026 | 49 | 47 | +2 |
+| W3 | Oct 4 – Oct 10, 2026 | 49 | 49 | 0 |
+| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W5 | Oct 18 – Oct 24, 2026 | 41 | 42 | -1 |
+| W6 | Oct 25 – Oct 31, 2026 | 47 | 48 | -1 |
+| W7 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
+| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
+| W10 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W11 | Nov 29 – Dec 5, 2026 | 57 | 57 | 0 |
+| W12 | Dec 6 – Dec 12, 2026 | 63 | 64 | -1 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Louisiana**increased from 20/100 in W1 to 32/100 in W12, averaging 27.3/100 (12-week high: 32, low: 20) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Louisiana**increased from 57/100 in W1 to 63/100 in W12, averaging 49.8/100 (12-week high: 74, low: 32) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Louisiana Markets (7 DMAs)
 

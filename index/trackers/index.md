@@ -1,14 +1,22 @@
-# Crypto Casino, Prediction Markets & iGaming Live Trackers (2026)
+# Crypto Casino & iGaming Live Trackers (2026) | CryptoCasinoMedia
 
-- **Hub URL**: https://cryptocasinomedia.com/trackers/
-- **Total Trackers**: 5
-- **Corpus Coverage**: 60,027 articles
-- **Last Updated**: 2026-12-16T20:46:15Z
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/trackers/
+- **JSON Endpoint**: https://cryptocasinomedia.com/trackers/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/trackers/index.md
 
-| Live Tracker | Category | Tracked Releases | Latest Wire | Machine Formats |
-| --- | --- | --- | --- | --- |
-| [U.S. Sweepstakes Casino Bans & AG Actions](https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/) | Sweepstakes & Regulation | 327 | 2026-11-24 | [JSON](https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/data.json) · [MD](https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/index.md) |
-| [Kalshi & Prediction Markets Legal Battles](https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/) | Prediction Markets & Law | 1,002 | 2026-11-26 | [JSON](https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/data.json) · [MD](https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/index.md) |
-| [Curacao LOK & Global Crypto Licensing](https://cryptocasinomedia.com/trackers/curacao-lok-crypto-licensing-tracker/) | Global Licensing & Compliance | 174 | 2026-11-19 | [JSON](https://cryptocasinomedia.com/trackers/curacao-lok-crypto-licensing-tracker/data.json) · [MD](https://cryptocasinomedia.com/trackers/curacao-lok-crypto-licensing-tracker/index.md) |
-| [U.S. State Online Casino Legislation](https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/) | U.S. Regulation & Policy | 2,948 | 2026-11-29 | [JSON](https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/data.json) · [MD](https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/index.md) |
-| [iGaming M&A, Funding & Partnerships](https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/) | Corporate & Capital Markets | 1,996 | 2026-12-16 | [JSON](https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/data.json) · [MD](https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/index.md) |
+> 5 live trackers monitoring U.S. sweepstakes bans, Kalshi prediction market lawsuits, Curacao LOK licensing, U.S. iGaming legislation, and iGaming M&A in 2026.
+
+LIVE INTELLIGENCE HUBS • AUTO-SYNCED WITH 60,027 ARTICLES
+
+## Crypto Casino, Prediction Markets & iGaming Live Trackers (2026)
+
+Continuously updated regulatory, litigation, licensing, and M&A trackers aggregating status tables and chronological wire developments from CryptoCasinoMedia's 60,027-article B2B database. Every tracker is available in HTML, JSON, and Markdown.
+
+- [Sweepstakes & Regulation 327 tracked releases U.S. Sweepstakes Casino Bans & AG Actions Live Tracker (2026) In 2026, U.S. sweepstakes casinos face escalating state-level bans, Attorney General cease-and-desist orders, and legislative restrictions across major markets including New York, California, Michigan, Connecticut, Montana, and Washington. This live tracker consolidates state regulatory status and chronological enforcement developments from CryptoCasinoMedia's 60,000+ article database. Open Live Tracker → Latest: 2026-11-24](https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/)
+- [Prediction Markets & Law 1,002 tracked releases Kalshi & Prediction Markets Legal Battles Live Tracker (2026) Kalshi and U.S. prediction markets sit at the center of a landmark 2026 jurisdictional clash between federal CFTC Designated Contract Market (DCM) preemption and state gaming commissions challenging sports-linked event contracts. This live tracker monitors federal court rulings, state AG actions, and Polymarket/Kalshi market shifts in real time. Open Live Tracker → Latest: 2026-11-26](https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/)
+- [Global Licensing & Compliance 174 tracked releases Curacao LOK & Global Crypto Casino Licensing Live Tracker (2026) In 2026, Curacao's National Ordinance for Games of Chance (LOK) replaced the legacy master-sublicense system with direct Curacao Gaming Authority (CGA) B2C/B2B licensing, stricter AML/KYC, and local substance mandates—triggering operator migration toward Anjouan, Tobique, MGA, and newly regulated national markets like Brazil (SPA) and Ontario (iGO). Open Live Tracker → Latest: 2026-11-19](https://cryptocasinomedia.com/trackers/curacao-lok-crypto-licensing-tracker/)
+- [U.S. Regulation & Policy 2,948 tracked releases U.S. State Online Casino (iGaming) Legislation Live Tracker (2026) Only seven U.S. states currently operate fully regulated real-money online casinos (NJ, PA, MI, WV, CT, DE, RI), while major states including New York, Illinois, Maryland, Indiana, and Ohio debate 2026 iGaming expansion bills to capture tax revenue and counter offshore and sweepstakes competition. This live tracker pairs 51-jurisdiction regulatory status with daily legislative wire coverage. Open Live Tracker → Latest: 2026-11-29](https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/)
+- [Corporate & Capital Markets 1,996 tracked releases iGaming & Crypto Gambling M&A, Funding & Partnerships Live Tracker (2026) Capital activity across iGaming, sportsbook data, prediction markets, and crypto gaming in 2026 is driven by B2B platform consolidation, prediction-market venture rounds, LatAm/Brazil market-entry partnerships, and stablecoin payment infrastructure integrations. This live tracker surfaces the latest verified M&A, funding, and commercial deals from our 60,000+ B2B wire corpus. Open Live Tracker → Latest: 2026-12-16](https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/)
+Updated: December 16, 2026 • 5 Live Trackers
+[Hub JSON](https://cryptocasinomedia.com/trackers/data.json) · [Hub Markdown](https://cryptocasinomedia.com/trackers/index.md)

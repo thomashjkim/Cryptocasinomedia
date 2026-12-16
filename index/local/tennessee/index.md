@@ -15,12 +15,50 @@ Search-trend, legal regulatory analysis, and market coverage across Tennessee me
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Tennessee**. During the weekly period ending September 13, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"prediction market"**across 6 tracked Nielsen DMAs in Tennessee. For state compliance metrics, see the [Tennessee regulatory framework](https://cryptocasinomedia.com/regulation/us/tennessee/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Tennessee**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"prediction market"**across 6 tracked Nielsen DMAs in Tennessee. For state compliance metrics, see the [Tennessee regulatory framework](https://cryptocasinomedia.com/regulation/us/tennessee/) .
 
-- [Tennessee DATA REPORT | SEP 17, 2026 How crypto gaming search trends changed in Tennessee this week Search-trend analysis for Tennessee recorded a relative attention index of 65/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/tennessee/how-crypto-gaming-search-trends-changed-tennessee-last-week/)
+### Is Crypto Casino Gambling Legal in Tennessee in 2026?
+
+In 2026, regulated online casino gambling in Tennessee is Unauthorized / Prohibited under T.C.A. § 39-17-501, sports betting is Legal & Operational (Mobile only under T.C.A. § 4-49-101; no retail casinos), and social sweepstakes casinos are Prohibited (SB 2136 / HB 1885 enacted May 2026 explicitly bans online dual-currency sweepstakes casinos; AG Skrmetti issued cease-and-desists to ~40 operators) under oversight of the Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General (T.C.A. § 4-49-101 et seq.; T.C.A. § 39-17-501; T.C.A. § 47-18-101; SB 2136). Department of Financial Institutions oversees digital currency money transmitters under T.C.A. § 45-7-201; licensed sportsbooks operate strictly in fiat. Live Google Trends search attention in Tennessee currently stands at 72/100, with 147 regional industry articles indexed by CryptoCasinoMedia.
+
+Online Casino
+Unauthorized / Prohibited under T.C.A. § 39-17-501
+Sports Betting
+Legal & Operational (Mobile only under T.C.A. § 4-49-101; no retail casinos)
+Sweepstakes
+Prohibited (SB 2136 / HB 1885 enacted May 2026 explicitly bans online dual-currency sweepstakes casinos; AG Skrmetti issued cease-and-desists to ~40 operators)
+Regulator
+Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General
+- [Tennessee DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Tennessee this week Search-trend analysis for Tennessee recorded a relative attention index of 72/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/tennessee/how-crypto-gaming-search-trends-changed-tennessee-last-week/)
 - [Tennessee RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Tennessee by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Tennessee, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/tennessee/top-10-crypto-casinos-tennessee/)
 - [Tennessee LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Tennessee (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Tennessee. Read legal guide →](https://cryptocasinomedia.com/local/tennessee/crypto-gambling-and-advertising-legal-regulatory-guide-tennessee-2026/)
 - [TENNESSEE TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Tennessee: Gambling Winnings & State Rules (2026) Authoritative breakdown of Tennessee Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Tennessee. Read tax guide →](https://cryptocasinomedia.com/local/tennessee/crypto-casino-taxes-tennessee/)
+
+### LATEST TENNESSEE PRESS RELEASES
+
+147 matched in TN
+sportsbook | Oct 17, 2026 • CasinoBeats
+[Underdog seeks injunction over Tennessee event-contract exchange](https://cryptocasinomedia.com/press-releases/underdog-seeks-injunction-over-tennessee-event-contract-exchange-2026/)
+sportsbook | Feb 20, 2026 • Gambling Insider
+[Tennessee Federal Court Sides With Kalshi, Breaking From Federal Rulings in Nevada and Maryland](https://cryptocasinomedia.com/press-releases/tennessee-federal-court-sides-with-kalshi-breaking-from-federal-rulings-in-nev-2026/)
+sportsbook | Feb 11, 2026 • Gambling Insider
+[Tennessee Judge Casts Doubt on CFTC Authority Over Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/tennessee-judge-casts-doubt-on-cftc-authority-over-sports-prediction-markets-2026/)
+sportsbook | Aug 29, 2025 • SBC News
+[Why Tennessee has joined Department of Justice plea to fix illegal gambling tax crisis](https://cryptocasinomedia.com/press-releases/why-tennessee-has-joined-department-of-justice-plea-to-fix-illegal-gambling-ta-2025/)
+sportsbook | Jun 12, 2025 • iGaming Business
+[Tennessee sports betting handle up 15.4% in May from 2024](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-up-154-in-may-from-2024/)
+sportsbook | May 23, 2025 • iGaming Business
+[Tennessee sports betting gross handle rises 21.7% in April](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-gross-handle-rises-217-in-april-2025/)
+sportsbook | Apr 24, 2025 • iGaming Business
+[Tennessee sports betting handle rises to $548.6 million in March](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-rises-to-5486-million-in-march-2025/)
+sportsbook | Apr 18, 2025 • CasinoBeats
+[Tennessee Regulator Writes to CFTC Strongly Opposing Sports Events Prediction Markets](https://cryptocasinomedia.com/press-releases/tennessee-regulator-writes-to-cftc-strongly-opposing-sports-events-prediction-2025/)
+sportsbook | Mar 13, 2025 • iGaming Business
+[Tennessee sports betting spend falls again in February](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-spend-falls-again-in-february-2025/)
+sportsbook | Feb 12, 2025 • iGaming Business
+[Tennessee sports betting handle dips month-on-month in January](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-dips-month-on-month-in-january-2025/)
+[Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
+[JSON](https://cryptocasinomedia.com/local/tennessee/data.json) · [Markdown](https://cryptocasinomedia.com/local/tennessee/index.md)
 
 #### 12-Week Search Attention Trend — Tennessee
 
@@ -33,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Jun 21 – Jun 27, 2026 | 54 | 45 | +9 |
-| W2 | Jun 28 – Jul 4, 2026 | 55 | 48 | +7 |
-| W3 | Jul 5 – Jul 11, 2026 | 57 | 50 | +7 |
-| W4 | Jul 12 – Jul 18, 2026 | 58 | 49 | +9 |
-| W5 | Jul 19 – Jul 25, 2026 | 62 | 52 | +10 |
-| W6 | Jul 26 – Aug 1, 2026 | 58 | 51 | +7 |
-| W7 | Aug 2 – Aug 8, 2026 | 60 | 53 | +7 |
-| W8 | Aug 9 – Aug 15, 2026 | 65 | 54 | +11 |
-| W9 | Aug 16 – Aug 22, 2026 | 61 | 52 | +9 |
-| W10 | Aug 23 – Aug 29, 2026 | 64 | 55 | +9 |
-| W11 | Aug 30 – Sep 5, 2026 | 64 | 54 | +10 |
-| W12 | Sep 6 – Sep 12, 2026 | 65 | 56 | +9 |
+| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
+| W2 | Sep 27 – Oct 3, 2026 | 10 | 47 | -37 |
+| W3 | Oct 4 – Oct 10, 2026 | 35 | 49 | -14 |
+| W4 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
+| W5 | Oct 18 – Oct 24, 2026 | 30 | 42 | -12 |
+| W6 | Oct 25 – Oct 31, 2026 | 10 | 48 | -38 |
+| W7 | Nov 1 – Nov 7, 2026 | 40 | 45 | -5 |
+| W8 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
+| W9 | Nov 15 – Nov 21, 2026 | 10 | 47 | -37 |
+| W10 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
+| W11 | Nov 29 – Dec 5, 2026 | 53 | 57 | -4 |
+| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
 
-Over the 12-week observation cycle (June 21 to September 12, 2026), search attention for crypto casino terms in **Tennessee**increased from 54/100 in W1 to 65/100 in W12, averaging 60.2/100 (12-week high: 65, low: 54) against the national baseline (which moved from 45 to 56).
+Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Tennessee**increased from 10/100 in W1 to 72/100 in W12, averaging 25.0/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
 
-Data period: June 21 – September 12, 2026 | Last verified: September 17, 2026 | Source: Google Trends Public Dataset (BigQuery) via CryptoCasinoMedia Research
+Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Tennessee Markets (6 DMAs)
 
