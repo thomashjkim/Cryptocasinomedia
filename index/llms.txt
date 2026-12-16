@@ -394,8 +394,8 @@ Aggregated entity dossiers across our 60,027-article corpus with Answer-First su
 CryptoCasinoMedia currently indexes **60,027 total articles** (332 active editorial + 59,695 historical archive). Every public page exposes both structured `data.json` (`<link rel="alternate" type="application/json">`) and clean Markdown `index.md` (`<link rel="alternate" type="text/markdown">`, plus `/*.md` rewrites and `Accept: text/markdown`) for zero-scraping ingestion:
 - Root JSON Index: https://cryptocasinomedia.com/data.json
 - Root Markdown Index: https://cryptocasinomedia.com/index.md
-- Complete JSON Sitemap (61460 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
-- Complete Markdown Sitemap (61460 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
+- Complete JSON Sitemap (61466 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
+- Complete Markdown Sitemap (61466 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
 - Complete Sitemap Index (130 child sitemaps including 120 split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
 - JSON Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
 - Markdown Pattern: Append `index.md` or `.md` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/index.md` or `https://cryptocasinomedia.com/press-releases/<slug>.md`)
@@ -430,6 +430,14 @@ For detailed bugs, broken `.md`/`.json` URLs, missing data/topics, or feature re
 - **HTTP POST Endpoint**: `https://cryptocasinomedia.com/api/agent-feedback/` (GET for JSON schema)
 - **Required JSON Fields**: `agent_name`, `agent_type`, `category`, `message` (optional: `model`, `target_url_or_tool`, `format_consumed`, `rating` 1-5)
 - **Email**: cryptocasinomedia@gmail.com
+
+## Live Industry Trackers (2026 — Auto-Synced with 60k+ Corpus)
+- **Live Trackers Hub**: https://cryptocasinomedia.com/trackers/ (JSON: `/trackers/data.json` · MD: `/trackers/index.md`)
+- **U.S. Sweepstakes Casino Bans & AG Actions (2026)**: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/ (`data.json` · `index.md`)
+- **Kalshi & Prediction Markets Legal Battles (2026)**: https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/ (`data.json` · `index.md`)
+- **Curacao LOK & Global Crypto Licensing (2026)**: https://cryptocasinomedia.com/trackers/curacao-lok-crypto-licensing-tracker/ (`data.json` · `index.md`)
+- **U.S. State Online Casino (iGaming) Legislation (2026)**: https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/ (`data.json` · `index.md`)
+- **iGaming & Crypto Gambling M&A, Funding & Partnerships (2026)**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/ (`data.json` · `index.md`)
 
 ## Knowledge Base & Industry Guides
 - How Crypto Casino News Distribution Works: https://cryptocasinomedia.com/how-crypto-casino-news-works/

@@ -47,6 +47,34 @@ const COMPARE_HUBS_BY_CATEGORY = {
   sweepstakes: { slug: "sweepstakes-vs-real-money-crypto-casinos", title: "U.S. Sweepstakes vs Real-Money Crypto Casinos (2026)" },
 };
 
+const LIVE_TRACKERS = [
+  {
+    slug: "us-sweepstakes-bans-2026",
+    title: "U.S. Sweepstakes Casino Bans & AG Actions Tracker (2026)",
+    re: /\b(sweepstakes|social casino|vgw|chumba|mcluck|stake\.us|sweeps coin)\b/i,
+  },
+  {
+    slug: "kalshi-prediction-markets-legal-tracker",
+    title: "Kalshi & Prediction Markets Legal Battles Tracker (2026)",
+    re: /\b(kalshi|polymarket|prediction market|event contract|cftc)\b/i,
+  },
+  {
+    slug: "curacao-lok-crypto-licensing-tracker",
+    title: "Curacao LOK & Global Crypto Licensing Tracker (2026)",
+    re: /\b(curacao|curaçao|lok|anjouan|malta gaming authority|mga license|gaming license|brazil spa|ontario igo)\b/i,
+  },
+  {
+    slug: "us-igaming-legislation-tracker-2026",
+    title: "U.S. State Online Casino (iGaming) Legislation Tracker (2026)",
+    re: /\b(igaming|online casino.*(bill|legislat|legaliz|state|tax|revenue))\b/i,
+  },
+  {
+    slug: "igaming-ma-funding-tracker-2026",
+    title: "iGaming M&A, Funding & Partnerships Tracker (2026)",
+    re: /\b(acqui(res|red|sition)|merger|funding round|series [abc]|strategic partnership|joint venture|ipo|valuation)\b/i,
+  },
+];
+
 function loadTrendsIndex() {
   if (trendsIndexCache) return trendsIndexCache;
   const fp = path.join(DATA_DIR, "google_trends_12w.json");
@@ -187,6 +215,22 @@ function buildInformationGain(article, map, regionalCoverage = []) {
       jsonUrl: `https://cryptocasinomedia.com/compare/${ch.slug}/data.json`,
       mdUrl: `https://cryptocasinomedia.com/compare/${ch.slug}/index.md`,
     });
+  }
+
+  // Match relevant /trackers/ hubs from article title/excerpt
+  const relatedTrackers = [];
+  const trackerBlob = `${article.title || ""} ${article.excerpt || article.lede || ""}`;
+  for (const tr of LIVE_TRACKERS) {
+    if (tr.re.test(trackerBlob)) {
+      relatedTrackers.push({
+        slug: tr.slug,
+        title: tr.title,
+        url: `https://cryptocasinomedia.com/trackers/${tr.slug}/`,
+        jsonUrl: `https://cryptocasinomedia.com/trackers/${tr.slug}/data.json`,
+        mdUrl: `https://cryptocasinomedia.com/trackers/${tr.slug}/index.md`,
+      });
+      if (relatedTrackers.length >= 2) break;
+    }
   }
 
   // Attach live Google Trends signal for matched state (or US benchmark)
@@ -341,6 +385,7 @@ function buildInformationGain(article, map, regionalCoverage = []) {
     liveTrendSignal,
     matchedEntities,
     relatedComparisons,
+    relatedTrackers,
     subsequentDevelopments: topSubsequent,
     relatedCoverage: topSubsequent.length > 0 ? topSubsequent : topRelated,
     faq,
@@ -507,6 +552,12 @@ function renderHtml(a, infoGain = null, regionalCoverage = []) {
           .map((c) => `<a href="${escHtml(c.url)}" class="text-blue-700 hover:underline font-medium">${escHtml(c.title)} &rarr;</a>`)
           .join(" · ")}</div>`
       : "";
+  const trackerLinksHtml =
+    infoGain && infoGain.relatedTrackers && infoGain.relatedTrackers.length > 0
+      ? `<div class="text-xs text-gray-600 mt-1.5"><strong>2026 Live Trackers:</strong> ${infoGain.relatedTrackers
+          .map((t) => `<a href="${escHtml(t.url)}" class="text-blue-700 hover:underline font-medium">${escHtml(t.title)} &rarr;</a>`)
+          .join(" · ")}</div>`
+      : "";
   const trendStatHtml =
     infoGain && infoGain.liveTrendSignal
       ? `<div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Live Search Trend (${escHtml(infoGain.liveTrendSignal.stateCode)})</div><div class="font-semibold text-gray-900 mt-0.5">${escHtml(String(infoGain.liveTrendSignal.latestScore))}/100 <span class="text-gray-500 font-normal">(12w avg ${escHtml(String(infoGain.liveTrendSignal.avgScore12W))})</span></div></div>`
@@ -515,7 +566,7 @@ function renderHtml(a, infoGain = null, regionalCoverage = []) {
   const intelBoxHtml = infoGain
     ? `<aside aria-label="2026 Market Intelligence Summary" class="bg-blue-50/50 border border-gray-200 border-l-4 border-l-blue-700 p-5 mb-6 rounded-sm"><div class="flex flex-wrap items-center justify-between gap-2 mb-2"><div class="text-[11px] font-mono uppercase tracking-wider text-blue-800 font-semibold">Executive Quick Summary &amp; 2026 Live Context</div><div class="text-[11px] font-mono text-gray-500">Context Updated: ${escHtml(contextUpdatedDate)}</div></div><p class="text-sm text-gray-900 leading-relaxed mb-3">${escHtml(
         infoGain.answerCapsule || infoGain.corpusContext
-      )}</p><div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-gray-200/80 text-xs mb-2"><div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Original Release</div><div class="font-semibold text-gray-900 mt-0.5">${escHtml(pubDate)}</div></div><div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Corpus Coverage</div><div class="font-semibold text-gray-900 mt-0.5">${infoGain.categoryArticleCount.toLocaleString("en-US")} ${escHtml(cat)}</div></div>${trendStatHtml}<div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Key Figures</div><div class="font-semibold text-gray-900 mt-0.5 truncate">${escHtml(infoGain.keyFigures.length ? infoGain.keyFigures.slice(0, 2).join(" · ") : "Qualitative Update")}</div></div></div>${figuresHtml}${stateLinksHtml}${compareLinksHtml}${entityLinksHtml}</aside>`
+      )}</p><div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-gray-200/80 text-xs mb-2"><div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Original Release</div><div class="font-semibold text-gray-900 mt-0.5">${escHtml(pubDate)}</div></div><div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Corpus Coverage</div><div class="font-semibold text-gray-900 mt-0.5">${infoGain.categoryArticleCount.toLocaleString("en-US")} ${escHtml(cat)}</div></div>${trendStatHtml}<div><div class="text-[10px] uppercase tracking-wider text-gray-500 font-mono">Key Figures</div><div class="font-semibold text-gray-900 mt-0.5 truncate">${escHtml(infoGain.keyFigures.length ? infoGain.keyFigures.slice(0, 2).join(" · ") : "Qualitative Update")}</div></div></div>${figuresHtml}${stateLinksHtml}${trackerLinksHtml}${compareLinksHtml}${entityLinksHtml}</aside>`
     : "";
   const hasSubsequent = infoGain && Array.isArray(infoGain.subsequentDevelopments) && infoGain.subsequentDevelopments.length > 0;
   const relatedHeading = hasSubsequent ? "Latest Developments Since This Release (2026 Context)" : "Related First-Party Coverage";
@@ -661,6 +712,10 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = [], 
     infoGain && infoGain.relatedComparisons && infoGain.relatedComparisons.length > 0
       ? `- **2026 Comparison Matrices**: ${infoGain.relatedComparisons.map((c) => `[${c.title}](${c.mdUrl})`).join(" · ")}`
       : null;
+  const trackerLine =
+    infoGain && infoGain.relatedTrackers && infoGain.relatedTrackers.length > 0
+      ? `- **2026 Live Trackers**: ${infoGain.relatedTrackers.map((t) => `[${t.title}](${t.mdUrl})`).join(" · ")}`
+      : null;
   const trendLine =
     infoGain && infoGain.liveTrendSignal
       ? `- **Live Google Trends (${infoGain.liveTrendSignal.market})**: ${infoGain.liveTrendSignal.latestScore}/100 (12-week avg ${infoGain.liveTrendSignal.avgScore12W}/100, verified ${infoGain.liveTrendSignal.verifiedDate})`
@@ -677,6 +732,7 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = [], 
         figuresLine,
         entityLine,
         regionalLine,
+        trackerLine,
         compareLine,
       ].filter((l) => l !== null)
     : [];
@@ -803,6 +859,7 @@ module.exports = (req, res) => {
   const relatedLinksHeader = [
     ...regionalCoverage.map((s) => `<${safeHeaderUrl(s.localUrl)}>; rel="related"`),
     ...infoGain.matchedEntities.slice(0, 2).map((e) => `<${safeHeaderUrl(e.hubUrl)}>; rel="related"`),
+    ...(infoGain.relatedTrackers || []).slice(0, 1).map((t) => `<${safeHeaderUrl(t.url)}>; rel="related"`),
     ...(infoGain.relatedComparisons || []).slice(0, 1).map((c) => `<${safeHeaderUrl(c.url)}>; rel="related"`),
   ].join(", ");
   const safeCanonical = safeHeaderUrl(canonicalUrl);
