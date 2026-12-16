@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Retail at licensed racinos only; mobile unauthorized under Neb. Rev. Stat. § 9-1101)
 - **Sweepstakes**: Available (Standard promotional rules under Neb. Rev. Stat. § 28-1101)
 - **Regulator**: Nebraska Racing and Gaming Commission (NRGC) (Neb. Rev. Stat. § 9-1101 et seq.; Neb. Rev. Stat. § 28-1101)
-- **Matched Press Releases in 55,025-Article Corpus**: 74
+- **Matched Press Releases in 60,026-Article Corpus**: 76
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/nebraska/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/nebraska/)
 

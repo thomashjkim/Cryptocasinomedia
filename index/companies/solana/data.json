@@ -12,23 +12,23 @@
       "https://www.wikidata.org/wiki/Q106957364"
     ]
   },
-  "updatedAt": "2026-12-15T15:12:46Z",
-  "totalCorpusArticles": 55022,
-  "mentionCount": 604,
-  "corpusSharePct": 1.1,
+  "updatedAt": "2026-12-16T14:44:27Z",
+  "totalCorpusArticles": 60026,
+  "mentionCount": 649,
+  "corpusSharePct": 1.08,
   "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "2021-04-23",
+    "oldest": "2020-04-10",
     "latest": "2026-11-30"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 523
+      "count": 566
     },
     {
       "category": "sportsbook",
-      "count": 75
+      "count": 77
     },
     {
       "category": "crypto-casinos",
@@ -38,15 +38,15 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 68
+      "count": 85
     },
     {
       "quarter": "2026-Q3",
-      "count": 29
+      "count": 54
     },
     {
       "quarter": "2026-Q2",
-      "count": 15
+      "count": 17
     },
     {
       "quarter": "2026-Q1",
@@ -72,7 +72,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 347
+      "count": 348
     },
     {
       "source": "CryptoSlate",
@@ -83,22 +83,22 @@
       "count": 114
     },
     {
-      "source": "PR Newswire",
-      "count": 10
+      "source": "DailyCoin",
+      "count": 44
     },
     {
-      "source": "PR Newswire / Formation Securities LLC",
-      "count": 1
+      "source": "PR Newswire",
+      "count": 10
     }
   ],
   "faq": [
     {
       "question": "How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 604 unique news articles and press releases mentioning Solana (SOL) across its 55,022-article corpus (1.1% share), spanning 2021-04-23 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 649 unique news articles and press releases mentioning Solana (SOL) across its 60,026-article corpus (1.08% share), spanning 2020-04-10 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Solana (SOL)?",
-      "answer": "Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (523), sportsbook (75), crypto-casinos (6)."
+      "answer": "Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (566), sportsbook (77), crypto-casinos (6)."
     },
     {
       "question": "What is the latest indexed announcement involving Solana (SOL)?",
@@ -125,6 +125,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/solana-sol-suffers-its-worst-year-so-far-is-more-pain-ahead-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-sol-suffers-its-worst-year-so-far-is-more-pain-ahead-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-sol-suffers-its-worst-year-so-far-is-more-pain-ahead-2026/index.md"
+    },
+    {
+      "title": "Solana Playground Adds AI Agent for Smart Contract Developers",
+      "slug": "solana-playground-adds-ai-agent-for-smart-contract-developers-2026",
+      "publishedAt": "2026-11-27T11:37:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-playground-adds-ai-agent-for-smart-contract-developers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-playground-adds-ai-agent-for-smart-contract-developers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-playground-adds-ai-agent-for-smart-contract-developers-2026/index.md"
     },
     {
       "title": "Pump.fun Wants to Make Token Launches Fairer: Its New Fee Targets Block0 Buyers",
@@ -295,16 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/quantum-proofing-crypto-could-come-at-a-staggering-cost-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/quantum-proofing-crypto-could-come-at-a-staggering-cost-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/quantum-proofing-crypto-could-come-at-a-staggering-cost-2026/index.md"
-    },
-    {
-      "title": "Solana Is Planning Its Next Major Upgrades: Here’s What Changes",
-      "slug": "solana-is-planning-its-next-major-upgrades-heres-what-changes-2026",
-      "publishedAt": "2026-11-19T16:24:54Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/solana-is-planning-its-next-major-upgrades-heres-what-changes-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-is-planning-its-next-major-upgrades-heres-what-changes-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-is-planning-its-next-major-upgrades-heres-what-changes-2026/index.md"
     }
   ]
 }

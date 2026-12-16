@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under 230 ILCS 45/)
 - **Sweepstakes**: Available (Standard promotional rules under 720 ILCS 5/28-1)
 - **Regulator**: Illinois Gaming Board (IGB) (230 ILCS 45/ (Sports Wagering Act); 720 ILCS 5/28-1 et seq.)
-- **Matched Press Releases in 55,025-Article Corpus**: 372
+- **Matched Press Releases in 60,026-Article Corpus**: 375
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/illinois/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/illinois/)
 

@@ -12,10 +12,10 @@
       "https://www.wikidata.org/wiki/Q16998501"
     ]
   },
-  "updatedAt": "2026-12-15T15:12:46Z",
-  "totalCorpusArticles": 55022,
-  "mentionCount": 109,
-  "corpusSharePct": 0.2,
+  "updatedAt": "2026-12-16T14:44:27Z",
+  "totalCorpusArticles": 60026,
+  "mentionCount": 130,
+  "corpusSharePct": 0.22,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2017-10-11",
@@ -24,29 +24,29 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 78
+      "count": 96
     },
     {
       "category": "sportsbook",
-      "count": 22
+      "count": 24
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
     },
     {
       "category": "regulation",
       "count": 5
-    },
-    {
-      "category": "crypto-casinos",
-      "count": 4
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 17
+      "count": 18
     },
     {
       "quarter": "2026-Q3",
-      "count": 4
+      "count": 5
     },
     {
       "quarter": "2026-Q2",
@@ -76,7 +76,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 61
+      "count": 80
     },
     {
       "source": "CryptoSlate",
@@ -85,16 +85,20 @@
     {
       "source": "ZyCrypto",
       "count": 5
+    },
+    {
+      "source": "DailyCoin",
+      "count": 2
     }
   ],
   "faq": [
     {
       "question": "How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 109 unique news articles and press releases mentioning Kraken across its 55,022-article corpus (0.2% share), spanning 2017-10-11 through 2026-11-23."
+      "answer": "CryptoCasinoMedia tracks 130 unique news articles and press releases mentioning Kraken across its 60,026-article corpus (0.22% share), spanning 2017-10-11 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Kraken?",
-      "answer": "Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (78), sportsbook (22), regulation (5)."
+      "answer": "Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (96), sportsbook (24), crypto-casinos (5)."
     },
     {
       "question": "What is the latest indexed announcement involving Kraken?",
@@ -171,6 +175,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026/index.md"
+    },
+    {
+      "title": "Kraken Parent Payward Plans to Bring Hyperliquid Perps to US Traders",
+      "slug": "kraken-parent-payward-plans-to-bring-hyperliquid-perps-to-us-traders-2026",
+      "publishedAt": "2026-10-27T11:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-parent-payward-plans-to-bring-hyperliquid-perps-to-us-traders-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-parent-payward-plans-to-bring-hyperliquid-perps-to-us-traders-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-parent-payward-plans-to-bring-hyperliquid-perps-to-us-traders-2026/index.md"
     },
     {
       "title": "Kraken wants to be your bank, but who will protect your money?",
@@ -291,16 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/index.md"
-    },
-    {
-      "title": "Nasdaq deepens Kraken ties with proposed $100 million Payward investment",
-      "slug": "nasdaq-deepens-kraken-ties-with-proposed-100-million-payward-investment-2026",
-      "publishedAt": "2026-09-11T17:00:43Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/nasdaq-deepens-kraken-ties-with-proposed-100-million-payward-investment-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nasdaq-deepens-kraken-ties-with-proposed-100-million-payward-investment-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/nasdaq-deepens-kraken-ties-with-proposed-100-million-payward-investment-2026/index.md"
     }
   ]
 }

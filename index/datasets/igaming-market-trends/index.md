@@ -1,52 +1,40 @@
-# Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia
+# Monthly Crypto Casino & iGaming Market Trends
 
-- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-market-trends/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv
+- **Sample Size**: 60,026 unique B2B articles (updated 2026-12-16T14:44:07Z)
 
-> Monthly B2B publication velocity across 55,025 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.
-
-DATASET 01 · TIME SERIES
-
-## Monthly Crypto Casino & iGaming Market Trends
-
-Empirical monthly release breakdown from CryptoCasinoMedia's 55,025-article corpus (updated 2026-12-16).
-
-[JSON (data.json)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv)
-
-### Last 12 Months by Vertical
-
+## Last 12 Months by Vertical
 | Month | Total | Sportsbook | Crypto Casinos | Regulation | Payments | Sweepstakes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-01 | 1,077 | 461 | 250 | 258 | 90 | 18 |
-| 2026-02 | 1,442 | 573 | 267 | 278 | 284 | 38 |
-| 2026-03 | 1,459 | 580 | 300 | 278 | 282 | 19 |
-| 2026-04 | 1,241 | 487 | 265 | 266 | 208 | 15 |
+| 2026-01 | 1077 | 461 | 250 | 258 | 90 | 18 |
+| 2026-02 | 1442 | 573 | 267 | 278 | 284 | 38 |
+| 2026-03 | 1459 | 580 | 300 | 278 | 282 | 19 |
+| 2026-04 | 1241 | 487 | 265 | 266 | 208 | 15 |
 | 2026-05 | 892 | 369 | 226 | 232 | 47 | 17 |
-| 2026-06 | 996 | 499 | 185 | 245 | 55 | 12 |
-| 2026-07 | 1,025 | 486 | 210 | 260 | 58 | 10 |
-| 2026-08 | 1,065 | 516 | 189 | 257 | 78 | 22 |
-| 2026-09 | 1,879 | 627 | 279 | 292 | 667 | 9 |
-| 2026-10 | 1,985 | 639 | 269 | 274 | 778 | 25 |
-| 2026-11 | 3,510 | 805 | 715 | 576 | 1,377 | 24 |
-| 2026-12 | 51 | 14 | 16 | 0 | 17 | 0 |
+| 2026-06 | 1089 | 512 | 190 | 251 | 124 | 12 |
+| 2026-07 | 1205 | 515 | 220 | 264 | 195 | 10 |
+| 2026-08 | 1281 | 556 | 203 | 271 | 226 | 22 |
+| 2026-09 | 2082 | 668 | 299 | 302 | 799 | 9 |
+| 2026-10 | 2248 | 687 | 306 | 297 | 933 | 25 |
+| 2026-11 | 3774 | 850 | 760 | 608 | 1519 | 24 |
+| 2026-12 | 52 | 14 | 16 | 0 | 18 | 0 |
 
-### Top 15 Industry Topics Across All 55,025 Articles
-
+## Top 15 Topics
 | Topic | Tagged Articles |
 | --- | --- |
-| Market Intelligence | 28,915 |
-| Sportsbook | 20,131 |
-| Sports Betting | 19,713 |
-| Payments | 17,422 |
-| Settlement | 17,407 |
-| Crypto Infrastructure | 16,803 |
-| Crypto Casinos | 8,951 |
-| iGaming | 8,912 |
-| Compliance | 8,403 |
-| Regulation | 8,000 |
-| Licensing | 7,976 |
+| Market Intelligence | 29715 |
+| Payments | 21462 |
+| Settlement | 21447 |
+| Crypto Infrastructure | 20843 |
+| Sportsbook | 20713 |
+| Sports Betting | 20295 |
+| Crypto Casinos | 9170 |
+| iGaming | 9131 |
+| Compliance | 8563 |
+| Regulation | 8160 |
+| Licensing | 8136 |
 | Web3 Infrastructure | 606 |
 | Sweepstakes | 421 |
 | Social Gaming | 411 |

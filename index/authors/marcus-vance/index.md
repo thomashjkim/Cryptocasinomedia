@@ -30,7 +30,13 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (46560)
+### Articles & Coverage (46561)
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 16, 2026
+
+#### [KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)
+
+Today, KeyBank (NYSE: KEY) announced it ranked among the top 20 lenders nationally for total approved loans by the Small Business...
 
 sportsbook • Source: PR Newswire / Industry Newsroom • Dec 16, 2026
 

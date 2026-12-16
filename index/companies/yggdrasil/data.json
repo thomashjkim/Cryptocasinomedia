@@ -10,14 +10,14 @@
     "officialUrl": "https://www.yggdrasilgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-15T15:12:46Z",
-  "totalCorpusArticles": 55022,
-  "mentionCount": 109,
-  "corpusSharePct": 0.2,
+  "updatedAt": "2026-12-16T14:44:27Z",
+  "totalCorpusArticles": 60026,
+  "mentionCount": 110,
+  "corpusSharePct": 0.18,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2014-02-14",
-    "latest": "2026-09-11"
+    "latest": "2026-11-05"
   },
   "categoryBreakdown": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "category": "sportsbook",
-      "count": 19
+      "count": 20
     },
     {
       "category": "payments",
@@ -38,6 +38,10 @@
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
     {
       "quarter": "2026-Q3",
       "count": 1
@@ -65,10 +69,6 @@
     {
       "quarter": "2021-Q1",
       "count": 5
-    },
-    {
-      "quarter": "2020-Q4",
-      "count": 3
     }
   ],
   "topSources": [
@@ -96,18 +96,28 @@
   "faq": [
     {
       "question": "How frequently is Yggdrasil Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 109 unique news articles and press releases mentioning Yggdrasil Gaming across its 55,022-article corpus (0.2% share), spanning 2014-02-14 through 2026-09-11."
+      "answer": "CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning Yggdrasil Gaming across its 60,026-article corpus (0.18% share), spanning 2014-02-14 through 2026-11-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Yggdrasil Gaming?",
-      "answer": "Across indexed coverage, Yggdrasil Gaming (iGaming Slot Studio & Publishing Network) appears most heavily in crypto-casinos (58), regulation (29), sportsbook (19)."
+      "answer": "Across indexed coverage, Yggdrasil Gaming (iGaming Slot Studio & Publishing Network) appears most heavily in crypto-casinos (58), regulation (29), sportsbook (20)."
     },
     {
       "question": "What is the latest indexed announcement involving Yggdrasil Gaming?",
-      "answer": "The most recent indexed release (2026-09-11) is \"How Yggdrasil is rethinking the economics of game creation\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-05) is \"VeliGames adds 17 game providers in record quarter\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "VeliGames adds 17 game providers in record quarter",
+      "slug": "veligames-adds-17-game-providers-in-record-quarter-2026",
+      "publishedAt": "2026-11-05T08:32:44Z",
+      "category": "sportsbook",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/veligames-adds-17-game-providers-in-record-quarter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/veligames-adds-17-game-providers-in-record-quarter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/veligames-adds-17-game-providers-in-record-quarter-2026/index.md"
+    },
     {
       "title": "How Yggdrasil is rethinking the economics of game creation",
       "slug": "how-yggdrasil-is-rethinking-the-economics-of-game-creation-2026",
@@ -297,16 +307,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/yggdrasil-partners-with-aristocrat-interactive-for-us-and-ontario-expansion-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/yggdrasil-partners-with-aristocrat-interactive-for-us-and-ontario-expansion-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/yggdrasil-partners-with-aristocrat-interactive-for-us-and-ontario-expansion-2025/index.md"
-    },
-    {
-      "title": "Jose Simon Kadala appointed as Yggdrasil CCO",
-      "slug": "jose-simon-kadala-appointed-as-yggdrasil-cco-2025",
-      "publishedAt": "2025-01-14T09:00:00Z",
-      "category": "crypto-casinos",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/jose-simon-kadala-appointed-as-yggdrasil-cco-2025/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jose-simon-kadala-appointed-as-yggdrasil-cco-2025/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/jose-simon-kadala-appointed-as-yggdrasil-cco-2025/index.md"
     }
   ]
 }

@@ -12,9 +12,9 @@
       "https://www.wikidata.org/wiki/Q52796241"
     ]
   },
-  "updatedAt": "2026-12-15T15:12:46Z",
-  "totalCorpusArticles": 55022,
-  "mentionCount": 746,
+  "updatedAt": "2026-12-16T14:44:27Z",
+  "totalCorpusArticles": 60026,
+  "mentionCount": 814,
   "corpusSharePct": 1.36,
   "primaryCategory": "payments",
   "dateRange": {
@@ -24,33 +24,33 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 593
+      "count": 636
     },
     {
       "category": "crypto-casinos",
-      "count": 81
+      "count": 92
     },
     {
       "category": "sportsbook",
-      "count": 57
+      "count": 68
     },
     {
       "category": "regulation",
-      "count": 15
+      "count": 18
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 38
+      "count": 56
     },
     {
       "quarter": "2026-Q3",
-      "count": 19
+      "count": 41
     },
     {
       "quarter": "2026-Q2",
-      "count": 16
+      "count": 17
     },
     {
       "quarter": "2026-Q1",
@@ -76,7 +76,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 367
+      "count": 394
     },
     {
       "source": "ZyCrypto",
@@ -85,16 +85,20 @@
     {
       "source": "CryptoSlate",
       "count": 143
+    },
+    {
+      "source": "DailyCoin",
+      "count": 41
     }
   ],
   "faq": [
     {
       "question": "How frequently is Cardano (ADA) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 746 unique news articles and press releases mentioning Cardano (ADA) across its 55,022-article corpus (1.36% share), spanning 2018-07-13 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 814 unique news articles and press releases mentioning Cardano (ADA) across its 60,026-article corpus (1.36% share), spanning 2018-07-13 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Cardano (ADA)?",
-      "answer": "Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (593), crypto-casinos (81), sportsbook (57)."
+      "answer": "Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (636), crypto-casinos (92), sportsbook (68)."
     },
     {
       "question": "What is the latest indexed announcement involving Cardano (ADA)?",
@@ -183,6 +187,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/index.md"
     },
     {
+      "title": "Cardano Hits 57.6% Staking Bid While Price Compresses",
+      "slug": "cardano-hits-576-staking-bid-while-price-compresses-2026",
+      "publishedAt": "2026-11-12T15:30:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/cardano-hits-576-staking-bid-while-price-compresses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-hits-576-staking-bid-while-price-compresses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-hits-576-staking-bid-while-price-compresses-2026/index.md"
+    },
+    {
       "title": "Important Cardano News and ADA Price Update: November 12",
       "slug": "important-cardano-news-and-ada-price-update-november-12-2026",
       "publishedAt": "2026-11-12T07:52:44Z",
@@ -213,6 +227,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-ada-vs-solana-sol-3-ais-analyze-which-will-perform-better-in-q4-2026/index.md"
     },
     {
+      "title": "This Cardano Sweep Area Puts ADA Reversal In Motion",
+      "slug": "this-cardano-sweep-area-puts-ada-reversal-in-motion-2026",
+      "publishedAt": "2026-11-10T07:13:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/this-cardano-sweep-area-puts-ada-reversal-in-motion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/this-cardano-sweep-area-puts-ada-reversal-in-motion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/this-cardano-sweep-area-puts-ada-reversal-in-motion-2026/index.md"
+    },
+    {
       "title": "Leios scaling threatens Cardano stability unless fast path passes",
       "slug": "leios-scaling-threatens-cardano-stability-unless-fast-path-passes-2026",
       "publishedAt": "2026-11-09T21:20:04Z",
@@ -233,6 +257,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-6-eth-xrp-ada-bnb-and-hype-2026/index.md"
     },
     {
+      "title": "Cardano Eyes 2,000% Replay From Current Base",
+      "slug": "cardano-eyes-2000-replay-from-current-base-2026",
+      "publishedAt": "2026-11-04T20:29:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/cardano-eyes-2000-replay-from-current-base-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-eyes-2000-replay-from-current-base-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-eyes-2000-replay-from-current-base-2026/index.md"
+    },
+    {
       "title": "Cardano’s 2027 budget proposal would let funding stewards seek grants too",
       "slug": "cardanos-2027-budget-proposal-would-let-funding-stewards-seek-grants-too-2026",
       "publishedAt": "2026-11-02T00:20:43Z",
@@ -241,6 +275,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/cardanos-2027-budget-proposal-would-let-funding-stewards-seek-grants-too-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardanos-2027-budget-proposal-would-let-funding-stewards-seek-grants-too-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/cardanos-2027-budget-proposal-would-let-funding-stewards-seek-grants-too-2026/index.md"
+    },
+    {
+      "title": "Cardano Foundation Joins Swiss CMTA. ADA Tests $0.20",
+      "slug": "cardano-foundation-joins-swiss-cmta-ada-tests-020-2026",
+      "publishedAt": "2026-10-31T08:16:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/cardano-foundation-joins-swiss-cmta-ada-tests-020-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-foundation-joins-swiss-cmta-ada-tests-020-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-foundation-joins-swiss-cmta-ada-tests-020-2026/index.md"
     },
     {
       "title": "Crypto Price Analysis Oct-30: ETH, XRP, ADA, BNB, and HYPE",
@@ -253,54 +297,14 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-30-eth-xrp-ada-bnb-and-hype-2026/index.md"
     },
     {
-      "title": "Pi Network (PI) vs. Cardano (ADA): 3 AIs Predict Which Could Perform Better in Q4",
-      "slug": "pi-network-pi-vs-cardano-ada-3-ais-predict-which-could-perform-better-in-q4-2026",
-      "publishedAt": "2026-10-29T07:00:46Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/pi-network-pi-vs-cardano-ada-3-ais-predict-which-could-perform-better-in-q4-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pi-network-pi-vs-cardano-ada-3-ais-predict-which-could-perform-better-in-q4-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/pi-network-pi-vs-cardano-ada-3-ais-predict-which-could-perform-better-in-q4-2026/index.md"
-    },
-    {
-      "title": "Cardano moves closer to 15x scaling breakthrough as developers merge key Leios code",
-      "slug": "cardano-moves-closer-to-15x-scaling-breakthrough-as-developers-merge-key-leios-2026",
-      "publishedAt": "2026-10-26T10:50:33Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/cardano-moves-closer-to-15x-scaling-breakthrough-as-developers-merge-key-leios-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-moves-closer-to-15x-scaling-breakthrough-as-developers-merge-key-leios-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-moves-closer-to-15x-scaling-breakthrough-as-developers-merge-key-leios-2026/index.md"
-    },
-    {
-      "title": "Crypto Price Analysis Oct-23: ETH, XRP, ADA, BNB, and HYPE",
-      "slug": "crypto-price-analysis-oct-23-eth-xrp-ada-bnb-and-hype-2026",
-      "publishedAt": "2026-10-23T13:27:19Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-23-eth-xrp-ada-bnb-and-hype-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-23-eth-xrp-ada-bnb-and-hype-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-oct-23-eth-xrp-ada-bnb-and-hype-2026/index.md"
-    },
-    {
-      "title": "Important Cardano News and ADA Price Update: October 21",
-      "slug": "important-cardano-news-and-ada-price-update-october-21-2026",
-      "publishedAt": "2026-10-21T17:34:14Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-october-21-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-october-21-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-october-21-2026/index.md"
-    },
-    {
-      "title": "Cardano Whales Stay Quiet as ADA’s Chart Flashes a Sell Signal",
-      "slug": "cardano-whales-stay-quiet-as-adas-chart-flashes-a-sell-signal-2026",
-      "publishedAt": "2026-10-21T11:05:28Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/cardano-whales-stay-quiet-as-adas-chart-flashes-a-sell-signal-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-whales-stay-quiet-as-adas-chart-flashes-a-sell-signal-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-whales-stay-quiet-as-adas-chart-flashes-a-sell-signal-2026/index.md"
+      "title": "Cardano’s Midnight Just Plugged Into Ethereum",
+      "slug": "cardanos-midnight-just-plugged-into-ethereum-2026",
+      "publishedAt": "2026-10-29T20:35:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/cardanos-midnight-just-plugged-into-ethereum-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardanos-midnight-just-plugged-into-ethereum-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardanos-midnight-just-plugged-into-ethereum-2026/index.md"
     }
   ]
 }

@@ -12,10 +12,10 @@
       "https://www.wikidata.org/wiki/Q16203966"
     ]
   },
-  "updatedAt": "2026-12-15T15:12:46Z",
-  "totalCorpusArticles": 55022,
-  "mentionCount": 1302,
-  "corpusSharePct": 2.37,
+  "updatedAt": "2026-12-16T14:44:27Z",
+  "totalCorpusArticles": 60026,
+  "mentionCount": 1835,
+  "corpusSharePct": 3.06,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-03-06",
@@ -24,33 +24,33 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 968
+      "count": 1366
     },
     {
       "category": "sportsbook",
-      "count": 145
+      "count": 208
     },
     {
       "category": "crypto-casinos",
-      "count": 121
+      "count": 161
     },
     {
       "category": "regulation",
-      "count": 68
+      "count": 100
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 233
+      "count": 382
     },
     {
       "quarter": "2026-Q3",
-      "count": 100
+      "count": 259
     },
     {
       "quarter": "2026-Q2",
-      "count": 44
+      "count": 77
     },
     {
       "quarter": "2026-Q1",
@@ -76,7 +76,11 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 839
+      "count": 1031
+    },
+    {
+      "source": "DailyCoin",
+      "count": 341
     },
     {
       "source": "ZyCrypto",
@@ -89,20 +93,16 @@
     {
       "source": "PR Newswire",
       "count": 5
-    },
-    {
-      "source": "CryptoNews",
-      "count": 2
     }
   ],
   "faq": [
     {
       "question": "How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 1,302 unique news articles and press releases mentioning Ripple (XRP) across its 55,022-article corpus (2.37% share), spanning 2018-03-06 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 1,835 unique news articles and press releases mentioning Ripple (XRP) across its 60,026-article corpus (3.06% share), spanning 2018-03-06 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ripple (XRP)?",
-      "answer": "Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (968), sportsbook (145), crypto-casinos (121)."
+      "answer": "Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (1,366), sportsbook (208), crypto-casinos (161)."
     },
     {
       "question": "What is the latest indexed announcement involving Ripple (XRP)?",
@@ -119,6 +119,46 @@
       "url": "https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/index.md"
+    },
+    {
+      "title": "XRP’s Price Carries On Sliding: Wall Street Inflows Dip",
+      "slug": "xrps-price-carries-on-sliding-wall-street-inflows-dip-2026",
+      "publishedAt": "2026-11-30T20:09:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrps-price-carries-on-sliding-wall-street-inflows-dip-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrps-price-carries-on-sliding-wall-street-inflows-dip-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrps-price-carries-on-sliding-wall-street-inflows-dip-2026/index.md"
+    },
+    {
+      "title": "XRP’s $1 Bounce Keeps Failing: Sellers Defend The Line",
+      "slug": "xrps-1-bounce-keeps-failing-sellers-defend-the-line-2026",
+      "publishedAt": "2026-11-30T15:59:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrps-1-bounce-keeps-failing-sellers-defend-the-line-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrps-1-bounce-keeps-failing-sellers-defend-the-line-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrps-1-bounce-keeps-failing-sellers-defend-the-line-2026/index.md"
+    },
+    {
+      "title": "ETF Collateral Reaches $25M XRP in Schwab Filing",
+      "slug": "etf-collateral-reaches-25m-xrp-in-schwab-filing-2026",
+      "publishedAt": "2026-11-30T14:20:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/etf-collateral-reaches-25m-xrp-in-schwab-filing-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/etf-collateral-reaches-25m-xrp-in-schwab-filing-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/etf-collateral-reaches-25m-xrp-in-schwab-filing-2026/index.md"
+    },
+    {
+      "title": "XRP Leverage Dips; Rebound Needs Confirmation",
+      "slug": "xrp-leverage-dips-rebound-needs-confirmation-2026",
+      "publishedAt": "2026-11-30T13:35:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-leverage-dips-rebound-needs-confirmation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-leverage-dips-rebound-needs-confirmation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-leverage-dips-rebound-needs-confirmation-2026/index.md"
     },
     {
       "title": "Will Flare’s FXRP update change how holders get their XRP back?",
@@ -171,6 +211,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-etfs-defy-bearish-trend-as-investor-demand-rebounds-2026/index.md"
     },
     {
+      "title": "XRP Lending Nearly Activated After Voting Breakthrough",
+      "slug": "xrp-lending-nearly-activated-after-voting-breakthrough-2026",
+      "publishedAt": "2026-11-28T17:45:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-lending-nearly-activated-after-voting-breakthrough-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-lending-nearly-activated-after-voting-breakthrough-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-lending-nearly-activated-after-voting-breakthrough-2026/index.md"
+    },
+    {
       "title": "XRP Ledger Just Got Its Missing Piece, but XRP Still Trades Like BTC’s Sidekick: Deaton",
       "slug": "xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026",
       "publishedAt": "2026-11-28T13:31:29Z",
@@ -179,6 +229,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026/index.md"
+    },
+    {
+      "title": "$7 XRP? Analysts Monitor Tape For Violent Move",
+      "slug": "7-xrp-analysts-monitor-tape-for-violent-move-2026",
+      "publishedAt": "2026-11-28T12:26:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/7-xrp-analysts-monitor-tape-for-violent-move-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/7-xrp-analysts-monitor-tape-for-violent-move-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/7-xrp-analysts-monitor-tape-for-violent-move-2026/index.md"
     },
     {
       "title": "This Trader Just Told XRP Holders to Stop Trusting Chart-Only Bears",
@@ -191,6 +251,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/this-trader-just-told-xrp-holders-to-stop-trusting-chart-only-bears-2026/index.md"
     },
     {
+      "title": "Ripple CTO Reminds: XRP’s Got No Coercive Mechanism",
+      "slug": "ripple-cto-reminds-xrps-got-no-coercive-mechanism-2026",
+      "publishedAt": "2026-11-28T02:20:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-cto-reminds-xrps-got-no-coercive-mechanism-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-cto-reminds-xrps-got-no-coercive-mechanism-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-cto-reminds-xrps-got-no-coercive-mechanism-2026/index.md"
+    },
+    {
       "title": "XRP holders face a choice between earning more yield and getting their tokens back",
       "slug": "xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026",
       "publishedAt": "2026-11-27T20:30:25Z",
@@ -199,6 +269,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026/index.md"
+    },
+    {
+      "title": "Analyst: Ripple’s Growth Doesn’t Guarantee $10 XRP",
+      "slug": "analyst-ripples-growth-doesnt-guarantee-10-xrp-2026",
+      "publishedAt": "2026-11-27T15:07:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/analyst-ripples-growth-doesnt-guarantee-10-xrp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/analyst-ripples-growth-doesnt-guarantee-10-xrp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/analyst-ripples-growth-doesnt-guarantee-10-xrp-2026/index.md"
     },
     {
       "title": "Crypto Price Analysis Nov-27: ETH, XRP, ADA, BNB, and HYPE",
@@ -229,86 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/index.md"
-    },
-    {
-      "title": "XRP sellers could lose an extra $3,146 on a large trade if five accounts pull their buy orders",
-      "slug": "xrp-sellers-could-lose-an-extra-3146-on-a-large-trade-if-five-accounts-pull-th-2026",
-      "publishedAt": "2026-11-26T23:10:43Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/xrp-sellers-could-lose-an-extra-3146-on-a-large-trade-if-five-accounts-pull-th-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-sellers-could-lose-an-extra-3146-on-a-large-trade-if-five-accounts-pull-th-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-sellers-could-lose-an-extra-3146-on-a-large-trade-if-five-accounts-pull-th-2026/index.md"
-    },
-    {
-      "title": "Ripple Price Analysis: Can XRP Break Above $1.00 as a Bullish Reversal Pattern Forms?",
-      "slug": "ripple-price-analysis-can-xrp-break-above-100-as-a-bullish-reversal-pattern-fo-2026",
-      "publishedAt": "2026-11-26T16:58:33Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/ripple-price-analysis-can-xrp-break-above-100-as-a-bullish-reversal-pattern-fo-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-price-analysis-can-xrp-break-above-100-as-a-bullish-reversal-pattern-fo-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-price-analysis-can-xrp-break-above-100-as-a-bullish-reversal-pattern-fo-2026/index.md"
-    },
-    {
-      "title": "Important Ripple News and XRP Price Update: November 26",
-      "slug": "important-ripple-news-and-xrp-price-update-november-26-2026",
-      "publishedAt": "2026-11-26T12:27:55Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-november-26-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-november-26-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-november-26-2026/index.md"
-    },
-    {
-      "title": "Ripple’s latest banking partnership opens another route to XRP adoption in Turkey",
-      "slug": "ripples-latest-banking-partnership-opens-another-route-to-xrp-adoption-in-turk-2026",
-      "publishedAt": "2026-11-25T20:10:29Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/ripples-latest-banking-partnership-opens-another-route-to-xrp-adoption-in-turk-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-latest-banking-partnership-opens-another-route-to-xrp-adoption-in-turk-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-latest-banking-partnership-opens-another-route-to-xrp-adoption-in-turk-2026/index.md"
-    },
-    {
-      "title": "Ripple (XRP) Gains Another Banking Foothold in Türkiye",
-      "slug": "ripple-xrp-gains-another-banking-foothold-in-trkiye-2026",
-      "publishedAt": "2026-11-25T12:05:50Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/ripple-xrp-gains-another-banking-foothold-in-trkiye-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-gains-another-banking-foothold-in-trkiye-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-gains-another-banking-foothold-in-trkiye-2026/index.md"
-    },
-    {
-      "title": "4.61 Billion XRP Hit Exchanges in 30 Days, But Inflows Are Slowing",
-      "slug": "461-billion-xrp-hit-exchanges-in-30-days-but-inflows-are-slowing-2026",
-      "publishedAt": "2026-11-25T08:59:46Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/461-billion-xrp-hit-exchanges-in-30-days-but-inflows-are-slowing-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/461-billion-xrp-hit-exchanges-in-30-days-but-inflows-are-slowing-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/461-billion-xrp-hit-exchanges-in-30-days-but-inflows-are-slowing-2026/index.md"
-    },
-    {
-      "title": "Ripple (XRP) Loses $1 Again: More Pain Ahead or Ready to Rebound?",
-      "slug": "ripple-xrp-loses-1-again-more-pain-ahead-or-ready-to-rebound-2026",
-      "publishedAt": "2026-11-25T05:02:08Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/ripple-xrp-loses-1-again-more-pain-ahead-or-ready-to-rebound-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-loses-1-again-more-pain-ahead-or-ready-to-rebound-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-loses-1-again-more-pain-ahead-or-ready-to-rebound-2026/index.md"
-    },
-    {
-      "title": "XRP’s shrinking exchange supply may be telling investors the wrong story",
-      "slug": "xrps-shrinking-exchange-supply-may-be-telling-investors-the-wrong-story-2026",
-      "publishedAt": "2026-11-25T01:20:03Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/xrps-shrinking-exchange-supply-may-be-telling-investors-the-wrong-story-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrps-shrinking-exchange-supply-may-be-telling-investors-the-wrong-story-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrps-shrinking-exchange-supply-may-be-telling-investors-the-wrong-story-2026/index.md"
     }
   ]
 }

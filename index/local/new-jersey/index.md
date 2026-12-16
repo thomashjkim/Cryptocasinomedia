@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Regulated (Mobile & Retail under N.J.S.A. 5:12A-1 et seq.)
 - **Sweepstakes**: Restricted / High Scrutiny (DGE regulatory oversight; licensed real-money operators compete directly)
 - **Regulator**: New Jersey Division of Gaming Enforcement (DGE) & Casino Control Commission (N.J.S.A. 5:12-1 et seq.; N.J.S.A. 5:12A-1 et seq.; N.J.S.A. 56:8-1 (CFA))
-- **Matched Press Releases in 55,025-Article Corpus**: 942
+- **Matched Press Releases in 60,026-Article Corpus**: 946
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/new-jersey/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/new-jersey/)
 

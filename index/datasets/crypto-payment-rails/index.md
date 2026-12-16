@@ -1,27 +1,17 @@
-# Crypto Casino Payment Rails & Stablecoin Adoption Benchmark (2026) — CryptoCasinoMedia
+# Crypto Payment Rails & Stablecoin Adoption (2026)
 
-- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv
+- **Sample Size**: 60,026 indexed B2B articles (updated 2026-12-16T14:44:07Z)
 
-> Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 55,025 B2B articles.
-
-DATASET 03 · PAYMENTS & SETTLEMENT
-
-## Crypto Payment Rails & Stablecoin Adoption (2026)
-
-Observed keyword and technology mention rates across all 55,025 indexed articles and the Payments vertical.
-
-[JSON (data.json)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv)
-
-| Payment Rail / Technology | All-Corpus Mentions | All-Corpus Share (%) | Payments Vertical Mentions | Payments Vertical Share (%) |
+| Payment Rail | All Mentions | All Share (%) | Payments Mentions | Payments Share (%) |
 | --- | --- | --- | --- | --- |
-| Bitcoin / BTC | 7,935 | 14.42% | 6,662 | 38.12% |
-| Stablecoins (USDC / USDT) | 1,629 | 2.96% | 1,383 | 7.91% |
-| Ethereum / ETH | 3,554 | 6.46% | 3,032 | 17.35% |
-| Solana / SOL | 943 | 1.71% | 781 | 4.47% |
-| Layer-2 / Rollups | 723 | 1.31% | 511 | 2.92% |
-| Fast Withdrawals / Instant Payout | 20 | 0.04% | 13 | 0.07% |
-| KYC / AML / Compliance | 625 | 1.14% | 221 | 1.26% |
-| Fiat / Open Banking / Cards | 593 | 1.08% | 457 | 2.61% |
+| Bitcoin / BTC | 10405 | 17.33% | 8850 | 41.13% |
+| Stablecoins (USDC / USDT) | 1945 | 3.24% | 1658 | 7.71% |
+| Ethereum / ETH | 4331 | 7.22% | 3726 | 17.32% |
+| Solana / SOL | 1016 | 1.69% | 844 | 3.92% |
+| Layer-2 / Rollups | 783 | 1.3% | 564 | 2.62% |
+| Fast Withdrawals / Instant Payout | 22 | 0.04% | 15 | 0.07% |
+| KYC / AML / Compliance | 670 | 1.12% | 256 | 1.19% |
+| Fiat / Open Banking / Cards | 772 | 1.29% | 600 | 2.79% |

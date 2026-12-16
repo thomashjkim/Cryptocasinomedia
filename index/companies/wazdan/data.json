@@ -10,22 +10,22 @@
     "officialUrl": "https://wazdan.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-15T15:12:46Z",
-  "totalCorpusArticles": 55022,
-  "mentionCount": 30,
+  "updatedAt": "2026-12-16T14:44:27Z",
+  "totalCorpusArticles": 60026,
+  "mentionCount": 33,
   "corpusSharePct": 0.05,
-  "primaryCategory": "regulation",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2016-04-15",
-    "latest": "2026-03-27"
+    "latest": "2026-11-11"
   },
   "categoryBreakdown": [
     {
-      "category": "regulation",
-      "count": 10
+      "category": "crypto-casinos",
+      "count": 13
     },
     {
-      "category": "crypto-casinos",
+      "category": "regulation",
       "count": 10
     },
     {
@@ -38,6 +38,10 @@
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
     {
       "quarter": "2026-Q1",
       "count": 5
@@ -65,10 +69,6 @@
     {
       "quarter": "2020-Q2",
       "count": 4
-    },
-    {
-      "quarter": "2020-Q1",
-      "count": 2
     }
   ],
   "topSources": [
@@ -79,6 +79,10 @@
     {
       "source": "iGamingFuture",
       "count": 10
+    },
+    {
+      "source": "European Gaming",
+      "count": 3
     },
     {
       "source": "Gambling Insider",
@@ -92,18 +96,48 @@
   "faq": [
     {
       "question": "How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Wazdan across its 55,022-article corpus (0.05% share), spanning 2016-04-15 through 2026-03-27."
+      "answer": "CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Wazdan across its 60,026-article corpus (0.05% share), spanning 2016-04-15 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Wazdan?",
-      "answer": "Across indexed coverage, Wazdan (iGaming Slot & Engagement Mechanics Provider) appears most heavily in regulation (10), crypto-casinos (10), sportsbook (9)."
+      "answer": "Across indexed coverage, Wazdan (iGaming Slot & Engagement Mechanics Provider) appears most heavily in crypto-casinos (13), regulation (10), sportsbook (9)."
     },
     {
       "question": "What is the latest indexed announcement involving Wazdan?",
-      "answer": "The most recent indexed release (2026-03-27) is \"win2day Adds Wazdan Titles in Austrian iGaming\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-11) is \"Wazdan launches 25 Magic Plums built around its Hold the Jackpot bonus round\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Wazdan launches 25 Magic Plums built around its Hold the Jackpot bonus round",
+      "slug": "wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026",
+      "publishedAt": "2026-11-11T10:06:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026/index.md"
+    },
+    {
+      "title": "Wazdan enters Finland through Veikkaus partnership",
+      "slug": "wazdan-enters-finland-through-veikkaus-partnership-2026",
+      "publishedAt": "2026-11-04T09:30:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wazdan-enters-finland-through-veikkaus-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wazdan-enters-finland-through-veikkaus-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wazdan-enters-finland-through-veikkaus-partnership-2026/index.md"
+    },
+    {
+      "title": "Wazdan CCO Andrzej Hyla named iGaming Leader of the Year at EiGE Awards 2026",
+      "slug": "wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026",
+      "publishedAt": "2026-11-02T11:37:43Z",
+      "category": "crypto-casinos",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026/index.md"
+    },
     {
       "title": "win2day Adds Wazdan Titles in Austrian iGaming",
       "slug": "win2day-adds-wazdan-titles-in-austrian-igaming-2026",
@@ -273,36 +307,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/index.md"
-    },
-    {
-      "title": "Caesars grows online casino offerings in Pennsylvania with Wazdan",
-      "slug": "caesars-grows-online-casino-offerings-in-pennsylvania-with-wazdan-2024",
-      "publishedAt": "2024-10-24T11:00:00Z",
-      "category": "sportsbook",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/caesars-grows-online-casino-offerings-in-pennsylvania-with-wazdan-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/caesars-grows-online-casino-offerings-in-pennsylvania-with-wazdan-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/caesars-grows-online-casino-offerings-in-pennsylvania-with-wazdan-2024/index.md"
-    },
-    {
-      "title": "Izabela Słodkowska-Popiel: Wazdan exploring new horizons in Latin America",
-      "slug": "izabela-sodkowska-popiel-wazdan-exploring-new-horizons-in-latin-america-2024",
-      "publishedAt": "2024-10-24T09:00:00Z",
-      "category": "payments",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/izabela-sodkowska-popiel-wazdan-exploring-new-horizons-in-latin-america-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/izabela-sodkowska-popiel-wazdan-exploring-new-horizons-in-latin-america-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/izabela-sodkowska-popiel-wazdan-exploring-new-horizons-in-latin-america-2024/index.md"
-    },
-    {
-      "title": "Slot Selection: Red Tiger, SG Digital, Wazdan and Yggdrasil",
-      "slug": "slot-selection-red-tiger-sg-digital-wazdan-and-yggdrasil-2021",
-      "publishedAt": "2021-02-12T16:25:48Z",
-      "category": "crypto-casinos",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/slot-selection-red-tiger-sg-digital-wazdan-and-yggdrasil-2021/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slot-selection-red-tiger-sg-digital-wazdan-and-yggdrasil-2021/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/slot-selection-red-tiger-sg-digital-wazdan-and-yggdrasil-2021/index.md"
     }
   ]
 }

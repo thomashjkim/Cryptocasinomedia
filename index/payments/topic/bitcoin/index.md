@@ -28,24 +28,24 @@ Sort By Newest
 01
 payments | Dec 16, 2026• PR Newswire / Industry Newsroom
 
-#### [Royal Bank of Canada completes acquisition of Yarra Capital Management](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/)
+#### [KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)
 
 02
 payments | Dec 16, 2026• PR Newswire / Industry Newsroom
 
-#### [Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions](https://cryptocasinomedia.com/press-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-commu-2026/)
+#### [Royal Bank of Canada completes acquisition of Yarra Capital Management](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/)
 
 03
-payments | Dec 15, 2026• PR Newswire / Industry Newsroom
+payments | Dec 16, 2026• PR Newswire / Industry Newsroom
 
-#### [Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
+#### [Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions](https://cryptocasinomedia.com/press-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-commu-2026/)
 
 04
 payments | Dec 15, 2026• PR Newswire / Industry Newsroom
 
-#### [Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.](https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/)
+#### [Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
 
 05
 payments | Dec 15, 2026• PR Newswire / Industry Newsroom
 
-#### [RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank](https://cryptocasinomedia.com/press-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026/)
+#### [Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.](https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/)

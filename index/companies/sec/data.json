@@ -12,41 +12,41 @@
       "https://www.wikidata.org/wiki/Q953944"
     ]
   },
-  "updatedAt": "2026-12-15T15:12:46Z",
-  "totalCorpusArticles": 55022,
-  "mentionCount": 604,
-  "corpusSharePct": 1.1,
+  "updatedAt": "2026-12-16T14:44:27Z",
+  "totalCorpusArticles": 60026,
+  "mentionCount": 668,
+  "corpusSharePct": 1.11,
   "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "2018-03-07",
+    "oldest": "2017-03-17",
     "latest": "2026-11-29"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 468
-    },
-    {
-      "category": "sportsbook",
-      "count": 70
+      "count": 517
     },
     {
       "category": "regulation",
-      "count": 59
+      "count": 72
+    },
+    {
+      "category": "sportsbook",
+      "count": 71
     },
     {
       "category": "crypto-casinos",
-      "count": 7
+      "count": 8
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 26
+      "count": 31
     },
     {
       "quarter": "2026-Q3",
-      "count": 14
+      "count": 18
     },
     {
       "quarter": "2026-Q2",
@@ -76,7 +76,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 345
+      "count": 400
     },
     {
       "source": "CryptoSlate",
@@ -87,22 +87,22 @@
       "count": 43
     },
     {
-      "source": "PR Newswire",
-      "count": 2
+      "source": "DailyCoin",
+      "count": 9
     },
     {
-      "source": "Focus Gaming News",
-      "count": 1
+      "source": "PR Newswire",
+      "count": 2
     }
   ],
   "faq": [
     {
       "question": "How frequently is U.S. SEC covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 604 unique news articles and press releases mentioning U.S. SEC across its 55,022-article corpus (1.1% share), spanning 2018-03-07 through 2026-11-29."
+      "answer": "CryptoCasinoMedia tracks 668 unique news articles and press releases mentioning U.S. SEC across its 60,026-article corpus (1.11% share), spanning 2017-03-17 through 2026-11-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with U.S. SEC?",
-      "answer": "Across indexed coverage, U.S. SEC (US Securities & Digital Asset Regulator) appears most heavily in payments (468), sportsbook (70), regulation (59)."
+      "answer": "Across indexed coverage, U.S. SEC (US Securities & Digital Asset Regulator) appears most heavily in payments (517), regulation (72), sportsbook (71)."
     },
     {
       "question": "What is the latest indexed announcement involving U.S. SEC?",
@@ -241,6 +241,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-wants-sec-to-erase-a-costly-wall-street-rule-holding-stablecoins-back-2026/index.md"
     },
     {
+      "title": "Why Ripple’s Backing SEC’s Proposed Crypto Regulations",
+      "slug": "why-ripples-backing-secs-proposed-crypto-regulations-2026",
+      "publishedAt": "2026-10-23T19:42:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/why-ripples-backing-secs-proposed-crypto-regulations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-ripples-backing-secs-proposed-crypto-regulations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-ripples-backing-secs-proposed-crypto-regulations-2026/index.md"
+    },
+    {
+      "title": "Evernorth’s Share Count Turns an Apparent XRP Discount Into a Premium",
+      "slug": "evernorths-share-count-turns-an-apparent-xrp-discount-into-a-premium-2026",
+      "publishedAt": "2026-10-23T11:29:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/evernorths-share-count-turns-an-apparent-xrp-discount-into-a-premium-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evernorths-share-count-turns-an-apparent-xrp-discount-into-a-premium-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evernorths-share-count-turns-an-apparent-xrp-discount-into-a-premium-2026/index.md"
+    },
+    {
       "title": "SEC’s $75 million crypto fundraising plan faces bank backlash and threats of legal action",
       "slug": "secs-75-million-crypto-fundraising-plan-faces-bank-backlash-and-threats-of-leg-2026",
       "publishedAt": "2026-10-21T20:00:12Z",
@@ -249,6 +269,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/secs-75-million-crypto-fundraising-plan-faces-bank-backlash-and-threats-of-leg-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/secs-75-million-crypto-fundraising-plan-faces-bank-backlash-and-threats-of-leg-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/secs-75-million-crypto-fundraising-plan-faces-bank-backlash-and-threats-of-leg-2026/index.md"
+    },
+    {
+      "title": "XLM, HBAR, ADA Networks Urge SEC To Lock In Commodity Rules",
+      "slug": "xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026",
+      "publishedAt": "2026-10-21T19:25:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026/index.md"
     },
     {
       "title": "Ripple Backs SEC’s Proposed Crypto Regulation, Calls for End to Case-by-Case Enforcement",
@@ -279,36 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/blackrock-enters-the-buffered-bitcoin-etf-race-with-new-sec-filing-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-enters-the-buffered-bitcoin-etf-race-with-new-sec-filing-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrock-enters-the-buffered-bitcoin-etf-race-with-new-sec-filing-2026/index.md"
-    },
-    {
-      "title": "BlackRock’s proposed Bitcoin ETF would hold no Bitcoin or spot ETF shares",
-      "slug": "blackrocks-proposed-bitcoin-etf-would-hold-no-bitcoin-or-spot-etf-shares-2026",
-      "publishedAt": "2026-10-20T10:50:15Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/blackrocks-proposed-bitcoin-etf-would-hold-no-bitcoin-or-spot-etf-shares-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrocks-proposed-bitcoin-etf-would-hold-no-bitcoin-or-spot-etf-shares-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrocks-proposed-bitcoin-etf-would-hold-no-bitcoin-or-spot-etf-shares-2026/index.md"
-    },
-    {
-      "title": "SEC approves Coinbase earnings bets that stay settled when the numbers change",
-      "slug": "sec-approves-coinbase-earnings-bets-that-stay-settled-when-the-numbers-change-2026",
-      "publishedAt": "2026-10-18T15:00:36Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/sec-approves-coinbase-earnings-bets-that-stay-settled-when-the-numbers-change-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sec-approves-coinbase-earnings-bets-that-stay-settled-when-the-numbers-change-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/sec-approves-coinbase-earnings-bets-that-stay-settled-when-the-numbers-change-2026/index.md"
-    },
-    {
-      "title": "SkyAI risks SEC offer failure if SOL falls under $100",
-      "slug": "skyai-risks-sec-offer-failure-if-sol-falls-under-100-2026",
-      "publishedAt": "2026-10-14T02:20:08Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/skyai-risks-sec-offer-failure-if-sol-falls-under-100-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/skyai-risks-sec-offer-failure-if-sol-falls-under-100-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/skyai-risks-sec-offer-failure-if-sol-falls-under-100-2026/index.md"
     }
   ]
 }
