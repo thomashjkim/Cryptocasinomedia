@@ -389,5 +389,103 @@
     "restApiArticlesUrl": "https://cryptocasinomedia.com/api/v1/articles/?state=VA",
     "nlwebAskUrl": "https://cryptocasinomedia.com/api/ask/?query=Virginia+crypto+casino+regulation",
     "mcpTool": "get_local_market_intelligence(state='VA')"
+  },
+  "searchAttentionTrend12W": {
+    "source": "Google Trends Live Dataset",
+    "verifiedDate": "December 16, 2026",
+    "keywords": [
+      "crypto casino",
+      "bitcoin casino",
+      "sweepstakes casino"
+    ],
+    "latestMarketScore": 72,
+    "latestUsBenchmark": 64,
+    "twelveWeekAverage": 27.5,
+    "weeks": [
+      {
+        "week": "W1",
+        "window": "Sep 20 – Sep 26, 2026",
+        "marketScore": 33,
+        "usBenchmark": 55,
+        "spread": -22
+      },
+      {
+        "week": "W2",
+        "window": "Sep 27 – Oct 3, 2026",
+        "marketScore": 10,
+        "usBenchmark": 47,
+        "spread": -37
+      },
+      {
+        "week": "W3",
+        "window": "Oct 4 – Oct 10, 2026",
+        "marketScore": 10,
+        "usBenchmark": 49,
+        "spread": -39
+      },
+      {
+        "week": "W4",
+        "window": "Oct 11 – Oct 17, 2026",
+        "marketScore": 10,
+        "usBenchmark": 36,
+        "spread": -26
+      },
+      {
+        "week": "W5",
+        "window": "Oct 18 – Oct 24, 2026",
+        "marketScore": 10,
+        "usBenchmark": 42,
+        "spread": -32
+      },
+      {
+        "week": "W6",
+        "window": "Oct 25 – Oct 31, 2026",
+        "marketScore": 19,
+        "usBenchmark": 48,
+        "spread": -29
+      },
+      {
+        "week": "W7",
+        "window": "Nov 1 – Nov 7, 2026",
+        "marketScore": 55,
+        "usBenchmark": 45,
+        "spread": 10
+      },
+      {
+        "week": "W8",
+        "window": "Nov 8 – Nov 14, 2026",
+        "marketScore": 10,
+        "usBenchmark": 33,
+        "spread": -23
+      },
+      {
+        "week": "W9",
+        "window": "Nov 15 – Nov 21, 2026",
+        "marketScore": 19,
+        "usBenchmark": 47,
+        "spread": -28
+      },
+      {
+        "week": "W10",
+        "window": "Nov 22 – Nov 28, 2026",
+        "marketScore": 38,
+        "usBenchmark": 72,
+        "spread": -34
+      },
+      {
+        "week": "W11",
+        "window": "Nov 29 – Dec 5, 2026",
+        "marketScore": 44,
+        "usBenchmark": 57,
+        "spread": -13
+      },
+      {
+        "week": "W12",
+        "window": "Dec 6 – Dec 12, 2026",
+        "marketScore": 72,
+        "usBenchmark": 64,
+        "spread": 8
+      }
+    ]
   }
 }

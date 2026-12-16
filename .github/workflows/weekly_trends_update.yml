@@ -1,0 +1,64 @@
+name: Weekly Live Google Trends Update
+
+on:
+  schedule:
+    # Every Monday at 10:00 AM EST (15:00 UTC)
+    - cron: '0 15 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update_local_trends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Dependencies
+        run: pip install requests
+
+      - name: Fetch Live Google Trends & Update 522 /local/ Pages
+        run: python3 scripts/update_google_trends_weekly.py
+
+      - name: Commit & Push to Main
+        run: |
+          git config --global user.name "TK"
+          git config --global user.email "tk@eznewswire.com"
+          git add data/google_trends_12w.json index/local/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(auto): weekly live Google Trends 12-week update" --author="TK <tk@eznewswire.com>" && git push origin main)
+
+      - name: Trigger Vercel Production Deployment
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$VERCEL_DEPLOY_HOOK" ]; then
+            curl -s -X POST "$VERCEL_DEPLOY_HOOK"
+          fi
+
+      - name: Notify Bing IndexNow (51 State Local Hubs)
+        run: |
+          sleep 60
+          python3 -c '
+          import json, urllib.request
+          with open("data/us_state_regulations.json") as f:
+              states = sorted(json.load(f).keys())
+          payload = json.dumps({
+              "host": "cryptocasinomedia.com",
+              "key": "36973364754a44fe82bf5638a01cdc77",
+              "keyLocation": "https://cryptocasinomedia.com/36973364754a44fe82bf5638a01cdc77.txt",
+              "urlList": [f"https://cryptocasinomedia.com/local/{s}/" for s in states]
+          }).encode("utf-8")
+          req = urllib.request.Request("https://www.bing.com/indexnow", data=payload, headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req, timeout=15) as resp:
+              print("IndexNow HTTP", resp.status)
+          ' || true
