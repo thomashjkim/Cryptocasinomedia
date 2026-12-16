@@ -1,0 +1,25 @@
+# ACR Poker's Sunday Recap Highlights 3,137 Mini OSS Main Event Entries
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026/index.md
+- **Published**: 2026-12-16T14:00:00Z
+- **Category**: sportsbook
+- **Source**: PR Newswire / Industry Newsroom (https://www.prnewswire.com/news-releases/acr-pokers-sunday-recap-highlights-3-137-mini-oss-main-event-entries-302967321.html)
+- **Topics**: Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming
+- **Image**: https://cryptocasinomedia.com/images/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026.jpg?v=3
+
+> The latest Sunday Recap from ACR Poker covers a weekend that brought the $500,000 guaranteed Mini Online Super Series Main Event to 3,137...
+
+The recap also covers the $2.5 million guaranteed 25th Anniversary Grand Finale and four Sunday tournament winners.
+
+SAN JOSÉ, Costa Rica, Dec. 15, 2026 /PRNewswire/ -- The latest Sunday Recap from ACR Poker&nbsp;covers a weekend that brought the $500,000 guaranteed Mini Online Super Series Main Event to 3,137 entries.
+
+Sunday's three $66 starting flights drew 773 entries and awarded 78 Day 2 spots. Each qualifying finish paid $120. Sunday's largest flight started at 2:05 p.m. ET, drew 416 entries and awarded 41 spots.
+
+Steelette won $8,680 from a $75,000 prize pool in the $16.50 Mini OSS Sunday Splash, which drew 3,260 entries. In the $33 Sunday Smash, alee1 topped 2,758 entries and earned $10,434 after a final-table deal.
+
+The $4 million guaranteed Mini OSS runs through December 27 and offers more than $70,000 in added rewards across its Day and Evening leaderboards.
+
+Elsewhere in the Sunday schedule, ChipOllino won $61,530 after a final-table deal in the $300,000 guaranteed Sunday High Roller, and Winda won $42,101 in the $250,000 guaranteed Sunday Moneymaker.

@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under Va. Code § 58.1-4030)
 - **Sweepstakes**: Available (Standard promotional rules under Va. Code § 18.2-325)
 - **Regulator**: Virginia Lottery (Va. Code § 58.1-4030 et seq.; Va. Code § 18.2-325; Va. Code § 59.1-196)
-- **Matched Press Releases in 55,022-Article Corpus**: 423
+- **Matched Press Releases in 55,025-Article Corpus**: 423
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/virginia/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/virginia/)
 

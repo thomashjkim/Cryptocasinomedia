@@ -39,11 +39,11 @@ Operator obligations to detect and protect problem gamblers, including self-excl
 
 ### Latest Coverage
 
+- [sportsbook — ACR Poker's Sunday Recap Highlights 3,137 Mini OSS Main Event Entries](https://cryptocasinomedia.com/press-releases/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026/)
+- [payments — Royal Bank of Canada completes acquisition of Yarra Capital Management](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/)
+- [payments — Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions](https://cryptocasinomedia.com/press-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-commu-2026/)
 - [payments — Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
 - [payments — Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.](https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/)
-- [payments — RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank](https://cryptocasinomedia.com/press-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026/)
-- [payments — Infinite Integrates Socure RiskOS to Enhance Identity Verification and Risk Decisioning for Stablecoin Payments](https://cryptocasinomedia.com/press-releases/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-2026/)
-- [crypto-casinos — Coushatta Casino Resort Names Scott Freeman as New General Manager](https://cryptocasinomedia.com/press-releases/coushatta-casino-resort-names-scott-freeman-as-new-general-manager-2026/)
 
 #### Industry Facts
 

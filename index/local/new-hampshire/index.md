@@ -87,7 +87,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Exclusive mobile lottery partnership with DraftKings under RSA 284:41)
 - **Sweepstakes**: Available (Standard promotional rules under RSA 647:2)
 - **Regulator**: New Hampshire Lottery Commission (NHLC) (RSA 284:41 et seq.; RSA 647:2; RSA 358-A)
-- **Matched Press Releases in 55,022-Article Corpus**: 89
+- **Matched Press Releases in 55,025-Article Corpus**: 89
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/new-hampshire/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/new-hampshire/)
 

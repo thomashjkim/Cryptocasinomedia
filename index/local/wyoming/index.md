@@ -83,7 +83,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile only under Wyo. Stat. Ann. § 11-25-101; first state to expressly authorize cryptocurrency deposits via conversion)
 - **Sweepstakes**: Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101)
 - **Regulator**: Wyoming Gaming Commission (WGC) (Wyo. Stat. Ann. § 11-25-101 et seq.; Wyo. Stat. Ann. § 6-7-101)
-- **Matched Press Releases in 55,022-Article Corpus**: 75
+- **Matched Press Releases in 55,025-Article Corpus**: 75
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/wyoming/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/wyoming/)
 

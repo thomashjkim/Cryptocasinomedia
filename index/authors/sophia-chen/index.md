@@ -30,7 +30,7 @@ Content published under the Sophia Chen byline undergoes multi-point legal sourc
 Gaming RegulationStablecoin RailsAML/KYC ComplianceCuracao GCB LicensingSweepstakes Legalities
 **Editorial Standards:**Sophia Chen is a specialized CryptoCasinoMedia editorial persona designed for consistent coverage of interactive gaming compliance, statutory updates, and digital payment rails. This persona does not constitute formal legal counsel.
 
-### Articles & Coverage (8202)
+### Articles & Coverage (8434)
 
 regulation • Source: CDC Gaming • Nov 30, 2026
 
@@ -38894,11 +38894,29 @@ regulation • Source: ZyCrypto • Jan 17, 2022
 
 LBank continues to focus on providing excellent projects for its users as a world-class digital asset exchange. This week’s intriguing new listings, as well as a summary of those listed last week, are presented in LBank Exchange’s weekly report, which provides
 
+regulation • Source: CryptoPotato • Jan 16, 2022
+
+#### [Shiba Inu Team Warned of Misleading SHIB Addresses on CoinMarketCap](https://cryptocasinomedia.com/press-releases/shiba-inu-team-warned-of-misleading-shib-addresses-on-coinmarketcap-2022/)
+
+According to a tweet sent from the verified Shiba Inu Twitter account, CoinMarketCap intentionally listed 3 fake smart contract addresses of SHIB.
+
+regulation • Source: CryptoPotato • Jan 15, 2022
+
+#### [Israeli Policymakers Test the Limits and Risks of Digital Shekel: Report](https://cryptocasinomedia.com/press-releases/israeli-policymakers-test-the-limits-and-risks-of-digital-shekel-report-2022/)
+
+In the quest not to fall behind in its drive to develop a central bank-backed digital currency (CBDC), policymakers in Israel reportedly tested stakeholders’ views to determine the risks and limits of a national digital currency.
+
 regulation • Source: Focus Gaming News • Jan 14, 2022
 
 #### [Michigan to encourage businesses to remove unregulated machines](https://cryptocasinomedia.com/press-releases/michigan-to-encourage-businesses-to-remove-unregulated-machines-2022/)
 
 The Michigan Gaming Control Board and Michigan Liquor Control Commission will conduct a statewide public education and enforcement initiative to encourage businesses to remove unregulated machines used for illegal gaming.
+
+regulation • Source: CryptoPotato • Jan 13, 2022
+
+#### [Swiss National Bank, Citigroup, and Goldman Tested a Joint CBDC Project: Report](https://cryptocasinomedia.com/press-releases/swiss-national-bank-citigroup-and-goldman-tested-a-joint-cbdc-project-report-2022/)
+
+The Swiss National Bank (SNB), together with five other banking giants, have reportedly tested whether they can process central bank digital currencies within the nation’s financial network. The institutions revealed they were able to integrate CBDCs into thei
 
 regulation • Source: CryptoSlate • Jan 13, 2022
 
@@ -38936,11 +38954,23 @@ regulation • Source: Focus Gaming News • Jan 11, 2022
 
 The new licence granted from the Isle of Man Gambling Supervision Commission will allow the firm to offer its services to operators licensed in the jurisdiction.
 
+regulation • Source: CryptoPotato • Jan 11, 2022
+
+#### [OpenSea Records Over $2 Billion in Trading Volume Early in 2022](https://cryptocasinomedia.com/press-releases/opensea-records-over-2-billion-in-trading-volume-early-in-2022/)
+
+NFT marketplace giant OpenSea is recording impressive numbers a few days into 2022, with the platform’s trading volume already at a whopping $2 billion.
+
 regulation • Source: CryptoSlate • Jan 10, 2022
 
 #### [Sons of Singapore billionaires jump aboard the NFT train with ARC](https://cryptocasinomedia.com/press-releases/sons-of-singapore-billionaires-jump-aboard-the-nft-train-with-arc-2022/)
 
 Sons of two Singapore billionaires have teamed up to create ARC, a private social network based on NFTs. Kiat Lim, the son of financier Peter Lim, and Elroy Cheo, the heir of the edible oil business Mewah International, are behind the project which they believ
+
+regulation • Source: CryptoPotato • Jan 09, 2022
+
+#### [Hedera Hashgraph Partnered With UK Air Traffic Company to Track Drones](https://cryptocasinomedia.com/press-releases/hedera-hashgraph-partnered-with-uk-air-traffic-company-to-track-drones-2022/)
+
+The United Kingdom government backed Hedera and Neuron Innovation as the duo conducted a trial on the drone data collation and storage using a public ledger consensus.
 
 regulation • Source: Focus Gaming News • Jan 07, 2022
 
@@ -38972,6 +39002,12 @@ regulation • Source: Focus Gaming News • Jan 06, 2022
 
 Ezugi begins operating under Evolution UKGC licence and enters the market with 11 of its best performing games.
 
+regulation • Source: CryptoPotato • Jan 05, 2022
+
+#### [OpenSea Valuation Grows to $13.3 Billion Following a $300 Million in Series C Funding](https://cryptocasinomedia.com/press-releases/opensea-valuation-grows-to-133-billion-following-a-300-million-in-series-c-fun-2022/)
+
+A $300 million funding round led by Coatue and Paradigm increased OpenSea’s valuation at $13.3 billion. The NFT marketplace vowed to employ the investment into four categories: accelerate product development, improve customer support, invest in the wider NFT a
+
 regulation • Source: Focus Gaming News • Jan 04, 2022
 
 #### [Affilka by SOFTSWISS Signs Agreement with VipSlot.club](https://cryptocasinomedia.com/press-releases/affilka-by-softswiss-signs-agreement-with-vipslotclub-2022/)
@@ -38984,11 +39020,35 @@ regulation • Source: Focus Gaming News • Jan 04, 2022
 
 A bill signed into law by President Joe Biden ends the legal challenge the Eastern Band of Cherokee Indians (EBCI) filed against the federal government.
 
+regulation • Source: CryptoPotato • Jan 03, 2022
+
+#### [South Korean Presidential Candidate to Raise Funds Through NFTs: Report](https://cryptocasinomedia.com/press-releases/south-korean-presidential-candidate-to-raise-funds-through-nfts-report-2022/)
+
+The ruling political party of South Korea – The Democratic Party of Korea (DPK) – will reportedly roll out non-fungible tokens for fundraising in a presidential election. The collectibles will depict Lee Jae-myung’s image (DPK’s candidate for president) and se
+
 regulation • Source: Focus Gaming News • Jan 03, 2022
 
 #### [888 Holdings expects to acquire William Hill in Q2](https://cryptocasinomedia.com/press-releases/888-holdings-expects-to-acquire-william-hill-in-q2-2022/)
 
 The company has anticipated that it plans to close the acquisition in the second quarter of the year, a change from a previous announcement when the closure was expected to take place in Q1.
+
+regulation • Source: CryptoPotato • Dec 31, 2021
+
+#### [Bank of Mexico to Launch Its CBDC by 2024](https://cryptocasinomedia.com/press-releases/bank-of-mexico-to-launch-its-cbdc-by-2024/)
+
+Mexico’s central bank (Banco de México) announced it “will have a digital currency of its own in circulation” by 2024. Thus, the Latin American country put its name next to other nations such as China and Indonesia, which also unveiled plans to launch their CD
+
+regulation • Source: CryptoPotato • Dec 28, 2021
+
+#### [RoboHero: Generating Income for Play2Earn Gamers](https://cryptocasinomedia.com/press-releases/robohero-generating-income-for-play2earn-gamers-2021/)
+
+The gaming industry has evolved over the years, with more than three billion people around the world expected to be playing video games from different devices by 2024.
+
+regulation • Source: CryptoPotato • Dec 27, 2021
+
+#### [The Founder of Dogecoin Reveals His DOGE Holdings](https://cryptocasinomedia.com/press-releases/the-founder-of-dogecoin-reveals-his-doge-holdings-2021/)
+
+Billy Markus – the man who co-created Dogecoin as a joke in 2013 – has just revealed how much he holds. He said he owns approximately 220k DOGE, worth around $42 000 at today’s prices.
 
 regulation • Source: CryptoSlate • Dec 26, 2021
 
@@ -39014,11 +39074,23 @@ regulation • Source: CryptoSlate • Dec 23, 2021
 
 Artnet, founded in 1989 and one of the world’s largest platforms for fine art with over 60 million unique annual users, has launched into the world of NFTs. With an outstanding reputation for helping people discover, research, and collect art, it was a natural
 
+regulation • Source: CryptoPotato • Dec 22, 2021
+
+#### [SushiSwap Proposal Calls for a Merger With the Bancor Network](https://cryptocasinomedia.com/press-releases/sushiswap-proposal-calls-for-a-merger-with-the-bancor-network-2021/)
+
+SushiSwap is one of the most popular and also veteran decentralized exchanges and automated market makers (AMM). Still, it went through a fair share of infighting in the past couple of months.
+
 regulation • Source: Focus Gaming News • Dec 22, 2021
 
 #### [SOFTSWISS Game Aggregator Obtains a Greek Licence](https://cryptocasinomedia.com/press-releases/softswiss-game-aggregator-obtains-a-greek-licence-2021/)
 
 The SOFTSWISS Game Aggregator has received a Manufacturer Suitability Licence (A.1), which will allow the company to expand its presence in the Greek market.
+
+regulation • Source: CryptoPotato • Dec 21, 2021
+
+#### [Liquidity Management Protocol Visor Gets Hacked, Price Plummets 95%](https://cryptocasinomedia.com/press-releases/liquidity-management-protocol-visor-gets-hacked-price-plummets-95-2021/)
+
+Visor – a Uniswap-based protocol specializing in NFT smart vaults – was recently exploited by hackers to withdraw 8.8 million vVISR tokens. The Visor team appears to be addressing the issue, but the token’s price has collapsed in the aftermath.
 
 regulation • Source: Focus Gaming News • Dec 21, 2021
 
@@ -39080,11 +39152,23 @@ regulation • Source: Focus Gaming News • Dec 13, 2021
 
 The progressive provider sees massive gains in regulated markets.
 
+regulation • Source: CryptoPotato • Dec 09, 2021
+
+#### [Heavyweight Champion Tyson Fury Faces Criticism for Promoting Floki Inu](https://cryptocasinomedia.com/press-releases/heavyweight-champion-tyson-fury-faces-criticism-for-promoting-floki-inu-2021/)
+
+Developers of the self-named “DOGE Killer” Floki Inu have apparently hired the popular British professional boxer, Tyson Fury, to promote the memecoin to his two million followers on Twitter.
+
 regulation • Source: CryptoSlate • Dec 09, 2021
 
 #### [Edward Snowden, Gavin Wood, David Chaum, and Raullen Chai warn of the risks of centralization](https://cryptocasinomedia.com/press-releases/edward-snowden-gavin-wood-david-chaum-and-raullen-chai-warn-of-the-risks-of-ce-2021/)
 
 After 9/11, “the US government for the first time was able to take control of an infrastructure that had already begun to work its way into every home, every workplace and now, every pocket,” said Snowden, referring to smartphones. Snowden said this new form o
+
+regulation • Source: CryptoPotato • Dec 08, 2021
+
+#### [Silvergate Bank Eyes $461M in Public Offering After Filing to Sell 3.3M Shares](https://cryptocasinomedia.com/press-releases/silvergate-bank-eyes-461m-in-public-offering-after-filing-to-sell-33m-shares-2021/)
+
+The California state-chartered bank, Silvergate, is eyeing to secure $461.3 million as per the latest filing with the US Securities and Exchange Commission (SEC) through the sale of 3.31 million of common stock. The proposed maximum offering price per share is
 
 regulation • Source: Focus Gaming News • Dec 08, 2021
 
@@ -39097,6 +39181,12 @@ regulation • Source: Focus Gaming News • Dec 06, 2021
 #### [EvenBet Gaming analysed the most well-known AML/KYC/anti-fraud solutions in the iGaming industry](https://cryptocasinomedia.com/press-releases/evenbet-gaming-analysed-the-most-well-known-amlkycanti-fraud-solutions-in-the-2021/)
 
 Evenbet has shared the results of the analysis of KYC services provided by the most well-known technology suppliers in the iGaming industry.
+
+regulation • Source: CryptoPotato • Nov 30, 2021
+
+#### [Huobi to Set Up Headquarters in Singapore (Report)](https://cryptocasinomedia.com/press-releases/huobi-to-set-up-headquarters-in-singapore-report-2021/)
+
+Despite its regulatory issues in Singapore, Huobi Global has chosen the country as its regional headquarters. The exchange will have another one set up in Europe.
 
 regulation • Source: CryptoSlate • Nov 30, 2021
 
@@ -39122,6 +39212,12 @@ regulation • Source: CryptoSlate • Nov 25, 2021
 
 Social trading exchange eToro said it would delist Cardano (ADA) and Tron (TRX) for U.S users. Affected users will not be able to open new positions or receive staking rewards in respect of those tokens. The company said the move was due to “considerations” re
 
+regulation • Source: CryptoPotato • Nov 24, 2021
+
+#### [eToro to Delist ADA and TRX for US Customers Citing Regulatory Concerns](https://cryptocasinomedia.com/press-releases/etoro-to-delist-ada-and-trx-for-us-customers-citing-regulatory-concerns-2021/)
+
+Popular Israeli social trading and multi-asset brokerage platform eToro, has recently announced that it will be delisting Cardano (ADA) and Tron (TRX) for users in the United States.
+
 regulation • Source: Focus Gaming News • Nov 22, 2021
 
 #### [TCSJOHNHUXLEY acquires Midwest Game Supply](https://cryptocasinomedia.com/press-releases/tcsjohnhuxley-acquires-midwest-game-supply-2021/)
@@ -39134,17 +39230,35 @@ regulation • Source: CryptoSlate • Nov 18, 2021
 
 Miramax film studios have filed a lawsuit against Quentin Tarantino on Tuesday, accusing the legendary director of copyright infringement. According to the official filing, Tarantino’s plan to sell NFTs based on the screenplay for “Pulp Fiction” is a breach of
 
+regulation • Source: CryptoPotato • Nov 18, 2021
+
+#### [Peru is Working on a CBDC With The Help of Other Countries](https://cryptocasinomedia.com/press-releases/peru-is-working-on-a-cbdc-with-the-help-of-other-countries-2021/)
+
+Peru is joining the list of Latin American countries that are actively working on the development of a CBDC.
+
 regulation • Source: Focus Gaming News • Nov 17, 2021
 
 #### [GBGC: Wynn cautious of igaming gold rush](https://cryptocasinomedia.com/press-releases/gbgc-wynn-cautious-of-igaming-gold-rush-2021/)
 
 The departing Wynn Resorts CEO, Matt Maddox, talked about US Internet gambling in the presentation of the company’s Q3 results, showing a similar view with Craig Billings, the next Chief Executive.
 
+regulation • Source: CryptoPotato • Nov 14, 2021
+
+#### [Digital Euro as a Legal Tender in The EU Area Is a Likely Outcome, Says Top ECB Official](https://cryptocasinomedia.com/press-releases/digital-euro-as-a-legal-tender-in-the-eu-area-is-a-likely-outcome-says-top-ecb-2021/)
+
+Fabio Panetta – Member of the Executive Board of the European Central Bank – revealed that the digital version of the euro might become a legal tender inside the European zone.
+
 regulation • Source: CryptoSlate • Nov 13, 2021
 
 #### [Four Bored Ape Yacht Club NFTs form Gorillaz-like music group](https://cryptocasinomedia.com/press-releases/four-bored-ape-yacht-club-nfts-form-gorillaz-like-music-group-2021/)
 
 Just two weeks ago Decentraland hosted the first Metaverse Festival with musicians from far and wide taking part in the epic four-day festival of avatars, music, and NFTs. Now, just one day after the well-attended Ape Fest, Universal is getting a slice of the
+
+regulation • Source: CryptoPotato • Nov 08, 2021
+
+#### [$10 Billion: OpenSea Celebrates Reaching a New Trading Volume Milestone](https://cryptocasinomedia.com/press-releases/10-billion-opensea-celebrates-reaching-a-new-trading-volume-milestone-2021/)
+
+The leading non-fungible token (NFT) peer-to-peer marketplace – OpenSea – crossed the mark of $10 billion in all-time trading volumes. Interestingly, this number stood at “only” $1 billion in until August this year.
 
 regulation • Source: Focus Gaming News • Nov 08, 2021
 
@@ -39242,11 +39356,29 @@ regulation • Source: Focus Gaming News • Oct 25, 2021
 
 Hamza Afifi, PR Director at Soft2Bet, spoke to Focus Gaming News about the challenges in the industry during and after the Covid-19 pandemic, the next in-person shows the company will attend and its plans for the future.
 
+regulation • Source: CryptoPotato • Oct 25, 2021
+
+#### [eNaira, Nigeria’s Central Bank Digital Currency (CBDC) Debuts Today](https://cryptocasinomedia.com/press-releases/enaira-nigerias-central-bank-digital-currency-cbdc-debuts-today-2021/)
+
+While the talks of central bank digital currencies have been on the table for a few years now, few countries actually took the steps to issue one. Nigeria, in turn, following extensive research and development, is finally ready to unveil the eNaira.
+
+regulation • Source: CryptoPotato • Oct 21, 2021
+
+#### [Mt. Gox Creditors Could Receive Billions in BTC as Latest Rehabilitation Plan Gets Approval](https://cryptocasinomedia.com/press-releases/mt-gox-creditors-could-receive-billions-in-btc-as-latest-rehabilitation-plan-g-2021/)
+
+The trustee responsible for handling the Mt. Gox hack and the victims’ claims has updated that the rehabilitation plan was approved by the majority of creditors. Consequently, the creditors could receive roughly $9 billion in BTC by the end of the year.
+
 regulation • Source: Focus Gaming News • Oct 20, 2021
 
 #### [Greentube makes Dutch market debut with Holland Casino](https://cryptocasinomedia.com/press-releases/greentube-makes-dutch-market-debut-with-holland-casino-2021/)
 
 Greentube has signed an agreement with Holland Casino to offer its wide portfolio of games, including AWP titles that have long proven popular in the market.
+
+regulation • Source: CryptoPotato • Oct 19, 2021
+
+#### [France Tested Its CBDC with a 10-Month Experiment: Report](https://cryptocasinomedia.com/press-releases/france-tested-its-cbdc-with-a-10-month-experiment-report-2021/)
+
+One of the leading European economies – France – has reportedly fulfilled its 10-month experiment aiming to test how a central bank digital currency would interact with its debt market. The financial services company Euroclear led the project, in which some of
 
 regulation • Source: Focus Gaming News • Oct 19, 2021
 
@@ -39259,6 +39391,12 @@ regulation • Source: Focus Gaming News • Oct 18, 2021
 #### [Simon Westbury: “We will hope to have one of the best stands at SiGMA”](https://cryptocasinomedia.com/press-releases/simon-westbury-we-will-hope-to-have-one-of-the-best-stands-at-sigma-2021/)
 
 Simon Westbury, Chief Business Officer at Digitain, spoke with Focus Gaming News about the 2021 edition of SiGMA in Malta and the plans of the company for 2022.
+
+regulation • Source: CryptoPotato • Oct 15, 2021
+
+#### [Tether and Bitfinex Ordered to Pay $42.5 Million Fine by the CFTC](https://cryptocasinomedia.com/press-releases/tether-and-bitfinex-ordered-to-pay-425-million-fine-by-the-cftc-2021/)
+
+The United States Commodity and Futures Trading Commission (CFTC) has ordered Tether and Bitfinex to pay fines worth $42.5 million.
 
 regulation • Source: CryptoSlate • Oct 15, 2021
 
@@ -39290,6 +39428,18 @@ regulation • Source: Focus Gaming News • Oct 06, 2021
 
 Government-owned casino adds developer’s content to new online offering.
 
+regulation • Source: CryptoPotato • Oct 05, 2021
+
+#### [NFT Frenzy Sees Sales Top $10B for Q3 While AXS Hits Another ATH](https://cryptocasinomedia.com/press-releases/nft-frenzy-sees-sales-top-10b-for-q3-while-axs-hits-another-ath-2021/)
+
+More than $10.7 billion worth of NFTs were sold between July and September, according to stats from analytics websites.
+
+regulation • Source: CryptoPotato • Oct 04, 2021
+
+#### [Hong Kong Released an Official Whitepaper of Its CBDC](https://cryptocasinomedia.com/press-releases/hong-kong-released-an-official-whitepaper-of-its-cbdc-2021/)
+
+Following a collaboration with the BIS Innovation Hub, the Hong Kong Monetary Authority (HKMA) released a technical Whitepaper on retail CBDC, called “e-HKD: A technical perspective.” The financial institution expects to come up with an initial view of the pro
+
 regulation • Source: CryptoSlate • Oct 04, 2021
 
 #### [Nigeria suspends launch of ambitious e-naira project](https://cryptocasinomedia.com/press-releases/nigeria-suspends-launch-of-ambitious-e-naira-project-2021/)
@@ -39308,6 +39458,12 @@ regulation • Source: CryptoSlate • Sep 30, 2021
 
 The popular decentralized exchange (DEX) liquidity aggregator 1inch has been restricting US trades since April, but the network has only recently added a technical layer to control its terms of use compliance. By combing through token prices across the leading
 
+regulation • Source: CryptoPotato • Sep 29, 2021
+
+#### [The CFTC Fines Kraken $1.25M for Offering Unregulated Margin Trading](https://cryptocasinomedia.com/press-releases/the-cftc-fines-kraken-125m-for-offering-unregulated-margin-trading-2021/)
+
+According to a CFTC statement on Sept. 28, Kraken allowed U.S. customers to access products that were supposed to be prohibited for them.
+
 regulation • Source: CryptoSlate • Sep 25, 2021
 
 #### [Iconic James Bond ‘007’ franchise jumps on the NFT bandwagon](https://cryptocasinomedia.com/press-releases/iconic-james-bond-007-franchise-jumps-on-the-nft-bandwagon-2021/)
@@ -39320,11 +39476,29 @@ regulation • Source: CryptoSlate • Sep 24, 2021
 
 Bhutan’s central bank, the Royal Monetary Authority (RMA), has partnered with Ripple to use its infrastructure to pilot a central bank digital currency. According to an announcement from Ripple, the move is set to expand the country’s financial inclusion effor
 
+regulation • Source: CryptoPotato • Sep 22, 2021
+
+#### [Two Months Later: Monero’s Former Lead Maintainer Released From US Custody](https://cryptocasinomedia.com/press-releases/two-months-later-moneros-former-lead-maintainer-released-from-us-custody-2021/)
+
+Riccardo Spagni, the former Monero lead maintainer who was recently arrested for charges unrelated to the privacy token, has reported that US officials have released him from custody.
+
+regulation • Source: CryptoPotato • Sep 19, 2021
+
+#### [$4.5 Billion Allocated to Expand the Hedera Hashgraph Ecosystem](https://cryptocasinomedia.com/press-releases/45-billion-allocated-to-expand-the-hedera-hashgraph-ecosystem-2021/)
+
+The Hedera Governing Council recently announced that it had allocated 10.7 billion HBAR, Hedera Hashgraph’s native token, to fund the development and expansion of the ecosystem.
+
 regulation • Source: CryptoSlate • Sep 16, 2021
 
 #### [Ripple (XRP) v SEC gets new twist after privileged’ documents blocked](https://cryptocasinomedia.com/press-releases/ripple-xrp-v-sec-gets-new-twist-after-privileged-documents-blocked-2021/)
 
 The US Securities and Exchange Commission (SEC) recently filed a letter regarding the Court’s order to submit allegedly privileged documents requested by Ripple. In the letter, the SEC argued that all documents listed in the submission, which will be reviewed
+
+regulation • Source: CryptoPotato • Sep 11, 2021
+
+#### [SEC Charges Rivetz Corp CEO Over a $18 Million Fraudulent ICO](https://cryptocasinomedia.com/press-releases/sec-charges-rivetz-corp-ceo-over-a-18-million-fraudulent-ico-2021/)
+
+The United States Securities and Exchange Commission (SEC) continues with its efforts to clamp down on illegal initial coin offerings. This trend started a couple of years back when ICOs were at their prime but has steadily escalated in 2020 and 2021.
 
 regulation • Source: CryptoSlate • Sep 07, 2021
 
@@ -39337,6 +39511,12 @@ regulation • Source: CryptoSlate • Sep 07, 2021
 #### [Akon’s $6 billion ‘AkonCity’ is only a placard in a Senegalese greenland](https://cryptocasinomedia.com/press-releases/akons-6-billion-akoncity-is-only-a-placard-in-a-senegalese-greenland-2021/)
 
 A little over a year ago, Senegalese-born songwriter Akon proposed to build a new city worth around $6 billion that would be the “beacon of innovation and human development” in Senegal. At inception, the proposal was greeted with much glamor and enthusiasm, ho
+
+regulation • Source: CryptoPotato • Sep 04, 2021
+
+#### [Binance Is Not Authorized To Operate in South Africa, Regulator Says](https://cryptocasinomedia.com/press-releases/binance-is-not-authorized-to-operate-in-south-africa-regulator-says-2021/)
+
+Every day an increasing number of countries turn their back on Binance, sending warnings to their users, letting them know that if they use the exchange, they are basically on their own in case of any inconvenience.
 
 regulation • Source: CryptoSlate • Sep 03, 2021
 
@@ -39362,6 +39542,12 @@ regulation • Source: CryptoSlate • Sep 02, 2021
 
 PleasrDAO announced that it will fractionalize the $6 million Doge NFT meme into billions of pieces, allowing everyone to own a piece of the image that’s become the face of Dogecoin. The NFT is a rare 1/1 original piece that pays tribute to the Doge movement s
 
+regulation • Source: CryptoPotato • Aug 27, 2021
+
+#### [India to Launch Trials for its CBDC by The End of 2021, RBI Governor Confirms](https://cryptocasinomedia.com/press-releases/india-to-launch-trials-for-its-cbdc-by-the-end-of-2021-rbi-governor-confirms-2021/)
+
+Shaktikanta Das – the governor of the Reserve Bank of India – said the financial institution could launch its first trial programs for a digital rupee by December this year. The initiative would determine the security of the Indian CBDC and its impact on the l
+
 regulation • Source: CryptoSlate • Aug 19, 2021
 
 #### [Dogecoin (DOGE) gets serious by bringing on Vitalik Buterin to its Foundation](https://cryptocasinomedia.com/press-releases/dogecoin-doge-gets-serious-by-bringing-on-vitalik-buterin-to-its-foundation-2021/)
@@ -39373,6 +39559,114 @@ regulation • Source: CryptoSlate • Aug 18, 2021
 #### [Creator of Pepe The Frog files DMCA claim taking down Sad Frogs NFTs](https://cryptocasinomedia.com/press-releases/creator-of-pepe-the-frog-files-dmca-claim-taking-down-sad-frogs-nfts-2021/)
 
 Matt Furie, the creator of Pepe The Frog, moved to take down a frog-based collection of NFTs on the OpenSea platform. Sad Frogs District was delisted by way of a Digital Millennium Copyright Act (DMCA) takedown notice. This refers to a U.S copyright law that p
+
+regulation • Source: CryptoPotato • Aug 18, 2021
+
+#### [OpenSea Sees $1 Billion in Trading Volume in August](https://cryptocasinomedia.com/press-releases/opensea-sees-1-billion-in-trading-volume-in-august-2021/)
+
+And it’s still day 0 for NFTs.
+
+regulation • Source: CryptoPotato • Aug 17, 2021
+
+#### [Poly Network to Relaunch With $500K Bug Bounty After Funds Returned](https://cryptocasinomedia.com/press-releases/poly-network-to-relaunch-with-500k-bug-bounty-after-funds-returned-2021/)
+
+In an announcement on August 16, Poly Network stated that it will soon be going live again. Additionally, Poly has teamed up with bug bounty platform Immunefi to offer $500,000 for white hats that discover smart contact flaws and code bugs.
+
+regulation • Source: CryptoPotato • Aug 05, 2021
+
+#### [US Judge Grants Ripple Access to Binance Documents in its Battle Against The SEC](https://cryptocasinomedia.com/press-releases/us-judge-grants-ripple-access-to-binance-documents-in-its-battle-against-the-s-2021/)
+
+Just a few days after filing a motion to receive access to “obtain international discovery” of records belonging to Binance, US Magistrate Judge Sarah Netburn has approved Ripple’s request. The documents should shed some light on the company’s XRP sales made o
+
+regulation • Source: CryptoPotato • Jul 28, 2021
+
+#### [Binance Aims to Be Regulated Everywhere, Says CZ](https://cryptocasinomedia.com/press-releases/binance-aims-to-be-regulated-everywhere-says-cz-2021/)
+
+Changpeng Zhao, CEO of Binance, recently revealed some major potential changes the exchange may be making to improve its relations with financial regulators.
+
+regulation • Source: CryptoPotato • Jul 16, 2021
+
+#### [Three Months Later: Binance Shuts Down Stock Tokens Trading](https://cryptocasinomedia.com/press-releases/three-months-later-binance-shuts-down-stock-tokens-trading-2021/)
+
+Binance announced earlier on July 16th that it has “effective immediately” halted one of the most recently-released services – trading digital tokens representing equity stocks. This comes amid the exchange’s regulatory issues in numerous countries.
+
+regulation • Source: CryptoPotato • Jul 06, 2021
+
+#### [Digital Asset Manager CoinShares to Acquire Alan Howard’s ETF Index for $17 Million](https://cryptocasinomedia.com/press-releases/digital-asset-manager-coinshares-to-acquire-alan-howards-etf-index-for-17-mill-2021/)
+
+Buxton further noted that the success of Elwood’s ETF is proof of the sector’s momentum and the compelling opportunities for investors.
+
+regulation • Source: CryptoPotato • Jul 02, 2021
+
+#### [Grayscale Buys Cardano: ADA is Now The Fund’s Third-Largest Holding](https://cryptocasinomedia.com/press-releases/grayscale-buys-cardano-ada-is-now-the-funds-third-largest-holding-2021/)
+
+Grayscale, the world’s leading digital asset management fund, revealed that it had rebalanced its portfolio in a way where Cardano’s ADA is now the company’s third-largest holding.
+
+regulation • Source: CryptoPotato • Jun 28, 2021
+
+#### [Binance Responds to the UK FCA’s Decision to Prohibit Operation in the Country](https://cryptocasinomedia.com/press-releases/binance-responds-to-the-uk-fcas-decision-to-prohibit-operation-in-the-country-2021/)
+
+YESTERDAY, the UK’s Financial Conduct Authority issued a warning to Binance Markets Limited and the Binance Group, making it clear that Binance Markets Limited could not operate in the country as it is currently doing.
+
+regulation • Source: CryptoPotato • Jun 11, 2021
+
+#### [WazirX Reportedly Investigated by India’s Enforcement Directorate](https://cryptocasinomedia.com/press-releases/wazirx-reportedly-investigated-by-indias-enforcement-directorate-2021/)
+
+India’s Enforcement Directorate (ED) has purportedly sent a show-cause notice to the founder of the popular exchange – Nischal Shetty, and the director – Sameer Mhatre. The agency has requested the duo to explain suspicious transactions worth nearly $400 milli
+
+regulation • Source: CryptoPotato • Jun 02, 2021
+
+#### [China Hands Out $6.2M for Digital Yuan Tests as Russia Says CBDC are the Future](https://cryptocasinomedia.com/press-releases/china-hands-out-62m-for-digital-yuan-tests-as-russia-says-cbdc-are-the-future-2021/)
+
+Residents of the Chinese capital will receive 40 million renminbi ($6.2 million) of the digital currency. They can use two banking apps to apply to win one of the 200,000 so-called ”red packets”, each containing 200 yuan, as part of a lottery.
+
+regulation • Source: CryptoPotato • May 26, 2021
+
+#### [Indonesia to Launch a Digital Rupiah Currency](https://cryptocasinomedia.com/press-releases/indonesia-to-launch-a-digital-rupiah-currency-2021/)
+
+Bank of Indonesia joins the efforts of global central banks as it plans to launch a digital rupiah currency. Governor Perry Warjiyo confirmed the news and informed that the institution is yet to decide which platform to use.
+
+regulation • Source: CryptoPotato • May 25, 2021
+
+#### [Korea Slowly Moves Closer To Having Its Own CBDC](https://cryptocasinomedia.com/press-releases/korea-slowly-moves-closer-to-having-its-own-cbdc-2021/)
+
+Korea’s central bank is looking to move forward with the implementation of a central bank digital currency at a slow but sure pace.
+
+regulation • Source: CryptoPotato • May 20, 2021
+
+#### [Dogecoin Pumps 20% as Elon Musk Teases $1 Per DOGE](https://cryptocasinomedia.com/press-releases/dogecoin-pumps-20-as-elon-musk-teases-1-per-doge-2021/)
+
+The price of Dogecoin jumped by 20% in minutes after another pro-tweet from Tesla’s CEO – Elon Musk. The billionaire posted a rather intriguing tweet that included a one-dollar bill and DOGE.
+
+regulation • Source: CryptoPotato • May 18, 2021
+
+#### [Polkadot’s Parachain Launch Phase Begins](https://cryptocasinomedia.com/press-releases/polkadots-parachain-launch-phase-begins-2021/)
+
+After the first successful parachain on Kusama is demonstrated, Polkadot will transition towards a complete main net launch, allowing for Wood’s dream of a scalable multichain platform to be completed.
+
+regulation • Source: CryptoPotato • May 12, 2021
+
+#### [BitMEX Executives to Face Trial in March 2022](https://cryptocasinomedia.com/press-releases/bitmex-executives-to-face-trial-in-march-2022/)
+
+The executives of the derivatives trading platform – BitMEX – will face trial in March next year. The money laundering case will come 18 months after charges were first filed. The former members of BitMEX can face up to 5 years in prison and a $250,000 fine if
+
+regulation • Source: CryptoPotato • May 04, 2021
+
+#### [China’s Central Bank to Partner With Alibaba’s Ant Group on Digital Yuan](https://cryptocasinomedia.com/press-releases/chinas-central-bank-to-partner-with-alibabas-ant-group-on-digital-yuan-2021/)
+
+People’s Bank of China and Alibaba Group’s affiliate Ant Group have joined forces to create a platform supporting the central bank digital currency. According to Global Times, PBoC has been working together with Ant and Tencent for the last three years on deve
+
+regulation • Source: CryptoPotato • Apr 27, 2021
+
+#### [Long Time Dogecoin Developer Sporklin Dies After Losing a Battle Against Cancer](https://cryptocasinomedia.com/press-releases/long-time-dogecoin-developer-sporklin-dies-after-losing-a-battle-against-cance-2021/)
+
+The Dogecoin community is in mourning as Sporklin, a long-time developer who had supported the project since its early days, died today.
+
+regulation • Source: CryptoPotato • Apr 22, 2021
+
+#### [IOHK’s Charles Hoskinson Responds to Cardano Scam Allegations](https://cryptocasinomedia.com/press-releases/iohks-charles-hoskinson-responds-to-cardano-scam-allegations-2021/)
+
+IOHK CEO Charles Hoskinson has replied to critics calling Cardano a scam that has not been able to develop any smart contracts since its launch.
 
 regulation • Source: SBC News • Apr 22, 2021
 
@@ -39422,17 +39716,41 @@ regulation • Source: SBC News • Apr 14, 2021
 
 Gambless, the mobile app which provides anonymous and remote support for problem gamblers, has been certified as an ORCHA clinical software, available for distribution to international public health agencies. ORCHA is an independent medical software evaluation
 
+regulation • Source: CryptoPotato • Apr 13, 2021
+
+#### [NYSE Joins NFT Mania With Special First Trade Collection](https://cryptocasinomedia.com/press-releases/nyse-joins-nft-mania-with-special-first-trade-collection-2021/)
+
+Today, we’re celebrating that moment by launching NYSE First Trade NFTs. https://t.co/jyZjzESP7P
+
+regulation • Source: CryptoPotato • Apr 12, 2021
+
+#### [Binance Coin Sets a New ATH Surpassing $600 Ahead of The BNB Quarterly Burn](https://cryptocasinomedia.com/press-releases/binance-coin-sets-a-new-ath-surpassing-600-ahead-of-the-bnb-quarterly-burn-2021/)
+
+The growing anticipation for the 15th Binance Coin burn led to a highly volatile trading day in which the token surged to yet another all-time high of roughly $640 before dumping by over $100 in minutes. Interestingly, the enhanced fluctuations resulted in ove
+
 regulation • Source: SBC News • Apr 12, 2021
 
 #### [GambleAware: Government must clear gambling disorders social hurdles](https://cryptocasinomedia.com/press-releases/gambleaware-government-must-clear-gambling-disorders-social-hurdles-2021/)
 
 GambleAware has published its response to the UK government’s call for evidence in its ongoing review of the 2005 Gambling Act. Trustees of the charity have urged DCMS to continue to maintain a concentrated focus on combatting and reducing the social impacts o
 
+regulation • Source: CryptoPotato • Apr 09, 2021
+
+#### [‘NFT in Peace’ WWE Presents The Undertaker NFTs Ahead Of WrestleMania](https://cryptocasinomedia.com/press-releases/nft-in-peace-wwe-presents-the-undertaker-nfts-ahead-of-wrestlemania-2021/)
+
+The World Wrestling Entertainment announced today it will create the corporation’s first-ever non-fungible tokens (NFTs) representing legendary moments from the career of one of the most iconic fighters – The Undertaker. The four-tier drop will be launched ahe
+
 regulation • Source: SBC News • Apr 09, 2021
 
 #### [ANJ appoints Xavier Asperge as French gambling’s IT supervisor](https://cryptocasinomedia.com/press-releases/anj-appoints-xavier-asperge-as-french-gamblings-it-supervisor-2021/)
 
 Strengthening its compliance remit, l’Autorité Nationale des Jeux (ANJ), France’s unified gambling regulator, has confirmed the appointment of Xavier Asperge as its Director of Technical Expertise and Systems Supervision. Asperge will be tasked with developing
+
+regulation • Source: CryptoPotato • Apr 09, 2021
+
+#### [Ledger Faces Lawsuit Over Massive Data Breaches](https://cryptocasinomedia.com/press-releases/ledger-faces-lawsuit-over-massive-data-breaches-2021/)
+
+According to legal documents republished on Scribd, law firm Roche Freedman has filed a formal complaint against Ledger and Shopify on April 6 on behalf of two lead plaintiffs.
 
 regulation • Source: SBC News • Apr 08, 2021
 
@@ -39446,6 +39764,12 @@ regulation • Source: SBC News • Apr 08, 2021
 
 Full-service compliance agency Maxima Compliance has strengthened its commercial operations via the appointment of Filippo Ferri, who becomes the group’s first chief commercial officer (CCO). He will be based out of the company’s Barcelona office. Ferri previo
 
+regulation • Source: CryptoPotato • Apr 07, 2021
+
+#### [The Central Bank of Sweden Released First Study of Digital Currency](https://cryptocasinomedia.com/press-releases/the-central-bank-of-sweden-released-first-study-of-digital-currency-2021/)
+
+Sweden’s plans to create a central bank digital currency might be more complicated than initially thought according to a new study published by the nation’s central bank. It estimated that the Scandinavian country could delay the release of the e-krona until 2
+
 regulation • Source: SBC News • Apr 06, 2021
 
 #### [UKGC: Market fairness comes first in new corporate strategy](https://cryptocasinomedia.com/press-releases/ukgc-market-fairness-comes-first-in-new-corporate-strategy-2021/)
@@ -39457,6 +39781,18 @@ regulation • Source: SBC News • Apr 06, 2021
 #### [GambleAware cites urgent policies to govern loot box engagements](https://cryptocasinomedia.com/press-releases/gambleaware-cites-urgent-policies-to-govern-loot-box-engagements-2021/)
 
 GambleAware has called for greater regulatory scrutiny of video game loot boxes, following research commissioned by the charity, consolidating the ‘psychological similarities between gambling and gaming.’ The charity funded a report completed by the University
+
+regulation • Source: CryptoPotato • Apr 05, 2021
+
+#### [Bank of Japan Begins Experiments on Issuing a Central Bank Digital Currency](https://cryptocasinomedia.com/press-releases/bank-of-japan-begins-experiments-on-issuing-a-central-bank-digital-currency-2021/)
+
+The Bank of Japan has officially kicked off experiments on a proof of concept for its central bank digital currency. The first testing phase is already live and should be completed by March 2022.
+
+regulation • Source: CryptoPotato • Apr 05, 2021
+
+#### [WazirX (WRX) Price Soars 250% to ATH Following NFT Platform Launch](https://cryptocasinomedia.com/press-releases/wazirx-wrx-price-soars-250-to-ath-following-nft-platform-launch-2021/)
+
+The Binance owned WazirX exchange has been enjoying record volumes recently despite the ongoing regulatory uncertainty from Indian politicians.
 
 regulation • Source: SBC News • Apr 01, 2021
 
@@ -39499,6 +39835,12 @@ regulation • Source: SBC News • Mar 30, 2021
 #### [UK online gambling trends normalise following holiday’s peak uptake](https://cryptocasinomedia.com/press-releases/uk-online-gambling-trends-normalise-following-holidays-peak-uptake-2021/)
 
 The UK Gambling Commission (UKGC) has published its latest ‘market statistics report‘, as it continues to monitor gambling trends under lockdown. The Commission has published its market statistics since the beginning of the COVID-19 pandemic, tracking the UK’s
+
+regulation • Source: CryptoPotato • Mar 29, 2021
+
+#### [DexMex: The First Decentralized Exchange Based on Uniswap](https://cryptocasinomedia.com/press-releases/dexmex-the-first-decentralized-exchange-based-on-uniswap-2021/)
+
+[Featured Content]
 
 regulation • Source: SBC News • Mar 29, 2021
 
@@ -39602,6 +39944,12 @@ regulation • Source: SBC News • Mar 19, 2021
 
 The board of Svenska Spel has proposed an additional SEK 3.2 billion (€310m) dividend to be paid to the Swedish government, to assist emergency services in the fight against the COVID-19 pandemic. The proposed dividend will be paid directly from Svenska Spel’s
 
+regulation • Source: CryptoPotato • Mar 19, 2021
+
+#### [NFT Marketplace OpenSea Gets Huge $23 Million VC Backing](https://cryptocasinomedia.com/press-releases/nft-marketplace-opensea-gets-huge-23-million-vc-backing-2021/)
+
+They don’t come much bigger than Andreessen Horowitz, also known as A16z, which announced that it was leading a $23 million Series A round for OpenSea, a popular NFT marketplace.
+
 regulation • Source: SBC News • Mar 18, 2021
 
 #### [Spain launches public consultation on tricky loot box judgement](https://cryptocasinomedia.com/press-releases/spain-launches-public-consultation-on-tricky-loot-box-judgement-2021/)
@@ -39631,6 +39979,12 @@ regulation • Source: SBC News • Mar 17, 2021
 #### [In Touch Games fined £3.4m for customer care and AML failings](https://cryptocasinomedia.com/press-releases/in-touch-games-fined-34m-for-customer-care-and-aml-failings-2021/)
 
 The UK Gambling Commission (UKGC) has taken regulatory action against multi-brand mobile casino operator In Touch Games Ltd for failings with its social responsibility, money laundering and customer communications duties. In Touch – which operates the mobile c
+
+regulation • Source: CryptoPotato • Mar 17, 2021
+
+#### [Twitter Hacker Gets a Three-Year Sentence After Pleading Guilty](https://cryptocasinomedia.com/press-releases/twitter-hacker-gets-a-three-year-sentence-after-pleading-guilty-2021/)
+
+Graham Ivan Clark, the teenager who was the mastermind behind the hack of various Twitter accounts belonging to high-profile accounts back in 2020, has received a three-year jail term. Twitter Hack Mastermind Serving Time According to a report by the Tampa Bay
 
 regulation • Source: SBC News • Mar 16, 2021
 
@@ -39788,6 +40142,12 @@ regulation • Source: SBC News • Mar 02, 2021
 
 Veikkaus, Finland’s state-owned gambling monopoly has published its full-year 2020 results, disclosing total corporate profits of €680.2m, down 33 % from the previous year. Veikkaus cited that the decrease was primarily due to the disruption caused by the COVI
 
+regulation • Source: CryptoPotato • Mar 02, 2021
+
+#### [US House Passes $1.9 Trillion COVID-19 Relief Package, $1,400 Direct Check Provisions Included](https://cryptocasinomedia.com/press-releases/us-house-passes-19-trillion-covid-19-relief-package-1400-direct-check-provisio-2021/)
+
+This past weekend, the US House of Representatives passed President Biden’s $1.9 trillion stimulus bill, sending the piece of legislation to the Senate for a vote.
+
 regulation • Source: SBC News • Mar 02, 2021
 
 #### [Aspire Global eyes new growth options with B2C review](https://cryptocasinomedia.com/press-releases/aspire-global-eyes-new-growth-options-with-b2c-review-2021/)
@@ -39841,6 +40201,12 @@ regulation • Source: SBC News • Feb 23, 2021
 #### [Habanero explores the lost city in Orbs of Atlantis](https://cryptocasinomedia.com/press-releases/habanero-explores-the-lost-city-in-orbs-of-atlantis-2021/)
 
 Habanero are creating waves with it’s latest aquatic title ‘Orbs of Atlantis’ featuring the sunken kingdom itself. Orbs of Atlantis is a cascading video slot that includes a Free Game mode worth 1,000 Free Spins and the company’s Big Reels feature. In this SHR
+
+regulation • Source: CryptoPotato • Feb 23, 2021
+
+#### [MoneyGram Suspends Trading on Ripple’s Platform, XRP Price Slumps 15%](https://cryptocasinomedia.com/press-releases/moneygram-suspends-trading-on-ripples-platform-xrp-price-slumps-15-2021/)
+
+Money transfer giant MoneyGram is suspending its partnership deal with Ripple, following the ongoing legal battle between the latter and the US Securities and Exchange Commission (SEC).
 
 regulation • Source: SBC News • Feb 22, 2021
 
@@ -40004,17 +40370,35 @@ regulation • Source: SBC News • Feb 03, 2021
 
 Betegy has agreed to supply its in-house technology to Parimatch in an agreement which aims to ‘revolutionise’ the operator’s internal marketing processes. Under the terms of the deal, Parimatch has deployed Betegy’s proprietary automated content generation pl
 
+regulation • Source: CryptoPotato • Feb 02, 2021
+
+#### [Game Over? Wall Street Bets Stocks GME and AMC Tumble Over 50%](https://cryptocasinomedia.com/press-releases/game-over-wall-street-bets-stocks-gme-and-amc-tumble-over-50-2021/)
+
+The Wall Street Bets saga is undoubtedly the most interesting thing that happened to the global financial markets in the past few months. A group of Redditors managed to cause mayhem on Wall Street, but is the game over?
+
 regulation • Source: SBC News • Feb 02, 2021
 
 #### [ANJ sets out French gambling overhaul objectives](https://cryptocasinomedia.com/press-releases/anj-sets-out-french-gambling-overhaul-objectives-2021/)
 
 L’Autorité Nationale des Jeux (ANJ) has published the ‘working objectives’ of its new ‘three-year strategy’ to overhaul the existing laws, standards and consumer protections of French gambling. From 2021-to-2023, France’s unified regulatory agency will place i
 
+regulation • Source: CryptoPotato • Feb 02, 2021
+
+#### [SEC Charged Three Involved In ICO Fraud Backed by Steven Seagal](https://cryptocasinomedia.com/press-releases/sec-charged-three-involved-in-ico-fraud-backed-by-steven-seagal-2021/)
+
+The U.S. SEC has charged three individuals on an initial coin offering scam, where their company Bitcoiin2Gen squeezed more than $11 million from retail investors. The ICO, which took place in 2018, involved actor Steven Seagal as a promoter of the newly creat
+
 regulation • Source: SBC News • Feb 02, 2021
 
 #### [UKGC bans online slots’ autoplay and quickspin features](https://cryptocasinomedia.com/press-releases/ukgc-bans-online-slots-autoplay-and-quickspin-features-2021/)
 
 The UK Gambling Commission (UKGC) has announced a ‘package of strict measures’ to be enforced as new protections and controls on online slots games. The decision follows feedback from its public consultation carried out in July 2020 around ‘making online games
+
+regulation • Source: CryptoPotato • Feb 01, 2021
+
+#### [BitMEX Appoints Former Bank Of China CCO As Non-Executive Board Director](https://cryptocasinomedia.com/press-releases/bitmex-appoints-former-bank-of-china-cco-as-non-executive-board-director-2021/)
+
+The restructuring within the BTC derivatives exchange BitMEX continues with the addition of Wai Kin Chim as an Independent Non-Executive Board Director of 100x Group. Additionally, the former Chief Credit Officer (CCO) at the Bank of China and the company’s re
 
 regulation • Source: SBC News • Feb 01, 2021
 
@@ -40262,11 +40646,29 @@ regulation • Source: SBC News • Dec 23, 2020
 
 12 months ago, 2019 ended with a promise within the Queen’s Speech from the then newly elected Conservative Party government to “carry out a Review of the Gambling Act”. Now, 2020 is ending with that promise being fulfilled. On 8 December 2020, the Gambling Ac
 
+regulation • Source: CryptoPotato • Dec 23, 2020
+
+#### [XRP Selloff Intensifies as Industry Leaders Lament Ripple Demise](https://cryptocasinomedia.com/press-releases/xrp-selloff-intensifies-as-industry-leaders-lament-ripple-demise-2020/)
+
+The regulator alleges that the company conducted a $1.3 billion unregistered securities offering and failing to provide investors with adequate disclosures about XRP.
+
+regulation • Source: CryptoPotato • Dec 22, 2020
+
+#### [SEC Charges Ripple With $1.3 Billion Unregistered Security Offering](https://cryptocasinomedia.com/press-releases/sec-charges-ripple-with-13-billion-unregistered-security-offering-2020/)
+
+The United States Securities and Exchange Commission has pressed formal charges against Ripple. The watchdog is going after the company for conducting a $1.3 billion unregistered securities offering.
+
 regulation • Source: SBC News • Dec 22, 2020
 
 #### [UKGC extends consultation on remote customer interaction](https://cryptocasinomedia.com/press-releases/ukgc-extends-consultation-on-remote-customer-interaction-2020/)
 
 The UK Gambling Commission (UKGC) has extended the deadline on its consultation regarding remote customer interaction. Launched on 3 November, the consultation sought to gain a wide range of opinions from industry stakeholders on ‘stronger requirements for onl
+
+regulation • Source: CryptoPotato • Dec 22, 2020
+
+#### [XRP Price Crashes as SEC Prepares to Sue Ripple](https://cryptocasinomedia.com/press-releases/xrp-price-crashes-as-sec-prepares-to-sue-ripple-2020/)
+
+The moment has come. Apparently, the SEC is ready to sue Ripple for issuing XRP as a non-registered security.
 
 regulation • Source: SBC News • Dec 21, 2020
 
@@ -40327,6 +40729,12 @@ regulation • Source: SBC News • Dec 15, 2020
 #### [Iain Duncan Smith: Radical change requires Gambling Commission to be axed](https://cryptocasinomedia.com/press-releases/iain-duncan-smith-radical-change-requires-gambling-commission-to-be-axed-2020/)
 
 Senior Conservative MP Iain Duncan Smith has reiterated his call for the government ‘to get rid of the Gambling Commission altogether’, as DCMS begins its long-awaited review of the 2005 Gambling Act. Writing in Commons news source PoliticsHome, Duncan Smith s
+
+regulation • Source: CryptoPotato • Dec 15, 2020
+
+#### [Uniswap All Time Volume Passes $50 Billion as Users Await v3](https://cryptocasinomedia.com/press-releases/uniswap-all-time-volume-passes-50-billion-as-users-await-v3-2020/)
+
+The total all-time trade volume for the Uniswap automated market maker has surpassed $50 billion according to protocol founder Hayden Adams.
 
 regulation • Source: SBC News • Dec 14, 2020
 
@@ -49243,6 +49651,990 @@ regulation • Source: SBC News • Apr 01, 2015
 #### [Scientific Games secures OPAP VLT partnership](https://cryptocasinomedia.com/press-releases/scientific-games-secures-opap-vlt-partnership-2015/)
 
 Scientific Games Corporation has announced that it has signed a contract to provide OPAP S.A. with 5,000 video lottery terminals (VLT) pursuant to OPAP’s 10-year license to operate a network of 16,500 VLTs across the country. Deployment is expected to begin in
+
+regulation • Source: SBC News • Jan 30, 2015
+
+#### [SkillonNet launches casino platform](https://cryptocasinomedia.com/press-releases/skillonnet-launches-casino-platform-2015/)
+
+Software supplier SkillOnNet has announced the release of its updated mobile casino platform via its flagship European brand EUcasino and UK facing success SlotsMagic.co.uk. All licensees and white label customers will launch their mobile casinos throughout th
+
+regulation • Source: SBC News • Jan 29, 2015
+
+#### [Rank on the up with H1 25% profit increase](https://cryptocasinomedia.com/press-releases/rank-on-the-up-with-h1-25-profit-increase-2015/)
+
+Rank Group Plc operators of Grosvenor Casino and Mecca Bingo, has announced that H1 corporate operating profits rose 25% to £34.9 million (2013: 28.3 million), as the gambling operator reported improved performance on all brands. The digital performance of Gro
+
+regulation • Source: SBC News • Jan 29, 2015
+
+#### [Clarion Gaming – Over 60 nations to represented at ICE 2015!](https://cryptocasinomedia.com/press-releases/clarion-gaming-over-60-nations-to-represented-at-ice-2015-2015/)
+
+Clarion Gaming organisers of ICE 2015 have stated that a record total of 60 sovereign states and self-governing territories will be represented by exhibitors on the show floor. The figure is three more than the record set at last year’s exhibition and confirms
+
+regulation • Source: SBC News • Jan 28, 2015
+
+#### [Gamesys alert as Intertain Group eyes CAD $1 billion acquisition.](https://cryptocasinomedia.com/press-releases/gamesys-alert-as-intertain-group-eyes-cad-1-billion-acquisition-2015/)
+
+Toronto based igaming operator Intertain Group announced yesterday that it was in ‘advanced discussions’ with an unidentified third party, with a view to complete a ‘significant acquisition of certain assets” worth “in range of CAD $1 billion ($ 806 / £535 mil
+
+regulation • Source: SBC News • Jan 27, 2015
+
+#### [Jersey becomes newest tier one eGaming jurisdiction to exhibit at ICE 2015](https://cryptocasinomedia.com/press-releases/jersey-becomes-newest-tier-one-egaming-jurisdiction-to-exhibit-at-ice-2015-2015/)
+
+Jersey eGaming (Channel Islands) has announced that it will be exhibiting at ICE 2015 Total Gaming on 3rd-5th February 2015, at Excel London. Following recent changes to it’s eGaming offering, Jersey is the newest tier-one eGaming jurisdiction to emerge, offer
+
+regulation • Source: SBC News • Jan 26, 2015
+
+#### [IGT shareholders to vote on GTECH merger](https://cryptocasinomedia.com/press-releases/igt-shareholders-to-vote-on-gtech-merger-2015/)
+
+International Game Technology (IGT) shareholders will vote on 10 February to pass the planned $.6.4 billion merger agreement with GTECH SpA. The shareholder vote will be held at MGM Grand Lad Vegas, and will require the approval of Nevada Gaming Board. If appr
+
+regulation • Source: SBC News • Jan 22, 2015
+
+#### [ICE 2015 – Bill Pascrell III – US iGaming Progress 2015](https://cryptocasinomedia.com/press-releases/ice-2015-bill-pascrell-iii-us-igaming-progress-2015-2015/)
+
+With US iGaming performance figures underwhelming the industry in 2014, SBC and ICE caught up with Bill Pascrell III to discuss the current state of US federal legislation and policy concerning the igaming and whether there can be any market and federal progre
+
+regulation • Source: SBC News • Jan 16, 2015
+
+#### [Caesars places casino operating unit under Chapter 11 bankruptcy protection](https://cryptocasinomedia.com/press-releases/caesars-places-casino-operating-unit-under-chapter-11-bankruptcy-protection-2015/)
+
+Caesars Entertainment Corp has filed for Chapter 11 bankruptcy protection in Chicago this Thursday as the operator looks to cut creditor debt for its Caesars Entertainment Operating CO division which operates Caesars’ 50 casino and leisure properties worldwide
+
+regulation • Source: SBC News • Jan 15, 2015
+
+#### [Atlantic City loses half its gambling revenues since 2006](https://cryptocasinomedia.com/press-releases/atlantic-city-loses-half-its-gambling-revenues-since-2006-2015/)
+
+Figures published by the New Jersey Division of Gaming Enforcement have shown that Atlantic City has lost nearly half its casino revenue over the past eight years. The dramatic decline has seen Atlantic City net revenues drop from $5.2 billion in 2006 to $2.74
+
+regulation • Source: SBC News • Jan 14, 2015
+
+#### [Scott Longley – Regulus Partners – Hype Times](https://cryptocasinomedia.com/press-releases/scott-longley-regulus-partners-hype-times-2015/)
+
+Scott Longley, Editorial Director of Regulus Partners, looks at Amaya Gaming’s acquisition of Rational Group, as igaming’s new giant looks to enter the US and awaken a thus far lacklustre market. Does a leveraged Amaya Gaming justify its hype? Hyperbole and on
+
+regulation • Source: SBC News • Jan 12, 2015
+
+#### [Rocky start for PlayOLG.ca leaves customers frustrated](https://cryptocasinomedia.com/press-releases/rocky-start-for-playolgca-leaves-customers-frustrated-2015/)
+
+Ontario State’s newly launched GTECH Interactive powered online gambling portal PlayOLG.ca has faced several issues since its launch on Friday 9 January, which has left many Ontario online gambling consumers frustrated. Ontario consumers took to social media c
+
+regulation • Source: SBC News • Jan 12, 2015
+
+#### [ICE 2015 – George Voyatzis – BetConstruct – Sophisticated Delivery](https://cryptocasinomedia.com/press-releases/ice-2015-george-voyatzis-betconstruct-sophisticated-delivery-2015/)
+
+SBC and ICE 2015 begins the week by speaking to BetConstruct Sales Director – George Voyatzis on the changing dynamics of operating a B2B platform and delivering its provisions for a multi content and multi product industry. An igaming veteran Voyatzis details
+
+regulation • Source: SBC News • Jan 06, 2015
+
+#### [Macau six set to increase employee wages](https://cryptocasinomedia.com/press-releases/macau-six-set-to-increase-employee-wages-2015/)
+
+Chinese news sources have reported that the six licensed Macau casino operators are set to increase employee salaries by a minimum of 5%, as the casino operators look to overcome a potential 2015 labour shortage in the Asian Gambling hub This week SJM Holdings
+
+regulation • Source: SBC News • Jan 06, 2015
+
+#### [Wynn Resorts heads for trouble over Mystic River property purchase](https://cryptocasinomedia.com/press-releases/wynn-resorts-heads-for-trouble-over-mystic-river-property-purchase-2015/)
+
+US casino and leisure operator Wynn Resorts has finalized its $35 million purchase of a contaminated former Monsanto chemical plant property along the Mystic River in Everet Massachusetts on which it plans to build a $1.6 billion casino. Wynn Resorts stated ye
+
+regulation • Source: SBC News • Jan 02, 2015
+
+#### [Macau gambling revenues hit first annual fall](https://cryptocasinomedia.com/press-releases/macau-gambling-revenues-hit-first-annual-fall-2015/)
+
+After a decade of expansion, Asian gambling centre Macau has recorded its first ever growth decline, as city casino revenues fell by 2.6% to $44 billion. Asian business analysts expect tougher times ahead for the city, as it recorded a 30% monthly revenue drop
+
+regulation • Source: SBC News • Jan 01, 2015
+
+#### [Malta grants Eden Leisure Group ten year casino concession](https://cryptocasinomedia.com/press-releases/malta-grants-eden-leisure-group-ten-year-casino-concession-2015/)
+
+Malta’s government has granted Eden Leisure Group a ten year casino operational concession, following a competitive bid. The leisure operator was identified as the preferred bidder at the end of a competitive process which started in July last year and which w
+
+regulation • Source: SBC News • Dec 31, 2014
+
+#### [States told they need realistic projections for igaming](https://cryptocasinomedia.com/press-releases/states-told-they-need-realistic-projections-for-igaming-2014/)
+
+Data analyst Eilers Research has warned US states planning to legalise igaming to keep their financial projections realistic. In its latest report called ‘US iGaming Outlook for 2015 and Beyond’, Eliers pointed out that New Jersey Governor Chris Christie’s tea
+
+regulation • Source: SBC News • Dec 31, 2014
+
+#### [GamCare chairman recognised in New Year Honours List](https://cryptocasinomedia.com/press-releases/gamcare-chairman-recognised-in-new-year-honours-list-2014/)
+
+Anthony Jennens, chairman of problem gambling charity GamCare, has been recognised in the New Year Honours List. Jennens has received a OBE for charitable services in the Prevention and Treatment of Gambling Addiction. He is in good company among the charity’s
+
+regulation • Source: SBC News • Dec 22, 2014
+
+#### [Spain gripped by ‘El Gordo’ fever](https://cryptocasinomedia.com/press-releases/spain-gripped-by-el-gordo-fever-2014/)
+
+The Spanish Christmas national lottery, known as ‘El Gordo’ will be drawn today, as millions of Spaniards await to see where the jackpot numbers fall. Spain’s ‘El Gordo’ lottery, which translates as ‘The Fat One’ will see €2.2 billion (£1.7 billion) in total p
+
+regulation • Source: SBC News • Dec 22, 2014
+
+#### [Rank Group names Martin Pugh as Mecca Bingo MD](https://cryptocasinomedia.com/press-releases/rank-group-names-martin-pugh-as-mecca-bingo-md-2014/)
+
+Rank Group has announced the appointment of Martin Pugh as Managing Director of Mecca Bingo, the UK operator’s bingo business division. The former Camelot UK Managing Director, will be tasked with leading Rank Group’s new bingo strategy across its 93 retail cl
+
+regulation • Source: SBC News • Dec 19, 2014
+
+#### [Clarion Gaming launches dedicated mobile apps for ICE 2015](https://cryptocasinomedia.com/press-releases/clarion-gaming-launches-dedicated-mobile-apps-for-ice-2015-2014/)
+
+Visitors, exhibitors and delegates attending ICE and the co-located ICE Conferences (3-5 February, ExCeL London) have the opportunity to tap into all the latest developments taking place in and around both events courtesy of the new dedicated ICE app. Availabl
+
+regulation • Source: SBC News • Dec 19, 2014
+
+#### [IOA Group invests in new central office](https://cryptocasinomedia.com/press-releases/ioa-group-invests-in-new-central-office-2014/)
+
+The IOA Group, which is the UK’s largest independent machine operator, has opened a new Central Office situated in the Worcestershire town of Stourport-on-Severn. The office, which opened at the beginning of December, will serve as the nerve centre of the IOA’
+
+regulation • Source: SBC News • Dec 19, 2014
+
+#### [Ichan strikes union deal to save Trump Taj Mahal](https://cryptocasinomedia.com/press-releases/ichan-strikes-union-deal-to-save-trump-taj-mahal-2014/)
+
+Billionaire investor Carl Ichan has brokered a last minute deal with Trump Entertainment Resorts workforce union representatives to save the closure of the Trump Taj Mahal, Atlantic City’s second biggest casino. Ichan Enterprise currently owns $292 million of
+
+regulation • Source: SBC News • Dec 19, 2014
+
+#### [Isle of Man introduces Double Duty Relief for licensed e-Gaming operators](https://cryptocasinomedia.com/press-releases/isle-of-man-introduces-double-duty-relief-for-licensed-e-gaming-operators-2014/)
+
+The Isle of Man Government has responded to the recent introduction of the Place of Consumption Tax in the UK by allowing Isle of Man licensed operators to claim Double Duty Relief up to a monetary maximum equivalent to the amount of gambling duty which would
+
+regulation • Source: SBC News • Dec 18, 2014
+
+#### [Sir Needham shows support for Belfast Casino](https://cryptocasinomedia.com/press-releases/sir-needham-shows-support-for-belfast-casino-2014/)
+
+Rank Group Non-Executive director and former Northern Ireland minister Sir Richard Needham has shown his support for the construction of a casino complex in Belfast. Sir Needham has urged Northern Irish Ministers to take a gamble and allow for the construction
+
+regulation • Source: SBC News • Dec 16, 2014
+
+#### [Las Vegas Sands appoints Robert. G. Goldstein as CEO](https://cryptocasinomedia.com/press-releases/las-vegas-sands-appoints-robert-g-goldstein-as-ceo-2014/)
+
+Las Vegas Sands has announced the appointment of Robert. G. Goldstein as Chief Executive Officer. Robert. G. Goldstein, will take over leadership of the casino operator in the new year for the retiring Michael A. Leven. Billionaire Sheldon Adelson weill still
+
+regulation • Source: SBC News • Dec 12, 2014
+
+#### [Russian regulator instructs Google to remove all gambling advertising](https://cryptocasinomedia.com/press-releases/russian-regulator-instructs-google-to-remove-all-gambling-advertising-2014/)
+
+The Russian Federal Anti-Monopoly Service (FAS), has asked Google to remove all gambling advertising targeting Russian consumers, or face administrative penalties for breaching Russian advertising standards. The FAS found online gambling advertisements display
+
+regulation • Source: SBC News • Dec 12, 2014
+
+#### [Vienna Court gives back €440,000 to gambling addict](https://cryptocasinomedia.com/press-releases/vienna-court-gives-back-440000-to-gambling-addict-2014/)
+
+The Austrian civil court has rewarded a Vienna gambler with €440,000 of losses squandered on slot machines, after a the court ruled that he suffered from an addiction and that gambling premises could not spot his addiction to gambling and prevent him from play
+
+regulation • Source: SBC News • Dec 11, 2014
+
+#### [Scientific Games elects Haddrill as Vice Chairman of the Board](https://cryptocasinomedia.com/press-releases/scientific-games-elects-haddrill-as-vice-chairman-of-the-board-2014/)
+
+Scientific Games Corporation today announced the election of two new members to its Board of Directors (the “Board”). Richard M. Haddrill, former CEO of Bally Technologies, Inc. (“Bally”), was elected as Executive Vice Chairman of the Board on December 4, 2014
+
+regulation • Source: SBC News • Dec 10, 2014
+
+#### [First-Tier Tribunal questions Gambling Commission’s powers over premises](https://cryptocasinomedia.com/press-releases/first-tier-tribunal-questions-gambling-commissions-powers-over-premises-2014/)
+
+David Clifton, of gambling consultancy Clifton Davies, looks at the latest challenge to the Gambling Commission’s decision making process. A Decision Notice delivered on 8 December 2014 by the First-Tier Tribunal, quashing the Gambling Commission’s refusal to
+
+regulation • Source: SBC News • Dec 05, 2014
+
+#### [Kansspelautoriteit opens application process for Dutch igaming market](https://cryptocasinomedia.com/press-releases/kansspelautoriteit-opens-application-process-for-dutch-igaming-market-2014/)
+
+Kansspelautoriteit the gambling regulator for the Netherlands has opened its online gambling application process. Operators interested in servicing legal online gambling services to Dutch consumers, have been requested to apply via the Kansspelautoriteit websi
+
+regulation • Source: SBC News • Dec 05, 2014
+
+#### [Hippodrome to host International Casino Conference](https://cryptocasinomedia.com/press-releases/hippodrome-to-host-international-casino-conference-2014/)
+
+The iconic Hippodrome Casino, situated in London’s Leicester Square, has been chosen as the venue for the 2015 International Casino Conference (ICC), taking place on Monday 2nd February. Organised jointly by Clarion Events and the European Casino Association,
+
+regulation • Source: SBC News • Dec 04, 2014
+
+#### [Gambling Commission to approve dispute resolution bodies](https://cryptocasinomedia.com/press-releases/gambling-commission-to-approve-dispute-resolution-bodies-2014/)
+
+The Gambling Commission has been named as the competent authority for Alternative Dispute Resolution Entities who handle disputes relating to gambling under Europe’s Alternative Dispute Resolution (ADR) Directive which will be implemented by July 2015. This me
+
+regulation • Source: SBC News • Dec 03, 2014
+
+#### [Limiting FOBT stakes not the answer to problem gambling](https://cryptocasinomedia.com/press-releases/limiting-fobt-stakes-not-the-answer-to-problem-gambling-2014/)
+
+One of the key partners on the recently published research on FOBTs has said that limiting the size of stakes is not the way to deal with problem gambling issues. Featurespace, the Cambridge-based technology firm commissioned by the Responsible Gambling Trust
+
+regulation • Source: SBC News • Dec 02, 2014
+
+#### [Game of Thrones slot arrives online and on mobile](https://cryptocasinomedia.com/press-releases/game-of-thrones-slot-arrives-online-and-on-mobile-2014/)
+
+Microgaming has launched its hotly-anticipated Game of Thrones slot online and on mobile. Based on the international TV hit, Game of Thrones is a 5×3 reel game available in both 243 ways-to-win and 15 lines. Set in the world of Westeros and beyond, the game ce
+
+regulation • Source: SBC News • Dec 01, 2014
+
+#### [POC to have minimal impact on Isle on Man](https://cryptocasinomedia.com/press-releases/poc-to-have-minimal-impact-on-isle-on-man-2014/)
+
+Peter Greenhill Head of e-gaming for the Isle of Man Economic Development Department, stated that the Isle of Man’s governance remained positive, ahead of upcoming changes to the UK igaming market with the introduction of Point of Consumption Tax (1 December 2
+
+regulation • Source: SBC News • Nov 27, 2014
+
+#### [Gambling Commission publishes UK industry & market stats](https://cryptocasinomedia.com/press-releases/gambling-commission-publishes-uk-industry-market-stats-2014/)
+
+The UK Gambling Commission (UKGC) has published industry statistics for the five-year period 1 April 2009 to 31 March 2014. The figures provided for April 2013 to March 2014 are provisional (6) at this stage. The Gambling Commission has also published an Excel
+
+regulation • Source: SBC News • Nov 20, 2014
+
+#### [Judge to decide whether Trump Entertainment enters Chapter 7 Bankruptcy](https://cryptocasinomedia.com/press-releases/judge-to-decide-whether-trump-entertainment-enters-chapter-7-bankruptcy-2014/)
+
+US Bankruptcy Judge Kevin Gross of Delaware, has ordered Trump Entertainment Resorts to “show cause as to why the court should not convert its case for bankruptcy”. The Judge has scheduled a court hearing for 4 December, which will assess whether Trump Enterta
+
+regulation • Source: SBC News • Nov 20, 2014
+
+#### [Bally Shareholders approve Scientific Games acquisition terms](https://cryptocasinomedia.com/press-releases/bally-shareholders-approve-scientific-games-acquisition-terms-2014/)
+
+Bally Technologies announced that its shareholder had approved the $5.1 billion acquisition plan by lottery and gambling technology provider Scientific Games Corp (SGC). The approval gives SGC the right to complete the acquisition deal by the end of 2014. Ball
+
+regulation • Source: SBC News • Nov 19, 2014
+
+#### [Betfair shifts its New Jersey operations to Golden Nugget](https://cryptocasinomedia.com/press-releases/betfair-shifts-its-new-jersey-operations-to-golden-nugget-2014/)
+
+Betfair is set to continue its New Jersey online casino operations after announcing an agreement with Atlantic City’s Golden Nugget Casino. The deal with Golden Nugget Atlantic City who are operated by Caesars Entertainment will be the operators third since on
+
+regulation • Source: SBC News • Nov 18, 2014
+
+#### [Malta to expand igaming infrastructures](https://cryptocasinomedia.com/press-releases/malta-to-expand-igaming-infrastructures-2014/)
+
+The Government of Malta and the Malta Lotteries and Gaming Authority (LGA) have agreed to expand the country’s igaming infrastructures in order to create “the best iGaming business structure in the EU”. Malta’s Secretary of Competitiveness and Economic Growth
+
+regulation • Source: SBC News • Nov 14, 2014
+
+#### [White Hat gains UK licence](https://cryptocasinomedia.com/press-releases/white-hat-gains-uk-licence-2014/)
+
+White Hat Gaming, the bingo and casino content provider, has been granted a UK gambling license for its online bingo network. White Hat says the licence from the UK Gambling Commission emphasises its commitment to providing a safe and secure online gaming envi
+
+regulation • Source: SBC News • Nov 13, 2014
+
+#### [Betdigital appoints Professor Walter Patterson for compliance guidance](https://cryptocasinomedia.com/press-releases/betdigital-appoints-professor-walter-patterson-for-compliance-guidance-2014/)
+
+Betdigital has appointed government and technical consultant Professor Walter Patterson to ensure compliance with regulatory frameworks across jurisdictions in which the company operates. His work for various government bodies is internationally focused and in
+
+regulation • Source: SBC News • Nov 13, 2014
+
+#### [Cyberworld Studios ready to invest in social gambling](https://cryptocasinomedia.com/press-releases/cyberworld-studios-ready-to-invest-in-social-gambling-2014/)
+
+Mobile games and app developer Cyberworld Studios has announced that it will begin to invest in the burgeoning social gambling sector, as it looks to increase its product portfolio and offerings. Cyberworld management stated that it was currently researching m
+
+regulation • Source: SBC News • Nov 13, 2014
+
+#### [Perform Group to de-list as Access Industries takes over](https://cryptocasinomedia.com/press-releases/perform-group-to-de-list-as-access-industries-takes-over-2014/)
+
+Perform Group is to be de-listed from the London Stock Exchange following reports that private investment group Access Industries is set to acquire the media rights and data operator. In September Access Industries lead by US billionaire Len Blavatnik had begu
+
+regulation • Source: SBC News • Nov 11, 2014
+
+#### [Malta to help igaming sector face European legislation threats](https://cryptocasinomedia.com/press-releases/malta-to-help-igaming-sector-face-european-legislation-threats-2014/)
+
+Malta Secretary of Economic Growth Dr José Herrera stated that the Maltese Government were committed to working with the online gambling operators in order to reduce the impact of European legislation affecting sector growth. Speaking at an economic seminar in
+
+regulation • Source: SBC News • Nov 10, 2014
+
+#### [Ainsworth agrees content partnership with Playtech](https://cryptocasinomedia.com/press-releases/ainsworth-agrees-content-partnership-with-playtech-2014/)
+
+Casino gaming technology provider Ainsworth Game Technology has announced that it has entered a strategic online content partnership with igaming technology supplier Playtech. The cooperation will see a range of Ainsworth casino gaming titles migrated to Playt
+
+regulation • Source: SBC News • Nov 07, 2014
+
+#### [EveryMatrix launches Japan Gambling White Paper](https://cryptocasinomedia.com/press-releases/everymatrix-launches-japan-gambling-white-paper-2014/)
+
+Igaming technology and services provider EveryMatrix has published an industry white paper on the proposed casino gambling bill for Japan – ‘Integrated Resort Promotion Bill’. EveryMatrix gives readers insight into current market conditions, and regulatory/pol
+
+regulation • Source: SBC News • Nov 06, 2014
+
+#### [Hanging tough: how the ASA plans to regulate gambling ads](https://cryptocasinomedia.com/press-releases/hanging-tough-how-the-asa-plans-to-regulate-gambling-ads-2014/)
+
+Scott Longley, editorial director at Regulus Insights, takes a look at the recent ASA report in to gambling advertising and finds plenty in there to concern the industry. If there is some good news for the UK’s gambling companies from the Advertising Standards
+
+regulation • Source: SBC News • Nov 05, 2014
+
+#### [GTECH secures $2.6 billion financing agreement to finalise IGT acquisition](https://cryptocasinomedia.com/press-releases/gtech-secures-26-billion-financing-agreement-to-finalise-igt-acquisition-2014/)
+
+Lottery and gambling technology provider GTECH SpA has announced that it has entered a $2.6 billion five year senior facilities agreement with a syndicate of twenty banks in order to finalise its acquisition of International Game Technology (IGT). The financin
+
+regulation • Source: SBC News • Oct 30, 2014
+
+#### [MiGS partners with the BiG Foundation for Charity Lunch on the 13th November](https://cryptocasinomedia.com/press-releases/migs-partners-with-the-big-foundation-for-charity-lunch-on-the-13th-november-2014/)
+
+Organisers of the Malta iGaming Seminar (MiGS), an established iGaming conference, announced that they are pleased to partner with the BiG Foundation, an industry-initiated endeavor to raise funds for deserving charities. They will be organizing a fund-raising
+
+regulation • Source: SBC News • Oct 28, 2014
+
+#### [Scientific Games faces Bally acquisition financing concerns](https://cryptocasinomedia.com/press-releases/scientific-games-faces-bally-acquisition-financing-concerns-2014/)
+
+Scientific Games Corporation’s planned $5.1 billion (£3.25 billion) acquisition of Bally Technologies Inc has been put in doubt following an inability by Scientific Games investment syndicate to secure financing for its acquisition. Bloomberg News reported tha
+
+sweepstakes • Source: SBC News • Oct 28, 2014
+
+#### [Social Gambling developer Playstudios raises $20 million](https://cryptocasinomedia.com/press-releases/social-gambling-developer-playstudios-raises-20-million-2014/)
+
+Casino social games developer, Playstudios announced that it had raised $20 million in its latest round of venture financing, as the social gambling start-up looks to establish itself as a leader in the social gambling market. The social casino games studio co
+
+regulation • Source: SBC News • Oct 23, 2014
+
+#### [Net Entertainment sees revenue & profit increase in Q3 2014](https://cryptocasinomedia.com/press-releases/net-entertainment-sees-revenue-profit-increase-in-q3-2014-2014/)
+
+Igaming content provider Net Entertainment recorded a Q3 2014 revenue increase of 41.8%, posting gaming revenues of SEK 217.2 (£18.7 million) (Q3 2013 – SEK 153.1 million). Increase gaming revenues were supported by an increase operating profit of SEK 73.4 mil
+
+regulation • Source: SBC News • Oct 22, 2014
+
+#### [ICE 2015 heats up with over 1000 registrations in 3 days](https://cryptocasinomedia.com/press-releases/ice-2015-heats-up-with-over-1000-registrations-in-3-days-2014/)
+
+Registration for ICE 2015 has gone live with in excess of 1,000 international gaming professionals reserving their tickets atwww.icetotallygaming.com in the first 72-hours of the system being activated. The ICE Totally Gaming website has been designed to refle
+
+regulation • Source: SBC News • Oct 21, 2014
+
+#### [Vermantia expands international management team with Clarke & Plaskow](https://cryptocasinomedia.com/press-releases/vermantia-expands-international-management-team-with-clarke-plaskow-2014/)
+
+Gambling technology and services provider Vermantia is expanding its international management team, attracting world-class talent to compete in the international arena of licensed gaming. Vermantia has announced the appointment of Tony Plaskow as Head of Sales
+
+regulation • Source: SBC News • Oct 21, 2014
+
+#### [NYX Gaming – Dredd debuts on Gala Coral](https://cryptocasinomedia.com/press-releases/nyx-gaming-dredd-debuts-on-gala-coral-2014/)
+
+NYX Gaming Group has announced the debut launch at Gala Coral of the exclusive new Judge Dredd slot game. NextGen had announced earlier in the year an exclusive licensing deal which allows for the creation of games featuring the popular 2000 AD character. Judg
+
+regulation • Source: SBC News • Oct 17, 2014
+
+#### [Increased industry marketing spend affects NetPlay TV performance](https://cryptocasinomedia.com/press-releases/increased-industry-marketing-spend-affects-netplay-tv-performance-2014/)
+
+NetPlay TV Plc issued its Q3 2014 trading update. The interactive gambling operator who had suffered an H1 2014 profits decline of 50%, reported that revenues had remained broadly flat during the period. The operator recorded gaming revenues of £6.4 million (Q
+
+regulation • Source: SBC News • Oct 16, 2014
+
+#### [iGaming North America brings together industry band](https://cryptocasinomedia.com/press-releases/igaming-north-america-brings-together-industry-band-2014/)
+
+iGaming North America (iGNA) will be adding something new to the line-up for its 2015 conference, taking place on the 14th – 16th April in Las Vegas. While the event is known for its quality program content/speakers and useful networking, the organisers are ad
+
+regulation • Source: SBC News • Oct 15, 2014
+
+#### [Dutch regulator issues fines over unlicensed casino activity](https://cryptocasinomedia.com/press-releases/dutch-regulator-issues-fines-over-unlicensed-casino-activity-2014/)
+
+Kansspelautoriteit the Dutch gambling regulator has issued fines totalling €310,000 (£245,000) to Redcorp SA and Bluemay Enterprises NV for unlicensed online gambling activity. The regulator issues the fines with regards to the operations of 7red.nl casino and
+
+regulation • Source: SBC News • Oct 15, 2014
+
+#### [Caesars Entertainment appoints Keith Causey as Chief Accounting Officer](https://cryptocasinomedia.com/press-releases/caesars-entertainment-appoints-keith-causey-as-chief-accounting-officer-2014/)
+
+Gambling and Entertainment operator Caesars Entertainment Corporation has announced the appointment of Keith Causey as Senior Vice President and Chief Accounting Officer. The casino operator announced that Causey is set to replace outgoing Accounting Officer D
+
+regulation • Source: SBC News • Oct 14, 2014
+
+#### [Ainsworth breaks ground for Las Vegas HQ](https://cryptocasinomedia.com/press-releases/ainsworth-breaks-ground-for-las-vegas-hq-2014/)
+
+Gambling technology firm Ainsworth held a ground breaking ceremony for the announcement of the building of the company’s new 290,000 square foot headquarters in Las Vegas. The ground breaking ceremony saw Ainsworth Founder Len Ainsworth dig the first sod of la
+
+regulation • Source: SBC News • Oct 10, 2014
+
+#### [EBEN bestows Gold certification on INTRALOT](https://cryptocasinomedia.com/press-releases/eben-bestows-gold-certification-on-intralot-2014/)
+
+INTRALOT has received the highest distinction, the Gold Certification in ‘Social, Environmental and Ethical Governance’ by the European Business Ethics Network (EBEN), following a comprehensive process of evaluation of corporate best practices. The certificati
+
+regulation • Source: SBC News • Oct 09, 2014
+
+#### [Middlesbrough £25 million casino complex in doubt](https://cryptocasinomedia.com/press-releases/middlesbrough-25-million-casino-complex-in-doubt-2014/)
+
+The £25 million construction of Middlesbrough’s casino complex has been left in doubt as Stockton based commercial property developer Jomast Developments has not been able to confirm when work will begin on the planned site. The developer beat off competition
+
+regulation • Source: SBC News • Oct 07, 2014
+
+#### [Equiom to appear at EiG](https://cryptocasinomedia.com/press-releases/equiom-to-appear-at-eig-2014/)
+
+Equiom is to once again demonstrate its e-Gaming expertise at the European iGaming Congress and Expo (EiG) on 21-23 October. The international trust and corporate services provider will be represented by two of its e-Gaming specialists; Barry Smith and Adam Be
+
+regulation • Source: SBC News • Oct 07, 2014
+
+#### [GTECH board calls shareholder meeting for IGT acquisition](https://cryptocasinomedia.com/press-releases/gtech-board-calls-shareholder-meeting-for-igt-acquisition-2014/)
+
+The Governance Board of GTECH SpA has announced a planned extraordinary shareholders’ meeting on 4 November to outline the steps needed by the technology and lottery provider to finalise its acquisition of International Game Technology (IGT). The GTECH SpA boa
+
+regulation • Source: SBC News • Oct 06, 2014
+
+#### [Gambling Compliance – Positive outlook for UK’s online gaming industry](https://cryptocasinomedia.com/press-releases/gambling-compliance-positive-outlook-for-uks-online-gaming-industry-2014/)
+
+Growth in Britain’s online gambling industry is expected to remain robust, with turnover set to break £3bn in the next two years despite the Government’s point of consumption tax (PoC). A new report by GamblingCompliance Research Services (GCRS) estimates that
+
+regulation • Source: SBC News • Oct 02, 2014
+
+#### [European Commission to extend Gibraltar corporate tax probe](https://cryptocasinomedia.com/press-releases/european-commission-to-extend-gibraltar-corporate-tax-probe-2014/)
+
+Gibraltar’s tax rulings and frameworks are to be further examined by the European Commission (EC), as European Union (EU) member states, notably Spain have complained about Gibraltar corporate tax regime favouring certain Gibraltar registered companies, who ma
+
+regulation • Source: SBC News • Sep 24, 2014
+
+#### [32Red posts record performance for H1 2014](https://cryptocasinomedia.com/press-releases/32red-posts-record-performance-for-h1-2014-2014/)
+
+Ahead of the introduction of the UK POC tax and changes in gambling regulations, igaming operator 32Red Plc published its H1 2014 interim results. The operator produced record results with regards to gaming revenues and EBITDA. 32Red recorded H1 2014 Gross Gam
+
+regulation • Source: SBC News • Sep 23, 2014
+
+#### [Jenny Williams to depart as UKGC Chief Executive](https://cryptocasinomedia.com/press-releases/jenny-williams-to-depart-as-ukgc-chief-executive-2014/)
+
+The UK’s Gambling Commission is starting the process of finding a replacement for chief executive Jenny Williams, whose second five-year term in charge of the regulator will come to an end next year. Chairman Philip Graf has been contacting industry operators
+
+regulation • Source: SBC News • Sep 23, 2014
+
+#### [Hong Kong Bureau will not block unlicensed gambling sites](https://cryptocasinomedia.com/press-releases/hong-kong-bureau-will-not-block-unlicensed-gambling-sites-2014/)
+
+Hong Kong gaming regulators will not follow the recently implemented Singapore measures relating to the blocking of access to unlicensed online gambling sites. The Hong Kong Bureau of Home Affairs told local media outlets, that it did not intend to follow Sing
+
+regulation • Source: SBC News • Sep 22, 2014
+
+#### [GameAccount signs mobile partnership with SENSE3](https://cryptocasinomedia.com/press-releases/gameaccount-signs-mobile-partnership-with-sense3-2014/)
+
+GameAccount Network , developer and supplier of enterprise-level B2B gaming software and online gaming content, announces the extension of an existing partnership with a major undisclosed US casino operator to deploy the SENSE3 Mobile Casino real money gaming
+
+regulation • Source: SBC News • Sep 22, 2014
+
+#### [Wild new slot on William Hill Vegas](https://cryptocasinomedia.com/press-releases/wild-new-slot-on-william-hill-vegas-2014/)
+
+NextGen Gaming, the Sydney, Australia based slots studio of NYX Gaming Group, has released Gorilla Go Wild to William Hill Vegas; the latest partnership title developed between the two businesses. Both NextGen & William Hill have attempted to re-write the slot
+
+regulation • Source: SBC News • Sep 19, 2014
+
+#### [UKGC revokes BetButler’s operating licence](https://cryptocasinomedia.com/press-releases/ukgc-revokes-betbutlers-operating-licence-2014/)
+
+The Gambling Commission has announced that it has revoked BetButler’s remote operating licence ‘having considered all the available information’. Given that the website stopped operating at the end of August, the Commission’s actions is unlikely to have too mu
+
+regulation • Source: SBC News • Sep 19, 2014
+
+#### [Energy boosts its slots portfolio](https://cryptocasinomedia.com/press-releases/energy-boosts-its-slots-portfolio-2014/)
+
+European-facing casino brand EnergyCasino is set to add online and mobile content from Net Entertainment and Microgaming as it looks to expand operations beyond its core Central European markets. The casino, currently in its second year of operation, offers a
+
+regulation • Source: SBC News • Sep 15, 2014
+
+#### [Harry Parkes – VisualDNA – The Psychology Blueprint](https://cryptocasinomedia.com/press-releases/harry-parkes-visualdna-the-psychology-blueprint-2014/)
+
+SBC starts this week interviewing Harry Parkes, Product Director for WHY Analytics from VisualDNA, on Big Data impacts within igaming’s value chain and how Predictive Analytics can help operators make smarter more informed decisions throughout their operations
+
+regulation • Source: SBC News • Sep 15, 2014
+
+#### [Clock ticking for UK licence application](https://cryptocasinomedia.com/press-releases/clock-ticking-for-uk-licence-application-2014/)
+
+Offshore operators only have until midnight on Tuesday 16 September to apply for licences allowing them to continue to provide gambling services to consumers in Britain after the Gambling (Licensing and Advertising) Act comes into force on 1 October. Offshore
+
+regulation • Source: SBC News • Sep 15, 2014
+
+#### [Brazil criticised for stalling Gambling Bill review](https://cryptocasinomedia.com/press-releases/brazil-criticised-for-stalling-gambling-bill-review-2014/)
+
+The Brazilian National Senate, has come under criticism for the exhaustive process facing the review of the Online Gambling Bill. Critics have pointed that the draft Bill faces too many committee appraisals and third party oversights which will stall the feder
+
+regulation • Source: SBC News • Sep 09, 2014
+
+#### [Nick Hill – EveryMatrix – The New Game](https://cryptocasinomedia.com/press-releases/nick-hill-everymatrix-the-new-game-2014/)
+
+As future legislative changes and new taxation schemes enter the online gaming sector, SBC caught up with Nick Hill Sales & Marketing Director of EveryMatrix, to discuss impacts on igamings operational value chain and its affect on the relationships between B2
+
+regulation • Source: SBC News • Sep 08, 2014
+
+#### [Cashbet partners with iSoftBet for access to Real Money inventory](https://cryptocasinomedia.com/press-releases/cashbet-partners-with-isoftbet-for-access-to-real-money-inventory-2014/)
+
+iSoftBet has announced a new partnership with up-and-coming mobile casino operator CashBet to incorporate its premium, real-money online casino games into apps for PC, iOS and Android devices. The UK market will now be able to access iSoftBet’s range of stunni
+
+regulation • Source: SBC News • Sep 08, 2014
+
+#### [Breon Corcoran – sustainability key to Betfair’s future performance](https://cryptocasinomedia.com/press-releases/breon-corcoran-sustainability-key-to-betfairs-future-performance-2014/)
+
+Following the positive results published in its opening Q1 2015 results, Betfair Chief Executive Breon Corcoran outlined that the operator would focus on product refinement and operational sustainability in order to continue Betfair’s improved financial perfor
+
+regulation • Source: SBC News • Sep 04, 2014
+
+#### [CashBet extends gaming inventory with new partnerships](https://cryptocasinomedia.com/press-releases/cashbet-extends-gaming-inventory-with-new-partnerships-2014/)
+
+CashBet (www.cashbet.com) today announced partnerships with leading game providers Aspect Gaming, iSoftBet and Revolver Gaming to incorporate their premium, real-money online casino games into apps for PC, iOS and Android devices. Audiences in the United Kingd
+
+regulation • Source: SBC News • Sep 01, 2014
+
+#### [Yea & Teufelberger outline strategy for bwin.party recovery](https://cryptocasinomedia.com/press-releases/yea-teufelberger-outline-strategy-for-bwinparty-recovery-2014/)
+
+Having reported a revenue decrease of 7% in their H1 2014 interim results, bwin.party Chief Executive Norbert Teufelberger and company Chairman Philip Yea outlined key criteria for the operator’s recovery. The company directors pinpointed to a restructuring of
+
+regulation • Source: SBC News • Aug 28, 2014
+
+#### [Playtech confident of hitting yearly targets as revenues rise 21%](https://cryptocasinomedia.com/press-releases/playtech-confident-of-hitting-yearly-targets-as-revenues-rise-21-2014/)
+
+Igaming software supplier Playtech reported a strong opening half to 2014, with revenues up 21% to €214.4 million (£171 million). The software supplier reported further good news, with adjusted EBITDA up 28% year on year to €98 million (£77.9 million) The stro
+
+regulation • Source: SBC News • Aug 26, 2014
+
+#### [Calvin Ayre donates $2 million to Antigua homes project](https://cryptocasinomedia.com/press-releases/calvin-ayre-donates-2-million-to-antigua-homes-project-2014/)
+
+iGaming billionaire and founder of Bodog enterprises Calvin Ayre, has backed Antiguan Government project 500 new homes in 500 days with US $2 million (£1.25 million) donation, in order to help kick start the charity project. The Antiguan Government has created
+
+regulation • Source: SBC News • Aug 22, 2014
+
+#### [GTECH secures $10.7 billion acquisition loan](https://cryptocasinomedia.com/press-releases/gtech-secures-107-billion-acquisition-loan-2014/)
+
+Gambling and lottery technology provider GTECH has secured a $10.7 billion loan in order to finalise its acquisition of slot machine manufacturer International Game Technology (IGT). Business news source Bloomberg, stated that the $10.7 billion had been grante
+
+regulation • Source: SBC News • Aug 22, 2014
+
+#### [Betdigital gets UK licence](https://cryptocasinomedia.com/press-releases/betdigital-gets-uk-licence-2014/)
+
+Content and systems developer Betdigital has been awarded its Remote Gambling Software Operating Licence by the UK Gambling Commission. Betdigital joins a select few suppliers that have the necessary licensing to meet the terms of the new Gambling (Licensing a
+
+regulation • Source: SBC News • Aug 22, 2014
+
+#### [Ström sells shares in Unibet](https://cryptocasinomedia.com/press-releases/strm-sells-shares-in-unibet-2014/)
+
+Anders Ström, Chairman of the Board of Directors of in Unibet Group Plc , through Anders Ström Core Holdings (ASCH) has sold 930,000 shares, corresponding to approximately 3.3 per cent of the shares and voting rights in the company, to institutional investors.
+
+regulation • Source: SBC News • Aug 22, 2014
+
+#### [Dutch gambling regulator “goes rogue” on elderly couple after radio interview on housing lottery](https://cryptocasinomedia.com/press-releases/dutch-gambling-regulator-goes-rogue-on-elderly-couple-after-radio-interview-on-2014/)
+
+The Dutch gambling regulator Kansspelautoriteit “cracked down” last week on an elderly couple (74 and 75 years of age) living in South Africa after c Commenting on Dutch radio on the lottery of their South African house. They were punished with a EUR 80,000 fi
+
+regulation • Source: SBC News • Aug 21, 2014
+
+#### [UK Law: Are you part of the the Supply Chain Gang?](https://cryptocasinomedia.com/press-releases/uk-law-are-you-part-of-the-the-supply-chain-gang-2014/)
+
+In a series of articles, David Clifton, director at licensing and gambling consultancy Clifton Davies, takes a look at the changes to the UK’s gambling licensing laws which are due to be in place by October. The requirement for suppliers to be licensed has bee
+
+regulation • Source: SBC News • Aug 20, 2014
+
+#### [Swiss CDCM backs implementation of igaming frameworks](https://cryptocasinomedia.com/press-releases/swiss-cdcm-backs-implementation-of-igaming-frameworks-2014/)
+
+The Swiss Conference of the Cantonal Directors (CDCM), the governmental body in charge of the nation’s gambling and lottery frameworks, has announced its support for the regulation of its igaming industry. May 2014 saw the Swiss Government publish its initial
+
+regulation • Source: SBC News • Aug 20, 2014
+
+#### [UK Law: Operators must justify grey market business](https://cryptocasinomedia.com/press-releases/uk-law-operators-must-justify-grey-market-business-2014/)
+
+In a series of articles, David Clifton, director at licensing and gambling consultancy Clifton Davies, takes a look at the changes to the UK’s gambling licensing laws which are due to be in place by October. The UKGC said it wants operators to justify their in
+
+regulation • Source: SBC News • Aug 14, 2014
+
+#### [Point of consumption tax will hit Rank’s performance](https://cryptocasinomedia.com/press-releases/point-of-consumption-tax-will-hit-ranks-performance-2014/)
+
+Rank Group, owner of the Grosvenor casino and Mecca bingo brands, has announced a 13% increase in ‘continuing business revenues’ for the 12 months to 30 June 2014, with retail growth considerably outstripping its digital performance. Revenues increased 15% for
+
+regulation • Source: SBC News • Aug 14, 2014
+
+#### [Svensson departs as Mr Green CMO](https://cryptocasinomedia.com/press-releases/svensson-departs-as-mr-green-cmo-2014/)
+
+Mr Green have announced the departure of Henrik Svensson Chief Marketing Officer. Svenssons departure will see a reorganisation of Mr Green’s marketing operations, as Svenssons responsibilities will be split into two separate roles. Mr Green CEO Mikael Pawlo,
+
+regulation • Source: SBC News • Aug 07, 2014
+
+#### [SBCNews – SIGMA Interview – Base Camp Malta!](https://cryptocasinomedia.com/press-releases/sbcnews-sigma-interview-base-camp-malta-2014/)
+
+The Summit of iGaming Malta (SIGMA), commences on the 31st of October, and promises to be the most important new igaming conference in the 2014 igaming conference calendar. SIGMA will put to the forefront of its agenda, key operational and marketing issues eff
+
+regulation • Source: SBC News • Aug 01, 2014
+
+#### [Commission issues application deadline reminder](https://cryptocasinomedia.com/press-releases/commission-issues-application-deadline-reminder-2014/)
+
+With the UK’s Gambling (Licensing and Advertising) Act expected to come into force on 1 October 2014, offshore gambling operators – currently regulated overseas but transacting with consumers in Britain – wishing to continue to provide services in Britain beyo
+
+sweepstakes • Source: SBC News • Jul 31, 2014
+
+#### [Williams adapts land-based slots for online](https://cryptocasinomedia.com/press-releases/williams-adapts-land-based-slots-for-online-2014/)
+
+Williams Interactive has announced the launch of two new games, YAHTZEE online slots, and social casino game, Gold Fish Casino Slots. YAHTZEE is the first Hasbro game addition to its Game Server library of authentic Vegas-style and UK-favourite casino games, w
+
+regulation • Source: SBC News • Jul 31, 2014
+
+#### [Online experts lined up for Macao Gaming Summit](https://cryptocasinomedia.com/press-releases/online-experts-lined-up-for-macao-gaming-summit-2014/)
+
+Organisers of the upcoming Macao Gaming Summit, which takes place alongside the Macao Gaming Show at the Ventian Macao, have confirmed a speaker line-up consisting of many of the leading authorities on gaming in Asia. The 2014 Summit, whose theme is ‘Asian Gam
+
+regulation • Source: SBC News • Jul 30, 2014
+
+#### [Dictao welcomes European recommendations](https://cryptocasinomedia.com/press-releases/dictao-welcomes-european-recommendations-2014/)
+
+Dictao, the regulatory compliance solution provider for online gaming operators, welcomes the European Commission decision to recognize the control system, or SAFE, as the overall most effective solution for consumer protection. On July 14th, the European Comm
+
+regulation • Source: SBC News • Jul 29, 2014
+
+#### [GameAccount launches new cutting edge iGaming back office](https://cryptocasinomedia.com/press-releases/gameaccount-launches-new-cutting-edge-igaming-back-office-2014/)
+
+GameAccount Network plc developer and supplier of enterprise-level B2B gaming software and online gaming content, announces the commercial launch of the next generation iSight Back Office.™ The newly re-engineered iSight Back Office™ will empower operators of
+
+regulation • Source: SBC News • Jul 28, 2014
+
+#### [Ory Weihs XLMedia – SIGMA Interview – Public Gains](https://cryptocasinomedia.com/press-releases/ory-weihs-xlmedia-sigma-interview-public-gains-2014/)
+
+Ahead of the Summit of iGaming Malta (31 Oct – 1 Nov), Team SBC talks to XLMedia Founder and CEO Ory Weihs, to get the lowdown on XL Media’s successful IPO launch. Having founded XLMedia in 2008, Ory Weihs successfully negotiated an initial public on the Londo
+
+regulation • Source: SBC News • Jul 21, 2014
+
+#### [RGT publishes self-exclusion survey](https://cryptocasinomedia.com/press-releases/rgt-publishes-self-exclusion-survey-2014/)
+
+A survey of gambling operators and treatment providers has shown a consensus regarding the priorities for improving self-exclusion as a harm minimisation tool. The study, which surveyed perspectives from industry operators, has been published today by the Resp
+
+regulation • Source: SBC News • Jul 17, 2014
+
+#### [Unprecedented levels of interest for upcoming Malta Gaming Summit](https://cryptocasinomedia.com/press-releases/unprecedented-levels-of-interest-for-upcoming-malta-gaming-summit-2014/)
+
+The Summit of iGaming in Malta, SiGMA, being held between October 31st and November 1st, is set to become one of the largest, most-dedicated remote iGaming exhibitions and conferences for affiliates, operators and suppliers of the industry, with 2,500+ delegat
+
+regulation • Source: SBC News • Jul 17, 2014
+
+#### [EC seeks improved igaming player protections from EU](https://cryptocasinomedia.com/press-releases/ec-seeks-improved-igaming-player-protections-from-eu-2014/)
+
+The European Commission (EC) has made several customer safety and protection recommendations to the European Union (EU), in the publishing of its Commission Recommendations on European online gambling services. The Document fully titled ‘Principles for the pro
+
+regulation • Source: SBC News • Jul 16, 2014
+
+#### [GTECH set to buy IGT for $4.7 billion](https://cryptocasinomedia.com/press-releases/gtech-set-to-buy-igt-for-47-billion-2014/)
+
+After weeks of speculation GTECH SpA have confirmed that it will buy Las Vegas based slots machine and gambling provisions manufacturer International Game Technology (IGT) for $4.7 billion (£2.74 billion). Business news sources speculate that GTECH have struct
+
+regulation • Source: SBC News • Jul 15, 2014
+
+#### [EC recommendations get gambling industry support](https://cryptocasinomedia.com/press-releases/ec-recommendations-get-gambling-industry-support-2014/)
+
+The Remote Gambling Association (RGA) has welcomed the recent EC recommendations designed to help Member States provide a high level of consumer protection for online gamblers. The recommendations, the follow-up of the 2012 Action plan designed to pave the way
+
+regulation • Source: SBC News • Jul 14, 2014
+
+#### [GTECH preps $4 billion IGT takeover](https://cryptocasinomedia.com/press-releases/gtech-preps-4-billion-igt-takeover-2014/)
+
+Italian newspaper La Repubblica reported this weekend that Milan stock listed gambling/lottery technology and provisions supplier GTECH SpA were preparing a bold $ 4 billion (£2.33 billion) acquisition offer to purchase International Game Technology – IGT. The
+
+regulation • Source: SBC News • Jul 14, 2014
+
+#### [Vincent van ‘t Riet – Mbolo.nl- Dutch gambling reform throws up winners & losers](https://cryptocasinomedia.com/press-releases/vincent-van-t-riet-mbolonl-dutch-gambling-reform-throws-up-winners-losers-2014/)
+
+The die is finally cast. The Dutch Council of Ministers (cabinet) has given state secretary Fred Teeven the go ahead for his gambling reform. Last Friday, Teeven finally got the approval he sought after on three main issues: online gambling, lottery reforms an
+
+regulation • Source: SBC News • Jul 11, 2014
+
+#### [Krantz to spearhead NetEnt’s US ambitions](https://cryptocasinomedia.com/press-releases/krantz-to-spearhead-netents-us-ambitions-2014/)
+
+Slots developer NetEnt has announced that Björn Krantz, Managing Director at Net Entertainment Malta Ltd, will lead the company’s expansion into North America. NetEnt has been closely monitoring and evaluating the developments in North America. and now believe
+
+regulation • Source: SBC News • Jul 10, 2014
+
+#### [NYX system open for Belgium](https://cryptocasinomedia.com/press-releases/nyx-system-open-for-belgium-2014/)
+
+Following a recent agreement with Unibet Group, NYX OGS content is now available in the regulated Belgian market. NYX says its Open Gaming System is the most efficient way to access hundreds of games titles for web and mobile through one single efficient integ
+
+regulation • Source: SBC News • Jul 09, 2014
+
+#### [888 performance ‘significantly ahead’ for 2014](https://cryptocasinomedia.com/press-releases/888-performance-significantly-ahead-for-2014-2014/)
+
+Online gaming operator 888 has said that it expects to announce a first half performance ‘significantly ahead’ of last year’ in a surprise trading update to the London Stock Exchange. For the six month period ended 30 June 2014, 888 said it has continued to de
+
+regulation • Source: SBC News • Jul 08, 2014
+
+#### [Willem van Oort – Gaming in Holland Conference Review](https://cryptocasinomedia.com/press-releases/willem-van-oort-gaming-in-holland-conference-review-2014/)
+
+GAMING IN HOLLAND CONFERENCE: DAY 1 With 225 attendees from 22 countries, the Gaming in Holland Conference 2014 was the biggest edition yet and the first edition to sell out completely. Speakers and visitors alike look back on a successful conference: a must-v
+
+sweepstakes • Source: SBC News • Jul 08, 2014
+
+#### [Amaya in as lead sponsor for GiGse](https://cryptocasinomedia.com/press-releases/amaya-in-as-lead-sponsor-for-gigse-2014/)
+
+Organisers of GiGse and the Social Casino Summit are pleased to announce that the Amaya Gaming Group will be returning as the lead sponsor of the 14th annual Global iGaming Summit & Expo (GiGse) from July 14 to 16, 2014 at the Hyatt Regency in San Francisco. G
+
+regulation • Source: SBC News • Jul 07, 2014
+
+#### [Focus on stadium naming rights – part 3 – The End Game](https://cryptocasinomedia.com/press-releases/focus-on-stadium-naming-rights-part-3-the-end-game-2014/)
+
+With six Premiership clubs now enjoying commercial stadium deals it’s perhaps a surprise that the other top clubs are yet to do so. It is however not for want of trying; as far back as 2009 Chelsea openly admitted they were considering selling off the Stamford
+
+sweepstakes • Source: SBC News • Jul 04, 2014
+
+#### [Bally completes $100m acquisition of social casino operator](https://cryptocasinomedia.com/press-releases/bally-completes-100m-acquisition-of-social-casino-operator-2014/)
+
+Bally Technologies, Inc, a leader in gaming machines, table-game products, casino-management systems, has completed the acquisition of online social casino company Dragonplay Ltd for $100m. Launched in 2010, Dragonplay ranks among the 10 top-grossing game deve
+
+regulation • Source: SBC News • Jul 01, 2014
+
+#### [ICC backs Lou Vincent life ban](https://cryptocasinomedia.com/press-releases/icc-backs-lou-vincent-life-ban-2014/)
+
+The International Cricket Council (ICC) has supported the England and Wales Cricket Board (ECB) and the Champions League Twenty20 (CLT20) Governing Council decisions to impose life bans on Lou Vincent for breaching their respective Anti-Corruption Codes. In a
+
+regulation • Source: SBC News • Jul 01, 2014
+
+#### [Attractive Jersey is an option for operators](https://cryptocasinomedia.com/press-releases/attractive-jersey-is-an-option-for-operators-2014/)
+
+A Jersey-based online gaming consultancy is encouraging the industry to consider the lucrative opportunities the Channel Island has to offer as a jurisdiction. Phil Shaw set up Think Gaming Limited in Jersey in response to the brand new and highly competitive
+
+regulation • Source: SBC News • Jul 01, 2014
+
+#### [Microgaming’s charity day raises £8k](https://cryptocasinomedia.com/press-releases/microgamings-charity-day-raises-8k-2014/)
+
+The inaugural Microgaming Manx Cancer Help Golf Day held on 19 June raised a magnificent £8,170 for the charity. Eighteen teams took on the 18 holes of Mount Murray Golf Club and the AM-AM competition proved even hotter than the weather. At the finish, two wer
+
+regulation • Source: SBC News • Jun 26, 2014
+
+#### [Operators given September 16 licence application deadline](https://cryptocasinomedia.com/press-releases/operators-given-september-16-licence-application-deadline-2014/)
+
+Online operators in white listed jurisdictions who wish to get a local licence in the UK ahead of the implementation of the point of consumption (POC) regulations have been given a deadline to apply of the 16 September by the Gambling Commission. The deadline
+
+sweepstakes • Source: SBC News • Jun 23, 2014
+
+#### [GIGse lines up exclusive speakers](https://cryptocasinomedia.com/press-releases/gigse-lines-up-exclusive-speakers-2014/)
+
+The organiser of July’s GiGse has confirmed that an unprecedented 45 expert industry speakers will be appearing exclusively at the 14th annual iGaming event, taking place across 14-16 July, 2014 at the Hyatt Regency in San Francisco. The exclusive line-up of t
+
+regulation • Source: SBC News • Jun 19, 2014
+
+#### [Ladbrokes completes refinancing to extend existing bank facilities](https://cryptocasinomedia.com/press-releases/ladbrokes-completes-refinancing-to-extend-existing-bank-facilities-2014/)
+
+Ladbrokes has completed its balance sheet refinancing to extend its existing bank facilities, which together with the completion of the £100m retail bond offer, results in an extension of debt maturity on attractive terms as well as diversifying its sources of
+
+regulation • Source: SBC News • Jun 19, 2014
+
+#### [38% mobile revenue growth in two years predicted](https://cryptocasinomedia.com/press-releases/38-mobile-revenue-growth-in-two-years-predicted-2014/)
+
+A new report from Juniper Research has revealed that by 2016 total revenues from mobile games will reach $28.9 billion – a growth of over 38% on the 2014 figure of $20.9bn. The report highlights that in an effort to maximize their apps’ potential, developers a
+
+regulation • Source: SBC News • Jun 10, 2014
+
+#### [Isle of Man moves to tackle digital currencies](https://cryptocasinomedia.com/press-releases/isle-of-man-moves-to-tackle-digital-currencies-2014/)
+
+The Isle of Man is to take ‘specific actions’ aimed at helping protect businesses and customers utilising digital currencies and provide an environment for high-quality businesses in this rapidly emerging field who wish to operate here. The online gaming juris
+
+regulation • Source: SBC News • Jun 09, 2014
+
+#### [LeoVegas gets in the App Store](https://cryptocasinomedia.com/press-releases/leovegas-gets-in-the-app-store-2014/)
+
+LeoVegas.com, the winner of last year’s “innovation in casino” category at the EGR awards, is continuing to lead the way into the mobile future by launching the next mGaming experience in iTunes App Store. Attempting to stay true to LeoVegas.com’s “mobile firs
+
+sweepstakes • Source: SBC News • Jun 06, 2014
+
+#### [Bally buys social operator Dragonplay for US$100m](https://cryptocasinomedia.com/press-releases/bally-buys-social-operator-dragonplay-for-us100m-2014/)
+
+Bally Technologies, Inc is to spend up to US$100m acquiring Dragonplay Ltd, the online social casino company headquartered in Tel Aviv, Israel, with top-grossing applications for Android, as well as a significant presence on Facebook and Apple iOS. Launched in
+
+regulation • Source: SBC News • Jun 06, 2014
+
+#### [Microgaming gets Lucky247](https://cryptocasinomedia.com/press-releases/microgaming-gets-lucky247-2014/)
+
+Microgaming has supplied its download casino software to Lucky247. Already powered by Microgaming doe Flash and mobile casino, Lucky274 has launched a download client using Microgaming’s software which is now live for players to enjoy. Graeme Harker, CEO of Lu
+
+regulation • Source: SBC News • Jun 05, 2014
+
+#### [Land-based promotions key for online NJ casinos](https://cryptocasinomedia.com/press-releases/land-based-promotions-key-for-online-nj-casinos-2014/)
+
+A report from Commercial Intelligence found that promotions tied into land-based casinos are the most effective incentive for online players in New Jersey, which effectively demonstrates how different the newly regulated US iGaming market is from its European
+
+regulation • Source: SBC News • Jun 02, 2014
+
+#### [David Clifton: We are entering the “Time of the Nanny State”](https://cryptocasinomedia.com/press-releases/david-clifton-we-are-entering-the-time-of-the-nanny-state-2014/)
+
+David Clifton, director at licensing and gambling consultancy Clifton Davies, discusses an issue he recently debated at a seminar in Westminster – that the government is not consistent when it regulates gambling and that it is also needlessly overbearing. Let
+
+regulation • Source: SBC News • Jun 02, 2014
+
+#### [Social games to reach US$7bn revenues by 2015](https://cryptocasinomedia.com/press-releases/social-games-to-reach-us7bn-revenues-by-2015-2014/)
+
+The global industry body representing social games companies with over 300 million players, the International Social Games Association (ISGA), has released research by Harvest Strategy into the evolution, use and impact of social games. The report undertakes b
+
+regulation • Source: SBC News • May 30, 2014
+
+#### [Aristocrat boosts numbers](https://cryptocasinomedia.com/press-releases/aristocrat-boosts-numbers-2014/)
+
+Slots developer Aristocrat Leisure Limited has revealed that group performance for the six months to 31 March 2014 was ahead of the prior corresponding period, with reported profit after tax and non-controlling interest of AUS$57.4m representing a 9.1 per cent
+
+regulation • Source: SBC News • May 27, 2014
+
+#### [INTRALOT awarded ‘Best Multinational Company’ title](https://cryptocasinomedia.com/press-releases/intralot-awarded-best-multinational-company-title-2014/)
+
+INTRALOT has been awarded with the prestigious distinction ‘Best Multinational Company’ during the ‘Diamonds of the Hellenic Economy 2014’ awards’ ceremony organized by STATBANK in Athens. This distinction recognises and rewards INTRALOT’s successful ‘extrover
+
+regulation • Source: SBC News • May 19, 2014
+
+#### [Facebook & Gambling – Part 3 – The Next Steps](https://cryptocasinomedia.com/press-releases/facebook-gambling-part-3-the-next-steps-2014/)
+
+SBC’s Sam Cooke has taken a look at how the gambling industry has approached Facebook and how Facebook has handled the gambling industry. In the final of three parts, he speculates what will be possible in the future. The United States America and gambling hav
+
+regulation • Source: SBC News • May 16, 2014
+
+#### [NextGen Gaming & Gala Coral agree multi channel content](https://cryptocasinomedia.com/press-releases/nextgen-gaming-gala-coral-agree-multi-channel-content-2014/)
+
+NextGen Gaming, the Sydney, Australia based games studio of NYX Gaming Group, is has announced the first in a series of multi-channel launches of slot titles to Gala Coral. Leading the way is smash hit Foxin’ Wins, which this week debuted on terminals across t
+
+regulation • Source: SBC News • May 14, 2014
+
+#### [Gambling & Facebook – The Context](https://cryptocasinomedia.com/press-releases/gambling-facebook-the-context-2014/)
+
+In a three part series SBC’s Sam Cooke has taken a look at how the gambling industry has approached Facebook and how Facebook has handled the gambling products. In this first of three parts, Sam Cooke breaks down the context in which gambling companies operate
+
+regulation • Source: SBC News • May 12, 2014
+
+#### [INTRALOT boss recognised by Greek business](https://cryptocasinomedia.com/press-releases/intralot-boss-recognised-by-greek-business-2014/)
+
+INTRALOT Group CEO Constantinos Antonopoulos has been announced ‘Manager of the Year 2013’ at a special ceremony in Athens, in the presence of politicians, prominent public figures, and members of the business community. “Manager of the Year” is an institution
+
+regulation • Source: SBC News • May 06, 2014
+
+#### [CashBet launches in the UK with one eye on the US](https://cryptocasinomedia.com/press-releases/cashbet-launches-in-the-uk-with-one-eye-on-the-us-2014/)
+
+CashBet has officially launched its real-money online gambling platform in the United Kingdom following permissions granted by the Alderney Gambling Control Commission. The first game to go live on CashBet’s platform will be Casino Island Adventure from develo
+
+regulation • Source: SBC News • May 02, 2014
+
+#### [Transformational year for GameAccount](https://cryptocasinomedia.com/press-releases/transformational-year-for-gameaccount-2014/)
+
+Gaming software developer GameAccount Network boosted net revenue by almost £7m last year, financial records detail. The company, listed on both the Irish and London Stock Exchanges, increased net returns to £12.3m by December 31st, a jump of 123% on 2012 figu
+
+regulation • Source: SBC News • Apr 28, 2014
+
+#### [Mark Gibson Mkodo – what will you wear?](https://cryptocasinomedia.com/press-releases/mark-gibson-mkodo-what-will-you-wear-2014/)
+
+The first few months of 2014 have been awash with predictions on the rise of ‘wearable tech’. This can be anything from watches to glasses to fitness monitors to auto-video diaries to clothing that monitors health/activity to posture sensors to… I could go on
+
+regulation • Source: SBC News • Apr 24, 2014
+
+#### [Judge Dredd to make slots debut](https://cryptocasinomedia.com/press-releases/judge-dredd-to-make-slots-debut-2014/)
+
+NextGen Gaming, the Sydney, Australia based slots studio of NYX Gaming Group, is proud to announce the signing of an exclusive licensing deal which allows for the creation of slot games featuring 2000 AD’s Judge Dredd character. Judge Dredd stories have for ov
+
+regulation • Source: SBC News • Apr 22, 2014
+
+#### [Commission begins review of conditions and codes](https://cryptocasinomedia.com/press-releases/commission-begins-review-of-conditions-and-codes-2014/)
+
+The UK Gambling Commission has started a review into strengthening the social responsibility and player protection/harm minimisation elements of its Licence Conditions and Codes of Practice, and its Guidance to Licensing Authorities. This review was referenced
+
+regulation • Source: SBC News • Apr 17, 2014
+
+#### [Proposals to educate about gambling in Irish schools](https://cryptocasinomedia.com/press-releases/proposals-to-educate-about-gambling-in-irish-schools-2014/)
+
+A report in Monday’s Irish Independent suggests that over 100,000 Irishmen and women have a gambling problem, with those in the under-25 age category significantly more at risk. The article quotes Paul Mullins from Aiséirí, a group that provides community and
+
+regulation • Source: SBC News • Apr 15, 2014
+
+#### [Marc Pedersen: Playing the waiting game](https://cryptocasinomedia.com/press-releases/marc-pedersen-playing-the-waiting-game-2014/)
+
+Having attended last week’s I-gaming Forum in Stockholm, SBC’s Affiliate Correspondent Marc Pedersen explains why the industry is waiting for two Scandinavian governments to get their acts together. The I-gaming Forum in Stockholm’s Grand Hotel provided a frus
+
+regulation • Source: SBC News • Apr 14, 2014
+
+#### [SG Gaming boosts Cat C jackpots](https://cryptocasinomedia.com/press-releases/sg-gaming-boosts-cat-c-jackpots-2014/)
+
+Following the triennial jackpot increase to £100 on Category C machines, SG Gaming, a division of Scientific Games Corporation, has announced upgrades to some of its best performing games to offer the additional £30 jackpot. The new regulations, which came int
+
+regulation • Source: SBC News • Apr 09, 2014
+
+#### [Culture secretary quits over expenses scandal](https://cryptocasinomedia.com/press-releases/culture-secretary-quits-over-expenses-scandal-2014/)
+
+UK Culture Secretary Maria Miller has quit following a long-standing row over expenses. In a letter to the Prime Minister, she said the controversy ‘has become a distraction from the vital work this government is doing’. Miller had been sanctioned by the indep
+
+sweepstakes • Source: SBC News • Apr 04, 2014
+
+#### [Over half the country betting on the National](https://cryptocasinomedia.com/press-releases/over-half-the-country-betting-on-the-national-2014/)
+
+Over half (55%) of UK adults will be hedging their bets on this Saturday’s Grand National, according to a survey of 2,000 UK adults commissioned by online payments company Skrill. According to the survey, punters will place, on average, £10 each trying to pick
+
+regulation • Source: SBC News • Apr 03, 2014
+
+#### [SBC Interview – Anton Kaszubowski – new venture financing in igaming](https://cryptocasinomedia.com/press-releases/sbc-interview-anton-kaszubowski-new-venture-financing-in-igaming-2014/)
+
+Team SBC catches up with Anton Kaszubowski, Founder of Greenlaw Limited – an advisory and investment vertical for igaming start-ups. Anton is an experienced igaming executive and investor in new ventures, gambling and media sectors, he has played a significant
+
+regulation • Source: SBC News • Mar 31, 2014
+
+#### [Finnplay to supply Belgian operator Supergame](https://cryptocasinomedia.com/press-releases/finnplay-to-supply-belgian-operator-supergame-2014/)
+
+Finnplay, the Gaming software provider, which specialises in agile, affordable and customised gaming solutions, has announced it is to provide the gaming platform for Supergame.be of Belgium. CEO of Finnplay Martin Prantner said: “This is a very exciting time
+
+regulation • Source: SBC News • Mar 20, 2014
+
+#### [East Coast Gaming Congress co-sponsor GIGse](https://cryptocasinomedia.com/press-releases/east-coast-gaming-congress-co-sponsor-gigse-2014/)
+
+GiGse 2014 has signed up to be a premium sponsor of the 18th Annual East Coast Gaming Congress and iGaming Institute, in a coordinated effort by both events to guide attendees who require a comprehensive, cost-effective understanding of i-gaming’s future in No
+
+regulation • Source: SBC News • Mar 19, 2014
+
+#### [RGA ire at Treasury ignorance on remote tax](https://cryptocasinomedia.com/press-releases/rga-ire-at-treasury-ignorance-on-remote-tax-2014/)
+
+The Remote Gambling Association (RGA) has restated its view that (i) a rate of 15% for the new point of consumption tax is too high; and (ii) the regime still does not appear to make allowances for bonuses and incentives. This heightens the risk that British l
+
+regulation • Source: SBC News • Mar 13, 2014
+
+#### [Bwin.party needs real change to avoid break up](https://cryptocasinomedia.com/press-releases/bwinparty-needs-real-change-to-avoid-break-up-2014/)
+
+Industry analysts have warned that Bwin.party will really need to show some signs of momentum this year if it is to withstand any pressure to break the company up into its constituent parts. The arrival of activist investor Spring Owl into Bwin’s shareholders
+
+regulation • Source: SBC News • Mar 13, 2014
+
+#### [Turning point for Bwin.party after 19% drop in revenues](https://cryptocasinomedia.com/press-releases/turning-point-for-bwinparty-after-19-drop-in-revenues-2014/)
+
+Bwin.party Chief Executive Officer Norbert Teufelberger believes that the group has reached a ‘turning point’ after suffering a ‘challenging year’. Total revenue for 2013 dropped by 19% from €801.6m (£671.5m) to €652.4m (£546.5m) which the company said reflect
+
+regulation • Source: SBC News • Mar 13, 2014
+
+#### [NTP amplification DDoS attacks on the up](https://cryptocasinomedia.com/press-releases/ntp-amplification-ddos-attacks-on-the-up-2014/)
+
+Prolexic Technologies, an expert in Distributed Denial of Service (DDoS) protection services, has issued a high alert threat advisory on NTP amplification DDoS attacks. This attack method has surged in popularity this year, fuelled by the availability of new D
+
+regulation • Source: SBC News • Mar 12, 2014
+
+#### [Clive Hawkswood: Industry can’t do effective self-exclusion alone](https://cryptocasinomedia.com/press-releases/clive-hawkswood-industry-cant-do-effective-self-exclusion-alone-2014/)
+
+SBC News caught up with Remote Gambling Association Chief Executive Clive Hawkswood to ask him a few questions about his organisation’s new ground-breaking agreement with GamCare and Gordon Moody Association for protecting vulnerable people using self-exclusio
+
+sweepstakes • Source: SBC News • Mar 10, 2014
+
+#### [Tournaments Feature Added to Plumbee Mirrorball Slots](https://cryptocasinomedia.com/press-releases/tournaments-feature-added-to-plumbee-mirrorball-slots-2014/)
+
+London Social gaming developer Plumbee today announced the launch of its tournaments feature in the hit game Mirrorball Slots on the Facebook Platform. Tournaments are a feature that has proven highly successful across the industry and Plumbee has recognized t
+
+regulation • Source: SBC News • Mar 06, 2014
+
+#### [Andy Harris: Keeping things simple for mobile](https://cryptocasinomedia.com/press-releases/andy-harris-keeping-things-simple-for-mobile-2014/)
+
+SBC caught up with Realistic Games Commercial Director Andy Harris to talk about how his firm approaches game development in a market where the platform changes frequently. SBC: How long does it take for you to develop a game – from concept to execution? AH: I
+
+regulation • Source: SBC News • Mar 06, 2014
+
+#### [Fourth year of growth for 32Red](https://cryptocasinomedia.com/press-releases/fourth-year-of-growth-for-32red-2014/)
+
+Online casino operator 32Red has reported a fourth consecutive year of record revenues – up 21% to £35.6m – and underlying EBITDA – up 46% to £5.0m. Profit before tax was up 12% to £2.3m. Chief executive officer Ed Ware said: “This is our fourth consecutive ye
+
+regulation • Source: SBC News • Mar 05, 2014
+
+#### [RGA launches self-exclusion database](https://cryptocasinomedia.com/press-releases/rga-launches-self-exclusion-database-2014/)
+
+The Remote Gambling Association (RGA), GamCare and the Gordon Moody Association have launched a project to provide assistance to people who may have a problem gambling and want to self-exclude from online gambling websites. The initiative, which was conceived
+
+regulation • Source: SBC News • Feb 27, 2014
+
+#### [Mixed views on Bwin.party prospects](https://cryptocasinomedia.com/press-releases/mixed-views-on-bwinparty-prospects-2014/)
+
+Bwin.Party has received a consensus rating of “Hold” from the fourteen ratings firms that are currently covering the stock, although there is some variation in how the analysts are viewing the company’s prospects. According to American Banking and Market News,
+
+regulation • Source: SBC News • Feb 27, 2014
+
+#### [Microgaming feel the Jungle Heat](https://cryptocasinomedia.com/press-releases/microgaming-feel-the-jungle-heat-2014/)
+
+Microgaming have given their multi-player offering a big boost with an enormous €100K network tournament and a brand new tournament slot, Girls with Guns – Jungle Heat Following the successful Festive Frenzy tournament in December, Microgaming have scheduled a
+
+regulation • Source: SBC News • Feb 26, 2014
+
+#### [Will new ARJEL boss stick or twist?](https://cryptocasinomedia.com/press-releases/will-new-arjel-boss-stick-or-twist-2014/)
+
+Graham Wood, director of the iGaming Consultancy, looks at the task facing ARJEL’s new President. French punters may be hopeful that a change at the top of the country’s gaming authority ARJEL could mean a change of direction, but it is likely that they will b
+
+regulation • Source: SBC News • Feb 21, 2014
+
+#### [Commission launch online licence application](https://cryptocasinomedia.com/press-releases/commission-launch-online-licence-application-2014/)
+
+The UK Gambling Commission have launched an online application service. Prospective operators applying for a remote licence or for a non-remote licence alongside a remote licence are required to use the online service available via the Gambling Commission webs
+
+regulation • Source: SBC News • Feb 14, 2014
+
+#### [Leovegas takes on Yggdrasil content](https://cryptocasinomedia.com/press-releases/leovegas-takes-on-yggdrasil-content-2014/)
+
+Games providers Yggdrasil Gaming have signed a licensing agreement with LeoVegas.com to supply the online and mobile casino operator with its entire lottery and casino games portfolio. Yggdrasil Gaming specialises in lottery and instant lotto products, slot, k
+
+regulation • Source: SBC News • Feb 10, 2014
+
+#### [Evolution to create unique Danish Live Casino for Danske Spil](https://cryptocasinomedia.com/press-releases/evolution-to-create-unique-danish-live-casino-for-danske-spil-2014/)
+
+Evolution Gaming, operator of video-streamed Live Dealer gaming, has announced that it has signed an agreement with Danske Licens Spil to launch a unique new online Live Casino for Denmark’s liberalised gaming market. State-owned Danske Licens Spil’s new servi
+
+regulation • Source: SBC News • Jan 29, 2014
+
+#### [New appointments at AGCC](https://cryptocasinomedia.com/press-releases/new-appointments-at-agcc-2014/)
+
+The Alderney Gambling Control Commission has a new chairman and a new Commissioner after the Alderney Government made two new appointments to the regulator. Lord Faulkner of Worcester has been promoted to the role of Chairman of the Commission, and Christopher
 
 #### Featured Topics
 
