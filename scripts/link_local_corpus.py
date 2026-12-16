@@ -7,7 +7,9 @@ without touching ANY existing front-end HTML or tailwind.css.
 """
 
 import collections
+from datetime import datetime
 import glob
+import html as html_lib
 import json
 import os
 import re
@@ -20,6 +22,91 @@ LOCAL_DIR = os.path.join(INDEX_DIR, "local")
 
 SYNERGY_START = "<!-- SYNERGY_LOCAL_START -->"
 SYNERGY_END = "<!-- SYNERGY_LOCAL_END -->"
+LOCAL_PR_HTML_START = "<!-- LOCAL_PRESS_RELEASES_START -->"
+LOCAL_PR_HTML_END = "<!-- LOCAL_PRESS_RELEASES_END -->"
+LOCAL_PR_ANCHOR = "<!-- 12-Week Interactive SVG Trend Chart -->"
+
+
+def format_display_date(iso_str):
+    raw = str(iso_str or "")[:10]
+    try:
+        return datetime.strptime(raw, "%Y-%m-%d").strftime("%b %d, %Y")
+    except Exception:
+        return raw or "2026"
+
+
+def inject_state_html_press_releases(html_path, state_name, state_code, st_slug, top_items, total_matched):
+    if not os.path.exists(html_path) or not top_items:
+        return False
+    with open(html_path, "r", encoding="utf-8") as f:
+        content = f.read()
+
+    items_html = []
+    for idx, item in enumerate(top_items[:10]):
+        slug = item.get("slug") or ""
+        title = html_lib.escape(str(item.get("title") or ""))
+        cat = html_lib.escape(str(item.get("category") or "press releases").replace("-", " "))
+        date_str = html_lib.escape(format_display_date(item.get("publishedAt")))
+        source = html_lib.escape(str(item.get("sourceName") or "CryptoCasinoMedia Wire"))
+        border_cls = "pb-4" if idx == len(top_items[:10]) - 1 else "border-b border-gray-100 pb-4"
+        items_html.append(
+            f'''                            <article class="{border_cls}">
+                                <div class="flex items-center flex-wrap text-[12px] uppercase tracking-wider text-gray-500 mb-1.5 font-mono">
+                                    <span class="text-blue-700 font-semibold">{cat}</span>
+                                    <span class="mx-2 text-gray-300">|</span>
+                                    <span>{date_str}</span>
+                                    <span class="mx-2 text-gray-300">&bull;</span>
+                                    <span class="text-gray-600">{source}</span>
+                                </div>
+                                <a href="/press-releases/{slug}/" class="text-[16px] font-semibold text-gray-900 hover:text-blue-700 transition-colors leading-snug block">
+                                    {title}
+                                </a>
+                            </article>'''
+        )
+
+    safe_state = html_lib.escape(state_name)
+    safe_code = html_lib.escape(state_code)
+    block = (
+        f"{LOCAL_PR_HTML_START}\n"
+        f'                    <section aria-label="Latest {safe_state} Press Releases" class="mb-8 font-sans">\n'
+        f'                        <div class="flex items-center justify-between border-b border-gray-900 pb-2 mb-5">\n'
+        f'                            <h2 class="text-xs uppercase tracking-widest font-semibold text-gray-900">LATEST {safe_state.upper()} PRESS RELEASES</h2>\n'
+        f'                            <span class="text-xs text-gray-500 font-mono">{total_matched:,} matched in {safe_code}</span>\n'
+        f'                        </div>\n'
+        f'                        <div class="space-y-4">\n'
+        + "\n".join(items_html)
+        + "\n"
+        f'                        </div>\n'
+        f'                        <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-xs font-medium">\n'
+        f'                            <a href="/press-releases/" class="text-blue-700 hover:underline">Browse All Press Releases &rarr;</a>\n'
+        f'                            <div class="flex items-center gap-3 text-gray-500 font-mono">\n'
+        f'                                <a href="/local/{st_slug}/data.json" class="hover:text-blue-700">JSON</a>\n'
+        f'                                <span>&middot;</span>\n'
+        f'                                <a href="/local/{st_slug}/index.md" class="hover:text-blue-700">Markdown</a>\n'
+        f'                            </div>\n'
+        f'                        </div>\n'
+        f'                    </section>\n'
+        f'                    <div class="w-full h-[1px] bg-gray-200 mb-8"></div>\n'
+        f"                    {LOCAL_PR_HTML_END}"
+    )
+
+    if LOCAL_PR_HTML_START in content and LOCAL_PR_HTML_END in content:
+        new_content = re.sub(
+            re.escape(LOCAL_PR_HTML_START) + r".*?" + re.escape(LOCAL_PR_HTML_END),
+            lambda _: block,
+            content,
+            flags=re.S,
+        )
+    elif LOCAL_PR_ANCHOR in content:
+        new_content = content.replace(LOCAL_PR_ANCHOR, block + "\n\n                    " + LOCAL_PR_ANCHOR, 1)
+    else:
+        return False
+
+    if new_content != content:
+        with open(html_path, "w", encoding="utf-8") as f:
+            f.write(new_content)
+        return True
+    return False
 
 WIRE_DATELINE_RE = re.compile(
     r"^(?:[A-Z][A-Za-z.\s,'-]{1,42},?\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z.]*\s+\d{1,2}(?:,\s*\d{4})?\s*(?:/[A-Za-z0-9\s-]+/|—|–|--|-)\s*|[A-Z][A-Z\s.,'-]{2,36}\s*(?:—|–|--)\s*)"
@@ -226,6 +313,7 @@ def link_all_local_pages():
 
     json_updated = 0
     md_updated = 0
+    html_updated = 0
 
     # 1. Enrich /local/ Hub data.json & index.md
     hub_json_path = os.path.join(LOCAL_DIR, "data.json")
@@ -361,6 +449,10 @@ def link_all_local_pages():
         if inject_synergy_markdown(st_md, st_md_lines):
             md_updated += 1
 
+        st_html = os.path.join(st_dir, "index.html")
+        if inject_state_html_press_releases(st_html, r["name"], r["code"], st_slug, top_25, len(entries)):
+            html_updated += 1
+
         # Enrich child city / tax / guide pages under /local/<state>/
         for child_name in sorted(os.listdir(st_dir)):
             child_dir = os.path.join(st_dir, child_name)
@@ -402,7 +494,7 @@ def link_all_local_pages():
                 md_updated += 1
 
     print(
-        f"SUCCESS: Enriched {json_updated} data.json and {md_updated} index.md files under /local/ across 51 jurisdictions ({total_matched_articles:,} matched articles; 0 HTML changes)."
+        f"SUCCESS: Enriched {json_updated} data.json, {md_updated} index.md, and {html_updated} state index.html files under /local/ across 51 jurisdictions ({total_matched_articles:,} matched articles)."
     )
     return json_updated
 
