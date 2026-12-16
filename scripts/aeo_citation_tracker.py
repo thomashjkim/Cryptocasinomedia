@@ -81,14 +81,54 @@ def extract_domain(url):
         return ""
 
 
+def resolve_gemini_model(api_key):
+    """Auto-select the latest available Gemini Flash model via x-goog-api-key header."""
+    override = os.environ.get("GEMINI_MODEL", "").strip()
+    if override:
+        return override
+    try:
+        r = requests.get(
+            "https://generativelanguage.googleapis.com/v1beta/models",
+            headers={"x-goog-api-key": api_key},
+            timeout=15,
+        )
+        if r.status_code == 200:
+            models = [
+                m.get("name", "").replace("models/", "")
+                for m in r.json().get("models", [])
+                if "generateContent" in (m.get("supportedGenerationMethods") or [])
+            ]
+            for preferred in ("gemini-2.5-flash", "gemini-3.5-flash", "gemini-3.0-flash", "gemini-2.0-flash", "gemini-flash-latest"):
+                if preferred in models:
+                    return preferred
+            flash_models = [m for m in models if "flash" in m and "lite" not in m and "exp" not in m]
+            if flash_models:
+                return sorted(flash_models)[-1]
+    except Exception:
+        pass
+    return "gemini-2.0-flash"
+
+
+_CACHED_GEMINI_MODEL = None
+
+
 def query_gemini_grounded(prompt, api_key):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+    global _CACHED_GEMINI_MODEL
+    if not _CACHED_GEMINI_MODEL:
+        _CACHED_GEMINI_MODEL = resolve_gemini_model(api_key)
+        print(f"  Using Gemini model: {_CACHED_GEMINI_MODEL}")
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{_CACHED_GEMINI_MODEL}:generateContent"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "tools": [{"google_search": {}}],
         "generationConfig": {"temperature": 0.1, "maxOutputTokens": 600},
     }
-    r = requests.post(url, json=payload, timeout=45)
+    r = requests.post(
+        url,
+        headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+        json=payload,
+        timeout=45,
+    )
     r.raise_for_status()
     data = r.json()
     cand = (data.get("candidates") or [{}])[0]
@@ -226,8 +266,9 @@ def main():
                 status = "CITED" if res["cited"] else ("MENTIONED" if res["mentioned"] else "MISS")
                 print(f"  [{idx:02d}/{len(PROMPT_LIBRARY)}] ({eng_name}) {status:9s} | {prompt[:62]}")
             except Exception as e:
-                prompt_entry["engines"].append({"engine": eng_name, "error": str(e), "cited": False, "mentioned": False, "citedDomains": []})
-                print(f"  [{idx:02d}/{len(PROMPT_LIBRARY)}] ({eng_name}) ERROR     | {e}")
+                safe_err = re.sub(r"(key=|AIza)[A-Za-z0-9_\-]+", "REDACTED", str(e))
+                prompt_entry["engines"].append({"engine": eng_name, "error": safe_err, "cited": False, "mentioned": False, "citedDomains": []})
+                print(f"  [{idx:02d}/{len(PROMPT_LIBRARY)}] ({eng_name}) ERROR     | {safe_err}")
             time.sleep(0.8)
         results.append(prompt_entry)
 
