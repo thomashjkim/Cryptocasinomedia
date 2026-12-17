@@ -4,9 +4,9 @@
   "mdUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv",
   "title": "Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia",
-  "description": "Monthly B2B publication velocity across 60,027 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
-  "updatedAt": "2026-12-16T22:41:04Z",
-  "totalArticles": 60027,
+  "description": "Monthly B2B publication velocity across 60,031 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
+  "updatedAt": "2026-12-17T16:09:40Z",
+  "totalArticles": 60031,
   "monthlyTrends": [
     {
       "month": "2026-01",
@@ -109,11 +109,11 @@
     },
     {
       "month": "2026-12",
-      "total": 53,
+      "total": 57,
       "sportsbook": 14,
-      "crypto_casinos": 17,
+      "crypto_casinos": 20,
       "regulation": 0,
-      "payments": 18,
+      "payments": 19,
       "sweepstakes": 0
     }
   ],
@@ -144,11 +144,11 @@
     },
     {
       "topic": "Crypto Casinos",
-      "count": 9170
+      "count": 9174
     },
     {
       "topic": "iGaming",
-      "count": 9132
+      "count": 9136
     },
     {
       "topic": "Compliance",
@@ -197,7 +197,7 @@
         "@id": "https://cryptocasinomedia.com/datasets/igaming-market-trends/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/igaming-market-trends/",
         "name": "Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia",
-        "description": "Monthly B2B publication velocity across 60,027 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
+        "description": "Monthly B2B publication velocity across 60,031 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -206,9 +206,9 @@
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/igaming-market-trends/#dataset",
         "name": "Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia",
-        "description": "Monthly B2B publication velocity across 60,027 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
+        "description": "Monthly B2B publication velocity across 60,031 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.",
         "url": "https://cryptocasinomedia.com/datasets/igaming-market-trends/",
-        "dateModified": "2026-12-16T22:41:04Z",
+        "dateModified": "2026-12-17T16:09:40Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

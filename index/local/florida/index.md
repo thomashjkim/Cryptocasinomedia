@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Exclusive monopoly to Seminole Tribe / Hard Rock Bet under 2021 Compact)
 - **Sweepstakes**: Active Enforcement / High Risk (Fla. Stat. § 849.094 requires registration for prize values >k; FGCC enforcement scrutiny)
 - **Regulator**: Florida Gaming Control Commission (FGCC) (Fla. Stat. § 849.01 et seq.; Fla. Stat. § 849.094 (Sweepstakes); Fla. Stat. § 16.71 (FGCC))
-- **Matched Press Releases in 60,027-Article Corpus**: 408
+- **Matched Press Releases in 60,031-Article Corpus**: 408
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/florida/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/florida/)
 

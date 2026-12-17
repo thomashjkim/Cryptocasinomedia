@@ -39,11 +39,11 @@ Decentralized finance protocols integrated with gambling mechanics, enabling on-
 
 ### Latest Coverage
 
+- [crypto-casinos — Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
+- [crypto-casinos — Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children](https://cryptocasinomedia.com/press-releases/palmetto-publishing-releases-mackenzie-j-gwynne-mds-new-guided-journal-for-mothe-2026/)
+- [payments — The Shape of Banking: The Podcast Bank CEOs Should Be Listening To](https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/)
+- [crypto-casinos — Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update](https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/)
 - [crypto-casinos — Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win](https://cryptocasinomedia.com/press-releases/formula-spin-santa-hyper-coin-hold-to-win-2026/)
-- [payments — KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)
-- [sportsbook — ACR Poker's Sunday Recap Highlights 3,137 Mini OSS Main Event Entries](https://cryptocasinomedia.com/press-releases/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026/)
-- [payments — Royal Bank of Canada completes acquisition of Yarra Capital Management](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/)
-- [payments — Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions](https://cryptocasinomedia.com/press-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-commu-2026/)
 
 #### Industry Facts
 

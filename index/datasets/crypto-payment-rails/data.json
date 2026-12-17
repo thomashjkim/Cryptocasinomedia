@@ -4,13 +4,13 @@
   "mdUrl": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv",
   "title": "Crypto Casino Payment Rails & Stablecoin Adoption Benchmark (2026) — CryptoCasinoMedia",
-  "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 60,027 B2B articles.",
-  "updatedAt": "2026-12-16T22:41:04Z",
-  "totalArticles": 60027,
+  "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 60,031 B2B articles.",
+  "updatedAt": "2026-12-17T16:09:40Z",
+  "totalArticles": 60031,
   "paymentRails": [
     {
       "rail": "Bitcoin / BTC",
-      "allArticleMentions": 10405,
+      "allArticleMentions": 10406,
       "allSharePct": 17.33,
       "paymentsVerticalMentions": 8850,
       "paymentsVerticalSharePct": 41.13
@@ -20,14 +20,14 @@
       "allArticleMentions": 1945,
       "allSharePct": 3.24,
       "paymentsVerticalMentions": 1658,
-      "paymentsVerticalSharePct": 7.71
+      "paymentsVerticalSharePct": 7.7
     },
     {
       "rail": "Ethereum / ETH",
       "allArticleMentions": 4331,
-      "allSharePct": 7.22,
+      "allSharePct": 7.21,
       "paymentsVerticalMentions": 3726,
-      "paymentsVerticalSharePct": 17.32
+      "paymentsVerticalSharePct": 17.31
     },
     {
       "rail": "Solana / SOL",
@@ -83,7 +83,7 @@
         "@id": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/",
         "name": "Crypto Casino Payment Rails & Stablecoin Adoption Benchmark (2026) — CryptoCasinoMedia",
-        "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 60,027 B2B articles.",
+        "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 60,031 B2B articles.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -92,9 +92,9 @@
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/#dataset",
         "name": "Crypto Casino Payment Rails & Stablecoin Adoption Benchmark (2026) — CryptoCasinoMedia",
-        "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 60,027 B2B articles.",
+        "description": "Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 60,031 B2B articles.",
         "url": "https://cryptocasinomedia.com/datasets/crypto-payment-rails/",
-        "dateModified": "2026-12-16T22:41:04Z",
+        "dateModified": "2026-12-17T16:09:40Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

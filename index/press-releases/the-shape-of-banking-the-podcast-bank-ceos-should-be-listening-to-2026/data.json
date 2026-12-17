@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/data.json",
+  "title": "The Shape of Banking: The Podcast Bank CEOs Should Be Listening To — CryptoCasinoMedia",
+  "description": "Understanding the factors shaping the American economy may require looking beyond traditional economic indicators and listening to the people...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Shape of Banking: The Podcast Bank CEOs Should Be Listening To",
+        "description": "Understanding the factors shaping the American economy may require looking beyond traditional economic indicators and listening to the people...",
+        "datePublished": "2026-12-17T14:00:00Z",
+        "dateModified": "2026-12-17T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026.jpg?v=3",
+          "caption": "The Shape of Banking: The Podcast Bank CEOs Should Be Listening To",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "Could valuable insights into America's economic outlook be found inside its banking boardrooms? CHICAGO, Dec. 17, 2026 /PRNewswire/ -- Understanding the factors shaping the American economy may require looking beyond traditional economic indicators and listening to the people responsible for financing its growth.&nbsp;ICTV host Paul Hayward explores this perspective in a proposed conversation with Nathan Stovall, Managing Director and Head of Industry Insights at Performance Trust Capital Partners and host of The Shape of Banking. \"Many in the banking community know you from Street Talk,\" Hayward asks. \"What's different about this new podcast?\" \"The focus remains the same. We're covering the key issues impacting bank strategies and profitability,\" Stovall explains. \"What we now have is the support of a firm with deep resources, timeless principles and extensive industry expertise.\" Hayward asks whether banking executives can see shifts in economic conditions before they become apparent to the broader market. \"Look at lending activity, deposit behavior, capital investment and credit quality,\" Stovall explains. \"These can provide valuable insights into business confidence and the financial health of the communities these institutions serve.\"",
+        "dateline": "NEW YORK, Dec. 17, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Could valuable insights into America's economic outlook be found inside its banking boardrooms?"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CHICAGO, Dec. 17, 2026 /PRNewswire/ -- Understanding the factors shaping the American economy may require looking beyond traditional economic indicators and listening to the people responsible for financing its growth.&nbsp;ICTV host Paul Hayward explores this perspective in a proposed conversation with Nathan Stovall, Managing Director and Head of Industry Insights at Performance Trust Capital Partners and host of The Shape of Banking."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Shape of Banking: The Podcast Bank CEOs Should Be Listening To",
+            "item": "https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-335-the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026",
+    "slug": "the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026",
+    "title": "The Shape of Banking: The Podcast Bank CEOs Should Be Listening To",
+    "publishedAt": "2026-12-17T14:00:00Z",
+    "modifiedAt": "2026-12-17T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 17, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-302970170.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026.jpg?v=3",
+    "excerpt": "Understanding the factors shaping the American economy may require looking beyond traditional economic indicators and listening to the people...",
+    "lede": "Could valuable insights into America's economic outlook be found inside its banking boardrooms?",
+    "body": [
+      "Could valuable insights into America's economic outlook be found inside its banking boardrooms?",
+      "CHICAGO, Dec. 17, 2026 /PRNewswire/ -- Understanding the factors shaping the American economy may require looking beyond traditional economic indicators and listening to the people responsible for financing its growth.&nbsp;ICTV host Paul Hayward explores this perspective in a proposed conversation with Nathan Stovall, Managing Director and Head of Industry Insights at Performance Trust Capital Partners and host of The Shape of Banking.",
+      "\"Many in the banking community know you from Street Talk,\" Hayward asks. \"What's different about this new podcast?\"",
+      "\"The focus remains the same. We're covering the key issues impacting bank strategies and profitability,\" Stovall explains. \"What we now have is the support of a firm with deep resources, timeless principles and extensive industry expertise.\"",
+      "Hayward asks whether banking executives can see shifts in economic conditions before they become apparent to the broader market.",
+      "\"Look at lending activity, deposit behavior, capital investment and credit quality,\" Stovall explains. \"These can provide valuable insights into business confidence and the financial health of the communities these institutions serve.\""
+    ]
+  }
+}

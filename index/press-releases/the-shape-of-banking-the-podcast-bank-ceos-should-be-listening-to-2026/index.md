@@ -1,0 +1,25 @@
+# The Shape of Banking: The Podcast Bank CEOs Should Be Listening To
+
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/
+- **JSON Endpoint**: https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/index.md
+- **Published**: 2026-12-17T14:00:00Z
+- **Category**: payments
+- **Source**: PR Newswire / Industry Newsroom (https://www.prnewswire.com/news-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-302970170.html)
+- **Topics**: Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming
+- **Image**: https://cryptocasinomedia.com/images/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026.jpg?v=3
+
+> Understanding the factors shaping the American economy may require looking beyond traditional economic indicators and listening to the people...
+
+Could valuable insights into America's economic outlook be found inside its banking boardrooms?
+
+CHICAGO, Dec. 17, 2026 /PRNewswire/ -- Understanding the factors shaping the American economy may require looking beyond traditional economic indicators and listening to the people responsible for financing its growth.&nbsp;ICTV host Paul Hayward explores this perspective in a proposed conversation with Nathan Stovall, Managing Director and Head of Industry Insights at Performance Trust Capital Partners and host of The Shape of Banking.
+
+"Many in the banking community know you from Street Talk," Hayward asks. "What's different about this new podcast?"
+
+"The focus remains the same. We're covering the key issues impacting bank strategies and profitability," Stovall explains. "What we now have is the support of a firm with deep resources, timeless principles and extensive industry expertise."
+
+Hayward asks whether banking executives can see shifts in economic conditions before they become apparent to the broader market.
+
+"Look at lending activity, deposit behavior, capital investment and credit quality," Stovall explains. "These can provide valuable insights into business confidence and the financial health of the communities these institutions serve."

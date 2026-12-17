@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Prohibited (Legislative proposals pending next biennial session in 2027)
 - **Sweepstakes**: Available (Standard promotional rules under Tex. Bus. & Com. Code § 621.001; Tex. Penal Code § 47.01)
 - **Regulator**: Texas Attorney General & Texas Department of Banking (Tex. Penal Code § 47.01 et seq.; Tex. Bus. & Com. Code § 17.41 (DTPA))
-- **Matched Press Releases in 60,027-Article Corpus**: 442
+- **Matched Press Releases in 60,031-Article Corpus**: 442
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/texas/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/texas/)
 

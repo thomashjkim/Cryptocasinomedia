@@ -1,20 +1,20 @@
-# iGaming & Crypto Casino Industry Statistics & Datasets (60,027 Articles) — CryptoCasinoMedia
+# iGaming & Crypto Casino Industry Statistics & Datasets (60,031 Articles) — CryptoCasinoMedia
 
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 
-> First-party empirical benchmarks derived from 60,027 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
+> First-party empirical benchmarks derived from 60,031 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
 
 FIRST-PARTY EMPIRICAL BENCHMARKS
 
 ## Crypto Casino & iGaming Industry Statistics (2026)
 
-Quantitative industry datasets aggregated directly from **60,027 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-16).
+Quantitative industry datasets aggregated directly from **60,031 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-17).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/data.csv)
-60,027
+60,031
 Unique Articles Analyzed
 51
 US Jurisdictions Tracked
@@ -41,14 +41,14 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 
 [Explore /companies/ →](https://cryptocasinomedia.com/companies/)
 
-### Coverage Distribution by Vertical (60,027 Articles)
+### Coverage Distribution by Vertical (60,031 Articles)
 
 | Vertical | Indexed Articles | Share (%) |
 | --- | --- | --- |
-| payments | 21,518 | 35.85% |
+| payments | 21,519 | 35.85% |
 | sportsbook | 20,753 | 34.57% |
-| crypto-casinos | 9,127 | 15.2% |
-| regulation | 8,167 | 13.61% |
+| crypto-casinos | 9,130 | 15.21% |
+| regulation | 8,167 | 13.6% |
 | sweepstakes | 433 | 0.72% |
 | press-releases | 25 | 0.04% |
 | guides | 3 | 0.0% |

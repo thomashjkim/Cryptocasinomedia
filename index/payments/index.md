@@ -15,6 +15,7 @@ Payment processing infrastructure, blockchain integrations, and stablecoin trend
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Payments**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [payments | Dec 17, 2026• PR Newswire / Industry Newsroom The Shape of Banking: The Podcast Bank CEOs Should Be Listening To Understanding the factors shaping the American economy may require looking beyond traditional economic indicators and listening to the people...](https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/)
 - [payments | Dec 16, 2026• PR Newswire / Industry Newsroom KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026 Today, KeyBank (NYSE: KEY) announced it ranked among the top 20 lenders nationally for total approved loans by the Small Business...](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)
 - [payments | Dec 16, 2026• PR Newswire / Industry Newsroom Royal Bank of Canada completes acquisition of Yarra Capital Management /CNW/ -- Royal Bank of Canada (RBC) (TSX:RY) (NYSE:RY) today announced it has completed the acquisition of Yarra Capital Management Limited (Yarra), an...](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/)
 - [payments | Dec 16, 2026• PR Newswire / Industry Newsroom Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions Alkami Technology, Inc. (NASDAQ: ALKT) ("Alkami"), a digital sales and service platform provider for financial institutions in the U.S., today...](https://cryptocasinomedia.com/press-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-commu-2026/)
@@ -35,8 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Payments**. This archive
 - [payments | Dec 01, 2026• PR Newswire / Industry Newsroom Mercantile Bank Welcomes VI Pay Clients to MercForce HCM Mercantile Bank has reached an agreement to acquire the client relationships of VI Pay, a West Michigan-based payroll services provider serving...](https://cryptocasinomedia.com/press-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026/)
 - [payments | Nov 30, 2026• CryptoPotato These 3 Crypto Founders Landed on Forbes’ 30 Under 30 Hall of Shame Forbes has published a “Hall of Shame” page naming 11 former 30 Under 30 honorees who have been charged with crimes.](https://cryptocasinomedia.com/press-releases/these-3-crypto-founders-landed-on-forbes-30-under-30-hall-of-shame-2026/)
 - [payments | Nov 30, 2026• CryptoSlate XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment Later transfers matched 11 groups of failed attempts by destination and amount, leaving the original mint orders unconfirmed.](https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/)
-- [payments | Nov 30, 2026• CryptoPotato Buda Hack Exposes Customer IDs and Contact Details of Nearly 190,000 Users Latin American cryptocurrency exchange Buda has disclosed a cyberattack that exposed personal information belonging to approximately 190,000 people across Chile, Colombia, and Peru.](https://cryptocasinomedia.com/press-releases/buda-hack-exposes-customer-ids-and-contact-details-of-nearly-190000-users-2026/)
-Showing page 1 of 1076 (**21518**releases)
+Showing page 1 of 1076 (**21519**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
-payments | Dec 16, 2026• PR Newswire / Industry Newsroom
+payments | Dec 17, 2026• PR Newswire / Industry Newsroom
 
-#### [KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)
+#### [The Shape of Banking: The Podcast Bank CEOs Should Be Listening To](https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/)
 
 02
 payments | Dec 16, 2026• PR Newswire / Industry Newsroom
 
-#### [Royal Bank of Canada completes acquisition of Yarra Capital Management](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/)
+#### [KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)
 
 03
 payments | Dec 16, 2026• PR Newswire / Industry Newsroom
 
-#### [Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions](https://cryptocasinomedia.com/press-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-commu-2026/)
+#### [Royal Bank of Canada completes acquisition of Yarra Capital Management](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/)
 
 04
-payments | Dec 15, 2026• PR Newswire / Industry Newsroom
+payments | Dec 16, 2026• PR Newswire / Industry Newsroom
 
-#### [Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
+#### [Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions](https://cryptocasinomedia.com/press-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-commu-2026/)
 
 05
 payments | Dec 15, 2026• PR Newswire / Industry Newsroom
 
-#### [Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution.](https://cryptocasinomedia.com/press-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026/)
+#### [Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier](https://cryptocasinomedia.com/press-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026/)
