@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md
 
-> State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 60,031 indexed articles.
+> State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 60,035 indexed articles.
 
 DATASET 05 · US SWEEPSTAKES COMPLIANCE
 
 ## US 51-State Sweepstakes Casino Legal Matrix (2026)
 
-Complete 51-jurisdiction US sweepstakes legal status tracker paired with empirical enforcement & legislative mention counts across 60,031 indexed articles.
+Complete 51-jurisdiction US sweepstakes legal status tracker paired with empirical enforcement & legislative mention counts across 60,035 indexed articles.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv)
 

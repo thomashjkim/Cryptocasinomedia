@@ -30,7 +30,31 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (51406)
+### Articles & Coverage (51410)
+
+sportsbook • Source: PR Newswire / Industry Newsroom • Dec 18, 2026
+
+#### [ACR Poker's Big Finish Features $3 Million in Guarantees](https://cryptocasinomedia.com/press-releases/acr-pokers-big-finish-features-3-million-in-guarantees-2026/)
+
+ACR Poker will feature two year-end tournaments with $3 million in combined guarantees during The Big Finish. Day 2 of the $500,000 guaranteed...
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 18, 2026
+
+#### [Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments](https://cryptocasinomedia.com/press-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-ban-2026/)
+
+Feedzai, the global leader in AI-native financial crime prevention, today announced it has been named a Leader in the 2026 Gartner® Magic...
+
+crypto casinos • Source: PR Newswire / EDX Markets • Dec 18, 2026
+
+#### [EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
+
+EDX Markets, a digital asset technology firm that combines an institutional-only trading venue with a central clearinghouse, today announced a...
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 18, 2026
+
+#### [FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
+
+FFBW, Inc. ("FFBW") (OTCQX: FFBW), the holding company for First Federal Bank of Wisconsin ("First Federal Bank"), First Federal Bank and...
 
 crypto casinos • Source: PR Newswire / Wiz Khalifa • Dec 17, 2026
 

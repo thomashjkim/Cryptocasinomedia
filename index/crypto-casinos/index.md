@@ -15,6 +15,7 @@ Latest updates, compliance standards, and game launches in the crypto casino sec
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [crypto casinos | Dec 18, 2026• PR Newswire / EDX Markets EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity EDX Markets, a digital asset technology firm that combines an institutional-only trading venue with a central clearinghouse, today announced a...](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
 - [crypto casinos | Dec 17, 2026• PR Newswire / Wiz Khalifa Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together Wiz Khalifa, the multi-platinum selling, GRAMMY and Golden Globe nominated recording artist, is expanding his creative universe with the launch...](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
 - [crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children Palmetto Publishing has released For My Child. Love, Your Doctor Mom, a new book by Mackenzie J. Gwynne, M.D. The book combines a physician...](https://cryptocasinomedia.com/press-releases/palmetto-publishing-releases-mackenzie-j-gwynne-mds-new-guided-journal-for-mothe-2026/)
 - [crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update The New York Stock Exchange (NYSE) provides a daily pre-market update directly from the NYSE Trading Floor. Access today's NYSE Pre-market...](https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/)
@@ -35,8 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This a
 - [crypto casinos | Dec 02, 2026• PR Newswire / Industry Newsroom Resorts World Bet Puts the Casino Experience in the Palm of New Jersey Players' Hands As mobile-first entertainment continues to reshape how consumers play, Resorts World Bet today announced the launch of its new mobile app,...](https://cryptocasinomedia.com/press-releases/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026/)
 - [crypto casinos | Dec 02, 2026• PR Newswire / Industry Newsroom AI Data Center Market: The USD 133.51 Billion Opportunity Powering the Next Era of Enterprise AI Transformation| Fortune Business Insights™ According to Fortune Business Insights, the global AI data center market size stood at USD 17.73 billion in 2025 and is forecast to rise from...](https://cryptocasinomedia.com/press-releases/ai-data-center-market-the-usd-13351-billion-opportunity-powering-the-next-era-of-2026/)
 - [crypto casinos | Dec 01, 2026• PR Newswire / Industry Newsroom LAUGH FACTORY PARTNERS WITH SEMINOLE HARD ROCK HOTEL & CASINO TAMPA TO BRING WORLD-CLASS STAND-UP COMEDY TO WEST CENTRAL FLORIDA Two iconic entertainment brands are joining forces to bring world-class live stand-up comedy to West Central Florida. Laugh Factory has...](https://cryptocasinomedia.com/press-releases/laugh-factory-partners-with-seminole-hard-rock-hotel-amp-casino-tampa-to-bring-w-2026/)
-- [crypto casinos | Nov 30, 2026• CDC Gaming Abbiati Casino Equipment names Brad Broderick head of sales for Americas Abbiati Casino Equipment on Monday appointed Brad Broderick as head of sales for the Americas. Reporting to Roger Hawkins, brand ambassador and strategic consultant for the Americas, Broderick will support the execution of the company’s growth strategy across](https://cryptocasinomedia.com/press-releases/abbiati-casino-equipment-names-brad-broderick-head-of-sales-for-americas-2026/)
-Showing page 1 of 457 (**9130**releases)
+Showing page 1 of 457 (**9131**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+crypto casinos | Dec 18, 2026• PR Newswire / EDX Markets
+
+#### [EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
+
+02
 crypto casinos | Dec 17, 2026• PR Newswire / Wiz Khalifa
 
 #### [Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
 
-02
+03
 crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom
 
 #### [Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children](https://cryptocasinomedia.com/press-releases/palmetto-publishing-releases-mackenzie-j-gwynne-mds-new-guided-journal-for-mothe-2026/)
 
-03
+04
 crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom
 
 #### [Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update](https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/)
 
-04
+05
 crypto casinos | Dec 16, 2026• Formula Spin
 
 #### [Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win](https://cryptocasinomedia.com/press-releases/formula-spin-santa-hyper-coin-hold-to-win-2026/)
-
-05
-crypto casinos | Dec 12, 2026• PR Newswire / Industry Newsroom
-
-#### [Coushatta Casino Resort Names Scott Freeman as New General Manager](https://cryptocasinomedia.com/press-releases/coushatta-casino-resort-names-scott-freeman-as-new-general-manager-2026/)

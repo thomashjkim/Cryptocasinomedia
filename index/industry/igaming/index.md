@@ -39,11 +39,11 @@ Operator obligations to detect and protect problem gamblers, including self-excl
 
 ### Latest Coverage
 
+- [sportsbook — ACR Poker's Big Finish Features $3 Million in Guarantees](https://cryptocasinomedia.com/press-releases/acr-pokers-big-finish-features-3-million-in-guarantees-2026/)
+- [payments — Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments](https://cryptocasinomedia.com/press-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-ban-2026/)
+- [crypto-casinos — EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
+- [payments — FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
 - [crypto-casinos — Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
-- [crypto-casinos — Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children](https://cryptocasinomedia.com/press-releases/palmetto-publishing-releases-mackenzie-j-gwynne-mds-new-guided-journal-for-mothe-2026/)
-- [payments — The Shape of Banking: The Podcast Bank CEOs Should Be Listening To](https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/)
-- [crypto-casinos — Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update](https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/)
-- [crypto-casinos — Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win](https://cryptocasinomedia.com/press-releases/formula-spin-santa-hyper-coin-hold-to-win-2026/)
 
 #### Industry Facts
 
