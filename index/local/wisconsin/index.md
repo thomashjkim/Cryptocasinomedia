@@ -36,7 +36,9 @@ Wisconsin Department of Administration - Division of Gaming
 
 ### LATEST WISCONSIN PRESS RELEASES
 
-95 matched in WI
+96 matched in WI
+payments | Dec 18, 2026 • PR Newswire / Industry Newsroom
+[FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire
 [WPS Health Launches Medicare Supplement High-Deductible Plan for Wisconsin Seniors as Some Medicare Advantage Plans Exit](https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/)
 sportsbook | Aug 19, 2026 • Focus Gaming News
@@ -55,8 +57,6 @@ sportsbook | Apr 10, 2026 • Gambling Insider
 [Tribes Cheer Wisconsin Sports Betting Framework, While Ohio Lawmakers Propose 180 in This Week’s Bingos & Busts](https://cryptocasinomedia.com/press-releases/tribes-cheer-wisconsin-sports-betting-framework-while-ohio-lawmakers-propose-1-2026/)
 sportsbook | Apr 09, 2026 • Gambling Insider
 [Evers Signs Wisconsin Online Sports Betting Bill Into Law](https://cryptocasinomedia.com/press-releases/evers-signs-wisconsin-online-sports-betting-bill-into-law-2026/)
-sportsbook | Apr 09, 2026 • CDC Gaming
-[Wisconsin governor signs law legalizing online tribal sports betting](https://cryptocasinomedia.com/press-releases/wisconsin-governor-signs-law-legalizing-online-tribal-sports-betting-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/wisconsin/data.json) · [Markdown](https://cryptocasinomedia.com/local/wisconsin/index.md)
 
