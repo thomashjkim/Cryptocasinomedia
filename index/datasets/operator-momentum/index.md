@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/index.md
 
-> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 60,035 articles.
+> Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 60,037 articles.
 
 DATASET 04 · ENTITY VELOCITY
 
 ## Operator & Supplier Coverage Momentum (2026)
 
-Tracked headline & editorial mention frequency across 60,035 indexed iGaming, crypto casino, and prediction market releases.
+Tracked headline & editorial mention frequency across 60,037 indexed iGaming, crypto casino, and prediction market releases.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/operator-momentum/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/operator-momentum/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/operator-momentum/data.csv)
 
@@ -20,7 +20,7 @@ Tracked headline & editorial mention frequency across 60,035 indexed iGaming, cr
 | 1 | Stake | 1,101 | 1.83% |
 | 2 | Coinbase | 972 | 1.62% |
 | 3 | Kalshi | 674 | 1.12% |
-| 4 | Evolution | 597 | 0.99% |
+| 4 | Evolution | 598 | 1.0% |
 | 5 | DraftKings | 549 | 0.91% |
 | 6 | Caesars | 490 | 0.82% |
 | 7 | Flutter | 431 | 0.72% |

@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Strictly Prohibited
 - **Sweepstakes**: Prohibited (Utah Code § 76-10-1102; explicit constitutional ban prohibits all gambling and simulated sweepstakes with prizes)
 - **Regulator**: Utah Attorney General (Utah Const. Art. VI § 27; Utah Code § 76-10-1101 et seq.)
-- **Matched Press Releases in 60,035-Article Corpus**: 63
+- **Matched Press Releases in 60,037-Article Corpus**: 63
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/utah/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/utah/)
 

@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md
 
-> Monthly B2B publication velocity across 60,035 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.
+> Monthly B2B publication velocity across 60,037 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.
 
 DATASET 01 · TIME SERIES
 
 ## Monthly Crypto Casino & iGaming Market Trends
 
-Empirical monthly release breakdown from CryptoCasinoMedia's 60,035-article corpus (updated 2026-12-18).
+Empirical monthly release breakdown from CryptoCasinoMedia's 60,037-article corpus (updated 2026-12-19).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv)
 
@@ -30,9 +30,9 @@ Empirical monthly release breakdown from CryptoCasinoMedia's 60,035-article corp
 | 2026-09 | 2,082 | 668 | 299 | 302 | 799 | 9 |
 | 2026-10 | 2,248 | 687 | 306 | 297 | 933 | 25 |
 | 2026-11 | 3,774 | 850 | 760 | 608 | 1,519 | 24 |
-| 2026-12 | 61 | 15 | 21 | 0 | 21 | 0 |
+| 2026-12 | 63 | 16 | 21 | 0 | 22 | 0 |
 
-### Top 15 Industry Topics Across All 60,035 Articles
+### Top 15 Industry Topics Across All 60,037 Articles
 
 | Topic | Tagged Articles |
 | --- | --- |
@@ -42,8 +42,8 @@ Empirical monthly release breakdown from CryptoCasinoMedia's 60,035-article corp
 | Crypto Infrastructure | 20,843 |
 | Sportsbook | 20,713 |
 | Sports Betting | 20,295 |
-| Crypto Casinos | 9,178 |
-| iGaming | 9,140 |
+| Crypto Casinos | 9,180 |
+| iGaming | 9,142 |
 | Compliance | 8,563 |
 | Regulation | 8,160 |
 | Licensing | 8,136 |

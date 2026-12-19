@@ -39,11 +39,11 @@ Decentralized finance protocols integrated with gambling mechanics, enabling on-
 
 ### Latest Coverage
 
+- [sportsbook — RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS](https://cryptocasinomedia.com/press-releases/resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026/)
+- [payments — 3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience](https://cryptocasinomedia.com/press-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experienc-2026/)
 - [sportsbook — ACR Poker's Big Finish Features $3 Million in Guarantees](https://cryptocasinomedia.com/press-releases/acr-pokers-big-finish-features-3-million-in-guarantees-2026/)
 - [payments — Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments](https://cryptocasinomedia.com/press-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-ban-2026/)
 - [crypto-casinos — EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
-- [payments — FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
-- [crypto-casinos — Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
 
 #### Industry Facts
 

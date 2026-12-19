@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/global-licensing-index/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/global-licensing-index/index.md
 
-> Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 60,035 articles.
+> Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 60,037 articles.
 
 DATASET 07 · GLOBAL LICENSING & JURISDICTIONS
 
 ## Global Crypto & iGaming Licensing Index (2026)
 
-Tracked regulatory and licensing mention volume across major global gaming authorities in 60,035 indexed B2B articles.
+Tracked regulatory and licensing mention volume across major global gaming authorities in 60,037 indexed B2B articles.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/global-licensing-index/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/global-licensing-index/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/global-licensing-index/data.csv)
 

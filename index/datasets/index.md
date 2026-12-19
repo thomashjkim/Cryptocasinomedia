@@ -1,20 +1,20 @@
-# iGaming & Crypto Casino Industry Statistics & Datasets (60,035 Articles) — CryptoCasinoMedia
+# iGaming & Crypto Casino Industry Statistics & Datasets (60,037 Articles) — CryptoCasinoMedia
 
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 
-> First-party empirical benchmarks derived from 60,035 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
+> First-party empirical benchmarks derived from 60,037 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
 
 FIRST-PARTY EMPIRICAL BENCHMARKS
 
 ## Crypto Casino & iGaming Industry Statistics (2026)
 
-Quantitative industry datasets aggregated directly from **60,035 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-18).
+Quantitative industry datasets aggregated directly from **60,037 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-19).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/data.csv)
-60,035
+60,037
 Unique Articles Analyzed
 51
 US Jurisdictions Tracked
@@ -41,12 +41,12 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 
 [Explore /companies/ →](https://cryptocasinomedia.com/companies/)
 
-### Coverage Distribution by Vertical (60,035 Articles)
+### Coverage Distribution by Vertical (60,037 Articles)
 
 | Vertical | Indexed Articles | Share (%) |
 | --- | --- | --- |
-| payments | 21,521 | 35.85% |
-| sportsbook | 20,754 | 34.57% |
+| payments | 21,522 | 35.85% |
+| sportsbook | 20,755 | 34.57% |
 | crypto-casinos | 9,131 | 15.21% |
 | regulation | 8,167 | 13.6% |
 | sweepstakes | 433 | 0.72% |

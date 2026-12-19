@@ -30,7 +30,19 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (51410)
+### Articles & Coverage (51412)
+
+sportsbook • Source: PR Newswire / Industry Newsroom • Dec 19, 2026
+
+#### [RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS](https://cryptocasinomedia.com/press-releases/resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026/)
+
+Resorts World New York City (RWNYC) yesterday officially opened three new amenities at the property, advancing RWNYC's vision for a fully...
+
+payments • Source: PR Newswire / Industry Newsroom • Dec 19, 2026
+
+#### [3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience](https://cryptocasinomedia.com/press-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experienc-2026/)
+
+3Rivers Credit Union, a member-owned, not-for-profit financial cooperative serving more than 138,000 members across its Indiana and Ohio...
 
 sportsbook • Source: PR Newswire / Industry Newsroom • Dec 18, 2026
 
