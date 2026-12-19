@@ -36,7 +36,7 @@ New York State Gaming Commission (NYSGC) & New York Attorney General
 
 ### LATEST NEW YORK PRESS RELEASES
 
-802 matched in NY
+803 matched in NY
 sportsbook | Nov 09, 2026 • CDC Gaming
 [New York casino revenue climbs 248% to $194.9 million in October](https://cryptocasinomedia.com/press-releases/new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026/)
 sportsbook | Oct 25, 2026 • Gambling Insider

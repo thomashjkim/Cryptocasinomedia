@@ -36,7 +36,7 @@ Indiana Gaming Commission (IGC)
 
 ### LATEST INDIANA PRESS RELEASES
 
-242 matched in IN
+243 matched in IN
 sportsbook | Jun 26, 2026 • Gambling Insider
 [Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/)
 sportsbook | Jun 22, 2026 • Gambling Insider

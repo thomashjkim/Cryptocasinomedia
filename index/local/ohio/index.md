@@ -36,7 +36,7 @@ Ohio Casino Control Commission (OCCC)
 
 ### LATEST OHIO PRESS RELEASES
 
-292 matched in OH
+293 matched in OH
 sportsbook | Nov 08, 2026 • Gambling Insider
 [Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts](https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/)
 regulation | Nov 02, 2026 • CDC Gaming
