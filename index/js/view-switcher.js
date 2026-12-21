@@ -330,8 +330,8 @@
     pillGroup.setAttribute("role", "tablist");
     pillGroup.setAttribute("aria-label", "View format");
     pillGroup.innerHTML =
-      '<button type="button" id="ccm-btn-human" class="ccm-pill-btn is-active" role="tab" aria-selected="true">Human</button>' +
-      '<button type="button" id="ccm-btn-machine" class="ccm-pill-btn" role="tab" aria-selected="false">Machine</button>';
+      '<button type="button" id="ccm-btn-human" class="ccm-pill-btn is-active" role="tab" aria-selected="true">HTML</button>' +
+      '<button type="button" id="ccm-btn-machine" class="ccm-pill-btn" role="tab" aria-selected="false">JSON</button>';
     bar.appendChild(pillGroup);
 
     // Tighten main top padding so there is no double vertical gap below the shared breadcrumb row
@@ -347,7 +347,7 @@
 
     var machineEl = document.createElement("section");
     machineEl.id = "ccm-machine-view";
-    machineEl.setAttribute("aria-label", "Machine-readable JSON view");
+    machineEl.setAttribute("aria-label", "JSON view");
 
     var card = document.createElement("div");
     card.className = "ccm-json-card";
@@ -392,7 +392,7 @@
     humanViewBtn.type = "button";
     humanViewBtn.id = "ccm-back-human";
     humanViewBtn.className = "ccm-act-btn primary";
-    humanViewBtn.textContent = "Human View";
+    humanViewBtn.textContent = "HTML View";
 
     actions.appendChild(copyBtn);
     actions.appendChild(rawLink);
