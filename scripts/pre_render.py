@@ -2929,6 +2929,7 @@ for article in master_published_sorted:
         }
         if not is_desk:
             editor_schema["jobTitle"] = editor_role
+    else:
         author_schema = {
             "@type": "Organization" if is_desk else "Person",
             "name": editor_name,
