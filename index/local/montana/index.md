@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Montana**. During the weekly
 
 ### Is Crypto Casino Gambling Legal in Montana in 2026?
 
-In 2026, regulated online casino gambling in Montana is Unauthorized / Prohibited, sports betting is Legal & Operational (Lottery-operated Sports Bet Montana at licensed retailers under MCA § 23-5-801), and social sweepstakes casinos are Prohibited (Explicit statutory definitions exclude dual-currency sweepstakes casinos under Mont. Code Ann. § 23-5-112) under oversight of the Montana Department of Justice Gambling Control Division & Montana Lottery (Mont. Code Ann. § 23-5-110 et seq.; Mont. Code Ann. § 23-5-801). Division of Banking and Financial Institutions oversees digital asset transmissions; gambling activities strictly limited to licensed lottery/gaming. Live Google Trends search attention in Montana currently stands at 65/100, with 87 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Montana is Unauthorized / Prohibited, sports betting is Legal & Operational (Lottery-operated Sports Bet Montana at licensed retailers under MCA § 23-5-801), and social sweepstakes casinos are Prohibited (Explicit statutory definitions exclude dual-currency sweepstakes casinos under Mont. Code Ann. § 23-5-112) under oversight of the Montana Department of Justice Gambling Control Division & Montana Lottery (Mont. Code Ann. § 23-5-110 et seq.; Mont. Code Ann. § 23-5-801). Division of Banking and Financial Institutions oversees digital asset transmissions; gambling activities strictly limited to licensed lottery/gaming. Live Google Trends search attention in Montana currently stands at 65/100, with 94 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited
@@ -36,11 +36,15 @@ Montana Department of Justice Gambling Control Division & Montana Lottery
 
 ### LATEST MONTANA PRESS RELEASES
 
-87 matched in MT
+94 matched in MT
 crypto casinos | May 06, 2026 • CDC Gaming
 [IGA meets with Montana gaming tribe leaders in conjunction with casino opening](https://cryptocasinomedia.com/press-releases/iga-meets-with-montana-gaming-tribe-leaders-in-conjunction-with-casino-opening-2026/)
 crypto casinos | May 06, 2026 • CDC Gaming
 [Montana: 400 Horses Casino celebrates grand opening event](https://cryptocasinomedia.com/press-releases/montana-400-horses-casino-celebrates-grand-opening-event-2026/)
+regulation | Apr 14, 2026 • CasinoBeats
+[Kalshi Files Lawsuit Against Montana After Arizona Judge Blocks Criminal Charges](https://cryptocasinomedia.com/press-releases/kalshi-files-lawsuit-against-montana-after-arizona-judge-blocks-criminal-charg-2026/)
+sportsbook | Jan 05, 2026 • CasinoBeats
+[Illinois State vs. Montana State FCS Championship Betting Odds, Prediction, Picks](https://cryptocasinomedia.com/press-releases/illinois-state-vs-montana-state-fcs-championship-betting-odds-prediction-picks-2026/)
 sweepstakes | May 27, 2025 • CasinoBeats
 [Montana Becomes the First State to Officially Ban Sweepstakes Casinos](https://cryptocasinomedia.com/press-releases/montana-becomes-the-first-state-to-officially-ban-sweepstakes-casinos-2025/)
 payments | Apr 13, 2023 • CryptoSlate
@@ -53,10 +57,6 @@ regulation | May 04, 2020 • CDC Gaming
 [Casinos, restaurants, bars open as Montana lifts more virus Closures](https://cryptocasinomedia.com/press-releases/casinos-restaurants-bars-open-as-montana-lifts-more-virus-closures-2020/)
 sportsbook | Oct 30, 2019 • CDC Gaming
 [Sports wagering in Montana moves forward](https://cryptocasinomedia.com/press-releases/sports-wagering-in-montana-moves-forward-2019/)
-crypto casinos | Nov 24, 2026 • PR Newswire
-[Water Wings Swim School to Open in Billings on November 21 as Montana](https://cryptocasinomedia.com/press-releases/water-wings-swim-school-to-open-in-billings-on-november-21-as-montana-2026/)
-crypto casinos | Sep 01, 2026 • Focus Gaming News
-[S&K Gaming installs AI-powered licence plate readers at Montana casinos](https://cryptocasinomedia.com/press-releases/sk-gaming-installs-ai-powered-licence-plate-readers-at-montana-casinos-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/montana/data.json) · [Markdown](https://cryptocasinomedia.com/local/montana/index.md)
 

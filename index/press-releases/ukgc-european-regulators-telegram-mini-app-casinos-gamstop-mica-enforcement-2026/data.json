@@ -55,8 +55,8 @@
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ukgc-european-regulators-telegram-mini-app-casinos-gamstop-mica-enforcement-2026/",
         "author": {
           "@type": "Organization",
-          "name": "Global Gaming Regulatory Desk",
-          "url": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/"
+          "name": "Global Gaming Regulatory Council",
+          "url": "https://cryptocasinomedia.com/regulation/"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -79,6 +79,11 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Organization",
+          "name": "Global Gaming Regulatory Desk",
+          "url": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/"
         },
         "about": [
           {

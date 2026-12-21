@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Maryland**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in Maryland in 2026?
 
-In 2026, regulated online casino gambling in Maryland is Unauthorized (Retail commercial casinos operational; iGaming referendum pending), sports betting is Legal & Operational (Mobile & Retail under Md. Code Ann., State Gov't § 9-1E-01), and social sweepstakes casinos are Available (Standard promotional sweepstakes under Md. Code Ann., Crim. Law § 12-101) under oversight of the Maryland State Lottery and Gaming Control Agency (MLGCA) (Md. Code Ann., State Gov't § 9-1E-01 et seq.; Crim. Law § 12-101). Office of the Commissioner of Financial Regulation oversees money transmitters; MLGCA mandates fiat transactions. Live Google Trends search attention in Maryland currently stands at 23/100, with 239 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Maryland is Unauthorized (Retail commercial casinos operational; iGaming referendum pending), sports betting is Legal & Operational (Mobile & Retail under Md. Code Ann., State Gov't § 9-1E-01), and social sweepstakes casinos are Available (Standard promotional sweepstakes under Md. Code Ann., Crim. Law § 12-101) under oversight of the Maryland State Lottery and Gaming Control Agency (MLGCA) (Md. Code Ann., State Gov't § 9-1E-01 et seq.; Crim. Law § 12-101). Office of the Commissioner of Financial Regulation oversees money transmitters; MLGCA mandates fiat transactions. Live Google Trends search attention in Maryland currently stands at 23/100, with 260 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Retail commercial casinos operational; iGaming referendum pending)
@@ -36,9 +36,15 @@ Maryland State Lottery and Gaming Control Agency (MLGCA)
 
 ### LATEST MARYLAND PRESS RELEASES
 
-239 matched in MD
+260 matched in MD
 crypto casinos | Jan 07, 2026 • CDC Gaming
 [Maryland: Horseshoe sees double-digit revenue increase in December, but state down 2.6% overall](https://cryptocasinomedia.com/press-releases/maryland-horseshoe-sees-double-digit-revenue-increase-in-december-but-state-do-2026/)
+sweepstakes | Nov 21, 2025 • CasinoBeats
+[Maryland Sends Second Round of Cease-and-Desist Letters to Chumba & LuckyLand Slots](https://cryptocasinomedia.com/press-releases/maryland-sends-second-round-of-cease-and-desist-letters-to-chumba-luckyland-sl-2025/)
+sportsbook | Nov 20, 2025 • CasinoBeats
+[Maryland Joins Six Other States in Warning Licensees About Prediction Markets](https://cryptocasinomedia.com/press-releases/maryland-joins-six-other-states-in-warning-licensees-about-prediction-markets-2025/)
+regulation | Nov 06, 2025 • CDC Gaming
+[Maryland casino revenue up 1% year-over-year in October to $162.1 million](https://cryptocasinomedia.com/press-releases/maryland-casino-revenue-up-1-year-over-year-in-october-to-1621-million-2025/)
 sportsbook | Aug 04, 2025 • CasinoBeats
 [Maryland Judge Rules Against Kalshi in Potential Landmark Case for Prediction Markets](https://cryptocasinomedia.com/press-releases/maryland-judge-rules-against-kalshi-in-potential-landmark-case-for-prediction-2025/)
 sportsbook | Jun 06, 2025 • CasinoBeats
@@ -51,12 +57,6 @@ sportsbook | Apr 09, 2025 • CasinoBeats
 [Maryland Joins Montana in Issuing Kalshi With Cease and Desist Orders](https://cryptocasinomedia.com/press-releases/maryland-joins-montana-in-issuing-kalshi-with-cease-and-desist-orders-2025/)
 sweepstakes | Mar 24, 2025 • CasinoBeats
 [Maryland Takes Steps to Curb Sweepstakes Gaming](https://cryptocasinomedia.com/press-releases/maryland-takes-steps-to-curb-sweepstakes-gaming-2025/)
-sportsbook | Jun 14, 2023 • Focus Gaming News
-[Maryland sports wagering handle totals $320m in May](https://cryptocasinomedia.com/press-releases/maryland-sports-wagering-handle-totals-320m-in-may-2023/)
-sportsbook | Jun 04, 2023 • Focus Gaming News
-[Fanatics launches mobile sports betting in Maryland](https://cryptocasinomedia.com/press-releases/fanatics-launches-mobile-sports-betting-in-maryland-2023/)
-sportsbook | May 22, 2023 • Focus Gaming News
-[Maryland AG raises awareness of potential online sports betting scams](https://cryptocasinomedia.com/press-releases/maryland-ag-raises-awareness-of-potential-online-sports-betting-scams-2023/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/maryland/data.json) · [Markdown](https://cryptocasinomedia.com/local/maryland/index.md)
 

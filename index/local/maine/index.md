@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Maine**. During the weekly p
 
 ### Is Crypto Casino Gambling Legal in Maine in 2026?
 
-In 2026, regulated online casino gambling in Maine is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile operated via Wabanaki Nations under 8 M.R.S. § 1201), and social sweepstakes casinos are Available (Standard promotional rules under 17 M.R.S. § 1831) under oversight of the Maine Gambling Control Unit (MGCU) (8 M.R.S. § 1201 et seq.; 17 M.R.S. § 1831). Bureau of Consumer Credit Protection regulates money transmission; sportsbooks operate in fiat. Live Google Trends search attention in Maine currently stands at 37/100, with 84 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Maine is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile operated via Wabanaki Nations under 8 M.R.S. § 1201), and social sweepstakes casinos are Available (Standard promotional rules under 17 M.R.S. § 1831) under oversight of the Maine Gambling Control Unit (MGCU) (8 M.R.S. § 1201 et seq.; 17 M.R.S. § 1831). Bureau of Consumer Credit Protection regulates money transmission; sportsbooks operate in fiat. Live Google Trends search attention in Maine currently stands at 37/100, with 95 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited
@@ -36,7 +36,7 @@ Maine Gambling Control Unit (MGCU)
 
 ### LATEST MAINE PRESS RELEASES
 
-84 matched in ME
+95 matched in ME
 regulation | Nov 24, 2026 • PR Newswire
 [Berman & Simmons Attorneys Secure Record $23.1 Million Medical Malpractice Verdict in Maine](https://cryptocasinomedia.com/press-releases/berman-simmons-attorneys-secure-record-231-million-medical-malpractice-verdict-i-2026/)
 crypto casinos | Nov 13, 2026 • CDC Gaming

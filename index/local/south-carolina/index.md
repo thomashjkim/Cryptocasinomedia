@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **South Carolina**. During the
 
 ### Is Crypto Casino Gambling Legal in South Carolina in 2026?
 
-In 2026, regulated online casino gambling in South Carolina is Unauthorized / Strictly Prohibited, sports betting is Unauthorized / Strictly Prohibited, and social sweepstakes casinos are Restricted / High Scrutiny (S.C. Code Ann. § 16-19-10; severe anti-gambling statutes) under oversight of the South Carolina Attorney General (S.C. Code Ann. § 16-19-10 et seq.; S.C. Code Ann. § 39-5-10). Attorney General enforces gambling bans; commercial digital asset gambling strictly unauthorized. Live Google Trends search attention in South Carolina currently stands at 65/100, with 30 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in South Carolina is Unauthorized / Strictly Prohibited, sports betting is Unauthorized / Strictly Prohibited, and social sweepstakes casinos are Restricted / High Scrutiny (S.C. Code Ann. § 16-19-10; severe anti-gambling statutes) under oversight of the South Carolina Attorney General (S.C. Code Ann. § 16-19-10 et seq.; S.C. Code Ann. § 39-5-10). Attorney General enforces gambling bans; commercial digital asset gambling strictly unauthorized. Live Google Trends search attention in South Carolina currently stands at 65/100, with 35 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Strictly Prohibited
@@ -36,11 +36,13 @@ South Carolina Attorney General
 
 ### LATEST SOUTH CAROLINA PRESS RELEASES
 
-30 matched in SC
+35 matched in SC
 sportsbook | Apr 02, 2026 • Gambling Insider
 [South Carolina GOP Governor Candidates Split on Gambling as I-95 Casino Debate Emerges](https://cryptocasinomedia.com/press-releases/south-carolina-gop-governor-candidates-split-on-gambling-as-i-95-casino-debate-2026/)
 sportsbook | Feb 18, 2026 • iGaming Business
 [South Carolina legislators mull online sports betting, governor still a roadblock](https://cryptocasinomedia.com/press-releases/south-carolina-legislators-mull-online-sports-betting-governor-still-a-roadblo-2026/)
+regulation | Jan 21, 2026 • CasinoBeats
+[South Carolina Ready to Debate Legalizing Casinos After Agreeing on Revenue Sharing](https://cryptocasinomedia.com/press-releases/south-carolina-ready-to-debate-legalizing-casinos-after-agreeing-on-revenue-sh-2026/)
 regulation | May 13, 2025 • CasinoBeats
 [Lawmakers Advance Casino Bill in South Carolina Despite Governor’s Opposition](https://cryptocasinomedia.com/press-releases/lawmakers-advance-casino-bill-in-south-carolina-despite-governors-opposition-2025/)
 sportsbook | Apr 06, 2023 • CDC Gaming
@@ -55,8 +57,6 @@ crypto casinos | Nov 24, 2026 • PR Newswire
 [Century Complete Celebrates Model Home Grand Opening at Cates Bay Crossing in Conway, South Carolina](https://cryptocasinomedia.com/press-releases/century-complete-celebrates-model-home-grand-opening-at-cates-bay-crossing-in-co-2026/)
 sweepstakes | Feb 02, 2026 • iGaming Business
 [Legislative roundup: SC, SD lawmakers look to discuss online sports betting](https://cryptocasinomedia.com/press-releases/legislative-roundup-sc-sd-lawmakers-look-to-discuss-online-sports-betting-2026/)
-regulation | Jan 27, 2026 • Gambling Insider
-[Casino Clash Looms as Catawba and Lumbee Tribes Compete for I-95 Casino Rights](https://cryptocasinomedia.com/press-releases/casino-clash-looms-as-catawba-and-lumbee-tribes-compete-for-i-95-casino-rights-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/south-carolina/data.json) · [Markdown](https://cryptocasinomedia.com/local/south-carolina/index.md)
 

@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Alabama**. During the weekly
 
 ### Is Crypto Casino Gambling Legal in Alabama in 2026?
 
-In 2026, regulated online casino gambling in Alabama is Unauthorized / Prohibited, sports betting is Unauthorized / Prohibited, and social sweepstakes casinos are Available (Standard promotional rules under Ala. Code § 13A-12-20) under oversight of the Alabama Attorney General / Alabama Securities Commission (Ala. Code § 13A-12-20 et seq.). No state-regulated crypto gambling framework; digital asset transmissions subject to Alabama Securities Commission. Live Google Trends search attention in Alabama currently stands at 63/100, with 67 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Alabama is Unauthorized / Prohibited, sports betting is Unauthorized / Prohibited, and social sweepstakes casinos are Available (Standard promotional rules under Ala. Code § 13A-12-20) under oversight of the Alabama Attorney General / Alabama Securities Commission (Ala. Code § 13A-12-20 et seq.). No state-regulated crypto gambling framework; digital asset transmissions subject to Alabama Securities Commission. Live Google Trends search attention in Alabama currently stands at 63/100, with 86 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited
@@ -36,7 +36,11 @@ Alabama Attorney General / Alabama Securities Commission
 
 ### LATEST ALABAMA PRESS RELEASES
 
-67 matched in AL
+86 matched in AL
+sportsbook | Jun 08, 2026 • CasinoBeats
+[NCAA Bans 4 Alabama State Basketball Players as Match-Fixing Penalties Continue](https://cryptocasinomedia.com/press-releases/ncaa-bans-4-alabama-state-basketball-players-as-match-fixing-penalties-continu-2026/)
+sportsbook | May 18, 2026 • CasinoBeats
+[Gambling Companies’ Campaigns in Alabama Confusing & Angering Lawmakers](https://cryptocasinomedia.com/press-releases/gambling-companies-campaigns-in-alabama-confusing-angering-lawmakers-2026/)
 sweepstakes | Apr 08, 2026 • Gambling Insider
 [Alabama Governor Candidate Tommy Tuberville Received Donations From Sweepstakes Operator, Florida Casino](https://cryptocasinomedia.com/press-releases/alabama-governor-candidate-tommy-tuberville-received-donations-from-sweepstake-2026/)
 sportsbook | Mar 17, 2026 • Gambling Insider
@@ -45,18 +49,14 @@ sportsbook | Feb 04, 2026 • Gambling Insider
 [Alabama SB 257 Would Let Voters Decide on Lottery, Casinos, and Online Sports Betting](https://cryptocasinomedia.com/press-releases/alabama-sb-257-would-let-voters-decide-on-lottery-casinos-and-online-sports-be-2026/)
 crypto casinos | Jan 13, 2026 • iGaming Business
 [Alabama gambling legislation faces steep uphill climb](https://cryptocasinomedia.com/press-releases/alabama-gambling-legislation-faces-steep-uphill-climb-2026/)
+sweepstakes | Jan 07, 2026 • CasinoBeats
+[Alabama Sweepstakes Casinos Facing 21 New Lawsuits](https://cryptocasinomedia.com/press-releases/alabama-sweepstakes-casinos-facing-21-new-lawsuits-2026/)
+sportsbook | Dec 19, 2025 • CasinoBeats
+[Alabama vs. Oklahoma Odds & Picks: Best Bets for Low-Scoring CFP First Round Game](https://cryptocasinomedia.com/press-releases/alabama-vs-oklahoma-odds-picks-best-bets-for-low-scoring-cfp-first-round-game-2025/)
 sweepstakes | Aug 13, 2025 • CasinoBeats
 [McLuck, Others Restore Sweepstakes Casino Access in Alabama and Georgia](https://cryptocasinomedia.com/press-releases/mcluck-others-restore-sweepstakes-casino-access-in-alabama-and-georgia-2025/)
 sweepstakes | May 09, 2025 • CasinoBeats
 [Alabama Woman Accuses Stake.us of Running Illegal Gambling Operation](https://cryptocasinomedia.com/press-releases/alabama-woman-accuses-stakeus-of-running-illegal-gambling-operation-2025/)
-sportsbook | Apr 07, 2025 • CasinoBeats
-[Dueling Bills Reignite Alabama Sports Betting Debate, but 2025 Vote Unlikely](https://cryptocasinomedia.com/press-releases/dueling-bills-reignite-alabama-sports-betting-debate-but-2025-vote-unlikely-2025/)
-regulation | Jul 22, 2023 • CDC Gaming
-[Oklahoma’s Muscogee Nation renews lawsuit over Alabama casino they say desecrated a sacred site](https://cryptocasinomedia.com/press-releases/oklahomas-muscogee-nation-renews-lawsuit-over-alabama-casino-they-say-desecrat-2023/)
-crypto casinos | May 27, 2023 • CDC Gaming
-[Indiana man at center of gambling probes involving Alabama, Cincinnati college baseball, AP sources say](https://cryptocasinomedia.com/press-releases/indiana-man-at-center-of-gambling-probes-involving-alabama-cincinnati-college-2023/)
-sportsbook | May 06, 2023 • CDC Gaming
-[Will gambling case at Alabama ripple across college sports?](https://cryptocasinomedia.com/press-releases/will-gambling-case-at-alabama-ripple-across-college-sports-2023/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/alabama/data.json) · [Markdown](https://cryptocasinomedia.com/local/alabama/index.md)
 

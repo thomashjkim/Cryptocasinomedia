@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Missouri**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in Missouri in 2026?
 
-In 2026, regulated online casino gambling in Missouri is Unauthorized (Commercial riverboat casinos operational), sports betting is Legal (Amendment 2 approved by voters Nov 2024; implementation underway under MGC), and social sweepstakes casinos are Available (Standard promotional rules under Mo. Rev. Stat. § 572.010) under oversight of the Missouri Gaming Commission (MGC) (Mo. Rev. Stat. Chapter 313; Mo. Rev. Stat. § 572.010). Division of Finance regulates money transmission; sports wagering framework establishes fiat-only licensed channels. Live Google Trends search attention in Missouri currently stands at 66/100, with 239 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Missouri is Unauthorized (Commercial riverboat casinos operational), sports betting is Legal (Amendment 2 approved by voters Nov 2024; implementation underway under MGC), and social sweepstakes casinos are Available (Standard promotional rules under Mo. Rev. Stat. § 572.010) under oversight of the Missouri Gaming Commission (MGC) (Mo. Rev. Stat. Chapter 313; Mo. Rev. Stat. § 572.010). Division of Finance regulates money transmission; sports wagering framework establishes fiat-only licensed channels. Live Google Trends search attention in Missouri currently stands at 66/100, with 269 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Commercial riverboat casinos operational)
@@ -36,7 +36,7 @@ Missouri Gaming Commission (MGC)
 
 ### LATEST MISSOURI PRESS RELEASES
 
-239 matched in MO
+269 matched in MO
 sportsbook | Oct 28, 2026 • Gambling Insider
 [The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/)
 regulation | Oct 20, 2026 • CDC Gaming

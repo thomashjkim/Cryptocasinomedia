@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Kentucky**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in Kentucky in 2026?
 
-In 2026, regulated online casino gambling in Kentucky is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile & Retail under KRS Chapter 230), and social sweepstakes casinos are Active Enforcement / High Risk (KRS § 528.010; aggressive domain seizure litigation history) under oversight of the Kentucky Horse Racing Commission (KHRC) / Kentucky Public Protection Cabinet (KRS § 230.800 et seq.; KRS § 528.010 et seq.). Department of Financial Institutions oversees digital asset transmitters; sportsbooks licensed by KHRC operate in fiat. Live Google Trends search attention in Kentucky currently stands at 66/100, with 202 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Kentucky is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile & Retail under KRS Chapter 230), and social sweepstakes casinos are Active Enforcement / High Risk (KRS § 528.010; aggressive domain seizure litigation history) under oversight of the Kentucky Horse Racing Commission (KHRC) / Kentucky Public Protection Cabinet (KRS § 230.800 et seq.; KRS § 528.010 et seq.). Department of Financial Institutions oversees digital asset transmitters; sportsbooks licensed by KHRC operate in fiat. Live Google Trends search attention in Kentucky currently stands at 66/100, with 225 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited
@@ -36,13 +36,15 @@ Kentucky Horse Racing Commission (KHRC) / Kentucky Public Protection Cabinet
 
 ### LATEST KENTUCKY PRESS RELEASES
 
-202 matched in KY
+225 matched in KY
 sweepstakes | Jun 18, 2026 • Gambling Insider
 [Kentucky AG Sues Kalshi, Polymarket, VGW Over Alleged Illegal Gambling Operations](https://cryptocasinomedia.com/press-releases/kentucky-ag-sues-kalshi-polymarket-vgw-over-alleged-illegal-gambling-operation-2026/)
 sportsbook | May 12, 2026 • Gambling Insider
 [Kentucky Gaming Official Believes State’s Attorney General To Target Prediction Markets](https://cryptocasinomedia.com/press-releases/kentucky-gaming-official-believes-states-attorney-general-to-target-prediction-2026/)
 sportsbook | Apr 14, 2026 • Gambling Insider
 [Beshear Vetoes Bill Updating Kentucky Sports Betting, Gaming Laws](https://cryptocasinomedia.com/press-releases/beshear-vetoes-bill-updating-kentucky-sports-betting-gaming-laws-2026/)
+sportsbook | Apr 03, 2026 • CasinoBeats
+[Kentucky Legislature Passes Sweeping Gambling Bill, Sends It to Governor](https://cryptocasinomedia.com/press-releases/kentucky-legislature-passes-sweeping-gambling-bill-sends-it-to-governor-2026/)
 sportsbook | Jul 10, 2023 • CDC Gaming
 [Kentucky will roll out sports betting for retail on Sept. 7, in time for the start of NFL season](https://cryptocasinomedia.com/press-releases/kentucky-will-roll-out-sports-betting-for-retail-on-sept-7-in-time-for-the-sta-2023/)
 sportsbook | Apr 14, 2026 • Focus Gaming News
@@ -55,8 +57,6 @@ sportsbook | Jan 07, 2026 • Focus Gaming News
 [Kentucky sports betting handle increases in November](https://cryptocasinomedia.com/press-releases/kentucky-sports-betting-handle-increases-in-november-2026/)
 sportsbook | Jan 09, 2025 • iGaming Business
 [Kentucky lawmaker files bill to bring casinos to state, but bidders should pony up](https://cryptocasinomedia.com/press-releases/kentucky-lawmaker-files-bill-to-bring-casinos-to-state-but-bidders-should-pony-2025/)
-sportsbook | Nov 17, 2026 • CDC Gaming
-[Kentucky: Historic horse racing parlors report October revenue increase](https://cryptocasinomedia.com/press-releases/kentucky-historic-horse-racing-parlors-report-october-revenue-increase-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/kentucky/data.json) · [Markdown](https://cryptocasinomedia.com/local/kentucky/index.md)
 

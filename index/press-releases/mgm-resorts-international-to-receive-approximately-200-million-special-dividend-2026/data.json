@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-to-receive-approximately-200-million-special-dividend-2026/",
         "author": {
-          "@type": "Person",
-          "name": "Marcus Vance",
-          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
-          "jobTitle": "Senior iGaming Analyst",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "PR Newswire / Industry Newsroom",
+          "url": "https://www.prnewswire.com/news-releases/mgm-resorts-international-to-receive-approximately-200-million-special-dividend-from-mgm-china-302950183.html"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst"
         }
       },
       {

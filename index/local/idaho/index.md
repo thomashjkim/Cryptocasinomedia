@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Idaho**. During the weekly p
 
 ### Is Crypto Casino Gambling Legal in Idaho in 2026?
 
-In 2026, regulated online casino gambling in Idaho is Unauthorized / Strictly Prohibited (Idaho Const. Art. III § 20), sports betting is Unauthorized / Strictly Prohibited, and social sweepstakes casinos are Prohibited (Explicit constitutional ban excludes dual-currency casino sweepstakes under Idaho Code § 18-3801) under oversight of the Idaho State Lottery Commission / Idaho Attorney General (Idaho Const. Art. III § 20; Idaho Code § 18-3801 et seq.). Idaho Department of Finance enforces Money Transmitters Act; gambling contracts void under state law. Live Google Trends search attention in Idaho currently stands at 64/100, with 31 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Idaho is Unauthorized / Strictly Prohibited (Idaho Const. Art. III § 20), sports betting is Unauthorized / Strictly Prohibited, and social sweepstakes casinos are Prohibited (Explicit constitutional ban excludes dual-currency casino sweepstakes under Idaho Code § 18-3801) under oversight of the Idaho State Lottery Commission / Idaho Attorney General (Idaho Const. Art. III § 20; Idaho Code § 18-3801 et seq.). Idaho Department of Finance enforces Money Transmitters Act; gambling contracts void under state law. Live Google Trends search attention in Idaho currently stands at 64/100, with 36 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Strictly Prohibited (Idaho Const. Art. III § 20)
@@ -36,11 +36,15 @@ Idaho State Lottery Commission / Idaho Attorney General
 
 ### LATEST IDAHO PRESS RELEASES
 
-31 matched in ID
+36 matched in ID
 regulation | Sep 03, 2026 • CDC Gaming
 [Idaho: Nautice Pham named chief financial officer of Coeur d’Alene Casino Resort Hotel](https://cryptocasinomedia.com/press-releases/idaho-nautice-pham-named-chief-financial-officer-of-coeur-dalene-casino-resort-2026/)
 regulation | Mar 09, 2026 • CDC Gaming
 [Idaho: Coeur d’Alene Casino Resort Hotel names Rod Centers as Director of Strategic Initiatives](https://cryptocasinomedia.com/press-releases/idaho-coeur-dalene-casino-resort-hotel-names-rod-centers-as-director-of-strate-2026/)
+sportsbook | Nov 05, 2025 • CasinoBeats
+[FBI & ICE Raid at Idaho Racetrack Blurs Line Between Gambling and Immigration](https://cryptocasinomedia.com/press-releases/fbi-ice-raid-at-idaho-racetrack-blurs-line-between-gambling-and-immigration-2025/)
+sportsbook | Oct 20, 2025 • CasinoBeats
+[FBI Raids Idaho Racetrack in Probe of Alleged Illegal Gambling Operation](https://cryptocasinomedia.com/press-releases/fbi-raids-idaho-racetrack-in-probe-of-alleged-illegal-gambling-operation-2025/)
 sportsbook | Sep 05, 2018 • CDC Gaming
 [Idaho coalition to fight ‘historical horse racing’](https://cryptocasinomedia.com/press-releases/idaho-coalition-to-fight-historical-horse-racing-2018/)
 sportsbook | Jun 22, 2018 • CDC Gaming
@@ -53,10 +57,6 @@ sweepstakes | Jun 25, 2025 • CasinoBeats
 [Sweepstakes Casinos Exit Multiple States Amid Crackdowns in CT, LA, MD, NY, and NV](https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-exit-multiple-states-amid-crackdowns-in-ct-la-md-ny-and-nv-2025/)
 sportsbook | Apr 23, 2018 • CDC Gaming
 [Horse racing initiative backers accuse tribe of breaking law](https://cryptocasinomedia.com/press-releases/horse-racing-initiative-backers-accuse-tribe-of-breaking-law-2018/)
-sportsbook | Nov 24, 2026 • PR Newswire
-[From Courtroom to TikTok: New Alcatraz East Exhibit Explores How Social Media Is Changing Crime Coverage](https://cryptocasinomedia.com/press-releases/from-courtroom-to-tiktok-new-alcatraz-east-exhibit-explores-how-social-media-is-2026/)
-crypto casinos | Nov 24, 2026 • PR Newswire
-[IBHS Inaugural Wildfire Codes Assessment Finds Gaps and Opportunities for Wildfire-Resistant New Construction Across 13 States](https://cryptocasinomedia.com/press-releases/ibhs-inaugural-wildfire-codes-assessment-finds-gaps-and-opportunities-for-wildfi-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/idaho/data.json) · [Markdown](https://cryptocasinomedia.com/local/idaho/index.md)
 

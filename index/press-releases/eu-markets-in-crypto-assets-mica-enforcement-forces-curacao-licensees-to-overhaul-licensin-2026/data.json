@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/eu-markets-in-crypto-assets-mica-enforcement-forces-curacao-licensees-to-overhaul-licensin-2026/",
         "author": {
-          "@type": "Person",
-          "name": "Sophia Chen",
-          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
-          "jobTitle": "Regulatory Editor",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "BusinessWire / GiG Corporate Communications",
+          "url": "https://www.businesswire.com/news/home/20261027005432/en/GiG-Advises-Curacao-Operators-on-EU-MiCA-Compliance"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor"
         },
         "about": [
           {

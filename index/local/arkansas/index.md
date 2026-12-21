@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Arkansas**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in Arkansas in 2026?
 
-In 2026, regulated online casino gambling in Arkansas is Unauthorized (Retail casino gaming authorized at 3 commercial casinos), sports betting is Legal & Operational (Mobile & Retail under Rule 14), and social sweepstakes casinos are Available (Standard promotional models under Ark. Code Ann. § 5-66-101) under oversight of the Arkansas Racing Commission (ARC) (Arkansas Constitutional Amendment 100; Rule 14). State casino licensees restricted from direct crypto wagering; Securities Department oversees crypto transmitters. Live Google Trends search attention in Arkansas currently stands at 65/100, with 61 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Arkansas is Unauthorized (Retail casino gaming authorized at 3 commercial casinos), sports betting is Legal & Operational (Mobile & Retail under Rule 14), and social sweepstakes casinos are Available (Standard promotional models under Ark. Code Ann. § 5-66-101) under oversight of the Arkansas Racing Commission (ARC) (Arkansas Constitutional Amendment 100; Rule 14). State casino licensees restricted from direct crypto wagering; Securities Department oversees crypto transmitters. Live Google Trends search attention in Arkansas currently stands at 65/100, with 70 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Retail casino gaming authorized at 3 commercial casinos)
@@ -36,7 +36,7 @@ Arkansas Racing Commission (ARC)
 
 ### LATEST ARKANSAS PRESS RELEASES
 
-61 matched in AR
+70 matched in AR
 regulation | Nov 13, 2026 • CDC Gaming
 [CFTC sues Arkansas as agency defends its jurisdiction over prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-arkansas-as-agency-defends-its-jurisdiction-over-prediction-markets-2026/)
 regulation | Nov 13, 2026 • Focus Gaming News
@@ -49,14 +49,14 @@ sportsbook | Mar 02, 2026 • iGamingFuture
 [DraftKings Gains Arkansas Licence with Southland](https://cryptocasinomedia.com/press-releases/draftkings-gains-arkansas-licence-with-southland-2026/)
 sportsbook | Feb 27, 2026 • Focus Gaming News
 [DraftKings receives OK for online sportsbook in Arkansas](https://cryptocasinomedia.com/press-releases/draftkings-receives-ok-for-online-sportsbook-in-arkansas-2026/)
+sportsbook | Feb 19, 2026 • CasinoBeats
+[FanDuel, DraftKings File Applications to Enter Arkansas Sports Betting Market](https://cryptocasinomedia.com/press-releases/fanduel-draftkings-file-applications-to-enter-arkansas-sports-betting-market-2026/)
 sportsbook | Feb 19, 2026 • Gambling Insider
 [DraftKings, FanDuel Apply for Mobile Sports Betting Licenses in Arkansas](https://cryptocasinomedia.com/press-releases/draftkings-fanduel-apply-for-mobile-sports-betting-licenses-in-arkansas-2026/)
 sportsbook | Dec 18, 2025 • CDC Gaming
 [Arkansas: Southland Casino hotel donates $180,000 to support food pantries](https://cryptocasinomedia.com/press-releases/arkansas-southland-casino-hotel-donates-180000-to-support-food-pantries-2025/)
-regulation | Sep 09, 2025 • CasinoBeats
-[Faith-Driven Effort to Block Arkansas Casino Funded by Rival Gambling Group](https://cryptocasinomedia.com/press-releases/faith-driven-effort-to-block-arkansas-casino-funded-by-rival-gambling-group-2025/)
-sportsbook | Aug 06, 2025 • CasinoBeats
-[Arkansas Senator Asks Attorney General for Formal Opinion on Prediction Markets](https://cryptocasinomedia.com/press-releases/arkansas-senator-asks-attorney-general-for-formal-opinion-on-prediction-market-2025/)
+sportsbook | Nov 20, 2025 • CasinoBeats
+[Louisiana vs. Arkansas State Odds & Best Bets: Road Dog Won’t Bite in Sun Belt Tonight](https://cryptocasinomedia.com/press-releases/louisiana-vs-arkansas-state-odds-best-bets-road-dog-wont-bite-in-sun-belt-toni-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/arkansas/data.json) · [Markdown](https://cryptocasinomedia.com/local/arkansas/index.md)
 

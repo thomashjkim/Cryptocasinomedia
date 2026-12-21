@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-layer-2-to-eliminate-gas-fees-on-stablecoin-cashier-trans-2026/",
         "author": {
-          "@type": "Person",
-          "name": "Marcus Vance",
-          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
-          "jobTitle": "Senior iGaming Analyst",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "PR Newswire / BC.GAME Newsroom",
+          "url": "https://www.prnewswire.com/news-releases/bcgame-deploys-arbitrum-orbit-l2-for-gas-free-stablecoin-cashier-302198421.html"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst"
         },
         "about": [
           {

@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Hawaii**. During the weekly 
 
 ### Is Crypto Casino Gambling Legal in Hawaii in 2026?
 
-In 2026, regulated online casino gambling in Hawaii is Unauthorized / Strictly Prohibited (Complete constitutional and statutory gambling ban), sports betting is Unauthorized / Strictly Prohibited, and social sweepstakes casinos are Restricted / High Scrutiny (HRS § 712-1220; stringent anti-lottery and gambling prohibitions) under oversight of the Hawaii Attorney General / Department of Commerce and Consumer Affairs (DCCA) (HRS § 712-1220 et seq.; HRS § 480-2). DFI regulates money transmitters under Hawaii Revised Statutes Chapter 489D; all forms of gambling illegal. Live Google Trends search attention in Hawaii currently stands at 63/100, with 61 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Hawaii is Unauthorized / Strictly Prohibited (Complete constitutional and statutory gambling ban), sports betting is Unauthorized / Strictly Prohibited, and social sweepstakes casinos are Restricted / High Scrutiny (HRS § 712-1220; stringent anti-lottery and gambling prohibitions) under oversight of the Hawaii Attorney General / Department of Commerce and Consumer Affairs (DCCA) (HRS § 712-1220 et seq.; HRS § 480-2). DFI regulates money transmitters under Hawaii Revised Statutes Chapter 489D; all forms of gambling illegal. Live Google Trends search attention in Hawaii currently stands at 63/100, with 69 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Strictly Prohibited (Complete constitutional and statutory gambling ban)
@@ -36,27 +36,27 @@ Hawaii Attorney General / Department of Commerce and Consumer Affairs (DCCA)
 
 ### LATEST HAWAII PRESS RELEASES
 
-61 matched in HI
+69 matched in HI
+sweepstakes | Feb 25, 2026 • CasinoBeats
+[Tennessee & Hawaii Take Steps to Ban Sweepstakes Casinos](https://cryptocasinomedia.com/press-releases/tennessee-hawaii-take-steps-to-ban-sweepstakes-casinos-2026/)
 sportsbook | Feb 10, 2026 • iGamingFuture
 [Hawaii Two-0](https://cryptocasinomedia.com/press-releases/hawaii-two-0-2026/)
 sportsbook | Feb 04, 2026 • iGaming Business
 [Hawaii reignites sports betting push as new gaming study group begins work](https://cryptocasinomedia.com/press-releases/hawaii-reignites-sports-betting-push-as-new-gaming-study-group-begins-work-2026/)
+sportsbook | Feb 04, 2026 • CasinoBeats
+[Hawaii Renews Efforts to Legalize Sports Betting With Latest Bill](https://cryptocasinomedia.com/press-releases/hawaii-renews-efforts-to-legalize-sports-betting-with-latest-bill-2026/)
 sweepstakes | Jan 30, 2026 • Gambling Insider
 [US Gambling Bills That Mattered This Week: Virginia Leads, Hawaii Explores, Sweepstakes Debate Continues](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-leads-hawaii-explores-sweep-2026/)
+sportsbook | Jan 29, 2026 • CasinoBeats
+[Hawaii Moves to Close Legal Loophole With Prediction Market Ban](https://cryptocasinomedia.com/press-releases/hawaii-moves-to-close-legal-loophole-with-prediction-market-ban-2026/)
 regulation | Jan 27, 2026 • Gambling Insider
 [Hawaii Lawmakers Reopen Gambling Debate With New Bills and Working Group as Underground Market Persists](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-reopen-gambling-debate-with-new-bills-and-working-group-as-un-2026/)
+regulation | Jan 26, 2026 • CasinoBeats
+[Legal Gambling in Hawaii on Agenda as Working Group Begins Research](https://cryptocasinomedia.com/press-releases/legal-gambling-in-hawaii-on-agenda-as-working-group-begins-research-2026/)
 sportsbook | May 02, 2025 • CasinoBeats
 [No Deal: Hawaii Shelves Sports Betting Legalization Until 2026](https://cryptocasinomedia.com/press-releases/no-deal-hawaii-shelves-sports-betting-legalization-until-2026/)
 sportsbook | Apr 11, 2025 • CasinoBeats
 [Hawaii Sports Betting On the Cusp After Bill Passes Senate](https://cryptocasinomedia.com/press-releases/hawaii-sports-betting-on-the-cusp-after-bill-passes-senate-2025/)
-sportsbook | Mar 24, 2025 • iGaming Business
-[Campaign contributions are part of the picture as Hawaii debates gambling proposals](https://cryptocasinomedia.com/press-releases/campaign-contributions-are-part-of-the-picture-as-hawaii-debates-gambling-prop-2025/)
-sportsbook | Mar 20, 2025 • CasinoBeats
-[Could Hawaii Finally Legalize Online Sports Betting?](https://cryptocasinomedia.com/press-releases/could-hawaii-finally-legalize-online-sports-betting-2025/)
-sportsbook | Mar 05, 2025 • iGaming Business
-[Hawaii house sends legal digital sports betting bill to senate](https://cryptocasinomedia.com/press-releases/hawaii-house-sends-legal-digital-sports-betting-bill-to-senate-2025/)
-sportsbook | Feb 27, 2025 • iGaming Business
-[Hawaii senate committee defers digital betting bill as legalisation hopes fade](https://cryptocasinomedia.com/press-releases/hawaii-senate-committee-defers-digital-betting-bill-as-legalisation-hopes-fade-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/hawaii/data.json) · [Markdown](https://cryptocasinomedia.com/local/hawaii/index.md)
 

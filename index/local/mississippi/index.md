@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Mississippi**. During the we
 
 ### Is Crypto Casino Gambling Legal in Mississippi in 2026?
 
-In 2026, regulated online casino gambling in Mississippi is Unauthorized (Commercial riverboat/land-based and tribal casinos operational), sports betting is Legal (Retail on casino premises only; statewide mobile unauthorized under Miss. Code Ann. § 75-76-89), and social sweepstakes casinos are Available (Standard promotional sweepstakes under Miss. Code Ann. § 97-33-1) under oversight of the Mississippi Gaming Commission (MGC) (Miss. Code Ann. § 75-76-1 et seq.; Miss. Code Ann. § 97-33-1). Department of Banking and Consumer Finance regulates digital currency transmissions; casino wagers must be USD cash/chips. Live Google Trends search attention in Mississippi currently stands at 64/100, with 213 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Mississippi is Unauthorized (Commercial riverboat/land-based and tribal casinos operational), sports betting is Legal (Retail on casino premises only; statewide mobile unauthorized under Miss. Code Ann. § 75-76-89), and social sweepstakes casinos are Available (Standard promotional sweepstakes under Miss. Code Ann. § 97-33-1) under oversight of the Mississippi Gaming Commission (MGC) (Miss. Code Ann. § 75-76-1 et seq.; Miss. Code Ann. § 97-33-1). Department of Banking and Consumer Finance regulates digital currency transmissions; casino wagers must be USD cash/chips. Live Google Trends search attention in Mississippi currently stands at 64/100, with 231 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Commercial riverboat/land-based and tribal casinos operational)
@@ -36,7 +36,7 @@ Mississippi Gaming Commission (MGC)
 
 ### LATEST MISSISSIPPI PRESS RELEASES
 
-213 matched in MS
+231 matched in MS
 sportsbook | Nov 19, 2026 • CDC Gaming
 [Mississippi casino revenue slips 0.2% to $198.4 million in October](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-slips-02-to-1984-million-in-october-2026/)
 sportsbook | Oct 16, 2026 • CDC Gaming

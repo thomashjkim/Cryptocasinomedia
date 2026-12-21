@@ -1,13 +1,23 @@
-# Prediction Markets & Event Contracts Index (2026)
+# Prediction Markets & Sports Event Contracts Benchmark (2026) — CryptoCasinoMedia
 
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/prediction-markets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/prediction-markets/data.json
-- **CSV Download**: https://cryptocasinomedia.com/datasets/prediction-markets/data.csv
-- **Sample Size**: 65,037 indexed B2B articles (updated 2026-12-21T16:39:50Z)
+- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/prediction-markets/index.md
 
-| Segment / Platform | Mentions | Corpus Share (%) |
+> Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 65,037 articles.
+
+DATASET 06 · PREDICTION MARKETS & EVENT CONTRACTS
+
+## Prediction Markets & Event Contracts Index (2026)
+
+Coverage density across CFTC-regulated exchanges, on-chain prediction protocols, and US state gaming disputes in 65,037 indexed articles.
+
+[JSON (data.json)](https://cryptocasinomedia.com/datasets/prediction-markets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/prediction-markets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/prediction-markets/data.csv)
+
+| Prediction Market Segment / Platform | Article Mentions | Corpus Share (%) |
 | --- | --- | --- |
-| Prediction Markets (Overall) | 1562 | 2.4% |
+| Prediction Markets (Overall) | 1,562 | 2.4% |
 | Kalshi | 661 | 1.02% |
 | CFTC Oversight & Rulings | 431 | 0.66% |
 | Polymarket | 387 | 0.6% |

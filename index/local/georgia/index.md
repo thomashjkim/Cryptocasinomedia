@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Georgia**. During the weekly
 
 ### Is Crypto Casino Gambling Legal in Georgia in 2026?
 
-In 2026, regulated online casino gambling in Georgia is Unauthorized / Prohibited, sports betting is Unauthorized / Prohibited (Constitutional restriction; legislative proposals failed), and social sweepstakes casinos are Active Enforcement / High Risk (O.C.G.A. § 16-12-20; AG review of promotional coin models) under oversight of the Georgia Lottery Corporation / Georgia Attorney General (O.C.G.A. § 16-12-20 et seq.; O.C.G.A. § 10-1-390 (FBPA)). Department of Banking and Finance regulates digital asset transmissions; gambling activities broadly illegal. Live Google Trends search attention in Georgia currently stands at 72/100, with 215 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Georgia is Unauthorized / Prohibited, sports betting is Unauthorized / Prohibited (Constitutional restriction; legislative proposals failed), and social sweepstakes casinos are Active Enforcement / High Risk (O.C.G.A. § 16-12-20; AG review of promotional coin models) under oversight of the Georgia Lottery Corporation / Georgia Attorney General (O.C.G.A. § 16-12-20 et seq.; O.C.G.A. § 10-1-390 (FBPA)). Department of Banking and Finance regulates digital asset transmissions; gambling activities broadly illegal. Live Google Trends search attention in Georgia currently stands at 72/100, with 248 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited
@@ -36,7 +36,7 @@ Georgia Lottery Corporation / Georgia Attorney General
 
 ### LATEST GEORGIA PRESS RELEASES
 
-215 matched in GA
+248 matched in GA
 payments | Nov 24, 2026 • PR Newswire
 [Unlock Makes Home Equity Agreements Available to Georgia Homeowners](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/)
 payments | Nov 24, 2026 • PR Newswire

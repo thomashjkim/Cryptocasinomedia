@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/european-regulators-clarify-mica-casp-rules-crypto-casinos-dual-licensing-q4-2026/",
         "author": {
-          "@type": "Person",
-          "name": "Sophia Chen",
-          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
-          "jobTitle": "Regulatory Editor",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "European Gaming & Crypto Regulatory Watch",
+          "url": "https://egba.eu/news-post/mica-casp-guidelines-igaming-cross-sector-2026"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor"
         },
         "about": [
           {

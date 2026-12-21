@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/families-and-friends-of-gamblers-ffog-to-host-world-premiere-of-quotthe-public-f-2026/",
         "author": {
-          "@type": "Person",
-          "name": "Marcus Vance",
-          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
-          "jobTitle": "Senior iGaming Analyst",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "PR Newswire / Industry Newsroom",
+          "url": "https://www.prnewswire.com/news-releases/families-and-friends-of-gamblers-ffog-to-host-world-premiere-of-the-public-fights-back-a-new-video-on-the-human-cost-of-sports-betting-302963938.html"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst"
         }
       },
       {

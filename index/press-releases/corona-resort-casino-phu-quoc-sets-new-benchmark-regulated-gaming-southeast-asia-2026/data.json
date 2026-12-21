@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/corona-resort-casino-phu-quoc-sets-new-benchmark-regulated-gaming-southeast-asia-2026/",
         "author": {
-          "@type": "Person",
-          "name": "Marcus Vance",
-          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
-          "jobTitle": "Senior iGaming Analyst",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "PR Newswire / Corona Resort & Casino",
+          "url": "https://www.prnewswire.com/apac/news-releases/corona-resort--casino-phu-quoc-sets-a-new-benchmark-for-regulated-gaming-in-southeast-asia-302925560.html"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst"
         }
       },
       {

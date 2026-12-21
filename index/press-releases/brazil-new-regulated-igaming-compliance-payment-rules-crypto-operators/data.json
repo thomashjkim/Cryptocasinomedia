@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazil-new-regulated-igaming-compliance-payment-rules-crypto-operators/",
         "author": {
-          "@type": "Person",
-          "name": "Sophia Chen",
-          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
-          "jobTitle": "Regulatory Editor",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "Ministry of Finance Brazil (SPA)",
+          "url": "https://www.gov.br/fazenda/pt-br/orgaos/secretaria-de-premios-e-apostas"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor"
         }
       },
       {

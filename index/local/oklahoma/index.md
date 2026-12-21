@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Oklahoma**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in Oklahoma in 2026?
 
-In 2026, regulated online casino gambling in Oklahoma is Unauthorized / Prohibited (Major tribal retail casino market under compacts), sports betting is Unauthorized / Prohibited (Compact negotiation disputes ongoing), and social sweepstakes casinos are Pending Implementation / High Scrutiny (21 O.S. § 941; statutory clarity bills pending) under oversight of the Oklahoma Indian Gaming Association / Oklahoma Office of Management and Enterprise Services (OMES) (21 O.S. § 941 et seq.; 3A O.S. § 261 et seq.). State Banking Department oversees money transmission; commercial online crypto gambling illegal. Live Google Trends search attention in Oklahoma currently stands at 66/100, with 163 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Oklahoma is Unauthorized / Prohibited (Major tribal retail casino market under compacts), sports betting is Unauthorized / Prohibited (Compact negotiation disputes ongoing), and social sweepstakes casinos are Pending Implementation / High Scrutiny (21 O.S. § 941; statutory clarity bills pending) under oversight of the Oklahoma Indian Gaming Association / Oklahoma Office of Management and Enterprise Services (OMES) (21 O.S. § 941 et seq.; 3A O.S. § 261 et seq.). State Banking Department oversees money transmission; commercial online crypto gambling illegal. Live Google Trends search attention in Oklahoma currently stands at 66/100, with 180 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited (Major tribal retail casino market under compacts)
@@ -36,7 +36,7 @@ Oklahoma Indian Gaming Association / Oklahoma Office of Management and Enterpris
 
 ### LATEST OKLAHOMA PRESS RELEASES
 
-163 matched in OK
+180 matched in OK
 regulation | Nov 29, 2026 • CDC Gaming
 [Oklahoma: Choctaw executive believes it’s too early to make predictions on Texas gambling](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/)
 sweepstakes | Oct 29, 2026 • Gambling Insider
@@ -51,12 +51,12 @@ sportsbook | Jul 06, 2026 • CDC Gaming
 [Aristocrat announces lineup of products for Oklahoma Indian Gaming Show](https://cryptocasinomedia.com/press-releases/aristocrat-announces-lineup-of-products-for-oklahoma-indian-gaming-show-2026/)
 crypto casinos | Jun 24, 2026 • CDC Gaming
 [Oklahoma: Choctaw Casino & Resort – Pocola announces $140 million expansion and renovation](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-casino-resort-pocola-announces-140-million-expansion-and-reno-2026/)
+sportsbook | Jun 22, 2026 • CasinoBeats
+[UNC vs. Oklahoma Game 3 Odds & Predictions: College World Series Champion Crowned Tonight](https://cryptocasinomedia.com/press-releases/unc-vs-oklahoma-game-3-odds-predictions-college-world-series-champion-crowned-2026/)
 crypto casinos | Jun 18, 2026 • CDC Gaming
 [Oklahoma: Harrah’s Oklahoma celebrates Route 66 centennial](https://cryptocasinomedia.com/press-releases/oklahoma-harrahs-oklahoma-celebrates-route-66-centennial-2026/)
 regulation | Jun 15, 2026 • CDC Gaming
 [Oklahoma: JCM installs products at 10 Muscogee Nation casinos](https://cryptocasinomedia.com/press-releases/oklahoma-jcm-installs-products-at-10-muscogee-nation-casinos-2026/)
-regulation | Jun 02, 2026 • CDC Gaming
-[Oklahoma: JCM installs iVIZION bill validator at new casino](https://cryptocasinomedia.com/press-releases/oklahoma-jcm-installs-ivizion-bill-validator-at-new-casino-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/oklahoma/data.json) · [Markdown](https://cryptocasinomedia.com/local/oklahoma/index.md)
 

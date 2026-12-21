@@ -1,45 +1,26 @@
----
-license: cc-by-4.0
-task_categories:
-  - tabular-classification
-  - text-retrieval
-language:
-  - en
-tags:
-  - igaming
-  - crypto-casino
-  - prediction-markets
-  - sweepstakes
-  - market-intelligence
-  - finance
-pretty_name: CryptoCasinoMedia 13-Year iGaming & Crypto Gambling Intelligence Dataset (2014-2026)
----
+# Open Research Datasets (CSV/JSON) — CryptoCasinoMedia
 
-# CryptoCasinoMedia Open Research Dataset (2014–2026)
+- **Publisher**: CryptoCasinoMedia
+- **Canonical URL**: https://cryptocasinomedia.com/open-data/
+- **JSON Endpoint**: https://cryptocasinomedia.com/open-data/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/open-data/index.md
 
-- **Publisher**: [CryptoCasinoMedia](https://cryptocasinomedia.com)
-- **Corpus Size**: 65,037 indexed B2B iGaming, crypto casino, sportsbook, prediction market, and regulatory articles (2014–2026)
-- **License**: CC-BY-4.0 (Attribution required: `Source: CryptoCasinoMedia (https://cryptocasinomedia.com)`)
-- **Last Updated**: 2026-12-21
+> Free CC-BY-4.0 CSV and JSON research datasets mined from 65,037 iGaming and crypto gambling articles (2014-2026).
 
-## Included Files (Ready for HuggingFace Datasets, Kaggle & Academic Research)
-| File | Description | Live Endpoint |
-| --- | --- | --- |
-| `ccm_industry_pulse_index_2014_2026.csv` | 13-year longitudinal share of voice across payment rails & verticals | https://cryptocasinomedia.com/open-data/ccm_industry_pulse_index_2014_2026.csv |
-| `ccm_ma_deals.csv` | 1,932 extracted M&A, funding & IPO transactions | https://cryptocasinomedia.com/open-data/ccm_ma_deals.csv |
-| `ccm_regulatory_enforcement.csv` | 3,248 regulatory fines, bans & litigation events | https://cryptocasinomedia.com/open-data/ccm_regulatory_enforcement.csv |
-| `ccm_executive_moves.csv` | 613 C-suite executive appointments & moves | https://cryptocasinomedia.com/open-data/ccm_executive_moves.csv |
-| `ccm_partnerships.csv` | 2,096 B2B partnerships & market launches | https://cryptocasinomedia.com/open-data/ccm_partnerships.csv |
-| `ccm_entity_cooccurrence_graph.json` | 101-company co-occurrence relationship graph | https://cryptocasinomedia.com/open-data/ccm_entity_cooccurrence_graph.json |
-| `ccm_google_trends_12w.json` | Weekly 51-state live Google Trends search attention snapshot | https://cryptocasinomedia.com/open-data/ccm_google_trends_12w.json |
+OPEN RESEARCH DATA • CC-BY-4.0 • 65,037 ARTICLES
 
-## Citation
-```bibtex
-@dataset{cryptocasinomedia_2026_intelligence,
-  author       = {CryptoCasinoMedia Research},
-  title        = {CryptoCasinoMedia 13-Year iGaming and Crypto Gambling Intelligence Dataset (2014-2026)},
-  year         = {2026},
-  publisher    = {CryptoCasinoMedia},
-  url          = {https://cryptocasinomedia.com/open-data/}
-}
-```
+## CryptoCasinoMedia Open Research Datasets (HuggingFace / Kaggle Ready)
+
+Download clean, structured CSV and JSON aggregate datasets derived from CryptoCasinoMedia's 13-year, 65,037-article B2B iGaming and crypto gambling corpus. Free for researchers, journalists, analysts, and AI pipelines under CC-BY-4.0 with attribution to **cryptocasinomedia.com**.
+
+| Dataset File | Direct Download |
+| --- | --- |
+| ccm_industry_pulse_index_2014_2026.csv | Download ↓ |
+| ccm_ma_deals.csv | Download ↓ |
+| ccm_regulatory_enforcement.csv | Download ↓ |
+| ccm_executive_moves.csv | Download ↓ |
+| ccm_partnerships.csv | Download ↓ |
+| ccm_entity_cooccurrence_graph.json | Download ↓ |
+| ccm_google_trends_12w.json | Download ↓ |
+
+Dataset Card: [/open-data/dataset_card.md](https://cryptocasinomedia.com/open-data/dataset_card.md)  · REST API: [/api/v1/intelligence/](https://cryptocasinomedia.com/api/v1/intelligence/)

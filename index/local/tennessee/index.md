@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Tennessee**. During the week
 
 ### Is Crypto Casino Gambling Legal in Tennessee in 2026?
 
-In 2026, regulated online casino gambling in Tennessee is Unauthorized / Prohibited under T.C.A. § 39-17-501, sports betting is Legal & Operational (Mobile only under T.C.A. § 4-49-101; no retail casinos), and social sweepstakes casinos are Prohibited (SB 2136 / HB 1885 enacted May 2026 explicitly bans online dual-currency sweepstakes casinos; AG Skrmetti issued cease-and-desists to ~40 operators) under oversight of the Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General (T.C.A. § 4-49-101 et seq.; T.C.A. § 39-17-501; T.C.A. § 47-18-101; SB 2136). Department of Financial Institutions oversees digital currency money transmitters under T.C.A. § 45-7-201; licensed sportsbooks operate strictly in fiat. Live Google Trends search attention in Tennessee currently stands at 72/100, with 147 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Tennessee is Unauthorized / Prohibited under T.C.A. § 39-17-501, sports betting is Legal & Operational (Mobile only under T.C.A. § 4-49-101; no retail casinos), and social sweepstakes casinos are Prohibited (SB 2136 / HB 1885 enacted May 2026 explicitly bans online dual-currency sweepstakes casinos; AG Skrmetti issued cease-and-desists to ~40 operators) under oversight of the Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General (T.C.A. § 4-49-101 et seq.; T.C.A. § 39-17-501; T.C.A. § 47-18-101; SB 2136). Department of Financial Institutions oversees digital currency money transmitters under T.C.A. § 45-7-201; licensed sportsbooks operate strictly in fiat. Live Google Trends search attention in Tennessee currently stands at 72/100, with 170 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited under T.C.A. § 39-17-501
@@ -36,13 +36,19 @@ Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General
 
 ### LATEST TENNESSEE PRESS RELEASES
 
-147 matched in TN
+170 matched in TN
 sportsbook | Oct 17, 2026 • CasinoBeats
 [Underdog seeks injunction over Tennessee event-contract exchange](https://cryptocasinomedia.com/press-releases/underdog-seeks-injunction-over-tennessee-event-contract-exchange-2026/)
 sportsbook | Feb 20, 2026 • Gambling Insider
 [Tennessee Federal Court Sides With Kalshi, Breaking From Federal Rulings in Nevada and Maryland](https://cryptocasinomedia.com/press-releases/tennessee-federal-court-sides-with-kalshi-breaking-from-federal-rulings-in-nev-2026/)
 sportsbook | Feb 11, 2026 • Gambling Insider
 [Tennessee Judge Casts Doubt on CFTC Authority Over Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/tennessee-judge-casts-doubt-on-cftc-authority-over-sports-prediction-markets-2026/)
+sweepstakes | Jan 23, 2026 • CasinoBeats
+[Tennessee Proposes Banning Sweepstakes Casinos as States Continue Crackdowns](https://cryptocasinomedia.com/press-releases/tennessee-proposes-banning-sweepstakes-casinos-as-states-continue-crackdowns-2026/)
+sportsbook | Jan 12, 2026 • CasinoBeats
+[Tennessee Sends Cease-and-Desist Letters To Kalshi, Polymarket, Crypto.com Over Sports Contracts](https://cryptocasinomedia.com/press-releases/tennessee-sends-cease-and-desist-letters-to-kalshi-polymarket-cryptocom-over-s-2026/)
+sweepstakes | Dec 02, 2025 • CasinoBeats
+[Modo Casino Halts Sweepstakes Play in Tennessee as 30+ Operators Pull Back](https://cryptocasinomedia.com/press-releases/modo-casino-halts-sweepstakes-play-in-tennessee-as-30-operators-pull-back-2025/)
 sportsbook | Aug 29, 2025 • SBC News
 [Why Tennessee has joined Department of Justice plea to fix illegal gambling tax crisis](https://cryptocasinomedia.com/press-releases/why-tennessee-has-joined-department-of-justice-plea-to-fix-illegal-gambling-ta-2025/)
 sportsbook | Jun 12, 2025 • iGaming Business
@@ -51,12 +57,6 @@ sportsbook | May 23, 2025 • iGaming Business
 [Tennessee sports betting gross handle rises 21.7% in April](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-gross-handle-rises-217-in-april-2025/)
 sportsbook | Apr 24, 2025 • iGaming Business
 [Tennessee sports betting handle rises to $548.6 million in March](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-rises-to-5486-million-in-march-2025/)
-sportsbook | Apr 18, 2025 • CasinoBeats
-[Tennessee Regulator Writes to CFTC Strongly Opposing Sports Events Prediction Markets](https://cryptocasinomedia.com/press-releases/tennessee-regulator-writes-to-cftc-strongly-opposing-sports-events-prediction-2025/)
-sportsbook | Mar 13, 2025 • iGaming Business
-[Tennessee sports betting spend falls again in February](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-spend-falls-again-in-february-2025/)
-sportsbook | Feb 12, 2025 • iGaming Business
-[Tennessee sports betting handle dips month-on-month in January](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-dips-month-on-month-in-january-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/tennessee/data.json) · [Markdown](https://cryptocasinomedia.com/local/tennessee/index.md)
 

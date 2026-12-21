@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026/",
         "author": {
-          "@type": "Person",
-          "name": "Marcus Vance",
-          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
-          "jobTitle": "Senior iGaming Analyst",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "PR Newswire / Finney Foundation",
+          "url": "https://www.prnewswire.com/news-releases/bitcoin-policy-institute-expands-into-finney-foundation-to-lead-open-tech-policy-302941748.html"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst"
         },
         "about": [
           {

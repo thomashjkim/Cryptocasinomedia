@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **New Jersey**. During the wee
 
 ### Is Crypto Casino Gambling Legal in New Jersey in 2026?
 
-In 2026, regulated online casino gambling in New Jersey is Legal & Regulated (Comprehensive real-money iGaming under N.J.S.A. 5:12-1 et seq.), sports betting is Legal & Regulated (Mobile & Retail under N.J.S.A. 5:12A-1 et seq.), and social sweepstakes casinos are Restricted / High Scrutiny (DGE regulatory oversight; licensed real-money operators compete directly) under oversight of the New Jersey Division of Gaming Enforcement (DGE) & Casino Control Commission (N.J.S.A. 5:12-1 et seq.; N.J.S.A. 5:12A-1 et seq.; N.J.S.A. 56:8-1 (CFA)). DGE requires all patron wagering accounts to settle in USD; digital currency wagering not directly licensed for casino bets. Live Google Trends search attention in New Jersey currently stands at 45/100, with 946 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in New Jersey is Legal & Regulated (Comprehensive real-money iGaming under N.J.S.A. 5:12-1 et seq.), sports betting is Legal & Regulated (Mobile & Retail under N.J.S.A. 5:12A-1 et seq.), and social sweepstakes casinos are Restricted / High Scrutiny (DGE regulatory oversight; licensed real-money operators compete directly) under oversight of the New Jersey Division of Gaming Enforcement (DGE) & Casino Control Commission (N.J.S.A. 5:12-1 et seq.; N.J.S.A. 5:12A-1 et seq.; N.J.S.A. 56:8-1 (CFA)). DGE requires all patron wagering accounts to settle in USD; digital currency wagering not directly licensed for casino bets. Live Google Trends search attention in New Jersey currently stands at 45/100, with 998 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Legal & Regulated (Comprehensive real-money iGaming under N.J.S.A. 5:12-1 et seq.)
@@ -36,13 +36,15 @@ New Jersey Division of Gaming Enforcement (DGE) & Casino Control Commission
 
 ### LATEST NEW JERSEY PRESS RELEASES
 
-946 matched in NJ
+998 matched in NJ
 regulation | Nov 23, 2026 • CDC Gaming
 [Ember Casino partners with New Jersey Devils, Prudential Center](https://cryptocasinomedia.com/press-releases/ember-casino-partners-with-new-jersey-devils-prudential-center-2026/)
 crypto casinos | Nov 23, 2026 • PR Newswire / Industry Newsroom
 [Ember Casino Named Official Partner of the New Jersey Devils and Prudential Center](https://cryptocasinomedia.com/press-releases/ember-casino-named-official-partner-of-the-new-jersey-devils-and-prudential-cent-2026/)
 press releases | Nov 11, 2026 • PR Newswire / CasinoReviews.net
 [Britain Fines Gambling Firms Ten Times More Than New Jersey for Letting Vulnerable Players Bet, Regulatory Study Reveals](https://cryptocasinomedia.com/press-releases/britain-fines-gambling-firms-ten-times-more-than-new-jersey-2026/)
+sportsbook | Apr 07, 2026 • CasinoBeats
+[Kalshi Wins Landmark Ruling in New Jersey to Offer Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/kalshi-wins-landmark-ruling-in-new-jersey-to-offer-sports-prediction-markets-2026/)
 sportsbook | Dec 17, 2025 • iGaming Business
 [New Jersey gaming revenue rises to $636.2 million in November](https://cryptocasinomedia.com/press-releases/new-jersey-gaming-revenue-rises-to-6362-million-in-november-2025/)
 sportsbook | Oct 20, 2025 • iGaming Business
@@ -55,8 +57,6 @@ sweepstakes | Aug 18, 2025 • CasinoBeats
 [New Jersey Reports Record Gaming Revenue in July as Gov. Murphy Signs Off on Sweeps Ban](https://cryptocasinomedia.com/press-releases/new-jersey-reports-record-gaming-revenue-in-july-as-gov-murphy-signs-off-on-sw-2025/)
 regulation | Jun 17, 2025 • iGaming Business
 [New Jersey sets online gambling revenue record in May](https://cryptocasinomedia.com/press-releases/new-jersey-sets-online-gambling-revenue-record-in-may-2025/)
-sportsbook | May 19, 2025 • iGaming Business
-[New Jersey gambling revenue rises in April despite sports betting decline](https://cryptocasinomedia.com/press-releases/new-jersey-gambling-revenue-rises-in-april-despite-sports-betting-decline-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-jersey/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-jersey/index.md)
 

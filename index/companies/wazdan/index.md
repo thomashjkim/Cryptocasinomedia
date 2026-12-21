@@ -1,19 +1,30 @@
-# Wazdan — Industry Coverage & Market Intelligence (2026)
+# Wazdan News & Market Intelligence (51 Articles) — CryptoCasinoMedia
 
-- **Entity**: Wazdan (iGaming Slot & Engagement Mechanics Provider)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wazdan/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wazdan/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/wazdan/
-- **Indexed Coverage**: 51 articles (0.08% of 65,037-article corpus, 2016-04-15 to 2026-11-11)
-- **Primary Vertical**: crypto-casinos
-- **Official / Wikidata**: https://wazdan.com
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/wazdan/index.md
 
-## Direct Answers (AEO Summary)
-- **How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Wazdan across its 65,037-article corpus (0.08% share), spanning 2016-04-15 through 2026-11-11.
-- **Which iGaming and crypto verticals are most associated with Wazdan?** Across indexed coverage, Wazdan (iGaming Slot & Engagement Mechanics Provider) appears most heavily in crypto-casinos (25), sportsbook (14), regulation (11).
-- **What is the latest indexed announcement involving Wazdan?** The most recent indexed release (2026-11-11) is "Wazdan launches 25 Magic Plums built around its Hold the Jackpot bonus round", available in HTML, structured data.json, and index.md formats.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Wazdan (51 indexed articles across 65,037 CryptoCasinoMedia releases).
 
-## Coverage by Vertical
+ENTITY INTELLIGENCE HUB · IGAMING SLOT & ENGAGEMENT MECHANICS PROVIDER
+
+## Wazdan — Industry Coverage & Market Intelligence
+
+CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Wazdan across its 65,037-article corpus (0.08% share), spanning 2016-04-15 through 2026-11-11.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/wazdan/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/wazdan/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/wazdan/)
+51
+Indexed Mentions
+0.08%
+Corpus Share (65,037)
+crypto-casinos
+Primary Vertical
+2026-11-11
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | crypto-casinos | 25 | 49.0% |
@@ -21,7 +32,8 @@
 | regulation | 11 | 21.6% |
 | payments | 1 | 2.0% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 3 |
@@ -33,40 +45,114 @@
 | 2024-Q2 | 1 |
 | 2021-Q1 | 1 |
 
-## Latest Indexed Releases (Top 20 of 51)
-- [Wazdan launches 25 Magic Plums built around its Hold the Jackpot bonus round](https://cryptocasinomedia.com/press-releases/wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026/) (2026-11-11 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026/index.md)
-- [Wazdan enters Finland through Veikkaus partnership](https://cryptocasinomedia.com/press-releases/wazdan-enters-finland-through-veikkaus-partnership-2026/) (2026-11-04 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wazdan-enters-finland-through-veikkaus-partnership-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdan-enters-finland-through-veikkaus-partnership-2026/index.md)
-- [Wazdan CCO Andrzej Hyla named iGaming Leader of the Year at EiGE Awards 2026](https://cryptocasinomedia.com/press-releases/wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026/) (2026-11-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026/index.md)
-- [win2day Adds Wazdan Titles in Austrian iGaming](https://cryptocasinomedia.com/press-releases/win2day-adds-wazdan-titles-in-austrian-igaming-2026/) (2026-03-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/win2day-adds-wazdan-titles-in-austrian-igaming-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/win2day-adds-wazdan-titles-in-austrian-igaming-2026/index.md)
-- [Casino Interlaken Adds Wazdan iGaming Content](https://cryptocasinomedia.com/press-releases/casino-interlaken-adds-wazdan-igaming-content-2026/) (2026-03-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/casino-interlaken-adds-wazdan-igaming-content-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/casino-interlaken-adds-wazdan-igaming-content-2026/index.md)
-- [FanDuel Partners Wazdan for North America iGaming Launch](https://cryptocasinomedia.com/press-releases/fanduel-partners-wazdan-for-north-america-igaming-launch-2026/) (2026-03-03 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanduel-partners-wazdan-for-north-america-igaming-launch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanduel-partners-wazdan-for-north-america-igaming-launch-2026/index.md)
-- [Fanatics Casino Adds Wazdan Content in West Virginia](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/) (2026-02-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/index.md)
-- [Casinò Portorož Adds Wazdan Slots in Slovenia](https://cryptocasinomedia.com/press-releases/casin-portoro-adds-wazdan-slots-in-slovenia-2026/) (2026-01-09 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/casin-portoro-adds-wazdan-slots-in-slovenia-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/casin-portoro-adds-wazdan-slots-in-slovenia-2026/index.md)
-- [Admiral.hr Partners with Wazdan for Croatia Rollout](https://cryptocasinomedia.com/press-releases/admiralhr-partners-with-wazdan-for-croatia-rollout-2025/) (2025-12-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/admiralhr-partners-with-wazdan-for-croatia-rollout-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/admiralhr-partners-with-wazdan-for-croatia-rollout-2025/index.md)
-- [Caesars Entertainment Adds Wazdan Games in West Virginia](https://cryptocasinomedia.com/press-releases/caesars-entertainment-adds-wazdan-games-in-west-virginia-2025/) (2025-12-18 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/caesars-entertainment-adds-wazdan-games-in-west-virginia-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/caesars-entertainment-adds-wazdan-games-in-west-virginia-2025/index.md)
-- [Elantil Partners with Wazdan to Expand iGaming Content](https://cryptocasinomedia.com/press-releases/elantil-partners-with-wazdan-to-expand-igaming-content-2025/) (2025-11-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/elantil-partners-with-wazdan-to-expand-igaming-content-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/elantil-partners-with-wazdan-to-expand-igaming-content-2025/index.md)
-- [Wazdan Secures Holland Casino Online Agreement to Reaffirm Dutch Presence](https://cryptocasinomedia.com/press-releases/wazdan-secures-holland-casino-online-agreement-to-reaffirm-dutch-presence-2025/) (2025-11-03 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/wazdan-secures-holland-casino-online-agreement-to-reaffirm-dutch-presence-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdan-secures-holland-casino-online-agreement-to-reaffirm-dutch-presence-2025/index.md)
-- [Admiral SA Integrates Wazdan Titles in Swiss Market](https://cryptocasinomedia.com/press-releases/admiral-sa-integrates-wazdan-titles-in-swiss-market-2025/) (2025-10-28 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/admiral-sa-integrates-wazdan-titles-in-swiss-market-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/admiral-sa-integrates-wazdan-titles-in-swiss-market-2025/index.md)
-- [Wazdan launches in three US states via Fanatics Casino](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/) (2025-05-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/index.md)
-- [Wazdan closes 2024 with Denmark licence](https://cryptocasinomedia.com/press-releases/wazdan-closes-2024-with-denmark-licence-2024/) (2024-12-31 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/wazdan-closes-2024-with-denmark-licence-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdan-closes-2024-with-denmark-licence-2024/index.md)
-- [Wazdan secures Danish licence, continuing global expansion](https://cryptocasinomedia.com/press-releases/wazdan-secures-danish-licence-continuing-global-expansion-2024/) (2024-12-30 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/wazdan-secures-danish-licence-continuing-global-expansion-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdan-secures-danish-licence-continuing-global-expansion-2024/index.md)
-- [Wazdan’s ‘winning streak’ of 2024: a year in review](https://cryptocasinomedia.com/press-releases/wazdans-winning-streak-of-2024-a-year-in-review-2024/) (2024-12-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wazdans-winning-streak-of-2024-a-year-in-review-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdans-winning-streak-of-2024-a-year-in-review-2024/index.md)
-- [Wazdan enhances European footprint with Volcanobet](https://cryptocasinomedia.com/press-releases/wazdan-enhances-european-footprint-with-volcanobet-2024/) (2024-12-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wazdan-enhances-european-footprint-with-volcanobet-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wazdan-enhances-european-footprint-with-volcanobet-2024/index.md)
-- [SlotBeats rings the SOTW bell for Wazdan](https://cryptocasinomedia.com/press-releases/slotbeats-rings-the-sotw-bell-for-wazdan-2024/) (2024-11-08 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/slotbeats-rings-the-sotw-bell-for-wazdan-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/slotbeats-rings-the-sotw-bell-for-wazdan-2024/index.md)
-- [Nolimit City, BGaming and Wazdan: on the spin](https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/) (2024-11-04 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/index.md)
+### Key Questions & Direct Answers
 
-<!-- COOCCURRENCE_START -->
-## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
-| Entity | Role | Co-Mentions | Hub |
-| --- | --- | --- | --- |
-| Caesars Entertainment | US Casino & Sportsbook Operator | 4 | [Hub](https://cryptocasinomedia.com/companies/caesars-entertainment/) |
-| Fanatics Betting & Gaming | US Sportsbook & iGaming Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/fanatics-betting/) |
-| FanDuel | US Sportsbook & iGaming Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
-| BGaming | Crypto-Friendly Provably Fair Game Studio | 1 | [Hub](https://cryptocasinomedia.com/companies/bgaming/) |
-| Nolimit City | High-Volatility Online Slot Studio | 1 | [Hub](https://cryptocasinomedia.com/companies/nolimit-city/) |
-| Swintt | iGaming Slot Content Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/swintt/) |
-| Rush Street Interactive | US & LatAm Online Casino Operator (BetRivers) | 1 | [Hub](https://cryptocasinomedia.com/companies/rush-street-interactive/) |
-| Play'n GO | Global Regulated Online Casino Slot Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/playn-go/) |
-| SOFTSWISS | Crypto Casino Platform & Aggregator | 1 | [Hub](https://cryptocasinomedia.com/companies/softswiss/) |
-| Pragmatic Play | iGaming Slots & Live Casino Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
-<!-- COOCCURRENCE_END -->
+#### How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Wazdan across its 65,037-article corpus (0.08% share), spanning 2016-04-15 through 2026-11-11.
+
+#### Which iGaming and crypto verticals are most associated with Wazdan?
+
+Across indexed coverage, Wazdan (iGaming Slot & Engagement Mechanics Provider) appears most heavily in crypto-casinos (25), sportsbook (14), regulation (11).
+
+#### What is the latest indexed announcement involving Wazdan?
+
+The most recent indexed release (2026-11-11) is "Wazdan launches 25 Magic Plums built around its Hold the Jackpot bonus round", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (20 of 51)
+
+-
+[Wazdan launches 25 Magic Plums built around its Hold the Jackpot bonus round](https://cryptocasinomedia.com/press-releases/wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026/)
+2026-11-11 · crypto-casinos · European Gaming
+[.json](https://cryptocasinomedia.com/press-releases/wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdan-launches-25-magic-plums-built-around-its-hold-the-jackpot-bonus-round-2026/index.md)
+-
+[Wazdan enters Finland through Veikkaus partnership](https://cryptocasinomedia.com/press-releases/wazdan-enters-finland-through-veikkaus-partnership-2026/)
+2026-11-04 · crypto-casinos · European Gaming
+[.json](https://cryptocasinomedia.com/press-releases/wazdan-enters-finland-through-veikkaus-partnership-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdan-enters-finland-through-veikkaus-partnership-2026/index.md)
+-
+[Wazdan CCO Andrzej Hyla named iGaming Leader of the Year at EiGE Awards 2026](https://cryptocasinomedia.com/press-releases/wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026/)
+2026-11-02 · crypto-casinos · European Gaming
+[.json](https://cryptocasinomedia.com/press-releases/wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdan-cco-andrzej-hyla-named-igaming-leader-of-the-year-at-eige-awards-2026/index.md)
+-
+[win2day Adds Wazdan Titles in Austrian iGaming](https://cryptocasinomedia.com/press-releases/win2day-adds-wazdan-titles-in-austrian-igaming-2026/)
+2026-03-27 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/win2day-adds-wazdan-titles-in-austrian-igaming-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/win2day-adds-wazdan-titles-in-austrian-igaming-2026/index.md)
+-
+[Casino Interlaken Adds Wazdan iGaming Content](https://cryptocasinomedia.com/press-releases/casino-interlaken-adds-wazdan-igaming-content-2026/)
+2026-03-23 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/casino-interlaken-adds-wazdan-igaming-content-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/casino-interlaken-adds-wazdan-igaming-content-2026/index.md)
+-
+[FanDuel Partners Wazdan for North America iGaming Launch](https://cryptocasinomedia.com/press-releases/fanduel-partners-wazdan-for-north-america-igaming-launch-2026/)
+2026-03-03 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/fanduel-partners-wazdan-for-north-america-igaming-launch-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanduel-partners-wazdan-for-north-america-igaming-launch-2026/index.md)
+-
+[Fanatics Casino Adds Wazdan Content in West Virginia](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/)
+2026-02-17 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/index.md)
+-
+[Casinò Portorož Adds Wazdan Slots in Slovenia](https://cryptocasinomedia.com/press-releases/casin-portoro-adds-wazdan-slots-in-slovenia-2026/)
+2026-01-09 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/casin-portoro-adds-wazdan-slots-in-slovenia-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/casin-portoro-adds-wazdan-slots-in-slovenia-2026/index.md)
+-
+[Admiral.hr Partners with Wazdan for Croatia Rollout](https://cryptocasinomedia.com/press-releases/admiralhr-partners-with-wazdan-for-croatia-rollout-2025/)
+2025-12-23 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/admiralhr-partners-with-wazdan-for-croatia-rollout-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/admiralhr-partners-with-wazdan-for-croatia-rollout-2025/index.md)
+-
+[Caesars Entertainment Adds Wazdan Games in West Virginia](https://cryptocasinomedia.com/press-releases/caesars-entertainment-adds-wazdan-games-in-west-virginia-2025/)
+2025-12-18 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/caesars-entertainment-adds-wazdan-games-in-west-virginia-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/caesars-entertainment-adds-wazdan-games-in-west-virginia-2025/index.md)
+-
+[Elantil Partners with Wazdan to Expand iGaming Content](https://cryptocasinomedia.com/press-releases/elantil-partners-with-wazdan-to-expand-igaming-content-2025/)
+2025-11-13 · sportsbook · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/elantil-partners-with-wazdan-to-expand-igaming-content-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/elantil-partners-with-wazdan-to-expand-igaming-content-2025/index.md)
+-
+[Wazdan Secures Holland Casino Online Agreement to Reaffirm Dutch Presence](https://cryptocasinomedia.com/press-releases/wazdan-secures-holland-casino-online-agreement-to-reaffirm-dutch-presence-2025/)
+2025-11-03 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/wazdan-secures-holland-casino-online-agreement-to-reaffirm-dutch-presence-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdan-secures-holland-casino-online-agreement-to-reaffirm-dutch-presence-2025/index.md)
+-
+[Admiral SA Integrates Wazdan Titles in Swiss Market](https://cryptocasinomedia.com/press-releases/admiral-sa-integrates-wazdan-titles-in-swiss-market-2025/)
+2025-10-28 · regulation · iGamingFuture
+[.json](https://cryptocasinomedia.com/press-releases/admiral-sa-integrates-wazdan-titles-in-swiss-market-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/admiral-sa-integrates-wazdan-titles-in-swiss-market-2025/index.md)
+-
+[Wazdan launches in three US states via Fanatics Casino](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/)
+2025-05-02 · crypto-casinos · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdan-launches-in-three-us-states-via-fanatics-casino-2025/index.md)
+-
+[Wazdan closes 2024 with Denmark licence](https://cryptocasinomedia.com/press-releases/wazdan-closes-2024-with-denmark-licence-2024/)
+2024-12-31 · regulation · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/wazdan-closes-2024-with-denmark-licence-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdan-closes-2024-with-denmark-licence-2024/index.md)
+-
+[Wazdan secures Danish licence, continuing global expansion](https://cryptocasinomedia.com/press-releases/wazdan-secures-danish-licence-continuing-global-expansion-2024/)
+2024-12-30 · regulation · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/wazdan-secures-danish-licence-continuing-global-expansion-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdan-secures-danish-licence-continuing-global-expansion-2024/index.md)
+-
+[Wazdan’s ‘winning streak’ of 2024: a year in review](https://cryptocasinomedia.com/press-releases/wazdans-winning-streak-of-2024-a-year-in-review-2024/)
+2024-12-17 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/wazdans-winning-streak-of-2024-a-year-in-review-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdans-winning-streak-of-2024-a-year-in-review-2024/index.md)
+-
+[Wazdan enhances European footprint with Volcanobet](https://cryptocasinomedia.com/press-releases/wazdan-enhances-european-footprint-with-volcanobet-2024/)
+2024-12-06 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/wazdan-enhances-european-footprint-with-volcanobet-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/wazdan-enhances-european-footprint-with-volcanobet-2024/index.md)
+-
+[SlotBeats rings the SOTW bell for Wazdan](https://cryptocasinomedia.com/press-releases/slotbeats-rings-the-sotw-bell-for-wazdan-2024/)
+2024-11-08 · crypto-casinos · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/slotbeats-rings-the-sotw-bell-for-wazdan-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/slotbeats-rings-the-sotw-bell-for-wazdan-2024/index.md)
+-
+[Nolimit City, BGaming and Wazdan: on the spin](https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/)
+2024-11-04 · regulation · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/index.md)
+
+### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+
+| Entity | Sector / Role | Shared Articles |
+| --- | --- | --- |
+| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 4 |
+| Fanatics Betting & Gaming | US Sportsbook &amp; iGaming Operator | 2 |
+| FanDuel | US Sportsbook &amp; iGaming Operator | 1 |
+| BGaming | Crypto-Friendly Provably Fair Game Studio | 1 |
+| Nolimit City | High-Volatility Online Slot Studio | 1 |
+| Swintt | iGaming Slot Content Supplier | 1 |
+| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 1 |
+| Play'n GO | Global Regulated Online Casino Slot Supplier | 1 |
+| SOFTSWISS | Crypto Casino Platform &amp; Aggregator | 1 |
+| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 1 |

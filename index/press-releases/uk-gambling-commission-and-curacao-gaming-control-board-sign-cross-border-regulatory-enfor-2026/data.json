@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-and-curacao-gaming-control-board-sign-cross-border-regulatory-enfor-2026/",
         "author": {
-          "@type": "Person",
-          "name": "Sophia Chen",
-          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
-          "jobTitle": "Regulatory Editor",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "PR Newswire / UKGC Regulatory Updates",
+          "url": "https://www.prnewswire.com/news-releases/uk-gambling-commission-and-curacao-gcb-sign-cross-border-enforcement-pact-302199104.html"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor"
         },
         "about": [
           {

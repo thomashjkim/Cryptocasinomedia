@@ -54,15 +54,9 @@
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fast-payout-online-casinos-february-2026-crown-coins-casino/",
         "author": {
-          "@type": "Person",
-          "name": "Sophia Chen",
-          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
-          "jobTitle": "Regulatory Editor",
-          "worksFor": {
-            "@type": "Organization",
-            "@id": "https://cryptocasinomedia.com/#organization",
-            "name": "CryptoCasinoMedia"
-          }
+          "@type": "Organization",
+          "name": "Crown Coins Casino",
+          "url": "https://crowncoinscasino.com/"
         },
         "publisher": {
           "@id": "https://cryptocasinomedia.com/#organization"
@@ -85,6 +79,12 @@
             "#article-headline",
             "#p-0"
           ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor"
         },
         "about": [
           {

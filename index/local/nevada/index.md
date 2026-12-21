@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Nevada**. During the weekly 
 
 ### Is Crypto Casino Gambling Legal in Nevada in 2026?
 
-In 2026, regulated online casino gambling in Nevada is Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital), sports betting is Legal & Operational (Mobile requires in-person retail registration under NRS 463), and social sweepstakes casinos are Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425) under oversight of the Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission (Nev. Rev. Stat. Chapter 463; Nev. Rev. Stat. § 465.010 et seq.). NGCB Regulation 5.240 governs wagering accounts; crypto deposits must convert to fiat through licensed cashless wagering systems. Live Google Trends search attention in Nevada currently stands at 60/100, with 1,126 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Nevada is Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital), sports betting is Legal & Operational (Mobile requires in-person retail registration under NRS 463), and social sweepstakes casinos are Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425) under oversight of the Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission (Nev. Rev. Stat. Chapter 463; Nev. Rev. Stat. § 465.010 et seq.). NGCB Regulation 5.240 governs wagering accounts; crypto deposits must convert to fiat through licensed cashless wagering systems. Live Google Trends search attention in Nevada currently stands at 60/100, with 1,231 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital)
@@ -36,7 +36,7 @@ Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission
 
 ### LATEST NEVADA PRESS RELEASES
 
-1,126 matched in NV
+1,231 matched in NV
 regulation | Nov 30, 2026 • CDC Gaming
 [Nevada gaming revenue mixed as convention attendance drives October visitation](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/)
 regulation | Nov 12, 2026 • SBC News

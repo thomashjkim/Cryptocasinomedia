@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Connecticut**. During the we
 
 ### Is Crypto Casino Gambling Legal in Connecticut in 2026?
 
-In 2026, regulated online casino gambling in Connecticut is Legal & Regulated (Operational via Mashantucket Pequot & Mohegan tribal agreements under C.G.S. § 12-850), sports betting is Legal & Operational (Mobile & Retail under C.G.S. § 12-850), and social sweepstakes casinos are Restricted / Active Scrutiny (DCP Gaming Division regulatory monitoring) under oversight of the Connecticut Department of Consumer Protection (DCP) Gaming Division (C.G.S. § 12-850 et seq.; CUTPA C.G.S. § 42-110a). Regulated operators must conduct wagering in fiat; Department of Banking regulates digital asset transmitters. Live Google Trends search attention in Connecticut currently stands at 63/100, with 231 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Connecticut is Legal & Regulated (Operational via Mashantucket Pequot & Mohegan tribal agreements under C.G.S. § 12-850), sports betting is Legal & Operational (Mobile & Retail under C.G.S. § 12-850), and social sweepstakes casinos are Restricted / Active Scrutiny (DCP Gaming Division regulatory monitoring) under oversight of the Connecticut Department of Consumer Protection (DCP) Gaming Division (C.G.S. § 12-850 et seq.; CUTPA C.G.S. § 42-110a). Regulated operators must conduct wagering in fiat; Department of Banking regulates digital asset transmitters. Live Google Trends search attention in Connecticut currently stands at 63/100, with 257 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Legal & Regulated (Operational via Mashantucket Pequot & Mohegan tribal agreements under C.G.S. § 12-850)
@@ -36,7 +36,7 @@ Connecticut Department of Consumer Protection (DCP) Gaming Division
 
 ### LATEST CONNECTICUT PRESS RELEASES
 
-232 matched in CT
+257 matched in CT
 sportsbook | Aug 27, 2026 • Gambling Insider
 [Connecticut-Kalshi Fight Deepens With New Enforcement Lawsuit](https://cryptocasinomedia.com/press-releases/connecticut-kalshi-fight-deepens-with-new-enforcement-lawsuit-2026/)
 sportsbook | Aug 11, 2026 • Gambling Insider

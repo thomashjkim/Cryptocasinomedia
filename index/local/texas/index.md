@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Texas**. During the weekly p
 
 ### Is Crypto Casino Gambling Legal in Texas in 2026?
 
-In 2026, regulated online casino gambling in Texas is Unauthorized / Prohibited (Texas Penal Code § 47.01), sports betting is Unauthorized / Prohibited (Legislative proposals pending next biennial session in 2027), and social sweepstakes casinos are Available (Standard promotional rules under Tex. Bus. & Com. Code § 621.001; Tex. Penal Code § 47.01) under oversight of the Texas Attorney General & Texas Department of Banking (Tex. Penal Code § 47.01 et seq.; Tex. Bus. & Com. Code § 17.41 (DTPA)). Texas Department of Banking regulates money transmission under Chapter 151; commercial online crypto wagering strictly prohibited. Live Google Trends search attention in Texas currently stands at 69/100, with 442 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Texas is Unauthorized / Prohibited (Texas Penal Code § 47.01), sports betting is Unauthorized / Prohibited (Legislative proposals pending next biennial session in 2027), and social sweepstakes casinos are Available (Standard promotional rules under Tex. Bus. & Com. Code § 621.001; Tex. Penal Code § 47.01) under oversight of the Texas Attorney General & Texas Department of Banking (Tex. Penal Code § 47.01 et seq.; Tex. Bus. & Com. Code § 17.41 (DTPA)). Texas Department of Banking regulates money transmission under Chapter 151; commercial online crypto wagering strictly prohibited. Live Google Trends search attention in Texas currently stands at 69/100, with 508 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited (Texas Penal Code § 47.01)
@@ -36,7 +36,7 @@ Texas Attorney General & Texas Department of Banking
 
 ### LATEST TEXAS PRESS RELEASES
 
-442 matched in TX
+508 matched in TX
 regulation | Nov 29, 2026 • CDC Gaming
 [Oklahoma: Choctaw executive believes it’s too early to make predictions on Texas gambling](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/)
 payments | Nov 29, 2026 • CryptoSlate

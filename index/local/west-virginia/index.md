@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **West Virginia**. During the 
 
 ### Is Crypto Casino Gambling Legal in West Virginia in 2026?
 
-In 2026, regulated online casino gambling in West Virginia is Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.), sports betting is Legal & Regulated (Mobile & Retail under W. Va. Code § 29-22D-1 et seq.), and social sweepstakes casinos are Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly) under oversight of the West Virginia Lottery Commission (W. Va. Code § 29-22D-1 et seq.; W. Va. Code § 29-22E-1 et seq.; W. Va. Code § 61-10-1). Division of Financial Institutions regulates money transmitters; state-licensed iGaming and sportsbook accounts operate in USD. Live Google Trends search attention in West Virginia currently stands at 64/100, with 176 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in West Virginia is Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.), sports betting is Legal & Regulated (Mobile & Retail under W. Va. Code § 29-22D-1 et seq.), and social sweepstakes casinos are Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly) under oversight of the West Virginia Lottery Commission (W. Va. Code § 29-22D-1 et seq.; W. Va. Code § 29-22E-1 et seq.; W. Va. Code § 61-10-1). Division of Financial Institutions regulates money transmitters; state-licensed iGaming and sportsbook accounts operate in USD. Live Google Trends search attention in West Virginia currently stands at 64/100, with 191 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.)
@@ -36,7 +36,7 @@ West Virginia Lottery Commission
 
 ### LATEST WEST VIRGINIA PRESS RELEASES
 
-176 matched in WV
+191 matched in WV
 sportsbook | Aug 30, 2018 • CDC Gaming
 [Sports betting debuts in West Virginia](https://cryptocasinomedia.com/press-releases/sports-betting-debuts-in-west-virginia-2018/)
 sportsbook | Jun 26, 2018 • CDC Gaming
@@ -53,10 +53,10 @@ payments | Nov 24, 2026 • PR Newswire
 [FIGHT FOR CONTROL OF PROFITABLE WEST VIRGINIA POWER PLANT ESCALATES WITH MOTION TO DISMISS BANKRUPTCY](https://cryptocasinomedia.com/press-releases/fight-for-control-of-profitable-west-virginia-power-plant-escalates-with-motion-2026/)
 regulation | Mar 30, 2026 • iGamingFuture
 [RubyPlay Enters West Virginia iGaming Market](https://cryptocasinomedia.com/press-releases/rubyplay-enters-west-virginia-igaming-market-2026/)
+regulation | Feb 24, 2026 • CasinoBeats
+[Man Found Naked At West Virginia Casino Allegedly Shot and Killed Father Hours Earlier](https://cryptocasinomedia.com/press-releases/man-found-naked-at-west-virginia-casino-allegedly-shot-and-killed-father-hours-2026/)
 sportsbook | Feb 17, 2026 • iGamingFuture
 [Fanatics Casino Adds Wazdan Content in West Virginia](https://cryptocasinomedia.com/press-releases/fanatics-casino-adds-wazdan-content-in-west-virginia-2026/)
-regulation | Feb 09, 2026 • CDC Gaming
-[West Virginia: Mountaineer Casino Resort installs JCM Global technology](https://cryptocasinomedia.com/press-releases/west-virginia-mountaineer-casino-resort-installs-jcm-global-technology-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/west-virginia/data.json) · [Markdown](https://cryptocasinomedia.com/local/west-virginia/index.md)
 

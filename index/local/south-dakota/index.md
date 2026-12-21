@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **South Dakota**. During the w
 
 ### Is Crypto Casino Gambling Legal in South Dakota in 2026?
 
-In 2026, regulated online casino gambling in South Dakota is Unauthorized (Retail casino gaming in Deadwood and on sovereign tribal lands), sports betting is Legal (Retail on Deadwood casino premises only; statewide mobile unauthorized under SDCL § 42-7B-68), and social sweepstakes casinos are Available (Standard promotional rules under SDCL § 22-25-1) under oversight of the South Dakota Commission on Gaming (SDCG) (SDCL Chapter 42-7B; SDCL § 22-25-1 et seq.). Division of Banking oversees money transmission; Deadwood casinos operate exclusively in USD. Live Google Trends search attention in South Dakota currently stands at 66/100, with 48 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in South Dakota is Unauthorized (Retail casino gaming in Deadwood and on sovereign tribal lands), sports betting is Legal (Retail on Deadwood casino premises only; statewide mobile unauthorized under SDCL § 42-7B-68), and social sweepstakes casinos are Available (Standard promotional rules under SDCL § 22-25-1) under oversight of the South Dakota Commission on Gaming (SDCG) (SDCL Chapter 42-7B; SDCL § 22-25-1 et seq.). Division of Banking oversees money transmission; Deadwood casinos operate exclusively in USD. Live Google Trends search attention in South Dakota currently stands at 66/100, with 51 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Retail casino gaming in Deadwood and on sovereign tribal lands)
@@ -36,7 +36,7 @@ South Dakota Commission on Gaming (SDCG)
 
 ### LATEST SOUTH DAKOTA PRESS RELEASES
 
-48 matched in SD
+51 matched in SD
 crypto casinos | Oct 28, 2026 • CDC Gaming
 [South Dakota: Deadwood casino revenue surges 11% to $16.9 million in September](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-surges-11-to-169-million-in-september-2026/)
 crypto casinos | Sep 28, 2026 • CDC Gaming

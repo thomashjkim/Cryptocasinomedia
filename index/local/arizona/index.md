@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Arizona**. During the weekly
 
 ### Is Crypto Casino Gambling Legal in Arizona in 2026?
 
-In 2026, regulated online casino gambling in Arizona is Unauthorized / Prohibited (Tribal retail gaming only), sports betting is Legal & Operational (Mobile & Retail under A.R.S. § 5-1301), and social sweepstakes casinos are Available (Standard promotional compliance under A.R.S. § 13-3301) under oversight of the Arizona Department of Gaming (ADG) (A.R.S. § 5-1301 et seq.; A.R.S. § 13-3301). Regulated sportsbooks cannot accept direct cryptocurrency wagers; money transmitter licensing under AZ DIFI. Live Google Trends search attention in Arizona currently stands at 72/100, with 239 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Arizona is Unauthorized / Prohibited (Tribal retail gaming only), sports betting is Legal & Operational (Mobile & Retail under A.R.S. § 5-1301), and social sweepstakes casinos are Available (Standard promotional compliance under A.R.S. § 13-3301) under oversight of the Arizona Department of Gaming (ADG) (A.R.S. § 5-1301 et seq.; A.R.S. § 13-3301). Regulated sportsbooks cannot accept direct cryptocurrency wagers; money transmitter licensing under AZ DIFI. Live Google Trends search attention in Arizona currently stands at 72/100, with 279 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited (Tribal retail gaming only)
@@ -36,7 +36,7 @@ Arizona Department of Gaming (ADG)
 
 ### LATEST ARIZONA PRESS RELEASES
 
-239 matched in AZ
+279 matched in AZ
 crypto casinos | Sep 22, 2026 • Focus Gaming News
 [Arizona tribal casinos contribute $47.6m to state funds in Q1](https://cryptocasinomedia.com/press-releases/arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026/)
 sportsbook | Aug 04, 2026 • Focus Gaming News
@@ -47,16 +47,16 @@ sportsbook | May 11, 2026 • Focus Gaming News
 [Federal court blocks Arizona gambling law on prediction markets](https://cryptocasinomedia.com/press-releases/federal-court-blocks-arizona-gambling-law-on-prediction-markets-2026/)
 regulation | Apr 29, 2026 • Gambling Insider
 [Arizona Lifts the Lid on New Responsible Gaming Training Program](https://cryptocasinomedia.com/press-releases/arizona-lifts-the-lid-on-new-responsible-gaming-training-program-2026/)
+sportsbook | Apr 02, 2026 • CasinoBeats
+[Arizona Reveals Tribal Gaming Is Funding Legal Fights With Prediction Markets](https://cryptocasinomedia.com/press-releases/arizona-reveals-tribal-gaming-is-funding-legal-fights-with-prediction-markets-2026/)
 regulation | Mar 18, 2026 • SBC News
 [State v Federal court battle over predictions on Arizona’s horizon](https://cryptocasinomedia.com/press-releases/state-v-federal-court-battle-over-predictions-on-arizonas-horizon-2026/)
 crypto casinos | Jan 09, 2026 • Focus Gaming News
 [Arizona tribal gaming contributions to benefits fund rise in Q2](https://cryptocasinomedia.com/press-releases/arizona-tribal-gaming-contributions-to-benefits-fund-rise-in-q2-2026/)
+sportsbook | Dec 15, 2025 • CasinoBeats
+[Arizona Moves to Revoke Underdog’s DFS License Over Crypto.com Prediction Markets](https://cryptocasinomedia.com/press-releases/arizona-moves-to-revoke-underdogs-dfs-license-over-cryptocom-prediction-market-2025/)
 sportsbook | Dec 15, 2025 • iGamingFuture
 [Arizona Neuters Fantasy Sport’s Underdog](https://cryptocasinomedia.com/press-releases/arizona-neuters-fantasy-sports-underdog-2025/)
-sportsbook | Nov 19, 2025 • iGaming Business
-[Arizona adjusted sports betting revenue drops to three-year low in September](https://cryptocasinomedia.com/press-releases/arizona-adjusted-sports-betting-revenue-drops-to-three-year-low-in-september-2025/)
-sportsbook | Oct 28, 2025 • iGaming Business
-[Arizona sports betting handle top $610.7 million in August](https://cryptocasinomedia.com/press-releases/arizona-sports-betting-handle-top-6107-million-in-august-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/arizona/data.json) · [Markdown](https://cryptocasinomedia.com/local/arizona/index.md)
 

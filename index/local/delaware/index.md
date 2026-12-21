@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Delaware**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in Delaware in 2026?
 
-In 2026, regulated online casino gambling in Delaware is Legal & Regulated (Delaware Lottery / BetRivers monopoly under 29 Del. C. § 4826), sports betting is Legal & Operational (Mobile & Retail under Delaware Lottery), and social sweepstakes casinos are Restricted / Operator Self-Exclusion (Operators restrict dual-currency play due to lottery monopoly) under oversight of the Delaware Lottery / Delaware Division of Gaming Enforcement (DGE) (29 Del. C. § 4826; 11 Del. C. § 1401 et seq.). Delaware Lottery exclusively operates fiat-only online gaming; Office of the State Bank Commissioner regulates money transmitters. Live Google Trends search attention in Delaware currently stands at 34/100, with 177 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Delaware is Legal & Regulated (Delaware Lottery / BetRivers monopoly under 29 Del. C. § 4826), sports betting is Legal & Operational (Mobile & Retail under Delaware Lottery), and social sweepstakes casinos are Restricted / Operator Self-Exclusion (Operators restrict dual-currency play due to lottery monopoly) under oversight of the Delaware Lottery / Delaware Division of Gaming Enforcement (DGE) (29 Del. C. § 4826; 11 Del. C. § 1401 et seq.). Delaware Lottery exclusively operates fiat-only online gaming; Office of the State Bank Commissioner regulates money transmitters. Live Google Trends search attention in Delaware currently stands at 34/100, with 197 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Legal & Regulated (Delaware Lottery / BetRivers monopoly under 29 Del. C. § 4826)
@@ -36,7 +36,7 @@ Delaware Lottery / Delaware Division of Gaming Enforcement (DGE)
 
 ### LATEST DELAWARE PRESS RELEASES
 
-177 matched in DE
+197 matched in DE
 regulation | Nov 10, 2026 • CDC Gaming
 [Delaware casino revenue dips 1.4% to $38.4 million in October](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-dips-14-to-384-million-in-october-2026/)
 regulation | Oct 07, 2026 • CDC Gaming

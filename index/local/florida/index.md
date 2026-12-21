@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Florida**. During the weekly
 
 ### Is Crypto Casino Gambling Legal in Florida in 2026?
 
-In 2026, regulated online casino gambling in Florida is Unauthorized (Seminole Tribe operates monopoly retail casino gaming under 2021 Compact), sports betting is Legal & Operational (Exclusive monopoly to Seminole Tribe / Hard Rock Bet under 2021 Compact), and social sweepstakes casinos are Active Enforcement / High Risk (Fla. Stat. § 849.094 requires registration for prize values >k; FGCC enforcement scrutiny) under oversight of the Florida Gaming Control Commission (FGCC) (Fla. Stat. § 849.01 et seq.; Fla. Stat. § 849.094 (Sweepstakes); Fla. Stat. § 16.71 (FGCC)). Office of Financial Regulation (OFR) enforces Money Transmitter Act (Chapter 560); online crypto gambling unauthorized. Live Google Trends search attention in Florida currently stands at 55/100, with 408 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Florida is Unauthorized (Seminole Tribe operates monopoly retail casino gaming under 2021 Compact), sports betting is Legal & Operational (Exclusive monopoly to Seminole Tribe / Hard Rock Bet under 2021 Compact), and social sweepstakes casinos are Active Enforcement / High Risk (Fla. Stat. § 849.094 requires registration for prize values >k; FGCC enforcement scrutiny) under oversight of the Florida Gaming Control Commission (FGCC) (Fla. Stat. § 849.01 et seq.; Fla. Stat. § 849.094 (Sweepstakes); Fla. Stat. § 16.71 (FGCC)). Office of Financial Regulation (OFR) enforces Money Transmitter Act (Chapter 560); online crypto gambling unauthorized. Live Google Trends search attention in Florida currently stands at 55/100, with 481 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Seminole Tribe operates monopoly retail casino gaming under 2021 Compact)
@@ -36,7 +36,7 @@ Florida Gaming Control Commission (FGCC)
 
 ### LATEST FLORIDA PRESS RELEASES
 
-408 matched in FL
+481 matched in FL
 sportsbook | Nov 18, 2026 • CDC Gaming
 [Florida non-tribal slot revenue for October falls 5.5% to $54.3 million](https://cryptocasinomedia.com/press-releases/florida-non-tribal-slot-revenue-for-october-falls-55-to-543-million-2026/)
 regulation | Nov 09, 2026 • CDC Gaming

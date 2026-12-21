@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Massachusetts**. During the 
 
 ### Is Crypto Casino Gambling Legal in Massachusetts in 2026?
 
-In 2026, regulated online casino gambling in Massachusetts is Unauthorized (Commercial resort casinos & slots parlor operational), sports betting is Legal & Operational (Mobile & Retail under M.G.L. c. 23N), and social sweepstakes casinos are Available (Standard promotional rules under M.G.L. c. 271 § 7) under oversight of the Massachusetts Gaming Commission (MGC) (M.G.L. c. 23N; M.G.L. c. 271 § 7 et seq.; M.G.L. c. 93A). Division of Banks oversees money transmission; MGC enforces strict consumer protection and fiat-only sports betting rules. Live Google Trends search attention in Massachusetts currently stands at 72/100, with 314 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Massachusetts is Unauthorized (Commercial resort casinos & slots parlor operational), sports betting is Legal & Operational (Mobile & Retail under M.G.L. c. 23N), and social sweepstakes casinos are Available (Standard promotional rules under M.G.L. c. 271 § 7) under oversight of the Massachusetts Gaming Commission (MGC) (M.G.L. c. 23N; M.G.L. c. 271 § 7 et seq.; M.G.L. c. 93A). Division of Banks oversees money transmission; MGC enforces strict consumer protection and fiat-only sports betting rules. Live Google Trends search attention in Massachusetts currently stands at 72/100, with 344 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Commercial resort casinos & slots parlor operational)
@@ -36,7 +36,7 @@ Massachusetts Gaming Commission (MGC)
 
 ### LATEST MASSACHUSETTS PRESS RELEASES
 
-314 matched in MA
+344 matched in MA
 regulation | Nov 23, 2026 • CDC Gaming
 [Massachusetts casino revenue falls 6.8% to $90.3 million in October](https://cryptocasinomedia.com/press-releases/massachusetts-casino-revenue-falls-68-to-903-million-in-october-2026/)
 sportsbook | Nov 11, 2026 • Gambling Insider

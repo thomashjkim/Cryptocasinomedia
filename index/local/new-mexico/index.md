@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **New Mexico**. During the wee
 
 ### Is Crypto Casino Gambling Legal in New Mexico in 2026?
 
-In 2026, regulated online casino gambling in New Mexico is Unauthorized / Prohibited (Tribal retail casinos operational under compacts), sports betting is Legal (Tribal retail on sovereign lands under tribal-state gaming compacts; mobile unauthorized), and social sweepstakes casinos are Available (Standard promotional sweepstakes under NMSA § 30-19-1) under oversight of the New Mexico Gaming Control Board (NMGCB) (NMSA § 60-2E-1 et seq.; NMSA § 30-19-1 et seq.). Financial Institutions Division regulates money transmission; online commercial crypto gambling unauthorized. Live Google Trends search attention in New Mexico currently stands at 63/100, with 52 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in New Mexico is Unauthorized / Prohibited (Tribal retail casinos operational under compacts), sports betting is Legal (Tribal retail on sovereign lands under tribal-state gaming compacts; mobile unauthorized), and social sweepstakes casinos are Available (Standard promotional sweepstakes under NMSA § 30-19-1) under oversight of the New Mexico Gaming Control Board (NMGCB) (NMSA § 60-2E-1 et seq.; NMSA § 30-19-1 et seq.). Financial Institutions Division regulates money transmission; online commercial crypto gambling unauthorized. Live Google Trends search attention in New Mexico currently stands at 63/100, with 59 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited (Tribal retail casinos operational under compacts)
@@ -36,7 +36,7 @@ New Mexico Gaming Control Board (NMGCB)
 
 ### LATEST NEW MEXICO PRESS RELEASES
 
-52 matched in NM
+59 matched in NM
 sportsbook | Aug 26, 2026 • Focus Gaming News
 [Novig prediction market cases paused in Massachusetts and New Mexico](https://cryptocasinomedia.com/press-releases/novig-prediction-market-cases-paused-in-massachusetts-and-new-mexico-2026/)
 sportsbook | Aug 26, 2026 • Gambling Insider
@@ -45,18 +45,18 @@ payments | Jul 27, 2026 • CDC Gaming
 [New Mexico: Route 66 Casino Hotel to hold celebration to commemorate highway’s centennial](https://cryptocasinomedia.com/press-releases/new-mexico-route-66-casino-hotel-to-hold-celebration-to-commemorate-highways-c-2026/)
 regulation | Jun 16, 2026 • Focus Gaming News
 [CFTC sues New Mexico over attempt to apply state gaming laws to prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-over-attempt-to-apply-state-gaming-laws-to-prediction-mar-2026/)
+sportsbook | Jun 15, 2026 • CasinoBeats
+[CFTC Sues New Mexico as US Prediction Market Legal Battle Continues](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-as-us-prediction-market-legal-battle-continues-2026/)
 sportsbook | Jun 05, 2026 • Gambling Insider
 [New Mexico Sues Kalshi, Says It ‘Looks and Quacks Like a Sportsbook’](https://cryptocasinomedia.com/press-releases/new-mexico-sues-kalshi-says-it-looks-and-quacks-like-a-sportsbook-2026/)
+sportsbook | May 13, 2026 • CasinoBeats
+[New Mexico Tribes Sue Kalshi as Minnesota Passes Ban on Prediction Markets](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-sue-kalshi-as-minnesota-passes-ban-on-prediction-markets-2026/)
 crypto casinos | Apr 23, 2026 • CDC Gaming
 [New Mexico: Mike Apachee appointed Lead Casino Shift Manager at Fire Rock Navajo Casino](https://cryptocasinomedia.com/press-releases/new-mexico-mike-apachee-appointed-lead-casino-shift-manager-at-fire-rock-navaj-2026/)
+sweepstakes | Oct 30, 2025 • CasinoBeats
+[Drake, Adin Ross Hit With Another Stake.us Lawsuit in New Mexico](https://cryptocasinomedia.com/press-releases/drake-adin-ross-hit-with-another-stakeus-lawsuit-in-new-mexico-2025/)
 sportsbook | Jul 18, 2025 • CasinoBeats
 [Mescalero Tribe Calls For New Mexico To Curb Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/mescalero-tribe-calls-for-new-mexico-to-curb-sports-prediction-markets-2025/)
-crypto casinos | May 23, 2023 • CDC Gaming
-[New Mexico: Dynamic Games Solutions opens new office in Albuquerque](https://cryptocasinomedia.com/press-releases/new-mexico-dynamic-games-solutions-opens-new-office-in-albuquerque-2023/)
-sportsbook | Jan 07, 2023 • CDC Gaming
-[Regulators focus on future of New Mexico horse racing](https://cryptocasinomedia.com/press-releases/regulators-focus-on-future-of-new-mexico-horse-racing-2023/)
-sportsbook | Apr 17, 2020 • CDC Gaming
-[New Mexico horse owners push for lifting live racing ban](https://cryptocasinomedia.com/press-releases/new-mexico-horse-owners-push-for-lifting-live-racing-ban-2020/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-mexico/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-mexico/index.md)
 

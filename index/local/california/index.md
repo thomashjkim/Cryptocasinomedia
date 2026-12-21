@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **California**. During the wee
 
 ### Is Crypto Casino Gambling Legal in California in 2026?
 
-In 2026, regulated online casino gambling in California is Unauthorized / Illegal (Cal. Penal Code § 337a), sports betting is Unauthorized / Illegal (Cal. Penal Code § 337a), and social sweepstakes casinos are Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o) under oversight of the California Gambling Control Commission (CGCC) & Bureau of Gambling Control (Cal. Penal Code § 330, § 337a; Cal. Bus. & Prof. Code § 17500, § 17539.1; UCL § 17200). California Digital Financial Assets Act (DFPI oversight) and Money Transmitter Act (Cal. Fin. Code § 2000); commercial online crypto gaming strictly illegal. Live Google Trends search attention in California currently stands at 66/100, with 779 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in California is Unauthorized / Illegal (Cal. Penal Code § 337a), sports betting is Unauthorized / Illegal (Cal. Penal Code § 337a), and social sweepstakes casinos are Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o) under oversight of the California Gambling Control Commission (CGCC) & Bureau of Gambling Control (Cal. Penal Code § 330, § 337a; Cal. Bus. & Prof. Code § 17500, § 17539.1; UCL § 17200). California Digital Financial Assets Act (DFPI oversight) and Money Transmitter Act (Cal. Fin. Code § 2000); commercial online crypto gaming strictly illegal. Live Google Trends search attention in California currently stands at 66/100, with 862 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Illegal (Cal. Penal Code § 337a)
@@ -36,7 +36,7 @@ California Gambling Control Commission (CGCC) & Bureau of Gambling Control
 
 ### LATEST CALIFORNIA PRESS RELEASES
 
-779 matched in CA
+862 matched in CA
 regulation | May 22, 2026 • iGaming Business
 [California card rooms secure preliminary injunction for blackjack and player-dealer rules, but fight far from over](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/)
 regulation | Nov 30, 2026 • CDC Gaming

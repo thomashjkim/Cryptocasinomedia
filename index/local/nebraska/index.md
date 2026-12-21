@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Nebraska**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in Nebraska in 2026?
 
-In 2026, regulated online casino gambling in Nebraska is Unauthorized (Retail racinos operational under Initiative 430), sports betting is Legal (Retail at licensed racinos only; mobile unauthorized under Neb. Rev. Stat. § 9-1101), and social sweepstakes casinos are Available (Standard promotional rules under Neb. Rev. Stat. § 28-1101) under oversight of the Nebraska Racing and Gaming Commission (NRGC) (Neb. Rev. Stat. § 9-1101 et seq.; Neb. Rev. Stat. § 28-1101). Nebraska Department of Banking and Finance regulates digital asset depository institutions (NDFI Act); gambling in crypto unauthorized. Live Google Trends search attention in Nebraska currently stands at 64/100, with 76 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Nebraska is Unauthorized (Retail racinos operational under Initiative 430), sports betting is Legal (Retail at licensed racinos only; mobile unauthorized under Neb. Rev. Stat. § 9-1101), and social sweepstakes casinos are Available (Standard promotional rules under Neb. Rev. Stat. § 28-1101) under oversight of the Nebraska Racing and Gaming Commission (NRGC) (Neb. Rev. Stat. § 9-1101 et seq.; Neb. Rev. Stat. § 28-1101). Nebraska Department of Banking and Finance regulates digital asset depository institutions (NDFI Act); gambling in crypto unauthorized. Live Google Trends search attention in Nebraska currently stands at 64/100, with 82 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Retail racinos operational under Initiative 430)
@@ -36,7 +36,7 @@ Nebraska Racing and Gaming Commission (NRGC)
 
 ### LATEST NEBRASKA PRESS RELEASES
 
-76 matched in NE
+82 matched in NE
 sportsbook | Nov 04, 2026 • Focus Gaming News
 [Nebraska voters reject online sports betting](https://cryptocasinomedia.com/press-releases/nebraska-voters-reject-online-sports-betting-2026/)
 sportsbook | Nov 04, 2026 • Gambling Insider

@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **District of Columbia**. Duri
 
 ### Is Crypto Casino Gambling Legal in District of Columbia in 2026?
 
-In 2026, regulated online casino gambling in District of Columbia is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile & Retail under D.C. Code § 36-621.01), and social sweepstakes casinos are Available (Standard promotional sweepstakes under D.C. Code § 22-1701) under oversight of the Office of Lottery and Gaming (OLG) (D.C. Code § 36-621.01 et seq.; D.C. Code § 22-1701). DISB regulates money transmission; sportsbooks operate under strict fiat settlement requirements. Live Google Trends search attention in District of Columbia currently stands at 63/100, with 175 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in District of Columbia is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile & Retail under D.C. Code § 36-621.01), and social sweepstakes casinos are Available (Standard promotional sweepstakes under D.C. Code § 22-1701) under oversight of the Office of Lottery and Gaming (OLG) (D.C. Code § 36-621.01 et seq.; D.C. Code § 22-1701). DISB regulates money transmission; sportsbooks operate under strict fiat settlement requirements. Live Google Trends search attention in District of Columbia currently stands at 63/100, with 200 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited
@@ -36,15 +36,19 @@ Office of Lottery and Gaming (OLG)
 
 ### LATEST DISTRICT OF COLUMBIA PRESS RELEASES
 
-175 matched in DC
+200 matched in DC
 sportsbook | Sep 08, 2026 • CDC Gaming
 [Washington, D.C.: Bet365 expands footprint with launch in district](https://cryptocasinomedia.com/press-releases/washington-dc-bet365-expands-footprint-with-launch-in-district-2026/)
 sportsbook | Sep 08, 2026 • SBC News
 [bet365 announces Washington D.C. launch](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/)
 sportsbook | Jun 25, 2026 • Gambling Insider
 [No Betting Allowed at 2027 NFL Draft in Washington, DC](https://cryptocasinomedia.com/press-releases/no-betting-allowed-at-2027-nfl-draft-in-washington-dc-2026/)
+payments | May 15, 2026 • ZyCrypto
+[E-Estate Marks One Year Live With a Washington DC Summit as Real Estate Tokenization Matures](https://cryptocasinomedia.com/press-releases/e-estate-marks-one-year-live-with-a-washington-dc-summit-as-real-estate-tokeni-2026/)
 sweepstakes | Apr 15, 2026 • Gambling Insider
 [Washington D.C. Moves to Legalize Online Casinos and Ban Sweepstakes Gaming](https://cryptocasinomedia.com/press-releases/washington-dc-moves-to-legalize-online-casinos-and-ban-sweepstakes-gaming-2026/)
+sweepstakes | Apr 14, 2026 • CasinoBeats
+[New Washington DC Bill Proposes Legalizing iGaming & Banning Sweepstake Casinos](https://cryptocasinomedia.com/press-releases/new-washington-dc-bill-proposes-legalizing-igaming-banning-sweepstake-casinos-2026/)
 sportsbook | Jan 22, 2025 • Gambling Insider
 [ESPN Bet launches in Washington DC through new partnership](https://cryptocasinomedia.com/press-releases/espn-bet-launches-in-washington-dc-through-new-partnership-2025/)
 sportsbook | May 20, 2023 • Focus Gaming News
@@ -53,10 +57,6 @@ payments | Sep 22, 2021 • CryptoSlate
 [Cardano’s Charles Hoskinson heads to Washington DC to sort out Infrastructure Bill](https://cryptocasinomedia.com/press-releases/cardanos-charles-hoskinson-heads-to-washington-dc-to-sort-out-infrastructure-b-2021/)
 payments | Jul 01, 2020 • CryptoPotato
 [Washington DC Lawyers Can Accept Cryptocurrency Payments, The District Of Columbia’s Bar Says](https://cryptocasinomedia.com/press-releases/washington-dc-lawyers-can-accept-cryptocurrency-payments-the-district-of-colum-2020/)
-sportsbook | Jan 22, 2025 • iGaming Business
-[ESPN Bet enters 20th market with Washington DC launch](https://cryptocasinomedia.com/press-releases/espn-bet-enters-20th-market-with-washington-dc-launch-2025/)
-sportsbook | Mar 22, 2023 • CDC Gaming
-[Sports-betting exec Joe Asher named to chair board of Washington, D.C., think tank](https://cryptocasinomedia.com/press-releases/sports-betting-exec-joe-asher-named-to-chair-board-of-washington-dc-think-tank-2023/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/district-of-columbia/data.json) · [Markdown](https://cryptocasinomedia.com/local/district-of-columbia/index.md)
 

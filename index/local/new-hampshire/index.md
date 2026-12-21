@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **New Hampshire**. During the 
 
 ### Is Crypto Casino Gambling Legal in New Hampshire in 2026?
 
-In 2026, regulated online casino gambling in New Hampshire is Unauthorized / Prohibited (Charitable gaming facilities operational), sports betting is Legal & Operational (Exclusive mobile lottery partnership with DraftKings under RSA 284:41), and social sweepstakes casinos are Available (Standard promotional rules under RSA 647:2) under oversight of the New Hampshire Lottery Commission (NHLC) (RSA 284:41 et seq.; RSA 647:2; RSA 358-A). New Hampshire Banking Department regulates money transmission; sports wagering operates strictly in fiat. Live Google Trends search attention in New Hampshire currently stands at 65/100, with 91 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in New Hampshire is Unauthorized / Prohibited (Charitable gaming facilities operational), sports betting is Legal & Operational (Exclusive mobile lottery partnership with DraftKings under RSA 284:41), and social sweepstakes casinos are Available (Standard promotional rules under RSA 647:2) under oversight of the New Hampshire Lottery Commission (NHLC) (RSA 284:41 et seq.; RSA 647:2; RSA 358-A). New Hampshire Banking Department regulates money transmission; sports wagering operates strictly in fiat. Live Google Trends search attention in New Hampshire currently stands at 65/100, with 99 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited (Charitable gaming facilities operational)
@@ -36,7 +36,7 @@ New Hampshire Lottery Commission (NHLC)
 
 ### LATEST NEW HAMPSHIRE PRESS RELEASES
 
-91 matched in NH
+99 matched in NH
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Tickets Now on Sale for Ice Castles New Hampshire and Ice Castles Montréal](https://cryptocasinomedia.com/press-releases/tickets-now-on-sale-for-ice-castles-new-hampshire-and-ice-castles-montral-2026/)
 sportsbook | Oct 01, 2026 • CDC Gaming

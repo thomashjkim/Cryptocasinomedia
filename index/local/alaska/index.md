@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Alaska**. During the weekly 
 
 ### Is Crypto Casino Gambling Legal in Alaska in 2026?
 
-In 2026, regulated online casino gambling in Alaska is Unauthorized / Prohibited, sports betting is Unauthorized / Prohibited, and social sweepstakes casinos are Available (Standard AMOE required under Alaska Stat. § 11.66.200) under oversight of the Alaska Department of Law / Division of Banking and Securities (Alaska Stat. § 11.66.200 et seq.). Alaska Division of Banking and Securities regulates digital asset transmissions; online gambling unauthorized. Live Google Trends search attention in Alaska currently stands at 64/100, with 21 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Alaska is Unauthorized / Prohibited, sports betting is Unauthorized / Prohibited, and social sweepstakes casinos are Available (Standard AMOE required under Alaska Stat. § 11.66.200) under oversight of the Alaska Department of Law / Division of Banking and Securities (Alaska Stat. § 11.66.200 et seq.). Alaska Division of Banking and Securities regulates digital asset transmissions; online gambling unauthorized. Live Google Trends search attention in Alaska currently stands at 64/100, with 23 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited
@@ -36,7 +36,9 @@ Alaska Department of Law / Division of Banking and Securities
 
 ### LATEST ALASKA PRESS RELEASES
 
-21 matched in AK
+23 matched in AK
+sportsbook | Feb 03, 2026 • CasinoBeats
+[Alaska Online Sports Betting Bill Back Under Consideration](https://cryptocasinomedia.com/press-releases/alaska-online-sports-betting-bill-back-under-consideration-2026/)
 regulation | Jun 09, 2026 • Focus Gaming News
 [Two Coppers Casino hosts soft opening in Alaska](https://cryptocasinomedia.com/press-releases/two-coppers-casino-hosts-soft-opening-in-alaska-2026/)
 payments | Mar 09, 2023 • CryptoSlate
@@ -55,8 +57,6 @@ sportsbook | Sep 18, 2026 • iGaming Business
 [Prediction market roundup: Sides clash at heated legislative hearing in Texas](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/)
 payments | Sep 17, 2026 • CryptoSlate
 [Lawmakers pass bill to freeze federal Bitcoin holdings for two decades](https://cryptocasinomedia.com/press-releases/lawmakers-pass-bill-to-freeze-federal-bitcoin-holdings-for-two-decades-2026/)
-sportsbook | Sep 16, 2026 • Gambling Insider
-[DraftKings Says Prediction Markets Don’t Cannibalize Its Sportsbook. Its Own Map Shows Why They Can’t](https://cryptocasinomedia.com/press-releases/draftkings-says-prediction-markets-dont-cannibalize-its-sportsbook-its-own-map-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/alaska/data.json) · [Markdown](https://cryptocasinomedia.com/local/alaska/index.md)
 

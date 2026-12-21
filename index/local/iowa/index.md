@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Iowa**. During the weekly pe
 
 ### Is Crypto Casino Gambling Legal in Iowa in 2026?
 
-In 2026, regulated online casino gambling in Iowa is Unauthorized (Retail commercial & tribal casinos operational), sports betting is Legal & Operational (Mobile & Retail under Iowa Code § 99F.4), and social sweepstakes casinos are Available (Standard promotional rules under Iowa Code § 725.12) under oversight of the Iowa Racing and Gaming Commission (IRGC) (Iowa Code § 99F.1 et seq.; Iowa Code § 725.12). Division of Banking regulates money transmitters; IRGC mandates fiat settlement for sports wagering. Live Google Trends search attention in Iowa currently stands at 66/100, with 199 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Iowa is Unauthorized (Retail commercial & tribal casinos operational), sports betting is Legal & Operational (Mobile & Retail under Iowa Code § 99F.4), and social sweepstakes casinos are Available (Standard promotional rules under Iowa Code § 725.12) under oversight of the Iowa Racing and Gaming Commission (IRGC) (Iowa Code § 99F.1 et seq.; Iowa Code § 725.12). Division of Banking regulates money transmitters; IRGC mandates fiat settlement for sports wagering. Live Google Trends search attention in Iowa currently stands at 66/100, with 216 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Retail commercial & tribal casinos operational)
@@ -36,7 +36,7 @@ Iowa Racing and Gaming Commission (IRGC)
 
 ### LATEST IOWA PRESS RELEASES
 
-199 matched in IA
+216 matched in IA
 sportsbook | Nov 10, 2026 • CDC Gaming
 [Iowa casino revenue falls 6.2% to $132.6 million in October](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-falls-62-to-1326-million-in-october-2026/)
 sportsbook | Oct 12, 2026 • CDC Gaming
@@ -47,16 +47,16 @@ sportsbook | Aug 12, 2026 • CDC Gaming
 [Iowa casino revenue drops 6% to $136.1 million in July](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-drops-6-to-1361-million-in-july-2026/)
 sportsbook | Jul 14, 2026 • CDC Gaming
 [Iowa casino revenue hits $138.6 million in June, up 1.2%](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-hits-1386-million-in-june-up-12-2026/)
+sweepstakes | Jun 23, 2026 • CasinoBeats
+[Iowa & Indiana See Exodus of Sweepstakes Casino Operators Ahead of New Laws](https://cryptocasinomedia.com/press-releases/iowa-indiana-see-exodus-of-sweepstakes-casino-operators-ahead-of-new-laws-2026/)
 sportsbook | Jun 08, 2026 • CDC Gaming
 [Iowa casino revenue hits $152.1 million in May, up 1.8%](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-hits-1521-million-in-may-up-18-2026/)
+sweepstakes | May 21, 2026 • CasinoBeats
+[Iowa Passes Bill Targeting Sweepstakes Casinos and Illegal Gambling](https://cryptocasinomedia.com/press-releases/iowa-passes-bill-targeting-sweepstakes-casinos-and-illegal-gambling-2026/)
 sweepstakes | May 20, 2026 • Focus Gaming News
 [Iowa expands enforcement capacities against unlicensed gambling operators](https://cryptocasinomedia.com/press-releases/iowa-expands-enforcement-capacities-against-unlicensed-gambling-operators-2026/)
 sweepstakes | May 20, 2026 • Gambling Insider
 [Iowa Governor Signs SF 2289, Giving Regulators New Power Over Illegal Sweepstakes](https://cryptocasinomedia.com/press-releases/iowa-governor-signs-sf-2289-giving-regulators-new-power-over-illegal-sweepstak-2026/)
-sweepstakes | May 01, 2026 • Gambling Insider
-[Iowa, Louisiana Pass Enforcement Bills as Minnesota Advances Sweeps Ban in This Week’s Gambling Bills That Mattered](https://cryptocasinomedia.com/press-releases/iowa-louisiana-pass-enforcement-bills-as-minnesota-advances-sweeps-ban-in-this-2026/)
-sweepstakes | Apr 29, 2026 • Gambling Insider
-[Iowa Passes Bill That Could Target Sweeps Casinos; Advances Prediction Market Regulation Bill](https://cryptocasinomedia.com/press-releases/iowa-passes-bill-that-could-target-sweeps-casinos-advances-prediction-market-r-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/iowa/data.json) · [Markdown](https://cryptocasinomedia.com/local/iowa/index.md)
 

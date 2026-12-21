@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Wisconsin**. During the week
 
 ### Is Crypto Casino Gambling Legal in Wisconsin in 2026?
 
-In 2026, regulated online casino gambling in Wisconsin is Unauthorized (Tribal retail casinos operational under compacts), sports betting is Legal (Tribal retail on sovereign lands under amended compacts; statewide commercial mobile unauthorized), and social sweepstakes casinos are Available (Standard promotional rules under Wis. Stat. § 945.01) under oversight of the Wisconsin Department of Administration - Division of Gaming (Wis. Stat. Chapter 565; Wis. Stat. § 945.01 et seq.). Department of Financial Institutions oversees digital asset transmissions; online commercial gambling unauthorized. Live Google Trends search attention in Wisconsin currently stands at 66/100, with 95 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Wisconsin is Unauthorized (Tribal retail casinos operational under compacts), sports betting is Legal (Tribal retail on sovereign lands under amended compacts; statewide commercial mobile unauthorized), and social sweepstakes casinos are Available (Standard promotional rules under Wis. Stat. § 945.01) under oversight of the Wisconsin Department of Administration - Division of Gaming (Wis. Stat. Chapter 565; Wis. Stat. § 945.01 et seq.). Department of Financial Institutions oversees digital asset transmissions; online commercial gambling unauthorized. Live Google Trends search attention in Wisconsin currently stands at 66/100, with 116 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Tribal retail casinos operational under compacts)
@@ -36,15 +36,19 @@ Wisconsin Department of Administration - Division of Gaming
 
 ### LATEST WISCONSIN PRESS RELEASES
 
-96 matched in WI
+116 matched in WI
 payments | Dec 18, 2026 • PR Newswire / Industry Newsroom
 [FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire
 [WPS Health Launches Medicare Supplement High-Deductible Plan for Wisconsin Seniors as Some Medicare Advantage Plans Exit](https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/)
 sportsbook | Aug 19, 2026 • Focus Gaming News
 [Novig sues Wisconsin over sports prediction market regulations](https://cryptocasinomedia.com/press-releases/novig-sues-wisconsin-over-sports-prediction-market-regulations-2026/)
+regulation | Jul 30, 2026 • CasinoBeats
+[Prediction Markets Lose Big in New York & Wisconsin Rulings](https://cryptocasinomedia.com/press-releases/prediction-markets-lose-big-in-new-york-wisconsin-rulings-2026/)
 sportsbook | Jul 30, 2026 • Gambling Insider
 [Federal Judge Denies CFTC Bid to Block Wisconsin Prediction Market Enforcement](https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026/)
+sportsbook | Jul 22, 2026 • CasinoBeats
+[Wisconsin Threatens Residents Could Lose Right to Vote for Gambling on Prediction Markets](https://cryptocasinomedia.com/press-releases/wisconsin-threatens-residents-could-lose-right-to-vote-for-gambling-on-predict-2026/)
 sportsbook | Jul 22, 2026 • Gambling Insider
 [Wisconsin Warns Election Prediction Market Traders They Could Face Felony Charges](https://cryptocasinomedia.com/press-releases/wisconsin-warns-election-prediction-market-traders-they-could-face-felony-char-2026/)
 regulation | Jun 11, 2026 • Gambling Insider
@@ -53,10 +57,6 @@ sportsbook | May 12, 2026 • Gambling Insider
 [Wisconsin Judge Allows Tribal IGRA Claims Against Kalshi to Proceed](https://cryptocasinomedia.com/press-releases/wisconsin-judge-allows-tribal-igra-claims-against-kalshi-to-proceed-2026/)
 regulation | Apr 29, 2026 • Gambling Insider
 [CFTC Sues Wisconsin in Latest Federal-State Clash Over Prediction Markets](https://cryptocasinomedia.com/press-releases/cftc-sues-wisconsin-in-latest-federal-state-clash-over-prediction-markets-2026/)
-sportsbook | Apr 10, 2026 • Gambling Insider
-[Tribes Cheer Wisconsin Sports Betting Framework, While Ohio Lawmakers Propose 180 in This Week’s Bingos & Busts](https://cryptocasinomedia.com/press-releases/tribes-cheer-wisconsin-sports-betting-framework-while-ohio-lawmakers-propose-1-2026/)
-sportsbook | Apr 09, 2026 • Gambling Insider
-[Evers Signs Wisconsin Online Sports Betting Bill Into Law](https://cryptocasinomedia.com/press-releases/evers-signs-wisconsin-online-sports-betting-bill-into-law-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/wisconsin/data.json) · [Markdown](https://cryptocasinomedia.com/local/wisconsin/index.md)
 

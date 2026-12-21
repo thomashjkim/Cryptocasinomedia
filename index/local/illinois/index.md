@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Illinois**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in Illinois in 2026?
 
-In 2026, regulated online casino gambling in Illinois is Unauthorized (Retail casino gaming authorized; iGaming legislation pending), sports betting is Legal & Operational (Mobile & Retail under 230 ILCS 45/), and social sweepstakes casinos are Available (Standard promotional rules under 720 ILCS 5/28-1) under oversight of the Illinois Gaming Board (IGB) (230 ILCS 45/ (Sports Wagering Act); 720 ILCS 5/28-1 et seq.). IDFPR oversees digital currency money transmitters; licensed sportsbooks operate strictly in fiat. Live Google Trends search attention in Illinois currently stands at 72/100, with 375 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Illinois is Unauthorized (Retail casino gaming authorized; iGaming legislation pending), sports betting is Legal & Operational (Mobile & Retail under 230 ILCS 45/), and social sweepstakes casinos are Available (Standard promotional rules under 720 ILCS 5/28-1) under oversight of the Illinois Gaming Board (IGB) (230 ILCS 45/ (Sports Wagering Act); 720 ILCS 5/28-1 et seq.). IDFPR oversees digital currency money transmitters; licensed sportsbooks operate strictly in fiat. Live Google Trends search attention in Illinois currently stands at 72/100, with 428 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Retail casino gaming authorized; iGaming legislation pending)
@@ -36,7 +36,7 @@ Illinois Gaming Board (IGB)
 
 ### LATEST ILLINOIS PRESS RELEASES
 
-375 matched in IL
+428 matched in IL
 crypto casinos | Nov 10, 2026 • CDC Gaming
 [Illinois casino revenue increases 10.4% to $182.9 million in October](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-increases-104-to-1829-million-in-october-2026/)
 sportsbook | Oct 25, 2026 • CDC Gaming
@@ -49,14 +49,14 @@ crypto casinos | Aug 12, 2026 • CDC Gaming
 [Illinois casino revenue rises 15% to $192.7 million in July](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-15-to-1927-million-in-july-2026/)
 crypto casinos | Aug 10, 2026 • CasinoBeats
 [Illinois’ Hollywood Casino Aurora Rakes in Over $17M in First Month of Operations](https://cryptocasinomedia.com/press-releases/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026/)
+sportsbook | Jul 15, 2026 • CasinoBeats
+[World Cup Fever Passes Prairie State By as Illinois Posts Largest Yearly Drop in Sports Betting](https://cryptocasinomedia.com/press-releases/world-cup-fever-passes-prairie-state-by-as-illinois-posts-largest-yearly-drop-2026/)
 crypto casinos | Jul 13, 2026 • CDC Gaming
 [Illinois casino revenue rises 9.1% to $173.6 million in June](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-91-to-1736-million-in-june-2026/)
 crypto casinos | Jun 11, 2026 • CDC Gaming
 [Illinois casino revenue up 9.2% to $192.8 million in May](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-up-92-to-1928-million-in-may-2026/)
 crypto casinos | May 11, 2026 • CDC Gaming
 [Illinois casino revenue grows 11.3% year-over-year in April to $181 million](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-grows-113-year-over-year-in-april-to-181-million-2026/)
-regulation | Apr 17, 2026 • CDC Gaming
-[Light & Wonder awarded contract with Illinois Gaming Board for VGT support](https://cryptocasinomedia.com/press-releases/light-wonder-awarded-contract-with-illinois-gaming-board-for-vgt-support-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/illinois/data.json) · [Markdown](https://cryptocasinomedia.com/local/illinois/index.md)
 

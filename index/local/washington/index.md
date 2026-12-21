@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Washington**. During the wee
 
 ### Is Crypto Casino Gambling Legal in Washington in 2026?
 
-In 2026, regulated online casino gambling in Washington is Unauthorized / Strictly Prohibited (RCW 9.46.240 classifies transmission of online gambling information as a Class C felony), sports betting is Legal (Tribal retail on sovereign tribal lands only; statewide mobile unauthorized under RCW 9.46.0368), and social sweepstakes casinos are Prohibited (Explicit statutory prohibitions under RCW 9.46.240 ban online chance games; operators universally geoblock Washington) under oversight of the Washington State Gambling Commission (WSGC) (RCW 9.46.010 et seq.; RCW 9.46.240; RCW 19.86.020 (CPA)). Department of Financial Institutions regulates digital asset money transmission; online gambling transactions strictly illegal under state felony statutes. Live Google Trends search attention in Washington currently stands at 72/100, with 404 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Washington is Unauthorized / Strictly Prohibited (RCW 9.46.240 classifies transmission of online gambling information as a Class C felony), sports betting is Legal (Tribal retail on sovereign tribal lands only; statewide mobile unauthorized under RCW 9.46.0368), and social sweepstakes casinos are Prohibited (Explicit statutory prohibitions under RCW 9.46.240 ban online chance games; operators universally geoblock Washington) under oversight of the Washington State Gambling Commission (WSGC) (RCW 9.46.010 et seq.; RCW 9.46.240; RCW 19.86.020 (CPA)). Department of Financial Institutions regulates digital asset money transmission; online gambling transactions strictly illegal under state felony statutes. Live Google Trends search attention in Washington currently stands at 72/100, with 466 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Strictly Prohibited (RCW 9.46.240 classifies transmission of online gambling information as a Class C felony)
@@ -36,7 +36,7 @@ Washington State Gambling Commission (WSGC)
 
 ### LATEST WASHINGTON PRESS RELEASES
 
-404 matched in WA
+466 matched in WA
 payments | Nov 26, 2026 • CryptoPotato
 [Washington’s Crypto Policy Showdown: 3 Battles to Watch, Including the Bitcoin Reserve Bill](https://cryptocasinomedia.com/press-releases/washingtons-crypto-policy-showdown-3-battles-to-watch-including-the-bitcoin-re-2026/)
 crypto casinos | Nov 24, 2026 • CDC Gaming

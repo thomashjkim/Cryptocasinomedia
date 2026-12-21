@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Colorado**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in Colorado in 2026?
 
-In 2026, regulated online casino gambling in Colorado is Unauthorized (Retail commercial gaming in Black Hawk, Central City, Cripple Creek only), sports betting is Legal & Operational (Mobile & Retail under C.R.S. § 44-30-1501), and social sweepstakes casinos are Available (Standard promotional sweepstakes under C.R.S. § 18-10-102) under oversight of the Colorado Division of Gaming (C.R.S. § 44-30-1501 et seq.; C.R.S. § 18-10-102). Division of Gaming requires licensed sportsbooks to settle in USD; Division of Banking oversees digital asset transmissions. Live Google Trends search attention in Colorado currently stands at 72/100, with 249 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Colorado is Unauthorized (Retail commercial gaming in Black Hawk, Central City, Cripple Creek only), sports betting is Legal & Operational (Mobile & Retail under C.R.S. § 44-30-1501), and social sweepstakes casinos are Available (Standard promotional sweepstakes under C.R.S. § 18-10-102) under oversight of the Colorado Division of Gaming (C.R.S. § 44-30-1501 et seq.; C.R.S. § 18-10-102). Division of Gaming requires licensed sportsbooks to settle in USD; Division of Banking oversees digital asset transmissions. Live Google Trends search attention in Colorado currently stands at 72/100, with 270 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Retail commercial gaming in Black Hawk, Central City, Cripple Creek only)
@@ -36,9 +36,11 @@ Colorado Division of Gaming
 
 ### LATEST COLORADO PRESS RELEASES
 
-249 matched in CO
+270 matched in CO
 sportsbook | Sep 29, 2026 • Focus Gaming News
 [Colorado sees record betting tax revenue](https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/)
+regulation | Dec 22, 2025 • CasinoBeats
+[Skill Game or Illegal Gambling? Colorado Faces Lawsuit Over Seizing Machines](https://cryptocasinomedia.com/press-releases/skill-game-or-illegal-gambling-colorado-faces-lawsuit-over-seizing-machines-2025/)
 sportsbook | May 11, 2020 • CasinoBeats
 [Carousel in Colorado entry via Johnny Nolon’s Casino](https://cryptocasinomedia.com/press-releases/carousel-in-colorado-entry-via-johnny-nolons-casino-2020/)
 sportsbook | Nov 13, 2026 • Focus Gaming News
@@ -55,8 +57,6 @@ crypto casinos | Oct 30, 2026 • CDC Gaming
 [Colorado casino revenue rises 3.4% to $97.5 million in September](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-rises-34-to-975-million-in-september-2026/)
 sportsbook | Oct 12, 2026 • CDC Gaming
 [Colorado: UNLV study finds high problem gambling rate among sports bettors](https://cryptocasinomedia.com/press-releases/colorado-unlv-study-finds-high-problem-gambling-rate-among-sports-bettors-2026/)
-crypto casinos | Sep 30, 2026 • CDC Gaming
-[Colorado casinos generated $104 million in revenue for August](https://cryptocasinomedia.com/press-releases/colorado-casinos-generated-104-million-in-revenue-for-august-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/colorado/data.json) · [Markdown](https://cryptocasinomedia.com/local/colorado/index.md)
 

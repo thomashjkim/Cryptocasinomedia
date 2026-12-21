@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Ohio**. During the weekly pe
 
 ### Is Crypto Casino Gambling Legal in Ohio in 2026?
 
-In 2026, regulated online casino gambling in Ohio is Unauthorized (Retail commercial casinos and racinos operational), sports betting is Legal & Operational (Mobile & Retail under O.R.C. § 3775.01), and social sweepstakes casinos are Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices) under oversight of the Ohio Casino Control Commission (OCCC) (O.R.C. Chapter 3772; O.R.C. Chapter 3775; O.R.C. § 2915.01). Division of Financial Institutions regulates money transmission; sports wagering rules mandate fiat settlement. Live Google Trends search attention in Ohio currently stands at 72/100, with 292 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Ohio is Unauthorized (Retail commercial casinos and racinos operational), sports betting is Legal & Operational (Mobile & Retail under O.R.C. § 3775.01), and social sweepstakes casinos are Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices) under oversight of the Ohio Casino Control Commission (OCCC) (O.R.C. Chapter 3772; O.R.C. Chapter 3775; O.R.C. § 2915.01). Division of Financial Institutions regulates money transmission; sports wagering rules mandate fiat settlement. Live Google Trends search attention in Ohio currently stands at 72/100, with 338 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Retail commercial casinos and racinos operational)
@@ -36,7 +36,7 @@ Ohio Casino Control Commission (OCCC)
 
 ### LATEST OHIO PRESS RELEASES
 
-293 matched in OH
+338 matched in OH
 sportsbook | Nov 08, 2026 • Gambling Insider
 [Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts](https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/)
 regulation | Nov 02, 2026 • CDC Gaming

@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Indiana**. During the weekly
 
 ### Is Crypto Casino Gambling Legal in Indiana in 2026?
 
-In 2026, regulated online casino gambling in Indiana is Unauthorized / Prohibited under IC 4-33 & IC 4-35, sports betting is Legal & Operational (Mobile & Retail under IC 4-38), and social sweepstakes casinos are Prohibited (House Bill 1052 effective July 1, 2026 explicitly prohibits dual-currency online sweepstakes casinos; penalties up to k) under oversight of the Indiana Gaming Commission (IGC) (Ind. Code § 4-38 et seq.; Ind. Code § 35-45-5-1; Ind. Code § 24-5-0.5; HB 1052). DFI regulates money transmitters under IC 28-8-4.1; sportsbooks restricted to USD settlement; crypto casino wagering prohibited. Live Google Trends search attention in Indiana currently stands at 72/100, with 242 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Indiana is Unauthorized / Prohibited under IC 4-33 & IC 4-35, sports betting is Legal & Operational (Mobile & Retail under IC 4-38), and social sweepstakes casinos are Prohibited (House Bill 1052 effective July 1, 2026 explicitly prohibits dual-currency online sweepstakes casinos; penalties up to k) under oversight of the Indiana Gaming Commission (IGC) (Ind. Code § 4-38 et seq.; Ind. Code § 35-45-5-1; Ind. Code § 24-5-0.5; HB 1052). DFI regulates money transmitters under IC 28-8-4.1; sportsbooks restricted to USD settlement; crypto casino wagering prohibited. Live Google Trends search attention in Indiana currently stands at 72/100, with 271 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited under IC 4-33 & IC 4-35
@@ -36,9 +36,11 @@ Indiana Gaming Commission (IGC)
 
 ### LATEST INDIANA PRESS RELEASES
 
-243 matched in IN
+271 matched in IN
 sportsbook | Jun 26, 2026 • Gambling Insider
 [Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/)
+sweepstakes | Jun 23, 2026 • CasinoBeats
+[Iowa & Indiana See Exodus of Sweepstakes Casino Operators Ahead of New Laws](https://cryptocasinomedia.com/press-releases/iowa-indiana-see-exodus-of-sweepstakes-casino-operators-ahead-of-new-laws-2026/)
 sportsbook | Jun 22, 2026 • Gambling Insider
 [Indiana Gaming Commission to Consider NCAA Request for College Athlete Prop Bet Ban](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-to-consider-ncaa-request-for-college-athlete-prop-be-2026/)
 regulation | Mar 16, 2026 • CDC Gaming
@@ -47,16 +49,14 @@ regulation | Mar 10, 2026 • iGaming Business
 [Casino expansion bills in Indiana, Virginia could resolve multi-year sagas in unlikely ways](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/)
 sweepstakes | Feb 27, 2026 • iGaming Business
 [Indiana legislature sends sweepstakes casino ban to Governor Braun](https://cryptocasinomedia.com/press-releases/indiana-legislature-sends-sweepstakes-casino-ban-to-governor-braun-2026/)
+sweepstakes | Feb 27, 2026 • CasinoBeats
+[Indiana Legislature Passes Sweepstakes Casino Ban, Sending Bill to Governor for Signature](https://cryptocasinomedia.com/press-releases/indiana-legislature-passes-sweepstakes-casino-ban-sending-bill-to-governor-for-2026/)
+sweepstakes | Feb 18, 2026 • CasinoBeats
+[ARB Interactive CEO Patrick Fechtmeyer: Indiana Should Tax & Regulate Sweepstakes Gaming](https://cryptocasinomedia.com/press-releases/arb-interactive-ceo-patrick-fechtmeyer-indiana-should-tax-regulate-sweepstakes-2026/)
 sweepstakes | Feb 18, 2026 • Gambling Insider
 [Indiana Senate Passes HB 1052, Including Sweepstakes Casino Ban, Sends Amended Bill Back to House](https://cryptocasinomedia.com/press-releases/indiana-senate-passes-hb-1052-including-sweepstakes-casino-ban-sends-amended-b-2026/)
 regulation | Feb 03, 2026 • Gambling Insider
 [Indiana House Approves Measure to Relocate Rising Star Casino](https://cryptocasinomedia.com/press-releases/indiana-house-approves-measure-to-relocate-rising-star-casino-2026/)
-regulation | Jan 23, 2026 • CDC Gaming
-[Indiana: Wayne County united as it lobbies for bill for casino relocation](https://cryptocasinomedia.com/press-releases/indiana-wayne-county-united-as-it-lobbies-for-bill-for-casino-relocation-2026/)
-sweepstakes | Jan 22, 2026 • iGaming Business
-[Indiana House committee sends sweepstakes casinos ban forward](https://cryptocasinomedia.com/press-releases/indiana-house-committee-sends-sweepstakes-casinos-ban-forward-2026/)
-regulation | Jan 13, 2026 • CDC Gaming
-[Indiana casino revenue takes a hit in December, with only two venues seeing gains year-over-year](https://cryptocasinomedia.com/press-releases/indiana-casino-revenue-takes-a-hit-in-december-with-only-two-venues-seeing-gai-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/indiana/data.json) · [Markdown](https://cryptocasinomedia.com/local/indiana/index.md)
 

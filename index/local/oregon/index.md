@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Oregon**. During the weekly 
 
 ### Is Crypto Casino Gambling Legal in Oregon in 2026?
 
-In 2026, regulated online casino gambling in Oregon is Unauthorized (Tribal retail casinos operational), sports betting is Legal & Operational (Oregon Lottery monopoly via DraftKings under ORS 461.215), and social sweepstakes casinos are Available (Standard promotional rules under ORS 167.117) under oversight of the Oregon State Lottery Commission & Oregon State Police Gaming Division (ORS Chapter 461; ORS § 167.117 et seq.). Division of Financial Regulation oversees digital asset transmissions; state lottery conducts fiat-only wagering. Live Google Trends search attention in Oregon currently stands at 66/100, with 78 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Oregon is Unauthorized (Tribal retail casinos operational), sports betting is Legal & Operational (Oregon Lottery monopoly via DraftKings under ORS 461.215), and social sweepstakes casinos are Available (Standard promotional rules under ORS 167.117) under oversight of the Oregon State Lottery Commission & Oregon State Police Gaming Division (ORS Chapter 461; ORS § 167.117 et seq.). Division of Financial Regulation oversees digital asset transmissions; state lottery conducts fiat-only wagering. Live Google Trends search attention in Oregon currently stands at 66/100, with 88 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Tribal retail casinos operational)
@@ -36,7 +36,9 @@ Oregon State Lottery Commission & Oregon State Police Gaming Division
 
 ### LATEST OREGON PRESS RELEASES
 
-78 matched in OR
+88 matched in OR
+crypto casinos | Nov 23, 2026 • CDC Gaming
+[Oregon: Wipfli modernizing Ko-Kwel gaming’s finance and accounting capabilities](https://cryptocasinomedia.com/press-releases/oregon-wipfli-modernizing-ko-kwel-gamings-finance-and-accounting-capabilities-2026/)
 crypto casinos | Nov 23, 2026 • CDC Gaming
 [Oregon: Wipfil modernizing Ko-Kwel gaming’s finance and accounting capabilities](https://cryptocasinomedia.com/press-releases/oregon-wipfil-modernizing-ko-kwel-gamings-finance-and-accounting-capabilities-2026/)
 crypto casinos | Jun 24, 2026 • CDC Gaming
@@ -51,12 +53,10 @@ sportsbook | Mar 30, 2026 • Gambling Insider
 [DraftKings to Adjust DK Replay in Oregon After Lottery Review](https://cryptocasinomedia.com/press-releases/draftkings-to-adjust-dk-replay-in-oregon-after-lottery-review-2026/)
 crypto casinos | Jan 28, 2026 • CDC Gaming
 [Oregon: Three Rivers Casino Resort initiates program for charities](https://cryptocasinomedia.com/press-releases/oregon-three-rivers-casino-resort-initiates-program-for-charities-2026/)
-regulation | May 02, 2025 • CasinoBeats
-[Oregon Lottery Winners May Soon Gain Anonymity](https://cryptocasinomedia.com/press-releases/oregon-lottery-winners-may-soon-gain-anonymity-2025/)
-regulation | Jun 02, 2023 • CDC Gaming
-[Play Synergy obtains licensing approval in Oregon](https://cryptocasinomedia.com/press-releases/play-synergy-obtains-licensing-approval-in-oregon-2023/)
-regulation | Feb 21, 2023 • CDC Gaming
-[Oregon: Tribal Three Rivers Foundation awards $1.1 million in charitable grants](https://cryptocasinomedia.com/press-releases/oregon-tribal-three-rivers-foundation-awards-11-million-in-charitable-grants-2023/)
+sportsbook | Jan 07, 2026 • CasinoBeats
+[Oregon vs. Indiana CFP Semifinal Odds, Prediction, Picks](https://cryptocasinomedia.com/press-releases/oregon-vs-indiana-cfp-semifinal-odds-prediction-picks-2026/)
+sportsbook | Sep 30, 2025 • CasinoBeats
+[Bettor Loses $1.8 Million After Penn State Falls to Oregon, Other Massive Bets From Football Weekend](https://cryptocasinomedia.com/press-releases/bettor-loses-18-million-after-penn-state-falls-to-oregon-other-massive-bets-fr-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/oregon/data.json) · [Markdown](https://cryptocasinomedia.com/local/oregon/index.md)
 

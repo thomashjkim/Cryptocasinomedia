@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Kansas**. During the weekly 
 
 ### Is Crypto Casino Gambling Legal in Kansas in 2026?
 
-In 2026, regulated online casino gambling in Kansas is Unauthorized (State-owned commercial casinos & tribal gaming operational), sports betting is Legal & Operational (Mobile & Retail under K.S.A. § 74-8836), and social sweepstakes casinos are Available (Standard promotional sweepstakes under K.S.A. § 21-6403) under oversight of the Kansas Racing and Gaming Commission (KRGC) & Kansas Lottery (K.S.A. § 74-8781 et seq.; K.S.A. § 21-6403). Office of the State Bank Commissioner regulates money transmission; sportsbooks operate under Kansas Lottery and KRGC oversight in USD. Live Google Trends search attention in Kansas currently stands at 65/100, with 164 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Kansas is Unauthorized (State-owned commercial casinos & tribal gaming operational), sports betting is Legal & Operational (Mobile & Retail under K.S.A. § 74-8836), and social sweepstakes casinos are Available (Standard promotional sweepstakes under K.S.A. § 21-6403) under oversight of the Kansas Racing and Gaming Commission (KRGC) & Kansas Lottery (K.S.A. § 74-8781 et seq.; K.S.A. § 21-6403). Office of the State Bank Commissioner regulates money transmission; sportsbooks operate under Kansas Lottery and KRGC oversight in USD. Live Google Trends search attention in Kansas currently stands at 65/100, with 186 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (State-owned commercial casinos & tribal gaming operational)
@@ -36,7 +36,7 @@ Kansas Racing and Gaming Commission (KRGC) & Kansas Lottery
 
 ### LATEST KANSAS PRESS RELEASES
 
-164 matched in KS
+186 matched in KS
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Sunlife and Kansas City Royals help students build healthy habits through Royal Moves fitness program](https://cryptocasinomedia.com/press-releases/sunlife-and-kansas-city-royals-help-students-build-healthy-habits-through-royal-2026/)
 sportsbook | Nov 17, 2026 • CDC Gaming

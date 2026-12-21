@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **New York**. During the weekl
 
 ### Is Crypto Casino Gambling Legal in New York in 2026?
 
-In 2026, regulated online casino gambling in New York is Unauthorized / Prohibited under state law, sports betting is Legal & Operational (Mobile & Retail under N.Y. PML § 1367), and social sweepstakes casinos are Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited) under oversight of the New York State Gaming Commission (NYSGC) & New York Attorney General (N.Y. PML § 1367; N.Y. Penal Law § 225.00; N.Y. General Business Law § 349/350; S5935-A). BitLicense required under 23 NYCRR Part 200 from NY DFS for virtual currency businesses; online crypto gambling unauthorized. Live Google Trends search attention in New York currently stands at 35/100, with 801 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in New York is Unauthorized / Prohibited under state law, sports betting is Legal & Operational (Mobile & Retail under N.Y. PML § 1367), and social sweepstakes casinos are Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited) under oversight of the New York State Gaming Commission (NYSGC) & New York Attorney General (N.Y. PML § 1367; N.Y. Penal Law § 225.00; N.Y. General Business Law § 349/350; S5935-A). BitLicense required under 23 NYCRR Part 200 from NY DFS for virtual currency businesses; online crypto gambling unauthorized. Live Google Trends search attention in New York currently stands at 35/100, with 898 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited under state law
@@ -36,7 +36,7 @@ New York State Gaming Commission (NYSGC) & New York Attorney General
 
 ### LATEST NEW YORK PRESS RELEASES
 
-803 matched in NY
+898 matched in NY
 sportsbook | Nov 09, 2026 • CDC Gaming
 [New York casino revenue climbs 248% to $194.9 million in October](https://cryptocasinomedia.com/press-releases/new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026/)
 sportsbook | Oct 25, 2026 • Gambling Insider
@@ -53,10 +53,10 @@ sportsbook | Sep 24, 2026 • CryptoPotato
 [New York Sues Polymarket Over Alleged Unlicensed Gambling and Underage Trading](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-over-alleged-unlicensed-gambling-and-underage-trading-2026/)
 sportsbook | Jul 28, 2026 • Gambling Insider
 [New York Federal Judge Denies Kalshi an Injunction for Second Time This Month](https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/)
+sportsbook | Jul 08, 2026 • CasinoBeats
+[Kalshi Denied Injunction in New York as Arizona Appeals to Ninth Circuit](https://cryptocasinomedia.com/press-releases/kalshi-denied-injunction-in-new-york-as-arizona-appeals-to-ninth-circuit-2026/)
 sportsbook | Jun 05, 2026 • CDC Gaming
 [Resorts World praises New York decision on horse racing subsidies](https://cryptocasinomedia.com/press-releases/resorts-world-praises-new-york-decision-on-horse-racing-subsidies-2026/)
-sportsbook | Apr 13, 2026 • CDC Gaming
-[New York’s full-service commercial casinos generate $62M in March revenue](https://cryptocasinomedia.com/press-releases/new-yorks-full-service-commercial-casinos-generate-62m-in-march-revenue-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-york/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-york/index.md)
 

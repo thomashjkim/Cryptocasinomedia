@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Vermont**. During the weekly
 
 ### Is Crypto Casino Gambling Legal in Vermont in 2026?
 
-In 2026, regulated online casino gambling in Vermont is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile only under 31 V.S.A. § 1301), and social sweepstakes casinos are Available (Standard promotional rules under 13 V.S.A. § 2141) under oversight of the Vermont Department of Liquor and Lottery (DLL) (31 V.S.A. § 1301 et seq.; 13 V.S.A. § 2141; 9 V.S.A. § 2453). Department of Financial Regulation (DFR) oversees money transmitters; sportsbooks operate in fiat under DLL supervision. Live Google Trends search attention in Vermont currently stands at 35/100, with 34 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Vermont is Unauthorized / Prohibited, sports betting is Legal & Operational (Mobile only under 31 V.S.A. § 1301), and social sweepstakes casinos are Available (Standard promotional rules under 13 V.S.A. § 2141) under oversight of the Vermont Department of Liquor and Lottery (DLL) (31 V.S.A. § 1301 et seq.; 13 V.S.A. § 2141; 9 V.S.A. § 2453). Department of Financial Regulation (DFR) oversees money transmitters; sportsbooks operate in fiat under DLL supervision. Live Google Trends search attention in Vermont currently stands at 35/100, with 36 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized / Prohibited
@@ -36,9 +36,11 @@ Vermont Department of Liquor and Lottery (DLL)
 
 ### LATEST VERMONT PRESS RELEASES
 
-34 matched in VT
+36 matched in VT
 sportsbook | Mar 03, 2026 • Gambling Insider
 [Vermont Bill Would Copy Illinois’ Per-Bet Tax Model, Moves to Ban Prediction Markets](https://cryptocasinomedia.com/press-releases/vermont-bill-would-copy-illinois-per-bet-tax-model-moves-to-ban-prediction-mar-2026/)
+sportsbook | Mar 02, 2026 • CasinoBeats
+[Vermont Lawmakers Introduce Bill to Ban Prediction Markets](https://cryptocasinomedia.com/press-releases/vermont-lawmakers-introduce-bill-to-ban-prediction-markets-2026/)
 sportsbook | Jun 15, 2023 • CDC Gaming
 [Vermont’s online sports betting bill signed into law, will monitor problem gambling and require resources be available](https://cryptocasinomedia.com/press-releases/vermonts-online-sports-betting-bill-signed-into-law-will-monitor-problem-gambl-2023/)
 sportsbook | May 09, 2023 • Focus Gaming News
@@ -55,8 +57,6 @@ sportsbook | May 18, 2026 • Focus Gaming News
 [Vermont sports betting handle increases in April](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-increases-in-april-2026/)
 sportsbook | Apr 15, 2026 • Focus Gaming News
 [Vermont sports betting handle declines in March](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-declines-in-march-2026/)
-sportsbook | Mar 13, 2026 • Focus Gaming News
-[Vermont sports betting handle increases in February](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-increases-in-february-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/vermont/data.json) · [Markdown](https://cryptocasinomedia.com/local/vermont/index.md)
 

@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **Rhode Island**. During the w
 
 ### Is Crypto Casino Gambling Legal in Rhode Island in 2026?
 
-In 2026, regulated online casino gambling in Rhode Island is Legal & Regulated (State lottery monopoly via Bally's under R.I. Gen. Laws § 42-61.2-1), sports betting is Legal & Operational (State lottery monopoly via Sportsbook Rhode Island), and social sweepstakes casinos are Available (Standard promotional rules under R.I. Gen. Laws § 11-19-1) under oversight of the Rhode Island Lottery & Department of Business Regulation (R.I. Gen. Laws § 42-61.2-1 et seq.; R.I. Gen. Laws § 11-19-1). Department of Business Regulation oversees digital asset transmitters; iGaming restricted to fiat settlement. Live Google Trends search attention in Rhode Island currently stands at 63/100, with 116 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in Rhode Island is Legal & Regulated (State lottery monopoly via Bally's under R.I. Gen. Laws § 42-61.2-1), sports betting is Legal & Operational (State lottery monopoly via Sportsbook Rhode Island), and social sweepstakes casinos are Available (Standard promotional rules under R.I. Gen. Laws § 11-19-1) under oversight of the Rhode Island Lottery & Department of Business Regulation (R.I. Gen. Laws § 42-61.2-1 et seq.; R.I. Gen. Laws § 11-19-1). Department of Business Regulation oversees digital asset transmitters; iGaming restricted to fiat settlement. Live Google Trends search attention in Rhode Island currently stands at 63/100, with 126 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Legal & Regulated (State lottery monopoly via Bally's under R.I. Gen. Laws § 42-61.2-1)
@@ -36,7 +36,7 @@ Rhode Island Lottery & Department of Business Regulation
 
 ### LATEST RHODE ISLAND PRESS RELEASES
 
-116 matched in RI
+126 matched in RI
 crypto casinos | Oct 30, 2026 • CDC Gaming
 [Rhode Island casino revenue rises 0.3% to $51.4 million in September](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-rises-03-to-514-million-in-september-2026/)
 crypto casinos | Oct 01, 2026 • CDC Gaming

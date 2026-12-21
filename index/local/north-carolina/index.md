@@ -19,7 +19,7 @@ Welcome to the CryptoCasinoMedia coverage hub for **North Carolina**. During the
 
 ### Is Crypto Casino Gambling Legal in North Carolina in 2026?
 
-In 2026, regulated online casino gambling in North Carolina is Unauthorized (Tribal retail casinos operational), sports betting is Legal & Operational (Mobile & Retail under N.C.G.S. § 18C-901), and social sweepstakes casinos are Active Enforcement / High Risk (N.C.G.S. § 14-306.4 bans electronic machines promoting sweepstakes; AG scrutiny) under oversight of the North Carolina State Lottery Commission (NCSLC) (N.C.G.S. § 18C-901 et seq.; N.C.G.S. § 14-306.4). North Carolina Money Transmitters Act regulates digital currency businesses; sports betting licensees restricted to USD transactions. Live Google Trends search attention in North Carolina currently stands at 72/100, with 165 regional industry articles indexed by CryptoCasinoMedia.
+In 2026, regulated online casino gambling in North Carolina is Unauthorized (Tribal retail casinos operational), sports betting is Legal & Operational (Mobile & Retail under N.C.G.S. § 18C-901), and social sweepstakes casinos are Active Enforcement / High Risk (N.C.G.S. § 14-306.4 bans electronic machines promoting sweepstakes; AG scrutiny) under oversight of the North Carolina State Lottery Commission (NCSLC) (N.C.G.S. § 18C-901 et seq.; N.C.G.S. § 14-306.4). North Carolina Money Transmitters Act regulates digital currency businesses; sports betting licensees restricted to USD transactions. Live Google Trends search attention in North Carolina currently stands at 72/100, with 197 regional industry articles indexed by CryptoCasinoMedia.
 
 Online Casino
 Unauthorized (Tribal retail casinos operational)
@@ -36,13 +36,19 @@ North Carolina State Lottery Commission (NCSLC)
 
 ### LATEST NORTH CAROLINA PRESS RELEASES
 
-165 matched in NC
+197 matched in NC
 sportsbook | Feb 10, 2026 • iGaming Business
 [North Carolina reports year-on-year sports betting growth in January](https://cryptocasinomedia.com/press-releases/north-carolina-reports-year-on-year-sports-betting-growth-in-january-2026/)
+sportsbook | Dec 11, 2025 • CasinoBeats
+[Underdog Sportsbook Shuttering in North Carolina Amid Move to Prediction Markets](https://cryptocasinomedia.com/press-releases/underdog-sportsbook-shuttering-in-north-carolina-amid-move-to-prediction-marke-2025/)
 sportsbook | Dec 09, 2025 • iGaming Business
 [North Carolina achieves sports betting handle record in November](https://cryptocasinomedia.com/press-releases/north-carolina-achieves-sports-betting-handle-record-in-november-2025/)
+sportsbook | Dec 04, 2025 • CasinoBeats
+[North Carolina Sports Betting Enjoys Another $800M+ Record Month in November](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-enjoys-another-800m-record-month-in-november-2025/)
 sportsbook | Nov 13, 2025 • iGaming Business
 [North Carolina sets $811.4 million sports betting handle record in October](https://cryptocasinomedia.com/press-releases/north-carolina-sets-8114-million-sports-betting-handle-record-in-october-2025/)
+sportsbook | Nov 13, 2025 • CasinoBeats
+[North Carolina Sports Betting Boom Continues With Another Record Month, Over $800M Wagered](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-boom-continues-with-another-record-month-over-80-2025/)
 sportsbook | Sep 22, 2025 • iGaming Business
 [North Carolina bounces back in August as sports betting revenue tops $54.1 million](https://cryptocasinomedia.com/press-releases/north-carolina-bounces-back-in-august-as-sports-betting-revenue-tops-541-milli-2025/)
 sportsbook | Jul 09, 2025 • iGaming Business
@@ -51,12 +57,6 @@ sportsbook | Jun 10, 2025 • iGaming Business
 [North Carolina sports betting hold hits 11.65% in May](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-hold-hits-1165-in-may-2025/)
 sportsbook | May 13, 2025 • iGaming Business
 [North Carolina sports betting market shrinks year-on-year in April](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-market-shrinks-year-on-year-in-april-2025/)
-sportsbook | Apr 08, 2025 • iGaming Business
-[North Carolina sports betting handle hits record $685 million in March](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-handle-hits-record-685-million-in-march-2025/)
-sportsbook | Mar 11, 2025 • iGaming Business
-[Happy anniversary! North Carolina’s first year of sports betting in line with other states its size](https://cryptocasinomedia.com/press-releases/happy-anniversary-north-carolinas-first-year-of-sports-betting-in-line-with-ot-2025/)
-sportsbook | Mar 11, 2025 • iGaming Business
-[North Carolina sports betting handle drops to six-month low in February](https://cryptocasinomedia.com/press-releases/north-carolina-sports-betting-handle-drops-to-six-month-low-in-february-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/north-carolina/data.json) · [Markdown](https://cryptocasinomedia.com/local/north-carolina/index.md)
 
