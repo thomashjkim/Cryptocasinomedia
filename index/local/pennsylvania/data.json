@@ -392,99 +392,99 @@
   },
   "searchAttentionTrend12W": {
     "source": "Google Trends Live Dataset",
-    "verifiedDate": "December 16, 2026",
+    "verifiedDate": "December 21, 2026",
     "keywords": [
       "crypto casino",
       "bitcoin casino",
       "sweepstakes casino"
     ],
-    "latestMarketScore": 56,
-    "latestUsBenchmark": 64,
-    "twelveWeekAverage": 56.2,
+    "latestMarketScore": 54,
+    "latestUsBenchmark": 61,
+    "twelveWeekAverage": 57.8,
     "weeks": [
       {
         "week": "W1",
-        "window": "Sep 20 – Sep 26, 2026",
-        "marketScore": 37,
-        "usBenchmark": 55,
-        "spread": -18
-      },
-      {
-        "week": "W2",
         "window": "Sep 27 – Oct 3, 2026",
-        "marketScore": 51,
-        "usBenchmark": 47,
-        "spread": 4
-      },
-      {
-        "week": "W3",
-        "window": "Oct 4 – Oct 10, 2026",
-        "marketScore": 61,
-        "usBenchmark": 49,
+        "marketScore": 56,
+        "usBenchmark": 44,
         "spread": 12
       },
       {
-        "week": "W4",
+        "week": "W2",
+        "window": "Oct 4 – Oct 10, 2026",
+        "marketScore": 67,
+        "usBenchmark": 50,
+        "spread": 17
+      },
+      {
+        "week": "W3",
         "window": "Oct 11 – Oct 17, 2026",
         "marketScore": 72,
         "usBenchmark": 36,
         "spread": 36
       },
       {
-        "week": "W5",
+        "week": "W4",
         "window": "Oct 18 – Oct 24, 2026",
-        "marketScore": 58,
-        "usBenchmark": 42,
-        "spread": 16
+        "marketScore": 59,
+        "usBenchmark": 39,
+        "spread": 20
+      },
+      {
+        "week": "W5",
+        "window": "Oct 25 – Oct 31, 2026",
+        "marketScore": 61,
+        "usBenchmark": 50,
+        "spread": 11
       },
       {
         "week": "W6",
-        "window": "Oct 25 – Oct 31, 2026",
-        "marketScore": 51,
-        "usBenchmark": 48,
-        "spread": 3
+        "window": "Nov 1 – Nov 7, 2026",
+        "marketScore": 56,
+        "usBenchmark": 45,
+        "spread": 11
       },
       {
         "week": "W7",
-        "window": "Nov 1 – Nov 7, 2026",
-        "marketScore": 55,
-        "usBenchmark": 45,
-        "spread": 10
-      },
-      {
-        "week": "W8",
         "window": "Nov 8 – Nov 14, 2026",
-        "marketScore": 49,
+        "marketScore": 50,
         "usBenchmark": 33,
-        "spread": 16
-      },
-      {
-        "week": "W9",
-        "window": "Nov 15 – Nov 21, 2026",
-        "marketScore": 64,
-        "usBenchmark": 47,
         "spread": 17
       },
       {
-        "week": "W10",
+        "week": "W8",
+        "window": "Nov 15 – Nov 21, 2026",
+        "marketScore": 57,
+        "usBenchmark": 52,
+        "spread": 5
+      },
+      {
+        "week": "W9",
         "window": "Nov 22 – Nov 28, 2026",
-        "marketScore": 66,
+        "marketScore": 64,
         "usBenchmark": 72,
-        "spread": -6
+        "spread": -8
+      },
+      {
+        "week": "W10",
+        "window": "Nov 29 – Dec 5, 2026",
+        "marketScore": 44,
+        "usBenchmark": 59,
+        "spread": -15
       },
       {
         "week": "W11",
-        "window": "Nov 29 – Dec 5, 2026",
-        "marketScore": 54,
-        "usBenchmark": 57,
-        "spread": -3
+        "window": "Dec 6 – Dec 12, 2026",
+        "marketScore": 53,
+        "usBenchmark": 61,
+        "spread": -8
       },
       {
         "week": "W12",
-        "window": "Dec 6 – Dec 12, 2026",
-        "marketScore": 56,
-        "usBenchmark": 64,
-        "spread": -8
+        "window": "Dec 13 – Dec 19, 2026",
+        "marketScore": 54,
+        "usBenchmark": 61,
+        "spread": -7
       }
     ]
   }

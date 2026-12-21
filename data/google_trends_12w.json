@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T17:30:58Z",
-  "verifiedDate": "December 16, 2026",
+  "updatedAt": "2026-12-21T22:30:11Z",
+  "verifiedDate": "December 21, 2026",
   "keywords": [
     "crypto casino",
     "bitcoin casino",
@@ -9,142 +9,142 @@
   "windows": [
     {
       "week": "W1",
-      "start": "2026-09-20",
-      "end": "2026-09-26",
-      "label": "Sep 20 – Sep 26, 2026"
-    },
-    {
-      "week": "W2",
       "start": "2026-09-27",
       "end": "2026-10-03",
       "label": "Sep 27 – Oct 3, 2026"
     },
     {
-      "week": "W3",
+      "week": "W2",
       "start": "2026-10-04",
       "end": "2026-10-10",
       "label": "Oct 4 – Oct 10, 2026"
     },
     {
-      "week": "W4",
+      "week": "W3",
       "start": "2026-10-11",
       "end": "2026-10-17",
       "label": "Oct 11 – Oct 17, 2026"
     },
     {
-      "week": "W5",
+      "week": "W4",
       "start": "2026-10-18",
       "end": "2026-10-24",
       "label": "Oct 18 – Oct 24, 2026"
     },
     {
-      "week": "W6",
+      "week": "W5",
       "start": "2026-10-25",
       "end": "2026-10-31",
       "label": "Oct 25 – Oct 31, 2026"
     },
     {
-      "week": "W7",
+      "week": "W6",
       "start": "2026-11-01",
       "end": "2026-11-07",
       "label": "Nov 1 – Nov 7, 2026"
     },
     {
-      "week": "W8",
+      "week": "W7",
       "start": "2026-11-08",
       "end": "2026-11-14",
       "label": "Nov 8 – Nov 14, 2026"
     },
     {
-      "week": "W9",
+      "week": "W8",
       "start": "2026-11-15",
       "end": "2026-11-21",
       "label": "Nov 15 – Nov 21, 2026"
     },
     {
-      "week": "W10",
+      "week": "W9",
       "start": "2026-11-22",
       "end": "2026-11-28",
       "label": "Nov 22 – Nov 28, 2026"
     },
     {
-      "week": "W11",
+      "week": "W10",
       "start": "2026-11-29",
       "end": "2026-12-05",
       "label": "Nov 29 – Dec 5, 2026"
     },
     {
-      "week": "W12",
+      "week": "W11",
       "start": "2026-12-06",
       "end": "2026-12-12",
       "label": "Dec 6 – Dec 12, 2026"
+    },
+    {
+      "week": "W12",
+      "start": "2026-12-13",
+      "end": "2026-12-19",
+      "label": "Dec 13 – Dec 19, 2026"
     }
   ],
   "usBenchmark12W": [
-    55,
-    47,
-    49,
+    44,
+    50,
     36,
-    42,
-    48,
+    39,
+    50,
     45,
     33,
-    47,
+    52,
     72,
-    57,
-    64
+    59,
+    61,
+    61
   ],
   "stateGeoMapScores": {
     "KS": 33.33,
-    "NY": 33.33,
     "NV": 33.33,
     "NJ": 33.33,
     "OK": 33.33,
+    "NY": 33.33,
     "CA": 33.33,
     "TX": 33.33,
+    "IL": 33.33,
     "CO": 33.33,
     "LA": 33.33,
+    "AR": 33.33,
     "TN": 33.33,
     "WA": 33.33,
-    "IL": 33.33,
-    "WI": 33.33,
     "UT": 33.33,
+    "WI": 33.33,
     "AZ": 33.33,
-    "CT": 33.33,
-    "AL": 33.33,
     "MI": 33.33,
-    "FL": 33.33,
-    "IN": 33.33,
-    "VA": 33.33,
     "SC": 33.33,
-    "OR": 33.33,
-    "MN": 33.33,
-    "GA": 33.33,
-    "NC": 33.33,
-    "PA": 33.33,
     "MA": 33.33,
-    "MD": 33.33,
-    "MO": 33.33,
+    "AL": 33.33,
+    "FL": 33.33,
+    "VA": 33.33,
+    "PA": 33.33,
+    "OR": 33.33,
+    "IN": 33.33,
+    "NC": 33.33,
     "NH": 33.33,
     "OH": 33.33,
+    "MD": 33.33,
+    "GA": 33.33,
+    "MO": 33.33,
     "MS": 33.33,
     "MT": 33.33,
-    "DC": 33.33,
-    "ID": 33.33,
-    "HI": 33.33,
+    "WV": 33.33,
     "NM": 33.33,
-    "RI": 33.33,
-    "AR": 33.33,
-    "KY": 33.33,
+    "CT": 33.33,
+    "MN": 33.33,
+    "HI": 33.33,
+    "ID": 33.33,
     "IA": 33.33,
-    "NE": 33.33,
+    "KY": 33.33,
     "AK": 33.33,
     "SD": 33.33,
+    "RI": 33.33,
+    "NE": 33.33,
     "ND": 33.33,
     "VT": 0.0,
     "ME": 0.0,
     "DE": 0.0,
-    "WV": 33.33,
+    "DC": 0.0,
     "WY": 33.33
   },
   "directFetchedStates": [
@@ -176,21 +176,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
+        43,
+        49,
+        35,
+        38,
+        49,
+        44,
+        34,
         54,
-        46,
-        48,
-        35,
-        41,
-        47,
-        46,
-        35,
-        46,
         71,
-        56,
-        63
+        58,
+        60,
+        60
       ],
-      "latestScore": 63,
-      "avgScore": 49.0
+      "latestScore": 60,
+      "avgScore": 49.6
     },
     "alaska": {
       "stateCode": "AK",
@@ -198,21 +198,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        47,
+        45,
         50,
-        36,
-        43,
-        50,
+        37,
+        39,
+        51,
         47,
         35,
-        48,
-        72,
-        58,
-        64
+        54,
+        73,
+        59,
+        62,
+        61
       ],
-      "latestScore": 64,
-      "avgScore": 50.5
+      "latestScore": 61,
+      "avgScore": 51.1
     },
     "arizona": {
       "stateCode": "AZ",
@@ -220,21 +220,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
+        20,
         10,
+        20,
+        34,
         18,
+        21,
+        22,
         10,
-        28,
+        72,
         38,
-        15,
-        57,
-        46,
-        10,
-        31,
-        56,
-        72
+        61,
+        66
       ],
-      "latestScore": 72,
-      "avgScore": 32.6
+      "latestScore": 66,
+      "avgScore": 32.7
     },
     "arkansas": {
       "stateCode": "AR",
@@ -242,21 +242,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        47,
-        48,
-        37,
-        44,
-        48,
-        46,
+        45,
+        50,
         35,
-        48,
-        72,
-        56,
-        65
+        40,
+        52,
+        45,
+        34,
+        54,
+        73,
+        59,
+        60,
+        62
       ],
-      "latestScore": 65,
-      "avgScore": 50.2
+      "latestScore": 62,
+      "avgScore": 50.8
     },
     "california": {
       "stateCode": "CA",
@@ -264,21 +264,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        47,
-        54,
+        56,
         72,
-        58,
-        48,
+        65,
         54,
-        57,
-        48,
+        51,
         62,
-        64,
-        64,
-        66
+        54,
+        65,
+        72,
+        63,
+        68,
+        51
       ],
-      "latestScore": 66,
-      "avgScore": 57.8
+      "latestScore": 51,
+      "avgScore": 61.1
     },
     "colorado": {
       "stateCode": "CO",
@@ -286,21 +286,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        10,
-        49,
         21,
+        29,
+        24,
+        47,
         10,
-        19,
-        30,
+        24,
+        10,
+        33,
         10,
         10,
-        10,
-        10,
-        40,
+        65,
         72
       ],
       "latestScore": 72,
-      "avgScore": 24.2
+      "avgScore": 29.6
     },
     "connecticut": {
       "stateCode": "CT",
@@ -308,21 +308,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        47,
-        48,
+        45,
+        50,
         35,
-        43,
-        48,
-        46,
-        35,
-        48,
-        72,
-        56,
-        63
+        38,
+        51,
+        45,
+        34,
+        54,
+        73,
+        59,
+        60,
+        60
       ],
-      "latestScore": 63,
-      "avgScore": 49.8
+      "latestScore": 60,
+      "avgScore": 50.3
     },
     "delaware": {
       "stateCode": "DE",
@@ -330,43 +330,43 @@
       "geoScore": 0.0,
       "directFetched": false,
       "marketScores12W": [
-        31,
-        26,
-        26,
+        25,
+        28,
         19,
-        22,
-        27,
-        27,
         20,
         27,
-        40,
-        30,
-        34
+        26,
+        20,
+        31,
+        41,
+        32,
+        33,
+        33
       ],
-      "latestScore": 34,
-      "avgScore": 27.4
+      "latestScore": 33,
+      "avgScore": 27.9
     },
     "district-of-columbia": {
       "stateCode": "DC",
       "stateName": "District of Columbia",
-      "geoScore": 33.33,
+      "geoScore": 0.0,
       "directFetched": false,
       "marketScores12W": [
-        57,
-        49,
-        49,
-        35,
-        41,
-        49,
-        45,
+        26,
+        30,
+        20,
+        20,
+        27,
+        26,
+        18,
+        30,
+        42,
         34,
-        49,
-        74,
-        57,
-        63
+        34,
+        33
       ],
-      "latestScore": 63,
-      "avgScore": 50.2
+      "latestScore": 33,
+      "avgScore": 28.3
     },
     "florida": {
       "stateCode": "FL",
@@ -374,21 +374,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        66,
-        44,
+        42,
         54,
-        35,
-        47,
-        40,
-        72,
         38,
-        57,
-        60,
-        52,
-        55
+        44,
+        23,
+        72,
+        48,
+        50,
+        55,
+        49,
+        50,
+        48
       ],
-      "latestScore": 55,
-      "avgScore": 51.7
+      "latestScore": 48,
+      "avgScore": 47.8
     },
     "georgia": {
       "stateCode": "GA",
@@ -396,21 +396,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
+        33,
+        72,
+        64,
+        36,
         10,
+        25,
+        31,
+        35,
+        36,
         39,
-        65,
-        32,
-        14,
-        10,
-        29,
-        32,
-        15,
-        30,
-        37,
-        72
+        64,
+        69
       ],
-      "latestScore": 72,
-      "avgScore": 32.1
+      "latestScore": 69,
+      "avgScore": 42.8
     },
     "hawaii": {
       "stateCode": "HI",
@@ -418,21 +418,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        55,
-        46,
-        48,
-        35,
-        41,
+        44,
         49,
-        45,
-        32,
-        47,
-        71,
-        56,
-        63
+        35,
+        38,
+        49,
+        46,
+        33,
+        51,
+        72,
+        58,
+        60,
+        60
       ],
-      "latestScore": 63,
-      "avgScore": 49.0
+      "latestScore": 60,
+      "avgScore": 49.6
     },
     "idaho": {
       "stateCode": "ID",
@@ -440,21 +440,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        54,
-        48,
-        51,
-        36,
         43,
-        50,
+        51,
+        38,
+        39,
+        51,
         47,
         35,
-        46,
-        73,
-        59,
-        64
+        54,
+        71,
+        60,
+        63,
+        61
       ],
-      "latestScore": 64,
-      "avgScore": 50.5
+      "latestScore": 61,
+      "avgScore": 51.1
     },
     "illinois": {
       "stateCode": "IL",
@@ -462,21 +462,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        10,
-        24,
-        38,
-        10,
-        38,
-        10,
+        13,
+        27,
+        60,
+        23,
         31,
-        52,
-        21,
-        36,
-        55,
-        72
+        29,
+        44,
+        53,
+        44,
+        40,
+        72,
+        61
       ],
-      "latestScore": 72,
-      "avgScore": 33.1
+      "latestScore": 61,
+      "avgScore": 41.4
     },
     "indiana": {
       "stateCode": "IN",
@@ -488,17 +488,17 @@
         10,
         10,
         10,
-        24,
+        10,
+        32,
         10,
         10,
-        20,
         10,
         10,
-        39,
+        66,
         72
       ],
       "latestScore": 72,
-      "avgScore": 19.6
+      "avgScore": 21.7
     },
     "iowa": {
       "stateCode": "IA",
@@ -506,21 +506,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        47,
+        45,
         50,
-        38,
-        44,
-        50,
+        37,
+        41,
+        52,
         47,
         35,
-        48,
-        72,
-        58,
-        66
+        54,
+        73,
+        59,
+        62,
+        63
       ],
-      "latestScore": 66,
-      "avgScore": 50.9
+      "latestScore": 63,
+      "avgScore": 51.5
     },
     "kansas": {
       "stateCode": "KS",
@@ -528,21 +528,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        57,
-        47,
-        48,
-        37,
-        44,
-        48,
-        44,
+        46,
+        50,
+        35,
+        40,
+        52,
+        45,
         32,
-        49,
-        72,
-        56,
-        65
+        51,
+        74,
+        59,
+        60,
+        62
       ],
-      "latestScore": 65,
-      "avgScore": 49.9
+      "latestScore": 62,
+      "avgScore": 50.5
     },
     "kentucky": {
       "stateCode": "KY",
@@ -550,21 +550,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        49,
-        51,
+        45,
+        52,
         38,
-        42,
-        49,
-        47,
-        33,
-        48,
-        74,
-        59,
-        66
+        41,
+        50,
+        46,
+        35,
+        52,
+        73,
+        61,
+        63,
+        63
       ],
-      "latestScore": 66,
-      "avgScore": 51.0
+      "latestScore": 63,
+      "avgScore": 51.6
     },
     "louisiana": {
       "stateCode": "LA",
@@ -572,21 +572,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        57,
+        46,
+        52,
+        36,
+        38,
         49,
-        49,
-        35,
-        41,
-        47,
         44,
         32,
-        49,
+        51,
         74,
-        57,
-        63
+        61,
+        61,
+        60
       ],
-      "latestScore": 63,
-      "avgScore": 49.8
+      "latestScore": 60,
+      "avgScore": 50.3
     },
     "maine": {
       "stateCode": "ME",
@@ -594,21 +594,21 @@
       "geoScore": 0.0,
       "directFetched": false,
       "marketScores12W": [
-        31,
-        26,
-        28,
-        22,
-        23,
-        27,
         25,
-        17,
-        27,
-        40,
+        28,
+        21,
+        23,
+        28,
+        26,
+        18,
+        28,
+        41,
         32,
-        37
+        35,
+        36
       ],
-      "latestScore": 37,
-      "avgScore": 27.9
+      "latestScore": 36,
+      "avgScore": 28.4
     },
     "maryland": {
       "stateCode": "MD",
@@ -616,21 +616,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
+        10,
+        30,
+        10,
+        10,
+        31,
         72,
         10,
+        25,
+        29,
         10,
-        11,
-        10,
-        10,
-        49,
-        10,
-        10,
-        38,
-        12,
-        23
+        26,
+        28
       ],
-      "latestScore": 23,
-      "avgScore": 22.1
+      "latestScore": 28,
+      "avgScore": 24.2
     },
     "massachusetts": {
       "stateCode": "MA",
@@ -639,20 +639,20 @@
       "directFetched": true,
       "marketScores12W": [
         10,
+        38,
         10,
         10,
-        10,
-        20,
-        31,
-        18,
         53,
         10,
+        65,
         10,
-        49,
-        72
+        26,
+        61,
+        72,
+        65
       ],
-      "latestScore": 72,
-      "avgScore": 25.2
+      "latestScore": 65,
+      "avgScore": 35.8
     },
     "michigan": {
       "stateCode": "MI",
@@ -660,21 +660,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        40,
-        69,
-        71,
+        61,
+        58,
+        52,
+        60,
         47,
-        71,
-        53,
         70,
-        53,
-        59,
+        46,
+        55,
         72,
-        64,
-        60
+        65,
+        56,
+        54
       ],
-      "latestScore": 60,
-      "avgScore": 60.8
+      "latestScore": 54,
+      "avgScore": 58.0
     },
     "minnesota": {
       "stateCode": "MN",
@@ -682,21 +682,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        47,
-        48,
-        37,
-        44,
+        45,
         50,
+        35,
+        40,
+        52,
         47,
-        33,
-        48,
-        72,
-        56,
-        65
+        35,
+        52,
+        73,
+        59,
+        60,
+        62
       ],
-      "latestScore": 65,
-      "avgScore": 50.2
+      "latestScore": 62,
+      "avgScore": 50.8
     },
     "mississippi": {
       "stateCode": "MS",
@@ -704,21 +704,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        49,
+        45,
+        52,
+        38,
+        39,
         51,
-        36,
-        43,
-        48,
-        46,
-        33,
-        48,
-        74,
-        59,
-        64
+        45,
+        34,
+        52,
+        73,
+        61,
+        63,
+        61
       ],
-      "latestScore": 64,
-      "avgScore": 50.6
+      "latestScore": 61,
+      "avgScore": 51.2
     },
     "missouri": {
       "stateCode": "MO",
@@ -726,21 +726,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        57,
-        49,
-        51,
-        38,
-        44,
-        48,
         46,
-        35,
-        49,
+        52,
+        38,
+        41,
+        52,
+        45,
+        34,
+        54,
         74,
-        59,
-        66
+        61,
+        63,
+        63
       ],
-      "latestScore": 66,
-      "avgScore": 51.3
+      "latestScore": 63,
+      "avgScore": 51.9
     },
     "montana": {
       "stateCode": "MT",
@@ -748,21 +748,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        49,
-        49,
-        37,
-        44,
-        50,
+        45,
+        52,
+        36,
+        40,
+        52,
         47,
-        33,
-        48,
-        74,
-        57,
-        65
+        35,
+        52,
+        73,
+        61,
+        61,
+        62
       ],
-      "latestScore": 65,
-      "avgScore": 50.8
+      "latestScore": 62,
+      "avgScore": 51.3
     },
     "nebraska": {
       "stateCode": "NE",
@@ -770,21 +770,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        54,
-        48,
-        51,
-        36,
         43,
-        50,
-        45,
-        32,
-        46,
-        73,
-        59,
-        64
+        51,
+        38,
+        39,
+        51,
+        47,
+        33,
+        51,
+        71,
+        60,
+        63,
+        61
       ],
-      "latestScore": 64,
-      "avgScore": 50.1
+      "latestScore": 61,
+      "avgScore": 50.7
     },
     "nevada": {
       "stateCode": "NV",
@@ -793,20 +793,20 @@
       "directFetched": true,
       "marketScores12W": [
         10,
-        10,
-        23,
+        24,
         72,
         10,
-        21,
         10,
         10,
         10,
-        22,
-        31,
-        60
+        10,
+        10,
+        20,
+        53,
+        38
       ],
-      "latestScore": 60,
-      "avgScore": 24.1
+      "latestScore": 38,
+      "avgScore": 23.1
     },
     "new-hampshire": {
       "stateCode": "NH",
@@ -814,21 +814,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        47,
-        48,
-        37,
-        42,
-        49,
         45,
-        32,
-        48,
-        72,
-        56,
-        65
+        50,
+        35,
+        40,
+        50,
+        46,
+        33,
+        51,
+        73,
+        59,
+        60,
+        62
       ],
-      "latestScore": 65,
-      "avgScore": 49.8
+      "latestScore": 62,
+      "avgScore": 50.3
     },
     "new-jersey": {
       "stateCode": "NJ",
@@ -836,21 +836,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
+        68,
         72,
-        51,
-        43,
-        36,
-        49,
-        43,
-        13,
-        28,
-        24,
-        31,
-        36,
-        45
+        54,
+        54,
+        61,
+        39,
+        30,
+        45,
+        55,
+        56,
+        63,
+        70
       ],
-      "latestScore": 45,
-      "avgScore": 39.2
+      "latestScore": 70,
+      "avgScore": 55.6
     },
     "new-mexico": {
       "stateCode": "NM",
@@ -858,21 +858,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        57,
-        47,
-        48,
-        35,
-        43,
-        48,
         46,
+        50,
         35,
-        49,
-        72,
-        56,
-        63
+        38,
+        51,
+        45,
+        34,
+        54,
+        74,
+        59,
+        60,
+        60
       ],
-      "latestScore": 63,
-      "avgScore": 49.9
+      "latestScore": 60,
+      "avgScore": 50.5
     },
     "new-york": {
       "stateCode": "NY",
@@ -880,21 +880,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
+        47,
         72,
-        32,
+        57,
+        56,
         48,
-        38,
-        37,
-        35,
-        33,
-        23,
-        28,
-        32,
-        30,
-        35
+        47,
+        34,
+        43,
+        50,
+        40,
+        50,
+        43
       ],
-      "latestScore": 35,
-      "avgScore": 36.9
+      "latestScore": 43,
+      "avgScore": 48.9
     },
     "north-carolina": {
       "stateCode": "NC",
@@ -902,21 +902,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
+        32,
         10,
         10,
-        15,
-        29,
+        14,
         10,
-        30,
-        20,
-        31,
+        52,
         10,
-        66,
-        44,
+        27,
+        33,
+        12,
+        53,
         72
       ],
       "latestScore": 72,
-      "avgScore": 28.9
+      "avgScore": 27.9
     },
     "north-dakota": {
       "stateCode": "ND",
@@ -924,21 +924,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        54,
-        46,
-        48,
-        37,
-        42,
+        43,
         49,
-        45,
-        32,
+        35,
+        40,
+        50,
         46,
+        33,
+        51,
         71,
-        56,
-        65
+        58,
+        60,
+        62
       ],
-      "latestScore": 65,
-      "avgScore": 49.2
+      "latestScore": 62,
+      "avgScore": 49.8
     },
     "ohio": {
       "stateCode": "OH",
@@ -946,21 +946,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        10,
-        17,
+        29,
         18,
-        34,
+        13,
+        27,
+        35,
+        19,
+        52,
         31,
-        37,
-        53,
-        34,
-        36,
-        31,
-        44,
-        72
+        49,
+        13,
+        72,
+        68
       ],
-      "latestScore": 72,
-      "avgScore": 34.8
+      "latestScore": 68,
+      "avgScore": 35.5
     },
     "oklahoma": {
       "stateCode": "OK",
@@ -968,21 +968,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        49,
-        51,
+        45,
+        52,
         38,
-        42,
-        47,
+        41,
+        50,
         44,
         32,
-        48,
-        74,
-        59,
-        66
+        51,
+        73,
+        61,
+        63,
+        63
       ],
-      "latestScore": 66,
-      "avgScore": 50.5
+      "latestScore": 63,
+      "avgScore": 51.1
     },
     "oregon": {
       "stateCode": "OR",
@@ -990,21 +990,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        54,
-        48,
+        43,
         51,
         38,
-        42,
-        49,
-        47,
-        35,
+        41,
+        50,
         46,
-        73,
-        59,
-        66
+        35,
+        54,
+        71,
+        60,
+        63,
+        63
       ],
-      "latestScore": 66,
-      "avgScore": 50.7
+      "latestScore": 63,
+      "avgScore": 51.2
     },
     "pennsylvania": {
       "stateCode": "PA",
@@ -1012,21 +1012,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        37,
-        51,
-        61,
+        56,
+        67,
         72,
-        58,
-        51,
-        55,
-        49,
+        59,
+        61,
+        56,
+        50,
+        57,
         64,
-        66,
-        54,
-        56
+        44,
+        53,
+        54
       ],
-      "latestScore": 56,
-      "avgScore": 56.2
+      "latestScore": 54,
+      "avgScore": 57.8
     },
     "rhode-island": {
       "stateCode": "RI",
@@ -1034,21 +1034,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        56,
-        47,
-        48,
+        45,
+        50,
         35,
-        41,
-        47,
+        38,
+        49,
         44,
         32,
-        48,
-        72,
-        56,
-        63
+        51,
+        73,
+        59,
+        60,
+        60
       ],
-      "latestScore": 63,
-      "avgScore": 49.1
+      "latestScore": 60,
+      "avgScore": 49.7
     },
     "south-carolina": {
       "stateCode": "SC",
@@ -1056,21 +1056,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        54,
-        46,
-        48,
-        37,
-        44,
-        48,
-        46,
+        43,
+        49,
         35,
-        46,
+        40,
+        52,
+        45,
+        34,
+        54,
         71,
-        56,
-        65
+        58,
+        60,
+        62
       ],
-      "latestScore": 65,
-      "avgScore": 49.7
+      "latestScore": 62,
+      "avgScore": 50.2
     },
     "south-dakota": {
       "stateCode": "SD",
@@ -1078,21 +1078,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        57,
-        47,
-        50,
-        38,
-        44,
-        48,
         46,
-        33,
-        49,
-        72,
-        58,
-        66
+        50,
+        37,
+        41,
+        52,
+        45,
+        34,
+        52,
+        74,
+        59,
+        62,
+        63
       ],
-      "latestScore": 66,
-      "avgScore": 50.7
+      "latestScore": 63,
+      "avgScore": 51.2
     },
     "tennessee": {
       "stateCode": "TN",
@@ -1100,21 +1100,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        10,
-        10,
-        35,
-        10,
+        71,
         30,
         10,
-        40,
+        10,
+        10,
+        58,
         10,
         10,
         10,
-        53,
-        72
+        72,
+        64,
+        71
       ],
-      "latestScore": 72,
-      "avgScore": 25.0
+      "latestScore": 71,
+      "avgScore": 35.5
     },
     "texas": {
       "stateCode": "TX",
@@ -1122,21 +1122,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
+        68,
+        70,
+        56,
+        59,
+        55,
+        62,
+        61,
+        54,
         72,
         64,
-        68,
-        62,
-        62,
-        58,
-        62,
-        60,
-        57,
-        69,
-        71,
-        69
+        65,
+        57
       ],
-      "latestScore": 69,
-      "avgScore": 64.5
+      "latestScore": 57,
+      "avgScore": 61.9
     },
     "utah": {
       "stateCode": "UT",
@@ -1144,21 +1144,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        57,
-        47,
+        46,
         50,
-        36,
-        41,
+        37,
+        39,
         49,
-        47,
-        33,
-        49,
-        72,
-        58,
-        64
+        46,
+        35,
+        52,
+        74,
+        59,
+        62,
+        61
       ],
-      "latestScore": 64,
-      "avgScore": 50.2
+      "latestScore": 61,
+      "avgScore": 50.8
     },
     "vermont": {
       "stateCode": "VT",
@@ -1166,21 +1166,21 @@
       "geoScore": 0.0,
       "directFetched": false,
       "marketScores12W": [
-        32,
-        28,
-        29,
-        20,
+        26,
+        30,
         22,
+        21,
         27,
-        27,
-        18,
-        28,
+        26,
+        20,
+        29,
         42,
-        33,
-        35
+        34,
+        36,
+        34
       ],
-      "latestScore": 35,
-      "avgScore": 28.4
+      "latestScore": 34,
+      "avgScore": 28.9
     },
     "virginia": {
       "stateCode": "VA",
@@ -1188,21 +1188,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        33,
         10,
-        10,
-        10,
-        10,
+        15,
+        51,
         19,
-        55,
         10,
-        19,
-        38,
-        44,
-        72
+        47,
+        43,
+        30,
+        10,
+        57,
+        72,
+        56
       ],
-      "latestScore": 72,
-      "avgScore": 27.5
+      "latestScore": 56,
+      "avgScore": 35.0
     },
     "washington": {
       "stateCode": "WA",
@@ -1210,21 +1210,21 @@
       "geoScore": 33.33,
       "directFetched": true,
       "marketScores12W": [
-        10,
-        23,
+        24,
+        27,
+        29,
+        70,
         26,
+        24,
+        34,
+        27,
         10,
         10,
-        25,
-        21,
-        10,
-        10,
-        10,
-        45,
+        71,
         72
       ],
       "latestScore": 72,
-      "avgScore": 22.7
+      "avgScore": 35.3
     },
     "west-virginia": {
       "stateCode": "WV",
@@ -1232,21 +1232,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        55,
-        46,
-        50,
-        36,
-        43,
-        48,
         44,
+        49,
+        37,
+        39,
+        51,
+        45,
         32,
-        47,
-        71,
+        51,
+        72,
         58,
-        64
+        62,
+        61
       ],
-      "latestScore": 64,
-      "avgScore": 49.5
+      "latestScore": 61,
+      "avgScore": 50.1
     },
     "wisconsin": {
       "stateCode": "WI",
@@ -1254,21 +1254,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        55,
-        48,
+        44,
         51,
         38,
-        42,
-        47,
+        41,
+        50,
         44,
         32,
-        47,
-        73,
-        59,
-        66
+        51,
+        72,
+        60,
+        63,
+        63
       ],
-      "latestScore": 66,
-      "avgScore": 50.2
+      "latestScore": 63,
+      "avgScore": 50.8
     },
     "wyoming": {
       "stateCode": "WY",
@@ -1276,21 +1276,21 @@
       "geoScore": 33.33,
       "directFetched": false,
       "marketScores12W": [
-        57,
-        49,
+        46,
+        52,
+        38,
+        39,
         51,
-        36,
-        43,
-        48,
-        44,
-        34,
-        49,
+        45,
+        32,
+        53,
         74,
-        59,
-        64
+        61,
+        63,
+        61
       ],
-      "latestScore": 64,
-      "avgScore": 50.7
+      "latestScore": 61,
+      "avgScore": 51.2
     }
   }
 }
