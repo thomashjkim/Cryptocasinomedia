@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Strictly Prohibited
 - **Sweepstakes**: Restricted / High Scrutiny (S.C. Code Ann. § 16-19-10; severe anti-gambling statutes)
 - **Regulator**: South Carolina Attorney General (S.C. Code Ann. § 16-19-10 et seq.; S.C. Code Ann. § 39-5-10)
-- **Matched Press Releases in 65,037-Article Corpus**: 35
+- **Matched Press Releases in 65,041-Article Corpus**: 35
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/south-carolina/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/south-carolina/)
 

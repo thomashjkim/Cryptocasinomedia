@@ -30,7 +30,31 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (55605)
+### Articles & Coverage (55609)
+
+crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 21, 2026
+
+#### [IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game](https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/)
+
+IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune Slots brand with the launch of Wheel of Fortune...
+
+crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 21, 2026
+
+#### [Sju vikingar, en tropisk ö: Lodur Casino har premiär för exklusiva LODUR RAID-serien](https://cryptocasinomedia.com/press-releases/sju-vikingar-en-tropisk-ö-lodur-casino-har-premiär-för-exklusiva-lodur-raid-seri-2026/)
+
+Lodur Casino är stolta över att presentera The Raid of Lodur, en exklusiv live-action-äventyrsserie som väcker deras vikingainspirerade...
+
+crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 21, 2026
+
+#### [Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership](https://cryptocasinomedia.com/press-releases/scientific-games-and-loto-québec-extend-50-year-primary-scratch-game-partnership-2026/)
+
+Scientific Games and Loto-Québec have extended their longstanding primary instant scratch game partnership for two years. The agreement...
+
+crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 21, 2026
+
+#### [Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/)
+
+MarketHive, the strategic social market network for entrepreneurs, and TEXITcoin (TXC) today announced a strategic partnership. Hivecoin (HVC),...
 
 sportsbook • Source: PR Newswire / Industry Newsroom • Dec 19, 2026
 

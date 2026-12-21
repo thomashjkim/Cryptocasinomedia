@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under Rule 14)
 - **Sweepstakes**: Available (Standard promotional models under Ark. Code Ann. § 5-66-101)
 - **Regulator**: Arkansas Racing Commission (ARC) (Arkansas Constitutional Amendment 100; Rule 14)
-- **Matched Press Releases in 65,037-Article Corpus**: 70
+- **Matched Press Releases in 65,041-Article Corpus**: 70
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/arkansas/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/arkansas/)
 

@@ -11,15 +11,15 @@ DATASET 02 · REGULATORY COMPLIANCE
 
 ## US 51-State & Global Regulatory Index (2026)
 
-Regulatory signal density across 65,037 indexed articles combined with CryptoCasinoMedia's 51-jurisdiction US legal tracker.
+Regulatory signal density across 65,041 indexed articles combined with CryptoCasinoMedia's 51-jurisdiction US legal tracker.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/us-global-regulation/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/us-global-regulation/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv)
 
-### Regulatory Coverage & Mentions (65,037 Articles)
+### Regulatory Coverage & Mentions (65,041 Articles)
 
 | Jurisdiction / Framework | Article Mentions | Share of Corpus (%) |
 | --- | --- | --- |
-| US State Regulators (NJ / PA / MI / NY / etc.) | 6,039 | 9.29% |
+| US State Regulators (NJ / PA / MI / NY / etc.) | 6,040 | 9.29% |
 | Brazil / LATAM Regulation | 2,056 | 3.16% |
 | Curacao (GCB / LOK Reform) | 678 | 1.04% |
 | UK Gambling Commission (UKGC) | 540 | 0.83% |

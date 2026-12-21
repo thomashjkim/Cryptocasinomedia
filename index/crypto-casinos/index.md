@@ -15,6 +15,10 @@ Latest updates, compliance standards, and game launches in the crypto casino sec
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune Slots brand with the launch of Wheel of Fortune...](https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/)
+- [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom Sju vikingar, en tropisk ö: Lodur Casino har premiär för exklusiva LODUR RAID-serien Lodur Casino är stolta över att presentera The Raid of Lodur, en exklusiv live-action-äventyrsserie som väcker deras vikingainspirerade...](https://cryptocasinomedia.com/press-releases/sju-vikingar-en-tropisk-ö-lodur-casino-har-premiär-för-exklusiva-lodur-raid-seri-2026/)
+- [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership Scientific Games and Loto-Québec have extended their longstanding primary instant scratch game partnership for two years. The agreement...](https://cryptocasinomedia.com/press-releases/scientific-games-and-loto-québec-extend-50-year-primary-scratch-game-partnership-2026/)
+- [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange MarketHive, the strategic social market network for entrepreneurs, and TEXITcoin (TXC) today announced a strategic partnership. Hivecoin (HVC),...](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/)
 - [crypto casinos | Dec 18, 2026• PR Newswire / EDX Markets EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity EDX Markets, a digital asset technology firm that combines an institutional-only trading venue with a central clearinghouse, today announced a...](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
 - [crypto casinos | Dec 17, 2026• PR Newswire / Wiz Khalifa Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together Wiz Khalifa, the multi-platinum selling, GRAMMY and Golden Globe nominated recording artist, is expanding his creative universe with the launch...](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
 - [crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children Palmetto Publishing has released For My Child. Love, Your Doctor Mom, a new book by Mackenzie J. Gwynne, M.D. The book combines a physician...](https://cryptocasinomedia.com/press-releases/palmetto-publishing-releases-mackenzie-j-gwynne-mds-new-guided-journal-for-mothe-2026/)
@@ -32,11 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This a
 - [crypto casinos | Dec 04, 2026• PR Newswire / Industry Newsroom BARRY MANILOW ANNOUNCES NEW MAY AND JUNE 2027 DATES FOR HIS LEGENDARY LAS VEGAS RESIDENCY AT WESTGATE LAS VEGAS RESORT & CASINO The hits keep coming! Westgate Las Vegas Resort & Casino is excited to announce 12 newly added May and June 2027 performance dates for music...](https://cryptocasinomedia.com/press-releases/barry-manilow-announces-new-may-and-june-2027-dates-for-his-legendary-las-vegas-2026/)
 - [crypto casinos | Dec 03, 2026• PR Newswire / Industry Newsroom Yaamava' Resort & Casino at San Manuel continues winning momentum with top honors in 2027 Newsweek Readers' Choice Awards The only AAA Five-Diamond casino resort earns honors for Best Casino Resort: Outside Las Vegas and Best Casino Entertainment Venue Key Highlights Yaamava'...](https://cryptocasinomedia.com/press-releases/yaamava-resort-amp-casino-at-san-manuel-continues-winning-momentum-with-top-hono-2026/)
 - [crypto casinos | Dec 03, 2026• PR Newswire / Industry Newsroom Two AI Leases Worth $35 Billion Show How Far Bitcoin Miners Have Moved Blockchain News Group News Commentary - The companies that built their businesses around digital assets keep finding new ways to put their...](https://cryptocasinomedia.com/press-releases/two-ai-leases-worth-35-billion-show-how-far-bitcoin-miners-have-moved-2026/)
-- [crypto casinos | Dec 02, 2026• PR Newswire / Industry Newsroom Hard Rock International and Seminole Gaming Amplify Global Environmental Action Through Third Annual Global Sound Waves Program Hard Rock International and Seminole Gaming celebrated the third annual Global Sound Waves Program with Ocean Conservancy, bringing team...](https://cryptocasinomedia.com/press-releases/hard-rock-international-and-seminole-gaming-amplify-global-environmental-action-2026/)
-- [crypto casinos | Dec 02, 2026• PR Newswire / Industry Newsroom Resorts World Bet Puts the Casino Experience in the Palm of New Jersey Players' Hands As mobile-first entertainment continues to reshape how consumers play, Resorts World Bet today announced the launch of its new mobile app,...](https://cryptocasinomedia.com/press-releases/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026/)
-- [crypto casinos | Dec 02, 2026• PR Newswire / Industry Newsroom AI Data Center Market: The USD 133.51 Billion Opportunity Powering the Next Era of Enterprise AI Transformation| Fortune Business Insights™ According to Fortune Business Insights, the global AI data center market size stood at USD 17.73 billion in 2025 and is forecast to rise from...](https://cryptocasinomedia.com/press-releases/ai-data-center-market-the-usd-13351-billion-opportunity-powering-the-next-era-of-2026/)
-- [crypto casinos | Dec 01, 2026• PR Newswire / Industry Newsroom LAUGH FACTORY PARTNERS WITH SEMINOLE HARD ROCK HOTEL & CASINO TAMPA TO BRING WORLD-CLASS STAND-UP COMEDY TO WEST CENTRAL FLORIDA Two iconic entertainment brands are joining forces to bring world-class live stand-up comedy to West Central Florida. Laugh Factory has...](https://cryptocasinomedia.com/press-releases/laugh-factory-partners-with-seminole-hard-rock-hotel-amp-casino-tampa-to-bring-w-2026/)
-Showing page 1 of 489 (**9776**releases)
+Showing page 1 of 489 (**9780**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom
+
+#### [IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game](https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/)
+
+02
+crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom
+
+#### [Sju vikingar, en tropisk ö: Lodur Casino har premiär för exklusiva LODUR RAID-serien](https://cryptocasinomedia.com/press-releases/sju-vikingar-en-tropisk-ö-lodur-casino-har-premiär-för-exklusiva-lodur-raid-seri-2026/)
+
+03
+crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom
+
+#### [Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership](https://cryptocasinomedia.com/press-releases/scientific-games-and-loto-québec-extend-50-year-primary-scratch-game-partnership-2026/)
+
+04
+crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom
+
+#### [Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/)
+
+05
 crypto casinos | Dec 18, 2026• PR Newswire / EDX Markets
 
 #### [EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
-
-02
-crypto casinos | Dec 17, 2026• PR Newswire / Wiz Khalifa
-
-#### [Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
-
-03
-crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom
-
-#### [Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children](https://cryptocasinomedia.com/press-releases/palmetto-publishing-releases-mackenzie-j-gwynne-mds-new-guided-journal-for-mothe-2026/)
-
-04
-crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom
-
-#### [Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update](https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/)
-
-05
-crypto casinos | Dec 16, 2026• Formula Spin
-
-#### [Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win](https://cryptocasinomedia.com/press-releases/formula-spin-santa-hyper-coin-hold-to-win-2026/)

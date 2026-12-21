@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Regulated (Lawful Sports Betting Act, MCL 432.401 et seq.)
 - **Sweepstakes**: Prohibited (MGCB cease-and-desist enforcement against unlicensed dual-currency operators under MCL § 750.372)
 - **Regulator**: Michigan Gaming Control Board (MGCB) (MCL 432.301 et seq. (iGaming); MCL 432.401 et seq. (Sports); MCL § 750.372)
-- **Matched Press Releases in 65,037-Article Corpus**: 529
+- **Matched Press Releases in 65,041-Article Corpus**: 530
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/michigan/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/michigan/)
 

@@ -39,11 +39,11 @@ Decentralized finance protocols integrated with gambling mechanics, enabling on-
 
 ### Latest Coverage
 
+- [crypto-casinos — IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game](https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/)
+- [crypto-casinos — Sju vikingar, en tropisk ö: Lodur Casino har premiär för exklusiva LODUR RAID-serien](https://cryptocasinomedia.com/press-releases/sju-vikingar-en-tropisk-ö-lodur-casino-har-premiär-för-exklusiva-lodur-raid-seri-2026/)
+- [crypto-casinos — Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership](https://cryptocasinomedia.com/press-releases/scientific-games-and-loto-québec-extend-50-year-primary-scratch-game-partnership-2026/)
+- [crypto-casinos — Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/)
 - [sportsbook — RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS](https://cryptocasinomedia.com/press-releases/resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026/)
-- [payments — 3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience](https://cryptocasinomedia.com/press-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experienc-2026/)
-- [sportsbook — ACR Poker's Big Finish Features $3 Million in Guarantees](https://cryptocasinomedia.com/press-releases/acr-pokers-big-finish-features-3-million-in-guarantees-2026/)
-- [payments — Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments](https://cryptocasinomedia.com/press-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-ban-2026/)
-- [crypto-casinos — EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
 
 #### Industry Facts
 

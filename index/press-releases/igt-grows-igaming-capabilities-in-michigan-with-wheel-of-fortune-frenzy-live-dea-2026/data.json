@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/data.json",
+  "title": "IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game — CryptoCasinoMedia",
+  "description": "IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune Slots brand with the launch of Wheel of Fortune...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game",
+        "description": "IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune Slots brand with the launch of Wheel of Fortune...",
+        "datePublished": "2026-12-21T14:00:00Z",
+        "dateModified": "2026-12-21T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026.jpg?v=3",
+          "caption": "IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Industry News",
+        "keywords": "Crypto Casinos, IGT, Michigan, iGaming, Market Intelligence",
+        "articleBody": "IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune&nbsp;Slots brand with the launch of Wheel of Fortune&nbsp;Frenzy™, the first online live dealer game by IGT. Wheel of Fortune&nbsp;Frenzy melds elements from the iconic Wheel of Fortune&nbsp;Slots game franchise with live casino and production elements to create a magnetic gameplay experience. \"For 30 years, Wheel of Fortune Slots has created some of gaming's most memorable moments. With IGT Wheel of Fortune Frenzy, we're extending that experience into Michigan's live dealer segment, giving players in the region a new way to engage with an iconic brand they already love,\"&nbsp;said Gil Rotem, IGT CEO iGaming. \"We've combined the power of the Wheel of Fortune brand with immersive live dealer gameplay, helping operators deliver experiences that feel fresh, familiar and built for today's players.\" Available through leading iGaming operators in Michigan, Wheel of Fortune Frenzy is streamed live from a Michigan-based studio, where hosts spin a life-size Wheel of Fortune&nbsp;wheel and interact with players participating online in real time. \"Wheel of Fortune has always been about creating an engaging, interactive experience for fans, and we're continually looking for new ways to extend that connection beyond the television screen,\" said Suzanne Prete, President, Game Shows, Sony Pictures Television.&nbsp;\"Wheel of Fortune Frenzy marks an exciting evolution for the franchise, bringing the brand into the live dealer space for the first time and capturing the energy and excitement of the iconic game show in an entirely new way.\" Wheel of Fortune&nbsp;Frenzy is the first in a series of live dealer games planned for release by IGT. Following its Michigan debut, the game is expected to launch across other North American regulated iGaming markets. For more information on IGT, visit IGT.com,&nbsp;or follow us on LinkedIn&nbsp;and YouTube.",
+        "dateline": "LAS VEGAS, Dec. 21, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune&nbsp;Slots brand with the launch of Wheel of Fortune&nbsp;Frenzy™, the first online live dealer game by IGT. Wheel of Fortune&nbsp;Frenzy melds elements from the iconic Wheel of Fortune&nbsp;Slots game franchise with live casino and production elements to create a magnetic gameplay experience."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"For 30 years, Wheel of Fortune Slots has created some of gaming's most memorable moments. With IGT Wheel of Fortune Frenzy, we're extending that experience into Michigan's live dealer segment, giving players in the region a new way to engage with an iconic brand they already love,\"&nbsp;said Gil Rotem, IGT CEO iGaming. \"We've combined the power of the Wheel of Fortune brand with immersive live dealer gameplay, helping operators deliver experiences that feel fresh, familiar and built for today's players.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game",
+            "item": "https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-343-igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026",
+    "slug": "igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026",
+    "title": "IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game",
+    "publishedAt": "2026-12-21T14:00:00Z",
+    "modifiedAt": "2026-12-21T14:00:00Z",
+    "dateline": "LAS VEGAS, Dec. 21, 2026",
+    "company": "Industry Newsroom",
+    "sourceName": "CryptoCasinoMedia Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dealer-game-302972011.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "IGT",
+      "Michigan",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026.jpg?v=3",
+    "excerpt": "IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune Slots brand with the launch of Wheel of Fortune...",
+    "lede": "IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune&nbsp;Slots brand with the launch of Wheel of Fortune&nbsp;Frenzy™, the first online live dealer game by IGT. Wheel of Fortune&nbsp;Frenzy melds elements from the iconic Wheel of Fortune&nbsp;Slots game franchise with live casino and production elements to create a magnetic gameplay experience.",
+    "body": [
+      "IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune&nbsp;Slots brand with the launch of Wheel of Fortune&nbsp;Frenzy™, the first online live dealer game by IGT. Wheel of Fortune&nbsp;Frenzy melds elements from the iconic Wheel of Fortune&nbsp;Slots game franchise with live casino and production elements to create a magnetic gameplay experience.",
+      "\"For 30 years, Wheel of Fortune Slots has created some of gaming's most memorable moments. With IGT Wheel of Fortune Frenzy, we're extending that experience into Michigan's live dealer segment, giving players in the region a new way to engage with an iconic brand they already love,\"&nbsp;said Gil Rotem, IGT CEO iGaming. \"We've combined the power of the Wheel of Fortune brand with immersive live dealer gameplay, helping operators deliver experiences that feel fresh, familiar and built for today's players.\"",
+      "Available through leading iGaming operators in Michigan, Wheel of Fortune Frenzy is streamed live from a Michigan-based studio, where hosts spin a life-size Wheel of Fortune&nbsp;wheel and interact with players participating online in real time.",
+      "\"Wheel of Fortune has always been about creating an engaging, interactive experience for fans, and we're continually looking for new ways to extend that connection beyond the television screen,\" said Suzanne Prete, President, Game Shows, Sony Pictures Television.&nbsp;\"Wheel of Fortune Frenzy marks an exciting evolution for the franchise, bringing the brand into the live dealer space for the first time and capturing the energy and excitement of the iconic game show in an entirely new way.\"",
+      "Wheel of Fortune&nbsp;Frenzy is the first in a series of live dealer games planned for release by IGT. Following its Michigan debut, the game is expected to launch across other North American regulated iGaming markets.",
+      "For more information on IGT, visit IGT.com,&nbsp;or follow us on LinkedIn&nbsp;and YouTube."
+    ]
+  }
+}

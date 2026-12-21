@@ -3,16 +3,16 @@
   "jsonUrl": "https://cryptocasinomedia.com/datasets/data.json",
   "mdUrl": "https://cryptocasinomedia.com/datasets/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/data.csv",
-  "title": "iGaming & Crypto Casino Industry Statistics & Datasets (65,037 Articles) — CryptoCasinoMedia",
-  "description": "First-party empirical benchmarks derived from 65,037 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.",
+  "title": "iGaming & Crypto Casino Industry Statistics & Datasets (65,041 Articles) — CryptoCasinoMedia",
+  "description": "First-party empirical benchmarks derived from 65,041 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.",
   "publisher": "CryptoCasinoMedia",
-  "updatedAt": "2026-12-21T22:02:26Z",
-  "totalArticles": 65037,
+  "updatedAt": "2026-12-21T22:19:12Z",
+  "totalArticles": 65041,
   "categories": [
     {
       "category": "payments",
       "count": 23411,
-      "sharePct": 36.0
+      "sharePct": 35.99
     },
     {
       "category": "sportsbook",
@@ -21,8 +21,8 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 9776,
-      "sharePct": 15.03
+      "count": 9780,
+      "sharePct": 15.04
     },
     {
       "category": "regulation",
@@ -115,7 +115,7 @@
   "topTopics": [
     {
       "topic": "Market Intelligence",
-      "count": 32019
+      "count": 32023
     },
     {
       "topic": "Payments",
@@ -139,11 +139,11 @@
     },
     {
       "topic": "Crypto Casinos",
-      "count": 9825
+      "count": 9829
     },
     {
       "topic": "iGaming",
-      "count": 9787
+      "count": 9791
     },
     {
       "topic": "Compliance",
@@ -191,8 +191,8 @@
         "@type": "WebPage",
         "@id": "https://cryptocasinomedia.com/datasets/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/",
-        "name": "iGaming & Crypto Casino Industry Statistics & Datasets (65,037 Articles) — CryptoCasinoMedia",
-        "description": "First-party empirical benchmarks derived from 65,037 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.",
+        "name": "iGaming & Crypto Casino Industry Statistics & Datasets (65,041 Articles) — CryptoCasinoMedia",
+        "description": "First-party empirical benchmarks derived from 65,041 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -200,10 +200,10 @@
       {
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/#dataset",
-        "name": "iGaming & Crypto Casino Industry Statistics & Datasets (65,037 Articles) — CryptoCasinoMedia",
-        "description": "First-party empirical benchmarks derived from 65,037 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.",
+        "name": "iGaming & Crypto Casino Industry Statistics & Datasets (65,041 Articles) — CryptoCasinoMedia",
+        "description": "First-party empirical benchmarks derived from 65,041 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.",
         "url": "https://cryptocasinomedia.com/datasets/",
-        "dateModified": "2026-12-21T22:02:26Z",
+        "dateModified": "2026-12-21T22:19:12Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"
