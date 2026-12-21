@@ -396,6 +396,10 @@
           "value": "ai-train=yes, search=yes, ai-input=yes"
         },
         {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
           "key": "Access-Control-Allow-Origin",
           "value": "*"
         },
@@ -538,6 +542,10 @@
         {
           "key": "Content-Signal",
           "value": "ai-train=yes, search=yes, ai-input=yes"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
         },
         {
           "key": "Cache-Control",
