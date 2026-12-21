@@ -5,7 +5,7 @@
   "slug": "stake-vs-bc-game",
   "title": "Stake vs BC.Game (2026): Global Crypto Casino & Web3 Sportsbook Comparison",
   "category": "Crypto Casinos",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "answerCapsule": "Stake leads in global brand authority, sportsbook liquidity, and VIP rakeback simplicity, while BC.Game excels in multi-chain altcoin support (100+ tokens), aggressive deposit-match promotions, and community chat features. Both operate provably fair originals and thousands of third-party slots.",
   "entities": [
     "Stake",
@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Stake": "6 articles tracked",
-      "BC.Game": "65 articles tracked"
+      "Stake": "7 articles tracked",
+      "BC.Game": "66 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "stake",
-      "mentionCount": 6,
+      "mentionCount": 7,
       "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
     },
     "entityB": {
       "slug": "bc-game",
-      "mentionCount": 65,
+      "mentionCount": 66,
       "hubUrl": "https://cryptocasinomedia.com/companies/bc-game/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=stake&b=bc-game"

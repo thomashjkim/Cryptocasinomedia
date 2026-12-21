@@ -12,9 +12,9 @@
       "https://www.wikidata.org/wiki/Q5518146"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 16,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 18,
   "corpusSharePct": 0.03,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -24,11 +24,11 @@
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 11
+      "count": 12
     },
     {
       "category": "regulation",
-      "count": 4
+      "count": 5
     },
     {
       "category": "sportsbook",
@@ -38,6 +38,10 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
       "count": 1
     },
     {
@@ -53,20 +57,16 @@
       "count": 2
     },
     {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
       "quarter": "2020-Q4",
       "count": 1
     },
     {
       "quarter": "2020-Q3",
       "count": 3
-    },
-    {
-      "quarter": "2020-Q2",
-      "count": 3
-    },
-    {
-      "quarter": "2020-Q1",
-      "count": 1
     }
   ],
   "topSources": [
@@ -75,22 +75,22 @@
       "count": 11
     },
     {
-      "source": "iGaming Business",
-      "count": 3
+      "source": "CasinoBeats",
+      "count": 4
     },
     {
-      "source": "CasinoBeats",
-      "count": 2
+      "source": "iGaming Business",
+      "count": 3
     }
   ],
   "faq": [
     {
       "question": "How frequently is Galaxy Entertainment covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Galaxy Entertainment across its 60,026-article corpus (0.03% share), spanning 2020-02-27 through 2026-07-30."
+      "answer": "CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Galaxy Entertainment across its 65,037-article corpus (0.03% share), spanning 2020-02-27 through 2026-07-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Galaxy Entertainment?",
-      "answer": "Across indexed coverage, Galaxy Entertainment (Macau Casino & Hospitality Group) appears most heavily in crypto-casinos (11), regulation (4), sportsbook (1)."
+      "answer": "Across indexed coverage, Galaxy Entertainment (Macau Casino & Hospitality Group) appears most heavily in crypto-casinos (12), regulation (5), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Galaxy Entertainment?",
@@ -107,6 +107,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/francis-lui-leads-galaxy-macau-into-parallel-universe-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/francis-lui-leads-galaxy-macau-into-parallel-universe-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/francis-lui-leads-galaxy-macau-into-parallel-universe-2026/index.md"
+    },
+    {
+      "title": "Macao Casino Operator Galaxy Net Revenues up 11% in Q1 Earnings, SJM Down 21%",
+      "slug": "macao-casino-operator-galaxy-net-revenues-up-11-in-q1-earnings-sjm-down-21-2026",
+      "publishedAt": "2026-05-13T14:18:59Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/macao-casino-operator-galaxy-net-revenues-up-11-in-q1-earnings-sjm-down-21-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/macao-casino-operator-galaxy-net-revenues-up-11-in-q1-earnings-sjm-down-21-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/macao-casino-operator-galaxy-net-revenues-up-11-in-q1-earnings-sjm-down-21-2026/index.md"
     },
     {
       "title": "Macau gaming operators announce satellite casino closures",
@@ -177,6 +187,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/francis-lui-replaces-late-father-as-galaxy-entertainment-chair-2024/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/francis-lui-replaces-late-father-as-galaxy-entertainment-chair-2024/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/francis-lui-replaces-late-father-as-galaxy-entertainment-chair-2024/index.md"
+    },
+    {
+      "title": "Galaxy Entertainment Group revenue climbs in Q2 and H1 2024",
+      "slug": "galaxy-entertainment-group-revenue-climbs-in-q2-and-h1-2024",
+      "publishedAt": "2024-08-16T13:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-entertainment-group-revenue-climbs-in-q2-and-h1-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-entertainment-group-revenue-climbs-in-q2-and-h1-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-entertainment-group-revenue-climbs-in-q2-and-h1-2024/index.md"
     },
     {
       "title": "Galaxy Entertainment Group Q3 revenue down 88% year-on-year",

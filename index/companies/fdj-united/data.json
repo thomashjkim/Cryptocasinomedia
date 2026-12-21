@@ -12,37 +12,37 @@
       "https://www.wikidata.org/wiki/Q18150645"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 87,
-  "corpusSharePct": 0.14,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 95,
+  "corpusSharePct": 0.15,
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2014-10-06",
-    "latest": "2026-10-23"
+    "latest": "2026-11-17"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 51
+      "count": 52
     },
     {
       "category": "regulation",
-      "count": 19
+      "count": 23
     },
     {
       "category": "crypto-casinos",
-      "count": 14
+      "count": 15
     },
     {
       "category": "payments",
-      "count": 3
+      "count": 5
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 6
+      "count": 7
     },
     {
       "quarter": "2026-Q3",
@@ -87,29 +87,39 @@
       "count": 11
     },
     {
-      "source": "Focus Gaming News",
-      "count": 5
+      "source": "CasinoBeats",
+      "count": 10
     },
     {
-      "source": "CasinoBeats",
-      "count": 2
+      "source": "Focus Gaming News",
+      "count": 5
     }
   ],
   "faq": [
     {
       "question": "How frequently is FDJ UNITED covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 87 unique news articles and press releases mentioning FDJ UNITED across its 60,026-article corpus (0.14% share), spanning 2014-10-06 through 2026-10-23."
+      "answer": "CryptoCasinoMedia tracks 95 unique news articles and press releases mentioning FDJ UNITED across its 65,037-article corpus (0.15% share), spanning 2014-10-06 through 2026-11-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with FDJ UNITED?",
-      "answer": "Across indexed coverage, FDJ UNITED (European Lottery & Online Gaming Group) appears most heavily in sportsbook (51), regulation (19), crypto-casinos (14)."
+      "answer": "Across indexed coverage, FDJ UNITED (European Lottery & Online Gaming Group) appears most heavily in sportsbook (52), regulation (23), crypto-casinos (15)."
     },
     {
       "question": "What is the latest indexed announcement involving FDJ UNITED?",
-      "answer": "The most recent indexed release (2026-10-23) is \"FDJ United cuts 2026 targets again as Q3 revenue falls 8.1%\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-17) is \"FDJ United takes Meta to court over fake casino ads using its brands\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "FDJ United takes Meta to court over fake casino ads using its brands",
+      "slug": "fdj-united-takes-meta-to-court-over-fake-casino-ads-using-its-brands-2026",
+      "publishedAt": "2026-11-17T10:13:32Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/fdj-united-takes-meta-to-court-over-fake-casino-ads-using-its-brands-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdj-united-takes-meta-to-court-over-fake-casino-ads-using-its-brands-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fdj-united-takes-meta-to-court-over-fake-casino-ads-using-its-brands-2026/index.md"
+    },
     {
       "title": "FDJ United cuts 2026 targets again as Q3 revenue falls 8.1%",
       "slug": "fdj-united-cuts-2026-targets-again-as-q3-revenue-falls-81-2026",
@@ -299,16 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/fdj-united-latest-victim-of-european-gambling-tax-hikes-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdj-united-latest-victim-of-european-gambling-tax-hikes-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/fdj-united-latest-victim-of-european-gambling-tax-hikes-2026/index.md"
-    },
-    {
-      "title": "FDJ’s €50m Tax Hit: Can Kindred Integration Steady the Ship?",
-      "slug": "fdjs-50m-tax-hit-can-kindred-integration-steady-the-ship-2026",
-      "publishedAt": "2026-02-23T14:30:00Z",
-      "category": "sportsbook",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/fdjs-50m-tax-hit-can-kindred-integration-steady-the-ship-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdjs-50m-tax-hit-can-kindred-integration-steady-the-ship-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/fdjs-50m-tax-hit-can-kindred-integration-steady-the-ship-2026/index.md"
     }
   ]
 }

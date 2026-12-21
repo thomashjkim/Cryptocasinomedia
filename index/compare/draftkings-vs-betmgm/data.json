@@ -5,7 +5,7 @@
   "slug": "draftkings-vs-betmgm",
   "title": "DraftKings vs BetMGM (2026): Digital-First vs Resort-Backed iGaming",
   "category": "Sportsbook",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "answerCapsule": "DraftKings operates as a pure-play digital leader with high-velocity mobile UX, fantasy-to-sportsbook acquisition, and top-tier iGaming volume, while BetMGM pairs Entain's global gaming platform with MGM Resorts' physical casino footprint to capture high-LTV VIP casino players.",
   "entities": [
     "DraftKings",
@@ -34,19 +34,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "DraftKings": "363 articles tracked",
-      "BetMGM": "162 articles tracked"
+      "DraftKings": "442 articles tracked",
+      "BetMGM": "196 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "draftkings",
-      "mentionCount": 363,
+      "mentionCount": 442,
       "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
     },
     "entityB": {
       "slug": "betmgm",
-      "mentionCount": 162,
+      "mentionCount": 196,
       "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=draftkings&b=betmgm"

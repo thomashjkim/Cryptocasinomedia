@@ -4,43 +4,43 @@
   "mdUrl": "https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv",
   "title": "US 51-State Sweepstakes Casino Legal & Enforcement Matrix (2026) — CryptoCasinoMedia",
-  "description": "State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 60,037 indexed articles.",
-  "updatedAt": "2026-12-20T19:23:53Z",
-  "totalArticles": 60037,
+  "description": "State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 65,037 indexed articles.",
+  "updatedAt": "2026-12-21T16:39:50Z",
+  "totalArticles": 65037,
   "sweepstakesSignals": [
     {
       "signal": "Sweepstakes Casino / Social Casino",
-      "mentions": 337,
-      "sharePct": 0.56
+      "mentions": 419,
+      "sharePct": 0.64
     },
     {
       "signal": "Cease & Desist / AG Enforcement",
-      "mentions": 64,
-      "sharePct": 0.11
+      "mentions": 78,
+      "sharePct": 0.12
     },
     {
       "signal": "Sweepstakes Ban Legislation",
-      "mentions": 167,
-      "sharePct": 0.28
+      "mentions": 216,
+      "sharePct": 0.33
     },
     {
       "signal": "VGW / Chumba / Luckyland",
-      "mentions": 56,
-      "sharePct": 0.09
+      "mentions": 73,
+      "sharePct": 0.11
     },
     {
       "signal": "Stake.us",
-      "mentions": 16,
+      "mentions": 21,
       "sharePct": 0.03
     },
     {
       "signal": "High 5 / McLuck / Pulsz",
-      "mentions": 5,
+      "mentions": 7,
       "sharePct": 0.01
     },
     {
       "signal": "SPGA / Industry Coalition",
-      "mentions": 11,
+      "mentions": 12,
       "sharePct": 0.02
     }
   ],
@@ -472,7 +472,7 @@
         "@id": "https://cryptocasinomedia.com/datasets/sweepstakes-casinos/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/sweepstakes-casinos/",
         "name": "US 51-State Sweepstakes Casino Legal & Enforcement Matrix (2026) — CryptoCasinoMedia",
-        "description": "State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 60,037 indexed articles.",
+        "description": "State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 65,037 indexed articles.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -481,9 +481,9 @@
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/sweepstakes-casinos/#dataset",
         "name": "US 51-State Sweepstakes Casino Legal & Enforcement Matrix (2026) — CryptoCasinoMedia",
-        "description": "State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 60,037 indexed articles.",
+        "description": "State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 65,037 indexed articles.",
         "url": "https://cryptocasinomedia.com/datasets/sweepstakes-casinos/",
-        "dateModified": "2026-12-20T19:23:53Z",
+        "dateModified": "2026-12-21T16:39:50Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

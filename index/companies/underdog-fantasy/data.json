@@ -10,22 +10,30 @@
     "officialUrl": "https://underdogfantasy.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 5,
-  "corpusSharePct": 0.01,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 10,
+  "corpusSharePct": 0.02,
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2025-03-17",
-    "latest": "2025-07-17"
+    "latest": "2026-07-20"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 5
+      "count": 10
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
     {
       "quarter": "2025-Q3",
       "count": 3
@@ -42,7 +50,7 @@
   "topSources": [
     {
       "source": "CasinoBeats",
-      "count": 4
+      "count": 9
     },
     {
       "source": "iGaming Business",
@@ -52,18 +60,68 @@
   "faq": [
     {
       "question": "How frequently is Underdog covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Underdog across its 60,026-article corpus (0.01% share), spanning 2025-03-17 through 2025-07-17."
+      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Underdog across its 65,037-article corpus (0.02% share), spanning 2025-03-17 through 2026-07-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Underdog?",
-      "answer": "Across indexed coverage, Underdog (US Fantasy Sports & Sportsbook Operator) appears most heavily in sportsbook (5)."
+      "answer": "Across indexed coverage, Underdog (US Fantasy Sports & Sportsbook Operator) appears most heavily in sportsbook (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Underdog?",
-      "answer": "The most recent indexed release (2025-07-17) is \"Underdog Fantasy Shifts to Peer-to-Peer Format in California Following AG Opinion on DFS\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-07-20) is \"Underdog Sports Launches Prediction Market on CFTC-Regulated Exchange\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Underdog Sports Launches Prediction Market on CFTC-Regulated Exchange",
+      "slug": "underdog-sports-launches-prediction-market-on-cftc-regulated-exchange-2026",
+      "publishedAt": "2026-07-20T14:13:54Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/underdog-sports-launches-prediction-market-on-cftc-regulated-exchange-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/underdog-sports-launches-prediction-market-on-cftc-regulated-exchange-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/underdog-sports-launches-prediction-market-on-cftc-regulated-exchange-2026/index.md"
+    },
+    {
+      "title": "Arizona Moves to Revoke Underdog’s DFS License Over Crypto.com Prediction Markets",
+      "slug": "arizona-moves-to-revoke-underdogs-dfs-license-over-cryptocom-prediction-market-2025",
+      "publishedAt": "2025-12-15T14:20:17Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/arizona-moves-to-revoke-underdogs-dfs-license-over-cryptocom-prediction-market-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arizona-moves-to-revoke-underdogs-dfs-license-over-cryptocom-prediction-market-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arizona-moves-to-revoke-underdogs-dfs-license-over-cryptocom-prediction-market-2025/index.md"
+    },
+    {
+      "title": "Missouri Launches Sports Betting With Eight Sportsbooks Now Live Today",
+      "slug": "missouri-launches-sports-betting-with-eight-sportsbooks-now-live-today-2025",
+      "publishedAt": "2025-12-01T15:57:53Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/missouri-launches-sports-betting-with-eight-sportsbooks-now-live-today-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/missouri-launches-sports-betting-with-eight-sportsbooks-now-live-today-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/missouri-launches-sports-betting-with-eight-sportsbooks-now-live-today-2025/index.md"
+    },
+    {
+      "title": "Underdog Plans to Offload Risk at Prediction Market Platforms Including Kalshi & Crypto.com",
+      "slug": "underdog-plans-to-offload-risk-at-prediction-market-platforms-including-kalshi-2025",
+      "publishedAt": "2025-10-21T13:18:32Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/underdog-plans-to-offload-risk-at-prediction-market-platforms-including-kalshi-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/underdog-plans-to-offload-risk-at-prediction-market-platforms-including-kalshi-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/underdog-plans-to-offload-risk-at-prediction-market-platforms-including-kalshi-2025/index.md"
+    },
+    {
+      "title": "Underdog Named 3rd Best Startup in US as it Expands into Prediction Markets",
+      "slug": "underdog-named-3rd-best-startup-in-us-as-it-expands-into-prediction-markets-2025",
+      "publishedAt": "2025-10-17T11:55:35Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/underdog-named-3rd-best-startup-in-us-as-it-expands-into-prediction-markets-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/underdog-named-3rd-best-startup-in-us-as-it-expands-into-prediction-markets-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/underdog-named-3rd-best-startup-in-us-as-it-expands-into-prediction-markets-2025/index.md"
+    },
     {
       "title": "Underdog Fantasy Shifts to Peer-to-Peer Format in California Following AG Opinion on DFS",
       "slug": "underdog-fantasy-shifts-to-peer-to-peer-format-in-california-following-ag-opin-2025",

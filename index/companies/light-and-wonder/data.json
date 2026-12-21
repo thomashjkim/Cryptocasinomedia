@@ -12,10 +12,10 @@
       "https://www.wikidata.org/wiki/Q7433752"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 112,
-  "corpusSharePct": 0.19,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 138,
+  "corpusSharePct": 0.21,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2022-12-02",
@@ -24,23 +24,23 @@
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 62
+      "count": 71
     },
     {
       "category": "regulation",
-      "count": 30
+      "count": 41
     },
     {
       "category": "payments",
-      "count": 9
+      "count": 13
     },
     {
       "category": "sportsbook",
-      "count": 8
+      "count": 9
     },
     {
       "category": "sweepstakes",
-      "count": 3
+      "count": 4
     }
   ],
   "quarterlyVelocity": [
@@ -50,19 +50,19 @@
     },
     {
       "quarter": "2026-Q3",
-      "count": 12
-    },
-    {
-      "quarter": "2026-Q2",
-      "count": 15
-    },
-    {
-      "quarter": "2026-Q1",
       "count": 13
     },
     {
+      "quarter": "2026-Q2",
+      "count": 16
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 15
+    },
+    {
       "quarter": "2025-Q4",
-      "count": 4
+      "count": 16
     },
     {
       "quarter": "2025-Q3",
@@ -80,7 +80,11 @@
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 48
+      "count": 54
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 35
     },
     {
       "source": "Gambling Insider",
@@ -91,10 +95,6 @@
       "count": 20
     },
     {
-      "source": "CasinoBeats",
-      "count": 15
-    },
-    {
       "source": "Focus Gaming News",
       "count": 6
     }
@@ -102,11 +102,11 @@
   "faq": [
     {
       "question": "How frequently is Light & Wonder covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 112 unique news articles and press releases mentioning Light & Wonder across its 60,026-article corpus (0.19% share), spanning 2022-12-02 through 2026-11-11."
+      "answer": "CryptoCasinoMedia tracks 138 unique news articles and press releases mentioning Light & Wonder across its 65,037-article corpus (0.21% share), spanning 2022-12-02 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Light & Wonder?",
-      "answer": "Across indexed coverage, Light & Wonder (Cross-Platform Gaming & iGaming Supplier) appears most heavily in crypto-casinos (62), regulation (30), payments (9)."
+      "answer": "Across indexed coverage, Light & Wonder (Cross-Platform Gaming & iGaming Supplier) appears most heavily in crypto-casinos (71), regulation (41), payments (13)."
     },
     {
       "question": "What is the latest indexed announcement involving Light & Wonder?",
@@ -285,6 +285,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/more-to-the-story-than-sciplay-miss-for-light-wonder-analyst-says-2026/index.md"
     },
     {
+      "title": "Target Payment Platforms to Defeat Prediction Markets, Says Light & Wonder Exec Glaser",
+      "slug": "target-payment-platforms-to-defeat-prediction-markets-says-light-wonder-exec-g-2026",
+      "publishedAt": "2026-07-16T13:18:25Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/target-payment-platforms-to-defeat-prediction-markets-says-light-wonder-exec-g-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/target-payment-platforms-to-defeat-prediction-markets-says-light-wonder-exec-g-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/target-payment-platforms-to-defeat-prediction-markets-says-light-wonder-exec-g-2026/index.md"
+    },
+    {
       "title": "Light & Wonder market share steady, SciPlay declines",
       "slug": "light-wonder-market-share-steady-sciplay-declines-2026",
       "publishedAt": "2026-07-10T15:31:13Z",
@@ -303,16 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/webinar-allies-play-an-essential-role-in-making-lgbtq-employees-feel-safe-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/webinar-allies-play-an-essential-role-in-making-lgbtq-employees-feel-safe-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/webinar-allies-play-an-essential-role-in-making-lgbtq-employees-feel-safe-2026/index.md"
-    },
-    {
-      "title": "Nevada: Peppermill Resort Spa Casino to host debut of Light & Wonder’s Hot Trio Fiesta Caliente",
-      "slug": "nevada-peppermill-resort-spa-casino-to-host-debut-of-light-wonders-hot-trio-fi-2026",
-      "publishedAt": "2026-06-18T18:28:51Z",
-      "category": "crypto-casinos",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/nevada-peppermill-resort-spa-casino-to-host-debut-of-light-wonders-hot-trio-fi-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-peppermill-resort-spa-casino-to-host-debut-of-light-wonders-hot-trio-fi-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-peppermill-resort-spa-casino-to-host-debut-of-light-wonders-hot-trio-fi-2026/index.md"
     }
   ]
 }

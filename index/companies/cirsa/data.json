@@ -12,19 +12,19 @@
       "https://www.wikidata.org/wiki/Q5737422"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 60,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 63,
   "corpusSharePct": 0.1,
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2015-04-15",
-    "latest": "2026-11-05"
+    "latest": "2026-11-25"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 25
+      "count": 27
     },
     {
       "category": "crypto-casinos",
@@ -32,7 +32,7 @@
     },
     {
       "category": "regulation",
-      "count": 10
+      "count": 11
     },
     {
       "category": "payments",
@@ -42,7 +42,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 8
+      "count": 9
     },
     {
       "quarter": "2026-Q3",
@@ -54,7 +54,7 @@
     },
     {
       "quarter": "2026-Q1",
-      "count": 4
+      "count": 5
     },
     {
       "quarter": "2025-Q4",
@@ -83,12 +83,12 @@
       "count": 13
     },
     {
-      "source": "Focus Gaming News",
+      "source": "CasinoBeats",
       "count": 6
     },
     {
-      "source": "CasinoBeats",
-      "count": 3
+      "source": "Focus Gaming News",
+      "count": 6
     },
     {
       "source": "Gambling Insider",
@@ -98,18 +98,28 @@
   "faq": [
     {
       "question": "How frequently is CIRSA covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning CIRSA across its 60,026-article corpus (0.1% share), spanning 2015-04-15 through 2026-11-05."
+      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning CIRSA across its 65,037-article corpus (0.1% share), spanning 2015-04-15 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with CIRSA?",
-      "answer": "Across indexed coverage, CIRSA (Spain, Italy & LatAm Gaming Operator) appears most heavily in sportsbook (25), crypto-casinos (22), regulation (10)."
+      "answer": "Across indexed coverage, CIRSA (Spain, Italy & LatAm Gaming Operator) appears most heavily in sportsbook (27), crypto-casinos (22), regulation (11)."
     },
     {
       "question": "What is the latest indexed announcement involving CIRSA?",
-      "answer": "The most recent indexed release (2026-11-05) is \"Cirsa targets upper end of 2026 guidance as Lottomatica merger advances\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"Lottomatica investors back CIRSA merger with 99.99% of votes, leaving CIRSA’s vote last\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Lottomatica investors back CIRSA merger with 99.99% of votes, leaving CIRSA’s vote last",
+      "slug": "lottomatica-investors-back-cirsa-merger-with-9999-of-votes-leaving-cirsas-vote-2026",
+      "publishedAt": "2026-11-25T07:18:24Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/lottomatica-investors-back-cirsa-merger-with-9999-of-votes-leaving-cirsas-vote-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lottomatica-investors-back-cirsa-merger-with-9999-of-votes-leaving-cirsas-vote-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lottomatica-investors-back-cirsa-merger-with-9999-of-votes-leaving-cirsas-vote-2026/index.md"
+    },
     {
       "title": "Cirsa targets upper end of 2026 guidance as Lottomatica merger advances",
       "slug": "cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026",
@@ -299,16 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/cirsa-enters-paraguay-gaming-market-with-slots-del-sol-acquisition-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/cirsa-enters-paraguay-gaming-market-with-slots-del-sol-acquisition-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/cirsa-enters-paraguay-gaming-market-with-slots-del-sol-acquisition-2026/index.md"
-    },
-    {
-      "title": "CIRSA makes Paraguay its seventh Latam market with Slots del Sol acquisition",
-      "slug": "cirsa-makes-paraguay-its-seventh-latam-market-with-slots-del-sol-acquisition-2026",
-      "publishedAt": "2026-07-14T12:06:53Z",
-      "category": "regulation",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/cirsa-makes-paraguay-its-seventh-latam-market-with-slots-del-sol-acquisition-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cirsa-makes-paraguay-its-seventh-latam-market-with-slots-del-sol-acquisition-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cirsa-makes-paraguay-its-seventh-latam-market-with-slots-del-sol-acquisition-2026/index.md"
     }
   ]
 }

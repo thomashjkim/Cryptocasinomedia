@@ -5,7 +5,7 @@
   "slug": "prizepicks-vs-underdog",
   "title": "PrizePicks vs Underdog (2026): U.S. Daily Fantasy & Pick'em Market Comparison",
   "category": "Sportsbook & DFS",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "answerCapsule": "PrizePicks is the largest U.S. pick'em daily fantasy operator by volume and mainstream brand reach, pivoting smoothly to peer-to-peer Arena contests in restricted states. Underdog combines pick'em contests with market-leading Best Ball season-long drafts (Best Ball Mania) and an expanding regulated sportsbook footprint.",
   "entities": [
     "PrizePicks",
@@ -34,19 +34,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "PrizePicks": "31 articles tracked",
-      "Underdog": "5 articles tracked"
+      "PrizePicks": "37 articles tracked",
+      "Underdog": "10 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "prizepicks",
-      "mentionCount": 31,
+      "mentionCount": 37,
       "hubUrl": "https://cryptocasinomedia.com/companies/prizepicks/"
     },
     "entityB": {
       "slug": "underdog-fantasy",
-      "mentionCount": 5,
+      "mentionCount": 10,
       "hubUrl": "https://cryptocasinomedia.com/companies/underdog-fantasy/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=prizepicks&b=underdog-fantasy"

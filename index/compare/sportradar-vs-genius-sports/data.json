@@ -5,7 +5,7 @@
   "slug": "sportradar-vs-genius-sports",
   "title": "Sportradar vs Genius Sports (2026): Official Sports Betting Data & Integrity",
   "category": "Sports Data B2B",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "answerCapsule": "Sportradar (NASDAQ: SRAD) is the larger, profitable global sports data leader holding exclusive betting data rights for the NBA, NHL, MLB, UEFA, and ATP, while Genius Sports (NYSE: GENI) holds exclusive NFL official data and English Premier League tracking rights with a strong focus on computer-vision BetVision streaming.",
   "entities": [
     "Sportradar",
@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Sportradar": "338 articles tracked",
-      "Genius Sports": "138 articles tracked"
+      "Sportradar": "343 articles tracked",
+      "Genius Sports": "142 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "sportradar",
-      "mentionCount": 338,
+      "mentionCount": 343,
       "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
     },
     "entityB": {
       "slug": "genius-sports",
-      "mentionCount": 138,
+      "mentionCount": 142,
       "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=sportradar&b=genius-sports"

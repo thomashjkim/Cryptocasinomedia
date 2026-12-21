@@ -12,45 +12,45 @@
       "https://www.wikidata.org/wiki/Q28740748"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 176,
-  "corpusSharePct": 0.29,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 200,
+  "corpusSharePct": 0.31,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2014-02-10",
-    "latest": "2026-10-23"
+    "latest": "2026-11-19"
   },
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 64
+      "count": 74
     },
     {
       "category": "regulation",
-      "count": 59
+      "count": 65
     },
     {
       "category": "sportsbook",
-      "count": 43
+      "count": 47
     },
     {
       "category": "payments",
-      "count": 7
+      "count": 10
     },
     {
       "category": "sweepstakes",
-      "count": 3
+      "count": 4
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 5
+      "count": 6
     },
     {
       "quarter": "2026-Q3",
-      "count": 23
+      "count": 24
     },
     {
       "quarter": "2026-Q2",
@@ -58,11 +58,11 @@
     },
     {
       "quarter": "2026-Q1",
-      "count": 9
+      "count": 10
     },
     {
       "quarter": "2025-Q4",
-      "count": 14
+      "count": 20
     },
     {
       "quarter": "2025-Q3",
@@ -80,7 +80,7 @@
   "topSources": [
     {
       "source": "CasinoBeats",
-      "count": 41
+      "count": 65
     },
     {
       "source": "SBC News",
@@ -102,18 +102,28 @@
   "faq": [
     {
       "question": "How frequently is Evolution covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 176 unique news articles and press releases mentioning Evolution across its 60,026-article corpus (0.29% share), spanning 2014-02-10 through 2026-10-23."
+      "answer": "CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Evolution across its 65,037-article corpus (0.31% share), spanning 2014-02-10 through 2026-11-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Evolution?",
-      "answer": "Across indexed coverage, Evolution (Live Casino & iGaming B2B Supplier) appears most heavily in crypto-casinos (64), regulation (59), sportsbook (43)."
+      "answer": "Across indexed coverage, Evolution (Live Casino & iGaming B2B Supplier) appears most heavily in crypto-casinos (74), regulation (65), sportsbook (47)."
     },
     {
       "question": "What is the latest indexed announcement involving Evolution?",
-      "answer": "The most recent indexed release (2026-10-23) is \"Evolution’s steady Q3 performance fails to excite CEO\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-19) is \"Evolution settles with Calcagni & Kanefsky, leaving Black Cube alone in New Jersey case\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Evolution settles with Calcagni & Kanefsky, leaving Black Cube alone in New Jersey case",
+      "slug": "evolution-settles-with-calcagni-kanefsky-leaving-black-cube-alone-in-new-jerse-2026",
+      "publishedAt": "2026-11-19T08:53:47Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/evolution-settles-with-calcagni-kanefsky-leaving-black-cube-alone-in-new-jerse-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evolution-settles-with-calcagni-kanefsky-leaving-black-cube-alone-in-new-jerse-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evolution-settles-with-calcagni-kanefsky-leaving-black-cube-alone-in-new-jerse-2026/index.md"
+    },
     {
       "title": "Evolution’s steady Q3 performance fails to excite CEO",
       "slug": "evolutions-steady-q3-performance-fails-to-excite-ceo-2026",
@@ -303,16 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-valentina-bagniya-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-valentina-bagniya-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-valentina-bagniya-2026/index.md"
-    },
-    {
-      "title": "Kenneth Dart investments could have big implications for Evolution and Flutter",
-      "slug": "kenneth-dart-investments-could-have-big-implications-for-evolution-and-flutter-2026",
-      "publishedAt": "2026-07-28T11:13:14Z",
-      "category": "regulation",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/kenneth-dart-investments-could-have-big-implications-for-evolution-and-flutter-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kenneth-dart-investments-could-have-big-implications-for-evolution-and-flutter-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kenneth-dart-investments-could-have-big-implications-for-evolution-and-flutter-2026/index.md"
     }
   ]
 }

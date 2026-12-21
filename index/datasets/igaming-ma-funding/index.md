@@ -1,26 +1,16 @@
-# iGaming & Crypto Casino M&A, Funding & Partnerships Index (2026) — CryptoCasinoMedia
+# iGaming & Crypto Casino M&A & Funding Index (2026)
 
-- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.csv
+- **Sample Size**: 65,037 indexed B2B articles (updated 2026-12-21T16:39:50Z)
 
-> Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 60,037 indexed articles.
-
-DATASET 08 · CORPORATE DEAL FLOW
-
-## iGaming & Crypto Casino M&A & Funding Index (2026)
-
-Commercial announcement frequency across M&A, venture funding, earnings, IPOs, and B2B partnerships in 60,037 indexed articles.
-
-[JSON (data.json)](https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/igaming-ma-funding/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.csv)
-
-| Deal / Corporate Event Category | Article Mentions | Corpus Share (%) |
+| Deal Category | Mentions | Share (%) |
 | --- | --- | --- |
-| B2B Partnerships & Content Integrations | 6,496 | 10.82% |
-| Financial Results / Quarterly Earnings | 3,581 | 5.96% |
-| Acquisitions & Mergers (M&A) | 1,408 | 2.35% |
-| Sponsorships & Brand Deals | 1,050 | 1.75% |
-| IPOs, Listings & Debt Refinancing | 856 | 1.43% |
-| Funding Rounds & Venture Capital | 356 | 0.59% |
-| Market Entry & Licensing Approvals | 312 | 0.52% |
+| B2B Partnerships & Content Integrations | 6839 | 10.52% |
+| Financial Results / Quarterly Earnings | 3850 | 5.92% |
+| Acquisitions & Mergers (M&A) | 1481 | 2.28% |
+| Sponsorships & Brand Deals | 1093 | 1.68% |
+| IPOs, Listings & Debt Refinancing | 953 | 1.47% |
+| Funding Rounds & Venture Capital | 365 | 0.56% |
+| Market Entry & Licensing Approvals | 330 | 0.51% |

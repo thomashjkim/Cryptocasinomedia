@@ -12,19 +12,19 @@
       "https://www.wikidata.org/wiki/Q3325243"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 149,
-  "corpusSharePct": 0.25,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 151,
+  "corpusSharePct": 0.23,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2017-09-21",
-    "latest": "2026-03-20"
+    "latest": "2026-11-05"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 126
+      "count": 128
     },
     {
       "category": "sportsbook",
@@ -40,6 +40,10 @@
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
     {
       "quarter": "2026-Q1",
       "count": 2
@@ -67,10 +71,6 @@
     {
       "quarter": "2022-Q2",
       "count": 7
-    },
-    {
-      "quarter": "2022-Q1",
-      "count": 6
     }
   ],
   "topSources": [
@@ -84,7 +84,7 @@
     },
     {
       "source": "ZyCrypto",
-      "count": 3
+      "count": 5
     },
     {
       "source": "Focus Gaming News",
@@ -94,18 +94,38 @@
   "faq": [
     {
       "question": "How frequently is Litecoin (LTC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 149 unique news articles and press releases mentioning Litecoin (LTC) across its 60,026-article corpus (0.25% share), spanning 2017-09-21 through 2026-03-20."
+      "answer": "CryptoCasinoMedia tracks 151 unique news articles and press releases mentioning Litecoin (LTC) across its 65,037-article corpus (0.23% share), spanning 2017-09-21 through 2026-11-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Litecoin (LTC)?",
-      "answer": "Across indexed coverage, Litecoin (LTC) (Fast Low-Fee Crypto Casino Payment Rail) appears most heavily in payments (126), sportsbook (20), crypto-casinos (2)."
+      "answer": "Across indexed coverage, Litecoin (LTC) (Fast Low-Fee Crypto Casino Payment Rail) appears most heavily in payments (128), sportsbook (20), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Litecoin (LTC)?",
-      "answer": "The most recent indexed release (2026-03-20) is \"Litecoin Founder Regrets Selling Bitcoin at $1,000 as BTC Displaces Gold’s Safe Haven Status\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-05) is \"Litecoin Takes Savage Swipe at XRP With Controversial Post That Has Crypto Community Talking— Here’s What Happened\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Litecoin Takes Savage Swipe at XRP With Controversial Post That Has Crypto Community Talking— Here’s What Happened",
+      "slug": "litecoin-takes-savage-swipe-at-xrp-with-controversial-post-that-has-crypto-com-2026",
+      "publishedAt": "2026-11-05T21:39:45Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/litecoin-takes-savage-swipe-at-xrp-with-controversial-post-that-has-crypto-com-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/litecoin-takes-savage-swipe-at-xrp-with-controversial-post-that-has-crypto-com-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/litecoin-takes-savage-swipe-at-xrp-with-controversial-post-that-has-crypto-com-2026/index.md"
+    },
+    {
+      "title": "ASICID Unveils Its Next Generation of Crypto Miners",
+      "slug": "asicid-unveils-its-next-generation-of-crypto-miners-2026",
+      "publishedAt": "2026-10-06T15:40:45Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/asicid-unveils-its-next-generation-of-crypto-miners-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/asicid-unveils-its-next-generation-of-crypto-miners-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/asicid-unveils-its-next-generation-of-crypto-miners-2026/index.md"
+    },
     {
       "title": "Litecoin Founder Regrets Selling Bitcoin at $1,000 as BTC Displaces Gold’s Safe Haven Status",
       "slug": "litecoin-founder-regrets-selling-bitcoin-at-1000-as-btc-displaces-golds-safe-h-2026",
@@ -285,26 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/crypto-markets-lost-50b-in-2-days-as-btc-slumped-towards-20k-market-watch-2022/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-markets-lost-50b-in-2-days-as-btc-slumped-towards-20k-market-watch-2022/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-markets-lost-50b-in-2-days-as-btc-slumped-towards-20k-market-watch-2022/index.md"
-    },
-    {
-      "title": "Litecoin MimbleWimble Delisted by Several Exchanges for Being Too Privacy-Protecting",
-      "slug": "litecoin-mimblewimble-delisted-by-several-exchanges-for-being-too-privacy-prot-2022",
-      "publishedAt": "2022-06-13T22:38:52Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/litecoin-mimblewimble-delisted-by-several-exchanges-for-being-too-privacy-prot-2022/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/litecoin-mimblewimble-delisted-by-several-exchanges-for-being-too-privacy-prot-2022/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/litecoin-mimblewimble-delisted-by-several-exchanges-for-being-too-privacy-prot-2022/index.md"
-    },
-    {
-      "title": "Elliptic Announces Support for MimbleWimble on Litecoin",
-      "slug": "elliptic-announces-support-for-mimblewimble-on-litecoin-2022",
-      "publishedAt": "2022-05-27T18:06:03Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/elliptic-announces-support-for-mimblewimble-on-litecoin-2022/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elliptic-announces-support-for-mimblewimble-on-litecoin-2022/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/elliptic-announces-support-for-mimblewimble-on-litecoin-2022/index.md"
     }
   ]
 }

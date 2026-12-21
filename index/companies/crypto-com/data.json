@@ -12,10 +12,10 @@
       "https://www.wikidata.org/wiki/Q65079430"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 95,
-  "corpusSharePct": 0.16,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 111,
+  "corpusSharePct": 0.17,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2020-06-17",
@@ -24,11 +24,15 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 55
+      "count": 57
     },
     {
       "category": "sportsbook",
-      "count": 40
+      "count": 53
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
     }
   ],
   "quarterlyVelocity": [
@@ -38,19 +42,19 @@
     },
     {
       "quarter": "2026-Q3",
-      "count": 12
+      "count": 15
     },
     {
       "quarter": "2026-Q2",
-      "count": 2
+      "count": 3
     },
     {
       "quarter": "2026-Q1",
-      "count": 4
+      "count": 7
     },
     {
       "quarter": "2025-Q4",
-      "count": 3
+      "count": 12
     },
     {
       "quarter": "2025-Q3",
@@ -68,11 +72,15 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 34
+      "count": 35
     },
     {
       "source": "CryptoSlate",
-      "count": 22
+      "count": 23
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 20
     },
     {
       "source": "Gambling Insider",
@@ -81,20 +89,16 @@
     {
       "source": "ZyCrypto",
       "count": 8
-    },
-    {
-      "source": "iGaming Business",
-      "count": 7
     }
   ],
   "faq": [
     {
       "question": "How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 95 unique news articles and press releases mentioning Crypto.com across its 60,026-article corpus (0.16% share), spanning 2020-06-17 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 111 unique news articles and press releases mentioning Crypto.com across its 65,037-article corpus (0.17% share), spanning 2020-06-17 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Crypto.com?",
-      "answer": "Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in payments (55), sportsbook (40)."
+      "answer": "Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in payments (57), sportsbook (53), sweepstakes (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Crypto.com?",
@@ -213,6 +217,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026/index.md"
     },
     {
+      "title": "Trump Media’s $6.4 billion crypto venture canceled amid escalating Trump ethics concerns",
+      "slug": "trump-medias-64-billion-crypto-venture-canceled-amid-escalating-trump-ethics-c-2026",
+      "publishedAt": "2026-08-08T12:05:04Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/trump-medias-64-billion-crypto-venture-canceled-amid-escalating-trump-ethics-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trump-medias-64-billion-crypto-venture-canceled-amid-escalating-trump-ethics-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trump-medias-64-billion-crypto-venture-canceled-amid-escalating-trump-ethics-c-2026/index.md"
+    },
+    {
+      "title": "CRO Plunges to 3-Year Low as Trump Media Cancels 2 Major Crypto.com Deals",
+      "slug": "cro-plunges-to-3-year-low-as-trump-media-cancels-2-major-cryptocom-deals-2026",
+      "publishedAt": "2026-08-08T05:33:07Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cro-plunges-to-3-year-low-as-trump-media-cancels-2-major-cryptocom-deals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cro-plunges-to-3-year-low-as-trump-media-cancels-2-major-cryptocom-deals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cro-plunges-to-3-year-low-as-trump-media-cancels-2-major-cryptocom-deals-2026/index.md"
+    },
+    {
       "title": "Emirates Launches Crypto.com Pay for Flight Bookings in UAE",
       "slug": "emirates-launches-cryptocom-pay-for-flight-bookings-in-uae-2026",
       "publishedAt": "2026-07-29T07:15:00Z",
@@ -263,6 +287,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/former-cftc-chair-nominee-brian-quintenz-joins-coalition-for-prediction-market-2026/index.md"
     },
     {
+      "title": "Prediction Market Firms: Casino Lobby and States Working Together to Shut Us Down",
+      "slug": "prediction-market-firms-casino-lobby-and-states-working-together-to-shut-us-do-2026",
+      "publishedAt": "2026-07-02T13:10:26Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/prediction-market-firms-casino-lobby-and-states-working-together-to-shut-us-do-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-firms-casino-lobby-and-states-working-together-to-shut-us-do-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-firms-casino-lobby-and-states-working-together-to-shut-us-do-2026/index.md"
+    },
+    {
       "title": "Kentucky: Coalition sues to block state’s new 14.25% prediction markets tax",
       "slug": "kentucky-coalition-sues-to-block-states-new-1425-prediction-markets-tax-2026",
       "publishedAt": "2026-06-15T14:49:55Z",
@@ -271,36 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/kentucky-coalition-sues-to-block-states-new-1425-prediction-markets-tax-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/kentucky-coalition-sues-to-block-states-new-1425-prediction-markets-tax-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/kentucky-coalition-sues-to-block-states-new-1425-prediction-markets-tax-2026/index.md"
-    },
-    {
-      "title": "Nevada Secures Preliminary Injunction Against Polymarket",
-      "slug": "nevada-secures-preliminary-injunction-against-polymarket-2026",
-      "publishedAt": "2026-06-03T09:01:23Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/nevada-secures-preliminary-injunction-against-polymarket-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-secures-preliminary-injunction-against-polymarket-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-secures-preliminary-injunction-against-polymarket-2026/index.md"
-    },
-    {
-      "title": "Idaho joins 39-state coalition challenging CFTC expansion over sports betting",
-      "slug": "idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026",
-      "publishedAt": "2026-03-24T21:34:43Z",
-      "category": "sportsbook",
-      "sourceName": "iGaming Business",
-      "url": "https://cryptocasinomedia.com/press-releases/idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026/index.md"
-    },
-    {
-      "title": "How Racing Can Win Back Younger Bettors",
-      "slug": "how-racing-can-win-back-younger-bettors-2026",
-      "publishedAt": "2026-02-23T10:30:00Z",
-      "category": "sportsbook",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/how-racing-can-win-back-younger-bettors-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-racing-can-win-back-younger-bettors-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-racing-can-win-back-younger-bettors-2026/index.md"
     }
   ]
 }

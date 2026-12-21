@@ -12,9 +12,9 @@
       "https://www.wikidata.org/wiki/Q55635293"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 82,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 88,
   "corpusSharePct": 0.14,
   "primaryCategory": "payments",
   "dateRange": {
@@ -24,7 +24,7 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 63
+      "count": 66
     },
     {
       "category": "crypto-casinos",
@@ -32,11 +32,11 @@
     },
     {
       "category": "regulation",
-      "count": 4
+      "count": 6
     },
     {
       "category": "sportsbook",
-      "count": 2
+      "count": 3
     },
     {
       "category": "press-releases",
@@ -50,7 +50,7 @@
     },
     {
       "quarter": "2026-Q3",
-      "count": 4
+      "count": 7
     },
     {
       "quarter": "2026-Q2",
@@ -58,7 +58,7 @@
     },
     {
       "quarter": "2026-Q1",
-      "count": 1
+      "count": 3
     },
     {
       "quarter": "2025-Q3",
@@ -66,7 +66,7 @@
     },
     {
       "quarter": "2024-Q3",
-      "count": 16
+      "count": 17
     },
     {
       "quarter": "2023-Q4",
@@ -80,7 +80,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 57
+      "count": 58
     },
     {
       "source": "CryptoSlate",
@@ -88,25 +88,25 @@
     },
     {
       "source": "ZyCrypto",
+      "count": 5
+    },
+    {
+      "source": "CasinoBeats",
       "count": 3
     },
     {
       "source": "CryptoCasinoMedia Research Desk",
       "count": 2
-    },
-    {
-      "source": "CryptoNews",
-      "count": 1
     }
   ],
   "faq": [
     {
       "question": "How frequently is TON / Telegram covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 82 unique news articles and press releases mentioning TON / Telegram across its 60,026-article corpus (0.14% share), spanning 2018-02-21 through 2026-11-15."
+      "answer": "CryptoCasinoMedia tracks 88 unique news articles and press releases mentioning TON / Telegram across its 65,037-article corpus (0.14% share), spanning 2018-02-21 through 2026-11-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with TON / Telegram?",
-      "answer": "Across indexed coverage, TON / Telegram (Telegram Mini-App Casino & TON Blockchain Ecosystem) appears most heavily in payments (63), crypto-casinos (12), regulation (4)."
+      "answer": "Across indexed coverage, TON / Telegram (Telegram Mini-App Casino & TON Blockchain Ecosystem) appears most heavily in payments (66), crypto-casinos (12), regulation (6)."
     },
     {
       "question": "What is the latest indexed announcement involving TON / Telegram?",
@@ -175,6 +175,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ukgc-european-regulators-telegram-mini-app-casinos-gamstop-mica-enforcement-2026/index.md"
     },
     {
+      "title": "Swapiz Telegram Swap Bot Launches to Remove Friction in Crypto-to-Crypto Swaps",
+      "slug": "swapiz-telegram-swap-bot-launches-to-remove-friction-in-crypto-to-crypto-swaps-2026",
+      "publishedAt": "2026-08-19T13:17:47Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/swapiz-telegram-swap-bot-launches-to-remove-friction-in-crypto-to-crypto-swaps-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swapiz-telegram-swap-bot-launches-to-remove-friction-in-crypto-to-crypto-swaps-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swapiz-telegram-swap-bot-launches-to-remove-friction-in-crypto-to-crypto-swaps-2026/index.md"
+    },
+    {
       "title": "Telegram Mini-App Casino Wager Volume Crosses $500M Milestone Driven by TON and Solana Infrastructure",
       "slug": "telegram-mini-app-crypto-casino-wager-volume-500m-ton-solana-2026",
       "publishedAt": "2026-08-14T09:00:00-04:00",
@@ -203,6 +213,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/index.md"
+    },
+    {
+      "title": "001k.bot. Web Platform Review: From Telegram Bot to Full Crypto Management Interface",
+      "slug": "001kbot-web-platform-review-from-telegram-bot-to-full-crypto-management-interf-2026",
+      "publishedAt": "2026-07-16T13:42:25Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/001kbot-web-platform-review-from-telegram-bot-to-full-crypto-management-interf-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/001kbot-web-platform-review-from-telegram-bot-to-full-crypto-management-interf-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/001kbot-web-platform-review-from-telegram-bot-to-full-crypto-management-interf-2026/index.md"
+    },
+    {
+      "title": "Toobit Launches $100K Rewards Program on Its Telegram Mini App",
+      "slug": "toobit-launches-100k-rewards-program-on-its-telegram-mini-app-2026",
+      "publishedAt": "2026-07-16T12:08:08Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/toobit-launches-100k-rewards-program-on-its-telegram-mini-app-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/toobit-launches-100k-rewards-program-on-its-telegram-mini-app-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/toobit-launches-100k-rewards-program-on-its-telegram-mini-app-2026/index.md"
     },
     {
       "title": "Telegram GambleFi Mini-Apps Experience Exponential Growth in World Cup Fan Zones",
@@ -275,44 +305,14 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-officially-debuts-cross-chain-deposits-in-self-custodial-to-2026/index.md"
     },
     {
-      "title": "iGB @ iGB L!VE:Alexandros Karaoulis on emerging markets, Telegram casinos and building long-term partnerships",
-      "slug": "igb-igb-lvealexandros-karaoulis-on-emerging-markets-telegram-casinos-and-build-2025",
-      "publishedAt": "2025-07-08T15:14:37Z",
-      "category": "crypto-casinos",
-      "sourceName": "iGaming Business",
-      "url": "https://cryptocasinomedia.com/press-releases/igb-igb-lvealexandros-karaoulis-on-emerging-markets-telegram-casinos-and-build-2025/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igb-igb-lvealexandros-karaoulis-on-emerging-markets-telegram-casinos-and-build-2025/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/igb-igb-lvealexandros-karaoulis-on-emerging-markets-telegram-casinos-and-build-2025/index.md"
-    },
-    {
-      "title": "Critical Alert by the Shiba Inu (SHIB) Team: Telegram Users Beware",
-      "slug": "critical-alert-by-the-shiba-inu-shib-team-telegram-users-beware-2024",
-      "publishedAt": "2024-09-26T15:53:55Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/critical-alert-by-the-shiba-inu-shib-team-telegram-users-beware-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/critical-alert-by-the-shiba-inu-shib-team-telegram-users-beware-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/critical-alert-by-the-shiba-inu-shib-team-telegram-users-beware-2024/index.md"
-    },
-    {
-      "title": "CryptoPotato Profiles: Who is Pavel Durov, the Man Behind Telegram",
-      "slug": "cryptopotato-profiles-who-is-pavel-durov-the-man-behind-telegram-2024",
-      "publishedAt": "2024-09-20T13:43:21Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/cryptopotato-profiles-who-is-pavel-durov-the-man-behind-telegram-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptopotato-profiles-who-is-pavel-durov-the-man-behind-telegram-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptopotato-profiles-who-is-pavel-durov-the-man-behind-telegram-2024/index.md"
-    },
-    {
-      "title": "Conquer Telegram Trading with Maestro",
-      "slug": "conquer-telegram-trading-with-maestro-2024",
-      "publishedAt": "2024-09-19T12:57:28Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/conquer-telegram-trading-with-maestro-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/conquer-telegram-trading-with-maestro-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/conquer-telegram-trading-with-maestro-2024/index.md"
+      "title": "Shut Down Russian Casinos or Face Restrictions, Moscow Warns Telegram",
+      "slug": "shut-down-russian-casinos-or-face-restrictions-moscow-warns-telegram-2026",
+      "publishedAt": "2026-01-26T14:31:37Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/shut-down-russian-casinos-or-face-restrictions-moscow-warns-telegram-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shut-down-russian-casinos-or-face-restrictions-moscow-warns-telegram-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shut-down-russian-casinos-or-face-restrictions-moscow-warns-telegram-2026/index.md"
     }
   ]
 }

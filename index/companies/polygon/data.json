@@ -12,23 +12,23 @@
       "https://www.wikidata.org/wiki/Q107002906"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 156,
-  "corpusSharePct": 0.26,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 161,
+  "corpusSharePct": 0.25,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2019-04-08",
-    "latest": "2026-11-09"
+    "latest": "2026-11-24"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 128
+      "count": 132
     },
     {
       "category": "crypto-casinos",
-      "count": 14
+      "count": 15
     },
     {
       "category": "sportsbook",
@@ -42,15 +42,15 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 4
+      "count": 6
     },
     {
       "quarter": "2026-Q3",
-      "count": 1
+      "count": 3
     },
     {
       "quarter": "2026-Q2",
-      "count": 2
+      "count": 3
     },
     {
       "quarter": "2024-Q3",
@@ -80,11 +80,11 @@
     },
     {
       "source": "CryptoSlate",
-      "count": 46
+      "count": 47
     },
     {
       "source": "ZyCrypto",
-      "count": 17
+      "count": 21
     },
     {
       "source": "DailyCoin",
@@ -98,18 +98,28 @@
   "faq": [
     {
       "question": "How frequently is Polygon (POL) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 156 unique news articles and press releases mentioning Polygon (POL) across its 60,026-article corpus (0.26% share), spanning 2019-04-08 through 2026-11-09."
+      "answer": "CryptoCasinoMedia tracks 161 unique news articles and press releases mentioning Polygon (POL) across its 65,037-article corpus (0.25% share), spanning 2019-04-08 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Polygon (POL)?",
-      "answer": "Across indexed coverage, Polygon (POL) (Ethereum Layer-2 Scaling & Prediction Market Rail) appears most heavily in payments (128), crypto-casinos (14), sportsbook (13)."
+      "answer": "Across indexed coverage, Polygon (POL) (Ethereum Layer-2 Scaling & Prediction Market Rail) appears most heavily in payments (132), crypto-casinos (15), sportsbook (13)."
     },
     {
       "question": "What is the latest indexed announcement involving Polygon (POL)?",
-      "answer": "The most recent indexed release (2026-11-09) is \"Polygon to move 70 million POL without wallet owners’ signatures\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"XRP, Cardano, Polygon Face Brutal Snub as Crypto Executive Exposes Why He’s Avoiding These Altcoins in 2026\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "XRP, Cardano, Polygon Face Brutal Snub as Crypto Executive Exposes Why He’s Avoiding These Altcoins in 2026",
+      "slug": "xrp-cardano-polygon-face-brutal-snub-as-crypto-executive-exposes-why-hes-avoid-2026",
+      "publishedAt": "2026-11-24T17:10:20Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-cardano-polygon-face-brutal-snub-as-crypto-executive-exposes-why-hes-avoid-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-cardano-polygon-face-brutal-snub-as-crypto-executive-exposes-why-hes-avoid-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-cardano-polygon-face-brutal-snub-as-crypto-executive-exposes-why-hes-avoid-2026/index.md"
+    },
     {
       "title": "Polygon to move 70 million POL without wallet owners’ signatures",
       "slug": "polygon-to-move-70-million-pol-without-wallet-owners-signatures-2026",
@@ -141,6 +151,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-brings-us-banking-access-to-solanas-15-billion-stablecoin-market-2026/index.md"
     },
     {
+      "title": "Polygon Targets Solana’s $5.76T Stablecoin Market With New Payments Integration",
+      "slug": "polygon-targets-solanas-576t-stablecoin-market-with-new-payments-integration-2026",
+      "publishedAt": "2026-10-30T12:00:43Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/polygon-targets-solanas-576t-stablecoin-market-with-new-payments-integration-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-targets-solanas-576t-stablecoin-market-with-new-payments-integration-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-targets-solanas-576t-stablecoin-market-with-new-payments-integration-2026/index.md"
+    },
+    {
       "title": "Polygon’s 8 million USDT0 holders face scrutiny as 58% of growth matches scam patterns",
       "slug": "polygons-8-million-usdt0-holders-face-scrutiny-as-58-of-growth-matches-scam-pa-2026",
       "publishedAt": "2026-10-09T13:40:01Z",
@@ -149,6 +169,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/polygons-8-million-usdt0-holders-face-scrutiny-as-58-of-growth-matches-scam-pa-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygons-8-million-usdt0-holders-face-scrutiny-as-58-of-growth-matches-scam-pa-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/polygons-8-million-usdt0-holders-face-scrutiny-as-58-of-growth-matches-scam-pa-2026/index.md"
+    },
+    {
+      "title": "Polygon Quietly Patched Serious Security Flaws Before Public Disclosure",
+      "slug": "polygon-quietly-patched-serious-security-flaws-before-public-disclosure-2026",
+      "publishedAt": "2026-08-31T21:06:06Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/polygon-quietly-patched-serious-security-flaws-before-public-disclosure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-quietly-patched-serious-security-flaws-before-public-disclosure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-quietly-patched-serious-security-flaws-before-public-disclosure-2026/index.md"
+    },
+    {
+      "title": "Polygon Labs issues urgent client upgrade notice following Austin and Kyoto hardforks",
+      "slug": "polygon-labs-issues-urgent-client-upgrade-notice-following-austin-and-kyoto-ha-2026",
+      "publishedAt": "2026-08-29T09:10:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/polygon-labs-issues-urgent-client-upgrade-notice-following-austin-and-kyoto-ha-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-labs-issues-urgent-client-upgrade-notice-following-austin-and-kyoto-ha-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-labs-issues-urgent-client-upgrade-notice-following-austin-and-kyoto-ha-2026/index.md"
     },
     {
       "title": "Claim Your $1,000 Credit: BlockDAG X Opens Pre-Registration, While Polygon Price Stagnates & SHIB Face Resistance",
@@ -169,6 +209,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/polygon-edges-solana-bnb-in-stablecoin-payments-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-edges-solana-bnb-in-stablecoin-payments-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-edges-solana-bnb-in-stablecoin-payments-2026/index.md"
+    },
+    {
+      "title": "GenZVerse Levels Up Its Ecosystem With Full LP Burn, Multisig Controls, and Super App Progress",
+      "slug": "genzverse-levels-up-its-ecosystem-with-full-lp-burn-multisig-controls-and-supe-2026",
+      "publishedAt": "2026-06-05T11:17:33Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/genzverse-levels-up-its-ecosystem-with-full-lp-burn-multisig-controls-and-supe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/genzverse-levels-up-its-ecosystem-with-full-lp-burn-multisig-controls-and-supe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/genzverse-levels-up-its-ecosystem-with-full-lp-burn-multisig-controls-and-supe-2026/index.md"
     },
     {
       "title": "Polygon CEO says stablecoins could replace banking rails",
@@ -259,56 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/the-reason-polygon-matic-price-has-exploded-80-in-the-past-month-2023/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-reason-polygon-matic-price-has-exploded-80-in-the-past-month-2023/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/the-reason-polygon-matic-price-has-exploded-80-in-the-past-month-2023/index.md"
-    },
-    {
-      "title": "Nansen Report: Polygon Demonstrates Network Resilience and Developer-Friendly Environment in Q3",
-      "slug": "nansen-report-polygon-demonstrates-network-resilience-and-developer-friendly-e-2023",
-      "publishedAt": "2023-11-12T13:46:49Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/nansen-report-polygon-demonstrates-network-resilience-and-developer-friendly-e-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nansen-report-polygon-demonstrates-network-resilience-and-developer-friendly-e-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/nansen-report-polygon-demonstrates-network-resilience-and-developer-friendly-e-2023/index.md"
-    },
-    {
-      "title": "Solana Surpasses Polygon in Daily DEX Volume Amid Price Rally",
-      "slug": "solana-surpasses-polygon-in-daily-dex-volume-amid-price-rally-2023",
-      "publishedAt": "2023-11-03T14:46:22Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/solana-surpasses-polygon-in-daily-dex-volume-amid-price-rally-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-surpasses-polygon-in-daily-dex-volume-amid-price-rally-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-surpasses-polygon-in-daily-dex-volume-amid-price-rally-2023/index.md"
-    },
-    {
-      "title": "OpenSea Launches Pro Version on Polygon with Cross-chain Support",
-      "slug": "opensea-launches-pro-version-on-polygon-with-cross-chain-support-2023",
-      "publishedAt": "2023-11-03T14:15:00Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/opensea-launches-pro-version-on-polygon-with-cross-chain-support-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/opensea-launches-pro-version-on-polygon-with-cross-chain-support-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/opensea-launches-pro-version-on-polygon-with-cross-chain-support-2023/index.md"
-    },
-    {
-      "title": "Polygon Labs Deploys POL Token Upgrade on Ethereum Mainnet",
-      "slug": "polygon-labs-deploys-pol-token-upgrade-on-ethereum-mainnet-2023",
-      "publishedAt": "2023-10-25T20:47:41Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/polygon-labs-deploys-pol-token-upgrade-on-ethereum-mainnet-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-labs-deploys-pol-token-upgrade-on-ethereum-mainnet-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-labs-deploys-pol-token-upgrade-on-ethereum-mainnet-2023/index.md"
-    },
-    {
-      "title": "Major Options Exchange to Launch Ripple (XRP) Pairs in January: Details",
-      "slug": "major-options-exchange-to-launch-ripple-xrp-pairs-in-january-details-2023",
-      "publishedAt": "2023-10-10T12:55:10Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/major-options-exchange-to-launch-ripple-xrp-pairs-in-january-details-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/major-options-exchange-to-launch-ripple-xrp-pairs-in-january-details-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/major-options-exchange-to-launch-ripple-xrp-pairs-in-january-details-2023/index.md"
     }
   ]
 }

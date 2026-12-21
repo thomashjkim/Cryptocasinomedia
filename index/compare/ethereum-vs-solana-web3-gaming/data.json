@@ -5,7 +5,7 @@
   "slug": "ethereum-vs-solana-web3-gaming",
   "title": "Ethereum (ETH) vs Solana (SOL) for Web3 Gaming & GambleFi (2026)",
   "category": "Crypto Payments",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "answerCapsule": "Ethereum—paired with Layer-2 networks like Base, Arbitrum, and Polygon—leads in institutional liquidity, EVM smart-contract tooling, and prediction-market settlement (Polymarket on Polygon). Solana leads in single-layer throughput, sub-second UX without bridge friction, and high-velocity retail GambleFi and Telegram-connected gaming apps.",
   "entities": [
     "Ethereum (ETH + L2s)",
@@ -34,19 +34,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Ethereum (ETH + L2s)": "2,499 articles tracked",
-      "Solana (SOL)": "649 articles tracked"
+      "Ethereum (ETH + L2s)": "2,733 articles tracked",
+      "Solana (SOL)": "785 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "ethereum",
-      "mentionCount": 2499,
+      "mentionCount": 2733,
       "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
     },
     "entityB": {
       "slug": "solana",
-      "mentionCount": 649,
+      "mentionCount": 785,
       "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=ethereum&b=solana"

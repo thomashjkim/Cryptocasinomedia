@@ -5,7 +5,7 @@
   "slug": "vgw-chumba-vs-mcluck",
   "title": "VGW (Chumba / Luckyland) vs McLuck (2026): U.S. Sweepstakes Casino Operators",
   "category": "Sweepstakes",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "answerCapsule": "VGW (operator of Chumba Casino, LuckyLand Slots, and Global Poker) is the incumbent U.S. sweepstakes pioneer with multi-billion-dollar scale and proprietary in-house slots. McLuck (B2Services) is a fast-growing challenger differentiating through third-party tier-1 slot studios (Pragmatic Play, NetEnt, Relax Gaming), live-dealer tables, and modern mobile UX.",
   "entities": [
     "VGW (Chumba / Luckyland)",
@@ -34,19 +34,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "VGW (Chumba / Luckyland)": "53 articles tracked",
-      "McLuck (B2Services)": "4 articles tracked"
+      "VGW (Chumba / Luckyland)": "69 articles tracked",
+      "McLuck (B2Services)": "5 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "vgw-holdings",
-      "mentionCount": 53,
+      "mentionCount": 69,
       "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
     },
     "entityB": {
       "slug": "b2services-mcluck",
-      "mentionCount": 4,
+      "mentionCount": 5,
       "hubUrl": "https://cryptocasinomedia.com/companies/b2services-mcluck/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=vgw-holdings&b=b2services-mcluck"

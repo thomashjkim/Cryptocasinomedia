@@ -12,10 +12,10 @@
       "https://www.wikidata.org/wiki/Q16203966"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 1835,
-  "corpusSharePct": 3.06,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 2216,
+  "corpusSharePct": 3.41,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-03-06",
@@ -24,37 +24,41 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 1366
+      "count": 1631
     },
     {
       "category": "sportsbook",
-      "count": 208
+      "count": 270
     },
     {
       "category": "crypto-casinos",
-      "count": 161
+      "count": 199
     },
     {
       "category": "regulation",
-      "count": 100
+      "count": 116
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 382
+      "count": 463
     },
     {
       "quarter": "2026-Q3",
-      "count": 259
+      "count": 453
     },
     {
       "quarter": "2026-Q2",
-      "count": 77
+      "count": 142
     },
     {
       "quarter": "2026-Q1",
-      "count": 125
+      "count": 165
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
     },
     {
       "quarter": "2025-Q1",
@@ -67,42 +71,38 @@
     {
       "quarter": "2024-Q2",
       "count": 3
-    },
-    {
-      "quarter": "2023-Q4",
-      "count": 159
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 1031
+      "count": 1123
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 482
     },
     {
       "source": "DailyCoin",
       "count": 341
     },
     {
-      "source": "ZyCrypto",
-      "count": 229
-    },
-    {
       "source": "CryptoSlate",
-      "count": 223
+      "count": 251
     },
     {
-      "source": "PR Newswire",
-      "count": 5
+      "source": "Cryptonews",
+      "count": 7
     }
   ],
   "faq": [
     {
       "question": "How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 1,835 unique news articles and press releases mentioning Ripple (XRP) across its 60,026-article corpus (3.06% share), spanning 2018-03-06 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 2,216 unique news articles and press releases mentioning Ripple (XRP) across its 65,037-article corpus (3.41% share), spanning 2018-03-06 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ripple (XRP)?",
-      "answer": "Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (1,366), sportsbook (208), crypto-casinos (161)."
+      "answer": "Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (1,631), sportsbook (270), crypto-casinos (199)."
     },
     {
       "question": "What is the latest indexed announcement involving Ripple (XRP)?",
@@ -151,6 +151,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/etf-collateral-reaches-25m-xrp-in-schwab-filing-2026/index.md"
     },
     {
+      "title": "‘Big Christmas’ Ahead for Ripple’s XRP? Pundit Drops Bold Holiday Hint That Has Bulls Buzzing",
+      "slug": "big-christmas-ahead-for-ripples-xrp-pundit-drops-bold-holiday-hint-that-has-bu-2026",
+      "publishedAt": "2026-11-30T14:18:29Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/big-christmas-ahead-for-ripples-xrp-pundit-drops-bold-holiday-hint-that-has-bu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/big-christmas-ahead-for-ripples-xrp-pundit-drops-bold-holiday-hint-that-has-bu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/big-christmas-ahead-for-ripples-xrp-pundit-drops-bold-holiday-hint-that-has-bu-2026/index.md"
+    },
+    {
       "title": "XRP Leverage Dips; Rebound Needs Confirmation",
       "slug": "xrp-leverage-dips-rebound-needs-confirmation-2026",
       "publishedAt": "2026-11-30T13:35:00Z",
@@ -169,6 +179,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/will-flares-fxrp-update-change-how-holders-get-their-xrp-back-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/will-flares-fxrp-update-change-how-holders-get-their-xrp-back-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/will-flares-fxrp-update-change-how-holders-get-their-xrp-back-2026/index.md"
+    },
+    {
+      "title": "DeepSeek AI Predicts a Wild XRP vs Solana Showdown: Who Wins by 2027?",
+      "slug": "deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027",
+      "publishedAt": "2026-11-30T10:33:18Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027/index.md"
     },
     {
       "title": "XRP Bulls vs Bears: One Analyst Warns of New Lows, Another Says the Bottom Is Already In",
@@ -209,6 +229,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/ripple-xrp-etfs-defy-bearish-trend-as-investor-demand-rebounds-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-etfs-defy-bearish-trend-as-investor-demand-rebounds-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-etfs-defy-bearish-trend-as-investor-demand-rebounds-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger Lending Upgrade Surpasses 80% Validator Support, Paving the Way for Native XRP Lending by December 11",
+      "slug": "xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026",
+      "publishedAt": "2026-11-28T19:03:57Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026/index.md"
+    },
+    {
+      "title": "Ripple Scores Major Turkish Custody Deal as Analyst Unveils $16T Payment Master Plan That Could Supercharge XRP to $600",
+      "slug": "ripple-scores-major-turkish-custody-deal-as-analyst-unveils-16t-payment-master-2026",
+      "publishedAt": "2026-11-28T18:22:38Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-scores-major-turkish-custody-deal-as-analyst-unveils-16t-payment-master-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-scores-major-turkish-custody-deal-as-analyst-unveils-16t-payment-master-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-scores-major-turkish-custody-deal-as-analyst-unveils-16t-payment-master-2026/index.md"
     },
     {
       "title": "XRP Lending Nearly Activated After Voting Breakthrough",
@@ -269,46 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026/index.md"
-    },
-    {
-      "title": "Analyst: Ripple’s Growth Doesn’t Guarantee $10 XRP",
-      "slug": "analyst-ripples-growth-doesnt-guarantee-10-xrp-2026",
-      "publishedAt": "2026-11-27T15:07:00Z",
-      "category": "regulation",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/analyst-ripples-growth-doesnt-guarantee-10-xrp-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/analyst-ripples-growth-doesnt-guarantee-10-xrp-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/analyst-ripples-growth-doesnt-guarantee-10-xrp-2026/index.md"
-    },
-    {
-      "title": "Crypto Price Analysis Nov-27: ETH, XRP, ADA, BNB, and HYPE",
-      "slug": "crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026",
-      "publishedAt": "2026-11-27T13:57:54Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/index.md"
-    },
-    {
-      "title": "XRP Investors Face a Major Warning as Binance Deposit Activity Hits a 7-Year High",
-      "slug": "xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-h-2026",
-      "publishedAt": "2026-11-27T13:03:54Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-h-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-h-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-investors-face-a-major-warning-as-binance-deposit-activity-hits-a-7-year-h-2026/index.md"
-    },
-    {
-      "title": "Ripple Valuation Gap Hits 70% Across Two Funds, SEC Filing Shows",
-      "slug": "ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026",
-      "publishedAt": "2026-11-27T05:06:15Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/index.md"
     }
   ]
 }

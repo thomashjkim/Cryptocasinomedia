@@ -12,10 +12,10 @@
       "https://www.wikidata.org/wiki/Q1115794"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 349,
-  "corpusSharePct": 0.58,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 411,
+  "corpusSharePct": 0.63,
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2018-02-06",
@@ -24,15 +24,15 @@
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 155
+      "count": 196
     },
     {
       "category": "payments",
-      "count": 124
+      "count": 135
     },
     {
       "category": "regulation",
-      "count": 65
+      "count": 75
     },
     {
       "category": "sweepstakes",
@@ -50,27 +50,27 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 62
+      "count": 63
     },
     {
       "quarter": "2026-Q3",
-      "count": 73
+      "count": 92
     },
     {
       "quarter": "2026-Q2",
-      "count": 41
+      "count": 54
     },
     {
       "quarter": "2026-Q1",
-      "count": 27
+      "count": 43
     },
     {
       "quarter": "2025-Q4",
-      "count": 2
+      "count": 13
     },
     {
       "quarter": "2025-Q3",
-      "count": 17
+      "count": 19
     },
     {
       "quarter": "2025-Q2",
@@ -83,34 +83,34 @@
   ],
   "topSources": [
     {
+      "source": "CasinoBeats",
+      "count": 87
+    },
+    {
       "source": "Gambling Insider",
       "count": 80
     },
     {
       "source": "CryptoPotato",
-      "count": 67
+      "count": 71
     },
     {
       "source": "CryptoSlate",
-      "count": 57
+      "count": 66
     },
     {
       "source": "iGaming Business",
       "count": 43
-    },
-    {
-      "source": "CasinoBeats",
-      "count": 39
     }
   ],
   "faq": [
     {
       "question": "How frequently is U.S. CFTC covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 349 unique news articles and press releases mentioning U.S. CFTC across its 60,026-article corpus (0.58% share), spanning 2018-02-06 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 411 unique news articles and press releases mentioning U.S. CFTC across its 65,037-article corpus (0.63% share), spanning 2018-02-06 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with U.S. CFTC?",
-      "answer": "Across indexed coverage, U.S. CFTC (US Derivatives & Prediction Market Regulator) appears most heavily in sportsbook (155), payments (124), regulation (65)."
+      "answer": "Across indexed coverage, U.S. CFTC (US Derivatives & Prediction Market Regulator) appears most heavily in sportsbook (196), payments (135), regulation (75)."
     },
     {
       "question": "What is the latest indexed announcement involving U.S. CFTC?",
@@ -127,6 +127,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch-2026/index.md"
+    },
+    {
+      "title": "Bitcoin News: CFTC Decision to Push BTC Toward $80K?",
+      "slug": "bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026",
+      "publishedAt": "2026-11-24T14:41:31Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026/index.md"
     },
     {
       "title": "Blockchain.com Files for CFTC Licenses to Offer Crypto Derivatives and Prediction Markets in the U.S.",
@@ -307,16 +317,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/kalshi-could-be-in-serious-trouble-as-cftc-threatens-possible-enforcement-acti-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-could-be-in-serious-trouble-as-cftc-threatens-possible-enforcement-acti-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-could-be-in-serious-trouble-as-cftc-threatens-possible-enforcement-acti-2026/index.md"
-    },
-    {
-      "title": "The Gambling Wire: Kalshi Faces Potential CFTC Charges as New York Judge Denies Novig Injunction",
-      "slug": "the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026",
-      "publishedAt": "2026-11-11T10:42:49Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-faces-potential-cftc-charges-as-new-york-judge-denies-2026/index.md"
     }
   ]
 }

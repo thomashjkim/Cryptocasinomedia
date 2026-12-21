@@ -10,9 +10,9 @@
     "officialUrl": "https://rollbit.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 5,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 7,
   "corpusSharePct": 0.01,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -25,12 +25,12 @@
       "count": 3
     },
     {
-      "category": "sportsbook",
-      "count": 1
+      "category": "payments",
+      "count": 2
     },
     {
-      "category": "payments",
-      "count": 1
+      "category": "sportsbook",
+      "count": 2
     }
   ],
   "quarterlyVelocity": [
@@ -40,6 +40,10 @@
     },
     {
       "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
       "count": 2
     },
     {
@@ -54,6 +58,10 @@
   "topSources": [
     {
       "source": "Rollbit",
+      "count": 2
+    },
+    {
+      "source": "CasinoBeats",
       "count": 2
     },
     {
@@ -72,11 +80,11 @@
   "faq": [
     {
       "question": "How frequently is Rollbit covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Rollbit across its 60,026-article corpus (0.01% share), spanning 2022-09-21 through 2026-11-02."
+      "answer": "CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Rollbit across its 65,037-article corpus (0.01% share), spanning 2022-09-21 through 2026-11-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Rollbit?",
-      "answer": "Across indexed coverage, Rollbit (Crypto Casino & Futures Platform) appears most heavily in crypto-casinos (3), sportsbook (1), payments (1)."
+      "answer": "Across indexed coverage, Rollbit (Crypto Casino & Futures Platform) appears most heavily in crypto-casinos (3), payments (2), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Rollbit?",
@@ -113,6 +121,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/rollbit-provably-fair-solana-slot-launch/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/rollbit-provably-fair-solana-slot-launch/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/rollbit-provably-fair-solana-slot-launch/index.md"
+    },
+    {
+      "title": "Rollbit nets UK expansion",
+      "slug": "rollbit-nets-uk-expansion-2024",
+      "publishedAt": "2024-07-25T12:55:32Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/rollbit-nets-uk-expansion-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rollbit-nets-uk-expansion-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rollbit-nets-uk-expansion-2024/index.md"
+    },
+    {
+      "title": "Rollbit secures front-of-shirt sponsorship with Southampton FC",
+      "slug": "rollbit-secures-front-of-shirt-sponsorship-with-southampton-fc-2024",
+      "publishedAt": "2024-07-15T16:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/rollbit-secures-front-of-shirt-sponsorship-with-southampton-fc-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rollbit-secures-front-of-shirt-sponsorship-with-southampton-fc-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rollbit-secures-front-of-shirt-sponsorship-with-southampton-fc-2024/index.md"
     },
     {
       "title": "Solana-based Rollbit Coin faces scrutiny over crypto influencer promotion tactics",

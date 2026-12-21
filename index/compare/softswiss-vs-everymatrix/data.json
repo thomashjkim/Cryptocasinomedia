@@ -5,7 +5,7 @@
   "slug": "softswiss-vs-everymatrix",
   "title": "SOFTSWISS vs EveryMatrix (2026): B2B Turnkey & Crypto Casino Platforms",
   "category": "B2B Platforms",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "answerCapsule": "SOFTSWISS is the global pioneer in turnkey crypto casino software, native multi-currency crypto processing (CoinsPaid integration), and rapid Curacao/international launches. EveryMatrix is a modular Tier-1 B2B supplier favored by heavily regulated European, U.S., and state-lottery operators seeking API-first PAM, CasinoEngine, and OddsMatrix sportsbook modules.",
   "entities": [
     "SOFTSWISS",
@@ -44,19 +44,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "SOFTSWISS": "268 articles tracked",
-      "EveryMatrix": "239 articles tracked"
+      "SOFTSWISS": "289 articles tracked",
+      "EveryMatrix": "252 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "softswiss",
-      "mentionCount": 268,
+      "mentionCount": 289,
       "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
     },
     "entityB": {
       "slug": "everymatrix",
-      "mentionCount": 239,
+      "mentionCount": 252,
       "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=softswiss&b=everymatrix"

@@ -12,49 +12,49 @@
       "https://www.wikidata.org/wiki/Q63801688"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 170,
-  "corpusSharePct": 0.28,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 191,
+  "corpusSharePct": 0.29,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-02-23",
-    "latest": "2026-11-26"
+    "latest": "2026-11-28"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 149
+      "count": 163
     },
     {
       "category": "crypto-casinos",
-      "count": 11
+      "count": 14
     },
     {
       "category": "sportsbook",
-      "count": 9
+      "count": 11
     },
     {
       "category": "regulation",
-      "count": 1
+      "count": 3
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 7
-    },
-    {
-      "quarter": "2026-Q3",
       "count": 11
     },
     {
+      "quarter": "2026-Q3",
+      "count": 22
+    },
+    {
       "quarter": "2026-Q2",
-      "count": 1
+      "count": 3
     },
     {
       "quarter": "2026-Q1",
-      "count": 1
+      "count": 5
     },
     {
       "quarter": "2024-Q3",
@@ -76,11 +76,15 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 114
+      "count": 118
     },
     {
       "source": "CryptoSlate",
-      "count": 43
+      "count": 45
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 16
     },
     {
       "source": "DailyCoin",
@@ -89,27 +93,33 @@
     {
       "source": "PR Newswire",
       "count": 3
-    },
-    {
-      "source": "ZyCrypto",
-      "count": 3
     }
   ],
   "faq": [
     {
       "question": "How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 170 unique news articles and press releases mentioning Chainlink (LINK) across its 60,026-article corpus (0.28% share), spanning 2018-02-23 through 2026-11-26."
+      "answer": "CryptoCasinoMedia tracks 191 unique news articles and press releases mentioning Chainlink (LINK) across its 65,037-article corpus (0.29% share), spanning 2018-02-23 through 2026-11-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Chainlink (LINK)?",
-      "answer": "Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (149), crypto-casinos (11), sportsbook (9)."
+      "answer": "Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (163), crypto-casinos (14), sportsbook (11)."
     },
     {
       "question": "What is the latest indexed announcement involving Chainlink (LINK)?",
-      "answer": "The most recent indexed release (2026-11-26) is \"Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-28) is \"Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund",
+      "slug": "fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026",
+      "publishedAt": "2026-11-28T23:20:35Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026/index.md"
+    },
     {
       "title": "Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts",
       "slug": "chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026",
@@ -151,6 +161,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/wyoming-stable-token-commission-adopts-chainlink-proof-of-reserve-to-set-new-us-2026/index.md"
     },
     {
+      "title": "Mark Zuckerberg Meta AI Predicts LINK Vs. AVAX: Which Goes Higher in 2027?",
+      "slug": "mark-zuckerberg-meta-ai-predicts-link-vs-avax-which-goes-higher-in-2027",
+      "publishedAt": "2026-11-23T21:25:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-link-vs-avax-which-goes-higher-in-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-link-vs-avax-which-goes-higher-in-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-link-vs-avax-which-goes-higher-in-2027/index.md"
+    },
+    {
       "title": "Schwab adds Solana, Avalanche and Chainlink as crypto trading slows",
       "slug": "schwab-adds-solana-avalanche-and-chainlink-as-crypto-trading-slows-2026",
       "publishedAt": "2026-11-10T10:49:40Z",
@@ -171,6 +191,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-horizon-taps-perpetual-futures-to-price-stock-collateral-on-weekends-chai-2026/index.md"
     },
     {
+      "title": "Chainlink Goes Live on Stellar, Unlocking DeFi Applications Across the $4B RWA Ecosystem",
+      "slug": "chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026",
+      "publishedAt": "2026-11-01T15:03:24Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/index.md"
+    },
+    {
       "title": "LINK Is Up 24% in Weeks: But This Key Growth Metric Is Barely Moving",
       "slug": "link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026",
       "publishedAt": "2026-10-07T16:36:46Z",
@@ -179,6 +209,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/index.md"
+    },
+    {
+      "title": "Chainlink SWIFT Deal Could Put LINK Closer to Thousands of Banks",
+      "slug": "chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026",
+      "publishedAt": "2026-10-02T21:33:40Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/index.md"
     },
     {
       "title": "Chainlink Rally Brings Profit-Taking, While CCIP 2.0 Targets Institutional Money",
@@ -221,6 +261,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-and-doge-are-deep-in-the-red-could-that-be-a-bullish-signal-2026/index.md"
     },
     {
+      "title": "Chainlink Whales Accumulate $120M in LINK as Market Dip Triggers 17% Correction",
+      "slug": "chainlink-whales-accumulate-120m-in-link-as-market-dip-triggers-17-correction-2026",
+      "publishedAt": "2026-09-21T21:55:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/chainlink-whales-accumulate-120m-in-link-as-market-dip-triggers-17-correction-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-whales-accumulate-120m-in-link-as-market-dip-triggers-17-correction-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-whales-accumulate-120m-in-link-as-market-dip-triggers-17-correction-2026/index.md"
+    },
+    {
+      "title": "Chainlink’s 95% Surge Triggers Bearish Signal, Raising Profit-Taking Risk",
+      "slug": "chainlinks-95-surge-triggers-bearish-signal-raising-profit-taking-risk-2026",
+      "publishedAt": "2026-09-14T15:44:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/chainlinks-95-surge-triggers-bearish-signal-raising-profit-taking-risk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlinks-95-surge-triggers-bearish-signal-raising-profit-taking-risk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlinks-95-surge-triggers-bearish-signal-raising-profit-taking-risk-2026/index.md"
+    },
+    {
       "title": "3 Red Flags Are Emerging for Chainlink After LINK’s Powerful 95% Rally",
       "slug": "3-red-flags-are-emerging-for-chainlink-after-links-powerful-95-rally-2026",
       "publishedAt": "2026-09-08T18:31:32Z",
@@ -231,84 +291,24 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/3-red-flags-are-emerging-for-chainlink-after-links-powerful-95-rally-2026/index.md"
     },
     {
-      "title": "Bitcoin ETF Unloads 917 BTC While Chainlink Gains ETF Support",
-      "slug": "bitcoin-etf-unloads-917-btc-while-chainlink-gains-etf-support-2026",
-      "publishedAt": "2026-08-15T13:41:53Z",
-      "category": "sportsbook",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-etf-unloads-917-btc-while-chainlink-gains-etf-support-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etf-unloads-917-btc-while-chainlink-gains-etf-support-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etf-unloads-917-btc-while-chainlink-gains-etf-support-2026/index.md"
-    },
-    {
-      "title": "LINK Pops 5% After Standard Chartered Calls $200 Chainlink Price by 2030",
-      "slug": "link-pops-5-after-standard-chartered-calls-200-chainlink-price-by-2030-2026",
-      "publishedAt": "2026-08-11T15:40:00Z",
-      "category": "regulation",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/link-pops-5-after-standard-chartered-calls-200-chainlink-price-by-2030-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/link-pops-5-after-standard-chartered-calls-200-chainlink-price-by-2030-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/link-pops-5-after-standard-chartered-calls-200-chainlink-price-by-2030-2026/index.md"
-    },
-    {
-      "title": "Chainlink Slips to $7.36 and Avalanche Cools at $5.60 as INVEST Network’s $249 Miner and Fixed Presale Gather Momentum",
-      "slug": "chainlink-slips-to-736-and-avalanche-cools-at-560-as-invest-networks-249-miner-2026",
-      "publishedAt": "2026-08-10T17:00:00Z",
-      "category": "payments",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/chainlink-slips-to-736-and-avalanche-cools-at-560-as-invest-networks-249-miner-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-slips-to-736-and-avalanche-cools-at-560-as-invest-networks-249-miner-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-slips-to-736-and-avalanche-cools-at-560-as-invest-networks-249-miner-2026/index.md"
-    },
-    {
-      "title": "Institutions Build On LINK, QNT & HBAR While Tokens Languish",
-      "slug": "institutions-build-on-link-qnt-hbar-while-tokens-languish-2026",
-      "publishedAt": "2026-07-11T18:22:00Z",
-      "category": "payments",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/institutions-build-on-link-qnt-hbar-while-tokens-languish-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/institutions-build-on-link-qnt-hbar-while-tokens-languish-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/institutions-build-on-link-qnt-hbar-while-tokens-languish-2026/index.md"
-    },
-    {
-      "title": "Top Crypto To Buy Now: BlockDAG, Ethereum, Solana, and Chainlink Offer Varying Levels of Utility & Market Dominance",
-      "slug": "top-crypto-to-buy-now-blockdag-ethereum-solana-and-chainlink-offer-varying-lev-2026",
-      "publishedAt": "2026-07-06T18:00:00Z",
-      "category": "payments",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/top-crypto-to-buy-now-blockdag-ethereum-solana-and-chainlink-offer-varying-lev-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-crypto-to-buy-now-blockdag-ethereum-solana-and-chainlink-offer-varying-lev-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/top-crypto-to-buy-now-blockdag-ethereum-solana-and-chainlink-offer-varying-lev-2026/index.md"
-    },
-    {
-      "title": "$500M Valuation, 100% Bonus: BlockDAG Takes the Market by Storm After AI Launch. XRP and Chainlink Stabilize",
-      "slug": "500m-valuation-100-bonus-blockdag-takes-the-market-by-storm-after-ai-launch-xr-2026",
-      "publishedAt": "2026-07-02T17:00:00Z",
-      "category": "payments",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/500m-valuation-100-bonus-blockdag-takes-the-market-by-storm-after-ai-launch-xr-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/500m-valuation-100-bonus-blockdag-takes-the-market-by-storm-after-ai-launch-xr-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/500m-valuation-100-bonus-blockdag-takes-the-market-by-storm-after-ai-launch-xr-2026/index.md"
-    },
-    {
-      "title": "Chainlink Enters SWIFT Modernization Push — Does It Compete With Ripple?",
-      "slug": "chainlink-enters-swift-modernization-push-does-it-compete-with-ripple-2026",
-      "publishedAt": "2026-06-25T13:31:00Z",
-      "category": "payments",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/chainlink-enters-swift-modernization-push-does-it-compete-with-ripple-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-enters-swift-modernization-push-does-it-compete-with-ripple-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-enters-swift-modernization-push-does-it-compete-with-ripple-2026/index.md"
-    },
-    {
-      "title": "Chainlink Large Wallets Hit 16-Week High as LINK ETFs Nears $100 Million in Net Assets",
-      "slug": "chainlink-large-wallets-hit-16-week-high-as-link-etfs-nears-100-million-in-net-2026",
-      "publishedAt": "2026-03-26T20:45:14Z",
+      "title": "Charles Schwab On Why Solana, Avalanche, And Chainlink Offer Next Top Liquidity for Investors",
+      "slug": "charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026",
+      "publishedAt": "2026-08-29T21:24:32Z",
       "category": "payments",
       "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/chainlink-large-wallets-hit-16-week-high-as-link-etfs-nears-100-million-in-net-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-large-wallets-hit-16-week-high-as-link-etfs-nears-100-million-in-net-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-large-wallets-hit-16-week-high-as-link-etfs-nears-100-million-in-net-2026/index.md"
+      "url": "https://cryptocasinomedia.com/press-releases/charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026/index.md"
+    },
+    {
+      "title": "Wall Street just poured nearly $90 million into altcoins as XRP, SOL and HYPE rip higher",
+      "slug": "wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026",
+      "publishedAt": "2026-08-23T21:10:58Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/index.md"
     }
   ]
 }

@@ -12,37 +12,41 @@
       "https://www.wikidata.org/wiki/Q5514848"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 307,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 331,
   "corpusSharePct": 0.51,
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2020-11-12",
-    "latest": "2026-11-12"
+    "latest": "2026-11-28"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 185
+      "count": 193
     },
     {
       "category": "regulation",
-      "count": 61
+      "count": 69
     },
     {
       "category": "crypto-casinos",
-      "count": 58
+      "count": 64
     },
     {
       "category": "payments",
-      "count": 3
+      "count": 4
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 18
+      "count": 19
     },
     {
       "quarter": "2026-Q3",
@@ -54,11 +58,11 @@
     },
     {
       "quarter": "2026-Q1",
-      "count": 29
+      "count": 32
     },
     {
       "quarter": "2025-Q4",
-      "count": 20
+      "count": 22
     },
     {
       "quarter": "2025-Q3",
@@ -83,33 +87,43 @@
       "count": 38
     },
     {
+      "source": "CasinoBeats",
+      "count": 37
+    },
+    {
       "source": "Focus Gaming News",
       "count": 33
     },
     {
       "source": "Gambling Insider",
       "count": 22
-    },
-    {
-      "source": "CasinoBeats",
-      "count": 13
     }
   ],
   "faq": [
     {
       "question": "How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 307 unique news articles and press releases mentioning Entain across its 60,026-article corpus (0.51% share), spanning 2020-11-12 through 2026-11-12."
+      "answer": "CryptoCasinoMedia tracks 331 unique news articles and press releases mentioning Entain across its 65,037-article corpus (0.51% share), spanning 2020-11-12 through 2026-11-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Entain?",
-      "answer": "Across indexed coverage, Entain (Global Sports Betting & Gaming Group) appears most heavily in sportsbook (185), regulation (61), crypto-casinos (58)."
+      "answer": "Across indexed coverage, Entain (Global Sports Betting & Gaming Group) appears most heavily in sportsbook (193), regulation (69), crypto-casinos (64)."
     },
     {
       "question": "What is the latest indexed announcement involving Entain?",
-      "answer": "The most recent indexed release (2026-11-12) is \"Ex-Entain COO takes the top job at Aristocrat Leisure\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-28) is \"Entain agrees AU$185m AUSTRAC penalty, AU$85m above the sum it set aside\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Entain agrees AU$185m AUSTRAC penalty, AU$85m above the sum it set aside",
+      "slug": "entain-agrees-au185m-austrac-penalty-au85m-above-the-sum-it-set-aside-2026",
+      "publishedAt": "2026-11-28T07:18:24Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/entain-agrees-au185m-austrac-penalty-au85m-above-the-sum-it-set-aside-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-agrees-au185m-austrac-penalty-au85m-above-the-sum-it-set-aside-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/entain-agrees-au185m-austrac-penalty-au85m-above-the-sum-it-set-aside-2026/index.md"
+    },
     {
       "title": "Ex-Entain COO takes the top job at Aristocrat Leisure",
       "slug": "ex-entain-coo-takes-the-top-job-at-aristocrat-leisure-2026",
@@ -299,16 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/index.md"
-    },
-    {
-      "title": "Brazil bans betting: The immediate aftermath",
-      "slug": "brazil-bans-betting-the-immediate-aftermath-2026",
-      "publishedAt": "2026-09-28T11:24:10Z",
-      "category": "sportsbook",
-      "sourceName": "iGaming Business",
-      "url": "https://cryptocasinomedia.com/press-releases/brazil-bans-betting-the-immediate-aftermath-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-bans-betting-the-immediate-aftermath-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-bans-betting-the-immediate-aftermath-2026/index.md"
     }
   ]
 }

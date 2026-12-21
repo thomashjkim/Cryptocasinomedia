@@ -5,7 +5,7 @@
   "slug": "kalshi-vs-polymarket",
   "title": "Kalshi vs Polymarket (2026): CFTC-Regulated vs Crypto Prediction Markets",
   "category": "Prediction Markets",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "answerCapsule": "Kalshi is a CFTC-regulated Designated Contract Market (DCM) offering USD-settled event contracts directly to U.S. residents, whereas Polymarket is a Polygon-based crypto prediction market settled in USDC with deeper global liquidity and broader political, crypto, and macro markets. Kalshi leads in U.S. regulatory compliance; Polymarket leads in global volume and on-chain transparency.",
   "entities": [
     "Kalshi",
@@ -44,19 +44,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Kalshi": "505 articles tracked",
-      "Polymarket": "268 articles tracked"
+      "Kalshi": "649 articles tracked",
+      "Polymarket": "373 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "kalshi",
-      "mentionCount": 505,
+      "mentionCount": 649,
       "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
     },
     "entityB": {
       "slug": "polymarket",
-      "mentionCount": 268,
+      "mentionCount": 373,
       "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=kalshi&b=polymarket"

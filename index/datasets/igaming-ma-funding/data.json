@@ -4,44 +4,44 @@
   "mdUrl": "https://cryptocasinomedia.com/datasets/igaming-ma-funding/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.csv",
   "title": "iGaming & Crypto Casino M&A, Funding & Partnerships Index (2026) — CryptoCasinoMedia",
-  "description": "Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 60,037 indexed articles.",
-  "updatedAt": "2026-12-20T19:23:53Z",
-  "totalArticles": 60037,
+  "description": "Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 65,037 indexed articles.",
+  "updatedAt": "2026-12-21T16:39:50Z",
+  "totalArticles": 65037,
   "dealFlowCategories": [
     {
       "dealType": "B2B Partnerships & Content Integrations",
-      "mentions": 6496,
-      "sharePct": 10.82
+      "mentions": 6839,
+      "sharePct": 10.52
     },
     {
       "dealType": "Financial Results / Quarterly Earnings",
-      "mentions": 3581,
-      "sharePct": 5.96
+      "mentions": 3850,
+      "sharePct": 5.92
     },
     {
       "dealType": "Acquisitions & Mergers (M&A)",
-      "mentions": 1408,
-      "sharePct": 2.35
+      "mentions": 1481,
+      "sharePct": 2.28
     },
     {
       "dealType": "Sponsorships & Brand Deals",
-      "mentions": 1050,
-      "sharePct": 1.75
+      "mentions": 1093,
+      "sharePct": 1.68
     },
     {
       "dealType": "IPOs, Listings & Debt Refinancing",
-      "mentions": 856,
-      "sharePct": 1.43
+      "mentions": 953,
+      "sharePct": 1.47
     },
     {
       "dealType": "Funding Rounds & Venture Capital",
-      "mentions": 356,
-      "sharePct": 0.59
+      "mentions": 365,
+      "sharePct": 0.56
     },
     {
       "dealType": "Market Entry & Licensing Approvals",
-      "mentions": 312,
-      "sharePct": 0.52
+      "mentions": 330,
+      "sharePct": 0.51
     }
   ],
   "schema": {
@@ -62,7 +62,7 @@
         "@id": "https://cryptocasinomedia.com/datasets/igaming-ma-funding/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/igaming-ma-funding/",
         "name": "iGaming & Crypto Casino M&A, Funding & Partnerships Index (2026) — CryptoCasinoMedia",
-        "description": "Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 60,037 indexed articles.",
+        "description": "Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 65,037 indexed articles.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -71,9 +71,9 @@
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/igaming-ma-funding/#dataset",
         "name": "iGaming & Crypto Casino M&A, Funding & Partnerships Index (2026) — CryptoCasinoMedia",
-        "description": "Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 60,037 indexed articles.",
+        "description": "Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 65,037 indexed articles.",
         "url": "https://cryptocasinomedia.com/datasets/igaming-ma-funding/",
-        "dateModified": "2026-12-20T19:23:53Z",
+        "dateModified": "2026-12-21T16:39:50Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

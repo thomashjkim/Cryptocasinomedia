@@ -12,9 +12,9 @@
       "https://www.wikidata.org/wiki/Q55627282"
     ]
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 46,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 51,
   "corpusSharePct": 0.08,
   "primaryCategory": "payments",
   "dateRange": {
@@ -24,21 +24,29 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 36
+      "count": 38
     },
     {
       "category": "sportsbook",
-      "count": 10
+      "count": 12
+    },
+    {
+      "category": "regulation",
+      "count": 1
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 10
+      "count": 11
     },
     {
       "quarter": "2026-Q3",
-      "count": 4
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
     },
     {
       "quarter": "2024-Q3",
@@ -59,10 +67,6 @@
     {
       "quarter": "2023-Q1",
       "count": 9
-    },
-    {
-      "quarter": "2022-Q4",
-      "count": 5
     }
   ],
   "topSources": [
@@ -72,7 +76,11 @@
     },
     {
       "source": "CryptoSlate",
-      "count": 15
+      "count": 16
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 4
     },
     {
       "source": "DailyCoin",
@@ -82,11 +90,11 @@
   "faq": [
     {
       "question": "How frequently is OKX covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 46 unique news articles and press releases mentioning OKX across its 60,026-article corpus (0.08% share), spanning 2022-03-04 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning OKX across its 65,037-article corpus (0.08% share), spanning 2022-03-04 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with OKX?",
-      "answer": "Across indexed coverage, OKX (Global Crypto Exchange & Web3 Wallet) appears most heavily in payments (36), sportsbook (10)."
+      "answer": "Across indexed coverage, OKX (Global Crypto Exchange & Web3 Wallet) appears most heavily in payments (38), sportsbook (12), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving OKX?",
@@ -143,6 +151,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/binances-spot-market-share-drops-to-42-after-63b-hack-as-okx-gains-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/binances-spot-market-share-drops-to-42-after-63b-hack-as-okx-gains-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/binances-spot-market-share-drops-to-42-after-63b-hack-as-okx-gains-2026/index.md"
+    },
+    {
+      "title": "Hyperliquid’s Secret Weapon? OKX Founder Points to Its Order-Matching Design",
+      "slug": "hyperliquids-secret-weapon-okx-founder-points-to-its-order-matching-design-2026",
+      "publishedAt": "2026-10-12T18:22:35Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/hyperliquids-secret-weapon-okx-founder-points-to-its-order-matching-design-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquids-secret-weapon-okx-founder-points-to-its-order-matching-design-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyperliquids-secret-weapon-okx-founder-points-to-its-order-matching-design-2026/index.md"
     },
     {
       "title": "OKX Adds Circle, Ripple, QRT, and SC Ventures as Investors at $25B Valuation",
@@ -225,6 +243,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/2026-cloud-mining-platform-overview-5-platforms-and-a-beginners-guide-2026/index.md"
     },
     {
+      "title": "Mysterious Ethereum Whale is Dumping $408 Million in ETH",
+      "slug": "mysterious-ethereum-whale-is-dumping-408-million-in-eth-2026",
+      "publishedAt": "2026-09-01T22:07:01Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/mysterious-ethereum-whale-is-dumping-408-million-in-eth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mysterious-ethereum-whale-is-dumping-408-million-in-eth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mysterious-ethereum-whale-is-dumping-408-million-in-eth-2026/index.md"
+    },
+    {
+      "title": "XRP crashes 37% in one Bitstamp wick while the wider market tells a different story",
+      "slug": "xrp-crashes-37-in-one-bitstamp-wick-while-the-wider-market-tells-a-different-s-2026",
+      "publishedAt": "2026-08-24T12:15:31Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-crashes-37-in-one-bitstamp-wick-while-the-wider-market-tells-a-different-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-crashes-37-in-one-bitstamp-wick-while-the-wider-market-tells-a-different-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-crashes-37-in-one-bitstamp-wick-while-the-wider-market-tells-a-different-s-2026/index.md"
+    },
+    {
       "title": "ICE and OKX to Tokenize NYSE Stocks: Will Regulators Kill It?",
       "slug": "ice-and-okx-to-tokenize-nyse-stocks-will-regulators-kill-it-2026",
       "publishedAt": "2026-07-11T13:00:00Z",
@@ -235,6 +273,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ice-and-okx-to-tokenize-nyse-stocks-will-regulators-kill-it-2026/index.md"
     },
     {
+      "title": "$NXT Lists on OKX Boost, KuCoin, MEXC, and LBank as AI-Powered Entertainment Comes to Web3",
+      "slug": "nxt-lists-on-okx-boost-kucoin-mexc-and-lbank-as-ai-powered-entertainment-comes-2026",
+      "publishedAt": "2026-05-12T12:01:33Z",
+      "category": "regulation",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/nxt-lists-on-okx-boost-kucoin-mexc-and-lbank-as-ai-powered-entertainment-comes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nxt-lists-on-okx-boost-kucoin-mexc-and-lbank-as-ai-powered-entertainment-comes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nxt-lists-on-okx-boost-kucoin-mexc-and-lbank-as-ai-powered-entertainment-comes-2026/index.md"
+    },
+    {
+      "title": "Stablecoins Are Becoming Everyday Money In Europe, OKX Report",
+      "slug": "stablecoins-are-becoming-everyday-money-in-europe-okx-report-2026",
+      "publishedAt": "2026-05-06T19:41:17Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoins-are-becoming-everyday-money-in-europe-okx-report-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoins-are-becoming-everyday-money-in-europe-okx-report-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoins-are-becoming-everyday-money-in-europe-okx-report-2026/index.md"
+    },
+    {
       "title": "OKX to Deactivate Accounts Linked to Sanctioned Entities, Including Tornado Cash and Garantex",
       "slug": "okx-to-deactivate-accounts-linked-to-sanctioned-entities-including-tornado-cas-2024",
       "publishedAt": "2024-08-09T13:54:51Z",
@@ -243,56 +301,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/okx-to-deactivate-accounts-linked-to-sanctioned-entities-including-tornado-cas-2024/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/okx-to-deactivate-accounts-linked-to-sanctioned-entities-including-tornado-cas-2024/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/okx-to-deactivate-accounts-linked-to-sanctioned-entities-including-tornado-cas-2024/index.md"
-    },
-    {
-      "title": "OKX to Discontinue Services in Nigeria, Here’s What Users Need to Know",
-      "slug": "okx-to-discontinue-services-in-nigeria-heres-what-users-need-to-know-2024",
-      "publishedAt": "2024-07-18T06:00:48Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/okx-to-discontinue-services-in-nigeria-heres-what-users-need-to-know-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/okx-to-discontinue-services-in-nigeria-heres-what-users-need-to-know-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/okx-to-discontinue-services-in-nigeria-heres-what-users-need-to-know-2024/index.md"
-    },
-    {
-      "title": "OKX, Komainu, and CoinShares Join Forces for Institutional Segregated Asset Trading",
-      "slug": "okx-komainu-and-coinshares-join-forces-for-institutional-segregated-asset-trad-2023",
-      "publishedAt": "2023-11-15T18:15:50Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/okx-komainu-and-coinshares-join-forces-for-institutional-segregated-asset-trad-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/okx-komainu-and-coinshares-join-forces-for-institutional-segregated-asset-trad-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/okx-komainu-and-coinshares-join-forces-for-institutional-segregated-asset-trad-2023/index.md"
-    },
-    {
-      "title": "FTX and Alameda Research Execute $24 Million in Digital Asset Transfers: Data",
-      "slug": "ftx-and-alameda-research-execute-24-million-in-digital-asset-transfers-data-2023",
-      "publishedAt": "2023-11-14T14:01:39Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/ftx-and-alameda-research-execute-24-million-in-digital-asset-transfers-data-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ftx-and-alameda-research-execute-24-million-in-digital-asset-transfers-data-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ftx-and-alameda-research-execute-24-million-in-digital-asset-transfers-data-2023/index.md"
-    },
-    {
-      "title": "The Most Interesting Insights in OKX’s 12th Proof of Reserves Report",
-      "slug": "the-most-interesting-insights-in-okxs-12th-proof-of-reserves-report-2023",
-      "publishedAt": "2023-10-31T19:15:12Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/the-most-interesting-insights-in-okxs-12th-proof-of-reserves-report-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-most-interesting-insights-in-okxs-12th-proof-of-reserves-report-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-most-interesting-insights-in-okxs-12th-proof-of-reserves-report-2023/index.md"
-    },
-    {
-      "title": "Important OKX Update That Concerns Ripple (XRP)",
-      "slug": "important-okx-update-that-concerns-ripple-xrp-2023",
-      "publishedAt": "2023-10-24T22:15:36Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/important-okx-update-that-concerns-ripple-xrp-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/important-okx-update-that-concerns-ripple-xrp-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/important-okx-update-that-concerns-ripple-xrp-2023/index.md"
     }
   ]
 }

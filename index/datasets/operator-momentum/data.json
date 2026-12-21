@@ -4,89 +4,89 @@
   "mdUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/operator-momentum/data.csv",
   "title": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
-  "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 60,037 articles.",
-  "updatedAt": "2026-12-20T19:23:53Z",
-  "totalArticles": 60037,
+  "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 65,037 articles.",
+  "updatedAt": "2026-12-21T16:39:50Z",
+  "totalArticles": 65037,
   "operatorMomentum": [
     {
       "entity": "Stake",
-      "mentions": 1101,
-      "sharePct": 1.83
+      "mentions": 1186,
+      "sharePct": 1.82
     },
     {
       "entity": "Coinbase",
-      "mentions": 972,
+      "mentions": 1053,
       "sharePct": 1.62
     },
     {
       "entity": "Kalshi",
-      "mentions": 674,
-      "sharePct": 1.12
-    },
-    {
-      "entity": "Evolution",
-      "mentions": 598,
-      "sharePct": 1.0
+      "mentions": 852,
+      "sharePct": 1.31
     },
     {
       "entity": "DraftKings",
-      "mentions": 549,
-      "sharePct": 0.91
+      "mentions": 748,
+      "sharePct": 1.15
+    },
+    {
+      "entity": "Evolution",
+      "mentions": 656,
+      "sharePct": 1.01
     },
     {
       "entity": "Caesars",
-      "mentions": 490,
-      "sharePct": 0.82
-    },
-    {
-      "entity": "Flutter",
-      "mentions": 431,
-      "sharePct": 0.72
-    },
-    {
-      "entity": "FanDuel",
-      "mentions": 388,
-      "sharePct": 0.65
+      "mentions": 538,
+      "sharePct": 0.83
     },
     {
       "entity": "Polymarket",
-      "mentions": 376,
-      "sharePct": 0.63
+      "mentions": 506,
+      "sharePct": 0.78
+    },
+    {
+      "entity": "Flutter",
+      "mentions": 480,
+      "sharePct": 0.74
+    },
+    {
+      "entity": "FanDuel",
+      "mentions": 456,
+      "sharePct": 0.7
     },
     {
       "entity": "MGM Resorts",
-      "mentions": 340,
-      "sharePct": 0.57
+      "mentions": 388,
+      "sharePct": 0.6
     },
     {
       "entity": "Bet365",
-      "mentions": 331,
-      "sharePct": 0.55
+      "mentions": 349,
+      "sharePct": 0.54
     },
     {
       "entity": "BetMGM",
-      "mentions": 244,
-      "sharePct": 0.41
+      "mentions": 290,
+      "sharePct": 0.45
     },
     {
       "entity": "Pragmatic Play",
-      "mentions": 203,
-      "sharePct": 0.34
+      "mentions": 209,
+      "sharePct": 0.32
     },
     {
       "entity": "Soft2Bet",
-      "mentions": 145,
-      "sharePct": 0.24
+      "mentions": 152,
+      "sharePct": 0.23
     },
     {
       "entity": "BC.Game",
-      "mentions": 67,
-      "sharePct": 0.11
+      "mentions": 68,
+      "sharePct": 0.1
     },
     {
       "entity": "ACR Poker",
       "mentions": 35,
-      "sharePct": 0.06
+      "sharePct": 0.05
     }
   ],
   "schema": {
@@ -107,7 +107,7 @@
         "@id": "https://cryptocasinomedia.com/datasets/operator-momentum/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/operator-momentum/",
         "name": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
-        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 60,037 articles.",
+        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 65,037 articles.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -116,9 +116,9 @@
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/operator-momentum/#dataset",
         "name": "Operator, Platform & Supplier Coverage Momentum (2026) — CryptoCasinoMedia",
-        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 60,037 articles.",
+        "description": "Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 65,037 articles.",
         "url": "https://cryptocasinomedia.com/datasets/operator-momentum/",
-        "dateModified": "2026-12-20T19:23:53Z",
+        "dateModified": "2026-12-21T16:39:50Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

@@ -10,22 +10,26 @@
     "officialUrl": "https://www.mcluck.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 4,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 5,
   "corpusSharePct": 0.01,
   "primaryCategory": "sweepstakes",
   "dateRange": {
     "oldest": "2025-03-31",
-    "latest": "2025-09-04"
+    "latest": "2026-03-05"
   },
   "categoryBreakdown": [
     {
       "category": "sweepstakes",
-      "count": 4
+      "count": 5
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
     {
       "quarter": "2025-Q3",
       "count": 3
@@ -38,24 +42,34 @@
   "topSources": [
     {
       "source": "CasinoBeats",
-      "count": 4
+      "count": 5
     }
   ],
   "faq": [
     {
       "question": "How frequently is McLuck / B2Services covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 4 unique news articles and press releases mentioning McLuck / B2Services across its 60,026-article corpus (0.01% share), spanning 2025-03-31 through 2025-09-04."
+      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning McLuck / B2Services across its 65,037-article corpus (0.01% share), spanning 2025-03-31 through 2026-03-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with McLuck / B2Services?",
-      "answer": "Across indexed coverage, McLuck / B2Services (US Sweepstakes Casino Operator) appears most heavily in sweepstakes (4)."
+      "answer": "Across indexed coverage, McLuck / B2Services (US Sweepstakes Casino Operator) appears most heavily in sweepstakes (5)."
     },
     {
       "question": "What is the latest indexed announcement involving McLuck / B2Services?",
-      "answer": "The most recent indexed release (2025-09-04) is \"California Tightens Sweeps Ban Bill While Chumba, McLuck Drop Playtech Slots\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-03-05) is \"Baltimore Sues Sweepstakes Casino Giants Over Alleged Illegal Gambling Operation\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Baltimore Sues Sweepstakes Casino Giants Over Alleged Illegal Gambling Operation",
+      "slug": "baltimore-sues-sweepstakes-casino-giants-over-alleged-illegal-gambling-operati-2026",
+      "publishedAt": "2026-03-05T14:32:54Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/baltimore-sues-sweepstakes-casino-giants-over-alleged-illegal-gambling-operati-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/baltimore-sues-sweepstakes-casino-giants-over-alleged-illegal-gambling-operati-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/baltimore-sues-sweepstakes-casino-giants-over-alleged-illegal-gambling-operati-2026/index.md"
+    },
     {
       "title": "California Tightens Sweeps Ban Bill While Chumba, McLuck Drop Playtech Slots",
       "slug": "california-tightens-sweeps-ban-bill-while-chumba-mcluck-drop-playtech-slots-2025",

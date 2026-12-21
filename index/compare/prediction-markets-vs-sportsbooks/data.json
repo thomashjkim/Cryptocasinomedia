@@ -5,7 +5,7 @@
   "slug": "prediction-markets-vs-sportsbooks",
   "title": "Prediction Markets vs Traditional Sportsbooks (2026): CFTC vs State Licensing",
   "category": "Prediction Markets",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-21",
   "answerCapsule": "Prediction markets operate as peer-to-peer event exchanges (order books) regulated either federally by the CFTC or on-chain via smart contracts, offering tighter spreads without banning sharp winners. Traditional U.S. sportsbooks operate state-by-state under gaming commissions, pricing house-banked lines with deep Same Game Parlays, player props, and 5–10% built-in vig.",
   "entities": [
     "Prediction Markets (Kalshi / Polymarket)",
@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Prediction Markets (Kalshi / Polymarket)": "505 articles tracked",
-      "Traditional Sportsbooks (DraftKings / FanDuel)": "363 articles tracked"
+      "Prediction Markets (Kalshi / Polymarket)": "649 articles tracked",
+      "Traditional Sportsbooks (DraftKings / FanDuel)": "442 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "kalshi",
-      "mentionCount": 505,
+      "mentionCount": 649,
       "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
     },
     "entityB": {
       "slug": "draftkings",
-      "mentionCount": 363,
+      "mentionCount": 442,
       "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=kalshi&b=draftkings"

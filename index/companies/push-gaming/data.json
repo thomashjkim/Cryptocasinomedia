@@ -10,23 +10,23 @@
     "officialUrl": "https://www.pushgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-16T14:44:27Z",
-  "totalCorpusArticles": 60026,
-  "mentionCount": 24,
-  "corpusSharePct": 0.04,
+  "updatedAt": "2026-12-21T16:38:46Z",
+  "totalCorpusArticles": 65037,
+  "mentionCount": 32,
+  "corpusSharePct": 0.05,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2020-03-17",
-    "latest": "2025-06-09"
+    "latest": "2026-07-24"
   },
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 14
+      "count": 20
     },
     {
       "category": "sportsbook",
-      "count": 6
+      "count": 8
     },
     {
       "category": "regulation",
@@ -39,6 +39,10 @@
   ],
   "quarterlyVelocity": [
     {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
       "quarter": "2025-Q2",
       "count": 1
     },
@@ -48,7 +52,11 @@
     },
     {
       "quarter": "2024-Q4",
-      "count": 4
+      "count": 5
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 6
     },
     {
       "quarter": "2023-Q2",
@@ -61,20 +69,12 @@
     {
       "quarter": "2021-Q1",
       "count": 1
-    },
-    {
-      "quarter": "2020-Q4",
-      "count": 1
-    },
-    {
-      "quarter": "2020-Q3",
-      "count": 5
     }
   ],
   "topSources": [
     {
       "source": "CasinoBeats",
-      "count": 16
+      "count": 24
     },
     {
       "source": "Gambling Insider",
@@ -96,18 +96,28 @@
   "faq": [
     {
       "question": "How frequently is Push Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Push Gaming across its 60,026-article corpus (0.04% share), spanning 2020-03-17 through 2025-06-09."
+      "answer": "CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Push Gaming across its 65,037-article corpus (0.05% share), spanning 2020-03-17 through 2026-07-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Push Gaming?",
-      "answer": "Across indexed coverage, Push Gaming (Mobile-First iGaming Slot Developer) appears most heavily in crypto-casinos (14), sportsbook (6), regulation (3)."
+      "answer": "Across indexed coverage, Push Gaming (Mobile-First iGaming Slot Developer) appears most heavily in crypto-casinos (20), sportsbook (8), regulation (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Push Gaming?",
-      "answer": "The most recent indexed release (2025-06-09) is \"Weekend Report: FanDuel bans user for heckling Olympian, Push Gaming in US, Veikkaus extends Finnish football deal\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-07-24) is \"Kalshi Accused of Using Child Protection Bill to Push Gaming Contracts\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Kalshi Accused of Using Child Protection Bill to Push Gaming Contracts",
+      "slug": "kalshi-accused-of-using-child-protection-bill-to-push-gaming-contracts-2026",
+      "publishedAt": "2026-07-24T13:52:28Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-accused-of-using-child-protection-bill-to-push-gaming-contracts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-accused-of-using-child-protection-bill-to-push-gaming-contracts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-accused-of-using-child-protection-bill-to-push-gaming-contracts-2026/index.md"
+    },
     {
       "title": "Weekend Report: FanDuel bans user for heckling Olympian, Push Gaming in US, Veikkaus extends Finnish football deal",
       "slug": "weekend-report-fanduel-bans-user-for-heckling-olympian-push-gaming-in-us-veikk-2025",
@@ -169,6 +179,76 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/interwetten-levels-up-slots-portfolio-with-push-gaming-2024/index.md"
     },
     {
+      "title": "Push Gaming undergoes C-level executives team reorganisation",
+      "slug": "push-gaming-undergoes-c-level-executives-team-reorganisation-2024",
+      "publishedAt": "2024-10-18T10:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/push-gaming-undergoes-c-level-executives-team-reorganisation-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-undergoes-c-level-executives-team-reorganisation-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-undergoes-c-level-executives-team-reorganisation-2024/index.md"
+    },
+    {
+      "title": "Danske Spil provides Danish growth for Push Gaming",
+      "slug": "danske-spil-provides-danish-growth-for-push-gaming-2024",
+      "publishedAt": "2024-09-17T10:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/danske-spil-provides-danish-growth-for-push-gaming-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danske-spil-provides-danish-growth-for-push-gaming-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danske-spil-provides-danish-growth-for-push-gaming-2024/index.md"
+    },
+    {
+      "title": "Push Gaming offers purr-fect feature picks in SOTW win",
+      "slug": "push-gaming-offers-purr-fect-feature-picks-in-sotw-win-2024",
+      "publishedAt": "2024-09-13T08:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/push-gaming-offers-purr-fect-feature-picks-in-sotw-win-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-offers-purr-fect-feature-picks-in-sotw-win-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-offers-purr-fect-feature-picks-in-sotw-win-2024/index.md"
+    },
+    {
+      "title": "Ambassadoribet hands Georgian growth to Push Gaming",
+      "slug": "ambassadoribet-hands-georgian-growth-to-push-gaming-2024",
+      "publishedAt": "2024-09-11T13:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ambassadoribet-hands-georgian-growth-to-push-gaming-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ambassadoribet-hands-georgian-growth-to-push-gaming-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ambassadoribet-hands-georgian-growth-to-push-gaming-2024/index.md"
+    },
+    {
+      "title": "Stakelogic, Push Gaming, Armadillo Studios: on the spin",
+      "slug": "stakelogic-push-gaming-armadillo-studios-on-the-spin-2024",
+      "publishedAt": "2024-09-02T15:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-push-gaming-armadillo-studios-on-the-spin-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-push-gaming-armadillo-studios-on-the-spin-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-push-gaming-armadillo-studios-on-the-spin-2024/index.md"
+    },
+    {
+      "title": "Push Gaming, Elk Studios and Peter & Sons: on the spin",
+      "slug": "push-gaming-elk-studios-and-peter-sons-on-the-spin-2024",
+      "publishedAt": "2024-08-12T12:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/push-gaming-elk-studios-and-peter-sons-on-the-spin-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-elk-studios-and-peter-sons-on-the-spin-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-elk-studios-and-peter-sons-on-the-spin-2024/index.md"
+    },
+    {
+      "title": "SlotBeats swims with the fishes as Push Gaming claims Slot of the Week",
+      "slug": "slotbeats-swims-with-the-fishes-as-push-gaming-claims-slot-of-the-week-2024",
+      "publishedAt": "2024-08-09T08:20:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/slotbeats-swims-with-the-fishes-as-push-gaming-claims-slot-of-the-week-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotbeats-swims-with-the-fishes-as-push-gaming-claims-slot-of-the-week-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotbeats-swims-with-the-fishes-as-push-gaming-claims-slot-of-the-week-2024/index.md"
+    },
+    {
       "title": "MGM Resorts subsidiary LeoVegas to acquire Push Gaming",
       "slug": "mgm-resorts-subsidiary-leovegas-to-acquire-push-gaming-2023",
       "publishedAt": "2023-05-01T13:34:40Z",
@@ -227,86 +307,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/rhino-entertainment-secures-casino-days-latest-push-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/rhino-entertainment-secures-casino-days-latest-push-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/rhino-entertainment-secures-casino-days-latest-push-2020/index.md"
-    },
-    {
-      "title": "Gamingtec bolsters slot content with Push Gaming deal",
-      "slug": "gamingtec-bolsters-slot-content-with-push-gaming-deal-2020",
-      "publishedAt": "2020-08-11T12:00:11Z",
-      "category": "crypto-casinos",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/gamingtec-bolsters-slot-content-with-push-gaming-deal-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamingtec-bolsters-slot-content-with-push-gaming-deal-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/gamingtec-bolsters-slot-content-with-push-gaming-deal-2020/index.md"
-    },
-    {
-      "title": "Nordic boost for Push Gaming via Coolbet link-up",
-      "slug": "nordic-boost-for-push-gaming-via-coolbet-link-up-2020",
-      "publishedAt": "2020-07-21T10:30:11Z",
-      "category": "crypto-casinos",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/nordic-boost-for-push-gaming-via-coolbet-link-up-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nordic-boost-for-push-gaming-via-coolbet-link-up-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/nordic-boost-for-push-gaming-via-coolbet-link-up-2020/index.md"
-    },
-    {
-      "title": "Part 35 | On the move: Recruitment round-up",
-      "slug": "part-35-on-the-move-recruitment-round-up-2020",
-      "publishedAt": "2020-07-16T14:00:41Z",
-      "category": "crypto-casinos",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/part-35-on-the-move-recruitment-round-up-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/part-35-on-the-move-recruitment-round-up-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/part-35-on-the-move-recruitment-round-up-2020/index.md"
-    },
-    {
-      "title": "Push Gaming to supply content to Caxino casino",
-      "slug": "push-gaming-to-supply-content-to-caxino-casino-2020",
-      "publishedAt": "2020-07-08T10:45:44Z",
-      "category": "regulation",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/push-gaming-to-supply-content-to-caxino-casino-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-to-supply-content-to-caxino-casino-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-to-supply-content-to-caxino-casino-2020/index.md"
-    },
-    {
-      "title": "Push Gaming – Taking a dive into the creative process",
-      "slug": "push-gaming-taking-a-dive-into-the-creative-process-2020",
-      "publishedAt": "2020-06-16T08:45:07Z",
-      "category": "sportsbook",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/push-gaming-taking-a-dive-into-the-creative-process-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-taking-a-dive-into-the-creative-process-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-taking-a-dive-into-the-creative-process-2020/index.md"
-    },
-    {
-      "title": "Push Gaming extends global presence via Rootz link-up",
-      "slug": "push-gaming-extends-global-presence-via-rootz-link-up-2020",
-      "publishedAt": "2020-06-02T09:15:23Z",
-      "category": "crypto-casinos",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/push-gaming-extends-global-presence-via-rootz-link-up-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-extends-global-presence-via-rootz-link-up-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-extends-global-presence-via-rootz-link-up-2020/index.md"
-    },
-    {
-      "title": "Push Gaming extends player reach with Glitnor deal",
-      "slug": "push-gaming-extends-player-reach-with-glitnor-deal-2020",
-      "publishedAt": "2020-05-26T12:45:13Z",
-      "category": "crypto-casinos",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/push-gaming-extends-player-reach-with-glitnor-deal-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-extends-player-reach-with-glitnor-deal-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-extends-player-reach-with-glitnor-deal-2020/index.md"
-    },
-    {
-      "title": "Push Gaming enhances player reach with Genesis deal",
-      "slug": "push-gaming-enhances-player-reach-with-genesis-deal-2020",
-      "publishedAt": "2020-05-11T11:00:53Z",
-      "category": "crypto-casinos",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/push-gaming-enhances-player-reach-with-genesis-deal-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-enhances-player-reach-with-genesis-deal-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/push-gaming-enhances-player-reach-with-genesis-deal-2020/index.md"
     }
   ]
 }
