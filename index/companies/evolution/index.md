@@ -55,3 +55,19 @@
 - [Dart’s Candle Lake makes modest Evolution mandatory takeover offer](https://cryptocasinomedia.com/press-releases/darts-candle-lake-makes-modest-evolution-mandatory-takeover-offer-2026/) (2026-08-14 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/darts-candle-lake-makes-modest-evolution-mandatory-takeover-offer-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/darts-candle-lake-makes-modest-evolution-mandatory-takeover-offer-2026/index.md)
 - [Alex Leese, Pronet Gaming: “The Asian market will become increasingly personalised and increasingly local”](https://cryptocasinomedia.com/press-releases/alex-leese-pronet-gaming-the-asian-market-will-become-increasingly-personalise-2026/) (2026-08-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/alex-leese-pronet-gaming-the-asian-market-will-become-increasingly-personalise-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/alex-leese-pronet-gaming-the-asian-market-will-become-increasingly-personalise-2026/index.md)
 - [SOFTSWISS Close-Up: Valentina Bagniya](https://cryptocasinomedia.com/press-releases/softswiss-close-up-valentina-bagniya-2026/) (2026-08-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/softswiss-close-up-valentina-bagniya-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/softswiss-close-up-valentina-bagniya-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| NetEnt | Online Casino Slot & Table Game Studio | 16 | [Hub](https://cryptocasinomedia.com/companies/netent/) |
+| Playtech | Global iGaming Software Supplier | 11 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Betsson Group | International Online Casino & Sportsbook | 4 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+| BetMGM | US Sportsbook & Online Casino Operator | 4 | [Hub](https://cryptocasinomedia.com/companies/betmgm/) |
+| Rush Street Interactive | US & LatAm Online Casino Operator (BetRivers) | 4 | [Hub](https://cryptocasinomedia.com/companies/rush-street-interactive/) |
+| MGM Resorts | Global Casino & Hospitality Operator | 4 | [Hub](https://cryptocasinomedia.com/companies/mgm-resorts/) |
+| Caesars Entertainment | US Casino & Sportsbook Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/caesars-entertainment/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 2 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 2 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
+<!-- COOCCURRENCE_END -->

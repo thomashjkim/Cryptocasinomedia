@@ -55,3 +55,19 @@
 - [Playtech’s above-expectations H1 strength in Americas leads to raised FY26 guidance](https://cryptocasinomedia.com/press-releases/playtechs-above-expectations-h1-strength-in-americas-leads-to-raised-fy26-guid-2026/) (2026-07-09 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/playtechs-above-expectations-h1-strength-in-americas-leads-to-raised-fy26-guid-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playtechs-above-expectations-h1-strength-in-americas-leads-to-raised-fy26-guid-2026/index.md)
 - [Playtech steadfast in H1 but rest-of-year uncertainty remains](https://cryptocasinomedia.com/press-releases/playtech-steadfast-in-h1-but-rest-of-year-uncertainty-remains-2026/) (2026-07-09 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/playtech-steadfast-in-h1-but-rest-of-year-uncertainty-remains-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playtech-steadfast-in-h1-but-rest-of-year-uncertainty-remains-2026/index.md)
 - [New Jersey court rules against Evolution’s request to add Playtech to defamation lawsuit](https://cryptocasinomedia.com/press-releases/new-jersey-court-rules-against-evolutions-request-to-add-playtech-to-defamatio-2026/) (2026-06-17 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/new-jersey-court-rules-against-evolutions-request-to-add-playtech-to-defamatio-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/new-jersey-court-rules-against-evolutions-request-to-add-playtech-to-defamatio-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Evolution | Live Casino & iGaming B2B Supplier | 11 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 6 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 6 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 4 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+| Hard Rock Bet | US Sportsbook, Casino & Hospitality Brand | 3 | [Hub](https://cryptocasinomedia.com/companies/hard-rock-bet/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 3 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| IGT | Global Gaming & Lottery Technology Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/igt/) |
+| Entain | Global Sports Betting & Gaming Group | 2 | [Hub](https://cryptocasinomedia.com/companies/entain/) |
+| MGM Resorts | Global Casino & Hospitality Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/mgm-resorts/) |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/betano-kaizen/) |
+<!-- COOCCURRENCE_END -->

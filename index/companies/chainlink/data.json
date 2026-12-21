@@ -310,5 +310,77 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 68,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 49,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 39,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    }
   ]
 }

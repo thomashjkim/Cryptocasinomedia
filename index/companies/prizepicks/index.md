@@ -53,3 +53,17 @@
 - [PrizePicks Launches Prediction Markets With Kalshi, Despite Polymarket Partnership](https://cryptocasinomedia.com/press-releases/prizepicks-launches-prediction-markets-with-kalshi-despite-polymarket-partners-2025/) (2025-11-14 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/prizepicks-launches-prediction-markets-with-kalshi-despite-polymarket-partners-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prizepicks-launches-prediction-markets-with-kalshi-despite-polymarket-partners-2025/index.md)
 - [Flutter’s FanDuel and Allwyn’s PrizePicks powering into US predictions](https://cryptocasinomedia.com/press-releases/flutters-fanduel-and-allwyns-prizepicks-powering-into-us-predictions-2025/) (2025-11-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/flutters-fanduel-and-allwyns-prizepicks-powering-into-us-predictions-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/flutters-fanduel-and-allwyns-prizepicks-powering-into-us-predictions-2025/index.md)
 - [PrizePicks Partners With Polymarket to Enter Regulated Prediction Markets](https://cryptocasinomedia.com/press-releases/prizepicks-partners-with-polymarket-to-enter-regulated-prediction-markets-2025/) (2025-11-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/prizepicks-partners-with-polymarket-to-enter-regulated-prediction-markets-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prizepicks-partners-with-polymarket-to-enter-regulated-prediction-markets-2025/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Kalshi | CFTC-Regulated Prediction Market | 2 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| Polymarket | Crypto Prediction Market | 2 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betano-kaizen/) |
+| IGT | Global Gaming & Lottery Technology Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/igt/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 1 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| FanDuel | US Sportsbook & iGaming Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| U.S. CFTC | US Derivatives & Prediction Market Regulator | 1 | [Hub](https://cryptocasinomedia.com/companies/cftc/) |
+| Underdog | US Fantasy Sports & Sportsbook Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/underdog-fantasy/) |
+<!-- COOCCURRENCE_END -->

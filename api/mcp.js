@@ -298,6 +298,37 @@ const TOOLS = [
       openWorldHint: false,
     },
   },
+  {
+    name: "query_b2b_intelligence",
+    title: "Query 65,000-Article B2B Intelligence Databases & 13-Year Pulse Index",
+    description:
+      "Query CryptoCasinoMedia's proprietary structured B2B databases mined from 65,000+ articles (2014-2026): M&A/funding deals (deals), regulatory fines & lawsuits (enforcement), C-suite appointments (exec_moves), B2B partnerships (partnerships), 13-year longitudinal topic share (pulse_index), and entity co-occurrence graph (cooccurrence).",
+    inputSchema: {
+      type: "object",
+      properties: {
+        dataset: {
+          type: "string",
+          enum: ["overview", "deals", "enforcement", "exec_moves", "partnerships", "pulse_index", "cooccurrence"],
+          description: "Which proprietary B2B intelligence database to query.",
+        },
+        q: { type: "string", description: "Optional keyword or company filter (e.g., kalshi, draftkings, curacao)." },
+        year: { type: "string", description: "Optional 4-digit year filter (e.g., 2026)." },
+        jurisdiction: { type: "string", description: "Optional jurisdiction filter for enforcement (e.g., New York)." },
+        role: { type: "string", description: "Optional role filter for exec_moves (e.g., CEO, CFO)." },
+        entity: { type: "string", description: "Entity slug for cooccurrence graph (e.g., kalshi, draftkings, bitcoin)." },
+        limit: { type: "integer", description: "Max items to return (1-100, default 20)." },
+      },
+      required: ["dataset"],
+      additionalProperties: false,
+    },
+    annotations: {
+      title: "Query B2B Intelligence Databases",
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
+  },
 ];
 
 const PROMPTS = [
@@ -518,6 +549,15 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
   if (name === "compare_entities") {
     const { compareEntities } = require("../lib/entity-compare");
     const result = compareEntities(args && args.entity_a, args && args.entity_b);
+    return {
+      isError: !result.ok,
+      content: [{ type: "text", text: JSON.stringify(result, null, 2) }],
+    };
+  }
+
+  if (name === "query_b2b_intelligence") {
+    const { queryIntelligence } = require("../lib/intelligence-query");
+    const result = queryIntelligence(args && args.dataset, args || {});
     return {
       isError: !result.ok,
       content: [{ type: "text", text: JSON.stringify(result, null, 2) }],

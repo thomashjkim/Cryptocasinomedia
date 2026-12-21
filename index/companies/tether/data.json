@@ -310,5 +310,77 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 103,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 52,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 42,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 33,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "tron",
+      "name": "TRON (TRX)",
+      "role": "High-Volume USDT Stablecoin Settlement Network",
+      "coMentions": 23,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tron/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "ton-telegram",
+      "name": "TON / Telegram",
+      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
+    }
   ]
 }

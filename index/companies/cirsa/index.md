@@ -54,3 +54,12 @@
 - [Cirsa expands with acquisition of historic Casino Figueira in Portugal](https://cryptocasinomedia.com/press-releases/cirsa-expands-with-acquisition-of-historic-casino-figueira-in-portugal-2026/) (2026-07-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/cirsa-expands-with-acquisition-of-historic-casino-figueira-in-portugal-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cirsa-expands-with-acquisition-of-historic-casino-figueira-in-portugal-2026/index.md)
 - [Another land-based acquisition for Cirsa as it eyes Portugal expansion](https://cryptocasinomedia.com/press-releases/another-land-based-acquisition-for-cirsa-as-it-eyes-portugal-expansion-2026/) (2026-07-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/another-land-based-acquisition-for-cirsa-as-it-eyes-portugal-expansion-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/another-land-based-acquisition-for-cirsa-as-it-eyes-portugal-expansion-2026/index.md)
 - [CIRSA enters Paraguay gaming market with Slots del Sol acquisition](https://cryptocasinomedia.com/press-releases/cirsa-enters-paraguay-gaming-market-with-slots-del-sol-acquisition-2026/) (2026-07-14 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/cirsa-enters-paraguay-gaming-market-with-slots-del-sol-acquisition-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cirsa-enters-paraguay-gaming-market-with-slots-del-sol-acquisition-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Codere Online | Spain & LatAm Regulated iGaming Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/codere-online/) |
+| Betsson Group | International Online Casino & Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 1 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+<!-- COOCCURRENCE_END -->

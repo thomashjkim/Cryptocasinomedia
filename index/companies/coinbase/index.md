@@ -55,3 +55,19 @@
 - [Arthur Hayes predicts 97% crypto rally weeks after he exited trades](https://cryptocasinomedia.com/press-releases/arthur-hayes-predicts-97-crypto-rally-weeks-after-he-exited-trades-2026/) (2026-11-19 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/arthur-hayes-predicts-97-crypto-rally-weeks-after-he-exited-trades-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arthur-hayes-predicts-97-crypto-rally-weeks-after-he-exited-trades-2026/index.md)
 - [Bitcoin buyers pile 66,000 BTC into critical $62,000 support zone](https://cryptocasinomedia.com/press-releases/bitcoin-buyers-pile-66000-btc-into-critical-62000-support-zone-2026/) (2026-11-18 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-buyers-pile-66000-btc-into-critical-62000-support-zone-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-buyers-pile-66000-btc-into-critical-62000-support-zone-2026/index.md)
 - [ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements](https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/) (2026-11-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 161 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 44 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 42 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 40 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Binance | Global Crypto Exchange & Ecosystem | 35 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Circle (USDC) | Regulated Stablecoin & Payment Rail | 28 | [Hub](https://cryptocasinomedia.com/companies/circle/) |
+| Robinhood | Retail Brokerage, Crypto & Event Contracts | 17 | [Hub](https://cryptocasinomedia.com/companies/robinhood/) |
+| Kalshi | CFTC-Regulated Prediction Market | 15 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| Kraken | Regulated Crypto Exchange & Payment Partner | 12 | [Hub](https://cryptocasinomedia.com/companies/kraken/) |
+| Tether (USDT) | Stablecoin Issuer & Payment Rail | 9 | [Hub](https://cryptocasinomedia.com/companies/tether/) |
+<!-- COOCCURRENCE_END -->

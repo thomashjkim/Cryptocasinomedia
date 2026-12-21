@@ -49,3 +49,12 @@
 - [Ezugi expansion plans ‘in full swing’ with 20/20 Teen Patti launch](https://cryptocasinomedia.com/press-releases/ezugi-expansion-plans-in-full-swing-with-2020-teen-patti-launch-2020/) (2020-06-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ezugi-expansion-plans-in-full-swing-with-2020-teen-patti-launch-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ezugi-expansion-plans-in-full-swing-with-2020-teen-patti-launch-2020/index.md)
 - [Trio of approvals extends Ezugi’s European reach](https://cryptocasinomedia.com/press-releases/trio-of-approvals-extends-ezugis-european-reach-2020/) (2020-06-03 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/trio-of-approvals-extends-ezugis-european-reach-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/trio-of-approvals-extends-ezugis-european-reach-2020/index.md)
 - [London Baby Sponsor Profile – Ezugi](https://cryptocasinomedia.com/press-releases/london-baby-sponsor-profile-ezugi-2015/) (2015-02-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/london-baby-sponsor-profile-ezugi-2015/data.json) · [MD](https://cryptocasinomedia.com/press-releases/london-baby-sponsor-profile-ezugi-2015/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Evolution | Live Casino & iGaming B2B Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 1 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| Caesars Entertainment | US Casino & Sportsbook Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/caesars-entertainment/) |
+<!-- COOCCURRENCE_END -->

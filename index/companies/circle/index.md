@@ -54,3 +54,19 @@
 - [Hyperliquid’s $3.4 billion HYPE burn machine faces new test as USDC reserves shrink](https://cryptocasinomedia.com/press-releases/hyperliquids-34-billion-hype-burn-machine-faces-new-test-as-usdc-reserves-shri-2026/) (2026-11-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/hyperliquids-34-billion-hype-burn-machine-faces-new-test-as-usdc-reserves-shri-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/hyperliquids-34-billion-hype-burn-machine-faces-new-test-as-usdc-reserves-shri-2026/index.md)
 - [Lighter loses $15.5M in sudden drain and blames a single API leak](https://cryptocasinomedia.com/press-releases/lighter-loses-155m-in-sudden-drain-and-blames-a-single-api-leak-2026/) (2026-11-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/lighter-loses-155m-in-sudden-drain-and-blames-a-single-api-leak-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/lighter-loses-155m-in-sudden-drain-and-blames-a-single-api-leak-2026/index.md)
 - [Solana’s stablecoin market shrinks $919 million as USDC grows](https://cryptocasinomedia.com/press-releases/solanas-stablecoin-market-shrinks-919-million-as-usdc-grows-2026/) (2026-11-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/solanas-stablecoin-market-shrinks-919-million-as-usdc-grows-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/solanas-stablecoin-market-shrinks-919-million-as-usdc-grows-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Tether (USDT) | Stablecoin Issuer & Payment Rail | 52 | [Hub](https://cryptocasinomedia.com/companies/tether/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 28 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Binance | Global Crypto Exchange & Ecosystem | 17 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 16 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 15 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 13 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 5 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Bybit | Global Crypto Derivatives & Spot Exchange | 5 | [Hub](https://cryptocasinomedia.com/companies/bybit/) |
+| BC.Game | Crypto Casino & Web3 Sportsbook | 3 | [Hub](https://cryptocasinomedia.com/companies/bc-game/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 3 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+<!-- COOCCURRENCE_END -->

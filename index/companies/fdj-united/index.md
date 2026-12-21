@@ -54,3 +54,18 @@
 - [FDJ rules out UK exit for Unibet as betting and gaming chief outlines turnaround plan](https://cryptocasinomedia.com/press-releases/fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026/) (2026-04-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026/index.md)
 - [FDJ plans UK and Netherlands turnaround as tax pains continue into Q1](https://cryptocasinomedia.com/press-releases/fdj-plans-uk-and-netherlands-turnaround-as-tax-pains-continue-into-q1-2026/) (2026-04-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fdj-plans-uk-and-netherlands-turnaround-as-tax-pains-continue-into-q1-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fdj-plans-uk-and-netherlands-turnaround-as-tax-pains-continue-into-q1-2026/index.md)
 - [FDJ United latest victim of European gambling tax hikes](https://cryptocasinomedia.com/press-releases/fdj-united-latest-victim-of-european-gambling-tax-hikes-2026/) (2026-04-22 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/fdj-united-latest-victim-of-european-gambling-tax-hikes-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fdj-united-latest-victim-of-european-gambling-tax-hikes-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Kindred Group (Unibet) | European Online Gambling Operator | 18 | [Hub](https://cryptocasinomedia.com/companies/kindred-group/) |
+| Kambi Group | B2B Sportsbook Technology Provider | 5 | [Hub](https://cryptocasinomedia.com/companies/kambi/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Relax Gaming | iGaming Aggregator & Slot Studio | 2 | [Hub](https://cryptocasinomedia.com/companies/relax-gaming/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 1 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| EveryMatrix | Modular iGaming B2B Platform Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/everymatrix/) |
+| Betsson Group | International Online Casino & Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+| Evolution | Live Casino & iGaming B2B Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| IGT | Global Gaming & Lottery Technology Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/igt/) |
+<!-- COOCCURRENCE_END -->

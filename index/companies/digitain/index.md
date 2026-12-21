@@ -53,3 +53,16 @@
 - [Digitain secures authorisation to operate in Ontario, Canada](https://cryptocasinomedia.com/press-releases/digitain-secures-authorisation-to-operate-in-ontario-canada-2026/) (2026-04-15 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/digitain-secures-authorisation-to-operate-in-ontario-canada-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/digitain-secures-authorisation-to-operate-in-ontario-canada-2026/index.md)
 - [Digitain: if you can make it in the UK you can make it anywhere](https://cryptocasinomedia.com/press-releases/digitain-if-you-can-make-it-in-the-uk-you-can-make-it-anywhere-2026/) (2026-04-02 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/digitain-if-you-can-make-it-in-the-uk-you-can-make-it-anywhere-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/digitain-if-you-can-make-it-in-the-uk-you-can-make-it-anywhere-2026/index.md)
 - [Digitain marks latest step in Bulgarian expansion](https://cryptocasinomedia.com/press-releases/digitain-marks-latest-step-in-bulgarian-expansion-2026/) (2026-03-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/digitain-marks-latest-step-in-bulgarian-expansion-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/digitain-marks-latest-step-in-bulgarian-expansion-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 3 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| Yggdrasil Gaming | iGaming Slot Studio & Publishing Network | 2 | [Hub](https://cryptocasinomedia.com/companies/yggdrasil/) |
+| BetMGM | US Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betmgm/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 1 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| Malta Gaming Authority (MGA) | European iGaming Licensing & Regulatory Body | 1 | [Hub](https://cryptocasinomedia.com/companies/mga/) |
+| Wazdan | iGaming Slot & Engagement Mechanics Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/wazdan/) |
+| Betsoft Gaming | 3D Online Casino Slot Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/betsoft/) |
+<!-- COOCCURRENCE_END -->

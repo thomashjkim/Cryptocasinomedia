@@ -55,3 +55,19 @@
 - [CMA gives Evolution go ahead to complete NetEnt acquisition](https://cryptocasinomedia.com/press-releases/cma-gives-evolution-go-ahead-to-complete-netent-acquisition-2020/) (2020-11-16 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/cma-gives-evolution-go-ahead-to-complete-netent-acquisition-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cma-gives-evolution-go-ahead-to-complete-netent-acquisition-2020/index.md)
 - [NetEnt Q3 revenue reaches $60m](https://cryptocasinomedia.com/press-releases/netent-q3-revenue-reaches-60m-2020/) (2020-10-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/netent-q3-revenue-reaches-60m-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-q3-revenue-reaches-60m-2020/index.md)
 - [NetEnt Live exec: Live casino can be key differentiator in uncertain times](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/) (2020-10-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Evolution | Live Casino & iGaming B2B Supplier | 16 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| Kindred Group (Unibet) | European Online Gambling Operator | 4 | [Hub](https://cryptocasinomedia.com/companies/kindred-group/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 3 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| Betsson Group | International Online Casino & Sportsbook | 2 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 2 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+| Swintt | iGaming Slot Content Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/swintt/) |
+| Relax Gaming | iGaming Aggregator & Slot Studio | 1 | [Hub](https://cryptocasinomedia.com/companies/relax-gaming/) |
+| DraftKings | US Sportsbook & iGaming Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| BetMGM | US Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betmgm/) |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
+<!-- COOCCURRENCE_END -->

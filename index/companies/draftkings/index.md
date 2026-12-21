@@ -53,3 +53,19 @@
 - [The Gambling Wire: FTC Eyes Sportsbooks as Kalshi Tribal Deal Faces Dispute](https://cryptocasinomedia.com/press-releases/the-gambling-wire-ftc-eyes-sportsbooks-as-kalshi-tribal-deal-faces-dispute-2026/) (2026-10-14 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-ftc-eyes-sportsbooks-as-kalshi-tribal-deal-faces-dispute-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-ftc-eyes-sportsbooks-as-kalshi-tribal-deal-faces-dispute-2026/index.md)
 - [Prediction market roundup: NFL files amicus brief with Supreme Court](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/) (2026-10-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/index.md)
 - [The Gambling Wire: NFL Urges Supreme Court to Review Kalshi Case; Seminole Tribe Sues DraftKings](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026/) (2026-10-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| FanDuel | US Sportsbook & iGaming Operator | 100 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| Kalshi | CFTC-Regulated Prediction Market | 19 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 13 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| Genius Sports | Official Sports Data & Betting Technology | 9 | [Hub](https://cryptocasinomedia.com/companies/genius-sports/) |
+| Polymarket | Crypto Prediction Market | 9 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| U.S. CFTC | US Derivatives & Prediction Market Regulator | 8 | [Hub](https://cryptocasinomedia.com/companies/cftc/) |
+| Caesars Entertainment | US Casino & Sportsbook Operator | 7 | [Hub](https://cryptocasinomedia.com/companies/caesars-entertainment/) |
+| BetMGM | US Sportsbook & Online Casino Operator | 7 | [Hub](https://cryptocasinomedia.com/companies/betmgm/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 6 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| PENN Entertainment | US Sportsbook & Casino Operator | 5 | [Hub](https://cryptocasinomedia.com/companies/penn-entertainment/) |
+<!-- COOCCURRENCE_END -->

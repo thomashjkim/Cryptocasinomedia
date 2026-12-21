@@ -54,3 +54,19 @@
 - [Here’s When Polygon Will Migrate from MATIC to POL Token](https://cryptocasinomedia.com/press-releases/heres-when-polygon-will-migrate-from-matic-to-pol-token-2024/) (2024-07-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/heres-when-polygon-will-migrate-from-matic-to-pol-token-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/heres-when-polygon-will-migrate-from-matic-to-pol-token-2024/index.md)
 - [Polygon Boosts Ecosystem Expansion with This Strategic Move](https://cryptocasinomedia.com/press-releases/polygon-boosts-ecosystem-expansion-with-this-strategic-move-2023/) (2023-11-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/polygon-boosts-ecosystem-expansion-with-this-strategic-move-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polygon-boosts-ecosystem-expansion-with-this-strategic-move-2023/index.md)
 - [The Reason Polygon (MATIC) Price Has Exploded 80% in the Past Month](https://cryptocasinomedia.com/press-releases/the-reason-polygon-matic-price-has-exploded-80-in-the-past-month-2023/) (2023-11-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/the-reason-polygon-matic-price-has-exploded-80-in-the-past-month-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-reason-polygon-matic-price-has-exploded-80-in-the-past-month-2023/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 61 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 15 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 15 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Cardano (ADA) | Proof-of-Stake Blockchain Network | 11 | [Hub](https://cryptocasinomedia.com/companies/cardano/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 9 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Binance | Global Crypto Exchange & Ecosystem | 6 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 3 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Circle (USDC) | Regulated Stablecoin & Payment Rail | 3 | [Hub](https://cryptocasinomedia.com/companies/circle/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 2 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+| Crypto.com | Crypto Exchange, Payments & Sports Event Markets | 2 | [Hub](https://cryptocasinomedia.com/companies/crypto-com/) |
+<!-- COOCCURRENCE_END -->

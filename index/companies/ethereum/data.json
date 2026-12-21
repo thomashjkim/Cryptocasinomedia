@@ -310,5 +310,77 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-bulls-on-edge-as-peter-brandt-warns-of-sub-500-crash-if-eth-loses-thi-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-bulls-on-edge-as-peter-brandt-warns-of-sub-500-crash-if-eth-loses-thi-2026/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 983,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 350,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 210,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 185,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 165,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 61,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    },
+    {
+      "slug": "litecoin",
+      "name": "Litecoin (LTC)",
+      "role": "Fast Low-Fee Crypto Casino Payment Rail",
+      "coMentions": 53,
+      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 49,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 48,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 42,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    }
   ]
 }

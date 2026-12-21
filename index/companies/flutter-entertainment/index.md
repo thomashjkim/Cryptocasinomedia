@@ -55,3 +55,19 @@
 - [Flutter Entertainment to cut up to 1,400 jobs across UK and Ireland gambling business](https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-jobs-across-uk-and-ireland-gambling-bu-2026/) (2026-10-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-jobs-across-uk-and-ireland-gambling-bu-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-jobs-across-uk-and-ireland-gambling-bu-2026/index.md)
 - [Flutter Entertainment to cut up to 1,400 UK & Ireland jobs](https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-uk-ireland-jobs-2026/) (2026-10-20 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-uk-ireland-jobs-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/flutter-entertainment-to-cut-up-to-1400-uk-ireland-jobs-2026/index.md)
 - [Flutter to cut up to 1,400 UK & Ireland jobs as it absorbs 40% Remote Gaming Duty](https://cryptocasinomedia.com/press-releases/flutter-to-cut-up-to-1400-uk-ireland-jobs-as-it-absorbs-40-remote-gaming-duty-2026/) (2026-10-20 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/flutter-to-cut-up-to-1400-uk-ireland-jobs-as-it-absorbs-40-remote-gaming-duty-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/flutter-to-cut-up-to-1400-uk-ireland-jobs-as-it-absorbs-40-remote-gaming-duty-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| FanDuel | US Sportsbook & iGaming Operator | 42 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| DraftKings | US Sportsbook & iGaming Operator | 13 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| Entain | Global Sports Betting & Gaming Group | 11 | [Hub](https://cryptocasinomedia.com/companies/entain/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 6 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| Playtech | Global iGaming Software Supplier | 6 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Kalshi | CFTC-Regulated Prediction Market | 5 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| SPRIBE | Crash Games & Aviator Studio | 5 | [Hub](https://cryptocasinomedia.com/companies/spribe/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| IGT | Global Gaming & Lottery Technology Supplier | 3 | [Hub](https://cryptocasinomedia.com/companies/igt/) |
+| Super Group (Betway) | Global Online Sportsbook & Casino Holding (SGHC) | 2 | [Hub](https://cryptocasinomedia.com/companies/super-group/) |
+<!-- COOCCURRENCE_END -->

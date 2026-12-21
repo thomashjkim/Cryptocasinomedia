@@ -310,5 +310,77 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/solanas-stablecoin-market-shrinks-919-million-as-usdc-grows-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/solanas-stablecoin-market-shrinks-919-million-as-usdc-grows-2026/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 52,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 28,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 17,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 16,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 15,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
+    },
+    {
+      "slug": "bc-game",
+      "name": "BC.Game",
+      "role": "Crypto Casino & Web3 Sportsbook",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bc-game/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    }
   ]
 }

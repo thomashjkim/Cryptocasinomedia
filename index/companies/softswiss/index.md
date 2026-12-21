@@ -54,3 +54,19 @@
 - [SOFTSWISS presents full compass of iGaming economies](https://cryptocasinomedia.com/press-releases/softswiss-presents-full-compass-of-igaming-economies-2026/) (2026-09-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/softswiss-presents-full-compass-of-igaming-economies-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/softswiss-presents-full-compass-of-igaming-economies-2026/index.md)
 - [SOFTSWISS report: North America drives growth as Europe’s regulatory squeeze intensifies](https://cryptocasinomedia.com/press-releases/softswiss-report-north-america-drives-growth-as-europes-regulatory-squeeze-int-2026/) (2026-09-30 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/softswiss-report-north-america-drives-growth-as-europes-regulatory-squeeze-int-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/softswiss-report-north-america-drives-growth-as-europes-regulatory-squeeze-int-2026/index.md)
 - [Brazil Crashes the iGaming Growth Conversation at SOFTSWISS’ 2027 Trends Launch](https://cryptocasinomedia.com/press-releases/brazil-crashes-the-igaming-growth-conversation-at-softswiss-2027-trends-launch-2026/) (2026-09-29 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/brazil-crashes-the-igaming-growth-conversation-at-softswiss-2027-trends-launch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/brazil-crashes-the-igaming-growth-conversation-at-softswiss-2027-trends-launch-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 3 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 1 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+| Kalshi | CFTC-Regulated Prediction Market | 1 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| Polymarket | Crypto Prediction Market | 1 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| Evolution | Live Casino & iGaming B2B Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| Wazdan | iGaming Slot & Engagement Mechanics Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/wazdan/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 1 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Litecoin (LTC) | Fast Low-Fee Crypto Casino Payment Rail | 1 | [Hub](https://cryptocasinomedia.com/companies/litecoin/) |
+| BC.Game | Crypto Casino & Web3 Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/bc-game/) |
+| Swintt | iGaming Slot Content Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/swintt/) |
+<!-- COOCCURRENCE_END -->

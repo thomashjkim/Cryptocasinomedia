@@ -54,3 +54,19 @@
 - [Kraken parent joins Singapore Gulf Bank, opening 24/7 institutional dollar rails](https://cryptocasinomedia.com/press-releases/kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026/) (2026-10-06 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026/index.md)
 - [MultiversX restarts after exploit halt, but Kraken still bars new EGLD trades](https://cryptocasinomedia.com/press-releases/multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026/) (2026-09-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026/index.md)
 - [Seven assets enter Kraken liquidation window after withdrawals close Monday](https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/) (2026-09-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 35 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 12 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 8 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Binance | Global Crypto Exchange & Ecosystem | 7 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 5 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+| U.S. CFTC | US Derivatives & Prediction Market Regulator | 3 | [Hub](https://cryptocasinomedia.com/companies/cftc/) |
+| Tether (USDT) | Stablecoin Issuer & Payment Rail | 2 | [Hub](https://cryptocasinomedia.com/companies/tether/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 2 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 1 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| TRON (TRX) | High-Volume USDT Stablecoin Settlement Network | 1 | [Hub](https://cryptocasinomedia.com/companies/tron/) |
+<!-- COOCCURRENCE_END -->

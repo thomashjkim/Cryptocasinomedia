@@ -54,3 +54,19 @@
 - [Altcoin Madness: BNB Soars to $300, Litecoin Skyrockets 27% Daily (Market Watch)](https://cryptocasinomedia.com/press-releases/altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022/) (2022-11-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/altcoin-madness-bnb-soars-to-300-litecoin-skyrockets-27-daily-market-watch-2022/index.md)
 - [Litecoin Soars 10%, Bitcoin Sustains $20K (Market Watch)](https://cryptocasinomedia.com/press-releases/litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022/) (2022-11-02 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/litecoin-soars-10-bitcoin-sustains-20k-market-watch-2022/index.md)
 - [Crypto Markets Lost $50B in 2 Days as BTC Slumped Towards $20K (Market Watch)](https://cryptocasinomedia.com/press-releases/crypto-markets-lost-50b-in-2-days-as-btc-slumped-towards-20k-market-watch-2022/) (2022-07-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-markets-lost-50b-in-2-days-as-btc-slumped-towards-20k-market-watch-2022/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-markets-lost-50b-in-2-days-as-btc-slumped-towards-20k-market-watch-2022/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 92 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 53 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 41 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Binance | Global Crypto Exchange & Ecosystem | 10 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Dogecoin (DOGE) | Meme & Retail Crypto Casino Settlement Asset | 8 | [Hub](https://cryptocasinomedia.com/companies/dogecoin/) |
+| Cardano (ADA) | Proof-of-Stake Blockchain Network | 7 | [Hub](https://cryptocasinomedia.com/companies/cardano/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 6 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 2 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 2 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+| SOFTSWISS | Crypto Casino Platform & Aggregator | 1 | [Hub](https://cryptocasinomedia.com/companies/softswiss/) |
+<!-- COOCCURRENCE_END -->

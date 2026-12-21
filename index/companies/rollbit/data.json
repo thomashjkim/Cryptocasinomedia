@@ -162,5 +162,28 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "roobet",
+      "name": "Roobet",
+      "role": "Crypto Casino & Entertainment Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/roobet/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    }
   ]
 }

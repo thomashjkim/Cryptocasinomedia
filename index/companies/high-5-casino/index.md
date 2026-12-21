@@ -48,3 +48,10 @@
 - [SkillOnNet portfolio gains High 5 Games lift](https://cryptocasinomedia.com/press-releases/skillonnet-portfolio-gains-high-5-games-lift-2020/) (2020-03-25 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/skillonnet-portfolio-gains-high-5-games-lift-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/skillonnet-portfolio-gains-high-5-games-lift-2020/index.md)
 - [H5G to emulate US social casino success through BtoBet deal](https://cryptocasinomedia.com/press-releases/h5g-to-emulate-us-social-casino-success-through-btobet-deal-2019/) (2019-02-14 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/h5g-to-emulate-us-social-casino-success-through-btobet-deal-2019/data.json) · [MD](https://cryptocasinomedia.com/press-releases/h5g-to-emulate-us-social-casino-success-through-btobet-deal-2019/index.md)
 - [Bede Gaming agrees content partnership with High 5 Games](https://cryptocasinomedia.com/press-releases/bede-gaming-agrees-content-partnership-with-high-5-games-2015/) (2015-07-10 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/bede-gaming-agrees-content-partnership-with-high-5-games-2015/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bede-gaming-agrees-content-partnership-with-high-5-games-2015/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| IGT | Global Gaming & Lottery Technology Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/igt/) |
+<!-- COOCCURRENCE_END -->

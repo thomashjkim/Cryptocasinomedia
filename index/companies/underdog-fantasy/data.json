@@ -172,5 +172,35 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/underdog-fantasy-fined-175-million-will-withdraw-from-new-york-for-now-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/underdog-fantasy-fined-175-million-will-withdraw-from-new-york-for-now-2025/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "prizepicks",
+      "name": "PrizePicks",
+      "role": "Daily Fantasy Sports & Pick'em Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/prizepicks/"
+    }
   ]
 }

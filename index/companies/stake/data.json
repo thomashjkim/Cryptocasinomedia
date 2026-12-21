@@ -164,5 +164,28 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakecom-recruits-ufcs-israel-adesanya-as-new-global-brand-ambassador-2021/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/stakecom-recruits-ufcs-israel-adesanya-as-new-global-brand-ambassador-2021/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "roobet",
+      "name": "Roobet",
+      "role": "Crypto Casino & Entertainment Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/roobet/"
+    },
+    {
+      "slug": "rollbit",
+      "name": "Rollbit",
+      "role": "Crypto Casino & Futures Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rollbit/"
+    }
   ]
 }

@@ -54,3 +54,11 @@
 - [Legal Battle Looms as Spribe Calls Out PopOK Gaming for Alleged IP Violation](https://cryptocasinomedia.com/press-releases/legal-battle-looms-as-spribe-calls-out-popok-gaming-for-alleged-ip-violation-2025/) (2025-02-06 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/legal-battle-looms-as-spribe-calls-out-popok-gaming-for-alleged-ip-violation-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/legal-battle-looms-as-spribe-calls-out-popok-gaming-for-alleged-ip-violation-2025/index.md)
 - [Will crash games ever overcome the dominance of slots?](https://cryptocasinomedia.com/press-releases/will-crash-games-ever-overcome-the-dominance-of-slots-2025/) (2025-02-05 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/will-crash-games-ever-overcome-the-dominance-of-slots-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/will-crash-games-ever-overcome-the-dominance-of-slots-2025/index.md)
 - [Post-Flutter settlement, Aviator LLC continues to pursue litigation against Spribe](https://cryptocasinomedia.com/press-releases/post-flutter-settlement-aviator-llc-continues-to-pursue-litigation-against-spr-2025/) (2025-02-05 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/post-flutter-settlement-aviator-llc-continues-to-pursue-litigation-against-spr-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/post-flutter-settlement-aviator-llc-continues-to-pursue-litigation-against-spr-2025/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 5 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 2 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+<!-- COOCCURRENCE_END -->

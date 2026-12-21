@@ -54,3 +54,19 @@
 - [Play’n GO unearths divine riches in Temple of Three](https://cryptocasinomedia.com/press-releases/playn-go-unearths-divine-riches-in-temple-of-three-2026/) (2026-07-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/playn-go-unearths-divine-riches-in-temple-of-three-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playn-go-unearths-divine-riches-in-temple-of-three-2026/index.md)
 - [Garga steps into the fast lane as Play’n GO launches Reactoonz Blitzways](https://cryptocasinomedia.com/press-releases/garga-steps-into-the-fast-lane-as-playn-go-launches-reactoonz-blitzways-2026/) (2026-07-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/garga-steps-into-the-fast-lane-as-playn-go-launches-reactoonz-blitzways-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/garga-steps-into-the-fast-lane-as-playn-go-launches-reactoonz-blitzways-2026/index.md)
 - [Play’n GO strengthens Canadian footprint with Alberta igaming market entry](https://cryptocasinomedia.com/press-releases/playn-go-strengthens-canadian-footprint-with-alberta-igaming-market-entry-2026/) (2026-07-16 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/playn-go-strengthens-canadian-footprint-with-alberta-igaming-market-entry-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playn-go-strengthens-canadian-footprint-with-alberta-igaming-market-entry-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| bet365 | Global Online Sportsbook & Casino Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Super Group (Betway) | Global Online Sportsbook & Casino Holding (SGHC) | 2 | [Hub](https://cryptocasinomedia.com/companies/super-group/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 1 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+| BGaming | Crypto-Friendly Provably Fair Game Studio | 1 | [Hub](https://cryptocasinomedia.com/companies/bgaming/) |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betano-kaizen/) |
+| BetConstruct | iGaming & Crypto Sportsbook Platform Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/betconstruct/) |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
+| BetMGM | US Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betmgm/) |
+| Fanatics Betting & Gaming | US Sportsbook & iGaming Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/fanatics-betting/) |
+| Rush Street Interactive | US & LatAm Online Casino Operator (BetRivers) | 1 | [Hub](https://cryptocasinomedia.com/companies/rush-street-interactive/) |
+<!-- COOCCURRENCE_END -->

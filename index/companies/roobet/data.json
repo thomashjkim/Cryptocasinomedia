@@ -212,5 +212,42 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-secures-european-uplift-via-roobet-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-secures-european-uplift-via-roobet-2020/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "endorphina",
+      "name": "Endorphina",
+      "role": "Online Slot Software Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/endorphina/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "rollbit",
+      "name": "Rollbit",
+      "role": "Crypto Casino & Futures Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rollbit/"
+    },
+    {
+      "slug": "relax-gaming",
+      "name": "Relax Gaming",
+      "role": "iGaming Aggregator & Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
+    }
   ]
 }

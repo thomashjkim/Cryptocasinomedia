@@ -53,3 +53,16 @@
 - [Swintt, Relax Gaming and Thunderkick: on the spin](https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/) (2024-10-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/index.md)
 - [ELYSIUM Studios & Swintt’s storytelling slot sensation claims SOTW](https://cryptocasinomedia.com/press-releases/elysium-studios-swintts-storytelling-slot-sensation-claims-sotw-2024/) (2024-10-25 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/elysium-studios-swintts-storytelling-slot-sensation-claims-sotw-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/elysium-studios-swintts-storytelling-slot-sensation-claims-sotw-2024/index.md)
 - [White Hat Gaming delivers UK expansion to Swintt](https://cryptocasinomedia.com/press-releases/white-hat-gaming-delivers-uk-expansion-to-swintt-2024/) (2024-09-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/white-hat-gaming-delivers-uk-expansion-to-swintt-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/white-hat-gaming-delivers-uk-expansion-to-swintt-2024/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Relax Gaming | iGaming Aggregator & Slot Studio | 3 | [Hub](https://cryptocasinomedia.com/companies/relax-gaming/) |
+| Malta Gaming Authority (MGA) | European iGaming Licensing & Regulatory Body | 2 | [Hub](https://cryptocasinomedia.com/companies/mga/) |
+| Entain | Global Sports Betting & Gaming Group | 1 | [Hub](https://cryptocasinomedia.com/companies/entain/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| NetEnt | Online Casino Slot & Table Game Studio | 1 | [Hub](https://cryptocasinomedia.com/companies/netent/) |
+| Wazdan | iGaming Slot & Engagement Mechanics Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/wazdan/) |
+| SOFTSWISS | Crypto Casino Platform & Aggregator | 1 | [Hub](https://cryptocasinomedia.com/companies/softswiss/) |
+<!-- COOCCURRENCE_END -->

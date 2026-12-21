@@ -55,3 +55,18 @@
 - [BetConstruct’s Lena Yasir tackles iGaming’s biggest market hurdles and challenges](https://cryptocasinomedia.com/press-releases/betconstructs-lena-yasir-tackles-igamings-biggest-market-hurdles-and-challenge-2026/) (2026-07-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/betconstructs-lena-yasir-tackles-igamings-biggest-market-hurdles-and-challenge-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betconstructs-lena-yasir-tackles-igamings-biggest-market-hurdles-and-challenge-2026/index.md)
 - [BetConstruct CEO Lena Yasir outlines vision for operational excellence](https://cryptocasinomedia.com/press-releases/betconstruct-ceo-lena-yasir-outlines-vision-for-operational-excellence-2026/) (2026-07-21 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/betconstruct-ceo-lena-yasir-outlines-vision-for-operational-excellence-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betconstruct-ceo-lena-yasir-outlines-vision-for-operational-excellence-2026/index.md)
 - [Harmony Predictstreet by BetConstruct AI comes to life in Yerevan](https://cryptocasinomedia.com/press-releases/harmony-predictstreet-by-betconstruct-ai-comes-to-life-in-yerevan-2026/) (2026-07-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/harmony-predictstreet-by-betconstruct-ai-comes-to-life-in-yerevan-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/harmony-predictstreet-by-betconstruct-ai-comes-to-life-in-yerevan-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Malta Gaming Authority (MGA) | European iGaming Licensing & Regulatory Body | 6 | [Hub](https://cryptocasinomedia.com/companies/mga/) |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 3 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 2 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| Sportradar | Sports Data & Betting Integrity Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/sportradar/) |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betano-kaizen/) |
+| Play'n GO | Global Regulated Online Casino Slot Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/playn-go/) |
+| Relax Gaming | iGaming Aggregator & Slot Studio | 1 | [Hub](https://cryptocasinomedia.com/companies/relax-gaming/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 1 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+<!-- COOCCURRENCE_END -->

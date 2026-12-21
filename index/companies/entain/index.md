@@ -55,3 +55,19 @@
 - [Ladbrokes Ireland moves from red to black in 2025 but wider pressures remain visible](https://cryptocasinomedia.com/press-releases/ladbrokes-ireland-moves-from-red-to-black-in-2025-but-wider-pressures-remain-v-2026/) (2026-10-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ladbrokes-ireland-moves-from-red-to-black-in-2025-but-wider-pressures-remain-v-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ladbrokes-ireland-moves-from-red-to-black-in-2025-but-wider-pressures-remain-v-2026/index.md)
 - [Entain “dissapointed” with reports of SIS’ unlicensed activity](https://cryptocasinomedia.com/press-releases/entain-dissapointed-with-reports-of-sis-unlicensed-activity-2026/) (2026-10-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/entain-dissapointed-with-reports-of-sis-unlicensed-activity-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/entain-dissapointed-with-reports-of-sis-unlicensed-activity-2026/index.md)
 - [Ex-Entain chief Gavin Isaacs joins GLI board in advisory role](https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/) (2026-09-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| BetMGM | US Sportsbook & Online Casino Operator | 23 | [Hub](https://cryptocasinomedia.com/companies/betmgm/) |
+| MGM Resorts | Global Casino & Hospitality Operator | 19 | [Hub](https://cryptocasinomedia.com/companies/mgm-resorts/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 11 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| Super Group (Betway) | Global Online Sportsbook & Casino Holding (SGHC) | 5 | [Hub](https://cryptocasinomedia.com/companies/super-group/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 5 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| Aristocrat Leisure | Global Slot, Casino & iGaming Supplier | 4 | [Hub](https://cryptocasinomedia.com/companies/aristocrat/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 4 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| Playtech | Global iGaming Software Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Kambi Group | B2B Sportsbook Technology Provider | 2 | [Hub](https://cryptocasinomedia.com/companies/kambi/) |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betano-kaizen/) |
+<!-- COOCCURRENCE_END -->

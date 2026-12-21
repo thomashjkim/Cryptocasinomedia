@@ -54,3 +54,19 @@
 - [Sunderland signs multi-year deal with Shuffle amid heightened black market scrutiny](https://cryptocasinomedia.com/press-releases/sunderland-signs-multi-year-deal-with-shuffle-amid-heightened-black-market-scr-2026/) (2026-09-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sunderland-signs-multi-year-deal-with-shuffle-amid-heightened-black-market-scr-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sunderland-signs-multi-year-deal-with-shuffle-amid-heightened-black-market-scr-2026/index.md)
 - [Gambling Commission names fraud specialist as new full-time chair](https://cryptocasinomedia.com/press-releases/gambling-commission-names-fraud-specialist-as-new-full-time-chair-2026/) (2026-09-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/gambling-commission-names-fraud-specialist-as-new-full-time-chair-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gambling-commission-names-fraud-specialist-as-new-full-time-chair-2026/index.md)
 - [Responsible entertainment: TaDa Gaming brings UKGC know-how to SBC Summit Lisbon](https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/) (2026-08-27 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Entain | Global Sports Betting & Gaming Group | 4 | [Hub](https://cryptocasinomedia.com/companies/entain/) |
+| Digitain | Sportsbook & iGaming Platform Supplier | 3 | [Hub](https://cryptocasinomedia.com/companies/digitain/) |
+| Playtech | Global iGaming Software Supplier | 3 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Curaçao Gaming Control Board | International Crypto Casino Licensing Authority | 2 | [Hub](https://cryptocasinomedia.com/companies/curacao-gcb/) |
+| Evolution | Live Casino & iGaming B2B Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| SPRIBE | Crash Games & Aviator Studio | 2 | [Hub](https://cryptocasinomedia.com/companies/spribe/) |
+| BetConstruct | iGaming & Crypto Sportsbook Platform Provider | 2 | [Hub](https://cryptocasinomedia.com/companies/betconstruct/) |
+| TON / Telegram | Telegram Mini-App Casino & TON Blockchain Ecosystem | 1 | [Hub](https://cryptocasinomedia.com/companies/ton-telegram/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 1 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| Kindred Group (Unibet) | European Online Gambling Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/kindred-group/) |
+<!-- COOCCURRENCE_END -->

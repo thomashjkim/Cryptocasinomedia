@@ -54,3 +54,19 @@
 - [Ethereum’s Next Upgrade Could Be Harder Than The Merge, Foundation Warns](https://cryptocasinomedia.com/press-releases/ethereums-next-upgrade-could-be-harder-than-the-merge-foundation-warns-2026/) (2026-11-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ethereums-next-upgrade-could-be-harder-than-the-merge-foundation-warns-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ethereums-next-upgrade-could-be-harder-than-the-merge-foundation-warns-2026/index.md)
 - [Ethereum Researchers Recommend Keccak-256 as Core Post-Quantum Hash](https://cryptocasinomedia.com/press-releases/ethereum-researchers-recommend-keccak-256-as-core-post-quantum-hash-2026/) (2026-11-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ethereum-researchers-recommend-keccak-256-as-core-post-quantum-hash-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ethereum-researchers-recommend-keccak-256-as-core-post-quantum-hash-2026/index.md)
 - [Ethereum Bulls on Edge as Peter Brandt Warns of Sub-$500 Crash If ETH Loses This Crucial Support](https://cryptocasinomedia.com/press-releases/ethereum-bulls-on-edge-as-peter-brandt-warns-of-sub-500-crash-if-eth-loses-thi-2026/) (2026-11-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ethereum-bulls-on-edge-as-peter-brandt-warns-of-sub-500-crash-if-eth-loses-thi-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ethereum-bulls-on-edge-as-peter-brandt-warns-of-sub-500-crash-if-eth-loses-thi-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 983 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 350 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Cardano (ADA) | Proof-of-Stake Blockchain Network | 210 | [Hub](https://cryptocasinomedia.com/companies/cardano/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 185 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| Binance | Global Crypto Exchange & Ecosystem | 165 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Polygon (POL) | Ethereum Layer-2 Scaling & Prediction Market Rail | 61 | [Hub](https://cryptocasinomedia.com/companies/polygon/) |
+| Litecoin (LTC) | Fast Low-Fee Crypto Casino Payment Rail | 53 | [Hub](https://cryptocasinomedia.com/companies/litecoin/) |
+| Chainlink (LINK) | Decentralized Oracle & Verifiable Randomness (VRF) | 49 | [Hub](https://cryptocasinomedia.com/companies/chainlink/) |
+| Dogecoin (DOGE) | Meme & Retail Crypto Casino Settlement Asset | 48 | [Hub](https://cryptocasinomedia.com/companies/dogecoin/) |
+| Tether (USDT) | Stablecoin Issuer & Payment Rail | 42 | [Hub](https://cryptocasinomedia.com/companies/tether/) |
+<!-- COOCCURRENCE_END -->

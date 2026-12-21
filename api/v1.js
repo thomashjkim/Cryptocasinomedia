@@ -314,6 +314,46 @@ module.exports = async (req, res) => {
         return res.status(200).json({ apiVersion: "v1", ...cmp });
       }
 
+      // 2c. Public zero-auth B2B Intelligence analytical endpoints:
+      // GET /api/v1/{intelligence|deals|enforcement|exec-moves|partnerships|pulse-index|cooccurrence}/
+      const INTEL_ROUTES = new Set([
+        "intelligence",
+        "deals",
+        "enforcement",
+        "exec-moves",
+        "partnerships",
+        "pulse-index",
+        "cooccurrence",
+      ]);
+      if (INTEL_ROUTES.has(segments[0]) && segments.length === 1) {
+        if (req.method !== "GET") {
+          finalStatus = 405;
+          return sendError(res, 405, { code: "method_not_allowed", message: `Use GET on /api/v1/${segments[0]}/.` });
+        }
+        const rawSearch = (() => {
+          try {
+            return new URL(req.url || "", BASE_URL).searchParams;
+          } catch {
+            return new URLSearchParams();
+          }
+        })();
+        const { queryIntelligence } = require("../lib/intelligence-query");
+        const intel = queryIntelligence(segments[0], {
+          q: rawSearch.get("q") || "",
+          year: rawSearch.get("year") || "",
+          jurisdiction: rawSearch.get("jurisdiction") || "",
+          role: rawSearch.get("role") || "",
+          entity: rawSearch.get("entity") || "",
+          limit: rawSearch.get("limit") || 25,
+        });
+        if (!intel.ok) {
+          finalStatus = 404;
+          return res.status(404).json(intel);
+        }
+        res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
+        return res.status(200).json({ apiVersion: "v1", ...intel });
+      }
+
       // 3. Public self-service key registration: GET|POST /api/v1/keys/
       if (segments[0] === "keys" && segments.length === 1) {
         if (req.method === "GET") {

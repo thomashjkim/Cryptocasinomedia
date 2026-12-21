@@ -56,3 +56,19 @@
 - [The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/) (2026-11-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/index.md)
 - [CFTC investigates Kalshi over event contract submissions](https://cryptocasinomedia.com/press-releases/cftc-investigates-kalshi-over-event-contract-submissions-2026/) (2026-11-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/cftc-investigates-kalshi-over-event-contract-submissions-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cftc-investigates-kalshi-over-event-contract-submissions-2026/index.md)
 - [Kalshi Could Be in Serious Trouble as CFTC Threatens Possible Enforcement Action](https://cryptocasinomedia.com/press-releases/kalshi-could-be-in-serious-trouble-as-cftc-threatens-possible-enforcement-acti-2026/) (2026-11-11 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/kalshi-could-be-in-serious-trouble-as-cftc-threatens-possible-enforcement-acti-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshi-could-be-in-serious-trouble-as-cftc-threatens-possible-enforcement-acti-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Kalshi | CFTC-Regulated Prediction Market | 88 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 41 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Polymarket | Crypto Prediction Market | 31 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 21 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+| Binance | Global Crypto Exchange & Ecosystem | 15 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 10 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 9 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| DraftKings | US Sportsbook & iGaming Operator | 8 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| Crypto.com | Crypto Exchange, Payments & Sports Event Markets | 8 | [Hub](https://cryptocasinomedia.com/companies/crypto-com/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 8 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+<!-- COOCCURRENCE_END -->

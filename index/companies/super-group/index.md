@@ -54,3 +54,19 @@
 - [Betway confirms landmark Manchester United partnership](https://cryptocasinomedia.com/press-releases/betway-confirms-landmark-manchester-united-partnership-2026/) (2026-08-05 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/betway-confirms-landmark-manchester-united-partnership-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betway-confirms-landmark-manchester-united-partnership-2026/index.md)
 - [Betway to become Manchester United’s official principal partner from 2026/27](https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/) (2026-08-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/index.md)
 - [Super Group flips loss to profit in Q2 as Betway steams ahead in Africa](https://cryptocasinomedia.com/press-releases/super-group-flips-loss-to-profit-in-q2-as-betway-steams-ahead-in-africa-2026/) (2026-08-05 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/super-group-flips-loss-to-profit-in-q2-as-betway-steams-ahead-in-africa-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/super-group-flips-loss-to-profit-in-q2-as-betway-steams-ahead-in-africa-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| bet365 | Global Online Sportsbook & Casino Operator | 7 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Entain | Global Sports Betting & Gaming Group | 5 | [Hub](https://cryptocasinomedia.com/companies/entain/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 2 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| Play'n GO | Global Regulated Online Casino Slot Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/playn-go/) |
+| FanDuel | US Sportsbook & iGaming Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| Evolution | Live Casino & iGaming B2B Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 2 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| Kindred Group (Unibet) | European Online Gambling Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/kindred-group/) |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betano-kaizen/) |
+| Melco Resorts | Macau & Global Integrated Casino Resort Group | 1 | [Hub](https://cryptocasinomedia.com/companies/melco-resorts/) |
+<!-- COOCCURRENCE_END -->

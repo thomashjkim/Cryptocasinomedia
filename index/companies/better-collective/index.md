@@ -54,3 +54,10 @@
 - [Better Collective makes NFL play as season gets underway](https://cryptocasinomedia.com/press-releases/better-collective-makes-nfl-play-as-season-gets-underway-2025/) (2025-09-15 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/better-collective-makes-nfl-play-as-season-gets-underway-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/better-collective-makes-nfl-play-as-season-gets-underway-2025/index.md)
 - [Better Collective’s Q2 revenue drops 18% but firm’s 2025 targets unchanged](https://cryptocasinomedia.com/press-releases/better-collectives-q2-revenue-drops-18-but-firms-2025-targets-unchanged-2025/) (2025-08-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/better-collectives-q2-revenue-drops-18-but-firms-2025-targets-unchanged-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/better-collectives-q2-revenue-drops-18-but-firms-2025-targets-unchanged-2025/index.md)
 - [Better Collective to report on esports as standalone segment](https://cryptocasinomedia.com/press-releases/better-collective-to-report-on-esports-as-standalone-segment-2025/) (2025-08-14 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/better-collective-to-report-on-esports-as-standalone-segment-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/better-collective-to-report-on-esports-as-standalone-segment-2025/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Betsson Group | International Online Casino & Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+<!-- COOCCURRENCE_END -->

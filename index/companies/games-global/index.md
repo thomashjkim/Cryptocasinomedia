@@ -50,3 +50,12 @@
 - [Games Global partners with the WWE in three-year slot deal](https://cryptocasinomedia.com/press-releases/games-global-partners-with-the-wwe-in-three-year-slot-deal-2024/) (2024-07-31 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/games-global-partners-with-the-wwe-in-three-year-slot-deal-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/games-global-partners-with-the-wwe-in-three-year-slot-deal-2024/index.md)
 - [Entain names Gavin Isaacs as next Chief Executive Officer](https://cryptocasinomedia.com/press-releases/entain-names-gavin-isaacs-as-next-chief-executive-officer-2024/) (2024-07-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/entain-names-gavin-isaacs-as-next-chief-executive-officer-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/entain-names-gavin-isaacs-as-next-chief-executive-officer-2024/index.md)
 - [Blueprint Gaming clinches Games Global deal](https://cryptocasinomedia.com/press-releases/blueprint-gaming-clinches-games-global-deal-2023/) (2023-03-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/blueprint-gaming-clinches-games-global-deal-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/blueprint-gaming-clinches-games-global-deal-2023/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Hard Rock Bet | US Sportsbook, Casino & Hospitality Brand | 3 | [Hub](https://cryptocasinomedia.com/companies/hard-rock-bet/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 1 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| Entain | Global Sports Betting & Gaming Group | 1 | [Hub](https://cryptocasinomedia.com/companies/entain/) |
+<!-- COOCCURRENCE_END -->

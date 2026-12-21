@@ -175,7 +175,17 @@ static_pages = [
     ("https://cryptocasinomedia.com/companies/", latest_date, "daily", "0.9"),
     ("https://cryptocasinomedia.com/compare/", latest_date, "weekly", "0.9"),
     ("https://cryptocasinomedia.com/trackers/", latest_date, "daily", "0.95"),
+    ("https://cryptocasinomedia.com/intelligence/", latest_date, "weekly", "0.95"),
+    ("https://cryptocasinomedia.com/reports/", latest_date, "weekly", "0.95"),
+    ("https://cryptocasinomedia.com/open-data/", latest_date, "weekly", "0.9"),
 ]
+for _hub_name in ("intelligence", "reports"):
+    _hub_root = os.path.join(PROJECT_ROOT, "index", _hub_name)
+    if os.path.isdir(_hub_root):
+        for _hslug in sorted(os.listdir(_hub_root)):
+            _hdir = os.path.join(_hub_root, _hslug)
+            if os.path.isdir(_hdir) and os.path.exists(os.path.join(_hdir, "index.html")):
+                static_pages.append((f"https://cryptocasinomedia.com/{_hub_name}/{_hslug}/", latest_date, "weekly", "0.9"))
 _compare_root = os.path.join(PROJECT_ROOT, "index", "compare")
 if os.path.isdir(_compare_root):
     for _cslug in sorted(os.listdir(_compare_root)):
