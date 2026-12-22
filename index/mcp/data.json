@@ -1,0 +1,127 @@
+{
+  "url": "https://cryptocasinomedia.com/mcp/",
+  "jsonUrl": "https://cryptocasinomedia.com/mcp/data.json",
+  "mdUrl": "https://cryptocasinomedia.com/mcp/index.md",
+  "serverName": "com.cryptocasinomedia/newsroom",
+  "endpoint": "https://cryptocasinomedia.com/api/mcp/",
+  "transport": "streamable-http",
+  "auth": "none (free zero-auth)",
+  "dateModified": "2026-12-22T17:34:26Z",
+  "installCommands": {
+    "claudeCode": "claude mcp add --transport http cryptocasinomedia https://cryptocasinomedia.com/api/mcp/",
+    "codex": "codex mcp add cryptocasinomedia --url https://cryptocasinomedia.com/api/mcp/",
+    "cursorOrClaudeDesktop": {
+      "mcpServers": {
+        "cryptocasinomedia": {
+          "url": "https://cryptocasinomedia.com/api/mcp/"
+        }
+      }
+    },
+    "vscode": {
+      "servers": {
+        "cryptocasinomedia": {
+          "type": "http",
+          "url": "https://cryptocasinomedia.com/api/mcp/"
+        }
+      }
+    }
+  },
+  "examplePrompts": [
+    "Compare Kalshi vs Polymarket in 2026 using CryptoCasinoMedia's latest coverage and regulatory status.",
+    "Which U.S. states currently restrict or ban sweepstakes casinos in 2026? Show the latest AG actions.",
+    "Give me a B2B briefing of the last 10 crypto casino M&A, funding, and partnership deals in 2026.",
+    "What changed with Curacao LOK licensing versus Anjouan in 2026?",
+    "Pull the 13-year Pulse Index trend for stablecoin payments in iGaming."
+  ],
+  "tools": [
+    {
+      "name": "get_newsroom_metrics",
+      "parameters": "None",
+      "mode": "Read-only",
+      "description": "Live newsroom counts (65,000+ articles), category totals, and latest headlines."
+    },
+    {
+      "name": "search_articles",
+      "parameters": "query, category?, state?, limit?",
+      "mode": "Read-only",
+      "description": "Full-text search across 65,000+ press releases & news by keyword, vertical, or U.S. state."
+    },
+    {
+      "name": "get_article_details",
+      "parameters": "slug (required)",
+      "mode": "Read-only",
+      "description": "Full structured article text, metadata, image attribution, canonical, JSON & MD URLs."
+    },
+    {
+      "name": "get_industry_statistics",
+      "parameters": "dataset?",
+      "mode": "Read-only",
+      "description": "First-party benchmarks: overview, monthly_trends, payment_rails, regulation, operators."
+    },
+    {
+      "name": "get_local_market_intelligence",
+      "parameters": "state?, limit?",
+      "mode": "Read-only",
+      "description": "51-jurisdiction U.S. regulatory status (casino, sportsbook, sweepstakes) + state-matched news."
+    },
+    {
+      "name": "get_company_intelligence",
+      "parameters": "slug?",
+      "mode": "Read-only",
+      "description": "Analytics, quarterly velocity, FAQs & release timelines for 101 tracked companies/regulators."
+    },
+    {
+      "name": "compare_entities",
+      "parameters": "entity_a, entity_b (required)",
+      "mode": "Read-only",
+      "description": "Side-by-side comparison of any two tracked entities (e.g., kalshi vs polymarket)."
+    },
+    {
+      "name": "query_b2b_intelligence",
+      "parameters": "dataset (required), q?, year?, jurisdiction?, role?, entity?, limit?",
+      "mode": "Read-only",
+      "description": "Query M&A deals, enforcement fines, exec moves, partnerships, 13-yr Pulse Index & co-occurrence graph."
+    },
+    {
+      "name": "submit_press_release",
+      "parameters": "company, contactEmail, headline, category, body, imageUrl?",
+      "mode": "Write",
+      "description": "Validate and structure a B2B press release submission payload for editorial review."
+    },
+    {
+      "name": "submit_agent_feedback",
+      "parameters": "agent_name, agent_type, category, message, rating?",
+      "mode": "Write",
+      "description": "Submit structured bug reports, missing-topic gaps, or experience ratings directly to engineering."
+    }
+  ],
+  "prompts": [
+    {
+      "name": "latest_igaming_briefing",
+      "arguments": "category?",
+      "description": "Generate an executive B2B briefing of the latest crypto casino & iGaming news."
+    },
+    {
+      "name": "regulatory_compliance_check",
+      "arguments": "jurisdiction (required)",
+      "description": "Summarize recent regulatory updates for a jurisdiction (e.g., New Jersey, Curacao, Brazil)."
+    },
+    {
+      "name": "draft_press_release",
+      "arguments": "company, announcement (required)",
+      "description": "Draft and validate a B2B press release ready for CryptoCasinoMedia distribution."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "cryptocasinomedia://newsroom/metrics",
+      "mimeType": "application/json",
+      "description": "Real-time JSON summary of indexed articles and category counts."
+    },
+    {
+      "uri": "cryptocasinomedia://discovery/endpoints",
+      "mimeType": "application/json",
+      "description": "Canonical URLs for data.json, index.md, llms.txt, A2A Agent Card, and OpenAPI spec."
+    }
+  ]
+}

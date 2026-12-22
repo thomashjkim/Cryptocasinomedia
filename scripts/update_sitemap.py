@@ -172,6 +172,7 @@ static_pages = [
     ("https://cryptocasinomedia.com/press-release-seo/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/agent/", "2026-09-15", "weekly", "0.7"),
     ("https://cryptocasinomedia.com/developers/", latest_date, "weekly", "0.9"),
+    ("https://cryptocasinomedia.com/mcp/", latest_date, "weekly", "0.95"),
     ("https://cryptocasinomedia.com/companies/", latest_date, "daily", "0.9"),
     ("https://cryptocasinomedia.com/compare/", latest_date, "weekly", "0.9"),
     ("https://cryptocasinomedia.com/trackers/", latest_date, "daily", "0.95"),
@@ -520,6 +521,7 @@ CryptoCasinoMedia currently indexes **{len(published_sorted) + len(archive_all):
 - JSON Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
 - Markdown Pattern: Append `index.md` or `.md` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/index.md` or `https://cryptocasinomedia.com/press-releases/<slug>.md`)
 - Remote Streamable HTTP MCP Server: https://cryptocasinomedia.com/api/mcp/ (`com.cryptocasinomedia/newsroom`)
+- MCP Server Quickstart & Tool Docs (Zero-Auth): https://cryptocasinomedia.com/mcp/ (`data.json` · `index.md`)
 - A2A Agent Card: https://cryptocasinomedia.com/.well-known/agent.json
 - OpenAPI 3.1 Spec: https://cryptocasinomedia.com/openapi.json
 

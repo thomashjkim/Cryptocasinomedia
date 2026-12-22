@@ -254,6 +254,21 @@
       "source": "/press-releases/global-cryptocurrency-casinos-maximum-regulations-2025/",
       "destination": "/regulation/",
       "permanent": true
+    },
+    {
+      "source": "/script>",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/script%3E",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/script%3E/",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "rewrites": [

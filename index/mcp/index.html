@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCP Server Quickstart (Zero-Auth) | CryptoCasinoMedia</title>
+    <meta name="description" content="Connect Claude Code, Codex, Cursor, VS Code &amp; ChatGPT to CryptoCasinoMedia&#x27;s free Streamable HTTP MCP server (10 tools, 65,000+ iGaming articles, 51 U.S. states).">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://cryptocasinomedia.com/mcp/" id="canonical-link">
+    <link rel="alternate" type="application/json" href="https://cryptocasinomedia.com/mcp/data.json">
+    <link rel="alternate" type="text/markdown" href="https://cryptocasinomedia.com/mcp/index.md">
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MCP Server Quickstart (Zero-Auth) | CryptoCasinoMedia">
+    <meta property="og:description" content="Connect Claude Code, Codex, Cursor, VS Code &amp; ChatGPT to CryptoCasinoMedia&#x27;s free Streamable HTTP MCP server (10 tools, 65,000+ iGaming articles, 51 U.S. states).">
+    <meta property="og:url" content="https://cryptocasinomedia.com/mcp/">
+    <meta property="og:site_name" content="CryptoCasinoMedia">
+    <meta property="og:image" content="https://cryptocasinomedia.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MCP Server Quickstart (Zero-Auth) | CryptoCasinoMedia">
+    <meta name="twitter:description" content="Connect Claude Code, Codex, Cursor, VS Code &amp; ChatGPT to CryptoCasinoMedia&#x27;s free Streamable HTTP MCP server (10 tools, 65,000+ iGaming articles, 51 U.S. states).">
+    <meta name="twitter:image" content="https://cryptocasinomedia.com/og-image.jpg">
+    <meta name="twitter:site" content="@CryptoCasinoM">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "CryptoCasinoMedia MCP Server Quickstart", "description": "Connect Claude, ChatGPT, Cursor, VS Code, and Codex to CryptoCasinoMedia's free zero-auth Streamable HTTP MCP server.", "url": "https://cryptocasinomedia.com/mcp/", "dateModified": "2026-12-22T17:34:26Z", "publisher": {"@type": "Organization", "name": "CryptoCasinoMedia", "url": "https://cryptocasinomedia.com/"}}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-248GHH3FQZ"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-248GHH3FQZ');</script>
+    <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script defer src="/js/view-switcher.js"></script>
+    <link rel="stylesheet" href="/tailwind.css">
+    <style>body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }</style>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+<body class="min-h-screen bg-white text-gray-900 font-sans flex flex-col selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- Static forms definition -->
+    <form name="contact" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+        <input type="hidden" name="form-name" value="contact">
+        <input name="name">
+        <input name="email">
+        <input name="subject">
+        <textarea name="message"></textarea>
+    </form>
+    <form name="press-release" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+        <input type="hidden" name="form-name" value="press-release">
+        <input name="company">
+        <input name="contact-name">
+        <input name="email">
+        <input name="distribution-date">
+        <input name="headline">
+        <select name="category"></select>
+        <textarea name="body"></textarea>
+        <input name="image-url">
+    </form>
+
+    <!-- 상단 유틸리티 바 -->
+    <div id="utility-top-bar" class="bg-gray-100 border-b border-gray-200 py-1.5 px-4 sm:px-6 lg:px-8 text-[11px] uppercase tracking-wider text-gray-500 flex justify-between items-center">
+        <div class="flex gap-4">
+            <span class="hidden sm:inline">Free iGaming PR Distribution · Humans &amp; AI Agents (MCP Ready)</span>
+        </div>
+        <div class="flex gap-4 items-center">
+            <a href="/about/" class="hover:text-gray-900 transition-colors">About</a>
+            <a href="/editorial-standards/" class="hover:text-gray-900 transition-colors">Editorial Standards</a>
+            <a href="/guides/" class="hover:text-gray-900 transition-colors">Guides</a>
+            <a href="/advertise/" class="hover:text-gray-900 transition-colors">Advertise</a>
+            <a href="/submit/" class="hover:text-blue-700 font-medium transition-colors mr-2">Submit Press Release</a>
+        </div>
+    </div>
+
+    <!-- 주 네비게이션 헤더 -->
+    <header id="primary-nav" class="bg-white border-b border-gray-200 sticky top-0 z-40">
+                <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex justify-between items-center h-16">
+                        <a href="/" class="flex-shrink-0 flex items-center">
+                            
+                <div class="flex items-center gap-2">
+                    <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="100" height="100" fill="#111111" />
+                        <path d="M40 30H25V70H40V60H35V40H40V30Z" fill="#FFF" />
+                        <path d="M60 30H45V70H60V60H55V40H60V30Z" fill="#FFF" />
+                        <path d="M85 30H65V70H75V45L80 55L85 45V70H95V30H85Z" fill="#FFF" />
+                    </svg>
+                    <span class="font-semibold tracking-tight text-lg text-gray-900">CryptoCasinoMedia</span>
+                </div>
+            
+                        </a>
+                        <nav class="hidden lg:flex items-center gap-6 xl:gap-8">
+                            
+                <a href="/press-releases/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Press Releases
+                </a>
+            
+                <a href="/crypto-casinos/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Crypto Casinos
+                </a>
+            
+                <a href="/sportsbook/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Sportsbook
+                </a>
+            
+                <a href="/regulation/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Regulation
+                </a>
+            
+                <a href="/payments/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Payments
+                </a>
+            
+                <a href="/sweepstakes/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Sweepstakes
+                </a>
+            
+                <a href="/local/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Local
+                </a>
+            
+                        </nav>
+                        <div class="hidden lg:flex items-center relative">
+                            <div class="flex items-center border border-gray-200 rounded-sm px-2.5 py-1 bg-gray-50 focus-within:bg-white focus-within:border-gray-400 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-400 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                                <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-400 font-medium">
+                            </div>
+                            <!-- Live Search Results -->
+                            <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
+                        </div>
+                        <div class="lg:hidden flex items-center">
+                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" class="text-gray-700 hover:text-gray-900 p-2 focus:outline-none">
+                                <span id="mobile-menu-icon-container">
+                                    <svg id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-200 bg-white">
+                    <div class="px-2 pt-2 pb-3 space-y-1">
+                        
+                <a href="/press-releases/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Press Releases
+                </a>
+            
+                <a href="/crypto-casinos/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Crypto Casinos
+                </a>
+            
+                <a href="/sportsbook/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Sportsbook
+                </a>
+            
+                <a href="/regulation/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Regulation
+                </a>
+            
+                <a href="/payments/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Payments
+                </a>
+            
+                <a href="/sweepstakes/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Sweepstakes
+                </a>
+            
+                <a href="/local/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Local
+                </a>
+            
+                    </div>
+                </div>
+            </header>
+
+    <!-- 콘텍스트 L2 서브 네비게이션 -->
+    <div id="context-sub-nav" class="bg-white border-b border-gray-200 overflow-x-auto no-scrollbar hidden"></div>
+
+    <!-- 메인 콘텐츠 영역 -->
+    <main id="main-content" class="flex-grow">
+    <div class="max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8 py-10 font-sans">
+        <nav aria-label="Breadcrumb" class="text-xs font-mono text-gray-500 mb-5 flex items-center gap-2">
+            <a href="/" class="hover:text-blue-700">Home</a>
+            <span>/</span>
+            <a href="/developers/" class="hover:text-blue-700">Developers</a>
+            <span>/</span>
+            <span class="text-gray-900">MCP Server</span>
+        </nav>
+
+        <header class="mb-8 border-b border-gray-200 pb-6">
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+                <span class="text-[11px] uppercase tracking-widest font-semibold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-sm font-mono">Streamable HTTP MCP</span>
+                <span class="text-[11px] uppercase tracking-widest font-semibold text-green-800 bg-green-50 px-2.5 py-1 rounded-sm font-mono">Free &bull; No API Key Required</span>
+                <span class="text-[11px] font-mono text-gray-500 ml-auto">Updated: December 22, 2026</span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-gray-900 mb-3">CryptoCasinoMedia MCP Server Quickstart</h1>
+            <p class="text-base text-gray-600 max-w-3xl leading-relaxed mb-5">
+                Connect Claude, ChatGPT, Cursor, VS Code, or Codex directly to CryptoCasinoMedia&apos;s 65,000+ article B2B crypto casino &amp; iGaming corpus, 101 company intelligence hubs, 51 U.S. state regulatory profiles, and 13-year Pulse Index — with zero authentication required.
+            </p>
+            <div class="bg-gray-900 text-gray-100 rounded-sm p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 font-mono text-sm">
+                <div><span class="text-gray-400 mr-2">Hosted Server URL:</span><code class="text-blue-300 select-all">https://cryptocasinomedia.com/api/mcp/</code></div>
+                <div class="text-xs text-gray-400">Server ID: <code class="text-gray-200">com.cryptocasinomedia/newsroom</code></div>
+            </div>
+        </header>
+
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold text-gray-900 mb-4">1. One-Line Setup by Client</h2>
+            <div class="space-y-4">
+                <div class="bg-white border border-gray-200 rounded-sm p-5">
+                    <h3 class="text-sm font-semibold text-gray-900 uppercase tracking-wider font-mono mb-2">Claude Code (CLI)</h3>
+                    <pre class="bg-gray-900 text-gray-100 p-3.5 rounded-sm text-xs sm:text-sm overflow-x-auto m-0"><code>claude mcp add --transport http cryptocasinomedia https://cryptocasinomedia.com/api/mcp/</code></pre>
+                </div>
+                <div class="bg-white border border-gray-200 rounded-sm p-5">
+                    <h3 class="text-sm font-semibold text-gray-900 uppercase tracking-wider font-mono mb-2">OpenAI Codex (CLI)</h3>
+                    <pre class="bg-gray-900 text-gray-100 p-3.5 rounded-sm text-xs sm:text-sm overflow-x-auto m-0"><code>codex mcp add cryptocasinomedia --url https://cryptocasinomedia.com/api/mcp/</code></pre>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-white border border-gray-200 rounded-sm p-5">
+                        <h3 class="text-sm font-semibold text-gray-900 uppercase tracking-wider font-mono mb-2">Cursor / Claude Desktop (<code>mcp.json</code>)</h3>
+                        <pre class="bg-gray-900 text-gray-100 p-3.5 rounded-sm text-xs overflow-x-auto m-0"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;cryptocasinomedia&quot;: {
+      &quot;url&quot;: &quot;https://cryptocasinomedia.com/api/mcp/&quot;
+    }
+  }
+}</code></pre>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-sm p-5">
+                        <h3 class="text-sm font-semibold text-gray-900 uppercase tracking-wider font-mono mb-2">VS Code (<code>.vscode/mcp.json</code>)</h3>
+                        <pre class="bg-gray-900 text-gray-100 p-3.5 rounded-sm text-xs overflow-x-auto m-0"><code>{
+  &quot;servers&quot;: {
+    &quot;cryptocasinomedia&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://cryptocasinomedia.com/api/mcp/&quot;
+    }
+  }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold text-gray-900 mb-3">2. Example Prompts to Try Immediately</h2>
+            <p class="text-sm text-gray-600 mb-3">Once connected, paste any of these into your AI assistant:</p>
+            <ul class="space-y-2 m-0 p-0 list-none">
+                <li class="p-3.5 bg-gray-50 border border-gray-200 rounded-sm text-sm text-gray-900 font-medium">&ldquo;Compare Kalshi vs Polymarket in 2026 using CryptoCasinoMedia&#x27;s latest coverage and regulatory status.&rdquo;</li>
+                <li class="p-3.5 bg-gray-50 border border-gray-200 rounded-sm text-sm text-gray-900 font-medium">&ldquo;Which U.S. states currently restrict or ban sweepstakes casinos in 2026? Show the latest AG actions.&rdquo;</li>
+                <li class="p-3.5 bg-gray-50 border border-gray-200 rounded-sm text-sm text-gray-900 font-medium">&ldquo;Give me a B2B briefing of the last 10 crypto casino M&amp;A, funding, and partnership deals in 2026.&rdquo;</li>
+                <li class="p-3.5 bg-gray-50 border border-gray-200 rounded-sm text-sm text-gray-900 font-medium">&ldquo;What changed with Curacao LOK licensing versus Anjouan in 2026?&rdquo;</li>
+                <li class="p-3.5 bg-gray-50 border border-gray-200 rounded-sm text-sm text-gray-900 font-medium">&ldquo;Pull the 13-year Pulse Index trend for stablecoin payments in iGaming.&rdquo;</li>
+            </ul>
+        </section>
+
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold text-gray-900 mb-3">3. Available MCP Tools (10 Total &bull; Zero-Auth)</h2>
+            <div class="overflow-x-auto border border-gray-200 rounded-sm mb-8"><table class="w-full border-collapse text-left"><thead><tr><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Tool Name</th><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Parameters</th><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Mode</th><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Description</th></tr></thead><tbody><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">get_newsroom_metrics</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">None</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Read-only</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Live newsroom counts (65,000+ articles), category totals, and latest headlines.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">search_articles</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">query, category?, state?, limit?</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Read-only</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Full-text search across 65,000+ press releases & news by keyword, vertical, or U.S. state.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">get_article_details</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">slug (required)</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Read-only</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Full structured article text, metadata, image attribution, canonical, JSON & MD URLs.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">get_industry_statistics</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">dataset?</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Read-only</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">First-party benchmarks: overview, monthly_trends, payment_rails, regulation, operators.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">get_local_market_intelligence</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">state?, limit?</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Read-only</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">51-jurisdiction U.S. regulatory status (casino, sportsbook, sweepstakes) + state-matched news.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">get_company_intelligence</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">slug?</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Read-only</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Analytics, quarterly velocity, FAQs & release timelines for 101 tracked companies/regulators.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">compare_entities</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">entity_a, entity_b (required)</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Read-only</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Side-by-side comparison of any two tracked entities (e.g., kalshi vs polymarket).</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">query_b2b_intelligence</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">dataset (required), q?, year?, jurisdiction?, role?, entity?, limit?</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Read-only</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Query M&A deals, enforcement fines, exec moves, partnerships, 13-yr Pulse Index & co-occurrence graph.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">submit_press_release</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">company, contactEmail, headline, category, body, imageUrl?</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Write</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Validate and structure a B2B press release submission payload for editorial review.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">submit_agent_feedback</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">agent_name, agent_type, category, message, rating?</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Write</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Submit structured bug reports, missing-topic gaps, or experience ratings directly to engineering.</td></tr></tbody></table></div>
+        </section>
+
+        <section class="mb-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <h2 class="text-xl font-semibold text-gray-900 mb-3">4. Built-in Prompts (3)</h2>
+                <div class="overflow-x-auto border border-gray-200 rounded-sm mb-8"><table class="w-full border-collapse text-left"><thead><tr><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Prompt</th><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Arguments</th><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Purpose</th></tr></thead><tbody><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">latest_igaming_briefing</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">category?</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Generate an executive B2B briefing of the latest crypto casino & iGaming news.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">regulatory_compliance_check</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">jurisdiction (required)</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Summarize recent regulatory updates for a jurisdiction (e.g., New Jersey, Curacao, Brazil).</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">draft_press_release</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">company, announcement (required)</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Draft and validate a B2B press release ready for CryptoCasinoMedia distribution.</td></tr></tbody></table></div>
+            </div>
+            <div>
+                <h2 class="text-xl font-semibold text-gray-900 mb-3">5. MCP Resources (2)</h2>
+                <div class="overflow-x-auto border border-gray-200 rounded-sm mb-8"><table class="w-full border-collapse text-left"><thead><tr><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Resource URI</th><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">MIME Type</th><th class="text-left py-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-600 border-b border-gray-200 bg-gray-50">Description</th></tr></thead><tbody><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">cryptocasinomedia://newsroom/metrics</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">application/json</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Real-time JSON summary of indexed articles and category counts.</td></tr><tr><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">cryptocasinomedia://discovery/endpoints</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">application/json</td><td class="py-2 px-3 text-sm text-gray-800 border-b border-gray-100">Canonical URLs for data.json, index.md, llms.txt, A2A Agent Card, and OpenAPI spec.</td></tr></tbody></table></div>
+            </div>
+        </section>
+
+        <section class="mb-10 bg-gray-50 border border-gray-200 p-5 rounded-sm">
+            <h2 class="text-base font-semibold text-gray-900 mb-2">Discovery Metadata &amp; Related APIs</h2>
+            <div class="flex flex-wrap gap-3 text-xs font-mono">
+                <a href="/.well-known/mcp/server-card.json" class="text-blue-700 hover:underline">MCP Server Card (JSON)</a>
+                <a href="/.well-known/agent.json" class="text-blue-700 hover:underline">A2A Agent Card</a>
+                <a href="/openapi.json" class="text-blue-700 hover:underline">OpenAPI 3.1 Spec</a>
+                <a href="/developers/" class="text-blue-700 hover:underline">REST API v1 Portal</a>
+                <a href="/llms.txt" class="text-blue-700 hover:underline">llms.txt</a>
+                <a href="/trackers/" class="text-blue-700 hover:underline">2026 Live Trackers</a>
+                <a href="/compare/" class="text-blue-700 hover:underline">2026 Comparisons</a>
+            </div>
+        </section>
+
+        <div class="border-t border-gray-200 pt-6 flex flex-wrap items-center justify-between gap-3 text-xs text-gray-500 font-mono">
+            <span>No API key required &bull; CORS enabled &bull; Updated 2026-12-22T17:34:26Z</span>
+            <div class="flex items-center gap-3">
+                <a href="/mcp/data.json" class="hover:text-blue-700">Page JSON</a>
+                <span>&middot;</span>
+                <a href="/mcp/index.md" class="hover:text-blue-700">Page Markdown</a>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <!-- 푸터 -->
+    <footer id="footer" class="bg-gray-900 text-white mt-16 py-12">
+                <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                        <div class="col-span-1 md:col-span-2">
+                            
+                <div class="flex items-center gap-2">
+                    <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="100" height="100" fill="#FFFFFF" />
+                        <path d="M40 30H25V70H40V60H35V40H40V30Z" fill="#111" />
+                        <path d="M60 30H45V70H60V60H55V40H60V30Z" fill="#111" />
+                        <path d="M85 30H65V70H75V45L80 55L85 45V70H95V30H85Z" fill="#111" />
+                    </svg>
+                    <span class="font-semibold tracking-tight text-lg text-white">CryptoCasinoMedia</span>
+                </div>
+            
+                            <p class="text-gray-400 mt-4 text-sm max-w-sm leading-relaxed">
+                                CryptoCasinoMedia is an independent B2B crypto gambling and iGaming market intelligence publisher.
+                            </p>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h4>
+                            <ul class="space-y-2 text-sm text-gray-400">
+                                <li><a href="/press-releases/" class="hover:text-white transition-colors">Press Releases</a></li>
+                                <li><a href="/regulation/" class="hover:text-white transition-colors">Regulation & Compliance</a></li>
+                                <li><a href="/payments/" class="hover:text-white transition-colors">Payments & Tech</a></li>
+                                <li><a href="/sweepstakes/" class="hover:text-white transition-colors">Sweepstakes</a></li>
+                                <li><a href="/industry/crypto/" class="hover:text-white transition-colors">Crypto Industry</a></li>
+                                <li><a href="/industry/igaming/" class="hover:text-white transition-colors">iGaming Industry</a></li>
+                                <li><a href="/datasets/" class="hover:text-white transition-colors">Industry Data &amp; Statistics</a></li>
+                                <li><a href="/companies/" class="hover:text-white transition-colors">Company Intelligence</a></li>
+                                <li><a href="/trackers/" class="hover:text-white transition-colors">Live Trackers (2026)</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h4>
+                            <ul class="space-y-2 text-sm text-gray-400">
+                                <li><a href="/about/" class="hover:text-white transition-colors">About Us</a></li>
+                                <li><a href="/editorial-standards/" class="hover:text-white transition-colors">Editorial Standards</a></li>
+                                <li><a href="/advertise/" class="hover:text-white transition-colors">Advertise</a></li>
+                                <li><a href="/submit/" class="hover:text-white transition-colors">Submit Release</a></li>
+                                <li><a href="/privacy/" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                                <li><a href="/terms/" class="hover:text-white transition-colors">Terms of Service</a></li>
+                                <li><a href="/how-crypto-casino-news-works/" class="hover:text-white transition-colors">How It Works</a></li>
+                                <li><a href="/aeo-best-practices/" class="hover:text-white transition-colors">AEO Guide</a></li>
+                                <li><a href="/press-release-seo/" class="hover:text-white transition-colors">Press Release SEO</a></li>
+                                <li><a href="/developers/" class="hover:text-white transition-colors">Developer &amp; Agent API</a></li>
+                                <li><a href="/feedback/" class="hover:text-white transition-colors">Agent Feedback</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="border-t border-gray-800 pt-8 text-xs text-gray-500 space-y-4 leading-relaxed">
+                        <p><strong>Disclaimer:</strong> CryptoCasinoMedia is an independent B2B crypto gambling and iGaming market intelligence publisher. We are not a casino operator. The content published on this site is intended for informational and industry analysis purposes only.</p>
+                        <p><strong>Responsible Gambling:</strong> If you or someone you know has a gambling problem, crisis counseling and referral services can be accessed by calling 1-800-GAMBLER.</p>
+                        <p><strong>Corporate Info:</strong> CryptoCasinoMedia Group LLC, 1209 North Orange Street, Wilmington, DE 19801, USA. Tel: +1 (302) 200-3498. Email: cryptocasinomedia@gmail.com For direct support, please use our <a href="/contact/" class="text-gray-400 hover:text-white transition-colors underline font-medium">Contact Form</a>.</p>
+                        <p>&copy; 2026 CryptoCasinoMedia. All rights reserved.</p>
+                    </div>
+                </div>
+            </footer>
+    <script>
+        function toggleMobileMenu() {
+            const m = document.getElementById("mobile-menu");
+            if (m) m.classList.toggle("hidden");
+        }
+        if (typeof lucide !== "undefined") lucide.createIcons();
+    </script>
+</body>
+</html>
