@@ -36,15 +36,19 @@ Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General
 
 ### LATEST TENNESSEE PRESS RELEASES
 
-170 matched in TN
+181 matched in TN
 sportsbook | Oct 17, 2026 • CasinoBeats
 [Underdog seeks injunction over Tennessee event-contract exchange](https://cryptocasinomedia.com/press-releases/underdog-seeks-injunction-over-tennessee-event-contract-exchange-2026/)
+sportsbook | Oct 16, 2026 • CDC Gaming
+[Tennessee: Underdog sues state over prediction market regulation](https://cryptocasinomedia.com/press-releases/tennessee-underdog-sues-state-over-prediction-market-regulation-2026/)
 sportsbook | Feb 20, 2026 • Gambling Insider
 [Tennessee Federal Court Sides With Kalshi, Breaking From Federal Rulings in Nevada and Maryland](https://cryptocasinomedia.com/press-releases/tennessee-federal-court-sides-with-kalshi-breaking-from-federal-rulings-in-nev-2026/)
 sportsbook | Feb 11, 2026 • Gambling Insider
 [Tennessee Judge Casts Doubt on CFTC Authority Over Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/tennessee-judge-casts-doubt-on-cftc-authority-over-sports-prediction-markets-2026/)
 sweepstakes | Jan 23, 2026 • CasinoBeats
 [Tennessee Proposes Banning Sweepstakes Casinos as States Continue Crackdowns](https://cryptocasinomedia.com/press-releases/tennessee-proposes-banning-sweepstakes-casinos-as-states-continue-crackdowns-2026/)
+sportsbook | Jan 12, 2026 • CDC Gaming
+[Tennessee regulator targets prediction markets in latest cease-and-desist orders](https://cryptocasinomedia.com/press-releases/tennessee-regulator-targets-prediction-markets-in-latest-cease-and-desist-orde-2026/)
 sportsbook | Jan 12, 2026 • CasinoBeats
 [Tennessee Sends Cease-and-Desist Letters To Kalshi, Polymarket, Crypto.com Over Sports Contracts](https://cryptocasinomedia.com/press-releases/tennessee-sends-cease-and-desist-letters-to-kalshi-polymarket-cryptocom-over-s-2026/)
 sweepstakes | Dec 02, 2025 • CasinoBeats
@@ -53,10 +57,6 @@ sportsbook | Aug 29, 2025 • SBC News
 [Why Tennessee has joined Department of Justice plea to fix illegal gambling tax crisis](https://cryptocasinomedia.com/press-releases/why-tennessee-has-joined-department-of-justice-plea-to-fix-illegal-gambling-ta-2025/)
 sportsbook | Jun 12, 2025 • iGaming Business
 [Tennessee sports betting handle up 15.4% in May from 2024](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-up-154-in-may-from-2024/)
-sportsbook | May 23, 2025 • iGaming Business
-[Tennessee sports betting gross handle rises 21.7% in April](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-gross-handle-rises-217-in-april-2025/)
-sportsbook | Apr 24, 2025 • iGaming Business
-[Tennessee sports betting handle rises to $548.6 million in March](https://cryptocasinomedia.com/press-releases/tennessee-sports-betting-handle-rises-to-5486-million-in-march-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/tennessee/data.json) · [Markdown](https://cryptocasinomedia.com/local/tennessee/index.md)
 

@@ -36,11 +36,15 @@ Connecticut Department of Consumer Protection (DCP) Gaming Division
 
 ### LATEST CONNECTICUT PRESS RELEASES
 
-258 matched in CT
+279 matched in CT
+sportsbook | Sep 14, 2026 • CDC Gaming
+[Connecticut orders nine prediction market companies to stop offering sports bets](https://cryptocasinomedia.com/press-releases/connecticut-orders-nine-prediction-market-companies-to-stop-offering-sports-be-2026/)
 sportsbook | Aug 27, 2026 • Gambling Insider
 [Connecticut-Kalshi Fight Deepens With New Enforcement Lawsuit](https://cryptocasinomedia.com/press-releases/connecticut-kalshi-fight-deepens-with-new-enforcement-lawsuit-2026/)
 sportsbook | Aug 11, 2026 • Gambling Insider
 [Connecticut Judge Finds Kalshi Sports Contracts Are Not Swaps, Rejects Preemption Bid](https://cryptocasinomedia.com/press-releases/connecticut-judge-finds-kalshi-sports-contracts-are-not-swaps-rejects-preempti-2026/)
+sportsbook | Aug 10, 2026 • CDC Gaming
+[Connecticut federal court denies Kalshi preliminary injunction motion](https://cryptocasinomedia.com/press-releases/connecticut-federal-court-denies-kalshi-preliminary-injunction-motion-2026/)
 sportsbook | Jul 11, 2025 • CasinoBeats
 [DraftKings Agrees to Return $3M to Connecticut Players Over Misleading Marketing Practices](https://cryptocasinomedia.com/press-releases/draftkings-agrees-to-return-3m-to-connecticut-players-over-misleading-marketin-2025/)
 regulation | May 30, 2025 • CasinoBeats
@@ -53,10 +57,6 @@ sportsbook | May 22, 2023 • Focus Gaming News
 [Connecticut sports betting handle reaches $126m in April](https://cryptocasinomedia.com/press-releases/connecticut-sports-betting-handle-reaches-126m-in-april-2023/)
 sportsbook | Apr 19, 2023 • Focus Gaming News
 [Connecticut sports betting handle reaches $160m in March](https://cryptocasinomedia.com/press-releases/connecticut-sports-betting-handle-reaches-160m-in-march-2023/)
-regulation | Nov 24, 2026 • PR Newswire
-[IDEMIA Public Security Partners with the Connecticut Department of Motor Vehicles to Launch the Next-Generation of Mobile ID](https://cryptocasinomedia.com/press-releases/idemia-public-security-partners-with-the-connecticut-department-of-motor-vehicle-2026/)
-crypto casinos | Oct 13, 2026 • CDC Gaming
-[Connecticut: Mohegan Sun celebrates 30th birthday with concerts](https://cryptocasinomedia.com/press-releases/connecticut-mohegan-sun-celebrates-30th-birthday-with-concerts-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/connecticut/data.json) · [Markdown](https://cryptocasinomedia.com/local/connecticut/index.md)
 

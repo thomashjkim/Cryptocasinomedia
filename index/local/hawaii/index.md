@@ -36,11 +36,17 @@ Hawaii Attorney General / Department of Commerce and Consumer Affairs (DCCA)
 
 ### LATEST HAWAII PRESS RELEASES
 
-69 matched in HI
+77 matched in HI
+sportsbook | Dec 18, 2026 • CDC Gaming
+[Hawaii lawmakers look to crack down on prediction market apps like Kalshi](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-look-to-crack-down-on-prediction-market-apps-like-kalshi-2026/)
+sportsbook | Dec 02, 2026 • CDC Gaming
+[Hawaii: Sports prediction markets face legal challenges as resident sues Kalshi](https://cryptocasinomedia.com/press-releases/hawaii-sports-prediction-markets-face-legal-challenges-as-resident-sues-kalshi-2026/)
 sweepstakes | Feb 25, 2026 • CasinoBeats
 [Tennessee & Hawaii Take Steps to Ban Sweepstakes Casinos](https://cryptocasinomedia.com/press-releases/tennessee-hawaii-take-steps-to-ban-sweepstakes-casinos-2026/)
 sportsbook | Feb 10, 2026 • iGamingFuture
 [Hawaii Two-0](https://cryptocasinomedia.com/press-releases/hawaii-two-0-2026/)
+regulation | Feb 06, 2026 • CDC Gaming
+[Hawaii legislature debates bill to classify prediction markets as gambling](https://cryptocasinomedia.com/press-releases/hawaii-legislature-debates-bill-to-classify-prediction-markets-as-gambling-2026/)
 sportsbook | Feb 04, 2026 • iGaming Business
 [Hawaii reignites sports betting push as new gaming study group begins work](https://cryptocasinomedia.com/press-releases/hawaii-reignites-sports-betting-push-as-new-gaming-study-group-begins-work-2026/)
 sportsbook | Feb 04, 2026 • CasinoBeats
@@ -49,14 +55,8 @@ sweepstakes | Jan 30, 2026 • Gambling Insider
 [US Gambling Bills That Mattered This Week: Virginia Leads, Hawaii Explores, Sweepstakes Debate Continues](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-leads-hawaii-explores-sweep-2026/)
 sportsbook | Jan 29, 2026 • CasinoBeats
 [Hawaii Moves to Close Legal Loophole With Prediction Market Ban](https://cryptocasinomedia.com/press-releases/hawaii-moves-to-close-legal-loophole-with-prediction-market-ban-2026/)
-regulation | Jan 27, 2026 • Gambling Insider
-[Hawaii Lawmakers Reopen Gambling Debate With New Bills and Working Group as Underground Market Persists](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-reopen-gambling-debate-with-new-bills-and-working-group-as-un-2026/)
-regulation | Jan 26, 2026 • CasinoBeats
-[Legal Gambling in Hawaii on Agenda as Working Group Begins Research](https://cryptocasinomedia.com/press-releases/legal-gambling-in-hawaii-on-agenda-as-working-group-begins-research-2026/)
-sportsbook | May 02, 2025 • CasinoBeats
-[No Deal: Hawaii Shelves Sports Betting Legalization Until 2026](https://cryptocasinomedia.com/press-releases/no-deal-hawaii-shelves-sports-betting-legalization-until-2026/)
-sportsbook | Apr 11, 2025 • CasinoBeats
-[Hawaii Sports Betting On the Cusp After Bill Passes Senate](https://cryptocasinomedia.com/press-releases/hawaii-sports-betting-on-the-cusp-after-bill-passes-senate-2025/)
+sportsbook | Jan 27, 2026 • CDC Gaming
+[Hawaii lawmakers seek to ban prediction markets](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-seek-to-ban-prediction-markets-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/hawaii/data.json) · [Markdown](https://cryptocasinomedia.com/local/hawaii/index.md)
 

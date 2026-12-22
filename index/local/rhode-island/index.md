@@ -36,7 +36,7 @@ Rhode Island Lottery & Department of Business Regulation
 
 ### LATEST RHODE ISLAND PRESS RELEASES
 
-126 matched in RI
+131 matched in RI
 crypto casinos | Oct 30, 2026 • CDC Gaming
 [Rhode Island casino revenue rises 0.3% to $51.4 million in September](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-rises-03-to-514-million-in-september-2026/)
 crypto casinos | Oct 01, 2026 • CDC Gaming
@@ -49,14 +49,14 @@ crypto casinos | Jun 30, 2026 • CDC Gaming
 [Rhode Island casino revenue hits $57.6 million in May, down 2.4%](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-hits-576-million-in-may-down-24-2026/)
 crypto casinos | Jun 01, 2026 • CDC Gaming
 [Rhode Island casino revenue hits $55 million in April, up 5.5% year-over-year](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-hits-55-million-in-april-up-55-year-over-year-2026/)
+sportsbook | May 22, 2026 • CDC Gaming
+[Rhode Island attorney general sues Kalshi and Polymarket](https://cryptocasinomedia.com/press-releases/rhode-island-attorney-general-sues-kalshi-and-polymarket-2026/)
 sportsbook | May 22, 2026 • Gambling Insider
 [Kalshi Sues Rhode Island Before State Files Lawsuit Against Kalshi and Polymarket](https://cryptocasinomedia.com/press-releases/kalshi-sues-rhode-island-before-state-files-lawsuit-against-kalshi-and-polymar-2026/)
 sportsbook | May 15, 2026 • Gambling Insider
 [Bally’s Selected for Rhode Island’s Second Online Sportsbook License](https://cryptocasinomedia.com/press-releases/ballys-selected-for-rhode-islands-second-online-sportsbook-license-2026/)
 crypto casinos | May 06, 2026 • CDC Gaming
 [Rhode Island casino revenue hits $57.6 million in March, down 2.9%](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-hits-576-million-in-march-down-29-2026/)
-crypto casinos | Mar 29, 2026 • CDC Gaming
-[Rhode Island casino revenue hits $46.9M in February, down 4.7% vs. 2025](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-hits-469m-in-february-down-47-vs-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/rhode-island/data.json) · [Markdown](https://cryptocasinomedia.com/local/rhode-island/index.md)
 

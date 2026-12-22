@@ -36,7 +36,9 @@ Massachusetts Gaming Commission (MGC)
 
 ### LATEST MASSACHUSETTS PRESS RELEASES
 
-344 matched in MA
+367 matched in MA
+sportsbook | Dec 07, 2026 • CDC Gaming
+[The $8.5 billion question: Massachusetts chair Jordan Maynard on prediction markets](https://cryptocasinomedia.com/press-releases/the-85-billion-question-massachusetts-chair-jordan-maynard-on-prediction-marke-2026/)
 regulation | Nov 23, 2026 • CDC Gaming
 [Massachusetts casino revenue falls 6.8% to $90.3 million in October](https://cryptocasinomedia.com/press-releases/massachusetts-casino-revenue-falls-68-to-903-million-in-october-2026/)
 sportsbook | Nov 11, 2026 • Gambling Insider
@@ -55,8 +57,6 @@ sportsbook | Sep 24, 2026 • CDC Gaming
 [Massachusetts: Gaming regulators to evaluate AI use in sports betting](https://cryptocasinomedia.com/press-releases/massachusetts-gaming-regulators-to-evaluate-ai-use-in-sports-betting-2026/)
 sportsbook | Sep 21, 2026 • CDC Gaming
 [Massachusetts gaming revenue tops $100 million in August](https://cryptocasinomedia.com/press-releases/massachusetts-gaming-revenue-tops-100-million-in-august-2026/)
-regulation | Sep 10, 2026 • CDC Gaming
-[Massachusetts: Regulators opt to stay with NCPG, for now](https://cryptocasinomedia.com/press-releases/massachusetts-regulators-opt-to-stay-with-ncpg-for-now-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/massachusetts/data.json) · [Markdown](https://cryptocasinomedia.com/local/massachusetts/index.md)
 

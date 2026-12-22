@@ -36,7 +36,7 @@ South Dakota Commission on Gaming (SDCG)
 
 ### LATEST SOUTH DAKOTA PRESS RELEASES
 
-51 matched in SD
+53 matched in SD
 crypto casinos | Oct 28, 2026 • CDC Gaming
 [South Dakota: Deadwood casino revenue surges 11% to $16.9 million in September](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-surges-11-to-169-million-in-september-2026/)
 crypto casinos | Sep 28, 2026 • CDC Gaming

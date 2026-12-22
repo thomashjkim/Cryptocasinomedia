@@ -36,7 +36,7 @@ Delaware Lottery / Delaware Division of Gaming Enforcement (DGE)
 
 ### LATEST DELAWARE PRESS RELEASES
 
-197 matched in DE
+204 matched in DE
 regulation | Nov 10, 2026 • CDC Gaming
 [Delaware casino revenue dips 1.4% to $38.4 million in October](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-dips-14-to-384-million-in-october-2026/)
 regulation | Oct 07, 2026 • CDC Gaming

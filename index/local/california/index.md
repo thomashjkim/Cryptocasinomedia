@@ -36,11 +36,19 @@ California Gambling Control Commission (CGCC) & Bureau of Gambling Control
 
 ### LATEST CALIFORNIA PRESS RELEASES
 
-862 matched in CA
+901 matched in CA
+sportsbook | Dec 08, 2026 • CDC Gaming
+[Underdog, OG.com sue California to head off prediction markets crackdown](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/)
 regulation | May 22, 2026 • iGaming Business
 [California card rooms secure preliminary injunction for blackjack and player-dealer rules, but fight far from over](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/)
+sportsbook | Dec 16, 2026 • CDC Gaming
+[California: Attorney General files preliminary motion to block Kalshi’s sports contracts](https://cryptocasinomedia.com/press-releases/california-attorney-general-files-preliminary-motion-to-block-kalshis-sports-c-2026/)
+sportsbook | Dec 02, 2026 • CDC Gaming
+[California sues Kalshi, alleging it operates an ‘illegal sports gambling platform’](https://cryptocasinomedia.com/press-releases/california-sues-kalshi-alleging-it-operates-an-illegal-sports-gambling-platfor-2026/)
 regulation | Nov 30, 2026 • CDC Gaming
 [California: Seven tribes form Cahuilla Tribal Coalition](https://cryptocasinomedia.com/press-releases/california-seven-tribes-form-cahuilla-tribal-coalition-2026/)
+sportsbook | Nov 29, 2026 • CDC Gaming
+[Kalshi gives $3M to California’s WellSpace Health as protests continue over NCPG donation](https://cryptocasinomedia.com/press-releases/kalshi-gives-3m-to-californias-wellspace-health-as-protests-continue-over-ncpg-2026/)
 regulation | Nov 24, 2026 • PR Newswire
 [The Swansons Music to Represent Team USA in High-Energy Halftime Performance at Toyota Arena in Ontario, California](https://cryptocasinomedia.com/press-releases/the-swansons-music-to-represent-team-usa-in-high-energy-halftime-performance-at-2026/)
 regulation | Nov 24, 2026 • PR Newswire
@@ -49,14 +57,6 @@ payments | Nov 24, 2026 • PR Newswire
 [TEAMSTERS CALIFORNIA SUES DMV TO PROTECT PUBLIC FROM DRIVERLESS TRUCK DANGERS](https://cryptocasinomedia.com/press-releases/teamsters-california-sues-dmv-to-protect-public-from-driverless-truck-dangers-2026/)
 regulation | Nov 23, 2026 • CDC Gaming
 [California: Morongo Casino name Damon Sandoval as CEO](https://cryptocasinomedia.com/press-releases/california-morongo-casino-name-damon-sandoval-as-ceo-2026/)
-sportsbook | Nov 14, 2026 • Gambling Insider
-[California Tribe Opens Sportsbook Despite Statewide Betting Ban](https://cryptocasinomedia.com/press-releases/california-tribe-opens-sportsbook-despite-statewide-betting-ban-2026/)
-sportsbook | Nov 06, 2026 • Gambling Insider
-[The Gambling Wire: California Tribes Win Kalshi Injunction as CFTC Challenges Geographic Restrictions](https://cryptocasinomedia.com/press-releases/the-gambling-wire-california-tribes-win-kalshi-injunction-as-cftc-challenges-g-2026/)
-crypto casinos | Oct 28, 2026 • CDC Gaming
-[California: North Fork Mono Casino opens a day earlier than expected](https://cryptocasinomedia.com/press-releases/california-north-fork-mono-casino-opens-a-day-earlier-than-expected-2026/)
-payments | Sep 29, 2026 • CDC Gaming
-[IGT to provide ADVANTAGE X management system to California casino](https://cryptocasinomedia.com/press-releases/igt-to-provide-advantage-x-management-system-to-california-casino-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/california/data.json) · [Markdown](https://cryptocasinomedia.com/local/california/index.md)
 

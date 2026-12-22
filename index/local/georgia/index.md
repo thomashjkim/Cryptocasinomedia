@@ -36,7 +36,7 @@ Georgia Lottery Corporation / Georgia Attorney General
 
 ### LATEST GEORGIA PRESS RELEASES
 
-248 matched in GA
+258 matched in GA
 payments | Nov 24, 2026 • PR Newswire
 [Unlock Makes Home Equity Agreements Available to Georgia Homeowners](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/)
 payments | Nov 24, 2026 • PR Newswire
@@ -53,10 +53,10 @@ regulation | Jul 16, 2026 • SBC News
 [Georgia to reveal its iGaming export regime in August](https://cryptocasinomedia.com/press-releases/georgia-to-reveal-its-igaming-export-regime-in-august-2026/)
 sportsbook | Jun 24, 2026 • SBC News
 [Georgia sets out to offer dedicated foreign licences with 5% gambling tax](https://cryptocasinomedia.com/press-releases/georgia-sets-out-to-offer-dedicated-foreign-licences-with-5-gambling-tax-2026/)
+payments | May 25, 2026 • CryptoSlate
+[Tether’s Georgia stablecoin plan moves early on national payment rails](https://cryptocasinomedia.com/press-releases/tethers-georgia-stablecoin-plan-moves-early-on-national-payment-rails-2026/)
 crypto casinos | Apr 14, 2026 • Gambling Insider
 [Georgia Gubernatorial Candidate Bottoms Proposes Casino Revenue as Means To Fund Education](https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/)
-sportsbook | Mar 09, 2026 • Gambling Insider
-[Georgia Sports Betting Measure Derailed as NCLGS Official and HR 450 Co-sponsor Votes No](https://cryptocasinomedia.com/press-releases/georgia-sports-betting-measure-derailed-as-nclgs-official-and-hr-450-co-sponso-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/georgia/data.json) · [Markdown](https://cryptocasinomedia.com/local/georgia/index.md)
 

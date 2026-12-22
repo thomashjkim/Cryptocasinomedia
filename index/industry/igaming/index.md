@@ -43,7 +43,7 @@ Operator obligations to detect and protect problem gamblers, including self-excl
 - [crypto-casinos — Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/)
 - [payments — Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
 - [payments — Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
-- [crypto-casinos — IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game](https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/)
+- [payments — Top Cardano Price Predictions as ADA Rebounds 5% Weekly](https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/)
 
 #### Industry Facts
 

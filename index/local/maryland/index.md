@@ -36,7 +36,7 @@ Maryland State Lottery and Gaming Control Agency (MLGCA)
 
 ### LATEST MARYLAND PRESS RELEASES
 
-260 matched in MD
+266 matched in MD
 crypto casinos | Jan 07, 2026 • CDC Gaming
 [Maryland: Horseshoe sees double-digit revenue increase in December, but state down 2.6% overall](https://cryptocasinomedia.com/press-releases/maryland-horseshoe-sees-double-digit-revenue-increase-in-december-but-state-do-2026/)
 sweepstakes | Nov 21, 2025 • CasinoBeats

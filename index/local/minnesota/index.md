@@ -36,27 +36,27 @@ Minnesota Alcohol and Gambling Enforcement Division (AGED) / Minnesota Attorney 
 
 ### LATEST MINNESOTA PRESS RELEASES
 
-131 matched in MN
+145 matched in MN
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Scientific Games Technology to Power the Minnesota Lottery's Omnichannel Sales](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/)
 regulation | Aug 25, 2026 • CDC Gaming
 [Minnesota: Mike Heavner named General Manager at Treasure Island Resort & Casino](https://cryptocasinomedia.com/press-releases/minnesota-mike-heavner-named-general-manager-at-treasure-island-resort-casino-2026/)
+sportsbook | Aug 13, 2026 • CDC Gaming
+[Minnesota primary election win a springboard as tribes look to keep up prediction pressure](https://cryptocasinomedia.com/press-releases/minnesota-primary-election-win-a-springboard-as-tribes-look-to-keep-up-predict-2026/)
 regulation | Aug 05, 2026 • CDC Gaming
 [Minnesota lawmaker asks NCPG to end ‘unholy alliance’ with Kalshi](https://cryptocasinomedia.com/press-releases/minnesota-lawmaker-asks-ncpg-to-end-unholy-alliance-with-kalshi-2026/)
+regulation | Jul 30, 2026 • CDC Gaming
+[Minnesota governor bars insider bets by state employees on prediction markets](https://cryptocasinomedia.com/press-releases/minnesota-governor-bars-insider-bets-by-state-employees-on-prediction-markets-2026/)
 sportsbook | Jul 29, 2026 • CasinoBeats
 [Minnesota Could Still Enforce Sports Betting Laws on Kalshi & Polymarket, Says Gaming Lawyer](https://cryptocasinomedia.com/press-releases/minnesota-could-still-enforce-sports-betting-laws-on-kalshi-polymarket-says-ga-2026/)
+regulation | Jul 28, 2026 • CDC Gaming
+[Prediction markets still legal in Minnesota, but Kalshi at risk of New York ban](https://cryptocasinomedia.com/press-releases/prediction-markets-still-legal-in-minnesota-but-kalshi-at-risk-of-new-york-ban-2026/)
+payments | Jul 28, 2026 • CryptoPotato
+[Minnesota’s Prediction Market Ban Hits Legal Roadblock After Federal Court Ruling](https://cryptocasinomedia.com/press-releases/minnesotas-prediction-market-ban-hits-legal-roadblock-after-federal-court-ruli-2026/)
+sportsbook | Jul 28, 2026 • CryptoSlate
+[Federal court shields Kalshi and Polymarket from Minnesota’s felony crackdown days before deadline](https://cryptocasinomedia.com/press-releases/federal-court-shields-kalshi-and-polymarket-from-minnesotas-felony-crackdown-d-2026/)
 sportsbook | Jul 28, 2026 • CasinoBeats
 [Minnesota Judge Rules in Favor of Prediction Markets, Going Against Congress’ Intent](https://cryptocasinomedia.com/press-releases/minnesota-judge-rules-in-favor-of-prediction-markets-going-against-congress-in-2026/)
-sportsbook | Jun 22, 2026 • CasinoBeats
-[Minnesota Ramps Up Battle With Trump in Court Filing Against Prediction Markets](https://cryptocasinomedia.com/press-releases/minnesota-ramps-up-battle-with-trump-in-court-filing-against-prediction-market-2026/)
-regulation | Jun 04, 2026 • Gambling Insider
-[Polymarket Follows Kalshi, CFTC With Lawsuit Against Minnesota](https://cryptocasinomedia.com/press-releases/polymarket-follows-kalshi-cftc-with-lawsuit-against-minnesota-2026/)
-regulation | May 29, 2026 • Gambling Insider
-[Minnesota Prediction Market Ban, New York Regulation Proposal Lead Gambling Bills That Mattered This Week](https://cryptocasinomedia.com/press-releases/minnesota-prediction-market-ban-new-york-regulation-proposal-lead-gambling-bil-2026/)
-regulation | May 28, 2026 • Gambling Insider
-[Kalshi Sues Minnesota After State Enacts New Prediction Market Ban](https://cryptocasinomedia.com/press-releases/kalshi-sues-minnesota-after-state-enacts-new-prediction-market-ban-2026/)
-regulation | May 22, 2026 • Gambling Insider
-[Minnesota Lawsuit, Louisiana Sweeps Bills Lead Gambling Bills This Week](https://cryptocasinomedia.com/press-releases/minnesota-lawsuit-louisiana-sweeps-bills-lead-gambling-bills-this-week-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/minnesota/data.json) · [Markdown](https://cryptocasinomedia.com/local/minnesota/index.md)
 

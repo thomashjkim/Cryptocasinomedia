@@ -27,26 +27,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
-regulation | Nov 30, 2026• CDC Gaming
+regulation | Dec 21, 2026• CDC Gaming
 
-#### [California: Seven tribes form Cahuilla Tribal Coalition](https://cryptocasinomedia.com/press-releases/california-seven-tribes-form-cahuilla-tribal-coalition-2026/)
+#### [Frank Floor Talk: Is gambling hurting our nation’s defense?](https://cryptocasinomedia.com/press-releases/frank-floor-talk-is-gambling-hurting-our-nations-defense-2026/)
 
 02
-regulation | Nov 30, 2026• DailyCoin
+regulation | Dec 21, 2026• CryptoPotato
 
-#### [HBAR Touches Staking Record. Activity Climbs High](https://cryptocasinomedia.com/press-releases/hbar-touches-staking-record-activity-climbs-high-2026/)
+#### [Anthropic to Block Claude From AI Pretraining as Musk and Hugging Face CEO Push Back](https://cryptocasinomedia.com/press-releases/anthropic-to-block-claude-from-ai-pretraining-as-musk-and-hugging-face-ceo-pus-2026/)
 
 03
-regulation | Nov 30, 2026• CDC Gaming
+regulation | Dec 20, 2026• CDC Gaming
 
-#### [Nevada gaming revenue mixed as convention attendance drives October visitation](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/)
+#### [US soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster](https://cryptocasinomedia.com/press-releases/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026/)
 
 04
-regulation | Nov 29, 2026• CryptoSlate
+regulation | Dec 20, 2026• CryptoPotato
 
-#### [A 27-billion-parameter AI model runs faster on some PCs without a graphics card](https://cryptocasinomedia.com/press-releases/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-car-2026/)
+#### [Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz](https://cryptocasinomedia.com/press-releases/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-2026/)
 
 05
-regulation | Nov 29, 2026• CryptoPotato
+regulation | Dec 17, 2026• CDC Gaming
 
-#### [EU Targets €50B Fund for AI and Quantum to Close Gap With US and China](https://cryptocasinomedia.com/press-releases/eu-targets-50b-fund-for-ai-and-quantum-to-close-gap-with-us-and-china-2026/)
+#### [OPINION: Prediction markets are knocking on the free-speech door](https://cryptocasinomedia.com/press-releases/opinion-prediction-markets-are-knocking-on-the-free-speech-door-2026/)

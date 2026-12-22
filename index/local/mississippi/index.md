@@ -36,7 +36,7 @@ Mississippi Gaming Commission (MGC)
 
 ### LATEST MISSISSIPPI PRESS RELEASES
 
-231 matched in MS
+232 matched in MS
 sportsbook | Nov 19, 2026 • CDC Gaming
 [Mississippi casino revenue slips 0.2% to $198.4 million in October](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-slips-02-to-1984-million-in-october-2026/)
 sportsbook | Oct 16, 2026 • CDC Gaming

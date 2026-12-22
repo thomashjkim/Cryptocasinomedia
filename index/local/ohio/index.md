@@ -36,27 +36,27 @@ Ohio Casino Control Commission (OCCC)
 
 ### LATEST OHIO PRESS RELEASES
 
-338 matched in OH
+369 matched in OH
 sportsbook | Nov 08, 2026 • Gambling Insider
 [Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts](https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/)
+sportsbook | Nov 06, 2026 • CDC Gaming
+[Four more companies agree to drop sports contracts in Ohio](https://cryptocasinomedia.com/press-releases/four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026/)
 regulation | Nov 02, 2026 • CDC Gaming
 [Ohio casino revenue surges 12.6% to $87.7 million in September](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-surges-126-to-877-million-in-september-2026/)
 sportsbook | Oct 22, 2026 • Gambling Insider
 [The Gambling Wire: Ohio Warns Gaming Licensees Over Prediction Market Ties](https://cryptocasinomedia.com/press-releases/the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026/)
 sportsbook | Oct 21, 2026 • CDC Gaming
 [Ohio: Licensees providing services to prediction markets may impact suitability](https://cryptocasinomedia.com/press-releases/ohio-licensees-providing-services-to-prediction-markets-may-impact-suitability-2026/)
+sportsbook | Oct 20, 2026 • CDC Gaming
+[Ohio: Prediction market platforms ignoring state’s legal threats](https://cryptocasinomedia.com/press-releases/ohio-prediction-market-platforms-ignoring-states-legal-threats-2026/)
 sportsbook | Oct 20, 2026 • Focus Gaming News
 [Ohio escalates enforcement against prediction markets](https://cryptocasinomedia.com/press-releases/ohio-escalates-enforcement-against-prediction-markets-2026/)
+sportsbook | Oct 06, 2026 • CDC Gaming
+[Ohio regulator sends cease-and-desist letters to 10 prediction platforms](https://cryptocasinomedia.com/press-releases/ohio-regulator-sends-cease-and-desist-letters-to-10-prediction-platforms-2026/)
 regulation | Oct 01, 2026 • CDC Gaming
 [Ohio casino revenue rises 5.5% to $93.9 million in August](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-rises-55-to-939-million-in-august-2026/)
-sportsbook | Sep 17, 2026 • Gambling Insider
-[Opinion: NCPG Needs to Reassess Its Industry Funding Model After Ohio’s Exit](https://cryptocasinomedia.com/press-releases/opinion-ncpg-needs-to-reassess-its-industry-funding-model-after-ohios-exit-2026/)
-regulation | Sep 01, 2026 • CDC Gaming
-[Ohio casino revenue rises 6.8% to $94.9 million in July](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-rises-68-to-949-million-in-july-2026/)
-regulation | Aug 03, 2026 • CDC Gaming
-[Ohio casino revenue rises 3.5% to $84.9 million in June](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-rises-35-to-849-million-in-june-2026/)
-sportsbook | Jul 15, 2026 • Gambling Insider
-[Plannatech Gets Approval to Operate Prime Sports in Ohio](https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/)
+regulation | Sep 20, 2026 • CDC Gaming
+[Ohio casino regulators quit NCPG over Kalshi; third exit this year](https://cryptocasinomedia.com/press-releases/ohio-casino-regulators-quit-ncpg-over-kalshi-third-exit-this-year-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/ohio/data.json) · [Markdown](https://cryptocasinomedia.com/local/ohio/index.md)
 

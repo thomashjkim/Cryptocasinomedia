@@ -36,7 +36,11 @@ Pennsylvania Gaming Control Board (PGCB)
 
 ### LATEST PENNSYLVANIA PRESS RELEASES
 
-603 matched in PA
+616 matched in PA
+payments | Dec 16, 2026 • CDC Gaming
+[Pennsylvania: Hollywood Casino at Penn National Race Course fined $70,000 for underage gambling](https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/)
+sportsbook | Dec 09, 2026 • CDC Gaming
+[Pennsylvania: PGCB executive director concerned over new prediction market definition](https://cryptocasinomedia.com/press-releases/pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026/)
 payments | Nov 18, 2026 • CDC Gaming
 [Pennsylvania Gaming Control Board fines Live! Casino & Hotel Philadelphia $26,500](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026/)
 regulation | Nov 17, 2026 • CDC Gaming
@@ -53,10 +57,6 @@ regulation | Sep 24, 2026 • CDC Gaming
 [Pennsylvania: Gaming regulators fine MGM Resorts, CountR GmbH](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulators-fine-mgm-resorts-countr-gmbh-2026/)
 crypto casinos | Sep 17, 2026 • CDC Gaming
 [Pennsylvania revenue down 2.2% to $569.7 million in August](https://cryptocasinomedia.com/press-releases/pennsylvania-revenue-down-22-to-5697-million-in-august-2026/)
-regulation | Sep 11, 2026 • CDC Gaming
-[Pennsylvania: Authorities release skill games guidance ahead of deadline](https://cryptocasinomedia.com/press-releases/pennsylvania-authorities-release-skill-games-guidance-ahead-of-deadline-2026/)
-crypto casinos | Aug 19, 2026 • CDC Gaming
-[Pennsylvania gaming revenue reaches $591 million in July, up 6%](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-591-million-in-july-up-6-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/pennsylvania/data.json) · [Markdown](https://cryptocasinomedia.com/local/pennsylvania/index.md)
 

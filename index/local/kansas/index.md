@@ -36,7 +36,7 @@ Kansas Racing and Gaming Commission (KRGC) & Kansas Lottery
 
 ### LATEST KANSAS PRESS RELEASES
 
-186 matched in KS
+195 matched in KS
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Sunlife and Kansas City Royals help students build healthy habits through Royal Moves fitness program](https://cryptocasinomedia.com/press-releases/sunlife-and-kansas-city-royals-help-students-build-healthy-habits-through-royal-2026/)
 sportsbook | Nov 17, 2026 • CDC Gaming

@@ -36,7 +36,7 @@ Illinois Gaming Board (IGB)
 
 ### LATEST ILLINOIS PRESS RELEASES
 
-428 matched in IL
+450 matched in IL
 crypto casinos | Nov 10, 2026 • CDC Gaming
 [Illinois casino revenue increases 10.4% to $182.9 million in October](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-increases-104-to-1829-million-in-october-2026/)
 sportsbook | Oct 25, 2026 • CDC Gaming

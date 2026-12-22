@@ -36,7 +36,13 @@ Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission
 
 ### LATEST NEVADA PRESS RELEASES
 
-1,231 matched in NV
+1,302 matched in NV
+sportsbook | Dec 16, 2026 • CDC Gaming
+[Mike Dreitzer reappointed as Nevada Gaming Control Board chairman](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/)
+sportsbook | Dec 08, 2026 • CDC Gaming
+[Nevada gaming regulators ask U.S. Supreme Court to grant review in Crypto.com case](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/)
+regulation | Dec 03, 2026 • CDC Gaming
+[Nevada: Gaming regulators set to require information sharing to combat money laundering](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/)
 regulation | Nov 30, 2026 • CDC Gaming
 [Nevada gaming revenue mixed as convention attendance drives October visitation](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/)
 regulation | Nov 12, 2026 • SBC News
@@ -51,12 +57,6 @@ regulation | Oct 27, 2026 • CDC Gaming
 [Nevada: Lack of oversight places Lovelock casino in regulatory crosshairs](https://cryptocasinomedia.com/press-releases/nevada-lack-of-oversight-places-lovelock-casino-in-regulatory-crosshairs-2026/)
 payments | Oct 15, 2026 • CDC Gaming
 [Nevada gambling regulator not surprised by CFTC’s rulemaking on prediction markets](https://cryptocasinomedia.com/press-releases/nevada-gambling-regulator-not-surprised-by-cftcs-rulemaking-on-prediction-mark-2026/)
-sportsbook | Oct 08, 2026 • Focus Gaming News
-[New Nevada gaming tech standards on track for October 2027 implementation](https://cryptocasinomedia.com/press-releases/new-nevada-gaming-tech-standards-on-track-for-october-2027-implementation-2026/)
-regulation | Oct 08, 2026 • CDC Gaming
-[Nevada gaming regulators seek removal of NCPG resources](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-seek-removal-of-ncpg-resources-2026/)
-regulation | Oct 08, 2026 • CDC Gaming
-[Nevada: Konami president calls Nevada a competitive gaming market](https://cryptocasinomedia.com/press-releases/nevada-konami-president-calls-nevada-a-competitive-gaming-market-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/nevada/data.json) · [Markdown](https://cryptocasinomedia.com/local/nevada/index.md)
 

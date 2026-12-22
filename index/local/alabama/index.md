@@ -36,7 +36,9 @@ Alabama Attorney General / Alabama Securities Commission
 
 ### LATEST ALABAMA PRESS RELEASES
 
-86 matched in AL
+92 matched in AL
+regulation | Nov 09, 2026 • CDC Gaming
+[Alabama-Quassarte faction sues Kalshi to stop PokkeTrades app](https://cryptocasinomedia.com/press-releases/alabama-quassarte-faction-sues-kalshi-to-stop-pokketrades-app-2026/)
 sportsbook | Jun 08, 2026 • CasinoBeats
 [NCAA Bans 4 Alabama State Basketball Players as Match-Fixing Penalties Continue](https://cryptocasinomedia.com/press-releases/ncaa-bans-4-alabama-state-basketball-players-as-match-fixing-penalties-continu-2026/)
 sportsbook | May 18, 2026 • CasinoBeats
@@ -55,8 +57,6 @@ sportsbook | Dec 19, 2025 • CasinoBeats
 [Alabama vs. Oklahoma Odds & Picks: Best Bets for Low-Scoring CFP First Round Game](https://cryptocasinomedia.com/press-releases/alabama-vs-oklahoma-odds-picks-best-bets-for-low-scoring-cfp-first-round-game-2025/)
 sweepstakes | Aug 13, 2025 • CasinoBeats
 [McLuck, Others Restore Sweepstakes Casino Access in Alabama and Georgia](https://cryptocasinomedia.com/press-releases/mcluck-others-restore-sweepstakes-casino-access-in-alabama-and-georgia-2025/)
-sweepstakes | May 09, 2025 • CasinoBeats
-[Alabama Woman Accuses Stake.us of Running Illegal Gambling Operation](https://cryptocasinomedia.com/press-releases/alabama-woman-accuses-stakeus-of-running-illegal-gambling-operation-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/alabama/data.json) · [Markdown](https://cryptocasinomedia.com/local/alabama/index.md)
 

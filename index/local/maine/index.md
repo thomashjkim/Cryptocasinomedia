@@ -36,7 +36,7 @@ Maine Gambling Control Unit (MGCU)
 
 ### LATEST MAINE PRESS RELEASES
 
-95 matched in ME
+99 matched in ME
 regulation | Nov 24, 2026 • PR Newswire
 [Berman & Simmons Attorneys Secure Record $23.1 Million Medical Malpractice Verdict in Maine](https://cryptocasinomedia.com/press-releases/berman-simmons-attorneys-secure-record-231-million-medical-malpractice-verdict-i-2026/)
 crypto casinos | Nov 13, 2026 • CDC Gaming

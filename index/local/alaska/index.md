@@ -36,7 +36,7 @@ Alaska Department of Law / Division of Banking and Securities
 
 ### LATEST ALASKA PRESS RELEASES
 
-23 matched in AK
+25 matched in AK
 sportsbook | Feb 03, 2026 • CasinoBeats
 [Alaska Online Sports Betting Bill Back Under Consideration](https://cryptocasinomedia.com/press-releases/alaska-online-sports-betting-bill-back-under-consideration-2026/)
 regulation | Jun 09, 2026 • Focus Gaming News
@@ -53,10 +53,10 @@ payments | Nov 24, 2026 • PR Newswire
 [Explore Fairbanks Releases 2027 Visitors Guide](https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/)
 regulation | Nov 24, 2026 • PR Newswire
 [GoPro Named Official POV Camera Partner of the Freeride World Tour, the World](https://cryptocasinomedia.com/press-releases/gopro-named-official-pov-camera-partner-of-the-freeride-world-tour-the-world-2026/)
+regulation | Nov 16, 2026 • CDC Gaming
+[Democrats win the gavel, not the veto: What the midterms mean for the CFTC and prediction markets](https://cryptocasinomedia.com/press-releases/democrats-win-the-gavel-not-the-veto-what-the-midterms-mean-for-the-cftc-and-p-2026/)
 sportsbook | Sep 18, 2026 • iGaming Business
 [Prediction market roundup: Sides clash at heated legislative hearing in Texas](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/)
-payments | Sep 17, 2026 • CryptoSlate
-[Lawmakers pass bill to freeze federal Bitcoin holdings for two decades](https://cryptocasinomedia.com/press-releases/lawmakers-pass-bill-to-freeze-federal-bitcoin-holdings-for-two-decades-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/alaska/data.json) · [Markdown](https://cryptocasinomedia.com/local/alaska/index.md)
 

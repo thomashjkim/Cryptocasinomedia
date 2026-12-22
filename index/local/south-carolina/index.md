@@ -36,7 +36,9 @@ South Carolina Attorney General
 
 ### LATEST SOUTH CAROLINA PRESS RELEASES
 
-35 matched in SC
+37 matched in SC
+sportsbook | Jul 31, 2026 • CDC Gaming
+[South Carolina: Polymarket, DraftKings accused of violating ban on sports betting](https://cryptocasinomedia.com/press-releases/south-carolina-polymarket-draftkings-accused-of-violating-ban-on-sports-bettin-2026/)
 sportsbook | Apr 02, 2026 • Gambling Insider
 [South Carolina GOP Governor Candidates Split on Gambling as I-95 Casino Debate Emerges](https://cryptocasinomedia.com/press-releases/south-carolina-gop-governor-candidates-split-on-gambling-as-i-95-casino-debate-2026/)
 sportsbook | Feb 18, 2026 • iGaming Business
@@ -55,8 +57,6 @@ sportsbook | Mar 19, 2026 • iGaming Business
 [South Carolina advances bill for on-site horse racing wagers](https://cryptocasinomedia.com/press-releases/south-carolina-advances-bill-for-on-site-horse-racing-wagers-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Century Complete Celebrates Model Home Grand Opening at Cates Bay Crossing in Conway, South Carolina](https://cryptocasinomedia.com/press-releases/century-complete-celebrates-model-home-grand-opening-at-cates-bay-crossing-in-co-2026/)
-sweepstakes | Feb 02, 2026 • iGaming Business
-[Legislative roundup: SC, SD lawmakers look to discuss online sports betting](https://cryptocasinomedia.com/press-releases/legislative-roundup-sc-sd-lawmakers-look-to-discuss-online-sports-betting-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/south-carolina/data.json) · [Markdown](https://cryptocasinomedia.com/local/south-carolina/index.md)
 

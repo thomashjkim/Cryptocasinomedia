@@ -36,27 +36,27 @@ Utah Attorney General
 
 ### LATEST UTAH PRESS RELEASES
 
-70 matched in UT
+98 matched in UT
+sportsbook | Dec 11, 2026 • CDC Gaming
+[Utah: Google blocks prediction market ads](https://cryptocasinomedia.com/press-releases/utah-google-blocks-prediction-market-ads-2026/)
+sportsbook | Dec 10, 2026 • CDC Gaming
+[As Utah fights prediction markets, voters split on legal online sports betting](https://cryptocasinomedia.com/press-releases/as-utah-fights-prediction-markets-voters-split-on-legal-online-sports-betting-2026/)
+sportsbook | Dec 09, 2026 • CDC Gaming
+[Polymarket files First Amendment lawsuit against Utah ahead of looming prediction market ban](https://cryptocasinomedia.com/press-releases/polymarket-files-first-amendment-lawsuit-against-utah-ahead-of-looming-predict-2026/)
+regulation | Dec 06, 2026 • CDC Gaming
+[Federal judge denies CFTC’s request for temporary restraining order blocking Utah’s crackdown](https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftcs-request-for-temporary-restraining-order-blocking-ut-2026/)
+sportsbook | Nov 30, 2026 • CDC Gaming
+[OPINION: Utah’s fight against online sports betting is about more than gambling](https://cryptocasinomedia.com/press-releases/opinion-utahs-fight-against-online-sports-betting-is-about-more-than-gambling-2026/)
 crypto casinos | Nov 26, 2026 • CryptoSlate
 [Utah drops 14 criminal charges against Kalshi but threatens to bring them back if trading resumes](https://cryptocasinomedia.com/press-releases/utah-drops-14-criminal-charges-against-kalshi-but-threatens-to-bring-them-back-2026/)
 sportsbook | Nov 24, 2026 • CryptoPotato
 [177,000 Users Hit as Kalshi Suspends Utah Operations Over Gambling Dispute](https://cryptocasinomedia.com/press-releases/177000-users-hit-as-kalshi-suspends-utah-operations-over-gambling-dispute-2026/)
-sportsbook | Nov 18, 2026 • CDC Gaming
-[Utah, Florida attorneys general take their gambling messages to social media](https://cryptocasinomedia.com/press-releases/utah-florida-attorneys-general-take-their-gambling-messages-to-social-media-2026/)
-regulation | Nov 09, 2026 • Gambling Insider
-[The Gambling Wire: Utah Court Expedites CFTC Challenge as Underdog Sues Missouri](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-court-expedites-cftc-challenge-as-underdog-sues-missour-2026/)
-regulation | Nov 06, 2026 • Gambling Insider
-[Did Kalshi’s Federal Court Strategy Push Utah Toward Criminal Prosecution?](https://cryptocasinomedia.com/press-releases/did-kalshis-federal-court-strategy-push-utah-toward-criminal-prosecution-2026/)
-sweepstakes | Nov 02, 2026 • Gambling Insider
-[The Gambling Wire: Illinois Blocked From Enforcing Prediction Market Laws, Operators Exit Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-illinois-blocked-from-enforcing-prediction-market-laws-opera-2026/)
-sportsbook | Nov 01, 2026 • Gambling Insider
-[Federal Government Asks Court To Halt Utah’s Criminal Case Against Kalshi](https://cryptocasinomedia.com/press-releases/federal-government-asks-court-to-halt-utahs-criminal-case-against-kalshi-2026/)
-sportsbook | Oct 30, 2026 • CryptoSlate
-[A $10 sports bet helped trigger 13 felony charges against Kalshi in Utah](https://cryptocasinomedia.com/press-releases/a-10-sports-bet-helped-trigger-13-felony-charges-against-kalshi-in-utah-2026/)
-sportsbook | Oct 29, 2026 • Focus Gaming News
-[Utah charges Kalshi founders over sports betting](https://cryptocasinomedia.com/press-releases/utah-charges-kalshi-founders-over-sports-betting-2026/)
-regulation | Oct 29, 2026 • Gambling Insider
-[The Gambling Wire: Utah Charges Kalshi Founders as Rutgers Flags Teen Gambling Risks](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-charges-kalshi-founders-as-rutgers-flags-teen-gambling-2026/)
+regulation | Nov 24, 2026 • CDC Gaming
+[After judge signals ‘steep hill’ in regulatory case, Kalshi pauses operations in Utah](https://cryptocasinomedia.com/press-releases/after-judge-signals-steep-hill-in-regulatory-case-kalshi-pauses-operations-in-2026/)
+sportsbook | Nov 23, 2026 • CDC Gaming
+[Utah: Federal law lets CFTC revoke registration for gambling crimes](https://cryptocasinomedia.com/press-releases/utah-federal-law-lets-cftc-revoke-registration-for-gambling-crimes-2026/)
+regulation | Nov 23, 2026 • CDC Gaming
+[Federal judge to decide the fate of Utah’s Kalshi crackdown](https://cryptocasinomedia.com/press-releases/federal-judge-to-decide-the-fate-of-utahs-kalshi-crackdown-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/utah/data.json) · [Markdown](https://cryptocasinomedia.com/local/utah/index.md)
 

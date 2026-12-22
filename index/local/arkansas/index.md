@@ -36,13 +36,15 @@ Arkansas Racing Commission (ARC)
 
 ### LATEST ARKANSAS PRESS RELEASES
 
-70 matched in AR
+72 matched in AR
 regulation | Nov 13, 2026 • CDC Gaming
 [CFTC sues Arkansas as agency defends its jurisdiction over prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-arkansas-as-agency-defends-its-jurisdiction-over-prediction-markets-2026/)
 regulation | Nov 13, 2026 • Focus Gaming News
 [DOJ and CFTC sue Arkansas over Kalshi event contract action](https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/)
 sportsbook | Nov 13, 2026 • Gambling Insider
 [The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/)
+sweepstakes | Nov 05, 2026 • CDC Gaming
+[Arkansas sues Kalshi and VGW over alleged illegal gambling](https://cryptocasinomedia.com/press-releases/arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/)
 sweepstakes | Nov 05, 2026 • Gambling Insider
 [The Gambling Wire: Arkansas Sues Kalshi and VGW Over Alleged Illegal Gambling](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/)
 sportsbook | Mar 02, 2026 • iGamingFuture
@@ -55,8 +57,6 @@ sportsbook | Feb 19, 2026 • Gambling Insider
 [DraftKings, FanDuel Apply for Mobile Sports Betting Licenses in Arkansas](https://cryptocasinomedia.com/press-releases/draftkings-fanduel-apply-for-mobile-sports-betting-licenses-in-arkansas-2026/)
 sportsbook | Dec 18, 2025 • CDC Gaming
 [Arkansas: Southland Casino hotel donates $180,000 to support food pantries](https://cryptocasinomedia.com/press-releases/arkansas-southland-casino-hotel-donates-180000-to-support-food-pantries-2025/)
-sportsbook | Nov 20, 2025 • CasinoBeats
-[Louisiana vs. Arkansas State Odds & Best Bets: Road Dog Won’t Bite in Sun Belt Tonight](https://cryptocasinomedia.com/press-releases/louisiana-vs-arkansas-state-odds-best-bets-road-dog-wont-bite-in-sun-belt-toni-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/arkansas/data.json) · [Markdown](https://cryptocasinomedia.com/local/arkansas/index.md)
 

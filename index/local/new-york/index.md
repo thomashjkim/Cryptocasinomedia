@@ -36,9 +36,11 @@ New York State Gaming Commission (NYSGC) & New York Attorney General
 
 ### LATEST NEW YORK PRESS RELEASES
 
-898 matched in NY
+950 matched in NY
 sportsbook | Nov 09, 2026 • CDC Gaming
 [New York casino revenue climbs 248% to $194.9 million in October](https://cryptocasinomedia.com/press-releases/new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026/)
+sportsbook | Oct 25, 2026 • CDC Gaming
+[New York State Gaming Commission Asks Court to Force Kalshi to Obey Subpoenas](https://cryptocasinomedia.com/press-releases/new-york-state-gaming-commission-asks-court-to-force-kalshi-to-obey-subpoenas-2026/)
 sportsbook | Oct 25, 2026 • Gambling Insider
 [New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas](https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/)
 sportsbook | Oct 21, 2026 • CDC Gaming
@@ -51,12 +53,10 @@ sportsbook | Sep 24, 2026 • CryptoSlate
 [New York sues Polymarket, seeks triple gains and $100,000 penalties over prediction markets](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-seeks-triple-gains-and-100000-penalties-over-predicti-2026/)
 sportsbook | Sep 24, 2026 • CryptoPotato
 [New York Sues Polymarket Over Alleged Unlicensed Gambling and Underage Trading](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-over-alleged-unlicensed-gambling-and-underage-trading-2026/)
+sportsbook | Jul 31, 2026 • CDC Gaming
+[New York sues Kalshi for illegal gambling operations](https://cryptocasinomedia.com/press-releases/new-york-sues-kalshi-for-illegal-gambling-operations-2026/)
 sportsbook | Jul 28, 2026 • Gambling Insider
 [New York Federal Judge Denies Kalshi an Injunction for Second Time This Month](https://cryptocasinomedia.com/press-releases/new-york-federal-judge-denies-kalshi-an-injunction-for-second-time-this-month-2026/)
-sportsbook | Jul 08, 2026 • CasinoBeats
-[Kalshi Denied Injunction in New York as Arizona Appeals to Ninth Circuit](https://cryptocasinomedia.com/press-releases/kalshi-denied-injunction-in-new-york-as-arizona-appeals-to-ninth-circuit-2026/)
-sportsbook | Jun 05, 2026 • CDC Gaming
-[Resorts World praises New York decision on horse racing subsidies](https://cryptocasinomedia.com/press-releases/resorts-world-praises-new-york-decision-on-horse-racing-subsidies-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-york/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-york/index.md)
 

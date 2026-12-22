@@ -36,7 +36,9 @@ Oregon State Lottery Commission & Oregon State Police Gaming Division
 
 ### LATEST OREGON PRESS RELEASES
 
-88 matched in OR
+93 matched in OR
+sportsbook | Nov 23, 2026 • CDC Gaming
+[Should Oregon get a cut of prediction market fees? Some lawmakers say yes](https://cryptocasinomedia.com/press-releases/should-oregon-get-a-cut-of-prediction-market-fees-some-lawmakers-say-yes-2026/)
 crypto casinos | Nov 23, 2026 • CDC Gaming
 [Oregon: Wipfli modernizing Ko-Kwel gaming’s finance and accounting capabilities](https://cryptocasinomedia.com/press-releases/oregon-wipfli-modernizing-ko-kwel-gamings-finance-and-accounting-capabilities-2026/)
 crypto casinos | Nov 23, 2026 • CDC Gaming
@@ -55,8 +57,6 @@ crypto casinos | Jan 28, 2026 • CDC Gaming
 [Oregon: Three Rivers Casino Resort initiates program for charities](https://cryptocasinomedia.com/press-releases/oregon-three-rivers-casino-resort-initiates-program-for-charities-2026/)
 sportsbook | Jan 07, 2026 • CasinoBeats
 [Oregon vs. Indiana CFP Semifinal Odds, Prediction, Picks](https://cryptocasinomedia.com/press-releases/oregon-vs-indiana-cfp-semifinal-odds-prediction-picks-2026/)
-sportsbook | Sep 30, 2025 • CasinoBeats
-[Bettor Loses $1.8 Million After Penn State Falls to Oregon, Other Massive Bets From Football Weekend](https://cryptocasinomedia.com/press-releases/bettor-loses-18-million-after-penn-state-falls-to-oregon-other-massive-bets-fr-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/oregon/data.json) · [Markdown](https://cryptocasinomedia.com/local/oregon/index.md)
 

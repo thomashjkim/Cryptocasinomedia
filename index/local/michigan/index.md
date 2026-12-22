@@ -36,13 +36,19 @@ Michigan Gaming Control Board (MGCB)
 
 ### LATEST MICHIGAN PRESS RELEASES
 
-530 matched in MI
+551 matched in MI
+payments | Dec 16, 2026 • CDC Gaming
+[Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/)
 sweepstakes | Nov 13, 2026 • CDC Gaming
 [Michigan: Gaming regulator highlights crackdown on illegal gambling](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/)
+sportsbook | Nov 12, 2026 • CDC Gaming
+[Michigan gambling regulator ready for next challenge from industry](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/)
 sweepstakes | Nov 02, 2026 • CDC Gaming
 [Updated: Michigan gaming regulators target 32 illegal offshore operators](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/)
 sportsbook | Oct 30, 2026 • CDC Gaming
 [Michigan: Regulators add fixed-odds horse racing to online sports betting options](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/)
+sportsbook | Oct 29, 2026 • CDC Gaming
+[Polymarket US agrees to halt sports event contracts in Michigan](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/)
 sweepstakes | Oct 09, 2026 • CasinoBeats
 [Michigan Players Face Gaps on Unlicensed Gambling Sites](https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/)
 sportsbook | Oct 07, 2026 • CDC Gaming
@@ -51,12 +57,6 @@ sportsbook | Oct 07, 2026 • Focus Gaming News
 [Coinbase exits Michigan sports contracts pending appeal](https://cryptocasinomedia.com/press-releases/coinbase-exits-michigan-sports-contracts-pending-appeal-2026/)
 sportsbook | Sep 09, 2026 • Focus Gaming News
 [Robinhood to halt sports event contracts for Michigan customers](https://cryptocasinomedia.com/press-releases/robinhood-to-halt-sports-event-contracts-for-michigan-customers-2026/)
-sportsbook | Sep 08, 2026 • CDC Gaming
-[Michigan: Robinhood pulls sports event contracts as court cases continue](https://cryptocasinomedia.com/press-releases/michigan-robinhood-pulls-sports-event-contracts-as-court-cases-continue-2026/)
-sportsbook | Sep 03, 2026 • Focus Gaming News
-[Michigan court orders Kalshi to halt sports contracts](https://cryptocasinomedia.com/press-releases/michigan-court-orders-kalshi-to-halt-sports-contracts-2026/)
-sportsbook | Sep 03, 2026 • Gambling Insider
-[Michigan Extends Kalshi Sports Contract Ban, Sets $500K Daily Penalty](https://cryptocasinomedia.com/press-releases/michigan-extends-kalshi-sports-contract-ban-sets-500k-daily-penalty-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/michigan/data.json) · [Markdown](https://cryptocasinomedia.com/local/michigan/index.md)
 

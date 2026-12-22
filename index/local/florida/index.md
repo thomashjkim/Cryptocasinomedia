@@ -36,7 +36,7 @@ Florida Gaming Control Commission (FGCC)
 
 ### LATEST FLORIDA PRESS RELEASES
 
-481 matched in FL
+496 matched in FL
 sportsbook | Nov 18, 2026 • CDC Gaming
 [Florida non-tribal slot revenue for October falls 5.5% to $54.3 million](https://cryptocasinomedia.com/press-releases/florida-non-tribal-slot-revenue-for-october-falls-55-to-543-million-2026/)
 regulation | Nov 09, 2026 • CDC Gaming

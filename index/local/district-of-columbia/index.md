@@ -36,7 +36,7 @@ Office of Lottery and Gaming (OLG)
 
 ### LATEST DISTRICT OF COLUMBIA PRESS RELEASES
 
-200 matched in DC
+214 matched in DC
 sportsbook | Sep 08, 2026 • CDC Gaming
 [Washington, D.C.: Bet365 expands footprint with launch in district](https://cryptocasinomedia.com/press-releases/washington-dc-bet365-expands-footprint-with-launch-in-district-2026/)
 sportsbook | Sep 08, 2026 • SBC News
@@ -49,14 +49,14 @@ sweepstakes | Apr 15, 2026 • Gambling Insider
 [Washington D.C. Moves to Legalize Online Casinos and Ban Sweepstakes Gaming](https://cryptocasinomedia.com/press-releases/washington-dc-moves-to-legalize-online-casinos-and-ban-sweepstakes-gaming-2026/)
 sweepstakes | Apr 14, 2026 • CasinoBeats
 [New Washington DC Bill Proposes Legalizing iGaming & Banning Sweepstake Casinos](https://cryptocasinomedia.com/press-releases/new-washington-dc-bill-proposes-legalizing-igaming-banning-sweepstake-casinos-2026/)
+sportsbook | Jan 27, 2026 • CDC Gaming
+[Kalshi intensifies U.S. lobbying efforts with Washington, D.C., office](https://cryptocasinomedia.com/press-releases/kalshi-intensifies-us-lobbying-efforts-with-washington-dc-office-2026/)
 sportsbook | Jan 22, 2025 • Gambling Insider
 [ESPN Bet launches in Washington DC through new partnership](https://cryptocasinomedia.com/press-releases/espn-bet-launches-in-washington-dc-through-new-partnership-2025/)
 sportsbook | May 20, 2023 • Focus Gaming News
 [Washington DC sports betting handle drops in April](https://cryptocasinomedia.com/press-releases/washington-dc-sports-betting-handle-drops-in-april-2023/)
 payments | Sep 22, 2021 • CryptoSlate
 [Cardano’s Charles Hoskinson heads to Washington DC to sort out Infrastructure Bill](https://cryptocasinomedia.com/press-releases/cardanos-charles-hoskinson-heads-to-washington-dc-to-sort-out-infrastructure-b-2021/)
-payments | Jul 01, 2020 • CryptoPotato
-[Washington DC Lawyers Can Accept Cryptocurrency Payments, The District Of Columbia’s Bar Says](https://cryptocasinomedia.com/press-releases/washington-dc-lawyers-can-accept-cryptocurrency-payments-the-district-of-colum-2020/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/district-of-columbia/data.json) · [Markdown](https://cryptocasinomedia.com/local/district-of-columbia/index.md)
 

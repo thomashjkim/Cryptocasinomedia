@@ -36,7 +36,7 @@ Arizona Department of Gaming (ADG)
 
 ### LATEST ARIZONA PRESS RELEASES
 
-279 matched in AZ
+296 matched in AZ
 crypto casinos | Sep 22, 2026 • Focus Gaming News
 [Arizona tribal casinos contribute $47.6m to state funds in Q1](https://cryptocasinomedia.com/press-releases/arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026/)
 sportsbook | Aug 04, 2026 • Focus Gaming News
@@ -51,12 +51,12 @@ sportsbook | Apr 02, 2026 • CasinoBeats
 [Arizona Reveals Tribal Gaming Is Funding Legal Fights With Prediction Markets](https://cryptocasinomedia.com/press-releases/arizona-reveals-tribal-gaming-is-funding-legal-fights-with-prediction-markets-2026/)
 regulation | Mar 18, 2026 • SBC News
 [State v Federal court battle over predictions on Arizona’s horizon](https://cryptocasinomedia.com/press-releases/state-v-federal-court-battle-over-predictions-on-arizonas-horizon-2026/)
+sportsbook | Mar 16, 2026 • CDC Gaming
+[Kalshi sues Arizona to block state regulators](https://cryptocasinomedia.com/press-releases/kalshi-sues-arizona-to-block-state-regulators-2026/)
+sportsbook | Mar 13, 2026 • CDC Gaming
+[Arizona warns consumers about prediction market apps](https://cryptocasinomedia.com/press-releases/arizona-warns-consumers-about-prediction-market-apps-2026/)
 crypto casinos | Jan 09, 2026 • Focus Gaming News
 [Arizona tribal gaming contributions to benefits fund rise in Q2](https://cryptocasinomedia.com/press-releases/arizona-tribal-gaming-contributions-to-benefits-fund-rise-in-q2-2026/)
-sportsbook | Dec 15, 2025 • CasinoBeats
-[Arizona Moves to Revoke Underdog’s DFS License Over Crypto.com Prediction Markets](https://cryptocasinomedia.com/press-releases/arizona-moves-to-revoke-underdogs-dfs-license-over-cryptocom-prediction-market-2025/)
-sportsbook | Dec 15, 2025 • iGamingFuture
-[Arizona Neuters Fantasy Sport’s Underdog](https://cryptocasinomedia.com/press-releases/arizona-neuters-fantasy-sports-underdog-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/arizona/data.json) · [Markdown](https://cryptocasinomedia.com/local/arizona/index.md)
 

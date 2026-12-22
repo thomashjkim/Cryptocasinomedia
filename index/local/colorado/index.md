@@ -36,7 +36,7 @@ Colorado Division of Gaming
 
 ### LATEST COLORADO PRESS RELEASES
 
-270 matched in CO
+278 matched in CO
 sportsbook | Sep 29, 2026 • Focus Gaming News
 [Colorado sees record betting tax revenue](https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/)
 regulation | Dec 22, 2025 • CasinoBeats

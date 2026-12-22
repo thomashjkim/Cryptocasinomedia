@@ -36,7 +36,7 @@ Kentucky Horse Racing Commission (KHRC) / Kentucky Public Protection Cabinet
 
 ### LATEST KENTUCKY PRESS RELEASES
 
-225 matched in KY
+236 matched in KY
 sweepstakes | Jun 18, 2026 • Gambling Insider
 [Kentucky AG Sues Kalshi, Polymarket, VGW Over Alleged Illegal Gambling Operations](https://cryptocasinomedia.com/press-releases/kentucky-ag-sues-kalshi-polymarket-vgw-over-alleged-illegal-gambling-operation-2026/)
 sportsbook | May 12, 2026 • Gambling Insider

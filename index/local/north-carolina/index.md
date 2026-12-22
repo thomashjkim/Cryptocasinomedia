@@ -36,7 +36,7 @@ North Carolina State Lottery Commission (NCSLC)
 
 ### LATEST NORTH CAROLINA PRESS RELEASES
 
-197 matched in NC
+204 matched in NC
 sportsbook | Feb 10, 2026 • iGaming Business
 [North Carolina reports year-on-year sports betting growth in January](https://cryptocasinomedia.com/press-releases/north-carolina-reports-year-on-year-sports-betting-growth-in-january-2026/)
 sportsbook | Dec 11, 2025 • CasinoBeats

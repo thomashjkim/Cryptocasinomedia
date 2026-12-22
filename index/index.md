@@ -16,23 +16,23 @@
 - [crypto casinos | Dec 22, 2026• CryptoCasinoMedia Newsroom Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern (NYSE: BMNR) Bitmine Immersion Technologies, Inc. („Bitmine" oder das „Unternehmen"), ein Unternehmen des Ethereum-Netzwerks, gab heute die...](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/)
 - [payments | Dec 22, 2026• CryptoCasinoMedia Newsroom Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals Binance today announced new USDC-settled perpetual futures contracts under its TradFi (traditional finance) category, the first in its range of...](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
 - [payments | Dec 22, 2026• CryptoCasinoMedia Newsroom Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail Binance Research, the market research arm of the global financial platform, Binance, has recently published a new research report titled "From...](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
-- [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune Slots brand with the launch of Wheel of Fortune...](https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/)
-- [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom Sju vikingar, en tropisk ö: Lodur Casino har premiär för exklusiva LODUR RAID-serien Lodur Casino är stolta över att presentera The Raid of Lodur, en exklusiv live-action-äventyrsserie som väcker deras vikingainspirerade...](https://cryptocasinomedia.com/press-releases/sju-vikingar-en-tropisk-ö-lodur-casino-har-premiär-för-exklusiva-lodur-raid-seri-2026/)
-- [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership Scientific Games and Loto-Québec have extended their longstanding primary instant scratch game partnership for two years. The agreement...](https://cryptocasinomedia.com/press-releases/scientific-games-and-loto-québec-extend-50-year-primary-scratch-game-partnership-2026/)
+- [payments | Dec 22, 2026• CryptoPotato Top Cardano Price Predictions as ADA Rebounds 5% Weekly Cardano’s native token has shown signs of recovery over the past week, with its price rising by 5% to around $0.125 (per CoinGecko). The rebound has caught the attention of several analysts, who believe a more substantial rally could be on the way.](https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/)
+- [payments | Dec 22, 2026• CryptoSlate Bitcoin’s lending market faces a $319 million liquidation cliff The Bitcoin Credit Stack’s Dec. 21 snapshot found $12.64 million within a 10% decline, with both bands measured against each venue’s own mark.](https://cryptocasinomedia.com/press-releases/bitcoins-lending-market-faces-a-319-million-liquidation-cliff-2026/)
+- [payments | Dec 22, 2026• CryptoPotato Binance Account Closures: What European Users Need to Know Some European users of Binance will lose their accounts on December 31, and French customers still holding crypto there on December 24 face a fee.](https://cryptocasinomedia.com/press-releases/binance-account-closures-what-european-users-need-to-know-2026/)
 [View all news & releases](https://cryptocasinomedia.com/press-releases/)
 
 ### Latest Updates
 
-crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom
-[Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/)
-sportsbook | Dec 19, 2026• PR Newswire / Industry Newsroom
-[RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS](https://cryptocasinomedia.com/press-releases/resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026/)
-payments | Dec 19, 2026• PR Newswire / Industry Newsroom
-[3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience](https://cryptocasinomedia.com/press-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experienc-2026/)
-sportsbook | Dec 18, 2026• PR Newswire / Industry Newsroom
-[ACR Poker's Big Finish Features $3 Million in Guarantees](https://cryptocasinomedia.com/press-releases/acr-pokers-big-finish-features-3-million-in-guarantees-2026/)
-payments | Dec 18, 2026• PR Newswire / Industry Newsroom
-[Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments](https://cryptocasinomedia.com/press-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-ban-2026/)
+payments | Dec 22, 2026• CryptoSlate
+[Coinbase could bring stablecoins to 43 million users without convincing them to own crypto](https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/)
+sportsbook | Dec 22, 2026• ZyCrypto
+[Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump](https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/)
+payments | Dec 22, 2026• CryptoSlate
+[Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited](https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/)
+payments | Dec 22, 2026• CryptoPotato
+[Ethereum Price Analysis: ETH’s Rejection at $1.55K Puts $1.25K on the Map](https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/)
+payments | Dec 22, 2026• CryptoSlate
+[Why withdrawing from Morpho could require buying someone else’s debt](https://cryptocasinomedia.com/press-releases/why-withdrawing-from-morpho-could-require-buying-someone-elses-debt-2026/)
 
 ### Trending Topics
 
@@ -47,13 +47,13 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 ### Operator Expansion
 
 [See all](https://cryptocasinomedia.com/press-releases/)
-- [crypto casinos | Dec 18, 2026• PR Newswire / EDX Markets EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
-- [payments | Dec 18, 2026• PR Newswire / Industry Newsroom FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
-- [crypto casinos | Dec 17, 2026• PR Newswire / Wiz Khalifa Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
+- [payments | Dec 22, 2026• CryptoSlate SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX](https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/)
+- [payments | Dec 21, 2026• CryptoPotato KuCoin Chaos: No Year-End Bonuses and 30% Pay Cut for Executives (Report)](https://cryptocasinomedia.com/press-releases/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report-2026/)
+- [sportsbook | Dec 21, 2026• CDC Gaming TIME and Sports Illustrated to integrate Kalshi markets into news stories](https://cryptocasinomedia.com/press-releases/time-and-sports-illustrated-to-integrate-kalshi-markets-into-news-stories-2026/)
 
 ### Industry Insights & Guides
 
 [See all](https://cryptocasinomedia.com/guides/)
-- [crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children](https://cryptocasinomedia.com/press-releases/palmetto-publishing-releases-mackenzie-j-gwynne-mds-new-guided-journal-for-mothe-2026/)
-- [payments | Dec 17, 2026• PR Newswire / Industry Newsroom The Shape of Banking: The Podcast Bank CEOs Should Be Listening To](https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/)
-- [crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update](https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/)
+- [payments | Dec 21, 2026• ZyCrypto XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance](https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/)
+- [sportsbook | Dec 21, 2026• CDC Gaming Congress passes bill to ban prediction market bets on deaths, assassinations and wars](https://cryptocasinomedia.com/press-releases/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-an-2026/)
+- [sportsbook | Dec 21, 2026• CDC Gaming Matchbook partner gains CFTC approval for US predictions launch](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/)

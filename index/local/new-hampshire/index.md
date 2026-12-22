@@ -36,7 +36,9 @@ New Hampshire Lottery Commission (NHLC)
 
 ### LATEST NEW HAMPSHIRE PRESS RELEASES
 
-99 matched in NH
+101 matched in NH
+sportsbook | Dec 20, 2026 • CDC Gaming
+[New Hampshire bill would classify event contracts as sports betting](https://cryptocasinomedia.com/press-releases/new-hampshire-bill-would-classify-event-contracts-as-sports-betting-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Tickets Now on Sale for Ice Castles New Hampshire and Ice Castles Montréal](https://cryptocasinomedia.com/press-releases/tickets-now-on-sale-for-ice-castles-new-hampshire-and-ice-castles-montral-2026/)
 sportsbook | Oct 01, 2026 • CDC Gaming
@@ -55,8 +57,6 @@ crypto casinos | Apr 16, 2026 • Gambling Insider
 [Arizona, New Hampshire Announce New Responsible Gambling Initiatives](https://cryptocasinomedia.com/press-releases/arizona-new-hampshire-announce-new-responsible-gambling-initiatives-2026/)
 sportsbook | Mar 27, 2026 • CDC Gaming
 [New Hampshire charitable gaming revenue grows 64.4% year-over-year in February](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-gaming-revenue-grows-644-year-over-year-in-february-2026/)
-sportsbook | Mar 01, 2026 • CDC Gaming
-[Addition of VLTs helps boost New Hampshire’s January casino revenue 71%](https://cryptocasinomedia.com/press-releases/addition-of-vlts-helps-boost-new-hampshires-january-casino-revenue-71-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-hampshire/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-hampshire/index.md)
 

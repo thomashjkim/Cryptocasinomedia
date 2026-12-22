@@ -36,7 +36,7 @@ Vermont Department of Liquor and Lottery (DLL)
 
 ### LATEST VERMONT PRESS RELEASES
 
-36 matched in VT
+37 matched in VT
 sportsbook | Mar 03, 2026 • Gambling Insider
 [Vermont Bill Would Copy Illinois’ Per-Bet Tax Model, Moves to Ban Prediction Markets](https://cryptocasinomedia.com/press-releases/vermont-bill-would-copy-illinois-per-bet-tax-model-moves-to-ban-prediction-mar-2026/)
 sportsbook | Mar 02, 2026 • CasinoBeats

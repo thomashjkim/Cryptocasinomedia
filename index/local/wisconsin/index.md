@@ -36,7 +36,7 @@ Wisconsin Department of Administration - Division of Gaming
 
 ### LATEST WISCONSIN PRESS RELEASES
 
-116 matched in WI
+123 matched in WI
 payments | Dec 18, 2026 • PR Newswire / Industry Newsroom
 [FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire
@@ -55,8 +55,8 @@ regulation | Jun 11, 2026 • Gambling Insider
 [Prediction Market Lawsuits Advance in Wisconsin, Rhode Island, Illinois, and New Mexico](https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/)
 sportsbook | May 12, 2026 • Gambling Insider
 [Wisconsin Judge Allows Tribal IGRA Claims Against Kalshi to Proceed](https://cryptocasinomedia.com/press-releases/wisconsin-judge-allows-tribal-igra-claims-against-kalshi-to-proceed-2026/)
-regulation | Apr 29, 2026 • Gambling Insider
-[CFTC Sues Wisconsin in Latest Federal-State Clash Over Prediction Markets](https://cryptocasinomedia.com/press-releases/cftc-sues-wisconsin-in-latest-federal-state-clash-over-prediction-markets-2026/)
+sportsbook | May 11, 2026 • CDC Gaming
+[Wisconsin’s prediction market feud could land in the Supreme Court](https://cryptocasinomedia.com/press-releases/wisconsins-prediction-market-feud-could-land-in-the-supreme-court-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/wisconsin/data.json) · [Markdown](https://cryptocasinomedia.com/local/wisconsin/index.md)
 

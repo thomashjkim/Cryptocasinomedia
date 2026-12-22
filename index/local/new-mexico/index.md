@@ -36,7 +36,11 @@ New Mexico Gaming Control Board (NMGCB)
 
 ### LATEST NEW MEXICO PRESS RELEASES
 
-59 matched in NM
+70 matched in NM
+sportsbook | Nov 24, 2026 • CDC Gaming
+[New Mexico tribes win injunction to halt Kalshi’s sports contracts on their land](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-win-injunction-to-halt-kalshis-sports-contracts-on-their-lan-2026/)
+sportsbook | Sep 08, 2026 • CDC Gaming
+[New Mexico tribe and pueblos wrap up case that Kalshi sports betting hurts their sovereignty](https://cryptocasinomedia.com/press-releases/new-mexico-tribe-and-pueblos-wrap-up-case-that-kalshi-sports-betting-hurts-the-2026/)
 sportsbook | Aug 26, 2026 • Focus Gaming News
 [Novig prediction market cases paused in Massachusetts and New Mexico](https://cryptocasinomedia.com/press-releases/novig-prediction-market-cases-paused-in-massachusetts-and-new-mexico-2026/)
 sportsbook | Aug 26, 2026 • Gambling Insider
@@ -47,16 +51,12 @@ regulation | Jun 16, 2026 • Focus Gaming News
 [CFTC sues New Mexico over attempt to apply state gaming laws to prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-over-attempt-to-apply-state-gaming-laws-to-prediction-mar-2026/)
 sportsbook | Jun 15, 2026 • CasinoBeats
 [CFTC Sues New Mexico as US Prediction Market Legal Battle Continues](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-as-us-prediction-market-legal-battle-continues-2026/)
+sportsbook | Jun 15, 2026 • CDC Gaming
+[New Mexico: CFTC sues state over prediction market regulation](https://cryptocasinomedia.com/press-releases/new-mexico-cftc-sues-state-over-prediction-market-regulation-2026/)
+sportsbook | Jun 05, 2026 • CDC Gaming
+[New Mexico attorney general sues Kalshi](https://cryptocasinomedia.com/press-releases/new-mexico-attorney-general-sues-kalshi-2026/)
 sportsbook | Jun 05, 2026 • Gambling Insider
 [New Mexico Sues Kalshi, Says It ‘Looks and Quacks Like a Sportsbook’](https://cryptocasinomedia.com/press-releases/new-mexico-sues-kalshi-says-it-looks-and-quacks-like-a-sportsbook-2026/)
-sportsbook | May 13, 2026 • CasinoBeats
-[New Mexico Tribes Sue Kalshi as Minnesota Passes Ban on Prediction Markets](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-sue-kalshi-as-minnesota-passes-ban-on-prediction-markets-2026/)
-crypto casinos | Apr 23, 2026 • CDC Gaming
-[New Mexico: Mike Apachee appointed Lead Casino Shift Manager at Fire Rock Navajo Casino](https://cryptocasinomedia.com/press-releases/new-mexico-mike-apachee-appointed-lead-casino-shift-manager-at-fire-rock-navaj-2026/)
-sweepstakes | Oct 30, 2025 • CasinoBeats
-[Drake, Adin Ross Hit With Another Stake.us Lawsuit in New Mexico](https://cryptocasinomedia.com/press-releases/drake-adin-ross-hit-with-another-stakeus-lawsuit-in-new-mexico-2025/)
-sportsbook | Jul 18, 2025 • CasinoBeats
-[Mescalero Tribe Calls For New Mexico To Curb Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/mescalero-tribe-calls-for-new-mexico-to-curb-sports-prediction-markets-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-mexico/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-mexico/index.md)
 

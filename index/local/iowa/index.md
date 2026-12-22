@@ -36,7 +36,7 @@ Iowa Racing and Gaming Commission (IRGC)
 
 ### LATEST IOWA PRESS RELEASES
 
-216 matched in IA
+231 matched in IA
 sportsbook | Nov 10, 2026 • CDC Gaming
 [Iowa casino revenue falls 6.2% to $132.6 million in October](https://cryptocasinomedia.com/press-releases/iowa-casino-revenue-falls-62-to-1326-million-in-october-2026/)
 sportsbook | Oct 12, 2026 • CDC Gaming

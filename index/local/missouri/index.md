@@ -36,7 +36,9 @@ Missouri Gaming Commission (MGC)
 
 ### LATEST MISSOURI PRESS RELEASES
 
-269 matched in MO
+272 matched in MO
+sportsbook | Oct 29, 2026 • CDC Gaming
+[Missouri: Kalshi sues state over sports event contracts](https://cryptocasinomedia.com/press-releases/missouri-kalshi-sues-state-over-sports-event-contracts-2026/)
 sportsbook | Oct 28, 2026 • Gambling Insider
 [The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/)
 regulation | Oct 20, 2026 • CDC Gaming
@@ -55,8 +57,6 @@ regulation | May 12, 2026 • CDC Gaming
 [Missouri casinos report $170.9 million in revenue for April, up 1.1%](https://cryptocasinomedia.com/press-releases/missouri-casinos-report-1709-million-in-revenue-for-april-up-11-2026/)
 regulation | Apr 13, 2026 • CDC Gaming
 [Missouri casinos generate $175M in March revenue, down 1.6%](https://cryptocasinomedia.com/press-releases/missouri-casinos-generate-175m-in-march-revenue-down-16-2026/)
-regulation | Mar 13, 2026 • CDC Gaming
-[Missouri casinos generate $160.6 million in revenue in February, up 7.6% year-over-year](https://cryptocasinomedia.com/press-releases/missouri-casinos-generate-1606-million-in-revenue-in-february-up-76-year-over-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/missouri/data.json) · [Markdown](https://cryptocasinomedia.com/local/missouri/index.md)
 

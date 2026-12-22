@@ -36,7 +36,7 @@ Montana Department of Justice Gambling Control Division & Montana Lottery
 
 ### LATEST MONTANA PRESS RELEASES
 
-94 matched in MT
+95 matched in MT
 crypto casinos | May 06, 2026 • CDC Gaming
 [IGA meets with Montana gaming tribe leaders in conjunction with casino opening](https://cryptocasinomedia.com/press-releases/iga-meets-with-montana-gaming-tribe-leaders-in-conjunction-with-casino-opening-2026/)
 crypto casinos | May 06, 2026 • CDC Gaming

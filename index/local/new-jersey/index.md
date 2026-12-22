@@ -36,7 +36,7 @@ New Jersey Division of Gaming Enforcement (DGE) & Casino Control Commission
 
 ### LATEST NEW JERSEY PRESS RELEASES
 
-998 matched in NJ
+1,033 matched in NJ
 regulation | Nov 23, 2026 • CDC Gaming
 [Ember Casino partners with New Jersey Devils, Prudential Center](https://cryptocasinomedia.com/press-releases/ember-casino-partners-with-new-jersey-devils-prudential-center-2026/)
 crypto casinos | Nov 23, 2026 • PR Newswire / Industry Newsroom

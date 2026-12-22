@@ -36,7 +36,7 @@ Louisiana Gaming Control Board (LGCB)
 
 ### LATEST LOUISIANA PRESS RELEASES
 
-218 matched in LA
+226 matched in LA
 sportsbook | Oct 26, 2026 • Gambling Insider
 [The Gambling Wire: Kalshi Sues Louisiana as Alberta Reports First iGaming Revenue](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-louisiana-as-alberta-reports-first-igaming-reven-2026/)
 sportsbook | Oct 16, 2026 • Gambling Insider

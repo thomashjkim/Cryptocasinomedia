@@ -36,7 +36,7 @@ Virginia Lottery
 
 ### LATEST VIRGINIA PRESS RELEASES
 
-477 matched in VA
+486 matched in VA
 sportsbook | Mar 05, 2026 • Gambling Insider
 [Virginia House and Senate Pass Competing iGaming and Gambling Bills, Sending Them to Conference](https://cryptocasinomedia.com/press-releases/virginia-house-and-senate-pass-competing-igaming-and-gambling-bills-sending-th-2026/)
 regulation | Feb 25, 2026 • Gambling Insider
