@@ -12,10 +12,10 @@
       "https://www.wikidata.org/wiki/Q1345724"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 98,
-  "corpusSharePct": 0.15,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 99,
+  "corpusSharePct": 0.14,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2014-12-16",
@@ -28,7 +28,7 @@
     },
     {
       "category": "regulation",
-      "count": 33
+      "count": 34
     },
     {
       "category": "sportsbook",
@@ -50,7 +50,7 @@
     },
     {
       "quarter": "2026-Q3",
-      "count": 8
+      "count": 9
     },
     {
       "quarter": "2026-Q2",
@@ -80,7 +80,7 @@
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 38
+      "count": 39
     },
     {
       "source": "CasinoBeats",
@@ -102,11 +102,11 @@
   "faq": [
     {
       "question": "How frequently is Las Vegas Sands covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 98 unique news articles and press releases mentioning Las Vegas Sands across its 65,037-article corpus (0.15% share), spanning 2014-12-16 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning Las Vegas Sands across its 68,312-article corpus (0.14% share), spanning 2014-12-16 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Las Vegas Sands?",
-      "answer": "Across indexed coverage, Las Vegas Sands (Global Integrated Resort & Casino Operator) appears most heavily in crypto-casinos (48), regulation (33), sportsbook (14)."
+      "answer": "Across indexed coverage, Las Vegas Sands (Global Integrated Resort & Casino Operator) appears most heavily in crypto-casinos (48), regulation (34), sportsbook (14)."
     },
     {
       "question": "What is the latest indexed announcement involving Las Vegas Sands?",
@@ -163,6 +163,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/culpability-of-las-vegas-sands-in-spotlight-as-nevada-regulators-approve-72-mi-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/culpability-of-las-vegas-sands-in-spotlight-as-nevada-regulators-approve-72-mi-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/culpability-of-las-vegas-sands-in-spotlight-as-nevada-regulators-approve-72-mi-2026/index.md"
+    },
+    {
+      "title": "Nevada regulators lack access to casino AML filings",
+      "slug": "nevada-regulators-lack-access-to-casino-aml-filings-2026",
+      "publishedAt": "2026-08-13T17:45:10Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/nevada-regulators-lack-access-to-casino-aml-filings-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-regulators-lack-access-to-casino-aml-filings-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-regulators-lack-access-to-casino-aml-filings-2026/index.md"
     },
     {
       "title": "Las Vegas Sands donates $450,000 to the WASH Foundation",
@@ -303,88 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/texas-casino-could-be-on-horizon-after-james-talarico-wins-primary-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/texas-casino-could-be-on-horizon-after-james-talarico-wins-primary-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/texas-casino-could-be-on-horizon-after-james-talarico-wins-primary-2026/index.md"
-    },
-    {
-      "title": "Las Vegas Sands appoints Patrick Dumont as chairman and CEO",
-      "slug": "las-vegas-sands-appoints-patrick-dumont-as-chairman-and-ceo-2026",
-      "publishedAt": "2026-02-16T11:56:19Z",
-      "category": "crypto-casinos",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/las-vegas-sands-appoints-patrick-dumont-as-chairman-and-ceo-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/las-vegas-sands-appoints-patrick-dumont-as-chairman-and-ceo-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/las-vegas-sands-appoints-patrick-dumont-as-chairman-and-ceo-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
-    },
-    {
-      "slug": "wynn-resorts",
-      "name": "Wynn Resorts",
-      "role": "Luxury Casino & Integrated Resort Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
-    },
-    {
-      "slug": "genius-sports",
-      "name": "Genius Sports",
-      "role": "Official Sports Data & Betting Technology",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
-    },
-    {
-      "slug": "churchill-downs",
-      "name": "Churchill Downs",
-      "role": "US Racing, Casino & Historical Gaming Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
-    },
-    {
-      "slug": "boyd-gaming",
-      "name": "Boyd Gaming",
-      "role": "US Regional Casino & Online Gaming Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/boyd-gaming/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "melco-resorts",
-      "name": "Melco Resorts",
-      "role": "Macau & Global Integrated Casino Resort Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/melco-resorts/"
     }
   ]
 }

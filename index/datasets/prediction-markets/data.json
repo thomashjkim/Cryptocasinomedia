@@ -4,48 +4,48 @@
   "mdUrl": "https://cryptocasinomedia.com/datasets/prediction-markets/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/prediction-markets/data.csv",
   "title": "Prediction Markets & Sports Event Contracts Benchmark (2026) — CryptoCasinoMedia",
-  "description": "Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 65,045 articles.",
-  "updatedAt": "2026-12-22T15:07:21Z",
-  "totalArticles": 65045,
+  "description": "Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 68,312 articles.",
+  "updatedAt": "2026-12-22T18:42:05Z",
+  "totalArticles": 68312,
   "predictionMarketSegments": [
     {
       "segment": "Prediction Markets (Overall)",
-      "mentions": 1562,
-      "sharePct": 2.4
+      "mentions": 2135,
+      "sharePct": 3.13
     },
     {
       "segment": "Kalshi",
-      "mentions": 661,
-      "sharePct": 1.02
+      "mentions": 940,
+      "sharePct": 1.38
     },
     {
       "segment": "CFTC Oversight & Rulings",
-      "mentions": 431,
-      "sharePct": 0.66
+      "mentions": 533,
+      "sharePct": 0.78
     },
     {
       "segment": "Polymarket",
-      "mentions": 387,
-      "sharePct": 0.59
+      "mentions": 522,
+      "sharePct": 0.76
     },
     {
       "segment": "Sports Event Contracts / Litigation",
-      "mentions": 371,
-      "sharePct": 0.57
+      "mentions": 490,
+      "sharePct": 0.72
     },
     {
       "segment": "Robinhood Event Contracts",
-      "mentions": 182,
-      "sharePct": 0.28
+      "mentions": 205,
+      "sharePct": 0.3
     },
     {
       "segment": "Crypto.com Sports Contracts",
-      "mentions": 117,
-      "sharePct": 0.18
+      "mentions": 133,
+      "sharePct": 0.19
     },
     {
       "segment": "Election / Political Contracts",
-      "mentions": 46,
+      "mentions": 51,
       "sharePct": 0.07
     }
   ],
@@ -67,7 +67,7 @@
         "@id": "https://cryptocasinomedia.com/datasets/prediction-markets/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/prediction-markets/",
         "name": "Prediction Markets & Sports Event Contracts Benchmark (2026) — CryptoCasinoMedia",
-        "description": "Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 65,045 articles.",
+        "description": "Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 68,312 articles.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -76,9 +76,9 @@
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/prediction-markets/#dataset",
         "name": "Prediction Markets & Sports Event Contracts Benchmark (2026) — CryptoCasinoMedia",
-        "description": "Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 65,045 articles.",
+        "description": "Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 68,312 articles.",
         "url": "https://cryptocasinomedia.com/datasets/prediction-markets/",
-        "dateModified": "2026-12-22T15:07:21Z",
+        "dateModified": "2026-12-22T18:42:05Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

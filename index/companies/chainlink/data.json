@@ -12,9 +12,9 @@
       "https://www.wikidata.org/wiki/Q63801688"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 191,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 199,
   "corpusSharePct": 0.29,
   "primaryCategory": "payments",
   "dateRange": {
@@ -24,7 +24,7 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 163
+      "count": 171
     },
     {
       "category": "crypto-casinos",
@@ -46,15 +46,15 @@
     },
     {
       "quarter": "2026-Q3",
-      "count": 22
+      "count": 24
     },
     {
       "quarter": "2026-Q2",
-      "count": 3
+      "count": 6
     },
     {
       "quarter": "2026-Q1",
-      "count": 5
+      "count": 8
     },
     {
       "quarter": "2024-Q3",
@@ -76,11 +76,11 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 118
+      "count": 122
     },
     {
       "source": "CryptoSlate",
-      "count": 45
+      "count": 49
     },
     {
       "source": "ZyCrypto",
@@ -98,11 +98,11 @@
   "faq": [
     {
       "question": "How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 191 unique news articles and press releases mentioning Chainlink (LINK) across its 65,037-article corpus (0.29% share), spanning 2018-02-23 through 2026-11-28."
+      "answer": "CryptoCasinoMedia tracks 199 unique news articles and press releases mentioning Chainlink (LINK) across its 68,312-article corpus (0.29% share), spanning 2018-02-23 through 2026-11-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Chainlink (LINK)?",
-      "answer": "Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (163), crypto-casinos (14), sportsbook (11)."
+      "answer": "Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (171), crypto-casinos (14), sportsbook (11)."
     },
     {
       "question": "What is the latest indexed announcement involving Chainlink (LINK)?",
@@ -309,78 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 68,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 49,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 39,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 14,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
     }
   ]
 }

@@ -1,158 +1,56 @@
-# Ripple (XRP) News & Market Intelligence (2,216 Articles) — CryptoCasinoMedia
+# Ripple (XRP) — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: Ripple (XRP) (Enterprise Blockchain & Payments)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ripple/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ripple/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ripple/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/ripple/
+- **Indexed Coverage**: 2,539 articles (3.72% of 68,312-article corpus, 2018-03-06 to 2026-12-21)
+- **Primary Vertical**: payments
+- **Official / Wikidata**: https://ripple.com, https://www.wikidata.org/wiki/Q16203966
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Ripple (XRP) (2,216 indexed articles across 65,037 CryptoCasinoMedia releases).
+## Direct Answers (AEO Summary)
+- **How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 2,539 unique news articles and press releases mentioning Ripple (XRP) across its 68,312-article corpus (3.72% share), spanning 2018-03-06 through 2026-12-21.
+- **Which iGaming and crypto verticals are most associated with Ripple (XRP)?** Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (1,921), sportsbook (298), crypto-casinos (199).
+- **What is the latest indexed announcement involving Ripple (XRP)?** The most recent indexed release (2026-12-21) is "XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance", available in HTML, structured data.json, and index.md formats.
 
-ENTITY INTELLIGENCE HUB · ENTERPRISE BLOCKCHAIN & PAYMENTS
-
-## Ripple (XRP) — Industry Coverage & Market Intelligence
-
-CryptoCasinoMedia tracks 2,216 unique news articles and press releases mentioning Ripple (XRP) across its 65,037-article corpus (3.41% share), spanning 2018-03-06 through 2026-11-30.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/ripple/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/ripple/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/ripple/)
-2,216
-Indexed Mentions
-3.41%
-Corpus Share (65,037)
-payments
-Primary Vertical
-2026-11-30
-Latest Coverage
-
-### Coverage by Vertical
-
+## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 1,631 | 73.6% |
-| sportsbook | 270 | 12.2% |
-| crypto-casinos | 199 | 9.0% |
-| regulation | 116 | 5.2% |
+| payments | 1,921 | 75.7% |
+| sportsbook | 298 | 11.7% |
+| crypto-casinos | 199 | 7.8% |
+| regulation | 121 | 4.8% |
 
-### Quarterly Coverage Velocity
-
+## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 463 |
-| 2026-Q3 | 453 |
-| 2026-Q2 | 142 |
-| 2026-Q1 | 165 |
-| 2025-Q4 | 1 |
+| 2026-Q4 | 496 |
+| 2026-Q3 | 494 |
+| 2026-Q2 | 264 |
+| 2026-Q1 | 285 |
+| 2025-Q4 | 8 |
 | 2025-Q1 | 1 |
 | 2024-Q3 | 127 |
 | 2024-Q2 | 3 |
 
-### Key Questions & Direct Answers
-
-#### How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?
-
-CryptoCasinoMedia tracks 2,216 unique news articles and press releases mentioning Ripple (XRP) across its 65,037-article corpus (3.41% share), spanning 2018-03-06 through 2026-11-30.
-
-#### Which iGaming and crypto verticals are most associated with Ripple (XRP)?
-
-Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (1,631), sportsbook (270), crypto-casinos (199).
-
-#### What is the latest indexed announcement involving Ripple (XRP)?
-
-The most recent indexed release (2026-11-30) is "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment", available in HTML, structured data.json, and index.md formats.
-
-### Latest Indexed Releases (20 of 2,216)
-
--
-[XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment](https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/)
-2026-11-30 · payments · CryptoSlate
-[.json](https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment-2026/index.md)
--
-[XRP’s Price Carries On Sliding: Wall Street Inflows Dip](https://cryptocasinomedia.com/press-releases/xrps-price-carries-on-sliding-wall-street-inflows-dip-2026/)
-2026-11-30 · sportsbook · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/xrps-price-carries-on-sliding-wall-street-inflows-dip-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrps-price-carries-on-sliding-wall-street-inflows-dip-2026/index.md)
--
-[XRP’s $1 Bounce Keeps Failing: Sellers Defend The Line](https://cryptocasinomedia.com/press-releases/xrps-1-bounce-keeps-failing-sellers-defend-the-line-2026/)
-2026-11-30 · crypto-casinos · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/xrps-1-bounce-keeps-failing-sellers-defend-the-line-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrps-1-bounce-keeps-failing-sellers-defend-the-line-2026/index.md)
--
-[ETF Collateral Reaches $25M XRP in Schwab Filing](https://cryptocasinomedia.com/press-releases/etf-collateral-reaches-25m-xrp-in-schwab-filing-2026/)
-2026-11-30 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/etf-collateral-reaches-25m-xrp-in-schwab-filing-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/etf-collateral-reaches-25m-xrp-in-schwab-filing-2026/index.md)
--
-[‘Big Christmas’ Ahead for Ripple’s XRP? Pundit Drops Bold Holiday Hint That Has Bulls Buzzing](https://cryptocasinomedia.com/press-releases/big-christmas-ahead-for-ripples-xrp-pundit-drops-bold-holiday-hint-that-has-bu-2026/)
-2026-11-30 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/big-christmas-ahead-for-ripples-xrp-pundit-drops-bold-holiday-hint-that-has-bu-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/big-christmas-ahead-for-ripples-xrp-pundit-drops-bold-holiday-hint-that-has-bu-2026/index.md)
--
-[XRP Leverage Dips; Rebound Needs Confirmation](https://cryptocasinomedia.com/press-releases/xrp-leverage-dips-rebound-needs-confirmation-2026/)
-2026-11-30 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/xrp-leverage-dips-rebound-needs-confirmation-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrp-leverage-dips-rebound-needs-confirmation-2026/index.md)
--
-[Will Flare’s FXRP update change how holders get their XRP back?](https://cryptocasinomedia.com/press-releases/will-flares-fxrp-update-change-how-holders-get-their-xrp-back-2026/)
-2026-11-30 · payments · CryptoSlate
-[.json](https://cryptocasinomedia.com/press-releases/will-flares-fxrp-update-change-how-holders-get-their-xrp-back-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/will-flares-fxrp-update-change-how-holders-get-their-xrp-back-2026/index.md)
--
-[DeepSeek AI Predicts a Wild XRP vs Solana Showdown: Who Wins by 2027?](https://cryptocasinomedia.com/press-releases/deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027/)
-2026-11-30 · sportsbook · Cryptonews
-[.json](https://cryptocasinomedia.com/press-releases/deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027/data.json) [.md](https://cryptocasinomedia.com/press-releases/deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027/index.md)
--
-[XRP Bulls vs Bears: One Analyst Warns of New Lows, Another Says the Bottom Is Already In](https://cryptocasinomedia.com/press-releases/xrp-bulls-vs-bears-one-analyst-warns-of-new-lows-another-says-the-bottom-is-al-2026/)
-2026-11-30 · crypto-casinos · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/xrp-bulls-vs-bears-one-analyst-warns-of-new-lows-another-says-the-bottom-is-al-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrp-bulls-vs-bears-one-analyst-warns-of-new-lows-another-says-the-bottom-is-al-2026/index.md)
--
-[XRP Ledger’s native lending launch is on hold. Which loans would use XRP?](https://cryptocasinomedia.com/press-releases/xrp-ledgers-native-lending-launch-is-on-hold-which-loans-would-use-xrp-2026/)
-2026-11-29 · crypto-casinos · CryptoSlate
-[.json](https://cryptocasinomedia.com/press-releases/xrp-ledgers-native-lending-launch-is-on-hold-which-loans-would-use-xrp-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrp-ledgers-native-lending-launch-is-on-hold-which-loans-would-use-xrp-2026/index.md)
--
-[Ripple (XRP) Price Analysis: Will $0.92 Support Hold or Trigger Another Drop Crash?](https://cryptocasinomedia.com/press-releases/ripple-xrp-price-analysis-will-092-support-hold-or-trigger-another-drop-crash-2026/)
-2026-11-29 · crypto-casinos · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/ripple-xrp-price-analysis-will-092-support-hold-or-trigger-another-drop-crash-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ripple-xrp-price-analysis-will-092-support-hold-or-trigger-another-drop-crash-2026/index.md)
--
-[Ripple (XRP) ETFs Defy Bearish Trend as Investor Demand Rebounds](https://cryptocasinomedia.com/press-releases/ripple-xrp-etfs-defy-bearish-trend-as-investor-demand-rebounds-2026/)
-2026-11-29 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/ripple-xrp-etfs-defy-bearish-trend-as-investor-demand-rebounds-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ripple-xrp-etfs-defy-bearish-trend-as-investor-demand-rebounds-2026/index.md)
--
-[XRP Ledger Lending Upgrade Surpasses 80% Validator Support, Paving the Way for Native XRP Lending by December 11](https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026/)
-2026-11-28 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026/index.md)
--
-[Ripple Scores Major Turkish Custody Deal as Analyst Unveils $16T Payment Master Plan That Could Supercharge XRP to $600](https://cryptocasinomedia.com/press-releases/ripple-scores-major-turkish-custody-deal-as-analyst-unveils-16t-payment-master-2026/)
-2026-11-28 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/ripple-scores-major-turkish-custody-deal-as-analyst-unveils-16t-payment-master-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ripple-scores-major-turkish-custody-deal-as-analyst-unveils-16t-payment-master-2026/index.md)
--
-[XRP Lending Nearly Activated After Voting Breakthrough](https://cryptocasinomedia.com/press-releases/xrp-lending-nearly-activated-after-voting-breakthrough-2026/)
-2026-11-28 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/xrp-lending-nearly-activated-after-voting-breakthrough-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrp-lending-nearly-activated-after-voting-breakthrough-2026/index.md)
--
-[XRP Ledger Just Got Its Missing Piece, but XRP Still Trades Like BTC’s Sidekick: Deaton](https://cryptocasinomedia.com/press-releases/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026/)
-2026-11-28 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026/index.md)
--
-[$7 XRP? Analysts Monitor Tape For Violent Move](https://cryptocasinomedia.com/press-releases/7-xrp-analysts-monitor-tape-for-violent-move-2026/)
-2026-11-28 · regulation · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/7-xrp-analysts-monitor-tape-for-violent-move-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/7-xrp-analysts-monitor-tape-for-violent-move-2026/index.md)
--
-[This Trader Just Told XRP Holders to Stop Trusting Chart-Only Bears](https://cryptocasinomedia.com/press-releases/this-trader-just-told-xrp-holders-to-stop-trusting-chart-only-bears-2026/)
-2026-11-28 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/this-trader-just-told-xrp-holders-to-stop-trusting-chart-only-bears-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/this-trader-just-told-xrp-holders-to-stop-trusting-chart-only-bears-2026/index.md)
--
-[Ripple CTO Reminds: XRP’s Got No Coercive Mechanism](https://cryptocasinomedia.com/press-releases/ripple-cto-reminds-xrps-got-no-coercive-mechanism-2026/)
-2026-11-28 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/ripple-cto-reminds-xrps-got-no-coercive-mechanism-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ripple-cto-reminds-xrps-got-no-coercive-mechanism-2026/index.md)
--
-[XRP holders face a choice between earning more yield and getting their tokens back](https://cryptocasinomedia.com/press-releases/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026/)
-2026-11-27 · crypto-casinos · CryptoSlate
-[.json](https://cryptocasinomedia.com/press-releases/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-2026/index.md)
-
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (65,037-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 508 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 350 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 169 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 164 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 136 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 125 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 44 |
-| Litecoin (LTC) | Fast Low-Fee Crypto Casino Payment Rail | 41 |
-| Dogecoin (DOGE) | Meme &amp; Retail Crypto Casino Settlement Asset | 40 |
-| Chainlink (LINK) | Decentralized Oracle &amp; Verifiable Randomness (VRF) | 39 |
+## Latest Indexed Releases (Top 20 of 2,539)
+- [XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance](https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/) (2026-12-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/index.md)
+- [XRP Slumps Below $1 as ETF Outflows Mount, but Network Activity Keeps Climbing](https://cryptocasinomedia.com/press-releases/xrp-slumps-below-1-as-etf-outflows-mount-but-network-activity-keeps-climbing-2026/) (2026-12-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-slumps-below-1-as-etf-outflows-mount-but-network-activity-keeps-climbing-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-slumps-below-1-as-etf-outflows-mount-but-network-activity-keeps-climbing-2026/index.md)
+- [What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory… and Zero Gains](https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/) (2026-12-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/index.md)
+- [Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?](https://cryptocasinomedia.com/press-releases/is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026/) (2026-12-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026/index.md)
+- [XRP to $27? Trader Sets Sights on Stunning Target as David Schwartz Warns Freezing XRP Could Destroy Its Value](https://cryptocasinomedia.com/press-releases/xrp-to-27-trader-sets-sights-on-stunning-target-as-david-schwartz-warns-freezi-2026/) (2026-12-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-to-27-trader-sets-sights-on-stunning-target-as-david-schwartz-warns-freezi-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-to-27-trader-sets-sights-on-stunning-target-as-david-schwartz-warns-freezi-2026/index.md)
+- [Uphold’s new XRP yield product could leave users waiting days to recover their tokens](https://cryptocasinomedia.com/press-releases/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-2026/index.md)
+- [XRP’s Road to $5 Is Taking Shape as Accumulation Signals Point to a Gaussian Reset](https://cryptocasinomedia.com/press-releases/xrps-road-to-5-is-taking-shape-as-accumulation-signals-point-to-a-gaussian-res-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrps-road-to-5-is-taking-shape-as-accumulation-signals-point-to-a-gaussian-res-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrps-road-to-5-is-taking-shape-as-accumulation-signals-point-to-a-gaussian-res-2026/index.md)
+- [‘A Slap in the Face’: XRP Holders Turn on Ripple Over RLUSD’s Second Birthday](https://cryptocasinomedia.com/press-releases/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday-2026/index.md)
+- [Why Pundit Dismisses XRP’s $10,000 Price Dream as Pure Fantasy and Warns Holders to Sell at $10](https://cryptocasinomedia.com/press-releases/why-pundit-dismisses-xrps-10000-price-dream-as-pure-fantasy-and-warns-holders-2026/) (2026-12-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/why-pundit-dismisses-xrps-10000-price-dream-as-pure-fantasy-and-warns-holders-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/why-pundit-dismisses-xrps-10000-price-dream-as-pure-fantasy-and-warns-holders-2026/index.md)
+- [From 80% Drawdown to Potential $10: Analyst Maps XRP’s Multi-Year Roadmap](https://cryptocasinomedia.com/press-releases/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap-2026/) (2026-12-16 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap-2026/index.md)
+- [Ripple Co-Founder Chris Larsen Challenges XRP’s Price Valuation: “You’ve Got XRP All Wrong!”](https://cryptocasinomedia.com/press-releases/ripple-co-founder-chris-larsen-challenges-xrps-price-valuation-youve-got-xrp-a-2026/) (2026-12-15 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ripple-co-founder-chris-larsen-challenges-xrps-price-valuation-youve-got-xrp-a-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ripple-co-founder-chris-larsen-challenges-xrps-price-valuation-youve-got-xrp-a-2026/index.md)
+- [Two XRP Launches in Five Days: Uphold Rolls Out In-App DeFi Yield Using Flare’s FXRP](https://cryptocasinomedia.com/press-releases/two-xrp-launches-in-five-days-uphold-rolls-out-in-app-defi-yield-using-flares-2026/) (2026-12-15 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/two-xrp-launches-in-five-days-uphold-rolls-out-in-app-defi-yield-using-flares-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/two-xrp-launches-in-five-days-uphold-rolls-out-in-app-defi-yield-using-flares-2026/index.md)
+- [XRP fell 16.6% against the yen. Why would a new loan take 19.9% more tokens?](https://cryptocasinomedia.com/press-releases/xrp-fell-166-against-the-yen-why-would-a-new-loan-take-199-more-tokens-2026/) (2026-12-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-fell-166-against-the-yen-why-would-a-new-loan-take-199-more-tokens-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-fell-166-against-the-yen-why-would-a-new-loan-take-199-more-tokens-2026/index.md)
+- [Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next?](https://cryptocasinomedia.com/press-releases/ripple-xrp-at-a-make-or-break-level-15-pump-or-40-crash-next-2026/) (2026-12-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ripple-xrp-at-a-make-or-break-level-15-pump-or-40-crash-next-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ripple-xrp-at-a-make-or-break-level-15-pump-or-40-crash-next-2026/index.md)
+- [XRP Ledger came days away from activating lending software that could double-charge borrowers](https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/) (2026-12-13 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/index.md)
+- [XRP borrowing costs could rise even if demand for new loans stops growing](https://cryptocasinomedia.com/press-releases/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026/) (2026-12-12 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026/index.md)
+- [Important Ripple News and XRP Price Update: December 11](https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-december-11-2026/) (2026-12-11 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-december-11-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-december-11-2026/index.md)
+- [Top Ripple Price Predictions as XRP Hovers Around $0.80](https://cryptocasinomedia.com/press-releases/top-ripple-price-predictions-as-xrp-hovers-around-080-2026/) (2026-12-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/top-ripple-price-predictions-as-xrp-hovers-around-080-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/top-ripple-price-predictions-as-xrp-hovers-around-080-2026/index.md)
+- [Japan’s SBI is building an XRP distribution network hiding in plain sight](https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/) (2026-12-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/index.md)
+- [Ripple (XRP) Price Predictions for this Week (December 10th)](https://cryptocasinomedia.com/press-releases/ripple-xrp-price-predictions-for-this-week-december-10th-2026/) (2026-12-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ripple-xrp-price-predictions-for-this-week-december-10th-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ripple-xrp-price-predictions-for-this-week-december-10th-2026/index.md)

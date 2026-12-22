@@ -12,27 +12,27 @@
       "https://www.wikidata.org/wiki/Q19867166"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 176,
-  "corpusSharePct": 0.27,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 199,
+  "corpusSharePct": 0.29,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-02-23",
-    "latest": "2026-11-25"
+    "latest": "2026-12-09"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 93
+      "count": 103
     },
     {
       "category": "sportsbook",
-      "count": 58
+      "count": 69
     },
     {
       "category": "regulation",
-      "count": 12
+      "count": 14
     },
     {
       "category": "crypto-casinos",
@@ -46,19 +46,19 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 25
+      "count": 28
     },
     {
       "quarter": "2026-Q3",
-      "count": 40
+      "count": 49
     },
     {
       "quarter": "2026-Q2",
-      "count": 12
+      "count": 19
     },
     {
       "quarter": "2026-Q1",
-      "count": 3
+      "count": 7
     },
     {
       "quarter": "2025-Q4",
@@ -80,11 +80,11 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 54
+      "count": 57
     },
     {
       "source": "CryptoSlate",
-      "count": 39
+      "count": 47
     },
     {
       "source": "CasinoBeats",
@@ -102,18 +102,28 @@
   "faq": [
     {
       "question": "How frequently is Robinhood covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 176 unique news articles and press releases mentioning Robinhood across its 65,037-article corpus (0.27% share), spanning 2018-02-23 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 199 unique news articles and press releases mentioning Robinhood across its 68,312-article corpus (0.29% share), spanning 2018-02-23 through 2026-12-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Robinhood?",
-      "answer": "Across indexed coverage, Robinhood (Retail Brokerage, Crypto & Event Contracts) appears most heavily in payments (93), sportsbook (58), regulation (12)."
+      "answer": "Across indexed coverage, Robinhood (Retail Brokerage, Crypto & Event Contracts) appears most heavily in payments (103), sportsbook (69), regulation (14)."
     },
     {
       "question": "What is the latest indexed announcement involving Robinhood?",
-      "answer": "The most recent indexed release (2026-11-25) is \"OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-09) is \"Why checking an AI agent’s trade is easier than judging its hotel pick\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Why checking an AI agent’s trade is easier than judging its hotel pick",
+      "slug": "why-checking-an-ai-agents-trade-is-easier-than-judging-its-hotel-pick-2026",
+      "publishedAt": "2026-12-09T22:45:37Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-checking-an-ai-agents-trade-is-easier-than-judging-its-hotel-pick-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-checking-an-ai-agents-trade-is-easier-than-judging-its-hotel-pick-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-checking-an-ai-agents-trade-is-easier-than-judging-its-hotel-pick-2026/index.md"
+    },
     {
       "title": "OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers",
       "slug": "okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026",
@@ -165,6 +175,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/he-knew-and-abused-which-cryptos-robinhood-would-list-now-hes-facing-up-to-20-2026/index.md"
     },
     {
+      "title": "Missouri cease-and-desist Leads to Robinhood lawsuit",
+      "slug": "missouri-cease-and-desist-leads-to-robinhood-lawsuit-2026",
+      "publishedAt": "2026-11-10T20:28:34Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/missouri-cease-and-desist-leads-to-robinhood-lawsuit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/missouri-cease-and-desist-leads-to-robinhood-lawsuit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/missouri-cease-and-desist-leads-to-robinhood-lawsuit-2026/index.md"
+    },
+    {
       "title": "Polymarket and Robinhood sue Missouri over sports contracts",
       "slug": "polymarket-and-robinhood-sue-missouri-over-sports-contracts-2026",
       "publishedAt": "2026-11-10T16:55:30Z",
@@ -193,6 +213,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/index.md"
+    },
+    {
+      "title": "Four more companies agree to drop sports contracts in Ohio",
+      "slug": "four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026",
+      "publishedAt": "2026-11-06T22:09:18Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026/index.md"
     },
     {
       "title": "Robinhood Q3: Revenue Hits $1.42B as Crypto Income Falls 55%",
@@ -283,108 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/robinhood-posts-record-14-billion-revenue-but-a-14-profit-drop-exposes-hidden-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-posts-record-14-billion-revenue-but-a-14-profit-drop-exposes-hidden-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/robinhood-posts-record-14-billion-revenue-but-a-14-profit-drop-exposes-hidden-2026/index.md"
-    },
-    {
-      "title": "Polymarket US to halt Michigan sports contracts by November 25",
-      "slug": "polymarket-us-to-halt-michigan-sports-contracts-by-november-25-2026",
-      "publishedAt": "2026-10-28T15:59:22Z",
-      "category": "sportsbook",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-us-to-halt-michigan-sports-contracts-by-november-25-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-us-to-halt-michigan-sports-contracts-by-november-25-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-us-to-halt-michigan-sports-contracts-by-november-25-2026/index.md"
-    },
-    {
-      "title": "Robinhood now makes more money from predicting the future than trading crypto",
-      "slug": "robinhood-now-makes-more-money-from-predicting-the-future-than-trading-crypto-2026",
-      "publishedAt": "2026-10-28T12:20:28Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/robinhood-now-makes-more-money-from-predicting-the-future-than-trading-crypto-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-now-makes-more-money-from-predicting-the-future-than-trading-crypto-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/robinhood-now-makes-more-money-from-predicting-the-future-than-trading-crypto-2026/index.md"
-    },
-    {
-      "title": "Robinhood links 29 million app users to Ripple’s XRP Ledger",
-      "slug": "robinhood-links-29-million-app-users-to-ripples-xrp-ledger-2026",
-      "publishedAt": "2026-10-28T08:40:08Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/robinhood-links-29-million-app-users-to-ripples-xrp-ledger-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-links-29-million-app-users-to-ripples-xrp-ledger-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/robinhood-links-29-million-app-users-to-ripples-xrp-ledger-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 30,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 17,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "crypto-com",
-      "name": "Crypto.com",
-      "role": "Crypto Exchange, Payments & Sports Event Markets",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
     }
   ]
 }

@@ -10,14 +10,14 @@
     "officialUrl": "https://www.pushgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 32,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 33,
   "corpusSharePct": 0.05,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2020-03-17",
-    "latest": "2026-07-24"
+    "latest": "2026-11-08"
   },
   "categoryBreakdown": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "category": "sportsbook",
-      "count": 8
+      "count": 9
     },
     {
       "category": "regulation",
@@ -38,6 +38,10 @@
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
     {
       "quarter": "2026-Q3",
       "count": 1
@@ -65,16 +69,16 @@
     {
       "quarter": "2021-Q4",
       "count": 1
-    },
-    {
-      "quarter": "2021-Q1",
-      "count": 1
     }
   ],
   "topSources": [
     {
       "source": "CasinoBeats",
       "count": 24
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 2
     },
     {
       "source": "Gambling Insider",
@@ -87,27 +91,33 @@
     {
       "source": "SBC News",
       "count": 2
-    },
-    {
-      "source": "iGaming Business",
-      "count": 1
     }
   ],
   "faq": [
     {
       "question": "How frequently is Push Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Push Gaming across its 65,037-article corpus (0.05% share), spanning 2020-03-17 through 2026-07-24."
+      "answer": "CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Push Gaming across its 68,312-article corpus (0.05% share), spanning 2020-03-17 through 2026-11-08."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Push Gaming?",
-      "answer": "Across indexed coverage, Push Gaming (Mobile-First iGaming Slot Developer) appears most heavily in crypto-casinos (20), sportsbook (8), regulation (3)."
+      "answer": "Across indexed coverage, Push Gaming (Mobile-First iGaming Slot Developer) appears most heavily in crypto-casinos (20), sportsbook (9), regulation (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Push Gaming?",
-      "answer": "The most recent indexed release (2026-07-24) is \"Kalshi Accused of Using Child Protection Bill to Push Gaming Contracts\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-08) is \"Digital card rips launches by PrizePicks, OG.com push gaming deeper into murky space\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Digital card rips launches by PrizePicks, OG.com push gaming deeper into murky space",
+      "slug": "digital-card-rips-launches-by-prizepicks-ogcom-push-gaming-deeper-into-murky-s-2026",
+      "publishedAt": "2026-11-08T16:21:15Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/digital-card-rips-launches-by-prizepicks-ogcom-push-gaming-deeper-into-murky-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/digital-card-rips-launches-by-prizepicks-ogcom-push-gaming-deeper-into-murky-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/digital-card-rips-launches-by-prizepicks-ogcom-push-gaming-deeper-into-murky-s-2026/index.md"
+    },
     {
       "title": "Kalshi Accused of Using Child Protection Bill to Push Gaming Contracts",
       "slug": "kalshi-accused-of-using-child-protection-bill-to-push-gaming-contracts-2026",
@@ -297,67 +307,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/casinodaddy-launches-wheel-of-wonders-via-live-stream-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/casinodaddy-launches-wheel-of-wonders-via-live-stream-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/casinodaddy-launches-wheel-of-wonders-via-live-stream-2020/index.md"
-    },
-    {
-      "title": "Rhino Entertainment secures Casino Days’ latest Push",
-      "slug": "rhino-entertainment-secures-casino-days-latest-push-2020",
-      "publishedAt": "2020-09-02T10:45:50Z",
-      "category": "crypto-casinos",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/rhino-entertainment-secures-casino-days-latest-push-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rhino-entertainment-secures-casino-days-latest-push-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/rhino-entertainment-secures-casino-days-latest-push-2020/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "betano-kaizen",
-      "name": "Kaizen Gaming (Betano)",
-      "role": "Global Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
-    },
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
-    },
-    {
-      "slug": "relax-gaming",
-      "name": "Relax Gaming",
-      "role": "iGaming Aggregator & Slot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
     }
   ]
 }

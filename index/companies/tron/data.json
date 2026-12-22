@@ -12,19 +12,19 @@
       "https://www.wikidata.org/wiki/Q50380501"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 229,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 241,
   "corpusSharePct": 0.35,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-10-31",
-    "latest": "2026-11-19"
+    "latest": "2026-12-18"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 191
+      "count": 203
     },
     {
       "category": "sportsbook",
@@ -42,19 +42,23 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 11
+      "count": 12
     },
     {
       "quarter": "2026-Q3",
-      "count": 16
+      "count": 17
     },
     {
       "quarter": "2026-Q2",
-      "count": 2
+      "count": 7
     },
     {
       "quarter": "2026-Q1",
-      "count": 4
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
     },
     {
       "quarter": "2024-Q3",
@@ -67,20 +71,16 @@
     {
       "quarter": "2023-Q2",
       "count": 5
-    },
-    {
-      "quarter": "2023-Q1",
-      "count": 10
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 128
+      "count": 138
     },
     {
       "source": "CryptoSlate",
-      "count": 79
+      "count": 81
     },
     {
       "source": "ZyCrypto",
@@ -94,18 +94,28 @@
   "faq": [
     {
       "question": "How frequently is TRON (TRX) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 229 unique news articles and press releases mentioning TRON (TRX) across its 65,037-article corpus (0.35% share), spanning 2018-10-31 through 2026-11-19."
+      "answer": "CryptoCasinoMedia tracks 241 unique news articles and press releases mentioning TRON (TRX) across its 68,312-article corpus (0.35% share), spanning 2018-10-31 through 2026-12-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with TRON (TRX)?",
-      "answer": "Across indexed coverage, TRON (TRX) (High-Volume USDT Stablecoin Settlement Network) appears most heavily in payments (191), sportsbook (18), crypto-casinos (11)."
+      "answer": "Across indexed coverage, TRON (TRX) (High-Volume USDT Stablecoin Settlement Network) appears most heavily in payments (203), sportsbook (18), crypto-casinos (11)."
     },
     {
       "question": "What is the latest indexed announcement involving TRON (TRX)?",
-      "answer": "The most recent indexed release (2026-11-19) is \"Aave App taps $91B Tron liquidity as it opens Android early access\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-18) is \"Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back",
+      "slug": "justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back-2026",
+      "publishedAt": "2026-12-18T18:37:56Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back-2026/index.md"
+    },
     {
       "title": "Aave App taps $91B Tron liquidity as it opens Android early access",
       "slug": "aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026",
@@ -295,88 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/tron-h1-2026-strategy-report-dual-engine-growth-via-defi-and-ai-delivers-recor-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-h1-2026-strategy-report-dual-engine-growth-via-defi-and-ai-delivers-recor-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-h1-2026-strategy-report-dual-engine-growth-via-defi-and-ai-delivers-recor-2026/index.md"
-    },
-    {
-      "title": "Bitcoin, Ethereum, Tron, and Cardano Tell Four Very Different Stories Through Active Addresses",
-      "slug": "bitcoin-ethereum-tron-and-cardano-tell-four-very-different-stories-through-act-2026",
-      "publishedAt": "2026-08-31T22:37:01Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-ethereum-tron-and-cardano-tell-four-very-different-stories-through-act-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-ethereum-tron-and-cardano-tell-four-very-different-stories-through-act-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-ethereum-tron-and-cardano-tell-four-very-different-stories-through-act-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 28,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 28,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 23,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
     }
   ]
 }

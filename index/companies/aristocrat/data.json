@@ -12,14 +12,14 @@
       "https://www.wikidata.org/wiki/Q4790944"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 184,
-  "corpusSharePct": 0.28,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 185,
+  "corpusSharePct": 0.27,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2014-05-30",
-    "latest": "2026-11-24"
+    "latest": "2026-12-17"
   },
   "categoryBreakdown": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "category": "regulation",
-      "count": 38
+      "count": 39
     },
     {
       "category": "sportsbook",
@@ -46,7 +46,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 18
+      "count": 19
     },
     {
       "quarter": "2026-Q3",
@@ -80,7 +80,7 @@
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 95
+      "count": 96
     },
     {
       "source": "CasinoBeats",
@@ -102,18 +102,28 @@
   "faq": [
     {
       "question": "How frequently is Aristocrat Leisure covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 184 unique news articles and press releases mentioning Aristocrat Leisure across its 65,037-article corpus (0.28% share), spanning 2014-05-30 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 185 unique news articles and press releases mentioning Aristocrat Leisure across its 68,312-article corpus (0.27% share), spanning 2014-05-30 through 2026-12-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Aristocrat Leisure?",
-      "answer": "Across indexed coverage, Aristocrat Leisure (Global Slot, Casino & iGaming Supplier) appears most heavily in crypto-casinos (93), regulation (38), sportsbook (31)."
+      "answer": "Across indexed coverage, Aristocrat Leisure (Global Slot, Casino & iGaming Supplier) appears most heavily in crypto-casinos (93), regulation (39), sportsbook (31)."
     },
     {
       "question": "What is the latest indexed announcement involving Aristocrat Leisure?",
-      "answer": "The most recent indexed release (2026-11-24) is \"Aristocrat delivers strong first half result with 19% EPSA constant currency growth and market share gains in key markets\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-17) is \"Aristocrat Interactive launches digital content with Svenska Spel\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Aristocrat Interactive launches digital content with Svenska Spel",
+      "slug": "aristocrat-interactive-launches-digital-content-with-svenska-spel-2026",
+      "publishedAt": "2026-12-17T16:49:39Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/index.md"
+    },
     {
       "title": "Aristocrat delivers strong first half result with 19% EPSA constant currency growth and market share gains in key markets",
       "slug": "aristocrat-delivers-strong-first-half-result-with-19-epsa-constant-currency-grow-2026",
@@ -303,88 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/focus-on-aristocrat-aristocrat-content-reigns-supreme-thanks-to-continued-inno-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-aristocrat-aristocrat-content-reigns-supreme-thanks-to-continued-inno-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-aristocrat-aristocrat-content-reigns-supreme-thanks-to-continued-inno-2026/index.md"
-    },
-    {
-      "title": "Focus on Aristocrat: Aristocrat heads to G2E with a growing gaming portfolio",
-      "slug": "focus-on-aristocrat-aristocrat-heads-to-g2e-with-a-growing-gaming-portfolio-2026",
-      "publishedAt": "2026-09-25T12:00:28Z",
-      "category": "crypto-casinos",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/focus-on-aristocrat-aristocrat-heads-to-g2e-with-a-growing-gaming-portfolio-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-aristocrat-aristocrat-heads-to-g2e-with-a-growing-gaming-portfolio-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-aristocrat-aristocrat-heads-to-g2e-with-a-growing-gaming-portfolio-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "light-and-wonder",
-      "name": "Light & Wonder",
-      "role": "Cross-Platform Gaming & iGaming Supplier",
-      "coMentions": 27,
-      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
-    },
-    {
-      "slug": "igt",
-      "name": "IGT",
-      "role": "Global Gaming & Lottery Technology Supplier",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
-    },
-    {
-      "slug": "entain",
-      "name": "Entain",
-      "role": "Global Sports Betting & Gaming Group",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
-    },
-    {
-      "slug": "mohegan",
-      "name": "Mohegan Gaming",
-      "role": "Tribal & International Casino Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mohegan/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "catena-media",
-      "name": "Catena Media",
-      "role": "Online Sports Betting & Casino Affiliate",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/catena-media/"
-    },
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "wynn-resorts",
-      "name": "Wynn Resorts",
-      "role": "Luxury Casino & Integrated Resort Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
-    },
-    {
-      "slug": "yggdrasil",
-      "name": "Yggdrasil Gaming",
-      "role": "iGaming Slot Studio & Publishing Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
-    },
-    {
-      "slug": "mga",
-      "name": "Malta Gaming Authority (MGA)",
-      "role": "European iGaming Licensing & Regulatory Body",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
     }
   ]
 }

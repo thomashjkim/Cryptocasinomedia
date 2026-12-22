@@ -12,19 +12,19 @@
       "https://www.wikidata.org/wiki/Q16998501"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 135,
-  "corpusSharePct": 0.21,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 149,
+  "corpusSharePct": 0.22,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2017-10-11",
-    "latest": "2026-11-23"
+    "latest": "2026-12-16"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 100
+      "count": 114
     },
     {
       "category": "sportsbook",
@@ -42,7 +42,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 18
+      "count": 23
     },
     {
       "quarter": "2026-Q3",
@@ -50,11 +50,11 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 1
+      "count": 7
     },
     {
       "quarter": "2026-Q1",
-      "count": 2
+      "count": 5
     },
     {
       "quarter": "2025-Q4",
@@ -76,11 +76,11 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 80
+      "count": 83
     },
     {
       "source": "CryptoSlate",
-      "count": 47
+      "count": 58
     },
     {
       "source": "ZyCrypto",
@@ -98,18 +98,68 @@
   "faq": [
     {
       "question": "How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 135 unique news articles and press releases mentioning Kraken across its 65,037-article corpus (0.21% share), spanning 2017-10-11 through 2026-11-23."
+      "answer": "CryptoCasinoMedia tracks 149 unique news articles and press releases mentioning Kraken across its 68,312-article corpus (0.22% share), spanning 2017-10-11 through 2026-12-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Kraken?",
-      "answer": "Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (100), sportsbook (25), crypto-casinos (5)."
+      "answer": "Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (114), sportsbook (25), crypto-casinos (5)."
     },
     {
       "question": "What is the latest indexed announcement involving Kraken?",
-      "answer": "The most recent indexed release (2026-11-23) is \"Bitcoin’s supply squeeze narrative faces scrutiny after 11,000 BTC moves to Kraken\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-16) is \"Kraken warns liquidation alerts for its new Bitcoin loans may come too late\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Kraken warns liquidation alerts for its new Bitcoin loans may come too late",
+      "slug": "kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026",
+      "publishedAt": "2026-12-16T01:50:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/index.md"
+    },
+    {
+      "title": "Nvidia futures funding can run all weekend on Kraken. Coinbase’s rules pause it",
+      "slug": "nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026",
+      "publishedAt": "2026-12-14T18:00:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026/index.md"
+    },
+    {
+      "title": "Kraken’s Tesla and Nvidia futures can cost you money over the weekend",
+      "slug": "krakens-tesla-and-nvidia-futures-can-cost-you-money-over-the-weekend-2026",
+      "publishedAt": "2026-12-07T14:00:34Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/krakens-tesla-and-nvidia-futures-can-cost-you-money-over-the-weekend-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/krakens-tesla-and-nvidia-futures-can-cost-you-money-over-the-weekend-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/krakens-tesla-and-nvidia-futures-can-cost-you-money-over-the-weekend-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
+      "slug": "bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan-2026",
+      "publishedAt": "2026-12-06T12:05:47Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan-2026/index.md"
+    },
+    {
+      "title": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market",
+      "slug": "circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market-2026",
+      "publishedAt": "2026-12-02T14:00:46Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market-2026/index.md"
+    },
     {
       "title": "Bitcoin’s supply squeeze narrative faces scrutiny after 11,000 BTC moves to Kraken",
       "slug": "bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026",
@@ -259,128 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/kraken-moves-to-acquire-181-million-european-bank-in-major-push-beyond-crypto-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-moves-to-acquire-181-million-european-bank-in-major-push-beyond-crypto-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-moves-to-acquire-181-million-european-bank-in-major-push-beyond-crypto-2026/index.md"
-    },
-    {
-      "title": "Kraken Expands Into the UAE After Clearing Dubai’s Final Regulatory Hurdle",
-      "slug": "kraken-expands-into-the-uae-after-clearing-dubais-final-regulatory-hurdle-2026",
-      "publishedAt": "2026-10-12T16:16:18Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/kraken-expands-into-the-uae-after-clearing-dubais-final-regulatory-hurdle-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-expands-into-the-uae-after-clearing-dubais-final-regulatory-hurdle-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-expands-into-the-uae-after-clearing-dubais-final-regulatory-hurdle-2026/index.md"
-    },
-    {
-      "title": "Some Kraken futures limit orders can still fill after a successful cancel",
-      "slug": "some-kraken-futures-limit-orders-can-still-fill-after-a-successful-cancel-2026",
-      "publishedAt": "2026-10-11T17:00:04Z",
-      "category": "crypto-casinos",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/some-kraken-futures-limit-orders-can-still-fill-after-a-successful-cancel-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/some-kraken-futures-limit-orders-can-still-fill-after-a-successful-cancel-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/some-kraken-futures-limit-orders-can-still-fill-after-a-successful-cancel-2026/index.md"
-    },
-    {
-      "title": "Kraken parent joins Singapore Gulf Bank, opening 24/7 institutional dollar rails",
-      "slug": "kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026",
-      "publishedAt": "2026-10-06T00:30:28Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-parent-joins-singapore-gulf-bank-opening-247-institutional-dollar-rails-2026/index.md"
-    },
-    {
-      "title": "MultiversX restarts after exploit halt, but Kraken still bars new EGLD trades",
-      "slug": "multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026",
-      "publishedAt": "2026-09-25T10:50:09Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/multiversx-restarts-after-exploit-halt-but-kraken-still-bars-new-egld-trades-2026/index.md"
-    },
-    {
-      "title": "Seven assets enter Kraken liquidation window after withdrawals close Monday",
-      "slug": "seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026",
-      "publishedAt": "2026-09-14T10:10:51Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/seven-assets-enter-kraken-liquidation-window-after-withdrawals-close-monday-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 35,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "tron",
-      "name": "TRON (TRX)",
-      "role": "High-Volume USDT Stablecoin Settlement Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tron/"
     }
   ]
 }

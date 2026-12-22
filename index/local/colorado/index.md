@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under C.R.S. § 44-30-1501)
 - **Sweepstakes**: Available (Standard promotional sweepstakes under C.R.S. § 18-10-102)
 - **Regulator**: Colorado Division of Gaming (C.R.S. § 44-30-1501 et seq.; C.R.S. § 18-10-102)
-- **Matched Press Releases in 65,045-Article Corpus**: 270
+- **Matched Press Releases in 68,312-Article Corpus**: 278
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/colorado/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/colorado/)
 

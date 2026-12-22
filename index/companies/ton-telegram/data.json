@@ -12,19 +12,19 @@
       "https://www.wikidata.org/wiki/Q55635293"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 88,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 93,
   "corpusSharePct": 0.14,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-02-21",
-    "latest": "2026-11-15"
+    "latest": "2026-12-11"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 66
+      "count": 70
     },
     {
       "category": "crypto-casinos",
@@ -32,7 +32,7 @@
     },
     {
       "category": "regulation",
-      "count": 6
+      "count": 7
     },
     {
       "category": "sportsbook",
@@ -46,19 +46,19 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 5
-    },
-    {
-      "quarter": "2026-Q3",
-      "count": 7
-    },
-    {
-      "quarter": "2026-Q2",
       "count": 6
     },
     {
+      "quarter": "2026-Q3",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 7
+    },
+    {
       "quarter": "2026-Q1",
-      "count": 3
+      "count": 4
     },
     {
       "quarter": "2025-Q3",
@@ -80,11 +80,11 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 58
+      "count": 62
     },
     {
       "source": "CryptoSlate",
-      "count": 8
+      "count": 9
     },
     {
       "source": "ZyCrypto",
@@ -102,18 +102,28 @@
   "faq": [
     {
       "question": "How frequently is TON / Telegram covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 88 unique news articles and press releases mentioning TON / Telegram across its 65,037-article corpus (0.14% share), spanning 2018-02-21 through 2026-11-15."
+      "answer": "CryptoCasinoMedia tracks 93 unique news articles and press releases mentioning TON / Telegram across its 68,312-article corpus (0.14% share), spanning 2018-02-21 through 2026-12-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with TON / Telegram?",
-      "answer": "Across indexed coverage, TON / Telegram (Telegram Mini-App Casino & TON Blockchain Ecosystem) appears most heavily in payments (66), crypto-casinos (12), regulation (6)."
+      "answer": "Across indexed coverage, TON / Telegram (Telegram Mini-App Casino & TON Blockchain Ecosystem) appears most heavily in payments (70), crypto-casinos (12), regulation (7)."
     },
     {
       "question": "What is the latest indexed announcement involving TON / Telegram?",
-      "answer": "The most recent indexed release (2026-11-15) is \"Telegram curbs new in-chat apps amid a no-tap hacking scare\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-11) is \"Maestro One Brings Cross-Chain Gasless USDC Trading to Telegram\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Maestro One Brings Cross-Chain Gasless USDC Trading to Telegram",
+      "slug": "maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram-2026",
+      "publishedAt": "2026-12-11T19:07:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram-2026/index.md"
+    },
     {
       "title": "Telegram curbs new in-chat apps amid a no-tap hacking scare",
       "slug": "telegram-curbs-new-in-chat-apps-amid-a-no-tap-hacking-scare-2026",
@@ -205,6 +215,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/google-trends-crypto-casino-no-deposit-telegram-casino-search-record-2026/index.md"
     },
     {
+      "title": "Russia Issues Arrest Warrant for Telegram Founder Pavel Durov: Report",
+      "slug": "russia-issues-arrest-warrant-for-telegram-founder-pavel-durov-report-2026",
+      "publishedAt": "2026-07-29T09:42:56Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/russia-issues-arrest-warrant-for-telegram-founder-pavel-durov-report-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/russia-issues-arrest-warrant-for-telegram-founder-pavel-durov-report-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/russia-issues-arrest-warrant-for-telegram-founder-pavel-durov-report-2026/index.md"
+    },
+    {
       "title": "TON Wallet Integration and On-Chain Settlement: The Technical Playbook for Telegram Sportsbooks",
       "slug": "ton-wallet-integration-on-chain-settlement-telegram-sportsbooks",
       "publishedAt": "2026-07-28T08:30:00-04:00",
@@ -213,6 +233,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/index.md"
+    },
+    {
+      "title": "ZachXBT’s Hardware Wallet Criticism Ignites Debate Over Crypto Self-Custody",
+      "slug": "zachxbts-hardware-wallet-criticism-ignites-debate-over-crypto-self-custody-2026",
+      "publishedAt": "2026-07-17T21:36:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zachxbts-hardware-wallet-criticism-ignites-debate-over-crypto-self-custody-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zachxbts-hardware-wallet-criticism-ignites-debate-over-crypto-self-custody-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zachxbts-hardware-wallet-criticism-ignites-debate-over-crypto-self-custody-2026/index.md"
     },
     {
       "title": "001k.bot. Web Platform Review: From Telegram Bot to Full Crypto Management Interface",
@@ -283,108 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/tg-casino-telegram-web3-integration-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/tg-casino-telegram-web3-integration-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/tg-casino-telegram-web3-integration-2026/index.md"
-    },
-    {
-      "title": "Toncoin Whales Aren’t Budging—190K Tokens Scooped Despite a 66% Drop in Market Cap",
-      "slug": "toncoin-whales-arent-budging190k-tokens-scooped-despite-a-66-drop-in-market-ca-2026",
-      "publishedAt": "2026-04-12T17:59:26Z",
-      "category": "payments",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/toncoin-whales-arent-budging190k-tokens-scooped-despite-a-66-drop-in-market-ca-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/toncoin-whales-arent-budging190k-tokens-scooped-despite-a-66-drop-in-market-ca-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/toncoin-whales-arent-budging190k-tokens-scooped-despite-a-66-drop-in-market-ca-2026/index.md"
-    },
-    {
-      "title": "Wallet in Telegram Officially Debuts Cross Chain Deposits in Self Custodial TON Wallet",
-      "slug": "wallet-in-telegram-officially-debuts-cross-chain-deposits-in-self-custodial-to-2026",
-      "publishedAt": "2026-02-11T20:23:45Z",
-      "category": "payments",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-officially-debuts-cross-chain-deposits-in-self-custodial-to-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-officially-debuts-cross-chain-deposits-in-self-custodial-to-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-officially-debuts-cross-chain-deposits-in-self-custodial-to-2026/index.md"
-    },
-    {
-      "title": "Shut Down Russian Casinos or Face Restrictions, Moscow Warns Telegram",
-      "slug": "shut-down-russian-casinos-or-face-restrictions-moscow-warns-telegram-2026",
-      "publishedAt": "2026-01-26T14:31:37Z",
-      "category": "sportsbook",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/shut-down-russian-casinos-or-face-restrictions-moscow-warns-telegram-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shut-down-russian-casinos-or-face-restrictions-moscow-warns-telegram-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/shut-down-russian-casinos-or-face-restrictions-moscow-warns-telegram-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "okx",
-      "name": "OKX",
-      "role": "Global Crypto Exchange & Web3 Wallet",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
     }
   ]
 }

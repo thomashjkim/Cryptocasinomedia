@@ -57,7 +57,18 @@ INDUSTRY_KEYWORDS = [
     'betmgm', 'coinbase', 'solana', 'ethereum', 'usdc', 'usdt', 'tether',
     'red-rock', 'softswiss', 'everymatrix', 'evolution', 'pragmatic',
     'light-and-wonder', 'boyd-gaming', 'churchill-downs', 'penn-entertainment',
-    'fanatics', 'prizepicks', 'underdog', 'stake', 'acr-poker'
+    'fanatics', 'prizepicks', 'underdog', 'stake', 'acr-poker',
+    # 1. Prediction Markets & Event Contracts
+    'event-contract', 'event-contracts', 'prediction-markets', 'forecastex',
+    'cftc', 'designated-contract-market', 'robinhood-event', 'nadex',
+    # 2. Stablecoins, Payment Rails & Compliance
+    'stablecoins', 'circle', 'mica', 'travel-rule', 'fatf', 'genius-act',
+    'stable-act', 'chainalysis', 'trm-labs', 'elliptic', 'cross-border-settlement',
+    'payment-rail', 'payment-rails', 'coinspaid', 'moonpay', 'fireblocks',
+    # 3. AI, Security & Fraud/Integrity
+    'geocomply', 'geofencing', 'deepfake', 'fraud-detection', 'bonus-abuse',
+    'identity-verification', 'sumsub', 'provably-fair', 'ecogra', 'itech-labs',
+    'bot-detection', 'kyc', 'aml', 'anti-money-laundering', 'biometric-kyc'
 ]
 
 NON_ENGLISH_INDICATORS = [

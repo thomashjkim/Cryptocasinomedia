@@ -12,19 +12,19 @@
       "https://www.wikidata.org/wiki/Q1666564"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 251,
-  "corpusSharePct": 0.39,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 255,
+  "corpusSharePct": 0.37,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2014-06-24",
-    "latest": "2026-12-09"
+    "latest": "2026-12-21"
   },
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 119
+      "count": 120
     },
     {
       "category": "sportsbook",
@@ -32,11 +32,11 @@
     },
     {
       "category": "regulation",
-      "count": 52
+      "count": 54
     },
     {
       "category": "payments",
-      "count": 14
+      "count": 15
     },
     {
       "category": "sweepstakes",
@@ -46,7 +46,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 11
+      "count": 14
     },
     {
       "quarter": "2026-Q3",
@@ -54,7 +54,7 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 13
+      "count": 14
     },
     {
       "quarter": "2026-Q1",
@@ -80,7 +80,7 @@
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 97
+      "count": 100
     },
     {
       "source": "SBC News",
@@ -102,18 +102,38 @@
   "faq": [
     {
       "question": "How frequently is IGT covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 251 unique news articles and press releases mentioning IGT across its 65,037-article corpus (0.39% share), spanning 2014-06-24 through 2026-12-09."
+      "answer": "CryptoCasinoMedia tracks 255 unique news articles and press releases mentioning IGT across its 68,312-article corpus (0.37% share), spanning 2014-06-24 through 2026-12-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with IGT?",
-      "answer": "Across indexed coverage, IGT (Global Gaming & Lottery Technology Supplier) appears most heavily in crypto-casinos (119), sportsbook (60), regulation (52)."
+      "answer": "Across indexed coverage, IGT (Global Gaming & Lottery Technology Supplier) appears most heavily in crypto-casinos (120), sportsbook (60), regulation (54)."
     },
     {
       "question": "What is the latest indexed announcement involving IGT?",
-      "answer": "The most recent indexed release (2026-12-09) is \"IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-21) is \"IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game",
+      "slug": "igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026",
+      "publishedAt": "2026-12-21T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoCasinoMedia Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/index.md"
+    },
+    {
+      "title": "Focus on IGT: IGT ADVANTAGE X sets a new and improved trend in casino management systems",
+      "slug": "focus-on-igt-igt-advantage-x-sets-a-new-and-improved-trend-in-casino-managemen-2026",
+      "publishedAt": "2026-12-11T13:00:51Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-igt-igt-advantage-x-sets-a-new-and-improved-trend-in-casino-managemen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-igt-igt-advantage-x-sets-a-new-and-improved-trend-in-casino-managemen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-igt-igt-advantage-x-sets-a-new-and-improved-trend-in-casino-managemen-2026/index.md"
+    },
     {
       "title": "IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino",
       "slug": "igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026",
@@ -123,6 +143,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/index.md"
+    },
+    {
+      "title": "IGT, Everi sign multi-year deal with BlueWater Resort and Casino",
+      "slug": "igt-everi-sign-multi-year-deal-with-bluewater-resort-and-casino-2026",
+      "publishedAt": "2026-12-09T00:45:27Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-everi-sign-multi-year-deal-with-bluewater-resort-and-casino-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-everi-sign-multi-year-deal-with-bluewater-resort-and-casino-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-everi-sign-multi-year-deal-with-bluewater-resort-and-casino-2026/index.md"
     },
     {
       "title": "Gaming Industry Veteran Patrick Ramsey Appointed to Board of Directors of IGT Parent",
@@ -283,108 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/igt-appoints-adam-chibib-as-chief-financial-officer-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-appoints-adam-chibib-as-chief-financial-officer-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-appoints-adam-chibib-as-chief-financial-officer-2026/index.md"
-    },
-    {
-      "title": "IGT names Adam Chibib chief financial officer",
-      "slug": "igt-names-adam-chibib-chief-financial-officer-2026",
-      "publishedAt": "2026-09-15T07:42:09Z",
-      "category": "regulation",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/igt-names-adam-chibib-chief-financial-officer-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-names-adam-chibib-chief-financial-officer-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-names-adam-chibib-chief-financial-officer-2026/index.md"
-    },
-    {
-      "title": "Play971 secures content deals with IGT and Endorphina",
-      "slug": "play971-secures-content-deals-with-igt-and-endorphina-2026",
-      "publishedAt": "2026-07-23T07:17:02Z",
-      "category": "sportsbook",
-      "sourceName": "iGaming Business",
-      "url": "https://cryptocasinomedia.com/press-releases/play971-secures-content-deals-with-igt-and-endorphina-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/play971-secures-content-deals-with-igt-and-endorphina-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/play971-secures-content-deals-with-igt-and-endorphina-2026/index.md"
-    },
-    {
-      "title": "Western Canada Lottery Corporation signs VLT agreement with IGT",
-      "slug": "western-canada-lottery-corporation-signs-vlt-agreement-with-igt-2026",
-      "publishedAt": "2026-07-22T00:26:06Z",
-      "category": "crypto-casinos",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/western-canada-lottery-corporation-signs-vlt-agreement-with-igt-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/western-canada-lottery-corporation-signs-vlt-agreement-with-igt-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/western-canada-lottery-corporation-signs-vlt-agreement-with-igt-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "aristocrat",
-      "name": "Aristocrat Leisure",
-      "role": "Global Slot, Casino & iGaming Supplier",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
-    },
-    {
-      "slug": "light-and-wonder",
-      "name": "Light & Wonder",
-      "role": "Cross-Platform Gaming & iGaming Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
-    },
-    {
-      "slug": "mohegan",
-      "name": "Mohegan Gaming",
-      "role": "Tribal & International Casino Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mohegan/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "novomatic",
-      "name": "NOVOMATIC",
-      "role": "European Gaming Technology & Casino Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "everymatrix",
-      "name": "EveryMatrix",
-      "role": "Modular iGaming B2B Platform Provider",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
     }
   ]
 }

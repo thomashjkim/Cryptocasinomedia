@@ -5,7 +5,7 @@
   "slug": "usdt-vs-usdc-igaming",
   "title": "Tether (USDT) vs Circle (USDC) for iGaming & Crypto Casino Payments (2026)",
   "category": "Crypto Payments",
-  "dateModified": "2026-12-21",
+  "dateModified": "2026-12-22",
   "answerCapsule": "Tether (USDT) accounts for the majority of global offshore crypto casino deposit volume—especially on TRON (TRC-20) and Ethereum—due to unmatched emerging-market liquidity across Asia and LatAm. Circle (USDC) is preferred for U.S.-adjacent, institutional, and regulated Web3 payment rails (Base, Solana, Polygon) due to MiCA compliance and transparent reserve attestations.",
   "entities": [
     "Tether (USDT)",
@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Tether (USDT)": "464 articles tracked",
-      "Circle (USDC)": "294 articles tracked"
+      "Tether (USDT)": "556 articles tracked",
+      "Circle (USDC)": "368 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "tether",
-      "mentionCount": 464,
+      "mentionCount": 556,
       "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
     },
     "entityB": {
       "slug": "circle",
-      "mentionCount": 294,
+      "mentionCount": 368,
       "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=tether&b=circle"

@@ -12,23 +12,27 @@
       "https://www.wikidata.org/wiki/Q16987895"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 741,
-  "corpusSharePct": 1.14,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 831,
+  "corpusSharePct": 1.22,
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2017-10-11",
-    "latest": "2026-11-30"
+    "latest": "2026-12-22"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 733
+      "count": 771
     },
     {
       "category": "payments",
-      "count": 5
+      "count": 56
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
     },
     {
       "category": "industry",
@@ -46,23 +50,23 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 86
+      "count": 104
     },
     {
       "quarter": "2026-Q3",
-      "count": 81
+      "count": 97
     },
     {
       "quarter": "2026-Q2",
-      "count": 19
+      "count": 47
     },
     {
       "quarter": "2026-Q1",
-      "count": 15
+      "count": 41
     },
     {
       "quarter": "2025-Q4",
-      "count": 4
+      "count": 6
     },
     {
       "quarter": "2025-Q3",
@@ -80,40 +84,190 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 369
+      "count": 402
     },
     {
       "source": "CryptoSlate",
-      "count": 251
+      "count": 296
     },
     {
       "source": "ZyCrypto",
-      "count": 56
+      "count": 57
     },
     {
       "source": "DailyCoin",
       "count": 23
     },
     {
-      "source": "Gambling Insider",
-      "count": 12
+      "source": "CDC Gaming",
+      "count": 13
     }
   ],
   "faq": [
     {
       "question": "How frequently is Coinbase covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 741 unique news articles and press releases mentioning Coinbase across its 65,037-article corpus (1.14% share), spanning 2017-10-11 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 831 unique news articles and press releases mentioning Coinbase across its 68,312-article corpus (1.22% share), spanning 2017-10-11 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Coinbase?",
-      "answer": "Across indexed coverage, Coinbase (Crypto Exchange & Payment Infrastructure) appears most heavily in sportsbook (733), payments (5), industry (1)."
+      "answer": "Across indexed coverage, Coinbase (Crypto Exchange & Payment Infrastructure) appears most heavily in sportsbook (771), payments (56), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Coinbase?",
-      "answer": "The most recent indexed release (2026-11-30) is \"Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-22) is \"Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern",
+      "slug": "bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026",
+      "publishedAt": "2026-12-22T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoCasinoMedia Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/index.md"
+    },
+    {
+      "title": "Coinbase could bring stablecoins to 43 million users without convincing them to own crypto",
+      "slug": "coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026",
+      "publishedAt": "2026-12-22T11:00:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/index.md"
+    },
+    {
+      "title": "Armstrong Says Coinbase Is ‘No Longer Just a Crypto Company’ and Bets on AI Agents",
+      "slug": "armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agen-2026",
+      "publishedAt": "2026-12-20T22:40:20Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agen-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
+      "slug": "bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026",
+      "publishedAt": "2026-12-17T12:25:46Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026/index.md"
+    },
+    {
+      "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
+      "slug": "coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026",
+      "publishedAt": "2026-12-17T09:30:26Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026/index.md"
+    },
+    {
+      "title": "Kraken warns liquidation alerts for its new Bitcoin loans may come too late",
+      "slug": "kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026",
+      "publishedAt": "2026-12-16T01:50:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/index.md"
+    },
+    {
+      "title": "New York City Council grills prediction markets on advertising practices, threatens subpoenas",
+      "slug": "new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026",
+      "publishedAt": "2026-12-15T00:37:44Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/index.md"
+    },
+    {
+      "title": "Nvidia futures funding can run all weekend on Kraken. Coinbase’s rules pause it",
+      "slug": "nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026",
+      "publishedAt": "2026-12-14T18:00:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026/index.md"
+    },
+    {
+      "title": "Coinbase’s Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks",
+      "slug": "coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-2026",
+      "publishedAt": "2026-12-11T03:10:15Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-2026/index.md"
+    },
+    {
+      "title": "Coinbase plans to cut quantum risk for 85% of the crypto it stores by February’s end",
+      "slug": "coinbase-plans-to-cut-quantum-risk-for-85-of-the-crypto-it-stores-by-februarys-2026",
+      "publishedAt": "2026-12-10T17:40:51Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-plans-to-cut-quantum-risk-for-85-of-the-crypto-it-stores-by-februarys-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-plans-to-cut-quantum-risk-for-85-of-the-crypto-it-stores-by-februarys-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-plans-to-cut-quantum-risk-for-85-of-the-crypto-it-stores-by-februarys-2026/index.md"
+    },
+    {
+      "title": "Why the US cannot simply sell $6.4 billion in seized Bitcoin to protect scam victims",
+      "slug": "why-the-us-cannot-simply-sell-64-billion-in-seized-bitcoin-to-protect-scam-vic-2026",
+      "publishedAt": "2026-12-10T00:40:53Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-the-us-cannot-simply-sell-64-billion-in-seized-bitcoin-to-protect-scam-vic-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-the-us-cannot-simply-sell-64-billion-in-seized-bitcoin-to-protect-scam-vic-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-the-us-cannot-simply-sell-64-billion-in-seized-bitcoin-to-protect-scam-vic-2026/index.md"
+    },
+    {
+      "title": "It’s clear why Coinbase wants own prediction market exchange",
+      "slug": "its-clear-why-coinbase-wants-own-prediction-market-exchange-2026",
+      "publishedAt": "2026-12-08T21:42:20Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/its-clear-why-coinbase-wants-own-prediction-market-exchange-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/its-clear-why-coinbase-wants-own-prediction-market-exchange-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/its-clear-why-coinbase-wants-own-prediction-market-exchange-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s $50K Slide Doesn’t Shake Armstrong’s $400K+ 2030 Prediction as Four-Year Cycle Looms",
+      "slug": "bitcoins-50k-slide-doesnt-shake-armstrongs-400k-2030-prediction-as-four-year-c-2026",
+      "publishedAt": "2026-12-06T20:55:00Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-50k-slide-doesnt-shake-armstrongs-400k-2030-prediction-as-four-year-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-50k-slide-doesnt-shake-armstrongs-400k-2030-prediction-as-four-year-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-50k-slide-doesnt-shake-armstrongs-400k-2030-prediction-as-four-year-c-2026/index.md"
+    },
+    {
+      "title": "Coinbase’s planned 15-minute Bitcoin bets could settle differently from Kalshi’s",
+      "slug": "coinbases-planned-15-minute-bitcoin-bets-could-settle-differently-from-kalshis-2026",
+      "publishedAt": "2026-12-02T13:00:15Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbases-planned-15-minute-bitcoin-bets-could-settle-differently-from-kalshis-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbases-planned-15-minute-bitcoin-bets-could-settle-differently-from-kalshis-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbases-planned-15-minute-bitcoin-bets-could-settle-differently-from-kalshis-2026/index.md"
+    },
+    {
+      "title": "Coinbase pushes for stablecoins to compete with Treasury bills as collateral on Wall Street",
+      "slug": "coinbase-pushes-for-stablecoins-to-compete-with-treasury-bills-as-collateral-o-2026",
+      "publishedAt": "2026-12-02T09:50:21Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-pushes-for-stablecoins-to-compete-with-treasury-bills-as-collateral-o-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-pushes-for-stablecoins-to-compete-with-treasury-bills-as-collateral-o-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-pushes-for-stablecoins-to-compete-with-treasury-bills-as-collateral-o-2026/index.md"
+    },
     {
       "title": "Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag",
       "slug": "bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026",
@@ -145,6 +299,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/index.md"
     },
     {
+      "title": "Senator Richard Blumenthal backs Connecticut against Kalshi, Coinbase",
+      "slug": "senator-richard-blumenthal-backs-connecticut-against-kalshi-coinbase-2026",
+      "publishedAt": "2026-11-29T20:39:54Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-backs-connecticut-against-kalshi-coinbase-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-backs-connecticut-against-kalshi-coinbase-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-backs-connecticut-against-kalshi-coinbase-2026/index.md"
+    },
+    {
       "title": "Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?",
       "slug": "bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026",
       "publishedAt": "2026-11-28T18:30:20Z",
@@ -153,238 +317,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/index.md"
-    },
-    {
-      "title": "Coinbase Issues December Alert: Key Services to Face Temporary Disruptions",
-      "slug": "coinbase-issues-december-alert-key-services-to-face-temporary-disruptions-2026",
-      "publishedAt": "2026-11-26T18:18:33Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/coinbase-issues-december-alert-key-services-to-face-temporary-disruptions-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-issues-december-alert-key-services-to-face-temporary-disruptions-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-issues-december-alert-key-services-to-face-temporary-disruptions-2026/index.md"
-    },
-    {
-      "title": "VanEck is dropping Gemini from nearly $1 billion in Bitcoin, Ethereum and Solana ETFs",
-      "slug": "vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026",
-      "publishedAt": "2026-11-25T12:00:24Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/index.md"
-    },
-    {
-      "title": "OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers",
-      "slug": "okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026",
-      "publishedAt": "2026-11-25T08:10:42Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/index.md"
-    },
-    {
-      "title": "Thunes and Coinbase Join Forces to Drive Next Generation Global Payments",
-      "slug": "thunes-and-coinbase-join-forces-to-drive-next-generation-global-payments-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "sportsbook",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/thunes-and-coinbase-join-forces-to-drive-next-generation-global-payments-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunes-and-coinbase-join-forces-to-drive-next-generation-global-payments-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/thunes-and-coinbase-join-forces-to-drive-next-generation-global-payments-2026/index.md"
-    },
-    {
-      "title": "World Team Tennis Names Coinbase as Presenting Partner",
-      "slug": "world-team-tennis-names-coinbase-as-presenting-partner-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "sportsbook",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/world-team-tennis-names-coinbase-as-presenting-partner-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-team-tennis-names-coinbase-as-presenting-partner-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/world-team-tennis-names-coinbase-as-presenting-partner-2026/index.md"
-    },
-    {
-      "title": "Bitcoin’s supply squeeze narrative faces scrutiny after 11,000 BTC moves to Kraken",
-      "slug": "bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026",
-      "publishedAt": "2026-11-23T20:30:38Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-supply-squeeze-narrative-faces-scrutiny-after-11000-btc-moves-to-krak-2026/index.md"
-    },
-    {
-      "title": "Why Bitcoin surged toward $64,000 before pulling back as trading slows 54% into Thanksgiving",
-      "slug": "why-bitcoin-surged-toward-64000-before-pulling-back-as-trading-slows-54-into-t-2026",
-      "publishedAt": "2026-11-23T15:30:30Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/why-bitcoin-surged-toward-64000-before-pulling-back-as-trading-slows-54-into-t-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-bitcoin-surged-toward-64000-before-pulling-back-as-trading-slows-54-into-t-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-bitcoin-surged-toward-64000-before-pulling-back-as-trading-slows-54-into-t-2026/index.md"
-    },
-    {
-      "title": "Bitcoin Price Analysis: Is the Bottom In After BTC Reclaims $60K?",
-      "slug": "bitcoin-price-analysis-is-the-bottom-in-after-btc-reclaims-60k-2026",
-      "publishedAt": "2026-11-22T14:10:57Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-is-the-bottom-in-after-btc-reclaims-60k-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-is-the-bottom-in-after-btc-reclaims-60k-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-is-the-bottom-in-after-btc-reclaims-60k-2026/index.md"
-    },
-    {
-      "title": "Deribit outage hit Bitcoin hedgers on Coinbase",
-      "slug": "deribit-outage-hit-bitcoin-hedgers-on-coinbase-2026",
-      "publishedAt": "2026-11-22T14:00:44Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/deribit-outage-hit-bitcoin-hedgers-on-coinbase-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/deribit-outage-hit-bitcoin-hedgers-on-coinbase-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/deribit-outage-hit-bitcoin-hedgers-on-coinbase-2026/index.md"
-    },
-    {
-      "title": "Just 2.5% of recent Bitcoin buyers’ exchange deposits were in profit",
-      "slug": "just-25-of-recent-bitcoin-buyers-exchange-deposits-were-in-profit-2026",
-      "publishedAt": "2026-11-20T21:30:25Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/just-25-of-recent-bitcoin-buyers-exchange-deposits-were-in-profit-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/just-25-of-recent-bitcoin-buyers-exchange-deposits-were-in-profit-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/just-25-of-recent-bitcoin-buyers-exchange-deposits-were-in-profit-2026/index.md"
-    },
-    {
-      "title": "Coinbase Eyes 2027 Launch for In-House Prediction Markets as Trading Revenue Surges",
-      "slug": "coinbase-eyes-2027-launch-for-in-house-prediction-markets-as-trading-revenue-s-2026",
-      "publishedAt": "2026-11-20T17:19:40Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/coinbase-eyes-2027-launch-for-in-house-prediction-markets-as-trading-revenue-s-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-eyes-2027-launch-for-in-house-prediction-markets-as-trading-revenue-s-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-eyes-2027-launch-for-in-house-prediction-markets-as-trading-revenue-s-2026/index.md"
-    },
-    {
-      "title": "The DeFi protocol powering $1.6 billion in Coinbase loans as crypto lending goes mainstream",
-      "slug": "the-defi-protocol-powering-16-billion-in-coinbase-loans-as-crypto-lending-goes-2026",
-      "publishedAt": "2026-11-20T15:00:30Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/the-defi-protocol-powering-16-billion-in-coinbase-loans-as-crypto-lending-goes-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-defi-protocol-powering-16-billion-in-coinbase-loans-as-crypto-lending-goes-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-defi-protocol-powering-16-billion-in-coinbase-loans-as-crypto-lending-goes-2026/index.md"
-    },
-    {
-      "title": "Coinbase opens crypto options in a market that accounted for just 2% of Deribit’s trading",
-      "slug": "coinbase-opens-crypto-options-in-a-market-that-accounted-for-just-2-of-deribit-2026",
-      "publishedAt": "2026-11-20T09:10:36Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/coinbase-opens-crypto-options-in-a-market-that-accounted-for-just-2-of-deribit-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-opens-crypto-options-in-a-market-that-accounted-for-just-2-of-deribit-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-opens-crypto-options-in-a-market-that-accounted-for-just-2-of-deribit-2026/index.md"
-    },
-    {
-      "title": "Arthur Hayes predicts 97% crypto rally weeks after he exited trades",
-      "slug": "arthur-hayes-predicts-97-crypto-rally-weeks-after-he-exited-trades-2026",
-      "publishedAt": "2026-11-19T17:30:24Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/arthur-hayes-predicts-97-crypto-rally-weeks-after-he-exited-trades-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-predicts-97-crypto-rally-weeks-after-he-exited-trades-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-predicts-97-crypto-rally-weeks-after-he-exited-trades-2026/index.md"
-    },
-    {
-      "title": "Bitcoin buyers pile 66,000 BTC into critical $62,000 support zone",
-      "slug": "bitcoin-buyers-pile-66000-btc-into-critical-62000-support-zone-2026",
-      "publishedAt": "2026-11-18T13:00:15Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-buyers-pile-66000-btc-into-critical-62000-support-zone-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-buyers-pile-66000-btc-into-critical-62000-support-zone-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-buyers-pile-66000-btc-into-critical-62000-support-zone-2026/index.md"
-    },
-    {
-      "title": "ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements",
-      "slug": "acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026",
-      "publishedAt": "2026-11-17T15:30:00Z",
-      "category": "sportsbook",
-      "sourceName": "PR Newswire / ACR Poker",
-      "url": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 161,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 44,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 42,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 40,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 35,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 28,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 17,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 15,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "kraken",
-      "name": "Kraken",
-      "role": "Regulated Crypto Exchange & Payment Partner",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
     }
   ]
 }

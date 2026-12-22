@@ -12,45 +12,49 @@
       "https://www.wikidata.org/wiki/Q106957364"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 785,
-  "corpusSharePct": 1.21,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 847,
+  "corpusSharePct": 1.24,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2020-04-10",
-    "latest": "2026-11-30"
+    "latest": "2026-12-21"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 678
+      "count": 734
     },
     {
       "category": "sportsbook",
-      "count": 101
+      "count": 106
     },
     {
       "category": "crypto-casinos",
-      "count": 6
+      "count": 7
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 109
+      "count": 114
     },
     {
       "quarter": "2026-Q3",
-      "count": 139
+      "count": 140
     },
     {
       "quarter": "2026-Q2",
-      "count": 31
+      "count": 58
     },
     {
       "quarter": "2026-Q1",
-      "count": 53
+      "count": 74
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 8
     },
     {
       "quarter": "2024-Q3",
@@ -63,24 +67,20 @@
     {
       "quarter": "2023-Q4",
       "count": 43
-    },
-    {
-      "quarter": "2023-Q3",
-      "count": 3
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 366
+      "count": 393
     },
     {
       "source": "ZyCrypto",
-      "count": 191
+      "count": 196
     },
     {
       "source": "CryptoSlate",
-      "count": 165
+      "count": 194
     },
     {
       "source": "DailyCoin",
@@ -94,18 +94,58 @@
   "faq": [
     {
       "question": "How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 785 unique news articles and press releases mentioning Solana (SOL) across its 65,037-article corpus (1.21% share), spanning 2020-04-10 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 847 unique news articles and press releases mentioning Solana (SOL) across its 68,312-article corpus (1.24% share), spanning 2020-04-10 through 2026-12-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Solana (SOL)?",
-      "answer": "Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (678), sportsbook (101), crypto-casinos (6)."
+      "answer": "Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (734), sportsbook (106), crypto-casinos (7)."
     },
     {
       "question": "What is the latest indexed announcement involving Solana (SOL)?",
-      "answer": "The most recent indexed release (2026-11-30) is \"DeepSeek AI Predicts a Wild XRP vs Solana Showdown: Who Wins by 2027?\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-21) is \"Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange",
+      "slug": "hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026",
+      "publishedAt": "2026-12-21T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoCasinoMedia Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/index.md"
+    },
+    {
+      "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+      "slug": "how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold-2026",
+      "publishedAt": "2026-12-19T20:30:04Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold-2026/index.md"
+    },
+    {
+      "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
+      "slug": "why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026",
+      "publishedAt": "2026-12-13T15:15:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026/index.md"
+    },
+    {
+      "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave",
+      "slug": "solanas-lending-markets-relied-heavily-on-three-addresses-during-a-204-million-2026",
+      "publishedAt": "2026-12-08T09:10:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-204-million-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-204-million-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-204-million-2026/index.md"
+    },
     {
       "title": "DeepSeek AI Predicts a Wild XRP vs Solana Showdown: Who Wins by 2027?",
       "slug": "deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027",
@@ -265,118 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/aanbod-van-ondo-intelligent-portfolios-uitgebreid-naar-solana-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/aanbod-van-ondo-intelligent-portfolios-uitgebreid-naar-solana-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/aanbod-van-ondo-intelligent-portfolios-uitgebreid-naar-solana-2026/index.md"
-    },
-    {
-      "title": "Alpenglow is Live on Solana: The World",
-      "slug": "alpenglow-is-live-on-solana-the-world-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/alpenglow-is-live-on-solana-the-world-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alpenglow-is-live-on-solana-the-world-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/alpenglow-is-live-on-solana-the-world-2026/index.md"
-    },
-    {
-      "title": "Solana Breakpoint 2026 Adds Revolut Chair, Former Prime Minister, Former Chancellor and City Leaders to London Lineup",
-      "slug": "solana-breakpoint-2026-adds-revolut-chair-former-prime-minister-former-chancello-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/solana-breakpoint-2026-adds-revolut-chair-former-prime-minister-former-chancello-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-breakpoint-2026-adds-revolut-chair-former-prime-minister-former-chancello-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-breakpoint-2026-adds-revolut-chair-former-prime-minister-former-chancello-2026/index.md"
-    },
-    {
-      "title": "Pump.fun Wallet Migration Raises Private Key Security Concerns",
-      "slug": "pumpfun-wallet-migration-raises-private-key-security-concerns-2026",
-      "publishedAt": "2026-11-23T21:06:53Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/pumpfun-wallet-migration-raises-private-key-security-concerns-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pumpfun-wallet-migration-raises-private-key-security-concerns-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/pumpfun-wallet-migration-raises-private-key-security-concerns-2026/index.md"
-    },
-    {
-      "title": "Solana’s new memory checks could make some older app transactions fail",
-      "slug": "solanas-new-memory-checks-could-make-some-older-app-transactions-fail-2026",
-      "publishedAt": "2026-11-23T03:05:58Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/solanas-new-memory-checks-could-make-some-older-app-transactions-fail-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solanas-new-memory-checks-could-make-some-older-app-transactions-fail-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/solanas-new-memory-checks-could-make-some-older-app-transactions-fail-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 185,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 184,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 125,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 123,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 39,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 18,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 15,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 13,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "chainlink",
-      "name": "Chainlink (LINK)",
-      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
     }
   ]
 }

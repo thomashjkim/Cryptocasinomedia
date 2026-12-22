@@ -12,23 +12,23 @@
       "https://www.wikidata.org/wiki/Q19864428"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 294,
-  "corpusSharePct": 0.45,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 368,
+  "corpusSharePct": 0.54,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-05-22",
-    "latest": "2026-11-30"
+    "latest": "2026-12-22"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 241
+      "count": 314
     },
     {
       "category": "sportsbook",
-      "count": 48
+      "count": 49
     },
     {
       "category": "regulation",
@@ -42,18 +42,22 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 74
+      "count": 89
     },
     {
       "quarter": "2026-Q3",
-      "count": 49
+      "count": 67
     },
     {
       "quarter": "2026-Q2",
-      "count": 7
+      "count": 31
     },
     {
       "quarter": "2026-Q1",
+      "count": 17
+    },
+    {
+      "quarter": "2025-Q4",
       "count": 2
     },
     {
@@ -67,24 +71,20 @@
     {
       "quarter": "2023-Q4",
       "count": 8
-    },
-    {
-      "quarter": "2023-Q3",
-      "count": 1
     }
   ],
   "topSources": [
     {
       "source": "CryptoSlate",
-      "count": 138
+      "count": 183
     },
     {
       "source": "CryptoPotato",
-      "count": 114
+      "count": 141
     },
     {
       "source": "ZyCrypto",
-      "count": 16
+      "count": 17
     },
     {
       "source": "DailyCoin",
@@ -98,18 +98,168 @@
   "faq": [
     {
       "question": "How frequently is Circle (USDC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 294 unique news articles and press releases mentioning Circle (USDC) across its 65,037-article corpus (0.45% share), spanning 2018-05-22 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 368 unique news articles and press releases mentioning Circle (USDC) across its 68,312-article corpus (0.54% share), spanning 2018-05-22 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Circle (USDC)?",
-      "answer": "Across indexed coverage, Circle (USDC) (Regulated Stablecoin & Payment Rail) appears most heavily in payments (241), sportsbook (48), regulation (3)."
+      "answer": "Across indexed coverage, Circle (USDC) (Regulated Stablecoin & Payment Rail) appears most heavily in payments (314), sportsbook (49), regulation (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Circle (USDC)?",
-      "answer": "The most recent indexed release (2026-11-30) is \"Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-22) is \"Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals",
+      "slug": "binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026",
+      "publishedAt": "2026-12-22T14:00:00Z",
+      "category": "payments",
+      "sourceName": "CryptoCasinoMedia Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/index.md"
+    },
+    {
+      "title": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
+      "slug": "circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026",
+      "publishedAt": "2026-12-22T07:10:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/index.md"
+    },
+    {
+      "title": "SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX",
+      "slug": "sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026",
+      "publishedAt": "2026-12-22T04:40:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/index.md"
+    },
+    {
+      "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
+      "slug": "how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026",
+      "publishedAt": "2026-12-21T12:40:13Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026/index.md"
+    },
+    {
+      "title": "Initia’s token jumps more than 25% in a day despite a third hack in eight weeks",
+      "slug": "initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks-2026",
+      "publishedAt": "2026-12-17T11:04:22Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks-2026/index.md"
+    },
+    {
+      "title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
+      "slug": "third-hack-in-54-days-initia-loses-about-35m-usdc-but-init-jumps-25-2026",
+      "publishedAt": "2026-12-17T06:52:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/third-hack-in-54-days-initia-loses-about-35m-usdc-but-init-jumps-25-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/third-hack-in-54-days-initia-loses-about-35m-usdc-but-init-jumps-25-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/third-hack-in-54-days-initia-loses-about-35m-usdc-but-init-jumps-25-2026/index.md"
+    },
+    {
+      "title": "Circle plans quantum-proof wallet registry with no guarantee of USDC recovery",
+      "slug": "circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery-2026",
+      "publishedAt": "2026-12-16T00:40:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery-2026/index.md"
+    },
+    {
+      "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
+      "slug": "why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026",
+      "publishedAt": "2026-12-13T15:15:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026/index.md"
+    },
+    {
+      "title": "Maestro One Brings Cross-Chain Gasless USDC Trading to Telegram",
+      "slug": "maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram-2026",
+      "publishedAt": "2026-12-11T19:07:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram-2026/index.md"
+    },
+    {
+      "title": "How Bitcoin traders can get liquidated even when their bets break even",
+      "slug": "how-bitcoin-traders-can-get-liquidated-even-when-their-bets-break-even-2026",
+      "publishedAt": "2026-12-11T14:50:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/how-bitcoin-traders-can-get-liquidated-even-when-their-bets-break-even-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-bitcoin-traders-can-get-liquidated-even-when-their-bets-break-even-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-bitcoin-traders-can-get-liquidated-even-when-their-bets-break-even-2026/index.md"
+    },
+    {
+      "title": "Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals",
+      "slug": "fluids-296-million-usdc-vault-had-just-one-cent-available-for-instant-withdraw-2026",
+      "publishedAt": "2026-12-10T04:30:57Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fluids-296-million-usdc-vault-had-just-one-cent-available-for-instant-withdraw-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fluids-296-million-usdc-vault-had-just-one-cent-available-for-instant-withdraw-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fluids-296-million-usdc-vault-had-just-one-cent-available-for-instant-withdraw-2026/index.md"
+    },
+    {
+      "title": "ICE wants crypto traders to use USDC for margin calls when banks are closed",
+      "slug": "ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed-2026",
+      "publishedAt": "2026-12-09T21:30:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed-2026/index.md"
+    },
+    {
+      "title": "Aave cleared nearly $400 million in liquidated debt with less than $1 in losses",
+      "slug": "aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026",
+      "publishedAt": "2026-12-09T11:10:22Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/index.md"
+    },
+    {
+      "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
+      "slug": "aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-cl-2026",
+      "publishedAt": "2026-12-06T04:30:35Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-cl-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-cl-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-cl-2026/index.md"
+    },
+    {
+      "title": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market",
+      "slug": "circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market-2026",
+      "publishedAt": "2026-12-02T14:00:46Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market-2026/index.md"
+    },
     {
       "title": "Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out",
       "slug": "binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026",
@@ -159,228 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/sky-protocol-shows-resilience-through-record-2-billion-day-as-review-finds-coind-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-protocol-shows-resilience-through-record-2-billion-day-as-review-finds-coind-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-protocol-shows-resilience-through-record-2-billion-day-as-review-finds-coind-2026/index.md"
-    },
-    {
-      "title": "Fission Raises $10M Series A Led by Pantera Capital to Bring Liquidity to Digital Private Markets",
-      "slug": "fission-raises-10m-series-a-led-by-pantera-capital-to-bring-liquidity-to-digital-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/fission-raises-10m-series-a-led-by-pantera-capital-to-bring-liquidity-to-digital-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fission-raises-10m-series-a-led-by-pantera-capital-to-bring-liquidity-to-digital-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/fission-raises-10m-series-a-led-by-pantera-capital-to-bring-liquidity-to-digital-2026/index.md"
-    },
-    {
-      "title": "Aave’s USDC loans surge 36% to $2.6 billion as liquid collateral share plunges",
-      "slug": "aaves-usdc-loans-surge-36-to-26-billion-as-liquid-collateral-share-plunges-2026",
-      "publishedAt": "2026-11-24T02:10:14Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/aaves-usdc-loans-surge-36-to-26-billion-as-liquid-collateral-share-plunges-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-usdc-loans-surge-36-to-26-billion-as-liquid-collateral-share-plunges-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-usdc-loans-surge-36-to-26-billion-as-liquid-collateral-share-plunges-2026/index.md"
-    },
-    {
-      "title": "More than $2 billion rushed out of Sky’s stablecoin in a single day",
-      "slug": "more-than-2-billion-rushed-out-of-skys-stablecoin-in-a-single-day-2026",
-      "publishedAt": "2026-11-23T16:40:12Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/more-than-2-billion-rushed-out-of-skys-stablecoin-in-a-single-day-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/more-than-2-billion-rushed-out-of-skys-stablecoin-in-a-single-day-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/more-than-2-billion-rushed-out-of-skys-stablecoin-in-a-single-day-2026/index.md"
-    },
-    {
-      "title": "Aave’s $4 billion USDC borrow cap could leave just $190 million available for withdrawals",
-      "slug": "aaves-4-billion-usdc-borrow-cap-could-leave-just-190-million-available-for-wit-2026",
-      "publishedAt": "2026-11-21T18:40:32Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/aaves-4-billion-usdc-borrow-cap-could-leave-just-190-million-available-for-wit-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-4-billion-usdc-borrow-cap-could-leave-just-190-million-available-for-wit-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-4-billion-usdc-borrow-cap-could-leave-just-190-million-available-for-wit-2026/index.md"
-    },
-    {
-      "title": "DBS is building two paths for 24/7 dollars with JPMorgan and Circle using USDC",
-      "slug": "dbs-is-building-two-paths-for-247-dollars-with-jpmorgan-and-circle-using-usdc-2026",
-      "publishedAt": "2026-11-21T00:50:53Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/dbs-is-building-two-paths-for-247-dollars-with-jpmorgan-and-circle-using-usdc-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dbs-is-building-two-paths-for-247-dollars-with-jpmorgan-and-circle-using-usdc-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/dbs-is-building-two-paths-for-247-dollars-with-jpmorgan-and-circle-using-usdc-2026/index.md"
-    },
-    {
-      "title": "Coinbase opens crypto options in a market that accounted for just 2% of Deribit’s trading",
-      "slug": "coinbase-opens-crypto-options-in-a-market-that-accounted-for-just-2-of-deribit-2026",
-      "publishedAt": "2026-11-20T09:10:36Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/coinbase-opens-crypto-options-in-a-market-that-accounted-for-just-2-of-deribit-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-opens-crypto-options-in-a-market-that-accounted-for-just-2-of-deribit-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-opens-crypto-options-in-a-market-that-accounted-for-just-2-of-deribit-2026/index.md"
-    },
-    {
-      "title": "Circle and Trump-linked crypto firm hit with court freeze order after Binance’s $6.3 billion hack",
-      "slug": "circle-and-trump-linked-crypto-firm-hit-with-court-freeze-order-after-binances-2026",
-      "publishedAt": "2026-11-20T07:50:34Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/circle-and-trump-linked-crypto-firm-hit-with-court-freeze-order-after-binances-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circle-and-trump-linked-crypto-firm-hit-with-court-freeze-order-after-binances-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-and-trump-linked-crypto-firm-hit-with-court-freeze-order-after-binances-2026/index.md"
-    },
-    {
-      "title": "My Wallet Introduces 1:1 Cross-Chain Stablecoin Swaps After Topping WalletConnect’s Listings",
-      "slug": "my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026",
-      "publishedAt": "2026-11-19T09:54:46Z",
-      "category": "sportsbook",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/index.md"
-    },
-    {
-      "title": "Citi and Circle join World Bank in tests with USDC, unlocking a massive aid shift",
-      "slug": "citi-and-circle-join-world-bank-in-tests-with-usdc-unlocking-a-massive-aid-shi-2026",
-      "publishedAt": "2026-11-19T08:40:16Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/citi-and-circle-join-world-bank-in-tests-with-usdc-unlocking-a-massive-aid-shi-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citi-and-circle-join-world-bank-in-tests-with-usdc-unlocking-a-massive-aid-shi-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/citi-and-circle-join-world-bank-in-tests-with-usdc-unlocking-a-massive-aid-shi-2026/index.md"
-    },
-    {
-      "title": "Invesco moves stablecoin reserves on-chain, but hides a liquidity gap",
-      "slug": "invesco-moves-stablecoin-reserves-on-chain-but-hides-a-liquidity-gap-2026",
-      "publishedAt": "2026-11-19T06:10:14Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/invesco-moves-stablecoin-reserves-on-chain-but-hides-a-liquidity-gap-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/invesco-moves-stablecoin-reserves-on-chain-but-hides-a-liquidity-gap-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/invesco-moves-stablecoin-reserves-on-chain-but-hides-a-liquidity-gap-2026/index.md"
-    },
-    {
-      "title": "DBS Taps Circle’s USDC Infrastructure to Push Institutional Stablecoin Adoption in Asia",
-      "slug": "dbs-taps-circles-usdc-infrastructure-to-push-institutional-stablecoin-adoption-2026",
-      "publishedAt": "2026-11-18T23:45:51Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/dbs-taps-circles-usdc-infrastructure-to-push-institutional-stablecoin-adoption-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dbs-taps-circles-usdc-infrastructure-to-push-institutional-stablecoin-adoption-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/dbs-taps-circles-usdc-infrastructure-to-push-institutional-stablecoin-adoption-2026/index.md"
-    },
-    {
-      "title": "World Bank Group Eyes USDC Payments With Citi and Circle",
-      "slug": "world-bank-group-eyes-usdc-payments-with-citi-and-circle-2026",
-      "publishedAt": "2026-11-18T16:12:12Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/world-bank-group-eyes-usdc-payments-with-citi-and-circle-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-bank-group-eyes-usdc-payments-with-citi-and-circle-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/world-bank-group-eyes-usdc-payments-with-citi-and-circle-2026/index.md"
-    },
-    {
-      "title": "Hyperliquid’s $3.4 billion HYPE burn machine faces new test as USDC reserves shrink",
-      "slug": "hyperliquids-34-billion-hype-burn-machine-faces-new-test-as-usdc-reserves-shri-2026",
-      "publishedAt": "2026-11-17T15:10:21Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/hyperliquids-34-billion-hype-burn-machine-faces-new-test-as-usdc-reserves-shri-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquids-34-billion-hype-burn-machine-faces-new-test-as-usdc-reserves-shri-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyperliquids-34-billion-hype-burn-machine-faces-new-test-as-usdc-reserves-shri-2026/index.md"
-    },
-    {
-      "title": "Lighter loses $15.5M in sudden drain and blames a single API leak",
-      "slug": "lighter-loses-155m-in-sudden-drain-and-blames-a-single-api-leak-2026",
-      "publishedAt": "2026-11-16T20:40:12Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/lighter-loses-155m-in-sudden-drain-and-blames-a-single-api-leak-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lighter-loses-155m-in-sudden-drain-and-blames-a-single-api-leak-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/lighter-loses-155m-in-sudden-drain-and-blames-a-single-api-leak-2026/index.md"
-    },
-    {
-      "title": "Solana’s stablecoin market shrinks $919 million as USDC grows",
-      "slug": "solanas-stablecoin-market-shrinks-919-million-as-usdc-grows-2026",
-      "publishedAt": "2026-11-16T11:10:10Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/solanas-stablecoin-market-shrinks-919-million-as-usdc-grows-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solanas-stablecoin-market-shrinks-919-million-as-usdc-grows-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/solanas-stablecoin-market-shrinks-919-million-as-usdc-grows-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 52,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 28,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 17,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 16,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 15,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 13,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "bybit",
-      "name": "Bybit",
-      "role": "Global Crypto Derivatives & Spot Exchange",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
-    },
-    {
-      "slug": "bc-game",
-      "name": "BC.Game",
-      "role": "Crypto Casino & Web3 Sportsbook",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bc-game/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
     }
   ]
 }

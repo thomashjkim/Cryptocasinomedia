@@ -12,23 +12,23 @@
       "https://www.wikidata.org/wiki/Q51881548"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 464,
-  "corpusSharePct": 0.71,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 556,
+  "corpusSharePct": 0.81,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-01-30",
-    "latest": "2026-11-30"
+    "latest": "2026-12-21"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 401
+      "count": 491
     },
     {
       "category": "sportsbook",
-      "count": 45
+      "count": 47
     },
     {
       "category": "crypto-casinos",
@@ -42,19 +42,23 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 71
+      "count": 89
     },
     {
       "quarter": "2026-Q3",
-      "count": 69
+      "count": 79
     },
     {
       "quarter": "2026-Q2",
-      "count": 18
+      "count": 45
     },
     {
       "quarter": "2026-Q1",
-      "count": 8
+      "count": 42
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
     },
     {
       "quarter": "2024-Q3",
@@ -67,24 +71,20 @@
     {
       "quarter": "2023-Q4",
       "count": 24
-    },
-    {
-      "quarter": "2023-Q3",
-      "count": 3
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 220
+      "count": 267
     },
     {
       "source": "CryptoSlate",
-      "count": 140
+      "count": 184
     },
     {
       "source": "ZyCrypto",
-      "count": 57
+      "count": 58
     },
     {
       "source": "DailyCoin",
@@ -98,18 +98,198 @@
   "faq": [
     {
       "question": "How frequently is Tether (USDT) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 464 unique news articles and press releases mentioning Tether (USDT) across its 65,037-article corpus (0.71% share), spanning 2018-01-30 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 556 unique news articles and press releases mentioning Tether (USDT) across its 68,312-article corpus (0.81% share), spanning 2018-01-30 through 2026-12-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Tether (USDT)?",
-      "answer": "Across indexed coverage, Tether (USDT) (Stablecoin Issuer & Payment Rail) appears most heavily in payments (401), sportsbook (45), crypto-casinos (11)."
+      "answer": "Across indexed coverage, Tether (USDT) (Stablecoin Issuer & Payment Rail) appears most heavily in payments (491), sportsbook (47), crypto-casinos (11)."
     },
     {
       "question": "What is the latest indexed announcement involving Tether (USDT)?",
-      "answer": "The most recent indexed release (2026-11-30) is \"Russia’s 22% USDT tax threatens to undermine its new regulated crypto market\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-21) is \"Tether’s $55 million USDT wind-down reveals a growing liquidity divide\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Tether’s $55 million USDT wind-down reveals a growing liquidity divide",
+      "slug": "tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide-2026",
+      "publishedAt": "2026-12-21T16:00:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide-2026/index.md"
+    },
+    {
+      "title": "Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short",
+      "slug": "why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026",
+      "publishedAt": "2026-12-20T05:30:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026/index.md"
+    },
+    {
+      "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+      "slug": "tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026",
+      "publishedAt": "2026-12-19T02:10:16Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026/index.md"
+    },
+    {
+      "title": "Russia could reverse months of USDT tax charges under new legislation",
+      "slug": "russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation-2026",
+      "publishedAt": "2026-12-19T00:50:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation-2026/index.md"
+    },
+    {
+      "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
+      "slug": "bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net-2026",
+      "publishedAt": "2026-12-17T14:25:47Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
+      "slug": "bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026",
+      "publishedAt": "2026-12-17T12:25:46Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026/index.md"
+    },
+    {
+      "title": "Tether overtakes Ethereum even as USDT shrinks",
+      "slug": "tether-overtakes-ethereum-even-as-usdt-shrinks-2026",
+      "publishedAt": "2026-12-16T16:30:47Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-overtakes-ethereum-even-as-usdt-shrinks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-overtakes-ethereum-even-as-usdt-shrinks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-overtakes-ethereum-even-as-usdt-shrinks-2026/index.md"
+    },
+    {
+      "title": "Tether has frozen $7.2 billion in USDT but how much has reached victims?",
+      "slug": "tether-has-frozen-72-billion-in-usdt-but-how-much-has-reached-victims-2026",
+      "publishedAt": "2026-12-16T03:30:51Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-has-frozen-72-billion-in-usdt-but-how-much-has-reached-victims-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-has-frozen-72-billion-in-usdt-but-how-much-has-reached-victims-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-has-frozen-72-billion-in-usdt-but-how-much-has-reached-victims-2026/index.md"
+    },
+    {
+      "title": "Tether CEO Paolo Ardoino Hits Back at FT Over Russian USDT Report",
+      "slug": "tether-ceo-paolo-ardoino-hits-back-at-ft-over-russian-usdt-report-2026",
+      "publishedAt": "2026-12-15T18:35:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-ceo-paolo-ardoino-hits-back-at-ft-over-russian-usdt-report-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-ceo-paolo-ardoino-hits-back-at-ft-over-russian-usdt-report-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-ceo-paolo-ardoino-hits-back-at-ft-over-russian-usdt-report-2026/index.md"
+    },
+    {
+      "title": "Tether to Invest in Ethena, Gets Option on Up to 3% of Token Supply",
+      "slug": "tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply-2026",
+      "publishedAt": "2026-12-10T04:15:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply-2026/index.md"
+    },
+    {
+      "title": "Tether’s Ethena deal faces a cash-out test for USDe holders",
+      "slug": "tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders-2026",
+      "publishedAt": "2026-12-10T02:50:56Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders-2026/index.md"
+    },
+    {
+      "title": "These Altcoins Buck the Market Downturn as Bitcoin Sheds 21% in a Week",
+      "slug": "these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week-2026",
+      "publishedAt": "2026-12-10T01:15:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week-2026/index.md"
+    },
+    {
+      "title": "Aave cleared nearly $400 million in liquidated debt with less than $1 in losses",
+      "slug": "aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026",
+      "publishedAt": "2026-12-09T11:10:22Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/index.md"
+    },
+    {
+      "title": "XRP’s rebound toward $0.80 masks a weakness in spot market demand",
+      "slug": "xrps-rebound-toward-080-masks-a-weakness-in-spot-market-demand-2026",
+      "publishedAt": "2026-12-08T00:10:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrps-rebound-toward-080-masks-a-weakness-in-spot-market-demand-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrps-rebound-toward-080-masks-a-weakness-in-spot-market-demand-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrps-rebound-toward-080-masks-a-weakness-in-spot-market-demand-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
+      "slug": "bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment-2026",
+      "publishedAt": "2026-12-07T08:50:57Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment-2026/index.md"
+    },
+    {
+      "title": "Toobit Unveils $1M Christmas Trading Event: Here’s What to Expect",
+      "slug": "toobit-unveils-1m-christmas-trading-event-heres-what-to-expect-2026",
+      "publishedAt": "2026-12-04T12:11:48Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/toobit-unveils-1m-christmas-trading-event-heres-what-to-expect-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/toobit-unveils-1m-christmas-trading-event-heres-what-to-expect-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/toobit-unveils-1m-christmas-trading-event-heres-what-to-expect-2026/index.md"
+    },
+    {
+      "title": "Who could freeze funds in Midnight apps? Fahmi Syed says builders set the rules",
+      "slug": "who-could-freeze-funds-in-midnight-apps-fahmi-syed-says-builders-set-the-rules-2026",
+      "publishedAt": "2026-12-01T14:50:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/who-could-freeze-funds-in-midnight-apps-fahmi-syed-says-builders-set-the-rules-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/who-could-freeze-funds-in-midnight-apps-fahmi-syed-says-builders-set-the-rules-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/who-could-freeze-funds-in-midnight-apps-fahmi-syed-says-builders-set-the-rules-2026/index.md"
+    },
+    {
+      "title": "Tether brings built-in cross-chain transfers to USDT for the first time on LayerZero’s new chain",
+      "slug": "tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-lay-2026",
+      "publishedAt": "2026-12-01T09:30:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-lay-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-lay-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-lay-2026/index.md"
+    },
     {
       "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
       "slug": "russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market-2026",
@@ -129,258 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/index.md"
-    },
-    {
-      "title": "Tether converts pre-funded warrants into nearly 120 million Rumble shares",
-      "slug": "tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares-2026",
-      "publishedAt": "2026-11-30T00:10:54Z",
-      "category": "crypto-casinos",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares-2026/index.md"
-    },
-    {
-      "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
-      "slug": "tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day-2026",
-      "publishedAt": "2026-11-29T00:30:10Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day-2026/index.md"
-    },
-    {
-      "title": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
-      "slug": "bitcoins-recovery-faces-a-129-billion-liquidity-problem-as-tether-supply-conti-2026",
-      "publishedAt": "2026-11-28T20:00:13Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-recovery-faces-a-129-billion-liquidity-problem-as-tether-supply-conti-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-recovery-faces-a-129-billion-liquidity-problem-as-tether-supply-conti-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-recovery-faces-a-129-billion-liquidity-problem-as-tether-supply-conti-2026/index.md"
-    },
-    {
-      "title": "USDT leads borrowing on four of six DeFi protocols examined by Europe’s banking watchdog",
-      "slug": "usdt-leads-borrowing-on-four-of-six-defi-protocols-examined-by-europes-banking-2026",
-      "publishedAt": "2026-11-27T04:20:14Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/usdt-leads-borrowing-on-four-of-six-defi-protocols-examined-by-europes-banking-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/usdt-leads-borrowing-on-four-of-six-defi-protocols-examined-by-europes-banking-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/usdt-leads-borrowing-on-four-of-six-defi-protocols-examined-by-europes-banking-2026/index.md"
-    },
-    {
-      "title": "Tether commits $14.5 million to a fintech that uses rival Circle’s USDC for Visa settlement",
-      "slug": "tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026",
-      "publishedAt": "2026-11-26T09:50:42Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/index.md"
-    },
-    {
-      "title": "Moscow Exchange Set to Launch Bitcoin, Ethereum, and USDT Trading",
-      "slug": "moscow-exchange-set-to-launch-bitcoin-ethereum-and-usdt-trading-2026",
-      "publishedAt": "2026-11-26T05:08:37Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/moscow-exchange-set-to-launch-bitcoin-ethereum-and-usdt-trading-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/moscow-exchange-set-to-launch-bitcoin-ethereum-and-usdt-trading-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/moscow-exchange-set-to-launch-bitcoin-ethereum-and-usdt-trading-2026/index.md"
-    },
-    {
-      "title": "CMCC Global Partners with Tether and Bitfinex Securities to Launch the First Tokenised Fund-of-Funds Under El Salvador's Digital Asset Framework",
-      "slug": "cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026/index.md"
-    },
-    {
-      "title": "Bybit TradFi Trading Tools Arena: New 100,000 USDT Prize Pool Amidst Earnings Season",
-      "slug": "bybit-tradfi-trading-tools-arena-new-100000-usdt-prize-pool-amidst-earnings-seas-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/bybit-tradfi-trading-tools-arena-new-100000-usdt-prize-pool-amidst-earnings-seas-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-tradfi-trading-tools-arena-new-100000-usdt-prize-pool-amidst-earnings-seas-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-tradfi-trading-tools-arena-new-100000-usdt-prize-pool-amidst-earnings-seas-2026/index.md"
-    },
-    {
-      "title": "Bybit Expands TradFi Perp Options with Tesla, QQQ, SOXL and More, Launches Trading Challenge with Up to 70,000 USDT in Prizes",
-      "slug": "bybit-expands-tradfi-perp-options-with-tesla-qqq-soxl-and-more-launches-trading-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "crypto-casinos",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/bybit-expands-tradfi-perp-options-with-tesla-qqq-soxl-and-more-launches-trading-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-expands-tradfi-perp-options-with-tesla-qqq-soxl-and-more-launches-trading-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-expands-tradfi-perp-options-with-tesla-qqq-soxl-and-more-launches-trading-2026/index.md"
-    },
-    {
-      "title": "Bybit Fiat-to-Crypto Frenzy Returns With 80,000 USDT in Weekly Prizes, Simplifying On-Ramp to Crypto",
-      "slug": "bybit-fiat-to-crypto-frenzy-returns-with-80000-usdt-in-weekly-prizes-simplifying-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/bybit-fiat-to-crypto-frenzy-returns-with-80000-usdt-in-weekly-prizes-simplifying-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-fiat-to-crypto-frenzy-returns-with-80000-usdt-in-weekly-prizes-simplifying-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-fiat-to-crypto-frenzy-returns-with-80000-usdt-in-weekly-prizes-simplifying-2026/index.md"
-    },
-    {
-      "title": "Tether Makes Strategic Investment in SCRYPT to Expand Institutional Stablecoin Infrastructure",
-      "slug": "tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026/index.md"
-    },
-    {
-      "title": "WSOT 2026 is live: De inschrijving voor Bybits World Series of Trading is geopend, met een prijzenpot van maximaal tien miljoen USDT verdeeld over crypto, aandelen en AI.",
-      "slug": "wsot-2026-is-live-de-inschrijving-voor-bybits-world-series-of-trading-is-geopend-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/wsot-2026-is-live-de-inschrijving-voor-bybits-world-series-of-trading-is-geopend-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wsot-2026-is-live-de-inschrijving-voor-bybits-world-series-of-trading-is-geopend-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/wsot-2026-is-live-de-inschrijving-voor-bybits-world-series-of-trading-is-geopend-2026/index.md"
-    },
-    {
-      "title": "KuCoin PROOF Announces Black Friday Prizes Worth Over 1.1 Million USDT, Featuring Tomorrowland Winter Experiences",
-      "slug": "kucoin-proof-announces-black-friday-prizes-worth-over-11-million-usdt-featuring-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/kucoin-proof-announces-black-friday-prizes-worth-over-11-million-usdt-featuring-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kucoin-proof-announces-black-friday-prizes-worth-over-11-million-usdt-featuring-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kucoin-proof-announces-black-friday-prizes-worth-over-11-million-usdt-featuring-2026/index.md"
-    },
-    {
-      "title": "MetaComp Extends Pre-A+ with Approximately US$10M from Tether and Further",
-      "slug": "metacomp-extends-pre-a-with-approximately-us10m-from-tether-and-further-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/metacomp-extends-pre-a-with-approximately-us10m-from-tether-and-further-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metacomp-extends-pre-a-with-approximately-us10m-from-tether-and-further-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/metacomp-extends-pre-a-with-approximately-us10m-from-tether-and-further-2026/index.md"
-    },
-    {
-      "title": "Circle and Trump-linked crypto firm hit with court freeze order after Binance’s $6.3 billion hack",
-      "slug": "circle-and-trump-linked-crypto-firm-hit-with-court-freeze-order-after-binances-2026",
-      "publishedAt": "2026-11-20T07:50:34Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/circle-and-trump-linked-crypto-firm-hit-with-court-freeze-order-after-binances-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circle-and-trump-linked-crypto-firm-hit-with-court-freeze-order-after-binances-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-and-trump-linked-crypto-firm-hit-with-court-freeze-order-after-binances-2026/index.md"
-    },
-    {
-      "title": "S&P Sounds Alarm on Tether’s USDT as Risky Assets Surge to 28%",
-      "slug": "sp-sounds-alarm-on-tethers-usdt-as-risky-assets-surge-to-28-2026",
-      "publishedAt": "2026-11-20T04:15:11Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/sp-sounds-alarm-on-tethers-usdt-as-risky-assets-surge-to-28-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sp-sounds-alarm-on-tethers-usdt-as-risky-assets-surge-to-28-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/sp-sounds-alarm-on-tethers-usdt-as-risky-assets-surge-to-28-2026/index.md"
-    },
-    {
-      "title": "Russia Opens Legal Bitcoin, Ethereum and USDT Trading to Retail Investors Under New Rules",
-      "slug": "russia-opens-legal-bitcoin-ethereum-and-usdt-trading-to-retail-investors-under-2026",
-      "publishedAt": "2026-11-19T17:35:16Z",
-      "category": "payments",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/russia-opens-legal-bitcoin-ethereum-and-usdt-trading-to-retail-investors-under-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/russia-opens-legal-bitcoin-ethereum-and-usdt-trading-to-retail-investors-under-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/russia-opens-legal-bitcoin-ethereum-and-usdt-trading-to-retail-investors-under-2026/index.md"
-    },
-    {
-      "title": "My Wallet Introduces 1:1 Cross-Chain Stablecoin Swaps After Topping WalletConnect’s Listings",
-      "slug": "my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026",
-      "publishedAt": "2026-11-19T09:54:46Z",
-      "category": "sportsbook",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 103,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 52,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 42,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 33,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "tron",
-      "name": "TRON (TRX)",
-      "role": "High-Volume USDT Stablecoin Settlement Network",
-      "coMentions": 23,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tron/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 14,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "bybit",
-      "name": "Bybit",
-      "role": "Global Crypto Derivatives & Spot Exchange",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "ton-telegram",
-      "name": "TON / Telegram",
-      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
     }
   ]
 }

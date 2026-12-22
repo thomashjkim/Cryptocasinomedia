@@ -10,19 +10,19 @@
     "officialUrl": "https://sportsbook.fanatics.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 18,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 21,
   "corpusSharePct": 0.03,
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2023-03-29",
-    "latest": "2026-09-03"
+    "latest": "2026-11-01"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 12
+      "count": 15
     },
     {
       "category": "crypto-casinos",
@@ -35,12 +35,16 @@
   ],
   "quarterlyVelocity": [
     {
-      "quarter": "2026-Q3",
+      "quarter": "2026-Q4",
       "count": 1
     },
     {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
       "quarter": "2026-Q1",
-      "count": 8
+      "count": 9
     },
     {
       "quarter": "2025-Q4",
@@ -61,10 +65,6 @@
     {
       "quarter": "2023-Q2",
       "count": 1
-    },
-    {
-      "quarter": "2023-Q1",
-      "count": 1
     }
   ],
   "topSources": [
@@ -81,29 +81,39 @@
       "count": 4
     },
     {
-      "source": "CasinoBeats",
+      "source": "CDC Gaming",
       "count": 3
     },
     {
-      "source": "SBC News",
-      "count": 1
+      "source": "CasinoBeats",
+      "count": 3
     }
   ],
   "faq": [
     {
       "question": "How frequently is Fanatics Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 65,037-article corpus (0.03% share), spanning 2023-03-29 through 2026-09-03."
+      "answer": "CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 68,312-article corpus (0.03% share), spanning 2023-03-29 through 2026-11-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Fanatics Betting & Gaming?",
-      "answer": "Across indexed coverage, Fanatics Betting & Gaming (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (12), crypto-casinos (4), regulation (2)."
+      "answer": "Across indexed coverage, Fanatics Betting & Gaming (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (15), crypto-casinos (4), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Fanatics Betting & Gaming?",
-      "answer": "The most recent indexed release (2026-09-03) is \"Fanatics Fined $20K by Colorado for Pinging Self-Excluded Gambler. Stakeholders Say Size Doesn’t Matter\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-01) is \"Fanatics to shutter predictions in Utah\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Fanatics to shutter predictions in Utah",
+      "slug": "fanatics-to-shutter-predictions-in-utah-2026",
+      "publishedAt": "2026-11-01T15:29:27Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/fanatics-to-shutter-predictions-in-utah-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fanatics-to-shutter-predictions-in-utah-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fanatics-to-shutter-predictions-in-utah-2026/index.md"
+    },
     {
       "title": "Fanatics Fined $20K by Colorado for Pinging Self-Excluded Gambler. Stakeholders Say Size Doesn’t Matter",
       "slug": "fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026",
@@ -113,6 +123,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/fanatics-fined-20k-by-colorado-for-pinging-self-excluded-gambler-stakeholders-2026/index.md"
+    },
+    {
+      "title": "‘No formal position’: Sports Betting Alliance staying out of prediction market fight",
+      "slug": "no-formal-position-sports-betting-alliance-staying-out-of-prediction-market-fi-2026",
+      "publishedAt": "2026-07-26T12:07:08Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/no-formal-position-sports-betting-alliance-staying-out-of-prediction-market-fi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/no-formal-position-sports-betting-alliance-staying-out-of-prediction-market-fi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/no-formal-position-sports-betting-alliance-staying-out-of-prediction-market-fi-2026/index.md"
+    },
+    {
+      "title": "Bet365 latest major gambling operator to exit AGA",
+      "slug": "bet365-latest-major-gambling-operator-to-exit-aga-2026",
+      "publishedAt": "2026-03-27T00:20:39Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/bet365-latest-major-gambling-operator-to-exit-aga-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bet365-latest-major-gambling-operator-to-exit-aga-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bet365-latest-major-gambling-operator-to-exit-aga-2026/index.md"
     },
     {
       "title": "Fanatics Appoints Alex Smith as Chief Legal Officer",
@@ -273,46 +303,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-beta-testing-in-massachusetts-2023/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-beta-testing-in-massachusetts-2023/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/fanatics-sportsbook-launches-beta-testing-in-massachusetts-2023/index.md"
-    },
-    {
-      "title": "Fanatics names Hank Couture as chief operating officer",
-      "slug": "fanatics-names-hank-couture-as-chief-operating-officer-2023",
-      "publishedAt": "2023-03-29T23:18:29Z",
-      "category": "sportsbook",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/fanatics-names-hank-couture-as-chief-operating-officer-2023/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fanatics-names-hank-couture-as-chief-operating-officer-2023/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/fanatics-names-hank-couture-as-chief-operating-officer-2023/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "wazdan",
-      "name": "Wazdan",
-      "role": "iGaming Slot & Engagement Mechanics Provider",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wazdan/"
-    },
-    {
-      "slug": "playn-go",
-      "name": "Play'n GO",
-      "role": "Global Regulated Online Casino Slot Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
-    },
-    {
-      "slug": "boyd-gaming",
-      "name": "Boyd Gaming",
-      "role": "US Regional Casino & Online Gaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/boyd-gaming/"
-    },
-    {
-      "slug": "bragg-gaming",
-      "name": "Bragg Gaming",
-      "role": "iGaming Content, PAM & Turnkey Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bragg-gaming/"
     }
   ]
 }

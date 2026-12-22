@@ -12,23 +12,23 @@
       "https://www.wikidata.org/wiki/Q953944"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 699,
-  "corpusSharePct": 1.07,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 736,
+  "corpusSharePct": 1.08,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2017-03-17",
-    "latest": "2026-11-29"
+    "latest": "2026-12-21"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 539
+      "count": 572
     },
     {
       "category": "sportsbook",
-      "count": 77
+      "count": 81
     },
     {
       "category": "regulation",
@@ -42,19 +42,23 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 32
+      "count": 36
     },
     {
       "quarter": "2026-Q3",
-      "count": 46
+      "count": 51
     },
     {
       "quarter": "2026-Q2",
-      "count": 1
+      "count": 11
     },
     {
       "quarter": "2026-Q1",
-      "count": 8
+      "count": 24
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
     },
     {
       "quarter": "2024-Q3",
@@ -67,20 +71,16 @@
     {
       "quarter": "2023-Q4",
       "count": 62
-    },
-    {
-      "quarter": "2023-Q3",
-      "count": 19
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 406
+      "count": 420
     },
     {
       "source": "CryptoSlate",
-      "count": 233
+      "count": 256
     },
     {
       "source": "ZyCrypto",
@@ -98,18 +98,58 @@
   "faq": [
     {
       "question": "How frequently is U.S. SEC covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 699 unique news articles and press releases mentioning U.S. SEC across its 65,037-article corpus (1.07% share), spanning 2017-03-17 through 2026-11-29."
+      "answer": "CryptoCasinoMedia tracks 736 unique news articles and press releases mentioning U.S. SEC across its 68,312-article corpus (1.08% share), spanning 2017-03-17 through 2026-12-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with U.S. SEC?",
-      "answer": "Across indexed coverage, U.S. SEC (US Securities & Digital Asset Regulator) appears most heavily in payments (539), sportsbook (77), regulation (75)."
+      "answer": "Across indexed coverage, U.S. SEC (US Securities & Digital Asset Regulator) appears most heavily in payments (572), sportsbook (81), regulation (75)."
     },
     {
       "question": "What is the latest indexed announcement involving U.S. SEC?",
-      "answer": "The most recent indexed release (2026-11-29) is \"The SEC’s custody proposal could leave some client crypto unstaked\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-21) is \"What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory… and Zero Gains\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory… and Zero Gains",
+      "slug": "whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026",
+      "publishedAt": "2026-12-21T13:46:03Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/index.md"
+    },
+    {
+      "title": "SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus",
+      "slug": "sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026",
+      "publishedAt": "2026-12-19T03:30:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026/index.md"
+    },
+    {
+      "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another",
+      "slug": "sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-an-2026",
+      "publishedAt": "2026-12-17T21:30:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-an-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-an-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-an-2026/index.md"
+    },
+    {
+      "title": "The SEC’s own restrictions could make blockchain stock trading more expensive",
+      "slug": "the-secs-own-restrictions-could-make-blockchain-stock-trading-more-expensive-2026",
+      "publishedAt": "2026-12-12T17:30:15Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/the-secs-own-restrictions-could-make-blockchain-stock-trading-more-expensive-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-secs-own-restrictions-could-make-blockchain-stock-trading-more-expensive-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-secs-own-restrictions-could-make-blockchain-stock-trading-more-expensive-2026/index.md"
+    },
     {
       "title": "The SEC’s custody proposal could leave some client crypto unstaked",
       "slug": "the-secs-custody-proposal-could-leave-some-client-crypto-unstaked-2026",
@@ -269,118 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/evernorths-share-count-turns-an-apparent-xrp-discount-into-a-premium-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/evernorths-share-count-turns-an-apparent-xrp-discount-into-a-premium-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/evernorths-share-count-turns-an-apparent-xrp-discount-into-a-premium-2026/index.md"
-    },
-    {
-      "title": "SEC’s $75 million crypto fundraising plan faces bank backlash and threats of legal action",
-      "slug": "secs-75-million-crypto-fundraising-plan-faces-bank-backlash-and-threats-of-leg-2026",
-      "publishedAt": "2026-10-21T20:00:12Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/secs-75-million-crypto-fundraising-plan-faces-bank-backlash-and-threats-of-leg-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/secs-75-million-crypto-fundraising-plan-faces-bank-backlash-and-threats-of-leg-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/secs-75-million-crypto-fundraising-plan-faces-bank-backlash-and-threats-of-leg-2026/index.md"
-    },
-    {
-      "title": "XLM, HBAR, ADA Networks Urge SEC To Lock In Commodity Rules",
-      "slug": "xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026",
-      "publishedAt": "2026-10-21T19:25:00Z",
-      "category": "payments",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026/index.md"
-    },
-    {
-      "title": "Ripple Backs SEC’s Proposed Crypto Regulation, Calls for End to Case-by-Case Enforcement",
-      "slug": "ripple-backs-secs-proposed-crypto-regulation-calls-for-end-to-case-by-case-enf-2026",
-      "publishedAt": "2026-10-21T06:07:52Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/ripple-backs-secs-proposed-crypto-regulation-calls-for-end-to-case-by-case-enf-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-backs-secs-proposed-crypto-regulation-calls-for-end-to-case-by-case-enf-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-backs-secs-proposed-crypto-regulation-calls-for-end-to-case-by-case-enf-2026/index.md"
-    },
-    {
-      "title": "Hyperliquid Policy Center Pushes SEC for 5 Major Changes to Proposed Crypto Rules",
-      "slug": "hyperliquid-policy-center-pushes-sec-for-5-major-changes-to-proposed-crypto-ru-2026",
-      "publishedAt": "2026-10-20T22:30:26Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/hyperliquid-policy-center-pushes-sec-for-5-major-changes-to-proposed-crypto-ru-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-policy-center-pushes-sec-for-5-major-changes-to-proposed-crypto-ru-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-policy-center-pushes-sec-for-5-major-changes-to-proposed-crypto-ru-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 172,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 164,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 42,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 30,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 21,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 15,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "kraken",
-      "name": "Kraken",
-      "role": "Regulated Crypto Exchange & Payment Partner",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     }
   ]
 }

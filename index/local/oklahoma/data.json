@@ -67,12 +67,12 @@
     "lastVerified": "2026-09-17"
   },
   "regionalCorpusStats": {
-    "matchedArticleCount": 180,
+    "matchedArticleCount": 185,
     "categoryBreakdown": {
       "regulation": 30,
-      "sweepstakes": 30,
+      "sweepstakes": 31,
+      "sportsbook": 63,
       "crypto-casinos": 50,
-      "sportsbook": 59,
       "payments": 11
     },
     "latestPublishedAt": "2026-11-29T17:54:06Z"
@@ -112,6 +112,18 @@
       "url": "https://cryptocasinomedia.com/press-releases/us-sweepstakes-casinos-oklahoma-ban-dual-currency-geofencing-compliance-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-sweepstakes-casinos-oklahoma-ban-dual-currency-geofencing-compliance-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/us-sweepstakes-casinos-oklahoma-ban-dual-currency-geofencing-compliance-2026/index.md",
+      "relevanceScore": 11
+    },
+    {
+      "title": "Oklahoma tribes raise concerns over prediction markets like Kalshi",
+      "slug": "oklahoma-tribes-raise-concerns-over-prediction-markets-like-kalshi-2026",
+      "publishedAt": "2026-09-01T14:49:06Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "imageUrl": "https://cdcgaming.com/wp-content/uploads/2024/04/Choctaw-Casino-Oklahoma-2.jpg",
+      "url": "https://cryptocasinomedia.com/press-releases/oklahoma-tribes-raise-concerns-over-prediction-markets-like-kalshi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oklahoma-tribes-raise-concerns-over-prediction-markets-like-kalshi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oklahoma-tribes-raise-concerns-over-prediction-markets-like-kalshi-2026/index.md",
       "relevanceScore": 11
     },
     {
@@ -364,18 +376,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/oklahomas-first-1-million-dragon-link-by-aristocrat-gaming-now-live-at-choctaw-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/oklahomas-first-1-million-dragon-link-by-aristocrat-gaming-now-live-at-choctaw-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/oklahomas-first-1-million-dragon-link-by-aristocrat-gaming-now-live-at-choctaw-2026/index.md",
-      "relevanceScore": 11
-    },
-    {
-      "title": "Oklahoma: Winstar World Casino and Resort opens baccarat salon",
-      "slug": "oklahoma-winstar-world-casino-and-resort-opens-baccarat-salon-2026",
-      "publishedAt": "2026-03-19T18:11:09Z",
-      "category": "crypto-casinos",
-      "sourceName": "CDC Gaming",
-      "imageUrl": "https://cdcgaming.com/wp-content/uploads/2026/03/WS-26-March-BaccaratPhoto-1.png",
-      "url": "https://cryptocasinomedia.com/press-releases/oklahoma-winstar-world-casino-and-resort-opens-baccarat-salon-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oklahoma-winstar-world-casino-and-resort-opens-baccarat-salon-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/oklahoma-winstar-world-casino-and-resort-opens-baccarat-salon-2026/index.md",
       "relevanceScore": 11
     }
   ],

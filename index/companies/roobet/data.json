@@ -10,9 +10,9 @@
     "officialUrl": "https://roobet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 10,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 11,
   "corpusSharePct": 0.02,
   "primaryCategory": "payments",
   "dateRange": {
@@ -25,11 +25,11 @@
       "count": 4
     },
     {
-      "category": "sweepstakes",
-      "count": 2
+      "category": "sportsbook",
+      "count": 3
     },
     {
-      "category": "sportsbook",
+      "category": "sweepstakes",
       "count": 2
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 2
+      "count": 3
     },
     {
       "quarter": "2026-Q1",
@@ -77,11 +77,11 @@
   ],
   "topSources": [
     {
-      "source": "Roobet",
-      "count": 3
+      "source": "CryptoPotato",
+      "count": 4
     },
     {
-      "source": "CryptoPotato",
+      "source": "Roobet",
       "count": 3
     },
     {
@@ -100,11 +100,11 @@
   "faq": [
     {
       "question": "How frequently is Roobet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Roobet across its 65,037-article corpus (0.02% share), spanning 2020-05-21 through 2026-08-11."
+      "answer": "CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Roobet across its 68,312-article corpus (0.02% share), spanning 2020-05-21 through 2026-08-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Roobet?",
-      "answer": "Across indexed coverage, Roobet (Crypto Casino & Entertainment Platform) appears most heavily in payments (4), sweepstakes (2), sportsbook (2)."
+      "answer": "Across indexed coverage, Roobet (Crypto Casino & Entertainment Platform) appears most heavily in payments (4), sportsbook (3), sweepstakes (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Roobet?",
@@ -141,6 +141,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/index.md"
+    },
+    {
+      "title": "Roobet Launches Prediction Markets on May 6, The First Major Crypto Casino to Integrate the Format",
+      "slug": "roobet-launches-prediction-markets-on-may-6-the-first-major-crypto-casino-to-i-2026",
+      "publishedAt": "2026-05-07T05:17:10Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/roobet-launches-prediction-markets-on-may-6-the-first-major-crypto-casino-to-i-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/roobet-launches-prediction-markets-on-may-6-the-first-major-crypto-casino-to-i-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/roobet-launches-prediction-markets-on-may-6-the-first-major-crypto-casino-to-i-2026/index.md"
     },
     {
       "title": "155.io’s CCTV Game Hits the Fast Lane as Stake, Shuffle and Roobet Go Live with Real-World Traffic Gameplay",
@@ -211,43 +221,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-secures-european-uplift-via-roobet-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-secures-european-uplift-via-roobet-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-secures-european-uplift-via-roobet-2020/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "endorphina",
-      "name": "Endorphina",
-      "role": "Online Slot Software Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/endorphina/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "rollbit",
-      "name": "Rollbit",
-      "role": "Crypto Casino & Futures Platform",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/rollbit/"
-    },
-    {
-      "slug": "relax-gaming",
-      "name": "Relax Gaming",
-      "role": "iGaming Aggregator & Slot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
     }
   ]
 }

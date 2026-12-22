@@ -12,53 +12,53 @@
       "https://www.wikidata.org/wiki/Q113514756"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 373,
-  "corpusSharePct": 0.57,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 508,
+  "corpusSharePct": 0.74,
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2021-09-14",
-    "latest": "2026-11-24"
+    "latest": "2026-12-20"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 247
+      "count": 340
     },
     {
       "category": "regulation",
-      "count": 63
+      "count": 84
+    },
+    {
+      "category": "payments",
+      "count": 47
     },
     {
       "category": "crypto-casinos",
       "count": 30
     },
     {
-      "category": "payments",
-      "count": 27
-    },
-    {
       "category": "sweepstakes",
-      "count": 6
+      "count": 7
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 46
+      "count": 74
     },
     {
       "quarter": "2026-Q3",
-      "count": 110
+      "count": 137
     },
     {
       "quarter": "2026-Q2",
-      "count": 72
+      "count": 116
     },
     {
       "quarter": "2026-Q1",
-      "count": 84
+      "count": 120
     },
     {
       "quarter": "2025-Q4",
@@ -83,6 +83,10 @@
       "count": 123
     },
     {
+      "source": "CDC Gaming",
+      "count": 109
+    },
+    {
       "source": "Gambling Insider",
       "count": 61
     },
@@ -91,29 +95,155 @@
       "count": 42
     },
     {
-      "source": "iGaming Business",
-      "count": 36
-    },
-    {
-      "source": "Focus Gaming News",
-      "count": 32
+      "source": "CryptoPotato",
+      "count": 40
     }
   ],
   "faq": [
     {
       "question": "How frequently is Polymarket covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 373 unique news articles and press releases mentioning Polymarket across its 65,037-article corpus (0.57% share), spanning 2021-09-14 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 508 unique news articles and press releases mentioning Polymarket across its 68,312-article corpus (0.74% share), spanning 2021-09-14 through 2026-12-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Polymarket?",
-      "answer": "Across indexed coverage, Polymarket (Crypto Prediction Market) appears most heavily in sportsbook (247), regulation (63), crypto-casinos (30)."
+      "answer": "Across indexed coverage, Polymarket (Crypto Prediction Market) appears most heavily in sportsbook (340), regulation (84), payments (47)."
     },
     {
       "question": "What is the latest indexed announcement involving Polymarket?",
-      "answer": "The most recent indexed release (2026-11-24) is \"Polymarket Deepens Partnership With Chainlink as Official Oracle for High-Speed Up/Down Markets and Launches Gold and Silver Trading\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-20) is \"US soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster",
+      "slug": "us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026",
+      "publishedAt": "2026-12-20T19:25:21Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026/index.md"
+    },
+    {
+      "title": "Gemini often left Polymarket odds out of its explanations after changing election forecasts",
+      "slug": "gemini-often-left-polymarket-odds-out-of-its-explanations-after-changing-elect-2026",
+      "publishedAt": "2026-12-15T16:00:22Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/gemini-often-left-polymarket-odds-out-of-its-explanations-after-changing-elect-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gemini-often-left-polymarket-odds-out-of-its-explanations-after-changing-elect-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gemini-often-left-polymarket-odds-out-of-its-explanations-after-changing-elect-2026/index.md"
+    },
+    {
+      "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
+      "slug": "polymarket-launches-50000-pre-ipo-trading-competition-2026",
+      "publishedAt": "2026-12-15T05:59:16Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-launches-50000-pre-ipo-trading-competition-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-launches-50000-pre-ipo-trading-competition-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-launches-50000-pre-ipo-trading-competition-2026/index.md"
+    },
+    {
+      "title": "New York City Council grills prediction markets on advertising practices, threatens subpoenas",
+      "slug": "new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026",
+      "publishedAt": "2026-12-15T00:37:44Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/index.md"
+    },
+    {
+      "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
+      "slug": "polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faste-2026",
+      "publishedAt": "2026-12-14T19:44:59Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faste-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faste-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faste-2026/index.md"
+    },
+    {
+      "title": "Polymarket operators to pay $825,000 over alleged breach of Ontario advertising ban",
+      "slug": "polymarket-operators-to-pay-825000-over-alleged-breach-of-ontario-advertising-2026",
+      "publishedAt": "2026-12-13T20:52:13Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-operators-to-pay-825000-over-alleged-breach-of-ontario-advertising-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-operators-to-pay-825000-over-alleged-breach-of-ontario-advertising-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-operators-to-pay-825000-over-alleged-breach-of-ontario-advertising-2026/index.md"
+    },
+    {
+      "title": "Polymarket’s $1 billion funding round stalls amid concerns over Donald Trump Jr. link",
+      "slug": "polymarkets-1-billion-funding-round-stalls-amid-concerns-over-donald-trump-jr-2026",
+      "publishedAt": "2026-12-10T15:48:47Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarkets-1-billion-funding-round-stalls-amid-concerns-over-donald-trump-jr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarkets-1-billion-funding-round-stalls-amid-concerns-over-donald-trump-jr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarkets-1-billion-funding-round-stalls-amid-concerns-over-donald-trump-jr-2026/index.md"
+    },
+    {
+      "title": "Kalshi, Polymarket to face New York City lawmakers under oath",
+      "slug": "kalshi-polymarket-to-face-new-york-city-lawmakers-under-oath-2026",
+      "publishedAt": "2026-12-09T22:59:28Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-polymarket-to-face-new-york-city-lawmakers-under-oath-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-polymarket-to-face-new-york-city-lawmakers-under-oath-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-polymarket-to-face-new-york-city-lawmakers-under-oath-2026/index.md"
+    },
+    {
+      "title": "Polymarket files First Amendment lawsuit against Utah ahead of looming prediction market ban",
+      "slug": "polymarket-files-first-amendment-lawsuit-against-utah-ahead-of-looming-predict-2026",
+      "publishedAt": "2026-12-09T22:44:46Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-files-first-amendment-lawsuit-against-utah-ahead-of-looming-predict-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-files-first-amendment-lawsuit-against-utah-ahead-of-looming-predict-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-files-first-amendment-lawsuit-against-utah-ahead-of-looming-predict-2026/index.md"
+    },
+    {
+      "title": "Polymarket’s $1B Funding Round Stalls as Investors Weigh Kalshi and Political Risk: FT",
+      "slug": "polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026",
+      "publishedAt": "2026-12-09T14:35:24Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/index.md"
+    },
+    {
+      "title": "A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo",
+      "slug": "a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo-2026",
+      "publishedAt": "2026-12-07T19:30:16Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo-2026/index.md"
+    },
+    {
+      "title": "Connecticut state attorney general urges Yale to exit any gambling site investments",
+      "slug": "connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026",
+      "publishedAt": "2026-12-04T20:13:18Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/index.md"
+    },
+    {
+      "title": "State attorney general urges Yale to exit any gambling site investments",
+      "slug": "state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026",
+      "publishedAt": "2026-12-04T00:17:34Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/index.md"
+    },
     {
       "title": "Polymarket Deepens Partnership With Chainlink as Official Oracle for High-Speed Up/Down Markets and Launches Gold and Silver Trading",
       "slug": "polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026",
@@ -155,6 +285,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/16-polymarket-wallets-turn-20000-into-350000-before-jensen-huangs-shock-nvidia-2026/index.md"
     },
     {
+      "title": "Should Oregon get a cut of prediction market fees? Some lawmakers say yes",
+      "slug": "should-oregon-get-a-cut-of-prediction-market-fees-some-lawmakers-say-yes-2026",
+      "publishedAt": "2026-11-23T23:44:47Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/should-oregon-get-a-cut-of-prediction-market-fees-some-lawmakers-say-yes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/should-oregon-get-a-cut-of-prediction-market-fees-some-lawmakers-say-yes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/should-oregon-get-a-cut-of-prediction-market-fees-some-lawmakers-say-yes-2026/index.md"
+    },
+    {
       "title": "Jensen Huang’s NVIDIA comeback sparks $1 trillion rally and $12 million Polymarket frenzy",
       "slug": "jensen-huangs-nvidia-comeback-sparks-1-trillion-rally-and-12-million-polymarke-2026",
       "publishedAt": "2026-11-23T17:10:09Z",
@@ -173,218 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/jensen-huang-has-just-14-chance-of-nvidia-return-this-year-despite-trump-backi-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/jensen-huang-has-just-14-chance-of-nvidia-return-this-year-despite-trump-backi-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/jensen-huang-has-just-14-chance-of-nvidia-return-this-year-despite-trump-backi-2026/index.md"
-    },
-    {
-      "title": "Jensen Huang to Return as NVIDIA’s CEO? Prediction Market Odds Soar",
-      "slug": "jensen-huang-to-return-as-nvidias-ceo-prediction-market-odds-soar-2026",
-      "publishedAt": "2026-11-16T06:34:27Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/jensen-huang-to-return-as-nvidias-ceo-prediction-market-odds-soar-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jensen-huang-to-return-as-nvidias-ceo-prediction-market-odds-soar-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/jensen-huang-to-return-as-nvidias-ceo-prediction-market-odds-soar-2026/index.md"
-    },
-    {
-      "title": "Kalshi Cuts Ties With Donald Trump Jr. Amid Conflict of Interest Concerns Over Polymarket",
-      "slug": "kalshi-cuts-ties-with-donald-trump-jr-amid-conflict-of-interest-concerns-over-2026",
-      "publishedAt": "2026-11-13T19:44:43Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/kalshi-cuts-ties-with-donald-trump-jr-amid-conflict-of-interest-concerns-over-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-cuts-ties-with-donald-trump-jr-amid-conflict-of-interest-concerns-over-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-cuts-ties-with-donald-trump-jr-amid-conflict-of-interest-concerns-over-2026/index.md"
-    },
-    {
-      "title": "Louisiana secures restraining order against prediction markets companies",
-      "slug": "louisiana-secures-restraining-order-against-prediction-markets-companies-2026",
-      "publishedAt": "2026-11-13T16:53:06Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/louisiana-secures-restraining-order-against-prediction-markets-companies-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/louisiana-secures-restraining-order-against-prediction-markets-companies-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/louisiana-secures-restraining-order-against-prediction-markets-companies-2026/index.md"
-    },
-    {
-      "title": "Donald Trump Jr ends advisory role with Kalshi after VC firm doubles down on Polymarket",
-      "slug": "donald-trump-jr-ends-advisory-role-with-kalshi-after-vc-firm-doubles-down-on-p-2026",
-      "publishedAt": "2026-11-13T13:44:26Z",
-      "category": "sportsbook",
-      "sourceName": "iGaming Business",
-      "url": "https://cryptocasinomedia.com/press-releases/donald-trump-jr-ends-advisory-role-with-kalshi-after-vc-firm-doubles-down-on-p-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/donald-trump-jr-ends-advisory-role-with-kalshi-after-vc-firm-doubles-down-on-p-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/donald-trump-jr-ends-advisory-role-with-kalshi-after-vc-firm-doubles-down-on-p-2026/index.md"
-    },
-    {
-      "title": "Polymarket Lays Off Employees and Ends Contractor Deals, Denies Reports of 30% Workforce Cuts",
-      "slug": "polymarket-lays-off-employees-and-ends-contractor-deals-denies-reports-of-30-w-2026",
-      "publishedAt": "2026-11-12T20:20:15Z",
-      "category": "crypto-casinos",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-lays-off-employees-and-ends-contractor-deals-denies-reports-of-30-w-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-lays-off-employees-and-ends-contractor-deals-denies-reports-of-30-w-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-lays-off-employees-and-ends-contractor-deals-denies-reports-of-30-w-2026/index.md"
-    },
-    {
-      "title": "Polymarket confirms layoffs in company restructuring",
-      "slug": "polymarket-confirms-layoffs-in-company-restructuring-2026",
-      "publishedAt": "2026-11-12T16:36:12Z",
-      "category": "crypto-casinos",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-confirms-layoffs-in-company-restructuring-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-confirms-layoffs-in-company-restructuring-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-confirms-layoffs-in-company-restructuring-2026/index.md"
-    },
-    {
-      "title": "Is a Polymarket IPO on the horizon? Fresh restructuring may suggest so",
-      "slug": "is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026",
-      "publishedAt": "2026-11-12T14:09:53Z",
-      "category": "crypto-casinos",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026/index.md"
-    },
-    {
-      "title": "The Gambling Wire: Polymarket Confirms Job Cuts as Texas Targets Prediction Markets",
-      "slug": "the-gambling-wire-polymarket-confirms-job-cuts-as-texas-targets-prediction-mar-2026",
-      "publishedAt": "2026-11-12T11:05:25Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-confirms-job-cuts-as-texas-targets-prediction-mar-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-confirms-job-cuts-as-texas-targets-prediction-mar-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-confirms-job-cuts-as-texas-targets-prediction-mar-2026/index.md"
-    },
-    {
-      "title": "Blask Report: Kalshi Ends Polymarket’s 29-Month Search Dominance, but Lead Proves Fragile",
-      "slug": "blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026",
-      "publishedAt": "2026-11-10T17:35:50Z",
-      "category": "crypto-casinos",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/blask-report-kalshi-ends-polymarkets-29-month-search-dominance-but-lead-proves-2026/index.md"
-    },
-    {
-      "title": "Polymarket and Robinhood sue Missouri over sports contracts",
-      "slug": "polymarket-and-robinhood-sue-missouri-over-sports-contracts-2026",
-      "publishedAt": "2026-11-10T16:55:30Z",
-      "category": "sportsbook",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-and-robinhood-sue-missouri-over-sports-contracts-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-and-robinhood-sue-missouri-over-sports-contracts-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-and-robinhood-sue-missouri-over-sports-contracts-2026/index.md"
-    },
-    {
-      "title": "The Gambling Wire: Missouri Prediction Market Fight Escalates With Robinhood, Polymarket Suits",
-      "slug": "the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026",
-      "publishedAt": "2026-11-10T10:54:41Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/index.md"
-    },
-    {
-      "title": "Coachella 2027 Lineup Leaks: Polymarket Odds Reveal the Top 3 Favorites",
-      "slug": "coachella-2027-lineup-leaks-polymarket-odds-reveal-the-top-3-favorites-2026",
-      "publishedAt": "2026-11-10T08:25:44Z",
-      "category": "sportsbook",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/coachella-2027-lineup-leaks-polymarket-odds-reveal-the-top-3-favorites-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coachella-2027-lineup-leaks-polymarket-odds-reveal-the-top-3-favorites-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/coachella-2027-lineup-leaks-polymarket-odds-reveal-the-top-3-favorites-2026/index.md"
-    },
-    {
-      "title": "Polygon Eyes Hard Fork to Recover 70.49 Million POL Stolen in Polymarket and Binance Hacks",
-      "slug": "polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026",
-      "publishedAt": "2026-11-05T19:38:34Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026/index.md"
-    },
-    {
-      "title": "Polymarket Integrates SX Bet Liquidity Pools to Expand On-Chain Sports Betting and Election Markets",
-      "slug": "polymarket-integrates-sx-bet-liquidity-pools-to-expand-on-chain-sports-betting-and-electio-2026",
-      "publishedAt": "2026-11-02T20:00:24Z",
-      "category": "sportsbook",
-      "sourceName": "Business Wire / Polymarket Newsroom",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-integrates-sx-bet-liquidity-pools-to-expand-on-chain-sports-betting-and-electio-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-integrates-sx-bet-liquidity-pools-to-expand-on-chain-sports-betting-and-electio-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-integrates-sx-bet-liquidity-pools-to-expand-on-chain-sports-betting-and-electio-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 141,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 31,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "crypto-com",
-      "name": "Crypto.com",
-      "role": "Crypto Exchange, Payments & Sports Event Markets",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "sportradar",
-      "name": "Sportradar",
-      "role": "Sports Data & Betting Integrity Provider",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
-    },
-    {
-      "slug": "genius-sports",
-      "name": "Genius Sports",
-      "role": "Official Sports Data & Betting Technology",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
     }
   ]
 }

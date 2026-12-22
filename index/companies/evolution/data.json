@@ -12,14 +12,14 @@
       "https://www.wikidata.org/wiki/Q28740748"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 200,
-  "corpusSharePct": 0.31,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 201,
+  "corpusSharePct": 0.29,
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2014-02-10",
-    "latest": "2026-11-19"
+    "latest": "2026-12-11"
   },
   "categoryBreakdown": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "category": "regulation",
-      "count": 65
+      "count": 66
     },
     {
       "category": "sportsbook",
@@ -46,7 +46,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 6
+      "count": 7
     },
     {
       "quarter": "2026-Q3",
@@ -102,18 +102,28 @@
   "faq": [
     {
       "question": "How frequently is Evolution covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Evolution across its 65,037-article corpus (0.31% share), spanning 2014-02-10 through 2026-11-19."
+      "answer": "CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning Evolution across its 68,312-article corpus (0.29% share), spanning 2014-02-10 through 2026-12-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Evolution?",
-      "answer": "Across indexed coverage, Evolution (Live Casino & iGaming B2B Supplier) appears most heavily in crypto-casinos (74), regulation (65), sportsbook (47)."
+      "answer": "Across indexed coverage, Evolution (Live Casino & iGaming B2B Supplier) appears most heavily in crypto-casinos (74), regulation (66), sportsbook (47)."
     },
     {
       "question": "What is the latest indexed announcement involving Evolution?",
-      "answer": "The most recent indexed release (2026-11-19) is \"Evolution settles with Calcagni & Kanefsky, leaving Black Cube alone in New Jersey case\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-11) is \"Focus on IGT: IGT ADVANTAGE X sets a new and improved trend in casino management systems\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Focus on IGT: IGT ADVANTAGE X sets a new and improved trend in casino management systems",
+      "slug": "focus-on-igt-igt-advantage-x-sets-a-new-and-improved-trend-in-casino-managemen-2026",
+      "publishedAt": "2026-12-11T13:00:51Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-igt-igt-advantage-x-sets-a-new-and-improved-trend-in-casino-managemen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-igt-igt-advantage-x-sets-a-new-and-improved-trend-in-casino-managemen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-igt-igt-advantage-x-sets-a-new-and-improved-trend-in-casino-managemen-2026/index.md"
+    },
     {
       "title": "Evolution settles with Calcagni & Kanefsky, leaving Black Cube alone in New Jersey case",
       "slug": "evolution-settles-with-calcagni-kanefsky-leaving-black-cube-alone-in-new-jerse-2026",
@@ -303,88 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/alex-leese-pronet-gaming-the-asian-market-will-become-increasingly-personalise-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/alex-leese-pronet-gaming-the-asian-market-will-become-increasingly-personalise-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/alex-leese-pronet-gaming-the-asian-market-will-become-increasingly-personalise-2026/index.md"
-    },
-    {
-      "title": "SOFTSWISS Close-Up: Valentina Bagniya",
-      "slug": "softswiss-close-up-valentina-bagniya-2026",
-      "publishedAt": "2026-08-06T11:15:55Z",
-      "category": "crypto-casinos",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-valentina-bagniya-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-valentina-bagniya-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/softswiss-close-up-valentina-bagniya-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "netent",
-      "name": "NetEnt",
-      "role": "Online Casino Slot & Table Game Studio",
-      "coMentions": 16,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "rush-street-interactive",
-      "name": "Rush Street Interactive",
-      "role": "US & LatAm Online Casino Operator (BetRivers)",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
-    },
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
-    },
-    {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
     }
   ]
 }

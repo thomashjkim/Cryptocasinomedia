@@ -12,23 +12,23 @@
       "https://www.wikidata.org/wiki/Q106957369"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 114,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 120,
   "corpusSharePct": 0.18,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2019-08-17",
-    "latest": "2026-11-24"
+    "latest": "2026-12-04"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 80
+      "count": 85
     },
     {
       "category": "sportsbook",
-      "count": 21
+      "count": 22
     },
     {
       "category": "crypto-casinos",
@@ -42,19 +42,23 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 43
+      "count": 44
     },
     {
       "quarter": "2026-Q3",
-      "count": 15
+      "count": 16
     },
     {
       "quarter": "2026-Q2",
-      "count": 3
+      "count": 5
     },
     {
       "quarter": "2026-Q1",
-      "count": 2
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
     },
     {
       "quarter": "2024-Q3",
@@ -67,27 +71,23 @@
     {
       "quarter": "2023-Q4",
       "count": 1
-    },
-    {
-      "quarter": "2023-Q2",
-      "count": 1
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 43
+      "count": 45
     },
     {
       "source": "PR Newswire",
       "count": 28
     },
     {
-      "source": "DailyCoin",
-      "count": 15
+      "source": "CryptoSlate",
+      "count": 19
     },
     {
-      "source": "CryptoSlate",
+      "source": "DailyCoin",
       "count": 15
     },
     {
@@ -98,18 +98,28 @@
   "faq": [
     {
       "question": "How frequently is Bybit covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 114 unique news articles and press releases mentioning Bybit across its 65,037-article corpus (0.18% share), spanning 2019-08-17 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 120 unique news articles and press releases mentioning Bybit across its 68,312-article corpus (0.18% share), spanning 2019-08-17 through 2026-12-04."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bybit?",
-      "answer": "Across indexed coverage, Bybit (Global Crypto Derivatives & Spot Exchange) appears most heavily in payments (80), sportsbook (21), crypto-casinos (9)."
+      "answer": "Across indexed coverage, Bybit (Global Crypto Derivatives & Spot Exchange) appears most heavily in payments (85), sportsbook (22), crypto-casinos (9)."
     },
     {
       "question": "What is the latest indexed announcement involving Bybit?",
-      "answer": "The most recent indexed release (2026-11-24) is \"Bybit Introduces TradFi Earn, Unifying Access to Global ETFs and RWA\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-04) is \"Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think",
+      "slug": "bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-2026",
+      "publishedAt": "2026-12-04T12:20:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-2026/index.md"
+    },
     {
       "title": "Bybit Introduces TradFi Earn, Unifying Access to Global ETFs and RWA",
       "slug": "bybit-introduces-tradfi-earn-unifying-access-to-global-etfs-and-rwa-2026",
@@ -299,88 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-coll-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-coll-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-coll-2026/index.md"
-    },
-    {
-      "title": "Bybit Celebrates Eight Years of Building the New Financial Platform",
-      "slug": "bybit-celebrates-eight-years-of-building-the-new-financial-platform-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/bybit-celebrates-eight-years-of-building-the-new-financial-platform-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-celebrates-eight-years-of-building-the-new-financial-platform-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-celebrates-eight-years-of-building-the-new-financial-platform-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "okx",
-      "name": "OKX",
-      "role": "Global Crypto Exchange & Web3 Wallet",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
     }
   ]
 }

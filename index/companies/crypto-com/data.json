@@ -12,23 +12,23 @@
       "https://www.wikidata.org/wiki/Q65079430"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 111,
-  "corpusSharePct": 0.17,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 127,
+  "corpusSharePct": 0.19,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2020-06-17",
-    "latest": "2026-11-24"
+    "latest": "2026-12-11"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 57
+      "count": 64
     },
     {
       "category": "sportsbook",
-      "count": 53
+      "count": 62
     },
     {
       "category": "sweepstakes",
@@ -38,19 +38,19 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 4
+      "count": 10
     },
     {
       "quarter": "2026-Q3",
-      "count": 15
+      "count": 18
     },
     {
       "quarter": "2026-Q2",
-      "count": 3
+      "count": 6
     },
     {
       "quarter": "2026-Q1",
-      "count": 7
+      "count": 11
     },
     {
       "quarter": "2025-Q4",
@@ -72,7 +72,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 35
+      "count": 38
     },
     {
       "source": "CryptoSlate",
@@ -83,29 +83,79 @@
       "count": 20
     },
     {
-      "source": "Gambling Insider",
-      "count": 9
+      "source": "CDC Gaming",
+      "count": 14
     },
     {
-      "source": "ZyCrypto",
-      "count": 8
+      "source": "Gambling Insider",
+      "count": 9
     }
   ],
   "faq": [
     {
       "question": "How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 111 unique news articles and press releases mentioning Crypto.com across its 65,037-article corpus (0.17% share), spanning 2020-06-17 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 127 unique news articles and press releases mentioning Crypto.com across its 68,312-article corpus (0.19% share), spanning 2020-06-17 through 2026-12-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Crypto.com?",
-      "answer": "Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in payments (57), sportsbook (53), sweepstakes (1)."
+      "answer": "Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in payments (64), sportsbook (62), sweepstakes (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Crypto.com?",
-      "answer": "The most recent indexed release (2026-11-24) is \"SignalMarkets Announces Signal Summit 2026: Watch Election Night Move Markets\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-11) is \"NCLGS urges U.S. Supreme Court review of Crypto.com’s case against Nevada\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "NCLGS urges U.S. Supreme Court review of Crypto.com’s case against Nevada",
+      "slug": "nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026",
+      "publishedAt": "2026-12-11T14:34:10Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026/index.md"
+    },
+    {
+      "title": "Underdog, OG.com sue California to head off prediction markets crackdown",
+      "slug": "underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026",
+      "publishedAt": "2026-12-08T23:20:02Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/index.md"
+    },
+    {
+      "title": "Nevada gaming regulators ask U.S. Supreme Court to grant review in Crypto.com case",
+      "slug": "nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026",
+      "publishedAt": "2026-12-08T02:24:13Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/index.md"
+    },
+    {
+      "title": "Connecticut state attorney general urges Yale to exit any gambling site investments",
+      "slug": "connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026",
+      "publishedAt": "2026-12-04T20:13:18Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/index.md"
+    },
+    {
+      "title": "State attorney general urges Yale to exit any gambling site investments",
+      "slug": "state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026",
+      "publishedAt": "2026-12-04T00:17:34Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/index.md"
+    },
     {
       "title": "SignalMarkets Announces Signal Summit 2026: Watch Election Night Move Markets",
       "slug": "signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026",
@@ -115,6 +165,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/index.md"
+    },
+    {
+      "title": "NCAI seeks tribal support for Supreme Court brief in Crypto.com dispute",
+      "slug": "ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026",
+      "publishedAt": "2026-11-23T23:39:49Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026/index.md"
     },
     {
       "title": "The Gambling Wire: Missouri Prediction Market Fight Escalates With Robinhood, Polymarket Suits",
@@ -155,6 +215,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/index.md"
+    },
+    {
+      "title": "Missouri attorney general orders prediction markets to halt sports betting activity",
+      "slug": "missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026",
+      "publishedAt": "2026-09-18T17:44:05Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026/index.md"
     },
     {
       "title": "Crypto.com Gets Green Light to Bring Single-Stock Futures to the US",
@@ -207,6 +277,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptocom-launches-247-tokenized-us-stock-trading-for-retail-investors-2026/index.md"
     },
     {
+      "title": "DraftKings self-certifies parlays for in-house prediction exchange DKeX",
+      "slug": "draftkings-self-certifies-parlays-for-in-house-prediction-exchange-dkex-2026",
+      "publishedAt": "2026-08-11T18:10:18Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-self-certifies-parlays-for-in-house-prediction-exchange-dkex-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-self-certifies-parlays-for-in-house-prediction-exchange-dkex-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-self-certifies-parlays-for-in-house-prediction-exchange-dkex-2026/index.md"
+    },
+    {
       "title": "Trump Media Drops Plans for Crypto.com Prediction Markets on Truth Social",
       "slug": "trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026",
       "publishedAt": "2026-08-10T13:24:04Z",
@@ -225,158 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/trump-medias-64-billion-crypto-venture-canceled-amid-escalating-trump-ethics-c-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/trump-medias-64-billion-crypto-venture-canceled-amid-escalating-trump-ethics-c-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/trump-medias-64-billion-crypto-venture-canceled-amid-escalating-trump-ethics-c-2026/index.md"
-    },
-    {
-      "title": "CRO Plunges to 3-Year Low as Trump Media Cancels 2 Major Crypto.com Deals",
-      "slug": "cro-plunges-to-3-year-low-as-trump-media-cancels-2-major-cryptocom-deals-2026",
-      "publishedAt": "2026-08-08T05:33:07Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/cro-plunges-to-3-year-low-as-trump-media-cancels-2-major-cryptocom-deals-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cro-plunges-to-3-year-low-as-trump-media-cancels-2-major-cryptocom-deals-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cro-plunges-to-3-year-low-as-trump-media-cancels-2-major-cryptocom-deals-2026/index.md"
-    },
-    {
-      "title": "Emirates Launches Crypto.com Pay for Flight Bookings in UAE",
-      "slug": "emirates-launches-cryptocom-pay-for-flight-bookings-in-uae-2026",
-      "publishedAt": "2026-07-29T07:15:00Z",
-      "category": "payments",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/emirates-launches-cryptocom-pay-for-flight-bookings-in-uae-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/emirates-launches-cryptocom-pay-for-flight-bookings-in-uae-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/emirates-launches-cryptocom-pay-for-flight-bookings-in-uae-2026/index.md"
-    },
-    {
-      "title": "Crypto.com’s OG sues Washington state after Kalshi injunction",
-      "slug": "cryptocoms-og-sues-washington-state-after-kalshi-injunction-2026",
-      "publishedAt": "2026-07-24T07:38:13Z",
-      "category": "sportsbook",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-state-after-kalshi-injunction-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-state-after-kalshi-injunction-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-state-after-kalshi-injunction-2026/index.md"
-    },
-    {
-      "title": "Crypto.com’s OG Sues Washington After Kalshi Injunction",
-      "slug": "cryptocoms-og-sues-washington-after-kalshi-injunction-2026",
-      "publishedAt": "2026-07-23T12:48:32Z",
-      "category": "payments",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-after-kalshi-injunction-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-after-kalshi-injunction-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptocoms-og-sues-washington-after-kalshi-injunction-2026/index.md"
-    },
-    {
-      "title": "CME CEO Calls Some Sports Prediction Markets ‘Gambling’ as Exchange Expands Sports Contracts",
-      "slug": "cme-ceo-calls-some-sports-prediction-markets-gambling-as-exchange-expands-spor-2026",
-      "publishedAt": "2026-07-23T08:36:59Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/cme-ceo-calls-some-sports-prediction-markets-gambling-as-exchange-expands-spor-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cme-ceo-calls-some-sports-prediction-markets-gambling-as-exchange-expands-spor-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cme-ceo-calls-some-sports-prediction-markets-gambling-as-exchange-expands-spor-2026/index.md"
-    },
-    {
-      "title": "Former CFTC Chair Nominee Brian Quintenz Joins Coalition for Prediction Markets",
-      "slug": "former-cftc-chair-nominee-brian-quintenz-joins-coalition-for-prediction-market-2026",
-      "publishedAt": "2026-07-09T09:17:26Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/former-cftc-chair-nominee-brian-quintenz-joins-coalition-for-prediction-market-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-cftc-chair-nominee-brian-quintenz-joins-coalition-for-prediction-market-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/former-cftc-chair-nominee-brian-quintenz-joins-coalition-for-prediction-market-2026/index.md"
-    },
-    {
-      "title": "Prediction Market Firms: Casino Lobby and States Working Together to Shut Us Down",
-      "slug": "prediction-market-firms-casino-lobby-and-states-working-together-to-shut-us-do-2026",
-      "publishedAt": "2026-07-02T13:10:26Z",
-      "category": "sportsbook",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/prediction-market-firms-casino-lobby-and-states-working-together-to-shut-us-do-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-firms-casino-lobby-and-states-working-together-to-shut-us-do-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-firms-casino-lobby-and-states-working-together-to-shut-us-do-2026/index.md"
-    },
-    {
-      "title": "Kentucky: Coalition sues to block state’s new 14.25% prediction markets tax",
-      "slug": "kentucky-coalition-sues-to-block-states-new-1425-prediction-markets-tax-2026",
-      "publishedAt": "2026-06-15T14:49:55Z",
-      "category": "payments",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/kentucky-coalition-sues-to-block-states-new-1425-prediction-markets-tax-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kentucky-coalition-sues-to-block-states-new-1425-prediction-markets-tax-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kentucky-coalition-sues-to-block-states-new-1425-prediction-markets-tax-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 19,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "underdog-fantasy",
-      "name": "Underdog",
-      "role": "US Fantasy Sports & Sportsbook Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/underdog-fantasy/"
     }
   ]
 }

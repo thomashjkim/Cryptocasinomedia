@@ -12,19 +12,19 @@
       "https://www.wikidata.org/wiki/Q18150606"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 442,
-  "corpusSharePct": 0.68,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 484,
+  "corpusSharePct": 0.71,
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2015-04-06",
-    "latest": "2026-11-24"
+    "latest": "2026-12-20"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 437
+      "count": 479
     },
     {
       "category": "sweepstakes",
@@ -38,19 +38,19 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 23
+      "count": 32
     },
     {
       "quarter": "2026-Q3",
-      "count": 54
+      "count": 66
     },
     {
       "quarter": "2026-Q2",
-      "count": 42
+      "count": 51
     },
     {
       "quarter": "2026-Q1",
-      "count": 64
+      "count": 76
     },
     {
       "quarter": "2025-Q4",
@@ -79,12 +79,12 @@
       "count": 95
     },
     {
-      "source": "Gambling Insider",
-      "count": 88
+      "source": "CDC Gaming",
+      "count": 94
     },
     {
-      "source": "CDC Gaming",
-      "count": 53
+      "source": "Gambling Insider",
+      "count": 88
     },
     {
       "source": "iGaming Business",
@@ -94,18 +94,28 @@
   "faq": [
     {
       "question": "How frequently is DraftKings covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 442 unique news articles and press releases mentioning DraftKings across its 65,037-article corpus (0.68% share), spanning 2015-04-06 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 484 unique news articles and press releases mentioning DraftKings across its 68,312-article corpus (0.71% share), spanning 2015-04-06 through 2026-12-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with DraftKings?",
-      "answer": "Across indexed coverage, DraftKings (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (437), sweepstakes (4), regulation (1)."
+      "answer": "Across indexed coverage, DraftKings (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (479), sweepstakes (4), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving DraftKings?",
-      "answer": "The most recent indexed release (2026-11-24) is \"BUTLER NATIONAL CORPORATION'S BOOT HILL CASINO & RESORT EXTENDS SPORTS WAGERING AGREEMENT WITH KANSAS LOTTERY AND DRAFTKINGS\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-20) is \"DraftKings, FanDuel may rethink prediction market spending in January, analysts say\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "DraftKings, FanDuel may rethink prediction market spending in January, analysts say",
+      "slug": "draftkings-fanduel-may-rethink-prediction-market-spending-in-january-analysts-2026",
+      "publishedAt": "2026-12-20T20:04:38Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-fanduel-may-rethink-prediction-market-spending-in-january-analysts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-fanduel-may-rethink-prediction-market-spending-in-january-analysts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-fanduel-may-rethink-prediction-market-spending-in-january-analysts-2026/index.md"
+    },
     {
       "title": "BUTLER NATIONAL CORPORATION'S BOOT HILL CASINO & RESORT EXTENDS SPORTS WAGERING AGREEMENT WITH KANSAS LOTTERY AND DRAFTKINGS",
       "slug": "butler-national-corporations-boot-hill-casino-resort-extends-sports-wagering-agr-2026",
@@ -127,6 +137,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-double-down-interactive-prediction-markets-draftkings-brights-2026/index.md"
     },
     {
+      "title": "DraftKings predictions can reach $15 billion in 2027 taker volume, analyst says",
+      "slug": "draftkings-predictions-can-reach-15-billion-in-2027-taker-volume-analyst-says-2026",
+      "publishedAt": "2026-11-16T00:38:41Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-predictions-can-reach-15-billion-in-2027-taker-volume-analyst-says-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-predictions-can-reach-15-billion-in-2027-taker-volume-analyst-says-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-predictions-can-reach-15-billion-in-2027-taker-volume-analyst-says-2026/index.md"
+    },
+    {
       "title": "DraftKings’ $1 Billion Predictions Bet Faces a Customer Profitability Test",
       "slug": "draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026",
       "publishedAt": "2026-11-10T20:31:29Z",
@@ -135,6 +155,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-1-billion-predictions-bet-faces-a-customer-profitability-test-2026/index.md"
+    },
+    {
+      "title": "DraftKings and other betting sites urge parents to talk to kids about gambling, but disavow role in increase in teen wagering",
+      "slug": "draftkings-and-other-betting-sites-urge-parents-to-talk-to-kids-about-gambling-2026",
+      "publishedAt": "2026-11-10T20:24:08Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-and-other-betting-sites-urge-parents-to-talk-to-kids-about-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-and-other-betting-sites-urge-parents-to-talk-to-kids-about-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-and-other-betting-sites-urge-parents-to-talk-to-kids-about-gambling-2026/index.md"
+    },
+    {
+      "title": "Wall Street sours on DraftKings amid prediction markets spending",
+      "slug": "wall-street-sours-on-draftkings-amid-prediction-markets-spending-2026",
+      "publishedAt": "2026-11-09T20:40:49Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-sours-on-draftkings-amid-prediction-markets-spending-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-sours-on-draftkings-amid-prediction-markets-spending-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-sours-on-draftkings-amid-prediction-markets-spending-2026/index.md"
     },
     {
       "title": "Wall Street Bets: DraftKings, Genius Sports, Wynn Resorts",
@@ -155,6 +195,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/draftkings-robins-optimistic-on-predictions-outlook-but-shares-sink-on-q3-earn-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-robins-optimistic-on-predictions-outlook-but-shares-sink-on-q3-earn-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-robins-optimistic-on-predictions-outlook-but-shares-sink-on-q3-earn-2026/index.md"
+    },
+    {
+      "title": "DraftKings’ Robins cites strong performances across all segments as revenue increases in third quarter",
+      "slug": "draftkings-robins-cites-strong-performances-across-all-segments-as-revenue-inc-2026",
+      "publishedAt": "2026-11-06T16:10:47Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-robins-cites-strong-performances-across-all-segments-as-revenue-inc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-robins-cites-strong-performances-across-all-segments-as-revenue-inc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-robins-cites-strong-performances-across-all-segments-as-revenue-inc-2026/index.md"
     },
     {
       "title": "DraftKings CEO Defends $1B Prediction Markets Bet Despite Supreme Court Risk",
@@ -195,6 +245,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/index.md"
+    },
+    {
+      "title": "Fanatics to shutter predictions in Utah",
+      "slug": "fanatics-to-shutter-predictions-in-utah-2026",
+      "publishedAt": "2026-11-01T15:29:27Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/fanatics-to-shutter-predictions-in-utah-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fanatics-to-shutter-predictions-in-utah-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fanatics-to-shutter-predictions-in-utah-2026/index.md"
     },
     {
       "title": "Louisiana lawsuit targets FanDuel and DraftKings betting apps",
@@ -245,138 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/louisiana-grants-draftkings-a-4-month-licence-extension-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/louisiana-grants-draftkings-a-4-month-licence-extension-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/louisiana-grants-draftkings-a-4-month-licence-extension-2026/index.md"
-    },
-    {
-      "title": "The Gambling Wire: Louisiana Delays DraftKings License Renewal as Polymarket Trading Raises Questions",
-      "slug": "the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026",
-      "publishedAt": "2026-10-16T10:04:21Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-delays-draftkings-license-renewal-as-polymarket-tr-2026/index.md"
-    },
-    {
-      "title": "DraftKings gets conditional Louisiana licence extension through Feb 19",
-      "slug": "draftkings-gets-conditional-louisiana-licence-extension-through-feb-19-2026",
-      "publishedAt": "2026-10-16T08:11:24Z",
-      "category": "sportsbook",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/draftkings-gets-conditional-louisiana-licence-extension-through-feb-19-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-gets-conditional-louisiana-licence-extension-through-feb-19-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-gets-conditional-louisiana-licence-extension-through-feb-19-2026/index.md"
-    },
-    {
-      "title": "Louisiana regulators delay DraftKings license renewal over AI concerns",
-      "slug": "louisiana-regulators-delay-draftkings-license-renewal-over-ai-concerns-2026",
-      "publishedAt": "2026-10-16T00:10:25Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/louisiana-regulators-delay-draftkings-license-renewal-over-ai-concerns-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/louisiana-regulators-delay-draftkings-license-renewal-over-ai-concerns-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/louisiana-regulators-delay-draftkings-license-renewal-over-ai-concerns-2026/index.md"
-    },
-    {
-      "title": "The Gambling Wire: FTC Eyes Sportsbooks as Kalshi Tribal Deal Faces Dispute",
-      "slug": "the-gambling-wire-ftc-eyes-sportsbooks-as-kalshi-tribal-deal-faces-dispute-2026",
-      "publishedAt": "2026-10-14T10:31:20Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-ftc-eyes-sportsbooks-as-kalshi-tribal-deal-faces-dispute-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-ftc-eyes-sportsbooks-as-kalshi-tribal-deal-faces-dispute-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-ftc-eyes-sportsbooks-as-kalshi-tribal-deal-faces-dispute-2026/index.md"
-    },
-    {
-      "title": "Prediction market roundup: NFL files amicus brief with Supreme Court",
-      "slug": "prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026",
-      "publishedAt": "2026-10-09T20:53:05Z",
-      "category": "sportsbook",
-      "sourceName": "iGaming Business",
-      "url": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/prediction-market-roundup-nfl-files-amicus-brief-with-supreme-court-2026/index.md"
-    },
-    {
-      "title": "The Gambling Wire: NFL Urges Supreme Court to Review Kalshi Case; Seminole Tribe Sues DraftKings",
-      "slug": "the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026",
-      "publishedAt": "2026-10-09T11:56:02Z",
-      "category": "sportsbook",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 100,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 19,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 13,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "genius-sports",
-      "name": "Genius Sports",
-      "role": "Official Sports Data & Betting Technology",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "penn-entertainment",
-      "name": "PENN Entertainment",
-      "role": "US Sportsbook & Casino Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/penn-entertainment/"
     }
   ]
 }

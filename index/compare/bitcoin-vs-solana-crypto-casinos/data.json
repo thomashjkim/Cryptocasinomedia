@@ -5,7 +5,7 @@
   "slug": "bitcoin-vs-solana-crypto-casinos",
   "title": "Bitcoin (BTC) vs Solana (SOL) for Crypto Casino Settlement (2026)",
   "category": "Crypto Payments",
-  "dateModified": "2026-12-21",
+  "dateModified": "2026-12-22",
   "answerCapsule": "Bitcoin (BTC) remains the #1 high-roller store-of-value deposit asset across crypto casinos, supported by 100% of operators, though base-layer confirmation takes 10–30 minutes unless routed via Lightning. Solana (SOL) delivers sub-second finality and sub-cent transaction fees ($0.0005), making it the fastest-growing rail for high-frequency retail deposits and micro-withdrawals.",
   "entities": [
     "Bitcoin (BTC)",
@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Bitcoin (BTC)": "9,771 articles tracked",
-      "Solana (SOL)": "785 articles tracked"
+      "Bitcoin (BTC)": "10,503 articles tracked",
+      "Solana (SOL)": "847 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "bitcoin",
-      "mentionCount": 9771,
+      "mentionCount": 10503,
       "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
     },
     "entityB": {
       "slug": "solana",
-      "mentionCount": 785,
+      "mentionCount": 847,
       "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=bitcoin&b=solana"

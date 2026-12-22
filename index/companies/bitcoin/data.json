@@ -12,23 +12,23 @@
       "https://www.wikidata.org/wiki/Q131723"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 9771,
-  "corpusSharePct": 15.02,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 10503,
+  "corpusSharePct": 15.38,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2014-06-11",
-    "latest": "2026-12-17"
+    "latest": "2026-12-22"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 8336
+      "count": 8952
     },
     {
       "category": "sportsbook",
-      "count": 1406
+      "count": 1522
     },
     {
       "category": "crypto-casinos",
@@ -46,19 +46,23 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 921
+      "count": 1001
     },
     {
       "quarter": "2026-Q3",
-      "count": 1008
+      "count": 1099
     },
     {
       "quarter": "2026-Q2",
-      "count": 166
+      "count": 410
     },
     {
       "quarter": "2026-Q1",
-      "count": 277
+      "count": 562
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 32
     },
     {
       "quarter": "2025-Q3",
@@ -71,24 +75,20 @@
     {
       "quarter": "2024-Q3",
       "count": 459
-    },
-    {
-      "quarter": "2024-Q2",
-      "count": 24
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 6590
+      "count": 7001
     },
     {
       "source": "CryptoSlate",
-      "count": 1979
+      "count": 2271
     },
     {
       "source": "ZyCrypto",
-      "count": 937
+      "count": 965
     },
     {
       "source": "DailyCoin",
@@ -102,18 +102,208 @@
   "faq": [
     {
       "question": "How frequently is Bitcoin (BTC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 9,771 unique news articles and press releases mentioning Bitcoin (BTC) across its 65,037-article corpus (15.02% share), spanning 2014-06-11 through 2026-12-17."
+      "answer": "CryptoCasinoMedia tracks 10,503 unique news articles and press releases mentioning Bitcoin (BTC) across its 68,312-article corpus (15.38% share), spanning 2014-06-11 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bitcoin (BTC)?",
-      "answer": "Across indexed coverage, Bitcoin (BTC) (Primary Crypto Casino Settlement Asset) appears most heavily in payments (8,336), sportsbook (1,406), crypto-casinos (18)."
+      "answer": "Across indexed coverage, Bitcoin (BTC) (Primary Crypto Casino Settlement Asset) appears most heavily in payments (8,952), sportsbook (1,522), crypto-casinos (18)."
     },
     {
       "question": "What is the latest indexed announcement involving Bitcoin (BTC)?",
-      "answer": "The most recent indexed release (2026-12-17) is \"Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-22) is \"Bitcoin’s lending market faces a $319 million liquidation cliff\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Bitcoin’s lending market faces a $319 million liquidation cliff",
+      "slug": "bitcoins-lending-market-faces-a-319-million-liquidation-cliff-2026",
+      "publishedAt": "2026-12-22T13:30:34Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-lending-market-faces-a-319-million-liquidation-cliff-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-lending-market-faces-a-319-million-liquidation-cliff-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-lending-market-faces-a-319-million-liquidation-cliff-2026/index.md"
+    },
+    {
+      "title": "Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump",
+      "slug": "lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026",
+      "publishedAt": "2026-12-22T09:05:09Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/index.md"
+    },
+    {
+      "title": "XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance",
+      "slug": "xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026",
+      "publishedAt": "2026-12-21T21:37:33Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/index.md"
+    },
+    {
+      "title": "QCP Warns Bitcoin Remains Vulnerable as Price Slips Back to $45,000 Ahead of $10 Billion Christmas Options Expiry",
+      "slug": "qcp-warns-bitcoin-remains-vulnerable-as-price-slips-back-to-45000-ahead-of-10-2026",
+      "publishedAt": "2026-12-21T19:41:54Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/qcp-warns-bitcoin-remains-vulnerable-as-price-slips-back-to-45000-ahead-of-10-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/qcp-warns-bitcoin-remains-vulnerable-as-price-slips-back-to-45000-ahead-of-10-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/qcp-warns-bitcoin-remains-vulnerable-as-price-slips-back-to-45000-ahead-of-10-2026/index.md"
+    },
+    {
+      "title": "Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?",
+      "slug": "adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove-2026",
+      "publishedAt": "2026-12-21T17:00:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove-2026/index.md"
+    },
+    {
+      "title": "Could Satoshi Finally Move His Bitcoin? Adam Back Shares His View",
+      "slug": "could-satoshi-finally-move-his-bitcoin-adam-back-shares-his-view-2026",
+      "publishedAt": "2026-12-21T16:58:05Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/could-satoshi-finally-move-his-bitcoin-adam-back-shares-his-view-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/could-satoshi-finally-move-his-bitcoin-adam-back-shares-his-view-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/could-satoshi-finally-move-his-bitcoin-adam-back-shares-his-view-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Price Prediction: $50K or $40K – Where Is BTC Heading Next?",
+      "slug": "bitcoin-price-prediction-50k-or-40k-where-is-btc-heading-next-2026",
+      "publishedAt": "2026-12-21T15:38:53Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-prediction-50k-or-40k-where-is-btc-heading-next-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-prediction-50k-or-40k-where-is-btc-heading-next-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-prediction-50k-or-40k-where-is-btc-heading-next-2026/index.md"
+    },
+    {
+      "title": "The First Person Satoshi Emailed Is Betting He’ll Move His 1.1 Million BTC",
+      "slug": "the-first-person-satoshi-emailed-is-betting-hell-move-his-11-million-btc-2026",
+      "publishedAt": "2026-12-21T13:22:53Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/the-first-person-satoshi-emailed-is-betting-hell-move-his-11-million-btc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-first-person-satoshi-emailed-is-betting-hell-move-his-11-million-btc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-first-person-satoshi-emailed-is-betting-hell-move-his-11-million-btc-2026/index.md"
+    },
+    {
+      "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
+      "slug": "how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026",
+      "publishedAt": "2026-12-21T12:40:13Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026/index.md"
+    },
+    {
+      "title": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
+      "slug": "is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in-2026",
+      "publishedAt": "2026-12-19T16:00:05Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in-2026/index.md"
+    },
+    {
+      "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
+      "slug": "block-estimated-suspected-unemployment-fraud-accounted-for-154-of-its-bitcoin-2026",
+      "publishedAt": "2026-12-18T22:30:12Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/block-estimated-suspected-unemployment-fraud-accounted-for-154-of-its-bitcoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/block-estimated-suspected-unemployment-fraud-accounted-for-154-of-its-bitcoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/block-estimated-suspected-unemployment-fraud-accounted-for-154-of-its-bitcoin-2026/index.md"
+    },
+    {
+      "title": "Block Admits AML Violations in $964M DOJ Deal as Filings Flag Weak Bitcoin Monitoring",
+      "slug": "block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-moni-2026",
+      "publishedAt": "2026-12-18T22:26:01Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-moni-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-moni-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-moni-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Continues to Struggle at $45K, Altcoins Outperform, BOJ and ECB Hike Rates: Weekly Recap",
+      "slug": "bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rate-2026",
+      "publishedAt": "2026-12-18T16:29:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rate-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rate-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rate-2026/index.md"
+    },
+    {
+      "title": "Japan’s interest rates hit 1.5% but Bitcoin’s bigger risk could be a stronger yen",
+      "slug": "japans-interest-rates-hit-15-but-bitcoins-bigger-risk-could-be-a-stronger-yen-2026",
+      "publishedAt": "2026-12-18T12:30:46Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/japans-interest-rates-hit-15-but-bitcoins-bigger-risk-could-be-a-stronger-yen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/japans-interest-rates-hit-15-but-bitcoins-bigger-risk-could-be-a-stronger-yen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/japans-interest-rates-hit-15-but-bitcoins-bigger-risk-could-be-a-stronger-yen-2026/index.md"
+    },
+    {
+      "title": "Crypto firms take nearly five hours to disclose major hacks in a record $9.6 billion year for theft",
+      "slug": "crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-96-bil-2026",
+      "publishedAt": "2026-12-17T20:20:57Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-96-bil-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-96-bil-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-96-bil-2026/index.md"
+    },
+    {
+      "title": "Changpeng Zhao Sold $2B of Trump’s USD1 for Bitcoin and Other Assets Before $3B Slide",
+      "slug": "changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-s-2026",
+      "publishedAt": "2026-12-17T18:18:01Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-s-2026/index.md"
+    },
+    {
+      "title": "EU threatens court action against Poland and Romania over unfinished crypto rules",
+      "slug": "eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026",
+      "publishedAt": "2026-12-17T17:50:20Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Price Analysis: Is BTC Out of the Woods After Surging Past $45K?",
+      "slug": "bitcoin-price-analysis-is-btc-out-of-the-woods-after-surging-past-45k-2026",
+      "publishedAt": "2026-12-17T15:30:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-is-btc-out-of-the-woods-after-surging-past-45k-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-is-btc-out-of-the-woods-after-surging-past-45k-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-is-btc-out-of-the-woods-after-surging-past-45k-2026/index.md"
+    },
+    {
+      "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
+      "slug": "bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net-2026",
+      "publishedAt": "2026-12-17T14:25:47Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net-2026/index.md"
+    },
     {
       "title": "Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update",
       "slug": "onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026",
@@ -123,268 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/index.md"
-    },
-    {
-      "title": "Two AI Leases Worth $35 Billion Show How Far Bitcoin Miners Have Moved",
-      "slug": "two-ai-leases-worth-35-billion-show-how-far-bitcoin-miners-have-moved-2026",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "category": "crypto-casinos",
-      "sourceName": "PR Newswire / Industry Newsroom",
-      "url": "https://cryptocasinomedia.com/press-releases/two-ai-leases-worth-35-billion-show-how-far-bitcoin-miners-have-moved-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/two-ai-leases-worth-35-billion-show-how-far-bitcoin-miners-have-moved-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/two-ai-leases-worth-35-billion-show-how-far-bitcoin-miners-have-moved-2026/index.md"
-    },
-    {
-      "title": "Strategy Buys Another 1,195 Bitcoin, Shrugs Off Bear Market Fears With $4.5 Cash Reserves",
-      "slug": "strategy-buys-another-1195-bitcoin-shrugs-off-bear-market-fears-with-45-cash-r-2026",
-      "publishedAt": "2026-11-30T21:02:14Z",
-      "category": "payments",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/strategy-buys-another-1195-bitcoin-shrugs-off-bear-market-fears-with-45-cash-r-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/strategy-buys-another-1195-bitcoin-shrugs-off-bear-market-fears-with-45-cash-r-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/strategy-buys-another-1195-bitcoin-shrugs-off-bear-market-fears-with-45-cash-r-2026/index.md"
-    },
-    {
-      "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs",
-      "slug": "bitcoin-is-struggling-to-find-a-bottom-as-billions-flow-out-of-etfs-2026",
-      "publishedAt": "2026-11-30T20:04:12Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-is-struggling-to-find-a-bottom-as-billions-flow-out-of-etfs-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-is-struggling-to-find-a-bottom-as-billions-flow-out-of-etfs-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-is-struggling-to-find-a-bottom-as-billions-flow-out-of-etfs-2026/index.md"
-    },
-    {
-      "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
-      "slug": "bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-criti-2026",
-      "publishedAt": "2026-11-30T19:30:04Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-criti-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-criti-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-criti-2026/index.md"
-    },
-    {
-      "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
-      "slug": "tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026",
-      "publishedAt": "2026-11-30T17:30:19Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/index.md"
-    },
-    {
-      "title": "Anthropic’s impending cryptanalysis discovery threatens Bitcoin’s quantum-proof future – reports",
-      "slug": "anthropics-impending-cryptanalysis-discovery-threatens-bitcoins-quantum-proof-2026",
-      "publishedAt": "2026-11-30T16:40:21Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/anthropics-impending-cryptanalysis-discovery-threatens-bitcoins-quantum-proof-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/anthropics-impending-cryptanalysis-discovery-threatens-bitcoins-quantum-proof-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/anthropics-impending-cryptanalysis-discovery-threatens-bitcoins-quantum-proof-2026/index.md"
-    },
-    {
-      "title": "Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag",
-      "slug": "bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026",
-      "publishedAt": "2026-11-30T16:00:50Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/index.md"
-    },
-    {
-      "title": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms",
-      "slug": "strategy-buys-over-1000-btc-but-then-spends-155m-more-defending-its-stock-as-1-2026",
-      "publishedAt": "2026-11-30T15:30:49Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/strategy-buys-over-1000-btc-but-then-spends-155m-more-defending-its-stock-as-1-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/strategy-buys-over-1000-btc-but-then-spends-155m-more-defending-its-stock-as-1-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/strategy-buys-over-1000-btc-but-then-spends-155m-more-defending-its-stock-as-1-2026/index.md"
-    },
-    {
-      "title": "Bitcoin proposal editor plans to step down as two July drafts remain open",
-      "slug": "bitcoin-proposal-editor-plans-to-step-down-as-two-july-drafts-remain-open-2026",
-      "publishedAt": "2026-11-30T15:00:39Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-proposal-editor-plans-to-step-down-as-two-july-drafts-remain-open-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-proposal-editor-plans-to-step-down-as-two-july-drafts-remain-open-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-proposal-editor-plans-to-step-down-as-two-july-drafts-remain-open-2026/index.md"
-    },
-    {
-      "title": "Eric Weiss Warns AI Is Draining Bitcoin Capital, But Coinbase CEO Brian Armstrong Sees a BTC Rebound Ahead",
-      "slug": "eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026",
-      "publishedAt": "2026-11-30T14:44:02Z",
-      "category": "sportsbook",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/index.md"
-    },
-    {
-      "title": "Bitcoin Whales Ignore Market Carnage, Scoop Up 121,117 BTC in Stunning Q4 Reversal",
-      "slug": "bitcoin-whales-ignore-market-carnage-scoop-up-121117-btc-in-stunning-q4-revers-2026",
-      "publishedAt": "2026-11-30T14:13:42Z",
-      "category": "payments",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-whales-ignore-market-carnage-scoop-up-121117-btc-in-stunning-q4-revers-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-whales-ignore-market-carnage-scoop-up-121117-btc-in-stunning-q4-revers-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-whales-ignore-market-carnage-scoop-up-121117-btc-in-stunning-q4-revers-2026/index.md"
-    },
-    {
-      "title": "Strategy Keeps Buying the Dip, Adds 1,195 BTC During Market Crash",
-      "slug": "strategy-keeps-buying-the-dip-adds-1195-btc-during-market-crash-2026",
-      "publishedAt": "2026-11-30T13:35:47Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/strategy-keeps-buying-the-dip-adds-1195-btc-during-market-crash-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/strategy-keeps-buying-the-dip-adds-1195-btc-during-market-crash-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/strategy-keeps-buying-the-dip-adds-1195-btc-during-market-crash-2026/index.md"
-    },
-    {
-      "title": "What diesel prices can tell Bitcoin traders before the Fed meets",
-      "slug": "what-diesel-prices-can-tell-bitcoin-traders-before-the-fed-meets-2026",
-      "publishedAt": "2026-11-30T12:00:12Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/what-diesel-prices-can-tell-bitcoin-traders-before-the-fed-meets-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-diesel-prices-can-tell-bitcoin-traders-before-the-fed-meets-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/what-diesel-prices-can-tell-bitcoin-traders-before-the-fed-meets-2026/index.md"
-    },
-    {
-      "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell",
-      "slug": "bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026",
-      "publishedAt": "2026-11-30T11:00:52Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/index.md"
-    },
-    {
-      "title": "Bitcoin Fights for $60K as Extreme Fear Continues to Dominate: Market Watch",
-      "slug": "bitcoin-fights-for-60k-as-extreme-fear-continues-to-dominate-market-watch-2026",
-      "publishedAt": "2026-11-30T10:42:28Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-fights-for-60k-as-extreme-fear-continues-to-dominate-market-watch-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-fights-for-60k-as-extreme-fear-continues-to-dominate-market-watch-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-fights-for-60k-as-extreme-fear-continues-to-dominate-market-watch-2026/index.md"
-    },
-    {
-      "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
-      "slug": "bitcoin-etfs-face-major-trading-overhaul-after-record-58-billion-investor-exod-2026",
-      "publishedAt": "2026-11-30T09:50:39Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-face-major-trading-overhaul-after-record-58-billion-investor-exod-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-face-major-trading-overhaul-after-record-58-billion-investor-exod-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-face-major-trading-overhaul-after-record-58-billion-investor-exod-2026/index.md"
-    },
-    {
-      "title": "Bitcoin Braces for a Big Week: Jobs Data, Nvidia Drama, and the Fed in Focus",
-      "slug": "bitcoin-braces-for-a-big-week-jobs-data-nvidia-drama-and-the-fed-in-focus-2026",
-      "publishedAt": "2026-11-30T07:47:28Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-braces-for-a-big-week-jobs-data-nvidia-drama-and-the-fed-in-focus-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-braces-for-a-big-week-jobs-data-nvidia-drama-and-the-fed-in-focus-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-braces-for-a-big-week-jobs-data-nvidia-drama-and-the-fed-in-focus-2026/index.md"
-    },
-    {
-      "title": "Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out",
-      "slug": "binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026",
-      "publishedAt": "2026-11-30T06:20:33Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/index.md"
-    },
-    {
-      "title": "This Bitcoin treasury sold 7.23 BTC and still raised its Bitcoin per share",
-      "slug": "this-bitcoin-treasury-sold-723-btc-and-still-raised-its-bitcoin-per-share-2026",
-      "publishedAt": "2026-11-29T17:10:09Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/this-bitcoin-treasury-sold-723-btc-and-still-raised-its-bitcoin-per-share-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/this-bitcoin-treasury-sold-723-btc-and-still-raised-its-bitcoin-per-share-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/this-bitcoin-treasury-sold-723-btc-and-still-raised-its-bitcoin-per-share-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 983,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 508,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 288,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 197,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 184,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 172,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 161,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 135,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 103,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "litecoin",
-      "name": "Litecoin (LTC)",
-      "role": "Fast Low-Fee Crypto Casino Payment Rail",
-      "coMentions": 92,
-      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
     }
   ]
 }

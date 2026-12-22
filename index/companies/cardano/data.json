@@ -12,19 +12,19 @@
       "https://www.wikidata.org/wiki/Q52796241"
     ]
   },
-  "updatedAt": "2026-12-21T16:38:46Z",
-  "totalCorpusArticles": 65037,
-  "mentionCount": 953,
-  "corpusSharePct": 1.47,
+  "updatedAt": "2026-12-22T18:39:01Z",
+  "totalCorpusArticles": 68312,
+  "mentionCount": 1010,
+  "corpusSharePct": 1.48,
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-07-13",
-    "latest": "2026-11-30"
+    "latest": "2026-12-22"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 747
+      "count": 799
     },
     {
       "category": "crypto-casinos",
@@ -32,7 +32,7 @@
     },
     {
       "category": "sportsbook",
-      "count": 74
+      "count": 79
     },
     {
       "category": "regulation",
@@ -42,19 +42,23 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 84
+      "count": 91
     },
     {
       "quarter": "2026-Q3",
-      "count": 104
+      "count": 110
     },
     {
       "quarter": "2026-Q2",
-      "count": 53
+      "count": 75
     },
     {
       "quarter": "2026-Q1",
-      "count": 70
+      "count": 87
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 5
     },
     {
       "quarter": "2024-Q3",
@@ -67,24 +71,20 @@
     {
       "quarter": "2023-Q4",
       "count": 24
-    },
-    {
-      "quarter": "2023-Q3",
-      "count": 2
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 414
+      "count": 446
     },
     {
       "source": "ZyCrypto",
-      "count": 347
+      "count": 354
     },
     {
       "source": "CryptoSlate",
-      "count": 151
+      "count": 169
     },
     {
       "source": "DailyCoin",
@@ -94,18 +94,78 @@
   "faq": [
     {
       "question": "How frequently is Cardano (ADA) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 953 unique news articles and press releases mentioning Cardano (ADA) across its 65,037-article corpus (1.47% share), spanning 2018-07-13 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 1,010 unique news articles and press releases mentioning Cardano (ADA) across its 68,312-article corpus (1.48% share), spanning 2018-07-13 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Cardano (ADA)?",
-      "answer": "Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (747), crypto-casinos (110), sportsbook (74)."
+      "answer": "Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (799), crypto-casinos (110), sportsbook (79)."
     },
     {
       "question": "What is the latest indexed announcement involving Cardano (ADA)?",
-      "answer": "The most recent indexed release (2026-11-30) is \"Important Cardano News and ADA Price Update: November 30\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-22) is \"Top Cardano Price Predictions as ADA Rebounds 5% Weekly\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Top Cardano Price Predictions as ADA Rebounds 5% Weekly",
+      "slug": "top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026",
+      "publishedAt": "2026-12-22T13:55:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/index.md"
+    },
+    {
+      "title": "Important Cardano News and ADA Price Update: December 16",
+      "slug": "important-cardano-news-and-ada-price-update-december-16-2026",
+      "publishedAt": "2026-12-16T14:55:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-december-16-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-december-16-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-december-16-2026/index.md"
+    },
+    {
+      "title": "Top Cardano Predictions as ADA Plunges 27% in a Month",
+      "slug": "top-cardano-predictions-as-ada-plunges-27-in-a-month-2026",
+      "publishedAt": "2026-12-08T15:25:35Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/top-cardano-predictions-as-ada-plunges-27-in-a-month-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-predictions-as-ada-plunges-27-in-a-month-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-predictions-as-ada-plunges-27-in-a-month-2026/index.md"
+    },
+    {
+      "title": "Cardano (ADA) Price Predictions for This Week (December 5th)",
+      "slug": "cardano-ada-price-predictions-for-this-week-december-5th-2026",
+      "publishedAt": "2026-12-05T10:05:34Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cardano-ada-price-predictions-for-this-week-december-5th-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-ada-price-predictions-for-this-week-december-5th-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-ada-price-predictions-for-this-week-december-5th-2026/index.md"
+    },
+    {
+      "title": "Cardano’s Hoskinson Eyes Cross-Chain Expansion for Midnight, Says It Could Surpass Ethereum in Scale",
+      "slug": "cardanos-hoskinson-eyes-cross-chain-expansion-for-midnight-says-it-could-surpa-2026",
+      "publishedAt": "2026-12-02T19:30:44Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/cardanos-hoskinson-eyes-cross-chain-expansion-for-midnight-says-it-could-surpa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardanos-hoskinson-eyes-cross-chain-expansion-for-midnight-says-it-could-surpa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardanos-hoskinson-eyes-cross-chain-expansion-for-midnight-says-it-could-surpa-2026/index.md"
+    },
+    {
+      "title": "Cardano’s push to reduce reliance on Haskell faces a critical test with Dijkstra",
+      "slug": "cardanos-push-to-reduce-reliance-on-haskell-faces-a-critical-test-with-dijkstr-2026",
+      "publishedAt": "2026-12-01T17:00:50Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cardanos-push-to-reduce-reliance-on-haskell-faces-a-critical-test-with-dijkstr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardanos-push-to-reduce-reliance-on-haskell-faces-a-critical-test-with-dijkstr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardanos-push-to-reduce-reliance-on-haskell-faces-a-critical-test-with-dijkstr-2026/index.md"
+    },
     {
       "title": "Important Cardano News and ADA Price Update: November 30",
       "slug": "important-cardano-news-and-ada-price-update-november-30-2026",
@@ -245,138 +305,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/hoskinson-credits-cardanos-staking-model-after-binance-hack-leaves-network-una-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/hoskinson-credits-cardanos-staking-model-after-binance-hack-leaves-network-una-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/hoskinson-credits-cardanos-staking-model-after-binance-hack-leaves-network-una-2026/index.md"
-    },
-    {
-      "title": "Crypto Price Analysis Nov-13: ETH, XRP, ADA, BNB, and HYPE",
-      "slug": "crypto-price-analysis-nov-13-eth-xrp-ada-bnb-and-hype-2026",
-      "publishedAt": "2026-11-13T13:14:03Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-13-eth-xrp-ada-bnb-and-hype-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-13-eth-xrp-ada-bnb-and-hype-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-13-eth-xrp-ada-bnb-and-hype-2026/index.md"
-    },
-    {
-      "title": "Is Midnight (NIGHT) Catching Up With Zcash (ZEC)? Network Data Offers a Clue",
-      "slug": "is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026",
-      "publishedAt": "2026-11-12T17:56:17Z",
-      "category": "crypto-casinos",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/index.md"
-    },
-    {
-      "title": "Cardano Hits 57.6% Staking Bid While Price Compresses",
-      "slug": "cardano-hits-576-staking-bid-while-price-compresses-2026",
-      "publishedAt": "2026-11-12T15:30:00Z",
-      "category": "regulation",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/cardano-hits-576-staking-bid-while-price-compresses-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-hits-576-staking-bid-while-price-compresses-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-hits-576-staking-bid-while-price-compresses-2026/index.md"
-    },
-    {
-      "title": "Important Cardano News and ADA Price Update: November 12",
-      "slug": "important-cardano-news-and-ada-price-update-november-12-2026",
-      "publishedAt": "2026-11-12T07:52:44Z",
-      "category": "crypto-casinos",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-12-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-12-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-12-2026/index.md"
-    },
-    {
-      "title": "Hoskinson says he cannot run Cardano like a CEO. Who is accountable for its growth?",
-      "slug": "hoskinson-says-he-cannot-run-cardano-like-a-ceo-who-is-accountable-for-its-gro-2026",
-      "publishedAt": "2026-11-11T15:10:14Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/hoskinson-says-he-cannot-run-cardano-like-a-ceo-who-is-accountable-for-its-gro-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hoskinson-says-he-cannot-run-cardano-like-a-ceo-who-is-accountable-for-its-gro-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/hoskinson-says-he-cannot-run-cardano-like-a-ceo-who-is-accountable-for-its-gro-2026/index.md"
-    },
-    {
-      "title": "Cardano (ADA) vs. Solana (SOL): 3 AIs Analyze Which Will Perform Better in Q4?",
-      "slug": "cardano-ada-vs-solana-sol-3-ais-analyze-which-will-perform-better-in-q4-2026",
-      "publishedAt": "2026-11-10T08:52:46Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/cardano-ada-vs-solana-sol-3-ais-analyze-which-will-perform-better-in-q4-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-ada-vs-solana-sol-3-ais-analyze-which-will-perform-better-in-q4-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-ada-vs-solana-sol-3-ais-analyze-which-will-perform-better-in-q4-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 210,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 197,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 169,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 123,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 71,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 30,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "chainlink",
-      "name": "Chainlink (LINK)",
-      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
-      "coMentions": 14,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "litecoin",
-      "name": "Litecoin (LTC)",
-      "role": "Fast Low-Fee Crypto Casino Payment Rail",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
     }
   ]
 }
