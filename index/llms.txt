@@ -434,8 +434,9 @@ Autonomous agents and developers can self-provision an agent-attributed API key 
   - NDJSON / JSONL Bulk RAG Stream (latest 1,000 articles): https://cryptocasinomedia.com/data/latest.jsonl
   - Unified Knowledge Graph (101 entities + 51 US states + 8 datasets + 17 guides): https://cryptocasinomedia.com/data/knowledge-graph.json
 - **Side-by-Side Entity Comparison (Zero-Auth)**: `GET https://cryptocasinomedia.com/api/v1/compare/?a=kalshi&b=polymarket` or MCP tool `compare_entities`
-- **Local US 51-State + 45k Wire Synergy**: All 886 `/local/` JSON/Markdown hubs link state-matched press releases, and `/press-releases/<slug>/` articles link back to `/local/<state>/` via `regionalCoverage`, `Link` headers, and MCP tool `get_local_market_intelligence`
-- **NLWeb Conversational Endpoint (Zero-Auth)**: `GET https://cryptocasinomedia.com/api/ask/?query=Kalshi+vs+Polymarket` (searches 45k articles + 101 companies + 9 datasets + 17 guides + 51 US states)
+- **Local US 51-State + 68k+ Wire Synergy**: All 886 `/local/` JSON/Markdown hubs link state-matched press releases, and `/press-releases/<slug>/` articles link back to `/local/<state>/` via `regionalCoverage`, `Link` headers, and MCP tool `get_local_market_intelligence`
+- **NLWeb Conversational Endpoint (Zero-Auth)**: `GET https://cryptocasinomedia.com/api/ask/?query=Kalshi+vs+Polymarket` (searches 68,312+ articles + 101 companies + 9 datasets + 17 guides + 51 US states)
+- **Methodology & Data Scope**: Entity mention counts and share metrics measure **media/press coverage share within CryptoCasinoMedia's indexed corpus** — not operator revenue, player volume, or real-world market share.
 - **Browser WebMCP & Content-Signal**: `navigator.modelContext` tools enabled site-wide; `Content-Signal: ai-train=yes, search=yes, ai-input=yes` + `x-markdown-tokens` on `.md` feeds
 
 ## Agent Feedback & Experience Reporting

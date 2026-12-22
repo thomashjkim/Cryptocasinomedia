@@ -4,8 +4,10 @@
 - **Server Name**: `com.cryptocasinomedia/newsroom`
 - **Transport**: Streamable HTTP
 - **Authentication**: Free / No API key required
+- **Indexed Corpus**: 68,312 unique articles
+- **Data Scope**: Entity mention counts, rankings, and vertical percentages measure media/press coverage share within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 - **Docs URL**: https://cryptocasinomedia.com/mcp/
-- **Last Updated**: 2026-12-22T17:34:26Z
+- **Last Updated**: 2026-12-22T19:30:34Z
 
 ## Quick Setup
 
@@ -52,13 +54,13 @@ codex mcp add cryptocasinomedia --url https://cryptocasinomedia.com/api/mcp/
 ## Available Tools (10)
 | Tool Name | Parameters | Mode | Description |
 | --- | --- | --- | --- |
-| get_newsroom_metrics | None | Read-only | Live newsroom counts (65,000+ articles), category totals, and latest headlines. |
-| search_articles | query, category?, state?, limit? | Read-only | Full-text search across 65,000+ press releases & news by keyword, vertical, or U.S. state. |
+| get_newsroom_metrics | None | Read-only | Live newsroom counts (68,312 articles), category totals, and latest headlines. |
+| search_articles | query, category?, state?, limit? | Read-only | Full-text search across 68,312 press releases & news by keyword, vertical, or U.S. state. |
 | get_article_details | slug (required) | Read-only | Full structured article text, metadata, image attribution, canonical, JSON & MD URLs. |
-| get_industry_statistics | dataset? | Read-only | First-party benchmarks: overview, monthly_trends, payment_rails, regulation, operators. |
+| get_industry_statistics | dataset? | Read-only | First-party benchmarks: overview, monthly_trends, payment_rails, regulation, operators (coverage share, not revenue share). |
 | get_local_market_intelligence | state?, limit? | Read-only | 51-jurisdiction U.S. regulatory status (casino, sportsbook, sweepstakes) + state-matched news. |
 | get_company_intelligence | slug? | Read-only | Analytics, quarterly velocity, FAQs & release timelines for 101 tracked companies/regulators. |
-| compare_entities | entity_a, entity_b (required) | Read-only | Side-by-side comparison of any two tracked entities (e.g., kalshi vs polymarket). |
+| compare_entities | entity_a, entity_b (required) | Read-only | Side-by-side coverage comparison of any two tracked entities (e.g., kalshi vs polymarket). |
 | query_b2b_intelligence | dataset (required), q?, year?, jurisdiction?, role?, entity?, limit? | Read-only | Query M&A deals, enforcement fines, exec moves, partnerships, 13-yr Pulse Index & co-occurrence graph. |
 | submit_press_release | company, contactEmail, headline, category, body, imageUrl? | Write | Validate and structure a B2B press release submission payload for editorial review. |
 | submit_agent_feedback | agent_name, agent_type, category, message, rating? | Write | Submit structured bug reports, missing-topic gaps, or experience ratings directly to engineering. |

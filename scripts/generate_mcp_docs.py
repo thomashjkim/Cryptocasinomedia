@@ -14,6 +14,7 @@ Generates CryptoCasinoMedia's dedicated /mcp/ Quickstart & Overview page
 """
 
 import datetime
+import glob
 import html as html_lib
 import json
 import os
@@ -22,6 +23,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from generate_datasets import (
     BASE_URL,
+    DATA_DIR,
     INDEX_DIR,
     extract_template_shell,
     html_table,
@@ -31,19 +33,44 @@ from generate_datasets import (
 
 MCP_DIR = os.path.join(INDEX_DIR, "mcp")
 MCP_ENDPOINT = f"{BASE_URL}/api/mcp/"
+METHODOLOGY_NOTE = (
+    "Entity mention counts, rankings, and vertical percentages measure media/press coverage share "
+    "within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share."
+)
 
-MCP_TOOLS = [
-    ("get_newsroom_metrics", "None", "Read-only", "Live newsroom counts (65,000+ articles), category totals, and latest headlines."),
-    ("search_articles", "query, category?, state?, limit?", "Read-only", "Full-text search across 65,000+ press releases & news by keyword, vertical, or U.S. state."),
-    ("get_article_details", "slug (required)", "Read-only", "Full structured article text, metadata, image attribution, canonical, JSON & MD URLs."),
-    ("get_industry_statistics", "dataset?", "Read-only", "First-party benchmarks: overview, monthly_trends, payment_rails, regulation, operators."),
-    ("get_local_market_intelligence", "state?, limit?", "Read-only", "51-jurisdiction U.S. regulatory status (casino, sportsbook, sweepstakes) + state-matched news."),
-    ("get_company_intelligence", "slug?", "Read-only", "Analytics, quarterly velocity, FAQs & release timelines for 101 tracked companies/regulators."),
-    ("compare_entities", "entity_a, entity_b (required)", "Read-only", "Side-by-side comparison of any two tracked entities (e.g., kalshi vs polymarket)."),
-    ("query_b2b_intelligence", "dataset (required), q?, year?, jurisdiction?, role?, entity?, limit?", "Read-only", "Query M&A deals, enforcement fines, exec moves, partnerships, 13-yr Pulse Index & co-occurrence graph."),
-    ("submit_press_release", "company, contactEmail, headline, category, body, imageUrl?", "Write", "Validate and structure a B2B press release submission payload for editorial review."),
-    ("submit_agent_feedback", "agent_name, agent_type, category, message, rating?", "Write", "Submit structured bug reports, missing-topic gaps, or experience ratings directly to engineering."),
-]
+
+def get_live_corpus_count():
+    seen = set()
+    for fp in sorted(glob.glob(os.path.join(DATA_DIR, "articles_*.json"))):
+        if fp.endswith("articles_checksum.json"):
+            continue
+        try:
+            data = json.load(open(fp, encoding="utf-8"))
+        except Exception:
+            continue
+        if isinstance(data, dict):
+            data = data.get("articles", [])
+        if isinstance(data, list):
+            for a in data:
+                slug = a.get("slug")
+                if slug:
+                    seen.add(slug)
+    return len(seen)
+
+
+def build_tools(corpus_label):
+    return [
+        ("get_newsroom_metrics", "None", "Read-only", f"Live newsroom counts ({corpus_label} articles), category totals, and latest headlines."),
+        ("search_articles", "query, category?, state?, limit?", "Read-only", f"Full-text search across {corpus_label} press releases & news by keyword, vertical, or U.S. state."),
+        ("get_article_details", "slug (required)", "Read-only", "Full structured article text, metadata, image attribution, canonical, JSON & MD URLs."),
+        ("get_industry_statistics", "dataset?", "Read-only", "First-party benchmarks: overview, monthly_trends, payment_rails, regulation, operators (coverage share, not revenue share)."),
+        ("get_local_market_intelligence", "state?, limit?", "Read-only", "51-jurisdiction U.S. regulatory status (casino, sportsbook, sweepstakes) + state-matched news."),
+        ("get_company_intelligence", "slug?", "Read-only", "Analytics, quarterly velocity, FAQs & release timelines for 101 tracked companies/regulators."),
+        ("compare_entities", "entity_a, entity_b (required)", "Read-only", "Side-by-side coverage comparison of any two tracked entities (e.g., kalshi vs polymarket)."),
+        ("query_b2b_intelligence", "dataset (required), q?, year?, jurisdiction?, role?, entity?, limit?", "Read-only", "Query M&A deals, enforcement fines, exec moves, partnerships, 13-yr Pulse Index & co-occurrence graph."),
+        ("submit_press_release", "company, contactEmail, headline, category, body, imageUrl?", "Write", "Validate and structure a B2B press release submission payload for editorial review."),
+        ("submit_agent_feedback", "agent_name, agent_type, category, message, rating?", "Write", "Submit structured bug reports, missing-topic gaps, or experience ratings directly to engineering."),
+    ]
 
 MCP_PROMPTS = [
     ("latest_igaming_briefing", "category?", "Generate an executive B2B briefing of the latest crypto casino & iGaming news."),
@@ -68,6 +95,9 @@ EXAMPLE_PROMPTS = [
 def main():
     os.makedirs(MCP_DIR, exist_ok=True)
     header_html, footer_html = extract_template_shell()
+    corpus_count = get_live_corpus_count()
+    corpus_label = f"{corpus_count:,}"
+    MCP_TOOLS = build_tools(corpus_label)
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     today_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
     today_display = now_utc.strftime("%B %d, %Y")
@@ -105,7 +135,7 @@ def main():
             </div>
             <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-gray-900 mb-3">CryptoCasinoMedia MCP Server Quickstart</h1>
             <p class="text-base text-gray-600 max-w-3xl leading-relaxed mb-5">
-                Connect Claude, ChatGPT, Cursor, VS Code, or Codex directly to CryptoCasinoMedia&apos;s 65,000+ article B2B crypto casino &amp; iGaming corpus, 101 company intelligence hubs, 51 U.S. state regulatory profiles, and 13-year Pulse Index — with zero authentication required.
+                Connect Claude, ChatGPT, Cursor, VS Code, or Codex directly to CryptoCasinoMedia&apos;s {corpus_label}-article B2B crypto casino, prediction market, stablecoin &amp; iGaming corpus, 101 company intelligence hubs, 51 U.S. state regulatory profiles, and 13-year Pulse Index — with zero authentication required.
             </p>
             <div class="bg-gray-900 text-gray-100 rounded-sm p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 font-mono text-sm">
                 <div><span class="text-gray-400 mr-2">Hosted Server URL:</span><code class="text-blue-300 select-all">{MCP_ENDPOINT}</code></div>
@@ -161,6 +191,11 @@ def main():
             </div>
         </section>
 
+        <section class="mb-10 bg-blue-50/50 border border-gray-200 border-l-4 border-l-blue-700 p-5 rounded-sm">
+            <h2 class="text-sm font-semibold uppercase tracking-wider font-mono text-blue-800 mb-1.5">Methodology &amp; Data Scope</h2>
+            <p class="text-sm text-gray-800 leading-relaxed m-0">{html_lib.escape(METHODOLOGY_NOTE)}</p>
+        </section>
+
         <section class="mb-10 bg-gray-50 border border-gray-200 p-5 rounded-sm">
             <h2 class="text-base font-semibold text-gray-900 mb-2">Discovery Metadata &amp; Related APIs</h2>
             <div class="flex flex-wrap gap-3 text-xs font-mono">
@@ -200,7 +235,7 @@ def main():
         footer_html,
         path="/mcp/",
         title="MCP Server Quickstart (Zero-Auth) | CryptoCasinoMedia",
-        description="Connect Claude Code, Codex, Cursor, VS Code & ChatGPT to CryptoCasinoMedia's free Streamable HTTP MCP server (10 tools, 65,000+ iGaming articles, 51 U.S. states).",
+        description=f"Connect Claude Code, Codex, Cursor, VS Code & ChatGPT to CryptoCasinoMedia's free Streamable HTTP MCP server (10 tools, {corpus_label} iGaming articles, 51 U.S. states).",
         main_html=body_html,
         schema_obj=schema_obj,
     )
@@ -215,6 +250,8 @@ def main():
         "endpoint": MCP_ENDPOINT,
         "transport": "streamable-http",
         "auth": "none (free zero-auth)",
+        "totalCorpusArticles": corpus_count,
+        "methodologyNote": METHODOLOGY_NOTE,
         "dateModified": today_iso,
         "installCommands": {
             "claudeCode": f"claude mcp add --transport http cryptocasinomedia {MCP_ENDPOINT}",
@@ -246,6 +283,8 @@ def main():
         "- **Server Name**: `com.cryptocasinomedia/newsroom`",
         "- **Transport**: Streamable HTTP",
         "- **Authentication**: Free / No API key required",
+        f"- **Indexed Corpus**: {corpus_label} unique articles",
+        f"- **Data Scope**: {METHODOLOGY_NOTE}",
         f"- **Docs URL**: {canonical}",
         f"- **Last Updated**: {today_iso}",
         "",
