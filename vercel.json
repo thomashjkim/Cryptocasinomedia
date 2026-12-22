@@ -552,7 +552,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </llms.txt>; rel=\"describedby\", </llms-full.txt>; rel=\"documentation\", </openapi.json>; rel=\"service-desc\", </api/v1/>; rel=\"api\", </api/ask/>; rel=\"search\", </api/agent-feedback/>; rel=\"feedback\""
+          "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </llms.txt>; rel=\"describedby\", </llms-full.txt>; rel=\"documentation\", </openapi.json>; rel=\"service-desc\", </sitemap.xml>; rel=\"sitemap\", </api/v1/>; rel=\"api\", </api/ask/>; rel=\"search\", </api/agent-feedback/>; rel=\"feedback\""
         },
         {
           "key": "Content-Signal",

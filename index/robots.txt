@@ -2,6 +2,7 @@ User-agent: *
 Disallow: /admin/
 Disallow: /amplifier/
 Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # OpenAI Crawlers & Search Agents
 User-agent: GPTBot
@@ -79,9 +80,6 @@ User-agent: Diffbot
 Allow: /
 
 
-
-# AI Content Signals (IETF/Cloudflare AI Standard)
-Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Machine-Readable AI Knowledge Surface
 # LLMs Index: https://cryptocasinomedia.com/llms.txt
