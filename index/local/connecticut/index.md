@@ -36,7 +36,7 @@ Connecticut Department of Consumer Protection (DCP) Gaming Division
 
 ### LATEST CONNECTICUT PRESS RELEASES
 
-257 matched in CT
+258 matched in CT
 sportsbook | Aug 27, 2026 • Gambling Insider
 [Connecticut-Kalshi Fight Deepens With New Enforcement Lawsuit](https://cryptocasinomedia.com/press-releases/connecticut-kalshi-fight-deepens-with-new-enforcement-lawsuit-2026/)
 sportsbook | Aug 11, 2026 • Gambling Insider
