@@ -12,10 +12,13 @@
       "https://www.wikidata.org/wiki/Q16783523"
     ]
   },
-  "updatedAt": "2026-12-22T18:39:01Z",
+  "updatedAt": "2026-12-22T21:04:26Z",
   "totalCorpusArticles": 68312,
   "mentionCount": 3024,
   "corpusSharePct": 4.43,
+  "qoqChangePct": -12.8,
+  "companyOverview": "Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming Network. Across 68,312 indexed B2B articles (2017-06-24 to 2026-12-22), Ethereum (ETH) appears in 3,024 unique releases (4.43% corpus coverage share), concentrated primarily in payments (2,678), sportsbook (342), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -12.8% coverage volume.",
+  "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2017-06-24",
@@ -95,6 +98,35 @@
       "count": 5
     }
   ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-26",
+      "title": "Lido tightens Ethereum staking penalties as operators gain access to larger validators",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/lido-tightens-ethereum-staking-penalties-as-operators-gain-access-to-larger-va-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-24",
+      "title": "Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/"
+    }
+  ],
+  "relatedComparisons": [
+    {
+      "title": "Ethereum (ETH) vs Solana (SOL) (2026)",
+      "url": "https://cryptocasinomedia.com/compare/ethereum-vs-solana-web3-gaming/"
+    }
+  ],
+  "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Ethereum (ETH) covered in the CryptoCasinoMedia 2026 B2B index?",

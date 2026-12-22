@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:39:01Z",
+  "updatedAt": "2026-12-22T21:04:26Z",
   "totalCorpusArticles": 68312,
   "totalTrackedEntities": 101,
   "entities": [
@@ -457,6 +457,23 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/everymatrix/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/everymatrix/index.md"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "pattern": "\\bstake\\.com\\b|\\bstake\\.us\\b|\\bstake\\s+(casino|us|sportsbook|originals|vip)\\b|\\bmedium\\s+rare\\s+n\\.?v\\.?\\b|\\bstake\\b(?=.*(?:casino|crypto|bet|wagering|sportsbook|ufc|everton|drake|sweepstakes|kick))",
+      "officialUrl": "https://stake.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q111941279"
+      ],
+      "mentionCount": 242,
+      "corpusSharePct": 0.35,
+      "primaryCategory": "sportsbook",
+      "latestDate": "2026-12-03",
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/stake/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/stake/index.md"
     },
     {
       "slug": "tron",
@@ -1555,23 +1572,6 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/roobet/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/roobet/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/roobet/index.md"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "pattern": "\\bstake\\.com\\b|\\bstake\\s+(casino|us|sportsbook)\\b",
-      "officialUrl": "https://stake.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q111941279"
-      ],
-      "mentionCount": 7,
-      "corpusSharePct": 0.01,
-      "primaryCategory": "sportsbook",
-      "latestDate": "2026-08-11",
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/stake/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/stake/index.md"
     },
     {
       "slug": "rollbit",

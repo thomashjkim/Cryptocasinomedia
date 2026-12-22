@@ -45,7 +45,7 @@ TRACKED_ENTITIES = [
     ("evolution", "Evolution", "Live Casino & iGaming B2B Supplier", r"\bevolution\s+(gaming|ab|live|group)\b|\bevolution\b(?=.*(?:casino|live|igaming|slot|dealer))", "https://www.evolution.com", ["https://www.wikidata.org/wiki/Q28740748"]),
     ("polymarket", "Polymarket", "Crypto Prediction Market", r"\bpolymarket\b", "https://polymarket.com", ["https://www.wikidata.org/wiki/Q113514756"]),
     ("kalshi", "Kalshi", "CFTC-Regulated Prediction Market", r"\bkalshi\b", "https://kalshi.com", ["https://www.wikidata.org/wiki/Q109535432"]),
-    ("stake", "Stake", "Crypto Casino & Sportsbook", r"\bstake\.com\b|\bstake\s+(casino|us|sportsbook)\b", "https://stake.com", ["https://www.wikidata.org/wiki/Q111941279"]),
+    ("stake", "Stake", "Crypto Casino & Sportsbook", r"\bstake\.com\b|\bstake\.us\b|\bstake\s+(casino|us|sportsbook|originals|vip)\b|\bmedium\s+rare\s+n\.?v\.?\b|\bstake\b(?=.*(?:casino|crypto|bet|wagering|sportsbook|ufc|everton|drake|sweepstakes|kick))", "https://stake.com", ["https://www.wikidata.org/wiki/Q111941279"]),
     ("coinbase", "Coinbase", "Crypto Exchange & Payment Infrastructure", r"\bcoinbase\b", "https://www.coinbase.com", ["https://www.wikidata.org/wiki/Q16987895"]),
     ("binance", "Binance", "Global Crypto Exchange & Ecosystem", r"\bbinance\b", "https://www.binance.com", ["https://www.wikidata.org/wiki/Q47528550"]),
     ("tether", "Tether (USDT)", "Stablecoin Issuer & Payment Rail", r"\btether\b|\busdt\b", "https://tether.to", ["https://www.wikidata.org/wiki/Q51881548"]),
@@ -208,8 +208,100 @@ def write_hub_files(rel_dir, html_str, json_obj, md_str):
         f.write(md_str)
 
 
+def load_intelligence_events():
+    intel_root = os.path.join(INDEX_DIR, "intelligence")
+    sources = [
+        ("ma-deals", "M&A / Funding", ["largestDeals", "latestDeals"]),
+        ("regulatory-enforcement", "Enforcement / Legal", ["items"]),
+        ("executive-moves", "Executive Move", ["items"]),
+        ("partnerships", "Partnership", ["items"]),
+    ]
+    events = []
+    seen = set()
+    for folder, label, list_keys in sources:
+        fp = os.path.join(intel_root, folder, "data.json")
+        if not os.path.exists(fp):
+            continue
+        try:
+            data = json.load(open(fp, encoding="utf-8"))
+        except Exception:
+            continue
+        for lk in list_keys:
+            for item in data.get(lk, []) if isinstance(data.get(lk), list) else []:
+                title = str(item.get("title") or "").strip()
+                url = str(item.get("url") or "").strip()
+                if not title or (label, title) in seen:
+                    continue
+                seen.add((label, title))
+                events.append({
+                    "type": label,
+                    "sourceKey": folder,
+                    "date": str(item.get("date") or "")[:10],
+                    "title": title,
+                    "amountLabel": str(item.get("amountLabel") or "") if item.get("amountLabel") not in (None, "—") else "",
+                    "jurisdiction": str(item.get("jurisdiction") or ""),
+                    "role": str(item.get("role") or ""),
+                    "url": url,
+                    "haystack": f"{title} {item.get('entities','')} {item.get('company','')}",
+                })
+    events.sort(key=lambda x: x["date"], reverse=True)
+    return events
+
+
+COMPANY_COMPARISONS = {
+    "kalshi": [("Kalshi vs Polymarket (2026)", "/compare/kalshi-vs-polymarket/")],
+    "polymarket": [("Kalshi vs Polymarket (2026)", "/compare/kalshi-vs-polymarket/")],
+    "stake": [("Stake vs Rollbit (2026)", "/compare/stake-vs-rollbit/"), ("Stake vs BC.Game (2026)", "/compare/stake-vs-bc-game/")],
+    "rollbit": [("Stake vs Rollbit (2026)", "/compare/stake-vs-rollbit/")],
+    "bc-game": [("Stake vs BC.Game (2026)", "/compare/stake-vs-bc-game/")],
+    "roobet": [("Stake vs Roobet (2026)", "/compare/stake-vs-roobet/")],
+    "draftkings": [("DraftKings vs FanDuel (2026)", "/compare/draftkings-vs-fanduel/")],
+    "fanduel": [("DraftKings vs FanDuel (2026)", "/compare/draftkings-vs-fanduel/")],
+    "betmgm": [("BetMGM vs Caesars (2026)", "/compare/betmgm-vs-caesars/")],
+    "caesars-entertainment": [("BetMGM vs Caesars (2026)", "/compare/betmgm-vs-caesars/")],
+    "softswiss": [("SOFTSWISS vs EveryMatrix (2026)", "/compare/softswiss-vs-everymatrix/")],
+    "everymatrix": [("SOFTSWISS vs EveryMatrix (2026)", "/compare/softswiss-vs-everymatrix/")],
+    "evolution": [("Evolution vs Pragmatic Play (2026)", "/compare/evolution-vs-pragmatic-play/")],
+    "pragmatic-play": [("Evolution vs Pragmatic Play (2026)", "/compare/evolution-vs-pragmatic-play/")],
+    "sportradar": [("Sportradar vs Genius Sports (2026)", "/compare/sportradar-vs-genius-sports/")],
+    "genius-sports": [("Sportradar vs Genius Sports (2026)", "/compare/sportradar-vs-genius-sports/")],
+    "kambi": [("Kambi vs BetConstruct (2026)", "/compare/kambi-vs-betconstruct/")],
+    "betconstruct": [("Kambi vs BetConstruct (2026)", "/compare/kambi-vs-betconstruct/")],
+    "tether": [("Tether (USDT) vs Circle (USDC) (2026)", "/compare/usdt-vs-usdc-igaming/")],
+    "circle": [("Tether (USDT) vs Circle (USDC) (2026)", "/compare/usdt-vs-usdc-igaming/")],
+    "bitcoin": [("Bitcoin (BTC) vs Solana (SOL) (2026)", "/compare/bitcoin-vs-solana-crypto-casinos/")],
+    "solana": [("Bitcoin (BTC) vs Solana (SOL) (2026)", "/compare/bitcoin-vs-solana-crypto-casinos/")],
+    "ethereum": [("Ethereum (ETH) vs Solana (SOL) (2026)", "/compare/ethereum-vs-solana-web3-gaming/")],
+    "prizepicks": [("PrizePicks vs Underdog (2026)", "/compare/prizepicks-vs-underdog/")],
+    "underdog-fantasy": [("PrizePicks vs Underdog (2026)", "/compare/prizepicks-vs-underdog/")],
+    "vgw-holdings": [("VGW (Chumba) vs McLuck (2026)", "/compare/vgw-chumba-vs-mcluck/")],
+    "b2services-mcluck": [("VGW (Chumba) vs McLuck (2026)", "/compare/vgw-chumba-vs-mcluck/")],
+}
+
+COMPANY_TRACKERS = {
+    "kalshi": [("Kalshi & Prediction Markets Legal Tracker (2026)", "/trackers/kalshi-prediction-markets-legal-tracker/")],
+    "polymarket": [("Kalshi & Prediction Markets Legal Tracker (2026)", "/trackers/kalshi-prediction-markets-legal-tracker/")],
+    "vgw-holdings": [("U.S. Sweepstakes Casino Bans Tracker (2026)", "/trackers/us-sweepstakes-bans-2026/")],
+    "b2services-mcluck": [("U.S. Sweepstakes Casino Bans Tracker (2026)", "/trackers/us-sweepstakes-bans-2026/")],
+    "stake": [("U.S. Sweepstakes Casino Bans Tracker (2026)", "/trackers/us-sweepstakes-bans-2026/"), ("Curacao LOK Licensing Tracker (2026)", "/trackers/curacao-lok-crypto-licensing-tracker/")],
+    "softswiss": [("Curacao LOK Licensing Tracker (2026)", "/trackers/curacao-lok-crypto-licensing-tracker/")],
+    "everymatrix": [("Curacao LOK Licensing Tracker (2026)", "/trackers/curacao-lok-crypto-licensing-tracker/"), ("iGaming M&A & Funding Tracker (2026)", "/trackers/igaming-ma-funding-tracker-2026/")],
+    "draftkings": [("U.S. iGaming Legislation Tracker (2026)", "/trackers/us-igaming-legislation-tracker-2026/"), ("iGaming M&A & Funding Tracker (2026)", "/trackers/igaming-ma-funding-tracker-2026/")],
+    "fanduel": [("U.S. iGaming Legislation Tracker (2026)", "/trackers/us-igaming-legislation-tracker-2026/")],
+    "betmgm": [("U.S. iGaming Legislation Tracker (2026)", "/trackers/us-igaming-legislation-tracker-2026/")],
+    "caesars-entertainment": [("U.S. iGaming Legislation Tracker (2026)", "/trackers/us-igaming-legislation-tracker-2026/")],
+    "evolution": [("iGaming M&A & Funding Tracker (2026)", "/trackers/igaming-ma-funding-tracker-2026/")],
+}
+
+METHODOLOGY_NOTE = (
+    "Mention counts, quarterly velocity, and share percentages measure press/media coverage within "
+    "CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share."
+)
+
+
 def build_all_companies():
     articles = load_unique_articles()
+    intel_events = load_intelligence_events()
     total_corpus = len(articles)
     updated_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     body_header, footer_tail = extract_template_shell()
@@ -262,10 +354,29 @@ def build_all_companies():
         ]
 
         q_sorted = sorted(quarters.items(), reverse=True)[:8]
+        qoq_pct = None
+        if len(q_sorted) >= 2 and q_sorted[1][1] > 0:
+            qoq_pct = round(((q_sorted[0][1] - q_sorted[1][1]) / q_sorted[1][1]) * 100, 1)
         cat_rows = [[c, f"{n:,}", f"{round(n * 100 / count, 1) if count else 0.0}%"] for c, n in cats.most_common()]
         q_rows = [[q, f"{n:,}"] for q, n in q_sorted]
         top_cats_str = ", ".join(f"{c} ({n:,})" for c, n in cats.most_common(3)) or "press-releases"
+        top_sources_str = ", ".join(s for s, _ in sources.most_common(3)) or "industry wire sources"
         latest_headline = recent_20[0]["title"] if recent_20 else "No recent headline indexed"
+
+        matched_intel = [ev for ev in intel_events if rx.search(ev["haystack"])][:8]
+        related_comp = COMPANY_COMPARISONS.get(slug, [])
+        related_trk = COMPANY_TRACKERS.get(slug, [])
+        qoq_phrase = (
+            f" Recent momentum ({q_sorted[0][0]} vs {q_sorted[1][0]}): {'+' if qoq_pct >= 0 else ''}{qoq_pct}% coverage volume."
+            if qoq_pct is not None
+            else ""
+        )
+        company_overview = (
+            f"{name} is tracked by CryptoCasinoMedia as a {role}. "
+            f"Across {total_corpus:,} indexed B2B articles ({oldest_date} to {latest_date}), {name} appears in {count:,} unique releases "
+            f"({share_pct}% corpus coverage share), concentrated primarily in {top_cats_str} and most frequently reported by {top_sources_str}."
+            f"{qoq_phrase}"
+        )
 
         faq_items = [
             (
@@ -301,13 +412,37 @@ def build_all_companies():
             for q, a in faq_items
         )
 
+        intel_html = ""
+        if matched_intel:
+            intel_rows_html = "\n".join(
+                f'<li class="py-2.5 border-b border-gray-100 last:border-0 text-sm flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">'
+                f'<div><span class="inline-block text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 bg-blue-50 text-blue-800 rounded-sm mr-2">{html_lib.escape(ev["type"])}</span>'
+                f'<a href="{html_lib.escape(ev["url"])}" class="font-medium text-gray-900 hover:text-blue-700">{html_lib.escape(ev["title"])}</a></div>'
+                f'<div class="text-xs font-mono text-gray-500 shrink-0">{html_lib.escape(ev["date"])}{(" · " + html_lib.escape(ev["amountLabel"])) if ev["amountLabel"] else ""}</div>'
+                f'</li>'
+                for ev in matched_intel
+            )
+            intel_html = f'<section class="mb-10"><h2 class="text-xl font-semibold text-gray-900 mb-3">Corporate &amp; Regulatory Intelligence Signals ({len(matched_intel)})</h2><div class="bg-white border border-gray-200 rounded-sm px-5 py-1"><ul class="m-0 p-0 list-none">{intel_rows_html}</ul></div></section>'
+
+        related_hubs_html = ""
+        if related_comp or related_trk:
+            links = [
+                f'<a href="{html_lib.escape(u)}" class="inline-flex items-center px-3 py-1.5 text-xs font-medium bg-blue-50 hover:bg-blue-100 text-blue-800 rounded-sm">{html_lib.escape(t)} &rarr;</a>'
+                for t, u in (related_trk + related_comp)
+            ]
+            related_hubs_html = f'<section class="mb-10 bg-gray-50 border border-gray-200 p-4 rounded-sm"><div class="text-[11px] font-mono uppercase tracking-wider text-gray-600 font-semibold mb-2">Related Live Trackers &amp; 2026 Comparisons</div><div class="flex flex-wrap gap-2">{" ".join(links)}</div></section>'
+
         main_html = f"""
         <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
           <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/companies/" class="hover:text-gray-900">Company Intelligence</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">{html_lib.escape(name)}</span></nav>
           <div class="border-b border-gray-200 pb-8 mb-8">
             <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">ENTITY INTELLIGENCE HUB · {html_lib.escape(role.upper())}</div>
             <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">{html_lib.escape(name)} — Industry Coverage &amp; Market Intelligence</h1>
-            <p class="text-base text-gray-700 leading-relaxed">{html_lib.escape(faq_items[0][1])}</p>
+            <div class="bg-blue-50/50 border border-gray-200 border-l-4 border-l-blue-700 p-4 rounded-sm mb-4">
+              <div class="text-[10px] font-mono uppercase tracking-wider text-blue-800 font-semibold mb-1">Executive Company Profile &amp; Coverage Analysis</div>
+              <p class="text-sm sm:text-base text-gray-900 leading-relaxed m-0">{html_lib.escape(company_overview)}</p>
+              <p class="text-[11px] text-gray-500 mt-2 m-0 font-mono">{html_lib.escape(METHODOLOGY_NOTE)}</p>
+            </div>
             <div class="flex flex-wrap gap-2 mt-4 text-xs font-mono">
               <a href="{canonical_url}data.json" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">JSON (data.json)</a>
               <a href="{canonical_url}index.md" class="px-3 py-2 bg-gray-100 border border-gray-200 text-gray-800 hover:bg-gray-200 rounded-sm">Markdown (index.md)</a>
@@ -321,6 +456,9 @@ def build_all_companies():
             <div class="border border-gray-200 p-4 bg-gray-50"><div class="text-2xl font-bold text-gray-900">{html_lib.escape(top_cat)}</div><div class="text-xs text-gray-500 mt-1">Primary Vertical</div></div>
             <div class="border border-gray-200 p-4 bg-gray-50"><div class="text-2xl font-bold text-gray-900">{html_lib.escape(latest_date)}</div><div class="text-xs text-gray-500 mt-1">Latest Coverage</div></div>
           </div>
+
+          {related_hubs_html}
+          {intel_html}
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
             <div>
@@ -366,11 +504,20 @@ def build_all_companies():
             "totalCorpusArticles": total_corpus,
             "mentionCount": count,
             "corpusSharePct": share_pct,
+            "qoqChangePct": qoq_pct,
+            "companyOverview": company_overview,
+            "methodologyNote": METHODOLOGY_NOTE,
             "primaryCategory": top_cat,
             "dateRange": {"oldest": oldest_date, "latest": latest_date},
             "categoryBreakdown": [{"category": c, "count": n} for c, n in cats.most_common()],
             "quarterlyVelocity": [{"quarter": q, "count": n} for q, n in q_sorted],
             "topSources": [{"source": s, "count": n} for s, n in sources.most_common(5)],
+            "intelligenceEvents": [
+                {k: v for k, v in ev.items() if k != "haystack"}
+                for ev in matched_intel
+            ],
+            "relatedComparisons": [{"title": t, "url": f"{BASE_URL}{u}"} for t, u in related_comp],
+            "relatedTrackers": [{"title": t, "url": f"{BASE_URL}{u}"} for t, u in related_trk],
             "faq": [{"question": q, "answer": a} for q, a in faq_items],
             "recentArticles": recent_20,
         }
@@ -385,11 +532,24 @@ def build_all_companies():
             f"- **Indexed Coverage**: {count:,} articles ({share_pct}% of {total_corpus:,}-article corpus, {oldest_date} to {latest_date})",
             f"- **Primary Vertical**: {top_cat}",
             f"- **Official / Wikidata**: {', '.join([u for u in ([official_url] + list(same_as)) if u])}",
+            f"- **Data Scope**: {METHODOLOGY_NOTE}",
+            "",
+            "## Executive Company Profile & Coverage Analysis",
+            company_overview,
             "",
             "## Direct Answers (AEO Summary)",
         ]
         for q, a in faq_items:
             md_lines.extend([f"- **{q}** {a}"])
+        if related_trk or related_comp:
+            md_lines.extend(["", "## Related Trackers & 2026 Comparisons"])
+            for t, u in (related_trk + related_comp):
+                md_lines.append(f"- [{t}]({BASE_URL}{u})")
+        if matched_intel:
+            md_lines.extend(["", f"## Corporate & Regulatory Intelligence Signals ({len(matched_intel)})"])
+            for ev in matched_intel:
+                amt = f" · {ev['amountLabel']}" if ev["amountLabel"] else ""
+                md_lines.append(f"- **[{ev['type']}]** {ev['date']}{amt} — [{ev['title']}]({ev['url']})")
         md_lines.extend([
             "",
             "## Coverage by Vertical",

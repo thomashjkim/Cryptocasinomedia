@@ -12,10 +12,13 @@
       "https://www.wikidata.org/wiki/Q51881548"
     ]
   },
-  "updatedAt": "2026-12-22T18:39:01Z",
+  "updatedAt": "2026-12-22T21:04:26Z",
   "totalCorpusArticles": 68312,
   "mentionCount": 556,
   "corpusSharePct": 0.81,
+  "qoqChangePct": 12.7,
+  "companyOverview": "Tether (USDT) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Payment Rail. Across 68,312 indexed B2B articles (2018-01-30 to 2026-12-21), Tether (USDT) appears in 556 unique releases (0.81% corpus coverage share), concentrated primarily in payments (491), sportsbook (47), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +12.7% coverage volume.",
+  "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-01-30",
@@ -95,6 +98,85 @@
       "count": 8
     }
   ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-26",
+      "title": "Tether commits $14.5 million to a fintech that uses rival Circle’s USDC for Visa settlement",
+      "amountLabel": "$14.5M",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-24",
+      "title": "Tether Makes Strategic Investment in SCRYPT to Expand Institutional Stablecoin Infrastructure",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-24",
+      "title": "CMCC Global Partners with Tether and Bitfinex Securities to Launch the First Tokenised Fund-of-Funds Under El Salvador's Digital Asset Framework",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-17",
+      "title": "PrimeXBT Launches Anthropic Pre-IPO Crypto Futures, Opening New AI Trading Opportunities",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/primexbt-launches-anthropic-pre-ipo-crypto-futures-opening-new-ai-trading-oppo-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-17",
+      "title": "PrimeXBT Launches Anthropic Pre-IPO Crypto Futures, Bringing New Trading Opportunities in AI",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/primexbt-launches-anthropic-pre-ipo-crypto-futures-bringing-new-trading-opport-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-10-29",
+      "title": "BC.GAME Integrates Arbitrum Orbit for Instant Layer-2 Stablecoin Settlement",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-for-instant-layer-2-stablecoin-settlement-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-10-23",
+      "title": "BC.GAME Integrates Arbitrum Orbit Layer-2 to Eliminate Gas Fees on Stablecoin Cashier Transactions",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-layer-2-to-eliminate-gas-fees-on-stablecoin-cashier-trans-2026/"
+    }
+  ],
+  "relatedComparisons": [
+    {
+      "title": "Tether (USDT) vs Circle (USDC) (2026)",
+      "url": "https://cryptocasinomedia.com/compare/usdt-vs-usdc-igaming/"
+    }
+  ],
+  "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Tether (USDT) covered in the CryptoCasinoMedia 2026 B2B index?",

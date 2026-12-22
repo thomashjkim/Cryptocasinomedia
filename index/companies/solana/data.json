@@ -12,10 +12,13 @@
       "https://www.wikidata.org/wiki/Q106957364"
     ]
   },
-  "updatedAt": "2026-12-22T18:39:01Z",
+  "updatedAt": "2026-12-22T21:04:26Z",
   "totalCorpusArticles": 68312,
   "mentionCount": 847,
   "corpusSharePct": 1.24,
+  "qoqChangePct": -18.6,
+  "companyOverview": "Solana (SOL) is tracked by CryptoCasinoMedia as a High-Throughput Crypto Payment Network. Across 68,312 indexed B2B articles (2020-04-10 to 2026-12-21), Solana (SOL) appears in 847 unique releases (1.24% corpus coverage share), concentrated primarily in payments (734), sportsbook (106), crypto-casinos (7) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -18.6% coverage volume.",
+  "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2020-04-10",
@@ -91,6 +94,55 @@
       "count": 10
     }
   ],
+  "intelligenceEvents": [
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-24",
+      "title": "Ansem claims wallet hack after an 87 million ANSEM token dump, but on-chain data raises questions",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/ansem-claims-wallet-hack-after-an-87-million-ansem-token-dump-but-on-chain-dat-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-24",
+      "title": "Solana Foundation Launches Solana DvP, an Atomic Settlement Program Built for Financial Institutions",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-24",
+      "title": "Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-23",
+      "title": "Pump.fun Wallet Migration Raises Private Key Security Concerns",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/pumpfun-wallet-migration-raises-private-key-security-concerns-2026/"
+    }
+  ],
+  "relatedComparisons": [
+    {
+      "title": "Bitcoin (BTC) vs Solana (SOL) (2026)",
+      "url": "https://cryptocasinomedia.com/compare/bitcoin-vs-solana-crypto-casinos/"
+    }
+  ],
+  "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?",

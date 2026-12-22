@@ -4,7 +4,7 @@
   "mdUrl": "https://cryptocasinomedia.com/companies/index.md",
   "csvUrl": "https://cryptocasinomedia.com/companies/data.csv",
   "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/",
-  "updatedAt": "2026-12-22T18:39:01Z",
+  "updatedAt": "2026-12-22T21:04:26Z",
   "totalCorpusArticles": 68312,
   "totalTrackedEntities": 101,
   "companies": [
@@ -358,6 +358,19 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/everymatrix/data.json",
       "mdUrl": "https://cryptocasinomedia.com/companies/everymatrix/index.md",
       "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/everymatrix/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "mentionCount": 242,
+      "corpusSharePct": 0.35,
+      "primaryCategory": "sportsbook",
+      "latestDate": "2026-12-03",
+      "url": "https://cryptocasinomedia.com/companies/stake/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/stake/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/companies/stake/index.md",
+      "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/stake/"
     },
     {
       "slug": "tron",
@@ -1242,19 +1255,6 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/roobet/data.json",
       "mdUrl": "https://cryptocasinomedia.com/companies/roobet/index.md",
       "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/roobet/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "mentionCount": 7,
-      "corpusSharePct": 0.01,
-      "primaryCategory": "sportsbook",
-      "latestDate": "2026-08-11",
-      "url": "https://cryptocasinomedia.com/companies/stake/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/stake/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/companies/stake/index.md",
-      "apiUrl": "https://cryptocasinomedia.com/api/v1/companies/stake/"
     },
     {
       "slug": "rollbit",

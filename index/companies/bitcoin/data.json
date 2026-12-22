@@ -12,10 +12,13 @@
       "https://www.wikidata.org/wiki/Q131723"
     ]
   },
-  "updatedAt": "2026-12-22T18:39:01Z",
+  "updatedAt": "2026-12-22T21:04:26Z",
   "totalCorpusArticles": 68312,
   "mentionCount": 10503,
   "corpusSharePct": 15.38,
+  "qoqChangePct": -8.9,
+  "companyOverview": "Bitcoin (BTC) is tracked by CryptoCasinoMedia as a Primary Crypto Casino Settlement Asset. Across 68,312 indexed B2B articles (2014-06-11 to 2026-12-22), Bitcoin (BTC) appears in 10,503 unique releases (15.38% corpus coverage share), concentrated primarily in payments (8,952), sportsbook (1,522), crypto-casinos (18) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -8.9% coverage volume.",
+  "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2014-06-11",
@@ -99,6 +102,95 @@
       "count": 24
     }
   ],
+  "intelligenceEvents": [
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-30",
+      "title": "Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-29",
+      "title": "This Bitcoin treasury sold 7.23 BTC and still raised its Bitcoin per share",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/this-bitcoin-treasury-sold-723-btc-and-still-raised-its-bitcoin-per-share-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-28",
+      "title": "Bitcoin futures were just $38 above spot before Monday’s funding test",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-futures-were-just-38-above-spot-before-mondays-funding-test-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-25",
+      "title": "US banks want access to Fed funding on holidays as Wall Street prepares for longer settlement hours",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/us-banks-want-access-to-fed-funding-on-holidays-as-wall-street-prepares-for-lo-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-25",
+      "title": "US banks want access to Fed funding on holidays as Wall Street prepares for longer settlement hours",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/us-banks-want-access-to-fed-funding-on-holidays-as-wall-street-prepares-for-lo-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-25",
+      "title": "The CFTC opens the door to Bitcoin reserves at US exchanges with a 20% catch",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-24",
+      "title": "Bitcoin’s $5,000 price swing and Anthropic’s IPO decline expose cracks in AI-driven market rally",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-5000-price-swing-and-anthropics-ipo-decline-expose-cracks-in-ai-drive-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-24",
+      "title": "Hyperscale Data Declares Monthly Cash Dividend of $0.2708333 per Share of 13.00% Series D Cumulative Redeemable Perpetual Preferred Stock",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/hyperscale-data-declares-monthly-cash-dividend-of-02708333-per-share-of-1300-ser-2026/"
+    }
+  ],
+  "relatedComparisons": [
+    {
+      "title": "Bitcoin (BTC) vs Solana (SOL) (2026)",
+      "url": "https://cryptocasinomedia.com/compare/bitcoin-vs-solana-crypto-casinos/"
+    }
+  ],
+  "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Bitcoin (BTC) covered in the CryptoCasinoMedia 2026 B2B index?",
