@@ -34,6 +34,10 @@ jobs:
         run: |
           pip install Pillow requests
 
+      - name: Pre-flight Code & SEO Integrity Check
+        run: |
+          python3 scripts/ci_health_check.py
+
       - name: Run Automated Wire Publisher
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
