@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Knoxville (Knoxville TN)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"solana casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Knoxville (Knoxville TN)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **70/100**with primary search focus on **"solana casino"**.
 
 [View Knoxville Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/tennessee/knoxville/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Knoxville metro are
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Knoxville or Tennessee is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Tennessee REDLINE Problem Gambling Support: 1-800-889-9789**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Knoxville DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Knoxville this week Search-trend analysis for Knoxville recorded a relative attention index of 71/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/tennessee/knoxville/how-crypto-gaming-search-trends-changed-knoxville-last-week/)
+- [Knoxville DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Knoxville this week Search-trend analysis for Knoxville recorded a relative attention index of 70/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/tennessee/knoxville/how-crypto-gaming-search-trends-changed-knoxville-last-week/)
 - [Knoxville LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Knoxville (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Knoxville. Read legal guide →](https://cryptocasinomedia.com/local/tennessee/knoxville/crypto-gambling-and-advertising-legal-regulatory-guide-knoxville-2026/)
 
 #### 12-Week Search Attention Trend — Knoxville
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 8 | 55 | -47 |
-| W2 | Sep 27 – Oct 3, 2026 | 9 | 47 | -38 |
-| W3 | Oct 4 – Oct 10, 2026 | 33 | 49 | -16 |
-| W4 | Oct 11 – Oct 17, 2026 | 9 | 36 | -27 |
-| W5 | Oct 18 – Oct 24, 2026 | 28 | 42 | -14 |
-| W6 | Oct 25 – Oct 31, 2026 | 8 | 48 | -40 |
-| W7 | Nov 1 – Nov 7, 2026 | 39 | 45 | -6 |
-| W8 | Nov 8 – Nov 14, 2026 | 8 | 33 | -25 |
-| W9 | Nov 15 – Nov 21, 2026 | 8 | 47 | -39 |
-| W10 | Nov 22 – Nov 28, 2026 | 8 | 72 | -64 |
-| W11 | Nov 29 – Dec 5, 2026 | 52 | 57 | -5 |
-| W12 | Dec 6 – Dec 12, 2026 | 71 | 64 | +7 |
+| W1 | Sep 27 – Oct 3, 2026 | 69 | 44 | +25 |
+| W2 | Oct 4 – Oct 10, 2026 | 29 | 50 | -21 |
+| W3 | Oct 11 – Oct 17, 2026 | 8 | 36 | -28 |
+| W4 | Oct 18 – Oct 24, 2026 | 9 | 39 | -30 |
+| W5 | Oct 25 – Oct 31, 2026 | 8 | 50 | -42 |
+| W6 | Nov 1 – Nov 7, 2026 | 56 | 45 | +11 |
+| W7 | Nov 8 – Nov 14, 2026 | 9 | 33 | -24 |
+| W8 | Nov 15 – Nov 21, 2026 | 8 | 52 | -44 |
+| W9 | Nov 22 – Nov 28, 2026 | 8 | 72 | -64 |
+| W10 | Nov 29 – Dec 5, 2026 | 70 | 59 | +11 |
+| W11 | Dec 6 – Dec 12, 2026 | 63 | 61 | +2 |
+| W12 | Dec 13 – Dec 19, 2026 | 70 | 61 | +9 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Knoxville, Tennessee**increased from 8/100 in W1 to 71/100 in W12, averaging 23.4/100 (12-week high: 71, low: 8) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Knoxville, Tennessee**increased from 69/100 in W1 to 70/100 in W12, averaging 33.9/100 (12-week high: 70, low: 8) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Tennessee Markets
 

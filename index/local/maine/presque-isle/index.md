@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Presque Isle (Presque Isle ME)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **39/100**with primary search focus on **"solana casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Presque Isle (Presque Isle ME)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **38/100**with primary search focus on **"solana casino"**.
 
 [View Presque Isle Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/maine/presque-isle/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Presque Isle metro 
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Presque Isle or Maine is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Maine Problem Gambling Helpline: 2-1-1 Maine (or 1-800-GAMBLER)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Presque Isle DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Presque Isle this week Search-trend analysis for Presque Isle recorded a relative attention index of 39/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/maine/presque-isle/how-crypto-gaming-search-trends-changed-presque-isle-last-week/)
+- [Presque Isle DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Presque Isle this week Search-trend analysis for Presque Isle recorded a relative attention index of 38/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/maine/presque-isle/how-crypto-gaming-search-trends-changed-presque-isle-last-week/)
 - [Presque Isle LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Presque Isle (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Presque Isle. Read legal guide →](https://cryptocasinomedia.com/local/maine/presque-isle/crypto-gambling-and-advertising-legal-regulatory-guide-presque-isle-2026/)
 
 #### 12-Week Search Attention Trend — Presque Isle
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 33 | 55 | -22 |
-| W2 | Sep 27 – Oct 3, 2026 | 29 | 47 | -18 |
-| W3 | Oct 4 – Oct 10, 2026 | 30 | 49 | -19 |
-| W4 | Oct 11 – Oct 17, 2026 | 24 | 36 | -12 |
-| W5 | Oct 18 – Oct 24, 2026 | 25 | 42 | -17 |
-| W6 | Oct 25 – Oct 31, 2026 | 30 | 48 | -18 |
-| W7 | Nov 1 – Nov 7, 2026 | 27 | 45 | -18 |
-| W8 | Nov 8 – Nov 14, 2026 | 19 | 33 | -14 |
-| W9 | Nov 15 – Nov 21, 2026 | 29 | 47 | -18 |
-| W10 | Nov 22 – Nov 28, 2026 | 43 | 72 | -29 |
-| W11 | Nov 29 – Dec 5, 2026 | 35 | 57 | -22 |
-| W12 | Dec 6 – Dec 12, 2026 | 39 | 64 | -25 |
+| W1 | Sep 27 – Oct 3, 2026 | 27 | 44 | -17 |
+| W2 | Oct 4 – Oct 10, 2026 | 31 | 50 | -19 |
+| W3 | Oct 11 – Oct 17, 2026 | 23 | 36 | -13 |
+| W4 | Oct 18 – Oct 24, 2026 | 25 | 39 | -14 |
+| W5 | Oct 25 – Oct 31, 2026 | 30 | 50 | -20 |
+| W6 | Nov 1 – Nov 7, 2026 | 29 | 45 | -16 |
+| W7 | Nov 8 – Nov 14, 2026 | 20 | 33 | -13 |
+| W8 | Nov 15 – Nov 21, 2026 | 30 | 52 | -22 |
+| W9 | Nov 22 – Nov 28, 2026 | 43 | 72 | -29 |
+| W10 | Nov 29 – Dec 5, 2026 | 35 | 59 | -24 |
+| W11 | Dec 6 – Dec 12, 2026 | 38 | 61 | -23 |
+| W12 | Dec 13 – Dec 19, 2026 | 38 | 61 | -23 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Presque Isle, Maine**increased from 33/100 in W1 to 39/100 in W12, averaging 30.2/100 (12-week high: 43, low: 19) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Presque Isle, Maine**increased from 27/100 in W1 to 38/100 in W12, averaging 30.8/100 (12-week high: 43, low: 20) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Maine Markets
 

@@ -30,7 +30,31 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (55609)
+### Articles & Coverage (55613)
+
+sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
+
+#### [ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
+
+ACR Poker Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in...
+
+crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
+
+#### [Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/)
+
+(NYSE: BMNR) Bitmine Immersion Technologies, Inc. („Bitmine" oder das „Unternehmen"), ein Unternehmen des Ethereum-Netzwerks, gab heute die...
+
+payments • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
+
+#### [Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
+
+Binance today announced new USDC-settled perpetual futures contracts under its TradFi (traditional finance) category, the first in its range of...
+
+payments • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
+
+#### [Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
+
+Binance Research, the market research arm of the global financial platform, Binance, has recently published a new research report titled "From...
 
 crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 21, 2026
 

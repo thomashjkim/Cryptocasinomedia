@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Bowling Green (Bowling Green KY)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **67/100**with primary search focus on **"sweepstakes casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Bowling Green (Bowling Green KY)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"sweepstakes casino"**.
 
 [View Bowling Green Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/kentucky/bowling-green/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Bowling Green metro
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Bowling Green or Kentucky is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Kentucky Council on Problem Gambling: 1-800-GAMBLER (1-800-426-2537)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Bowling Green DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Bowling Green this week Search-trend analysis for Bowling Green recorded a relative attention index of 67/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/kentucky/bowling-green/how-crypto-gaming-search-trends-changed-bowling-green-last-week/)
+- [Bowling Green DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Bowling Green this week Search-trend analysis for Bowling Green recorded a relative attention index of 64/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/kentucky/bowling-green/how-crypto-gaming-search-trends-changed-bowling-green-last-week/)
 - [Bowling Green LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Bowling Green (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Bowling Green. Read legal guide →](https://cryptocasinomedia.com/local/kentucky/bowling-green/crypto-gambling-and-advertising-legal-regulatory-guide-bowling-green-2026/)
 
 #### 12-Week Search Attention Trend — Bowling Green
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
-| W2 | Sep 27 – Oct 3, 2026 | 51 | 47 | +4 |
-| W3 | Oct 4 – Oct 10, 2026 | 52 | 49 | +3 |
-| W4 | Oct 11 – Oct 17, 2026 | 40 | 36 | +4 |
-| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
-| W6 | Oct 25 – Oct 31, 2026 | 50 | 48 | +2 |
-| W7 | Nov 1 – Nov 7, 2026 | 49 | 45 | +4 |
-| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
-| W9 | Nov 15 – Nov 21, 2026 | 50 | 47 | +3 |
-| W10 | Nov 22 – Nov 28, 2026 | 75 | 72 | +3 |
-| W11 | Nov 29 – Dec 5, 2026 | 61 | 57 | +4 |
-| W12 | Dec 6 – Dec 12, 2026 | 67 | 64 | +3 |
+| W1 | Sep 27 – Oct 3, 2026 | 46 | 44 | +2 |
+| W2 | Oct 4 – Oct 10, 2026 | 54 | 50 | +4 |
+| W3 | Oct 11 – Oct 17, 2026 | 39 | 36 | +3 |
+| W4 | Oct 18 – Oct 24, 2026 | 43 | 39 | +4 |
+| W5 | Oct 25 – Oct 31, 2026 | 52 | 50 | +2 |
+| W6 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
+| W7 | Nov 8 – Nov 14, 2026 | 37 | 33 | +4 |
+| W8 | Nov 15 – Nov 21, 2026 | 54 | 52 | +2 |
+| W9 | Nov 22 – Nov 28, 2026 | 75 | 72 | +3 |
+| W10 | Nov 29 – Dec 5, 2026 | 62 | 59 | +3 |
+| W11 | Dec 6 – Dec 12, 2026 | 65 | 61 | +4 |
+| W12 | Dec 13 – Dec 19, 2026 | 64 | 61 | +3 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Bowling Green, Kentucky**increased from 57/100 in W1 to 67/100 in W12, averaging 52.6/100 (12-week high: 75, low: 35) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Bowling Green, Kentucky**increased from 46/100 in W1 to 64/100 in W12, averaging 53.2/100 (12-week high: 75, low: 37) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Kentucky Markets
 

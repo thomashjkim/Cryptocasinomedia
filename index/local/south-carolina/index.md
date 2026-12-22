@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across South Caroli
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **South Carolina**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"sweepstakes casino"**across 5 tracked Nielsen DMAs in South Carolina. For state compliance metrics, see the [South Carolina regulatory framework](https://cryptocasinomedia.com/regulation/us/south-carolina/) .
+Welcome to the CryptoCasinoMedia coverage hub for **South Carolina**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **62/100**with primary search focus on **"sweepstakes casino"**across 5 tracked Nielsen DMAs in South Carolina. For state compliance metrics, see the [South Carolina regulatory framework](https://cryptocasinomedia.com/regulation/us/south-carolina/) .
 
 ### Is Crypto Casino Gambling Legal in South Carolina in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Restricted / High Scrutiny (S.C. Code Ann. § 16-19-10; severe anti-gambling statutes)
 Regulator
 South Carolina Attorney General
-- [South Carolina DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in South Carolina this week Search-trend analysis for South Carolina recorded a relative attention index of 65/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/south-carolina/how-crypto-gaming-search-trends-changed-south-carolina-last-week/)
+- [South Carolina DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in South Carolina this week Search-trend analysis for South Carolina recorded a relative attention index of 62/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/south-carolina/how-crypto-gaming-search-trends-changed-south-carolina-last-week/)
 - [South Carolina RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in South Carolina by Search Interest See which tracked crypto-casino brands are attracting the most search attention in South Carolina, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/south-carolina/top-10-crypto-casinos-south-carolina/)
 - [South Carolina LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: South Carolina (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for South Carolina. Read legal guide →](https://cryptocasinomedia.com/local/south-carolina/crypto-gambling-and-advertising-legal-regulatory-guide-south-carolina-2026/)
 - [SOUTH CAROLINA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in South Carolina: Gambling Winnings & State Rules (2026) Authoritative breakdown of South Carolina Department of Revenue (SCDOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for South Carolina. Read tax guide →](https://cryptocasinomedia.com/local/south-carolina/crypto-casino-taxes-south-carolina/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 54 | 55 | -1 |
-| W2 | Sep 27 – Oct 3, 2026 | 46 | 47 | -1 |
-| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
-| W4 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
-| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
-| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
-| W7 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
-| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
-| W9 | Nov 15 – Nov 21, 2026 | 46 | 47 | -1 |
-| W10 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
-| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
-| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
+| W1 | Sep 27 – Oct 3, 2026 | 43 | 44 | -1 |
+| W2 | Oct 4 – Oct 10, 2026 | 49 | 50 | -1 |
+| W3 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W4 | Oct 18 – Oct 24, 2026 | 40 | 39 | +1 |
+| W5 | Oct 25 – Oct 31, 2026 | 52 | 50 | +2 |
+| W6 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W7 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W8 | Nov 15 – Nov 21, 2026 | 54 | 52 | +2 |
+| W9 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W10 | Nov 29 – Dec 5, 2026 | 58 | 59 | -1 |
+| W11 | Dec 6 – Dec 12, 2026 | 60 | 61 | -1 |
+| W12 | Dec 13 – Dec 19, 2026 | 62 | 61 | +1 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **South Carolina**increased from 54/100 in W1 to 65/100 in W12, averaging 49.7/100 (12-week high: 71, low: 35) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **South Carolina**increased from 43/100 in W1 to 62/100 in W12, averaging 50.2/100 (12-week high: 71, low: 34) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore South Carolina Markets (5 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Strictly Prohibited
 - **Sweepstakes**: Restricted / High Scrutiny (S.C. Code Ann. § 16-19-10; severe anti-gambling statutes)
 - **Regulator**: South Carolina Attorney General (S.C. Code Ann. § 16-19-10 et seq.; S.C. Code Ann. § 39-5-10)
-- **Matched Press Releases in 65,041-Article Corpus**: 35
+- **Matched Press Releases in 65,045-Article Corpus**: 35
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/south-carolina/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/south-carolina/)
 

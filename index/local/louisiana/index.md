@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Louisiana me
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Louisiana**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"sports betting"**across 7 tracked Nielsen DMAs in Louisiana. For state compliance metrics, see the [Louisiana regulatory framework](https://cryptocasinomedia.com/regulation/us/louisiana/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Louisiana**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **60/100**with primary search focus on **"sports betting"**across 7 tracked Nielsen DMAs in Louisiana. For state compliance metrics, see the [Louisiana regulatory framework](https://cryptocasinomedia.com/regulation/us/louisiana/) .
 
 ### Is Crypto Casino Gambling Legal in Louisiana in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Active Enforcement / High Risk (La. R.S. § 14:90; strict statutory definitions of illegal gambling)
 Regulator
 Louisiana Gaming Control Board (LGCB)
-- [Louisiana DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Louisiana this week Search-trend analysis for Louisiana recorded a relative attention index of 63/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/louisiana/how-crypto-gaming-search-trends-changed-louisiana-last-week/)
+- [Louisiana DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Louisiana this week Search-trend analysis for Louisiana recorded a relative attention index of 60/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/louisiana/how-crypto-gaming-search-trends-changed-louisiana-last-week/)
 - [Louisiana RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Louisiana by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Louisiana, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/louisiana/top-10-crypto-casinos-louisiana/)
 - [Louisiana LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Louisiana (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Louisiana. Read legal guide →](https://cryptocasinomedia.com/local/louisiana/crypto-gambling-and-advertising-legal-regulatory-guide-louisiana-2026/)
 - [LOUISIANA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Louisiana: Gambling Winnings & State Rules (2026) Authoritative breakdown of Louisiana Department of Revenue (LDR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Louisiana. Read tax guide →](https://cryptocasinomedia.com/local/louisiana/crypto-casino-taxes-louisiana/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
-| W2 | Sep 27 – Oct 3, 2026 | 49 | 47 | +2 |
-| W3 | Oct 4 – Oct 10, 2026 | 49 | 49 | 0 |
-| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
-| W5 | Oct 18 – Oct 24, 2026 | 41 | 42 | -1 |
-| W6 | Oct 25 – Oct 31, 2026 | 47 | 48 | -1 |
-| W7 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
-| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
-| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
-| W10 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
-| W11 | Nov 29 – Dec 5, 2026 | 57 | 57 | 0 |
-| W12 | Dec 6 – Dec 12, 2026 | 63 | 64 | -1 |
+| W1 | Sep 27 – Oct 3, 2026 | 46 | 44 | +2 |
+| W2 | Oct 4 – Oct 10, 2026 | 52 | 50 | +2 |
+| W3 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
+| W4 | Oct 18 – Oct 24, 2026 | 38 | 39 | -1 |
+| W5 | Oct 25 – Oct 31, 2026 | 49 | 50 | -1 |
+| W6 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
+| W7 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W8 | Nov 15 – Nov 21, 2026 | 51 | 52 | -1 |
+| W9 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W10 | Nov 29 – Dec 5, 2026 | 61 | 59 | +2 |
+| W11 | Dec 6 – Dec 12, 2026 | 61 | 61 | 0 |
+| W12 | Dec 13 – Dec 19, 2026 | 60 | 61 | -1 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Louisiana**increased from 57/100 in W1 to 63/100 in W12, averaging 49.8/100 (12-week high: 74, low: 32) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Louisiana**increased from 46/100 in W1 to 60/100 in W12, averaging 50.3/100 (12-week high: 74, low: 32) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Louisiana Markets (7 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail in 55 of 64 parishes under La. R.S. § 27:601)
 - **Sweepstakes**: Active Enforcement / High Risk (La. R.S. § 14:90; strict statutory definitions of illegal gambling)
 - **Regulator**: Louisiana Gaming Control Board (LGCB) (La. R.S. § 27:601 et seq.; La. R.S. § 14:90 et seq.)
-- **Matched Press Releases in 65,041-Article Corpus**: 218
+- **Matched Press Releases in 65,045-Article Corpus**: 218
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/louisiana/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/louisiana/)
 

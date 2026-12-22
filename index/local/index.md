@@ -69,8 +69,8 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 [View Distribution Plans](https://cryptocasinomedia.com/submit/)
 
 <!-- SYNERGY_LOCAL_START -->
-## 51-Jurisdiction Wire & Regulatory Synergy (65,041 Articles Indexed)
-- **Matched Regional Press Releases**: 8,765 unique articles mapped across US state regulatory hubs (wire datelines filtered).
+## 51-Jurisdiction Wire & Regulatory Synergy (65,045 Articles Indexed)
+- **Matched Regional Press Releases**: 8,766 unique articles mapped across US state regulatory hubs (wire datelines filtered).
 - **REST API v1**: `GET https://cryptocasinomedia.com/api/v1/local/` · `GET https://cryptocasinomedia.com/api/v1/local/{state}/`
 - **NLWeb Q&A**: `GET https://cryptocasinomedia.com/api/ask/?query=is+sweepstakes+legal+in+California`
 - **MCP Tool**: `get_local_market_intelligence` on `https://cryptocasinomedia.com/api/mcp/`
@@ -95,7 +95,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 | [Colorado](https://cryptocasinomedia.com/local/colorado/) | CO | 270 | Unauthorized (Retail commercial gaming in Black Hawk, Central City, Cripple Creek only) | Available (Standard promotional sweepstakes under C.R.S. § 18-10-102) | [data.json](https://cryptocasinomedia.com/local/colorado/data.json) | [index.md](https://cryptocasinomedia.com/local/colorado/index.md) |
 | [Missouri](https://cryptocasinomedia.com/local/missouri/) | MO | 269 | Unauthorized (Commercial riverboat casinos operational) | Available (Standard promotional rules under Mo. Rev. Stat. § 572.010) | [data.json](https://cryptocasinomedia.com/local/missouri/data.json) | [index.md](https://cryptocasinomedia.com/local/missouri/index.md) |
 | [Maryland](https://cryptocasinomedia.com/local/maryland/) | MD | 260 | Unauthorized (Retail commercial casinos operational; iGaming referendum pending) | Available (Standard promotional sweepstakes under Md. Code Ann., Crim. Law § 12-101) | [data.json](https://cryptocasinomedia.com/local/maryland/data.json) | [index.md](https://cryptocasinomedia.com/local/maryland/index.md) |
-| [Connecticut](https://cryptocasinomedia.com/local/connecticut/) | CT | 257 | Legal & Regulated (Operational via Mashantucket Pequot & Mohegan tribal agreements under C.G.S. § 12-850) | Restricted / Active Scrutiny (DCP Gaming Division regulatory monitoring) | [data.json](https://cryptocasinomedia.com/local/connecticut/data.json) | [index.md](https://cryptocasinomedia.com/local/connecticut/index.md) |
+| [Connecticut](https://cryptocasinomedia.com/local/connecticut/) | CT | 258 | Legal & Regulated (Operational via Mashantucket Pequot & Mohegan tribal agreements under C.G.S. § 12-850) | Restricted / Active Scrutiny (DCP Gaming Division regulatory monitoring) | [data.json](https://cryptocasinomedia.com/local/connecticut/data.json) | [index.md](https://cryptocasinomedia.com/local/connecticut/index.md) |
 | [Georgia](https://cryptocasinomedia.com/local/georgia/) | GA | 248 | Unauthorized / Prohibited | Active Enforcement / High Risk (O.C.G.A. § 16-12-20; AG review of promotional coin models) | [data.json](https://cryptocasinomedia.com/local/georgia/data.json) | [index.md](https://cryptocasinomedia.com/local/georgia/index.md) |
 | [Mississippi](https://cryptocasinomedia.com/local/mississippi/) | MS | 231 | Unauthorized (Commercial riverboat/land-based and tribal casinos operational) | Available (Standard promotional sweepstakes under Miss. Code Ann. § 97-33-1) | [data.json](https://cryptocasinomedia.com/local/mississippi/data.json) | [index.md](https://cryptocasinomedia.com/local/mississippi/index.md) |
 | [Kentucky](https://cryptocasinomedia.com/local/kentucky/) | KY | 225 | Unauthorized / Prohibited | Active Enforcement / High Risk (KRS § 528.010; aggressive domain seizure litigation history) | [data.json](https://cryptocasinomedia.com/local/kentucky/data.json) | [index.md](https://cryptocasinomedia.com/local/kentucky/index.md) |

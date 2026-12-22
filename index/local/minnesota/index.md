@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Minnesota me
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Minnesota**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in Minnesota. For state compliance metrics, see the [Minnesota regulatory framework](https://cryptocasinomedia.com/regulation/us/minnesota/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Minnesota**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **62/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in Minnesota. For state compliance metrics, see the [Minnesota regulatory framework](https://cryptocasinomedia.com/regulation/us/minnesota/) .
 
 ### Is Crypto Casino Gambling Legal in Minnesota in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under Minn. Stat. § 609.75)
 Regulator
 Minnesota Alcohol and Gambling Enforcement Division (AGED) / Minnesota Attorney General
-- [Minnesota DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Minnesota this week Search-trend analysis for Minnesota recorded a relative attention index of 65/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/minnesota/how-crypto-gaming-search-trends-changed-minnesota-last-week/)
+- [Minnesota DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Minnesota this week Search-trend analysis for Minnesota recorded a relative attention index of 62/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/minnesota/how-crypto-gaming-search-trends-changed-minnesota-last-week/)
 - [Minnesota RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Minnesota by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Minnesota, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/minnesota/top-10-crypto-casinos-minnesota/)
 - [Minnesota LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Minnesota (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Minnesota. Read legal guide →](https://cryptocasinomedia.com/local/minnesota/crypto-gambling-and-advertising-legal-regulatory-guide-minnesota-2026/)
 - [MINNESOTA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Minnesota: Gambling Winnings & State Rules (2026) Authoritative breakdown of Minnesota Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Minnesota. Read tax guide →](https://cryptocasinomedia.com/local/minnesota/crypto-casino-taxes-minnesota/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 56 | 55 | +1 |
-| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
-| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
-| W4 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
-| W5 | Oct 18 – Oct 24, 2026 | 44 | 42 | +2 |
-| W6 | Oct 25 – Oct 31, 2026 | 50 | 48 | +2 |
-| W7 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
-| W8 | Nov 8 – Nov 14, 2026 | 33 | 33 | 0 |
-| W9 | Nov 15 – Nov 21, 2026 | 48 | 47 | +1 |
-| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
-| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
-| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
+| W1 | Sep 27 – Oct 3, 2026 | 45 | 44 | +1 |
+| W2 | Oct 4 – Oct 10, 2026 | 50 | 50 | 0 |
+| W3 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W4 | Oct 18 – Oct 24, 2026 | 40 | 39 | +1 |
+| W5 | Oct 25 – Oct 31, 2026 | 52 | 50 | +2 |
+| W6 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
+| W7 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
+| W8 | Nov 15 – Nov 21, 2026 | 52 | 52 | 0 |
+| W9 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
+| W10 | Nov 29 – Dec 5, 2026 | 59 | 59 | 0 |
+| W11 | Dec 6 – Dec 12, 2026 | 60 | 61 | -1 |
+| W12 | Dec 13 – Dec 19, 2026 | 62 | 61 | +1 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Minnesota**increased from 56/100 in W1 to 65/100 in W12, averaging 50.2/100 (12-week high: 72, low: 33) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Minnesota**increased from 45/100 in W1 to 62/100 in W12, averaging 50.8/100 (12-week high: 73, low: 35) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Minnesota Markets (6 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Prohibited
 - **Sweepstakes**: Available (Standard promotional rules under Minn. Stat. § 609.75)
 - **Regulator**: Minnesota Alcohol and Gambling Enforcement Division (AGED) / Minnesota Attorney General (Minn. Stat. § 609.75 et seq.; Minn. Stat. § 325F.69)
-- **Matched Press Releases in 65,041-Article Corpus**: 131
+- **Matched Press Releases in 65,045-Article Corpus**: 131
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/minnesota/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/minnesota/)
 

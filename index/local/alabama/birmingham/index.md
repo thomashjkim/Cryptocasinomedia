@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Birmingham-Anniston-Tuscaloosa (Birmingham AL)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"crypto casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Birmingham-Anniston-Tuscaloosa (Birmingham AL)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"crypto casino"**.
 
 [View Birmingham-Anniston-Tuscaloosa Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/alabama/birmingham/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Birmingham metro ar
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Birmingham or Alabama is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Alabama Council on Compulsive Gambling: 1-334-279-8601 (or 1-800-GAMBLER)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Birmingham-Anniston-Tuscaloosa DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Birmingham-Anniston-Tuscaloosa this week Search-trend analysis for Birmingham-Anniston-Tuscaloosa recorded a relative attention index of 64/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/alabama/birmingham/how-crypto-gaming-search-trends-changed-birmingham-last-week/)
+- [Birmingham-Anniston-Tuscaloosa DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Birmingham-Anniston-Tuscaloosa this week Search-trend analysis for Birmingham-Anniston-Tuscaloosa recorded a relative attention index of 61/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/alabama/birmingham/how-crypto-gaming-search-trends-changed-birmingham-last-week/)
 - [Birmingham-Anniston-Tuscaloosa LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Birmingham-Anniston-Tuscaloosa (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Birmingham-Anniston-Tuscaloosa. Read legal guide →](https://cryptocasinomedia.com/local/alabama/birmingham/crypto-gambling-and-advertising-legal-regulatory-guide-birmingham-2026/)
 
 #### 12-Week Search Attention Trend — Birmingham-Anniston-Tuscaloosa
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 54 | 55 | -1 |
-| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
-| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
-| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
-| W5 | Oct 18 – Oct 24, 2026 | 42 | 42 | 0 |
-| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
-| W7 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
-| W8 | Nov 8 – Nov 14, 2026 | 36 | 33 | +3 |
-| W9 | Nov 15 – Nov 21, 2026 | 46 | 47 | -1 |
-| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
-| W11 | Nov 29 – Dec 5, 2026 | 57 | 57 | 0 |
-| W12 | Dec 6 – Dec 12, 2026 | 64 | 64 | 0 |
+| W1 | Sep 27 – Oct 3, 2026 | 43 | 44 | -1 |
+| W2 | Oct 4 – Oct 10, 2026 | 50 | 50 | 0 |
+| W3 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
+| W5 | Oct 25 – Oct 31, 2026 | 50 | 50 | 0 |
+| W6 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W7 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W8 | Nov 15 – Nov 21, 2026 | 55 | 52 | +3 |
+| W9 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W10 | Nov 29 – Dec 5, 2026 | 59 | 59 | 0 |
+| W11 | Dec 6 – Dec 12, 2026 | 61 | 61 | 0 |
+| W12 | Dec 13 – Dec 19, 2026 | 61 | 61 | 0 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Birmingham, Alabama**increased from 54/100 in W1 to 64/100 in W12, averaging 49.7/100 (12-week high: 72, low: 36) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Birmingham, Alabama**increased from 43/100 in W1 to 61/100 in W12, averaging 50.2/100 (12-week high: 71, low: 34) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Alabama Markets
 

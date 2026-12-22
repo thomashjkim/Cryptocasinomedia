@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Maine media 
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Maine**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **37/100**with primary search focus on **"solana casino"**across 3 tracked Nielsen DMAs in Maine. For state compliance metrics, see the [Maine regulatory framework](https://cryptocasinomedia.com/regulation/us/maine/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Maine**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **36/100**with primary search focus on **"solana casino"**across 3 tracked Nielsen DMAs in Maine. For state compliance metrics, see the [Maine regulatory framework](https://cryptocasinomedia.com/regulation/us/maine/) .
 
 ### Is Crypto Casino Gambling Legal in Maine in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under 17 M.R.S. § 1831)
 Regulator
 Maine Gambling Control Unit (MGCU)
-- [Maine DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Maine this week Search-trend analysis for Maine recorded a relative attention index of 37/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/maine/how-crypto-gaming-search-trends-changed-maine-last-week/)
+- [Maine DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Maine this week Search-trend analysis for Maine recorded a relative attention index of 36/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/maine/how-crypto-gaming-search-trends-changed-maine-last-week/)
 - [Maine RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Maine by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Maine, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/maine/top-10-crypto-casinos-maine/)
 - [Maine LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Maine (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Maine. Read legal guide →](https://cryptocasinomedia.com/local/maine/crypto-gambling-and-advertising-legal-regulatory-guide-maine-2026/)
 - [MAINE TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Maine: Gambling Winnings & State Rules (2026) Authoritative breakdown of Maine Revenue Services (MRS) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Maine. Read tax guide →](https://cryptocasinomedia.com/local/maine/crypto-casino-taxes-maine/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 31 | 55 | -24 |
-| W2 | Sep 27 – Oct 3, 2026 | 26 | 47 | -21 |
-| W3 | Oct 4 – Oct 10, 2026 | 28 | 49 | -21 |
-| W4 | Oct 11 – Oct 17, 2026 | 22 | 36 | -14 |
-| W5 | Oct 18 – Oct 24, 2026 | 23 | 42 | -19 |
-| W6 | Oct 25 – Oct 31, 2026 | 27 | 48 | -21 |
-| W7 | Nov 1 – Nov 7, 2026 | 25 | 45 | -20 |
-| W8 | Nov 8 – Nov 14, 2026 | 17 | 33 | -16 |
-| W9 | Nov 15 – Nov 21, 2026 | 27 | 47 | -20 |
-| W10 | Nov 22 – Nov 28, 2026 | 40 | 72 | -32 |
-| W11 | Nov 29 – Dec 5, 2026 | 32 | 57 | -25 |
-| W12 | Dec 6 – Dec 12, 2026 | 37 | 64 | -27 |
+| W1 | Sep 27 – Oct 3, 2026 | 25 | 44 | -19 |
+| W2 | Oct 4 – Oct 10, 2026 | 28 | 50 | -22 |
+| W3 | Oct 11 – Oct 17, 2026 | 21 | 36 | -15 |
+| W4 | Oct 18 – Oct 24, 2026 | 23 | 39 | -16 |
+| W5 | Oct 25 – Oct 31, 2026 | 28 | 50 | -22 |
+| W6 | Nov 1 – Nov 7, 2026 | 26 | 45 | -19 |
+| W7 | Nov 8 – Nov 14, 2026 | 18 | 33 | -15 |
+| W8 | Nov 15 – Nov 21, 2026 | 28 | 52 | -24 |
+| W9 | Nov 22 – Nov 28, 2026 | 41 | 72 | -31 |
+| W10 | Nov 29 – Dec 5, 2026 | 32 | 59 | -27 |
+| W11 | Dec 6 – Dec 12, 2026 | 35 | 61 | -26 |
+| W12 | Dec 13 – Dec 19, 2026 | 36 | 61 | -25 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Maine**increased from 31/100 in W1 to 37/100 in W12, averaging 27.9/100 (12-week high: 40, low: 17) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Maine**increased from 25/100 in W1 to 36/100 in W12, averaging 28.4/100 (12-week high: 41, low: 18) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Maine Markets (3 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile operated via Wabanaki Nations under 8 M.R.S. § 1201)
 - **Sweepstakes**: Available (Standard promotional rules under 17 M.R.S. § 1831)
 - **Regulator**: Maine Gambling Control Unit (MGCU) (8 M.R.S. § 1201 et seq.; 17 M.R.S. § 1831)
-- **Matched Press Releases in 65,041-Article Corpus**: 95
+- **Matched Press Releases in 65,045-Article Corpus**: 95
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/maine/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/maine/)
 

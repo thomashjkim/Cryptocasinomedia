@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Rockford (Rockford IL)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **73/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Rockford (Rockford IL)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **62/100**with primary search focus on **"None Detected"**.
 
 [View Rockford Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/illinois/rockford/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Rockford metro are 
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Rockford or Illinois is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Illinois Department of Human Services Problem Gambling: 1-800-GAMBLER (Text 'ILGAMB' to 53342)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Rockford DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Rockford this week Search-trend analysis for Rockford recorded a relative attention index of 73/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/illinois/rockford/how-crypto-gaming-search-trends-changed-rockford-last-week/)
+- [Rockford DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Rockford this week Search-trend analysis for Rockford recorded a relative attention index of 62/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/illinois/rockford/how-crypto-gaming-search-trends-changed-rockford-last-week/)
 - [Rockford LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Rockford (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Rockford. Read legal guide →](https://cryptocasinomedia.com/local/illinois/rockford/crypto-gambling-and-advertising-legal-regulatory-guide-rockford-2026/)
 
 #### 12-Week Search Attention Trend — Rockford
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 12 | 55 | -43 |
-| W2 | Sep 27 – Oct 3, 2026 | 26 | 47 | -21 |
-| W3 | Oct 4 – Oct 10, 2026 | 39 | 49 | -10 |
-| W4 | Oct 11 – Oct 17, 2026 | 12 | 36 | -24 |
-| W5 | Oct 18 – Oct 24, 2026 | 40 | 42 | -2 |
-| W6 | Oct 25 – Oct 31, 2026 | 11 | 48 | -37 |
-| W7 | Nov 1 – Nov 7, 2026 | 32 | 45 | -13 |
-| W8 | Nov 8 – Nov 14, 2026 | 54 | 33 | +21 |
-| W9 | Nov 15 – Nov 21, 2026 | 22 | 47 | -25 |
-| W10 | Nov 22 – Nov 28, 2026 | 37 | 72 | -35 |
-| W11 | Nov 29 – Dec 5, 2026 | 57 | 57 | 0 |
-| W12 | Dec 6 – Dec 12, 2026 | 73 | 64 | +9 |
+| W1 | Sep 27 – Oct 3, 2026 | 15 | 44 | -29 |
+| W2 | Oct 4 – Oct 10, 2026 | 29 | 50 | -21 |
+| W3 | Oct 11 – Oct 17, 2026 | 61 | 36 | +25 |
+| W4 | Oct 18 – Oct 24, 2026 | 25 | 39 | -14 |
+| W5 | Oct 25 – Oct 31, 2026 | 33 | 50 | -17 |
+| W6 | Nov 1 – Nov 7, 2026 | 30 | 45 | -15 |
+| W7 | Nov 8 – Nov 14, 2026 | 45 | 33 | +12 |
+| W8 | Nov 15 – Nov 21, 2026 | 55 | 52 | +3 |
+| W9 | Nov 22 – Nov 28, 2026 | 45 | 72 | -27 |
+| W10 | Nov 29 – Dec 5, 2026 | 41 | 59 | -18 |
+| W11 | Dec 6 – Dec 12, 2026 | 74 | 61 | +13 |
+| W12 | Dec 13 – Dec 19, 2026 | 62 | 61 | +1 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Rockford, Illinois**increased from 12/100 in W1 to 73/100 in W12, averaging 34.6/100 (12-week high: 73, low: 11) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Rockford, Illinois**increased from 15/100 in W1 to 62/100 in W12, averaging 42.9/100 (12-week high: 74, low: 15) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Illinois Markets
 

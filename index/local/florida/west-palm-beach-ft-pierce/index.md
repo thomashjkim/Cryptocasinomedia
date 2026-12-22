@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **West Palm Beach-Ft. Pierce (West Palm Beach FL)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **56/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **West Palm Beach-Ft. Pierce (West Palm Beach FL)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **49/100**with primary search focus on **"None Detected"**.
 
 [View West Palm Beach-Ft. Pierce Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/florida/west-palm-beach-ft-pierce/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the West Palm Beach Ft 
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in West Palm Beach Ft Pierce or Florida is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Florida Council on Compulsive Gambling: 1-888-ADMIT-IT (888-236-4848)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [West Palm Beach-Ft. Pierce DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in West Palm Beach-Ft. Pierce this week Search-trend analysis for West Palm Beach-Ft. Pierce recorded a relative attention index of 56/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/florida/west-palm-beach-ft-pierce/how-crypto-gaming-search-trends-changed-west-palm-beach-ft-pierce-last-week/)
+- [West Palm Beach-Ft. Pierce DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in West Palm Beach-Ft. Pierce this week Search-trend analysis for West Palm Beach-Ft. Pierce recorded a relative attention index of 49/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/florida/west-palm-beach-ft-pierce/how-crypto-gaming-search-trends-changed-west-palm-beach-ft-pierce-last-week/)
 - [West Palm Beach-Ft. Pierce LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: West Palm Beach-Ft. Pierce (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for West Palm Beach-Ft. Pierce. Read legal guide →](https://cryptocasinomedia.com/local/florida/west-palm-beach-ft-pierce/crypto-gambling-and-advertising-legal-regulatory-guide-west-palm-beach-ft-pierce-2026/)
 
 #### 12-Week Search Attention Trend — West Palm Beach-Ft. Pierce
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 68 | 55 | +13 |
-| W2 | Sep 27 – Oct 3, 2026 | 46 | 47 | -1 |
-| W3 | Oct 4 – Oct 10, 2026 | 56 | 49 | +7 |
-| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
-| W5 | Oct 18 – Oct 24, 2026 | 49 | 42 | +7 |
-| W6 | Oct 25 – Oct 31, 2026 | 42 | 48 | -6 |
-| W7 | Nov 1 – Nov 7, 2026 | 74 | 45 | +29 |
-| W8 | Nov 8 – Nov 14, 2026 | 40 | 33 | +7 |
-| W9 | Nov 15 – Nov 21, 2026 | 58 | 47 | +11 |
-| W10 | Nov 22 – Nov 28, 2026 | 61 | 72 | -11 |
-| W11 | Nov 29 – Dec 5, 2026 | 54 | 57 | -3 |
-| W12 | Dec 6 – Dec 12, 2026 | 56 | 64 | -8 |
+| W1 | Sep 27 – Oct 3, 2026 | 44 | 44 | 0 |
+| W2 | Oct 4 – Oct 10, 2026 | 56 | 50 | +6 |
+| W3 | Oct 11 – Oct 17, 2026 | 40 | 36 | +4 |
+| W4 | Oct 18 – Oct 24, 2026 | 45 | 39 | +6 |
+| W5 | Oct 25 – Oct 31, 2026 | 25 | 50 | -25 |
+| W6 | Nov 1 – Nov 7, 2026 | 74 | 45 | +29 |
+| W7 | Nov 8 – Nov 14, 2026 | 50 | 33 | +17 |
+| W8 | Nov 15 – Nov 21, 2026 | 52 | 52 | 0 |
+| W9 | Nov 22 – Nov 28, 2026 | 56 | 72 | -16 |
+| W10 | Nov 29 – Dec 5, 2026 | 50 | 59 | -9 |
+| W11 | Dec 6 – Dec 12, 2026 | 52 | 61 | -9 |
+| W12 | Dec 13 – Dec 19, 2026 | 49 | 61 | -12 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **West Palm Beach Ft Pierce, Florida**eased from 68/100 in W1 to 56/100 in W12, averaging 53.3/100 (12-week high: 74, low: 36) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **West Palm Beach Ft Pierce, Florida**increased from 44/100 in W1 to 49/100 in W12, averaging 49.4/100 (12-week high: 74, low: 25) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Florida Markets
 

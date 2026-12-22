@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Wilmington NC (Wilmington NC)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"crypto casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Wilmington NC (Wilmington NC)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"crypto casino"**.
 
 [View Wilmington NC Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/north-carolina/wilmington-nc/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Wilmington Nc metro
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Wilmington Nc or North Carolina is experiencing gaming-related concerns, free and confidential support is available 24/7 via **North Carolina Problem Gambling Program: 1-877-718-5543**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Wilmington NC DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Wilmington NC this week Search-trend analysis for Wilmington NC recorded a relative attention index of 72/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/north-carolina/wilmington-nc/how-crypto-gaming-search-trends-changed-wilmington-nc-last-week/)
+- [Wilmington NC DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Wilmington NC this week Search-trend analysis for Wilmington NC recorded a relative attention index of 72/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/north-carolina/wilmington-nc/how-crypto-gaming-search-trends-changed-wilmington-nc-last-week/)
 - [Wilmington NC LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Wilmington NC (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Wilmington NC. Read legal guide →](https://cryptocasinomedia.com/local/north-carolina/wilmington-nc/crypto-gambling-and-advertising-legal-regulatory-guide-wilmington-nc-2026/)
 
 #### 12-Week Search Attention Trend — Wilmington NC
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
-| W2 | Sep 27 – Oct 3, 2026 | 10 | 47 | -37 |
-| W3 | Oct 4 – Oct 10, 2026 | 15 | 49 | -34 |
-| W4 | Oct 11 – Oct 17, 2026 | 29 | 36 | -7 |
-| W5 | Oct 18 – Oct 24, 2026 | 9 | 42 | -33 |
-| W6 | Oct 25 – Oct 31, 2026 | 30 | 48 | -18 |
-| W7 | Nov 1 – Nov 7, 2026 | 20 | 45 | -25 |
-| W8 | Nov 8 – Nov 14, 2026 | 30 | 33 | -3 |
-| W9 | Nov 15 – Nov 21, 2026 | 10 | 47 | -37 |
-| W10 | Nov 22 – Nov 28, 2026 | 65 | 72 | -7 |
-| W11 | Nov 29 – Dec 5, 2026 | 43 | 57 | -14 |
-| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
+| W1 | Sep 27 – Oct 3, 2026 | 32 | 44 | -12 |
+| W2 | Oct 4 – Oct 10, 2026 | 10 | 50 | -40 |
+| W3 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
+| W4 | Oct 18 – Oct 24, 2026 | 14 | 39 | -25 |
+| W5 | Oct 25 – Oct 31, 2026 | 9 | 50 | -41 |
+| W6 | Nov 1 – Nov 7, 2026 | 52 | 45 | +7 |
+| W7 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
+| W8 | Nov 15 – Nov 21, 2026 | 26 | 52 | -26 |
+| W9 | Nov 22 – Nov 28, 2026 | 33 | 72 | -39 |
+| W10 | Nov 29 – Dec 5, 2026 | 11 | 59 | -48 |
+| W11 | Dec 6 – Dec 12, 2026 | 52 | 61 | -9 |
+| W12 | Dec 13 – Dec 19, 2026 | 72 | 61 | +11 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Wilmington Nc, North Carolina**increased from 10/100 in W1 to 72/100 in W12, averaging 28.6/100 (12-week high: 72, low: 9) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Wilmington Nc, North Carolina**increased from 32/100 in W1 to 72/100 in W12, averaging 27.6/100 (12-week high: 72, low: 9) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More North Carolina Markets
 

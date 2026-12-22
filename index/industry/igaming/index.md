@@ -39,11 +39,11 @@ Operator obligations to detect and protect problem gamblers, including self-excl
 
 ### Latest Coverage
 
+- [sportsbook — ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
+- [crypto-casinos — Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/)
+- [payments — Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
+- [payments — Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
 - [crypto-casinos — IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game](https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/)
-- [crypto-casinos — Sju vikingar, en tropisk ö: Lodur Casino har premiär för exklusiva LODUR RAID-serien](https://cryptocasinomedia.com/press-releases/sju-vikingar-en-tropisk-ö-lodur-casino-har-premiär-för-exklusiva-lodur-raid-seri-2026/)
-- [crypto-casinos — Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership](https://cryptocasinomedia.com/press-releases/scientific-games-and-loto-québec-extend-50-year-primary-scratch-game-partnership-2026/)
-- [crypto-casinos — Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/)
-- [sportsbook — RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS](https://cryptocasinomedia.com/press-releases/resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026/)
 
 #### Industry Facts
 

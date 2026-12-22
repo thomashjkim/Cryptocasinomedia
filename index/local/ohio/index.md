@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Ohio media m
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Ohio**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"sports betting"**across 9 tracked Nielsen DMAs in Ohio. For state compliance metrics, see the [Ohio regulatory framework](https://cryptocasinomedia.com/regulation/us/ohio/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Ohio**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **68/100**with primary search focus on **"sports betting"**across 9 tracked Nielsen DMAs in Ohio. For state compliance metrics, see the [Ohio regulatory framework](https://cryptocasinomedia.com/regulation/us/ohio/) .
 
 ### Is Crypto Casino Gambling Legal in Ohio in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices)
 Regulator
 Ohio Casino Control Commission (OCCC)
-- [Ohio DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Ohio this week Search-trend analysis for Ohio recorded a relative attention index of 72/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/ohio/how-crypto-gaming-search-trends-changed-ohio-last-week/)
+- [Ohio DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Ohio this week Search-trend analysis for Ohio recorded a relative attention index of 68/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/ohio/how-crypto-gaming-search-trends-changed-ohio-last-week/)
 - [Ohio RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Ohio by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Ohio, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/ohio/top-10-crypto-casinos-ohio/)
 - [Ohio LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Ohio (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Ohio. Read legal guide →](https://cryptocasinomedia.com/local/ohio/crypto-gambling-and-advertising-legal-regulatory-guide-ohio-2026/)
 - [OHIO TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Ohio: Gambling Winnings & State Rules (2026) Authoritative breakdown of Ohio Department of Taxation policies, IRS federal reporting, loss deductions, and digital asset capital gains for Ohio. Read tax guide →](https://cryptocasinomedia.com/local/ohio/crypto-casino-taxes-ohio/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
-| W2 | Sep 27 – Oct 3, 2026 | 17 | 47 | -30 |
-| W3 | Oct 4 – Oct 10, 2026 | 18 | 49 | -31 |
-| W4 | Oct 11 – Oct 17, 2026 | 34 | 36 | -2 |
-| W5 | Oct 18 – Oct 24, 2026 | 31 | 42 | -11 |
-| W6 | Oct 25 – Oct 31, 2026 | 37 | 48 | -11 |
-| W7 | Nov 1 – Nov 7, 2026 | 53 | 45 | +8 |
-| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
-| W9 | Nov 15 – Nov 21, 2026 | 36 | 47 | -11 |
-| W10 | Nov 22 – Nov 28, 2026 | 31 | 72 | -41 |
-| W11 | Nov 29 – Dec 5, 2026 | 44 | 57 | -13 |
-| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
+| W1 | Sep 27 – Oct 3, 2026 | 29 | 44 | -15 |
+| W2 | Oct 4 – Oct 10, 2026 | 18 | 50 | -32 |
+| W3 | Oct 11 – Oct 17, 2026 | 13 | 36 | -23 |
+| W4 | Oct 18 – Oct 24, 2026 | 27 | 39 | -12 |
+| W5 | Oct 25 – Oct 31, 2026 | 35 | 50 | -15 |
+| W6 | Nov 1 – Nov 7, 2026 | 19 | 45 | -26 |
+| W7 | Nov 8 – Nov 14, 2026 | 52 | 33 | +19 |
+| W8 | Nov 15 – Nov 21, 2026 | 31 | 52 | -21 |
+| W9 | Nov 22 – Nov 28, 2026 | 49 | 72 | -23 |
+| W10 | Nov 29 – Dec 5, 2026 | 13 | 59 | -46 |
+| W11 | Dec 6 – Dec 12, 2026 | 72 | 61 | +11 |
+| W12 | Dec 13 – Dec 19, 2026 | 68 | 61 | +7 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Ohio**increased from 10/100 in W1 to 72/100 in W12, averaging 34.8/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Ohio**increased from 29/100 in W1 to 68/100 in W12, averaging 35.5/100 (12-week high: 72, low: 13) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Ohio Markets (9 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under O.R.C. § 3775.01)
 - **Sweepstakes**: Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices)
 - **Regulator**: Ohio Casino Control Commission (OCCC) (O.R.C. Chapter 3772; O.R.C. Chapter 3775; O.R.C. § 2915.01)
-- **Matched Press Releases in 65,041-Article Corpus**: 338
+- **Matched Press Releases in 65,045-Article Corpus**: 338
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/ohio/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/ohio/)
 

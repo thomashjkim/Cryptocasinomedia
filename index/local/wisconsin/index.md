@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Wisconsin me
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Wisconsin**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"crypto casino"**across 5 tracked Nielsen DMAs in Wisconsin. For state compliance metrics, see the [Wisconsin regulatory framework](https://cryptocasinomedia.com/regulation/us/wisconsin/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Wisconsin**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"crypto casino"**across 5 tracked Nielsen DMAs in Wisconsin. For state compliance metrics, see the [Wisconsin regulatory framework](https://cryptocasinomedia.com/regulation/us/wisconsin/) .
 
 ### Is Crypto Casino Gambling Legal in Wisconsin in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under Wis. Stat. § 945.01)
 Regulator
 Wisconsin Department of Administration - Division of Gaming
-- [Wisconsin DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Wisconsin this week Search-trend analysis for Wisconsin recorded a relative attention index of 66/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/wisconsin/how-crypto-gaming-search-trends-changed-wisconsin-last-week/)
+- [Wisconsin DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Wisconsin this week Search-trend analysis for Wisconsin recorded a relative attention index of 63/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/wisconsin/how-crypto-gaming-search-trends-changed-wisconsin-last-week/)
 - [Wisconsin RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Wisconsin by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Wisconsin, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/wisconsin/top-10-crypto-casinos-wisconsin/)
 - [Wisconsin LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Wisconsin (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Wisconsin. Read legal guide →](https://cryptocasinomedia.com/local/wisconsin/crypto-gambling-and-advertising-legal-regulatory-guide-wisconsin-2026/)
 - [WISCONSIN TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Wisconsin: Gambling Winnings & State Rules (2026) Authoritative breakdown of Wisconsin Department of Revenue (DOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Wisconsin. Read tax guide →](https://cryptocasinomedia.com/local/wisconsin/crypto-casino-taxes-wisconsin/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 55 | 55 | 0 |
-| W2 | Sep 27 – Oct 3, 2026 | 48 | 47 | +1 |
-| W3 | Oct 4 – Oct 10, 2026 | 51 | 49 | +2 |
-| W4 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
-| W5 | Oct 18 – Oct 24, 2026 | 42 | 42 | 0 |
-| W6 | Oct 25 – Oct 31, 2026 | 47 | 48 | -1 |
-| W7 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
-| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
-| W9 | Nov 15 – Nov 21, 2026 | 47 | 47 | 0 |
-| W10 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
-| W11 | Nov 29 – Dec 5, 2026 | 59 | 57 | +2 |
-| W12 | Dec 6 – Dec 12, 2026 | 66 | 64 | +2 |
+| W1 | Sep 27 – Oct 3, 2026 | 44 | 44 | 0 |
+| W2 | Oct 4 – Oct 10, 2026 | 51 | 50 | +1 |
+| W3 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
+| W4 | Oct 18 – Oct 24, 2026 | 41 | 39 | +2 |
+| W5 | Oct 25 – Oct 31, 2026 | 50 | 50 | 0 |
+| W6 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
+| W7 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W8 | Nov 15 – Nov 21, 2026 | 51 | 52 | -1 |
+| W9 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W10 | Nov 29 – Dec 5, 2026 | 60 | 59 | +1 |
+| W11 | Dec 6 – Dec 12, 2026 | 63 | 61 | +2 |
+| W12 | Dec 13 – Dec 19, 2026 | 63 | 61 | +2 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Wisconsin**increased from 55/100 in W1 to 66/100 in W12, averaging 50.2/100 (12-week high: 73, low: 32) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Wisconsin**increased from 44/100 in W1 to 63/100 in W12, averaging 50.8/100 (12-week high: 72, low: 32) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Wisconsin Markets (5 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Tribal retail on sovereign lands under amended compacts; statewide commercial mobile unauthorized)
 - **Sweepstakes**: Available (Standard promotional rules under Wis. Stat. § 945.01)
 - **Regulator**: Wisconsin Department of Administration - Division of Gaming (Wis. Stat. Chapter 565; Wis. Stat. § 945.01 et seq.)
-- **Matched Press Releases in 65,041-Article Corpus**: 116
+- **Matched Press Releases in 65,045-Article Corpus**: 116
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/wisconsin/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/wisconsin/)
 

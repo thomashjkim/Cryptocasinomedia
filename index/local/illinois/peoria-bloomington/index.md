@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Peoria-Bloomington (Peoria IL)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **75/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Peoria-Bloomington (Peoria IL)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"None Detected"**.
 
 [View Peoria-Bloomington Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/illinois/peoria-bloomington/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Peoria Bloomington 
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Peoria Bloomington or Illinois is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Illinois Department of Human Services Problem Gambling: 1-800-GAMBLER (Text 'ILGAMB' to 53342)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Peoria-Bloomington DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Peoria-Bloomington this week Search-trend analysis for Peoria-Bloomington recorded a relative attention index of 75/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/illinois/peoria-bloomington/how-crypto-gaming-search-trends-changed-peoria-bloomington-last-week/)
+- [Peoria-Bloomington DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Peoria-Bloomington this week Search-trend analysis for Peoria-Bloomington recorded a relative attention index of 64/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/illinois/peoria-bloomington/how-crypto-gaming-search-trends-changed-peoria-bloomington-last-week/)
 - [Peoria-Bloomington LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Peoria-Bloomington (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Peoria-Bloomington. Read legal guide →](https://cryptocasinomedia.com/local/illinois/peoria-bloomington/crypto-gambling-and-advertising-legal-regulatory-guide-peoria-bloomington-2026/)
 
 #### 12-Week Search Attention Trend — Peoria-Bloomington
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 13 | 55 | -42 |
-| W2 | Sep 27 – Oct 3, 2026 | 26 | 47 | -21 |
-| W3 | Oct 4 – Oct 10, 2026 | 40 | 49 | -9 |
-| W4 | Oct 11 – Oct 17, 2026 | 13 | 36 | -23 |
-| W5 | Oct 18 – Oct 24, 2026 | 40 | 42 | -2 |
-| W6 | Oct 25 – Oct 31, 2026 | 13 | 48 | -35 |
-| W7 | Nov 1 – Nov 7, 2026 | 33 | 45 | -12 |
-| W8 | Nov 8 – Nov 14, 2026 | 54 | 33 | +21 |
-| W9 | Nov 15 – Nov 21, 2026 | 23 | 47 | -24 |
-| W10 | Nov 22 – Nov 28, 2026 | 39 | 72 | -33 |
-| W11 | Nov 29 – Dec 5, 2026 | 58 | 57 | +1 |
-| W12 | Dec 6 – Dec 12, 2026 | 75 | 64 | +11 |
+| W1 | Sep 27 – Oct 3, 2026 | 16 | 44 | -28 |
+| W2 | Oct 4 – Oct 10, 2026 | 29 | 50 | -21 |
+| W3 | Oct 11 – Oct 17, 2026 | 62 | 36 | +26 |
+| W4 | Oct 18 – Oct 24, 2026 | 26 | 39 | -13 |
+| W5 | Oct 25 – Oct 31, 2026 | 33 | 50 | -17 |
+| W6 | Nov 1 – Nov 7, 2026 | 32 | 45 | -13 |
+| W7 | Nov 8 – Nov 14, 2026 | 46 | 33 | +13 |
+| W8 | Nov 15 – Nov 21, 2026 | 55 | 52 | +3 |
+| W9 | Nov 22 – Nov 28, 2026 | 46 | 72 | -26 |
+| W10 | Nov 29 – Dec 5, 2026 | 43 | 59 | -16 |
+| W11 | Dec 6 – Dec 12, 2026 | 75 | 61 | +14 |
+| W12 | Dec 13 – Dec 19, 2026 | 64 | 61 | +3 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Peoria Bloomington, Illinois**increased from 13/100 in W1 to 75/100 in W12, averaging 35.6/100 (12-week high: 75, low: 13) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Peoria Bloomington, Illinois**increased from 16/100 in W1 to 64/100 in W12, averaging 43.9/100 (12-week high: 75, low: 16) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Illinois Markets
 

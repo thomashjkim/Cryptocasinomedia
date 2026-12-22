@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Wilkes Barre-Scranton-Hazleton (Wilkes Barre PA)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **59/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Wilkes Barre-Scranton-Hazleton (Wilkes Barre PA)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **57/100**with primary search focus on **"None Detected"**.
 
 [View Wilkes Barre-Scranton-Hazleton Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/pennsylvania/wilkes-barre-scranton-hazleton/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Wilkes Barre Scrant
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Wilkes Barre Scranton Hazleton or Pennsylvania is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Council on Compulsive Gambling of Pennsylvania: 1-800-GAMBLER**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Wilkes Barre-Scranton-Hazleton DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Wilkes Barre-Scranton-Hazleton this week Search-trend analysis for Wilkes Barre-Scranton-Hazleton recorded a relative attention index of 59/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/pennsylvania/wilkes-barre-scranton-hazleton/how-crypto-gaming-search-trends-changed-wilkes-barre-scranton-hazleton-last-week/)
+- [Wilkes Barre-Scranton-Hazleton DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Wilkes Barre-Scranton-Hazleton this week Search-trend analysis for Wilkes Barre-Scranton-Hazleton recorded a relative attention index of 57/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/pennsylvania/wilkes-barre-scranton-hazleton/how-crypto-gaming-search-trends-changed-wilkes-barre-scranton-hazleton-last-week/)
 - [Wilkes Barre-Scranton-Hazleton LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Wilkes Barre-Scranton-Hazleton (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Wilkes Barre-Scranton-Hazleton. Read legal guide →](https://cryptocasinomedia.com/local/pennsylvania/wilkes-barre-scranton-hazleton/crypto-gambling-and-advertising-legal-regulatory-guide-wilkes-barre-scranton-hazleton-2026/)
 
 #### 12-Week Search Attention Trend — Wilkes Barre-Scranton-Hazleton
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 39 | 55 | -16 |
-| W2 | Sep 27 – Oct 3, 2026 | 53 | 47 | +6 |
-| W3 | Oct 4 – Oct 10, 2026 | 63 | 49 | +14 |
-| W4 | Oct 11 – Oct 17, 2026 | 74 | 36 | +38 |
-| W5 | Oct 18 – Oct 24, 2026 | 60 | 42 | +18 |
-| W6 | Oct 25 – Oct 31, 2026 | 54 | 48 | +6 |
-| W7 | Nov 1 – Nov 7, 2026 | 58 | 45 | +13 |
-| W8 | Nov 8 – Nov 14, 2026 | 52 | 33 | +19 |
-| W9 | Nov 15 – Nov 21, 2026 | 66 | 47 | +19 |
-| W10 | Nov 22 – Nov 28, 2026 | 69 | 72 | -3 |
-| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
-| W12 | Dec 6 – Dec 12, 2026 | 59 | 64 | -5 |
+| W1 | Sep 27 – Oct 3, 2026 | 58 | 44 | +14 |
+| W2 | Oct 4 – Oct 10, 2026 | 69 | 50 | +19 |
+| W3 | Oct 11 – Oct 17, 2026 | 74 | 36 | +38 |
+| W4 | Oct 18 – Oct 24, 2026 | 61 | 39 | +22 |
+| W5 | Oct 25 – Oct 31, 2026 | 63 | 50 | +13 |
+| W6 | Nov 1 – Nov 7, 2026 | 59 | 45 | +14 |
+| W7 | Nov 8 – Nov 14, 2026 | 53 | 33 | +20 |
+| W8 | Nov 15 – Nov 21, 2026 | 60 | 52 | +8 |
+| W9 | Nov 22 – Nov 28, 2026 | 66 | 72 | -6 |
+| W10 | Nov 29 – Dec 5, 2026 | 47 | 59 | -12 |
+| W11 | Dec 6 – Dec 12, 2026 | 55 | 61 | -6 |
+| W12 | Dec 13 – Dec 19, 2026 | 57 | 61 | -4 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Wilkes Barre Scranton Hazleton, Pennsylvania**increased from 39/100 in W1 to 59/100 in W12, averaging 58.6/100 (12-week high: 74, low: 39) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Wilkes Barre Scranton Hazleton, Pennsylvania**eased from 58/100 in W1 to 57/100 in W12, averaging 60.2/100 (12-week high: 74, low: 47) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Pennsylvania Markets
 

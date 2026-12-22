@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Buffalo (Buffalo NY)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **33/100**with primary search focus on **"sweepstakes casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Buffalo (Buffalo NY)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **41/100**with primary search focus on **"sweepstakes casino"**.
 
 [View Buffalo Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/new-york/buffalo/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Buffalo metro are m
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Buffalo or New York is experiencing gaming-related concerns, free and confidential support is available 24/7 via **New York State Problem Gambling Resource Centers: 1-877-8-HOPENY (Text HOPENY to 467369)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Buffalo DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Buffalo this week Search-trend analysis for Buffalo recorded a relative attention index of 33/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/new-york/buffalo/how-crypto-gaming-search-trends-changed-buffalo-last-week/)
+- [Buffalo DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Buffalo this week Search-trend analysis for Buffalo recorded a relative attention index of 41/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/new-york/buffalo/how-crypto-gaming-search-trends-changed-buffalo-last-week/)
 - [Buffalo LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Buffalo (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Buffalo. Read legal guide →](https://cryptocasinomedia.com/local/new-york/buffalo/crypto-gambling-and-advertising-legal-regulatory-guide-buffalo-2026/)
 
 #### 12-Week Search Attention Trend — Buffalo
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 69 | 55 | +14 |
-| W2 | Sep 27 – Oct 3, 2026 | 30 | 47 | -17 |
-| W3 | Oct 4 – Oct 10, 2026 | 45 | 49 | -4 |
-| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
-| W5 | Oct 18 – Oct 24, 2026 | 34 | 42 | -8 |
-| W6 | Oct 25 – Oct 31, 2026 | 32 | 48 | -16 |
-| W7 | Nov 1 – Nov 7, 2026 | 31 | 45 | -14 |
-| W8 | Nov 8 – Nov 14, 2026 | 21 | 33 | -12 |
-| W9 | Nov 15 – Nov 21, 2026 | 25 | 47 | -22 |
-| W10 | Nov 22 – Nov 28, 2026 | 29 | 72 | -43 |
-| W11 | Nov 29 – Dec 5, 2026 | 28 | 57 | -29 |
-| W12 | Dec 6 – Dec 12, 2026 | 33 | 64 | -31 |
+| W1 | Sep 27 – Oct 3, 2026 | 44 | 44 | 0 |
+| W2 | Oct 4 – Oct 10, 2026 | 70 | 50 | +20 |
+| W3 | Oct 11 – Oct 17, 2026 | 54 | 36 | +18 |
+| W4 | Oct 18 – Oct 24, 2026 | 53 | 39 | +14 |
+| W5 | Oct 25 – Oct 31, 2026 | 45 | 50 | -5 |
+| W6 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
+| W7 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W8 | Nov 15 – Nov 21, 2026 | 41 | 52 | -11 |
+| W9 | Nov 22 – Nov 28, 2026 | 47 | 72 | -25 |
+| W10 | Nov 29 – Dec 5, 2026 | 37 | 59 | -22 |
+| W11 | Dec 6 – Dec 12, 2026 | 48 | 61 | -13 |
+| W12 | Dec 13 – Dec 19, 2026 | 41 | 61 | -20 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Buffalo, New York**eased from 69/100 in W1 to 33/100 in W12, averaging 34.3/100 (12-week high: 69, low: 21) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Buffalo, New York**eased from 44/100 in W1 to 41/100 in W12, averaging 46.3/100 (12-week high: 70, low: 32) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More New York Markets
 

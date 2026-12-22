@@ -15,6 +15,7 @@ Crypto sports betting, partnership deals, and major global sportsbook news.
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Sportsbook**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [sportsbook | Dec 22, 2026• CryptoCasinoMedia Newsroom ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million ACR Poker Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in...](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
 - [sportsbook | Dec 19, 2026• PR Newswire / Industry Newsroom RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS Resorts World New York City (RWNYC) yesterday officially opened three new amenities at the property, advancing RWNYC's vision for a fully...](https://cryptocasinomedia.com/press-releases/resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026/)
 - [sportsbook | Dec 18, 2026• PR Newswire / Industry Newsroom ACR Poker's Big Finish Features $3 Million in Guarantees ACR Poker will feature two year-end tournaments with $3 million in combined guarantees during The Big Finish. Day 2 of the $500,000 guaranteed...](https://cryptocasinomedia.com/press-releases/acr-pokers-big-finish-features-3-million-in-guarantees-2026/)
 - [sportsbook | Dec 16, 2026• PR Newswire / Industry Newsroom ACR Poker's Sunday Recap Highlights 3,137 Mini OSS Main Event Entries The latest Sunday Recap from ACR Poker covers a weekend that brought the $500,000 guaranteed Mini Online Super Series Main Event to 3,137...](https://cryptocasinomedia.com/press-releases/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026/)
@@ -35,8 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Sportsbook**. This archi
 - [sportsbook | Nov 30, 2026• DailyCoin XRP’s Price Carries On Sliding: Wall Street Inflows Dip In spite of one week in the green, XRP’s Spot price-tracking products on Wall Street kept losing millions in November.](https://cryptocasinomedia.com/press-releases/xrps-price-carries-on-sliding-wall-street-inflows-dip-2026/)
 - [sportsbook | Nov 30, 2026• CryptoPotato BitMine Adds 7,640 ETH as Tom Lee Says AI Encryption Fears Will Speed Tokenization BitMine Immersion Technologies (BMNR) said on Monday it bought 7,640 Ethereum (ETH) in the week to November 29, as its chairman pointed to AI threats against encryption.](https://cryptocasinomedia.com/press-releases/bitmine-adds-7640-eth-as-tom-lee-says-ai-encryption-fears-will-speed-tokenizat-2026/)
 - [sportsbook | Nov 30, 2026• CryptoPotato Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag Bitcoin remains under pressure below $59K, holding just above the late-November lows after a steep sell-off from the $85K resistance area. The asset is now consolidating inside a key support zone, and the next move could decide whether the decline pauses or ex](https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/)
-- [sportsbook | Nov 30, 2026• ZyCrypto Eric Weiss Warns AI Is Draining Bitcoin Capital, But Coinbase CEO Brian Armstrong Sees a BTC Rebound Ahead Bitcoin continues to experience significant corrections, currently trying to hold above $60k. Today, the asset trades at $59,208 after recovering from a low of $55k on Tuesday, Nov. 24, boosted by news of Jensen Huang’s reinstatement as Nvidia CEO. Eric Weiss,](https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/)
-Showing page 1 of 1121 (**22414**releases)
+Showing page 1 of 1121 (**22415**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+sportsbook | Dec 22, 2026• CryptoCasinoMedia Newsroom
+
+#### [ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
+
+02
 sportsbook | Dec 19, 2026• PR Newswire / Industry Newsroom
 
 #### [RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS](https://cryptocasinomedia.com/press-releases/resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026/)
 
-02
+03
 sportsbook | Dec 18, 2026• PR Newswire / Industry Newsroom
 
 #### [ACR Poker's Big Finish Features $3 Million in Guarantees](https://cryptocasinomedia.com/press-releases/acr-pokers-big-finish-features-3-million-in-guarantees-2026/)
 
-03
+04
 sportsbook | Dec 16, 2026• PR Newswire / Industry Newsroom
 
 #### [ACR Poker's Sunday Recap Highlights 3,137 Mini OSS Main Event Entries](https://cryptocasinomedia.com/press-releases/acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026/)
 
-04
+05
 sportsbook | Dec 12, 2026• PR Newswire / Industry Newsroom
 
 #### [FAMILIES AND FRIENDS OF GAMBLERS (FFOG) TO HOST WORLD PREMIERE OF "THE PUBLIC FIGHTS BACK," A NEW VIDEO ON THE HUMAN COST OF SPORTS BETTING](https://cryptocasinomedia.com/press-releases/families-and-friends-of-gamblers-ffog-to-host-world-premiere-of-quotthe-public-f-2026/)
-
-05
-sportsbook | Dec 11, 2026• PR Newswire / Industry Newsroom
-
-#### [Patrick Duffy, la star de « Dallas », a fait ses devoirs à la table de poker du bar de ses parents.](https://cryptocasinomedia.com/press-releases/patrick-duffy-la-star-de-dallas-a-fait-ses-devoirs-à-la-table-de-poker-du-bar-de-2026/)

@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Traverse City-Cadillac (Traverse City MI)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Traverse City-Cadillac (Traverse City MI)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **57/100**with primary search focus on **"None Detected"**.
 
 [View Traverse City-Cadillac Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/michigan/traverse-city-cadillac/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Traverse City Cadil
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Traverse City Cadillac or Michigan is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Michigan Department of Health & Human Services Gambling Helpline: 1-800-270-7117**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Traverse City-Cadillac DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Traverse City-Cadillac this week Search-trend analysis for Traverse City-Cadillac recorded a relative attention index of 63/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/michigan/traverse-city-cadillac/how-crypto-gaming-search-trends-changed-traverse-city-cadillac-last-week/)
+- [Traverse City-Cadillac DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Traverse City-Cadillac this week Search-trend analysis for Traverse City-Cadillac recorded a relative attention index of 57/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/michigan/traverse-city-cadillac/how-crypto-gaming-search-trends-changed-traverse-city-cadillac-last-week/)
 - [Traverse City-Cadillac LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Traverse City-Cadillac (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Traverse City-Cadillac. Read legal guide →](https://cryptocasinomedia.com/local/michigan/traverse-city-cadillac/crypto-gambling-and-advertising-legal-regulatory-guide-traverse-city-cadillac-2026/)
 
 #### 12-Week Search Attention Trend — Traverse City-Cadillac
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 43 | 55 | -12 |
-| W2 | Sep 27 – Oct 3, 2026 | 72 | 47 | +25 |
-| W3 | Oct 4 – Oct 10, 2026 | 73 | 49 | +24 |
-| W4 | Oct 11 – Oct 17, 2026 | 49 | 36 | +13 |
-| W5 | Oct 18 – Oct 24, 2026 | 74 | 42 | +32 |
-| W6 | Oct 25 – Oct 31, 2026 | 56 | 48 | +8 |
-| W7 | Nov 1 – Nov 7, 2026 | 72 | 45 | +27 |
-| W8 | Nov 8 – Nov 14, 2026 | 56 | 33 | +23 |
-| W9 | Nov 15 – Nov 21, 2026 | 61 | 47 | +14 |
-| W10 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
-| W11 | Nov 29 – Dec 5, 2026 | 66 | 57 | +9 |
-| W12 | Dec 6 – Dec 12, 2026 | 63 | 64 | -1 |
+| W1 | Sep 27 – Oct 3, 2026 | 64 | 44 | +20 |
+| W2 | Oct 4 – Oct 10, 2026 | 61 | 50 | +11 |
+| W3 | Oct 11 – Oct 17, 2026 | 54 | 36 | +18 |
+| W4 | Oct 18 – Oct 24, 2026 | 62 | 39 | +23 |
+| W5 | Oct 25 – Oct 31, 2026 | 50 | 50 | 0 |
+| W6 | Nov 1 – Nov 7, 2026 | 73 | 45 | +28 |
+| W7 | Nov 8 – Nov 14, 2026 | 48 | 33 | +15 |
+| W8 | Nov 15 – Nov 21, 2026 | 58 | 52 | +6 |
+| W9 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W10 | Nov 29 – Dec 5, 2026 | 67 | 59 | +8 |
+| W11 | Dec 6 – Dec 12, 2026 | 58 | 61 | -3 |
+| W12 | Dec 13 – Dec 19, 2026 | 57 | 61 | -4 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Traverse City Cadillac, Michigan**increased from 43/100 in W1 to 63/100 in W12, averaging 63.2/100 (12-week high: 74, low: 43) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Traverse City Cadillac, Michigan**eased from 64/100 in W1 to 57/100 in W12, averaging 60.5/100 (12-week high: 74, low: 48) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Michigan Markets
 

@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across New York med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **New York**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **35/100**with primary search focus on **"bitcoin casino"**across 10 tracked Nielsen DMAs in New York. For state compliance metrics, see the [New York regulatory framework](https://cryptocasinomedia.com/regulation/us/new-york/) .
+Welcome to the CryptoCasinoMedia coverage hub for **New York**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **43/100**with primary search focus on **"bitcoin casino"**across 10 tracked Nielsen DMAs in New York. For state compliance metrics, see the [New York regulatory framework](https://cryptocasinomedia.com/regulation/us/new-york/) .
 
 ### Is Crypto Casino Gambling Legal in New York in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited)
 Regulator
 New York State Gaming Commission (NYSGC) & New York Attorney General
-- [New York DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in New York this week Search-trend analysis for New York recorded a relative attention index of 35/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/new-york/how-crypto-gaming-search-trends-changed-new-york-last-week/)
+- [New York DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in New York this week Search-trend analysis for New York recorded a relative attention index of 43/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/new-york/how-crypto-gaming-search-trends-changed-new-york-last-week/)
 - [New York RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in New York by Search Interest See which tracked crypto-casino brands are attracting the most search attention in New York, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/new-york/top-10-crypto-casinos-new-york/)
 - [New York LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: New York (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for New York. Read legal guide →](https://cryptocasinomedia.com/local/new-york/crypto-gambling-and-advertising-legal-regulatory-guide-new-york-2026/)
 - [NEW YORK TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in New York: Gambling Winnings & State Rules (2026) Authoritative breakdown of New York State Department of Taxation and Finance policies, IRS federal reporting, loss deductions, and digital asset capital gains for New York. Read tax guide →](https://cryptocasinomedia.com/local/new-york/crypto-casino-taxes-new-york/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 72 | 55 | +17 |
-| W2 | Sep 27 – Oct 3, 2026 | 32 | 47 | -15 |
-| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
-| W4 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
-| W5 | Oct 18 – Oct 24, 2026 | 37 | 42 | -5 |
-| W6 | Oct 25 – Oct 31, 2026 | 35 | 48 | -13 |
-| W7 | Nov 1 – Nov 7, 2026 | 33 | 45 | -12 |
-| W8 | Nov 8 – Nov 14, 2026 | 23 | 33 | -10 |
-| W9 | Nov 15 – Nov 21, 2026 | 28 | 47 | -19 |
-| W10 | Nov 22 – Nov 28, 2026 | 32 | 72 | -40 |
-| W11 | Nov 29 – Dec 5, 2026 | 30 | 57 | -27 |
-| W12 | Dec 6 – Dec 12, 2026 | 35 | 64 | -29 |
+| W1 | Sep 27 – Oct 3, 2026 | 47 | 44 | +3 |
+| W2 | Oct 4 – Oct 10, 2026 | 72 | 50 | +22 |
+| W3 | Oct 11 – Oct 17, 2026 | 57 | 36 | +21 |
+| W4 | Oct 18 – Oct 24, 2026 | 56 | 39 | +17 |
+| W5 | Oct 25 – Oct 31, 2026 | 48 | 50 | -2 |
+| W6 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
+| W7 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W8 | Nov 15 – Nov 21, 2026 | 43 | 52 | -9 |
+| W9 | Nov 22 – Nov 28, 2026 | 50 | 72 | -22 |
+| W10 | Nov 29 – Dec 5, 2026 | 40 | 59 | -19 |
+| W11 | Dec 6 – Dec 12, 2026 | 50 | 61 | -11 |
+| W12 | Dec 13 – Dec 19, 2026 | 43 | 61 | -18 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **New York**eased from 72/100 in W1 to 35/100 in W12, averaging 36.9/100 (12-week high: 72, low: 23) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **New York**eased from 47/100 in W1 to 43/100 in W12, averaging 48.9/100 (12-week high: 72, low: 34) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore New York Markets (10 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under N.Y. PML § 1367)
 - **Sweepstakes**: Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited)
 - **Regulator**: New York State Gaming Commission (NYSGC) & New York Attorney General (N.Y. PML § 1367; N.Y. Penal Law § 225.00; N.Y. General Business Law § 349/350; S5935-A)
-- **Matched Press Releases in 65,041-Article Corpus**: 898
+- **Matched Press Releases in 65,045-Article Corpus**: 898
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/new-york/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/new-york/)
 

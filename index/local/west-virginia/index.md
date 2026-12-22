@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across West Virgini
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **West Virginia**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in West Virginia. For state compliance metrics, see the [West Virginia regulatory framework](https://cryptocasinomedia.com/regulation/us/west-virginia/) .
+Welcome to the CryptoCasinoMedia coverage hub for **West Virginia**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in West Virginia. For state compliance metrics, see the [West Virginia regulatory framework](https://cryptocasinomedia.com/regulation/us/west-virginia/) .
 
 ### Is Crypto Casino Gambling Legal in West Virginia in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly)
 Regulator
 West Virginia Lottery Commission
-- [West Virginia DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in West Virginia this week Search-trend analysis for West Virginia recorded a relative attention index of 64/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/west-virginia/how-crypto-gaming-search-trends-changed-west-virginia-last-week/)
+- [West Virginia DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in West Virginia this week Search-trend analysis for West Virginia recorded a relative attention index of 61/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/west-virginia/how-crypto-gaming-search-trends-changed-west-virginia-last-week/)
 - [West Virginia RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in West Virginia by Search Interest See which tracked crypto-casino brands are attracting the most search attention in West Virginia, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/west-virginia/top-10-crypto-casinos-west-virginia/)
 - [West Virginia LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: West Virginia (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for West Virginia. Read legal guide →](https://cryptocasinomedia.com/local/west-virginia/crypto-gambling-and-advertising-legal-regulatory-guide-west-virginia-2026/)
 - [WEST VIRGINIA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in West Virginia: Gambling Winnings & State Rules (2026) Authoritative breakdown of West Virginia State Tax Department policies, IRS federal reporting, loss deductions, and digital asset capital gains for West Virginia. Read tax guide →](https://cryptocasinomedia.com/local/west-virginia/crypto-casino-taxes-west-virginia/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 55 | 55 | 0 |
-| W2 | Sep 27 – Oct 3, 2026 | 46 | 47 | -1 |
-| W3 | Oct 4 – Oct 10, 2026 | 50 | 49 | +1 |
-| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
-| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
-| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
-| W7 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
-| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
-| W9 | Nov 15 – Nov 21, 2026 | 47 | 47 | 0 |
-| W10 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
-| W11 | Nov 29 – Dec 5, 2026 | 58 | 57 | +1 |
-| W12 | Dec 6 – Dec 12, 2026 | 64 | 64 | 0 |
+| W1 | Sep 27 – Oct 3, 2026 | 44 | 44 | 0 |
+| W2 | Oct 4 – Oct 10, 2026 | 49 | 50 | -1 |
+| W3 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
+| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
+| W5 | Oct 25 – Oct 31, 2026 | 51 | 50 | +1 |
+| W6 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W7 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W8 | Nov 15 – Nov 21, 2026 | 51 | 52 | -1 |
+| W9 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W10 | Nov 29 – Dec 5, 2026 | 58 | 59 | -1 |
+| W11 | Dec 6 – Dec 12, 2026 | 62 | 61 | +1 |
+| W12 | Dec 13 – Dec 19, 2026 | 61 | 61 | 0 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **West Virginia**increased from 55/100 in W1 to 64/100 in W12, averaging 49.5/100 (12-week high: 71, low: 32) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **West Virginia**increased from 44/100 in W1 to 61/100 in W12, averaging 50.1/100 (12-week high: 72, low: 32) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore West Virginia Markets (6 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Regulated (Mobile & Retail under W. Va. Code § 29-22D-1 et seq.)
 - **Sweepstakes**: Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly)
 - **Regulator**: West Virginia Lottery Commission (W. Va. Code § 29-22D-1 et seq.; W. Va. Code § 29-22E-1 et seq.; W. Va. Code § 61-10-1)
-- **Matched Press Releases in 65,041-Article Corpus**: 191
+- **Matched Press Releases in 65,045-Article Corpus**: 191
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/west-virginia/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/west-virginia/)
 

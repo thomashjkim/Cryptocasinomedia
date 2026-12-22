@@ -26,26 +26,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+payments | Dec 22, 2026• CryptoCasinoMedia Newsroom
+
+#### [Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
+
+02
+payments | Dec 22, 2026• CryptoCasinoMedia Newsroom
+
+#### [Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
+
+03
 payments | Dec 19, 2026• PR Newswire / Industry Newsroom
 
 #### [3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience](https://cryptocasinomedia.com/press-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experienc-2026/)
 
-02
+04
 payments | Dec 18, 2026• PR Newswire / Industry Newsroom
 
 #### [Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments](https://cryptocasinomedia.com/press-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-ban-2026/)
 
-03
+05
 payments | Dec 18, 2026• PR Newswire / Industry Newsroom
 
 #### [FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
-
-04
-payments | Dec 17, 2026• PR Newswire / Industry Newsroom
-
-#### [The Shape of Banking: The Podcast Bank CEOs Should Be Listening To](https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/)
-
-05
-payments | Dec 16, 2026• PR Newswire / Industry Newsroom
-
-#### [KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)

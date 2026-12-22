@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Tennessee me
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Tennessee**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"prediction market"**across 6 tracked Nielsen DMAs in Tennessee. For state compliance metrics, see the [Tennessee regulatory framework](https://cryptocasinomedia.com/regulation/us/tennessee/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Tennessee**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"prediction market"**across 6 tracked Nielsen DMAs in Tennessee. For state compliance metrics, see the [Tennessee regulatory framework](https://cryptocasinomedia.com/regulation/us/tennessee/) .
 
 ### Is Crypto Casino Gambling Legal in Tennessee in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Prohibited (SB 2136 / HB 1885 enacted May 2026 explicitly bans online dual-currency sweepstakes casinos; AG Skrmetti issued cease-and-desists to ~40 operators)
 Regulator
 Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General
-- [Tennessee DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Tennessee this week Search-trend analysis for Tennessee recorded a relative attention index of 72/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/tennessee/how-crypto-gaming-search-trends-changed-tennessee-last-week/)
+- [Tennessee DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Tennessee this week Search-trend analysis for Tennessee recorded a relative attention index of 71/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/tennessee/how-crypto-gaming-search-trends-changed-tennessee-last-week/)
 - [Tennessee RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Tennessee by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Tennessee, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/tennessee/top-10-crypto-casinos-tennessee/)
 - [Tennessee LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Tennessee (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Tennessee. Read legal guide →](https://cryptocasinomedia.com/local/tennessee/crypto-gambling-and-advertising-legal-regulatory-guide-tennessee-2026/)
 - [TENNESSEE TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Tennessee: Gambling Winnings & State Rules (2026) Authoritative breakdown of Tennessee Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Tennessee. Read tax guide →](https://cryptocasinomedia.com/local/tennessee/crypto-casino-taxes-tennessee/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 10 | 55 | -45 |
-| W2 | Sep 27 – Oct 3, 2026 | 10 | 47 | -37 |
-| W3 | Oct 4 – Oct 10, 2026 | 35 | 49 | -14 |
-| W4 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
-| W5 | Oct 18 – Oct 24, 2026 | 30 | 42 | -12 |
-| W6 | Oct 25 – Oct 31, 2026 | 10 | 48 | -38 |
-| W7 | Nov 1 – Nov 7, 2026 | 40 | 45 | -5 |
-| W8 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
-| W9 | Nov 15 – Nov 21, 2026 | 10 | 47 | -37 |
-| W10 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
-| W11 | Nov 29 – Dec 5, 2026 | 53 | 57 | -4 |
-| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
+| W1 | Sep 27 – Oct 3, 2026 | 71 | 44 | +27 |
+| W2 | Oct 4 – Oct 10, 2026 | 30 | 50 | -20 |
+| W3 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
+| W4 | Oct 18 – Oct 24, 2026 | 10 | 39 | -29 |
+| W5 | Oct 25 – Oct 31, 2026 | 10 | 50 | -40 |
+| W6 | Nov 1 – Nov 7, 2026 | 58 | 45 | +13 |
+| W7 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
+| W8 | Nov 15 – Nov 21, 2026 | 10 | 52 | -42 |
+| W9 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
+| W10 | Nov 29 – Dec 5, 2026 | 72 | 59 | +13 |
+| W11 | Dec 6 – Dec 12, 2026 | 64 | 61 | +3 |
+| W12 | Dec 13 – Dec 19, 2026 | 71 | 61 | +10 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Tennessee**increased from 10/100 in W1 to 72/100 in W12, averaging 25.0/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Tennessee**held steady from 71/100 in W1 to 71/100 in W12, averaging 35.5/100 (12-week high: 72, low: 10) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Tennessee Markets (6 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile only under T.C.A. § 4-49-101; no retail casinos)
 - **Sweepstakes**: Prohibited (SB 2136 / HB 1885 enacted May 2026 explicitly bans online dual-currency sweepstakes casinos; AG Skrmetti issued cease-and-desists to ~40 operators)
 - **Regulator**: Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General (T.C.A. § 4-49-101 et seq.; T.C.A. § 39-17-501; T.C.A. § 47-18-101; SB 2136)
-- **Matched Press Releases in 65,041-Article Corpus**: 170
+- **Matched Press Releases in 65,045-Article Corpus**: 170
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/tennessee/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/tennessee/)
 

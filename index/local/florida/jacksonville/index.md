@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Jacksonville (Jacksonville FL)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **57/100**with primary search focus on **"solana casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Jacksonville (Jacksonville FL)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **50/100**with primary search focus on **"solana casino"**.
 
 [View Jacksonville Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/florida/jacksonville/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Jacksonville metro 
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Jacksonville or Florida is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Florida Council on Compulsive Gambling: 1-888-ADMIT-IT (888-236-4848)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Jacksonville DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Jacksonville this week Search-trend analysis for Jacksonville recorded a relative attention index of 57/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/florida/jacksonville/how-crypto-gaming-search-trends-changed-jacksonville-last-week/)
+- [Jacksonville DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Jacksonville this week Search-trend analysis for Jacksonville recorded a relative attention index of 50/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/florida/jacksonville/how-crypto-gaming-search-trends-changed-jacksonville-last-week/)
 - [Jacksonville LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Jacksonville (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Jacksonville. Read legal guide →](https://cryptocasinomedia.com/local/florida/jacksonville/crypto-gambling-and-advertising-legal-regulatory-guide-jacksonville-2026/)
 
 #### 12-Week Search Attention Trend — Jacksonville
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 68 | 55 | +13 |
-| W2 | Sep 27 – Oct 3, 2026 | 46 | 47 | -1 |
-| W3 | Oct 4 – Oct 10, 2026 | 56 | 49 | +7 |
-| W4 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
-| W5 | Oct 18 – Oct 24, 2026 | 49 | 42 | +7 |
-| W6 | Oct 25 – Oct 31, 2026 | 43 | 48 | -5 |
-| W7 | Nov 1 – Nov 7, 2026 | 74 | 45 | +29 |
-| W8 | Nov 8 – Nov 14, 2026 | 41 | 33 | +8 |
-| W9 | Nov 15 – Nov 21, 2026 | 60 | 47 | +13 |
-| W10 | Nov 22 – Nov 28, 2026 | 62 | 72 | -10 |
-| W11 | Nov 29 – Dec 5, 2026 | 54 | 57 | -3 |
-| W12 | Dec 6 – Dec 12, 2026 | 57 | 64 | -7 |
+| W1 | Sep 27 – Oct 3, 2026 | 44 | 44 | 0 |
+| W2 | Oct 4 – Oct 10, 2026 | 56 | 50 | +6 |
+| W3 | Oct 11 – Oct 17, 2026 | 40 | 36 | +4 |
+| W4 | Oct 18 – Oct 24, 2026 | 47 | 39 | +8 |
+| W5 | Oct 25 – Oct 31, 2026 | 25 | 50 | -25 |
+| W6 | Nov 1 – Nov 7, 2026 | 75 | 45 | +30 |
+| W7 | Nov 8 – Nov 14, 2026 | 50 | 33 | +17 |
+| W8 | Nov 15 – Nov 21, 2026 | 53 | 52 | +1 |
+| W9 | Nov 22 – Nov 28, 2026 | 58 | 72 | -14 |
+| W10 | Nov 29 – Dec 5, 2026 | 51 | 59 | -8 |
+| W11 | Dec 6 – Dec 12, 2026 | 52 | 61 | -9 |
+| W12 | Dec 13 – Dec 19, 2026 | 50 | 61 | -11 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Jacksonville, Florida**eased from 68/100 in W1 to 57/100 in W12, averaging 54.0/100 (12-week high: 74, low: 38) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Jacksonville, Florida**increased from 44/100 in W1 to 50/100 in W12, averaging 50.1/100 (12-week high: 75, low: 25) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Florida Markets
 

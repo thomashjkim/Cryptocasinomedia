@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Macon (Macon GA)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **74/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Macon (Macon GA)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"None Detected"**.
 
 [View Macon Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/georgia/macon/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Macon metro are mon
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Macon or Georgia is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Georgia Council on Problem Gambling: 1-800-GAMBLER (1-800-426-2537)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Macon DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Macon this week Search-trend analysis for Macon recorded a relative attention index of 74/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/georgia/macon/how-crypto-gaming-search-trends-changed-macon-last-week/)
+- [Macon DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Macon this week Search-trend analysis for Macon recorded a relative attention index of 71/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/georgia/macon/how-crypto-gaming-search-trends-changed-macon-last-week/)
 - [Macon LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Macon (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Macon. Read legal guide →](https://cryptocasinomedia.com/local/georgia/macon/crypto-gambling-and-advertising-legal-regulatory-guide-macon-2026/)
 
 #### 12-Week Search Attention Trend — Macon
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 12 | 55 | -43 |
-| W2 | Sep 27 – Oct 3, 2026 | 41 | 47 | -6 |
-| W3 | Oct 4 – Oct 10, 2026 | 67 | 49 | +18 |
-| W4 | Oct 11 – Oct 17, 2026 | 34 | 36 | -2 |
-| W5 | Oct 18 – Oct 24, 2026 | 15 | 42 | -27 |
-| W6 | Oct 25 – Oct 31, 2026 | 12 | 48 | -36 |
-| W7 | Nov 1 – Nov 7, 2026 | 30 | 45 | -15 |
-| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
-| W9 | Nov 15 – Nov 21, 2026 | 17 | 47 | -30 |
-| W10 | Nov 22 – Nov 28, 2026 | 31 | 72 | -41 |
-| W11 | Nov 29 – Dec 5, 2026 | 38 | 57 | -19 |
-| W12 | Dec 6 – Dec 12, 2026 | 74 | 64 | +10 |
+| W1 | Sep 27 – Oct 3, 2026 | 35 | 44 | -9 |
+| W2 | Oct 4 – Oct 10, 2026 | 74 | 50 | +24 |
+| W3 | Oct 11 – Oct 17, 2026 | 66 | 36 | +30 |
+| W4 | Oct 18 – Oct 24, 2026 | 38 | 39 | -1 |
+| W5 | Oct 25 – Oct 31, 2026 | 11 | 50 | -39 |
+| W6 | Nov 1 – Nov 7, 2026 | 27 | 45 | -18 |
+| W7 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W8 | Nov 15 – Nov 21, 2026 | 37 | 52 | -15 |
+| W9 | Nov 22 – Nov 28, 2026 | 38 | 72 | -34 |
+| W10 | Nov 29 – Dec 5, 2026 | 40 | 59 | -19 |
+| W11 | Dec 6 – Dec 12, 2026 | 65 | 61 | +4 |
+| W12 | Dec 13 – Dec 19, 2026 | 71 | 61 | +10 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Macon, Georgia**increased from 12/100 in W1 to 74/100 in W12, averaging 33.8/100 (12-week high: 74, low: 12) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Macon, Georgia**increased from 35/100 in W1 to 71/100 in W12, averaging 44.5/100 (12-week high: 74, low: 11) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Georgia Markets
 

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/data.json",
+  "title": "ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million — CryptoCasinoMedia",
+  "description": "ACR Poker Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million",
+        "description": "ACR Poker Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in...",
+        "datePublished": "2026-12-22T14:00:00Z",
+        "dateModified": "2026-12-22T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026.jpg?v=3",
+          "caption": "ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Industry News",
+        "keywords": "Sportsbook, iGaming, Market Intelligence",
+        "articleBody": "Foxen wins Super Main Event for $8M and earns WSOP Player of the Year honors; Hunichen takes the $26,000 High Roller Turbo. ACR Poker&nbsp;Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in combined first-place payouts. Foxen won the $26,000 Super Main Event for $8,000,000, while Hunichen captured the $26,000 High Roller Turbo No-Limit Hold'em for $1,022,524. Foxen defeated Ben Lamb heads-up on December 17 at Baha Mar in Nassau. The Super Main Event attracted 2,033 entries and generated a $50,825,000 prize pool, exceeding its $50 million guarantee. Lamb received $5,000,000 as runner-up. The win gave Foxen his fifth WSOP gold bracelet and the largest tournament payout of his career. His Paradise campaign also secured his first WSOP Player of the Year award and made him the first player named on the new Binion Cup. Earlier in the series, Foxen finished second in the $250,000 Pro-Am for $2,900,000. Hunichen earned his second career bracelet in the early hours of December 16. The High Roller Turbo drew 172 entries and awarded $4,212,624 in prizes. He defeated Rodrigo Selouan heads-up; Selouan earned $680,700 for second place. A critical four-handed double-up helped Hunichen seize the lead. Holding king-jack suited against Andy Dinh's ace-ten, he paired a jack on the flop and improved to two pair. Hunichen later finished the heads-up match with another two-pair hand.",
+        "dateline": "NEW YORK, Dec. 22, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Foxen wins Super Main Event for $8M and earns WSOP Player of the Year honors; Hunichen takes the $26,000 High Roller Turbo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ACR Poker&nbsp;Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in combined first-place payouts. Foxen won the $26,000 Super Main Event for $8,000,000, while Hunichen captured the $26,000 High Roller Turbo No-Limit Hold'em for $1,022,524."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-347-acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026",
+    "slug": "acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026",
+    "title": "ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million",
+    "publishedAt": "2026-12-22T14:00:00Z",
+    "modifiedAt": "2026-12-22T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 22, 2026",
+    "company": "Industry Newsroom",
+    "sourceName": "CryptoCasinoMedia Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-9-million-302973155.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026.jpg?v=3",
+    "excerpt": "ACR Poker Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in...",
+    "lede": "Foxen wins Super Main Event for $8M and earns WSOP Player of the Year honors; Hunichen takes the $26,000 High Roller Turbo.",
+    "body": [
+      "Foxen wins Super Main Event for $8M and earns WSOP Player of the Year honors; Hunichen takes the $26,000 High Roller Turbo.",
+      "ACR Poker&nbsp;Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in combined first-place payouts. Foxen won the $26,000 Super Main Event for $8,000,000, while Hunichen captured the $26,000 High Roller Turbo No-Limit Hold'em for $1,022,524.",
+      "Foxen defeated Ben Lamb heads-up on December 17 at Baha Mar in Nassau. The Super Main Event attracted 2,033 entries and generated a $50,825,000 prize pool, exceeding its $50 million guarantee. Lamb received $5,000,000 as runner-up.",
+      "The win gave Foxen his fifth WSOP gold bracelet and the largest tournament payout of his career. His Paradise campaign also secured his first WSOP Player of the Year award and made him the first player named on the new Binion Cup. Earlier in the series, Foxen finished second in the $250,000 Pro-Am for $2,900,000.",
+      "Hunichen earned his second career bracelet in the early hours of December 16. The High Roller Turbo drew 172 entries and awarded $4,212,624 in prizes. He defeated Rodrigo Selouan heads-up; Selouan earned $680,700 for second place.",
+      "A critical four-handed double-up helped Hunichen seize the lead. Holding king-jack suited against Andy Dinh's ace-ten, he paired a jack on the flop and improved to two pair. Hunichen later finished the heads-up match with another two-pair hand."
+    ]
+  }
+}

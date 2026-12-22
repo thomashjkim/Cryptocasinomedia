@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Beaumont-Port Arthur (Beaumont TX)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Beaumont-Port Arthur (Beaumont TX)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **59/100**with primary search focus on **"None Detected"**.
 
 [View Beaumont-Port Arthur Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/texas/beaumont-port-arthur/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Beaumont Port Arthu
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Beaumont Port Arthur or Texas is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Texas Council on Problem Gambling: 1-888-BETS-OFF (or 1-800-522-4700)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Beaumont-Port Arthur DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Beaumont-Port Arthur this week Search-trend analysis for Beaumont-Port Arthur recorded a relative attention index of 71/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/texas/beaumont-port-arthur/how-crypto-gaming-search-trends-changed-beaumont-port-arthur-last-week/)
+- [Beaumont-Port Arthur DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Beaumont-Port Arthur this week Search-trend analysis for Beaumont-Port Arthur recorded a relative attention index of 59/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/texas/beaumont-port-arthur/how-crypto-gaming-search-trends-changed-beaumont-port-arthur-last-week/)
 - [Beaumont-Port Arthur LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Beaumont-Port Arthur (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Beaumont-Port Arthur. Read legal guide →](https://cryptocasinomedia.com/local/texas/beaumont-port-arthur/crypto-gambling-and-advertising-legal-regulatory-guide-beaumont-port-arthur-2026/)
 
 #### 12-Week Search Attention Trend — Beaumont-Port Arthur
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 75 | 55 | +20 |
-| W2 | Sep 27 – Oct 3, 2026 | 67 | 47 | +20 |
-| W3 | Oct 4 – Oct 10, 2026 | 71 | 49 | +22 |
-| W4 | Oct 11 – Oct 17, 2026 | 64 | 36 | +28 |
-| W5 | Oct 18 – Oct 24, 2026 | 64 | 42 | +22 |
-| W6 | Oct 25 – Oct 31, 2026 | 61 | 48 | +13 |
-| W7 | Nov 1 – Nov 7, 2026 | 64 | 45 | +19 |
-| W8 | Nov 8 – Nov 14, 2026 | 63 | 33 | +30 |
-| W9 | Nov 15 – Nov 21, 2026 | 59 | 47 | +12 |
-| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
-| W11 | Nov 29 – Dec 5, 2026 | 74 | 57 | +17 |
-| W12 | Dec 6 – Dec 12, 2026 | 71 | 64 | +7 |
+| W1 | Sep 27 – Oct 3, 2026 | 71 | 44 | +27 |
+| W2 | Oct 4 – Oct 10, 2026 | 73 | 50 | +23 |
+| W3 | Oct 11 – Oct 17, 2026 | 59 | 36 | +23 |
+| W4 | Oct 18 – Oct 24, 2026 | 61 | 39 | +22 |
+| W5 | Oct 25 – Oct 31, 2026 | 57 | 50 | +7 |
+| W6 | Nov 1 – Nov 7, 2026 | 65 | 45 | +20 |
+| W7 | Nov 8 – Nov 14, 2026 | 63 | 33 | +30 |
+| W8 | Nov 15 – Nov 21, 2026 | 57 | 52 | +5 |
+| W9 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W10 | Nov 29 – Dec 5, 2026 | 67 | 59 | +8 |
+| W11 | Dec 6 – Dec 12, 2026 | 68 | 61 | +7 |
+| W12 | Dec 13 – Dec 19, 2026 | 59 | 61 | -2 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Beaumont Port Arthur, Texas**eased from 75/100 in W1 to 71/100 in W12, averaging 67.1/100 (12-week high: 75, low: 59) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Beaumont Port Arthur, Texas**eased from 71/100 in W1 to 59/100 in W12, averaging 64.5/100 (12-week high: 74, low: 57) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Texas Markets
 

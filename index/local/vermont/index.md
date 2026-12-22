@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Vermont medi
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Vermont**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **35/100**with primary search focus on **"bitcoin casino"**across 3 tracked Nielsen DMAs in Vermont. For state compliance metrics, see the [Vermont regulatory framework](https://cryptocasinomedia.com/regulation/us/vermont/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Vermont**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **34/100**with primary search focus on **"bitcoin casino"**across 3 tracked Nielsen DMAs in Vermont. For state compliance metrics, see the [Vermont regulatory framework](https://cryptocasinomedia.com/regulation/us/vermont/) .
 
 ### Is Crypto Casino Gambling Legal in Vermont in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under 13 V.S.A. § 2141)
 Regulator
 Vermont Department of Liquor and Lottery (DLL)
-- [Vermont DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Vermont this week Search-trend analysis for Vermont recorded a relative attention index of 35/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/vermont/how-crypto-gaming-search-trends-changed-vermont-last-week/)
+- [Vermont DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Vermont this week Search-trend analysis for Vermont recorded a relative attention index of 34/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/vermont/how-crypto-gaming-search-trends-changed-vermont-last-week/)
 - [Vermont RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Vermont by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Vermont, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/vermont/top-10-crypto-casinos-vermont/)
 - [Vermont LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Vermont (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Vermont. Read legal guide →](https://cryptocasinomedia.com/local/vermont/crypto-gambling-and-advertising-legal-regulatory-guide-vermont-2026/)
 - [VERMONT TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Vermont: Gambling Winnings & State Rules (2026) Authoritative breakdown of Vermont Department of Taxes policies, IRS federal reporting, loss deductions, and digital asset capital gains for Vermont. Read tax guide →](https://cryptocasinomedia.com/local/vermont/crypto-casino-taxes-vermont/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 32 | 55 | -23 |
-| W2 | Sep 27 – Oct 3, 2026 | 28 | 47 | -19 |
-| W3 | Oct 4 – Oct 10, 2026 | 29 | 49 | -20 |
-| W4 | Oct 11 – Oct 17, 2026 | 20 | 36 | -16 |
-| W5 | Oct 18 – Oct 24, 2026 | 22 | 42 | -20 |
-| W6 | Oct 25 – Oct 31, 2026 | 27 | 48 | -21 |
-| W7 | Nov 1 – Nov 7, 2026 | 27 | 45 | -18 |
-| W8 | Nov 8 – Nov 14, 2026 | 18 | 33 | -15 |
-| W9 | Nov 15 – Nov 21, 2026 | 28 | 47 | -19 |
-| W10 | Nov 22 – Nov 28, 2026 | 42 | 72 | -30 |
-| W11 | Nov 29 – Dec 5, 2026 | 33 | 57 | -24 |
-| W12 | Dec 6 – Dec 12, 2026 | 35 | 64 | -29 |
+| W1 | Sep 27 – Oct 3, 2026 | 26 | 44 | -18 |
+| W2 | Oct 4 – Oct 10, 2026 | 30 | 50 | -20 |
+| W3 | Oct 11 – Oct 17, 2026 | 22 | 36 | -14 |
+| W4 | Oct 18 – Oct 24, 2026 | 21 | 39 | -18 |
+| W5 | Oct 25 – Oct 31, 2026 | 27 | 50 | -23 |
+| W6 | Nov 1 – Nov 7, 2026 | 26 | 45 | -19 |
+| W7 | Nov 8 – Nov 14, 2026 | 20 | 33 | -13 |
+| W8 | Nov 15 – Nov 21, 2026 | 29 | 52 | -23 |
+| W9 | Nov 22 – Nov 28, 2026 | 42 | 72 | -30 |
+| W10 | Nov 29 – Dec 5, 2026 | 34 | 59 | -25 |
+| W11 | Dec 6 – Dec 12, 2026 | 36 | 61 | -25 |
+| W12 | Dec 13 – Dec 19, 2026 | 34 | 61 | -27 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Vermont**increased from 32/100 in W1 to 35/100 in W12, averaging 28.4/100 (12-week high: 42, low: 18) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Vermont**increased from 26/100 in W1 to 34/100 in W12, averaging 28.9/100 (12-week high: 42, low: 20) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Vermont Markets (3 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile only under 31 V.S.A. § 1301)
 - **Sweepstakes**: Available (Standard promotional rules under 13 V.S.A. § 2141)
 - **Regulator**: Vermont Department of Liquor and Lottery (DLL) (31 V.S.A. § 1301 et seq.; 13 V.S.A. § 2141; 9 V.S.A. § 2453)
-- **Matched Press Releases in 65,041-Article Corpus**: 36
+- **Matched Press Releases in 65,045-Article Corpus**: 36
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/vermont/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/vermont/)
 

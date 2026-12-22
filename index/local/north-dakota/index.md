@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across North Dakota
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **North Dakota**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"sweepstakes casino"**across 2 tracked Nielsen DMAs in North Dakota. For state compliance metrics, see the [North Dakota regulatory framework](https://cryptocasinomedia.com/regulation/us/north-dakota/) .
+Welcome to the CryptoCasinoMedia coverage hub for **North Dakota**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **62/100**with primary search focus on **"sweepstakes casino"**across 2 tracked Nielsen DMAs in North Dakota. For state compliance metrics, see the [North Dakota regulatory framework](https://cryptocasinomedia.com/regulation/us/north-dakota/) .
 
 ### Is Crypto Casino Gambling Legal in North Dakota in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under N.D.C.C. § 12.1-28-01)
 Regulator
 Office of Attorney General - Gaming Division
-- [North Dakota DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in North Dakota this week Search-trend analysis for North Dakota recorded a relative attention index of 65/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/north-dakota/how-crypto-gaming-search-trends-changed-north-dakota-last-week/)
+- [North Dakota DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in North Dakota this week Search-trend analysis for North Dakota recorded a relative attention index of 62/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/north-dakota/how-crypto-gaming-search-trends-changed-north-dakota-last-week/)
 - [North Dakota RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in North Dakota by Search Interest See which tracked crypto-casino brands are attracting the most search attention in North Dakota, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/north-dakota/top-10-crypto-casinos-north-dakota/)
 - [North Dakota LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: North Dakota (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for North Dakota. Read legal guide →](https://cryptocasinomedia.com/local/north-dakota/crypto-gambling-and-advertising-legal-regulatory-guide-north-dakota-2026/)
 - [NORTH DAKOTA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in North Dakota: Gambling Winnings & State Rules (2026) Authoritative breakdown of North Dakota Office of State Tax Commissioner policies, IRS federal reporting, loss deductions, and digital asset capital gains for North Dakota. Read tax guide →](https://cryptocasinomedia.com/local/north-dakota/crypto-casino-taxes-north-dakota/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 54 | 55 | -1 |
-| W2 | Sep 27 – Oct 3, 2026 | 46 | 47 | -1 |
-| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
-| W4 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
-| W5 | Oct 18 – Oct 24, 2026 | 42 | 42 | 0 |
-| W6 | Oct 25 – Oct 31, 2026 | 49 | 48 | +1 |
-| W7 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
-| W8 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
-| W9 | Nov 15 – Nov 21, 2026 | 46 | 47 | -1 |
-| W10 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
-| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
-| W12 | Dec 6 – Dec 12, 2026 | 65 | 64 | +1 |
+| W1 | Sep 27 – Oct 3, 2026 | 43 | 44 | -1 |
+| W2 | Oct 4 – Oct 10, 2026 | 49 | 50 | -1 |
+| W3 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W4 | Oct 18 – Oct 24, 2026 | 40 | 39 | +1 |
+| W5 | Oct 25 – Oct 31, 2026 | 50 | 50 | 0 |
+| W6 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
+| W7 | Nov 8 – Nov 14, 2026 | 33 | 33 | 0 |
+| W8 | Nov 15 – Nov 21, 2026 | 51 | 52 | -1 |
+| W9 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W10 | Nov 29 – Dec 5, 2026 | 58 | 59 | -1 |
+| W11 | Dec 6 – Dec 12, 2026 | 60 | 61 | -1 |
+| W12 | Dec 13 – Dec 19, 2026 | 62 | 61 | +1 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **North Dakota**increased from 54/100 in W1 to 65/100 in W12, averaging 49.2/100 (12-week high: 71, low: 32) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **North Dakota**increased from 43/100 in W1 to 62/100 in W12, averaging 49.8/100 (12-week high: 71, low: 33) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore North Dakota Markets (2 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Tribal retail only; statewide mobile unauthorized)
 - **Sweepstakes**: Available (Standard promotional rules under N.D.C.C. § 12.1-28-01)
 - **Regulator**: Office of Attorney General - Gaming Division (N.D.C.C. § 53-06.1 et seq.; N.D.C.C. § 12.1-28-01)
-- **Matched Press Releases in 65,041-Article Corpus**: 33
+- **Matched Press Releases in 65,045-Article Corpus**: 33
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/north-dakota/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/north-dakota/)
 

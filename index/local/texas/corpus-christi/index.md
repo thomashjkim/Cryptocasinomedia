@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Corpus Christi (Corpus Christi TX)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **70/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Corpus Christi (Corpus Christi TX)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **58/100**with primary search focus on **"None Detected"**.
 
 [View Corpus Christi Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/texas/corpus-christi/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Corpus Christi metr
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Corpus Christi or Texas is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Texas Council on Problem Gambling: 1-888-BETS-OFF (or 1-800-522-4700)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Corpus Christi DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Corpus Christi this week Search-trend analysis for Corpus Christi recorded a relative attention index of 70/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/texas/corpus-christi/how-crypto-gaming-search-trends-changed-corpus-christi-last-week/)
+- [Corpus Christi DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Corpus Christi this week Search-trend analysis for Corpus Christi recorded a relative attention index of 58/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/texas/corpus-christi/how-crypto-gaming-search-trends-changed-corpus-christi-last-week/)
 - [Corpus Christi LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Corpus Christi (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Corpus Christi. Read legal guide →](https://cryptocasinomedia.com/local/texas/corpus-christi/crypto-gambling-and-advertising-legal-regulatory-guide-corpus-christi-2026/)
 
 #### 12-Week Search Attention Trend — Corpus Christi
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 73 | 55 | +18 |
-| W2 | Sep 27 – Oct 3, 2026 | 64 | 47 | +17 |
-| W3 | Oct 4 – Oct 10, 2026 | 68 | 49 | +19 |
-| W4 | Oct 11 – Oct 17, 2026 | 63 | 36 | +27 |
-| W5 | Oct 18 – Oct 24, 2026 | 62 | 42 | +20 |
-| W6 | Oct 25 – Oct 31, 2026 | 59 | 48 | +11 |
-| W7 | Nov 1 – Nov 7, 2026 | 62 | 45 | +17 |
-| W8 | Nov 8 – Nov 14, 2026 | 60 | 33 | +27 |
-| W9 | Nov 15 – Nov 21, 2026 | 57 | 47 | +10 |
-| W10 | Nov 22 – Nov 28, 2026 | 70 | 72 | -2 |
-| W11 | Nov 29 – Dec 5, 2026 | 72 | 57 | +15 |
-| W12 | Dec 6 – Dec 12, 2026 | 70 | 64 | +6 |
+| W1 | Sep 27 – Oct 3, 2026 | 69 | 44 | +25 |
+| W2 | Oct 4 – Oct 10, 2026 | 70 | 50 | +20 |
+| W3 | Oct 11 – Oct 17, 2026 | 56 | 36 | +20 |
+| W4 | Oct 18 – Oct 24, 2026 | 60 | 39 | +21 |
+| W5 | Oct 25 – Oct 31, 2026 | 55 | 50 | +5 |
+| W6 | Nov 1 – Nov 7, 2026 | 63 | 45 | +18 |
+| W7 | Nov 8 – Nov 14, 2026 | 61 | 33 | +28 |
+| W8 | Nov 15 – Nov 21, 2026 | 54 | 52 | +2 |
+| W9 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W10 | Nov 29 – Dec 5, 2026 | 65 | 59 | +6 |
+| W11 | Dec 6 – Dec 12, 2026 | 66 | 61 | +5 |
+| W12 | Dec 13 – Dec 19, 2026 | 58 | 61 | -3 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Corpus Christi, Texas**eased from 73/100 in W1 to 70/100 in W12, averaging 65.0/100 (12-week high: 73, low: 57) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Corpus Christi, Texas**eased from 69/100 in W1 to 58/100 in W12, averaging 62.4/100 (12-week high: 72, low: 54) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Texas Markets
 

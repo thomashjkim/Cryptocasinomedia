@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Maryland med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Maryland**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **23/100**with primary search focus on **"stake casino"**across 3 tracked Nielsen DMAs in Maryland. For state compliance metrics, see the [Maryland regulatory framework](https://cryptocasinomedia.com/regulation/us/maryland/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Maryland**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **28/100**with primary search focus on **"stake casino"**across 3 tracked Nielsen DMAs in Maryland. For state compliance metrics, see the [Maryland regulatory framework](https://cryptocasinomedia.com/regulation/us/maryland/) .
 
 ### Is Crypto Casino Gambling Legal in Maryland in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional sweepstakes under Md. Code Ann., Crim. Law § 12-101)
 Regulator
 Maryland State Lottery and Gaming Control Agency (MLGCA)
-- [Maryland DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Maryland this week Search-trend analysis for Maryland recorded a relative attention index of 23/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/maryland/how-crypto-gaming-search-trends-changed-maryland-last-week/)
+- [Maryland DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Maryland this week Search-trend analysis for Maryland recorded a relative attention index of 28/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/maryland/how-crypto-gaming-search-trends-changed-maryland-last-week/)
 - [Maryland RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Maryland by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Maryland, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/maryland/top-10-crypto-casinos-maryland/)
 - [Maryland LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Maryland (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Maryland. Read legal guide →](https://cryptocasinomedia.com/local/maryland/crypto-gambling-and-advertising-legal-regulatory-guide-maryland-2026/)
 - [MARYLAND TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Maryland: Gambling Winnings & State Rules (2026) Authoritative breakdown of Comptroller of Maryland policies, IRS federal reporting, loss deductions, and digital asset capital gains for Maryland. Read tax guide →](https://cryptocasinomedia.com/local/maryland/crypto-casino-taxes-maryland/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 72 | 55 | +17 |
-| W2 | Sep 27 – Oct 3, 2026 | 10 | 47 | -37 |
-| W3 | Oct 4 – Oct 10, 2026 | 10 | 49 | -39 |
-| W4 | Oct 11 – Oct 17, 2026 | 11 | 36 | -25 |
-| W5 | Oct 18 – Oct 24, 2026 | 10 | 42 | -32 |
-| W6 | Oct 25 – Oct 31, 2026 | 10 | 48 | -38 |
-| W7 | Nov 1 – Nov 7, 2026 | 49 | 45 | +4 |
-| W8 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
-| W9 | Nov 15 – Nov 21, 2026 | 10 | 47 | -37 |
-| W10 | Nov 22 – Nov 28, 2026 | 38 | 72 | -34 |
-| W11 | Nov 29 – Dec 5, 2026 | 12 | 57 | -45 |
-| W12 | Dec 6 – Dec 12, 2026 | 23 | 64 | -41 |
+| W1 | Sep 27 – Oct 3, 2026 | 10 | 44 | -34 |
+| W2 | Oct 4 – Oct 10, 2026 | 30 | 50 | -20 |
+| W3 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
+| W4 | Oct 18 – Oct 24, 2026 | 10 | 39 | -29 |
+| W5 | Oct 25 – Oct 31, 2026 | 31 | 50 | -19 |
+| W6 | Nov 1 – Nov 7, 2026 | 72 | 45 | +27 |
+| W7 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
+| W8 | Nov 15 – Nov 21, 2026 | 25 | 52 | -27 |
+| W9 | Nov 22 – Nov 28, 2026 | 29 | 72 | -43 |
+| W10 | Nov 29 – Dec 5, 2026 | 10 | 59 | -49 |
+| W11 | Dec 6 – Dec 12, 2026 | 26 | 61 | -35 |
+| W12 | Dec 13 – Dec 19, 2026 | 28 | 61 | -33 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Maryland**eased from 72/100 in W1 to 23/100 in W12, averaging 22.1/100 (12-week high: 72, low: 10) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Maryland**increased from 10/100 in W1 to 28/100 in W12, averaging 24.2/100 (12-week high: 72, low: 10) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Maryland Markets (3 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under Md. Code Ann., State Gov't § 9-1E-01)
 - **Sweepstakes**: Available (Standard promotional sweepstakes under Md. Code Ann., Crim. Law § 12-101)
 - **Regulator**: Maryland State Lottery and Gaming Control Agency (MLGCA) (Md. Code Ann., State Gov't § 9-1E-01 et seq.; Crim. Law § 12-101)
-- **Matched Press Releases in 65,041-Article Corpus**: 260
+- **Matched Press Releases in 65,045-Article Corpus**: 260
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/maryland/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/maryland/)
 

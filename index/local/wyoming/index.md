@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Wyoming medi
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Wyoming**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **64/100**with primary search focus on **"prediction market"**across 0 tracked Nielsen DMAs in Wyoming. For state compliance metrics, see the [Wyoming regulatory framework](https://cryptocasinomedia.com/regulation/us/wyoming/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Wyoming**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"prediction market"**across 0 tracked Nielsen DMAs in Wyoming. For state compliance metrics, see the [Wyoming regulatory framework](https://cryptocasinomedia.com/regulation/us/wyoming/) .
 
 ### Is Crypto Casino Gambling Legal in Wyoming in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101)
 Regulator
 Wyoming Gaming Commission (WGC)
-- [Wyoming DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Wyoming this week Search-trend analysis for Wyoming recorded a relative attention index of 64/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/wyoming/how-crypto-gaming-search-trends-changed-wyoming-last-week/)
+- [Wyoming DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Wyoming this week Search-trend analysis for Wyoming recorded a relative attention index of 61/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/wyoming/how-crypto-gaming-search-trends-changed-wyoming-last-week/)
 - [Wyoming RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Wyoming by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Wyoming, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/wyoming/top-10-crypto-casinos-wyoming/)
 - [Wyoming LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Wyoming (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Wyoming. Read legal guide →](https://cryptocasinomedia.com/local/wyoming/crypto-gambling-and-advertising-legal-regulatory-guide-wyoming-2026/)
 - [WYOMING TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Wyoming: Gambling Winnings & State Rules (2026) Authoritative breakdown of Wyoming Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Wyoming. Read tax guide →](https://cryptocasinomedia.com/local/wyoming/crypto-casino-taxes-wyoming/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
-| W2 | Sep 27 – Oct 3, 2026 | 49 | 47 | +2 |
-| W3 | Oct 4 – Oct 10, 2026 | 51 | 49 | +2 |
-| W4 | Oct 11 – Oct 17, 2026 | 36 | 36 | 0 |
-| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
-| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
-| W7 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
-| W8 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
-| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
-| W10 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
-| W11 | Nov 29 – Dec 5, 2026 | 59 | 57 | +2 |
-| W12 | Dec 6 – Dec 12, 2026 | 64 | 64 | 0 |
+| W1 | Sep 27 – Oct 3, 2026 | 46 | 44 | +2 |
+| W2 | Oct 4 – Oct 10, 2026 | 52 | 50 | +2 |
+| W3 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
+| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
+| W5 | Oct 25 – Oct 31, 2026 | 51 | 50 | +1 |
+| W6 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W7 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
+| W8 | Nov 15 – Nov 21, 2026 | 53 | 52 | +1 |
+| W9 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W10 | Nov 29 – Dec 5, 2026 | 61 | 59 | +2 |
+| W11 | Dec 6 – Dec 12, 2026 | 63 | 61 | +2 |
+| W12 | Dec 13 – Dec 19, 2026 | 61 | 61 | 0 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Wyoming**increased from 57/100 in W1 to 64/100 in W12, averaging 50.7/100 (12-week high: 74, low: 34) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Wyoming**increased from 46/100 in W1 to 61/100 in W12, averaging 51.2/100 (12-week high: 74, low: 32) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ##### Methodology & Source Disclosure
 
@@ -121,7 +121,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile only under Wyo. Stat. Ann. § 11-25-101; first state to expressly authorize cryptocurrency deposits via conversion)
 - **Sweepstakes**: Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101)
 - **Regulator**: Wyoming Gaming Commission (WGC) (Wyo. Stat. Ann. § 11-25-101 et seq.; Wyo. Stat. Ann. § 6-7-101)
-- **Matched Press Releases in 65,041-Article Corpus**: 95
+- **Matched Press Releases in 65,045-Article Corpus**: 95
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/wyoming/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/wyoming/)
 

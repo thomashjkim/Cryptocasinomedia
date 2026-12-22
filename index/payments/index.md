@@ -15,6 +15,8 @@ Payment processing infrastructure, blockchain integrations, and stablecoin trend
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Payments**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [payments | Dec 22, 2026• CryptoCasinoMedia Newsroom Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals Binance today announced new USDC-settled perpetual futures contracts under its TradFi (traditional finance) category, the first in its range of...](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
+- [payments | Dec 22, 2026• CryptoCasinoMedia Newsroom Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail Binance Research, the market research arm of the global financial platform, Binance, has recently published a new research report titled "From...](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
 - [payments | Dec 19, 2026• PR Newswire / Industry Newsroom 3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience 3Rivers Credit Union, a member-owned, not-for-profit financial cooperative serving more than 138,000 members across its Indiana and Ohio...](https://cryptocasinomedia.com/press-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experienc-2026/)
 - [payments | Dec 18, 2026• PR Newswire / Industry Newsroom Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments Feedzai, the global leader in AI-native financial crime prevention, today announced it has been named a Leader in the 2026 Gartner® Magic...](https://cryptocasinomedia.com/press-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-ban-2026/)
 - [payments | Dec 18, 2026• PR Newswire / Industry Newsroom FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin FFBW, Inc. ("FFBW") (OTCQX: FFBW), the holding company for First Federal Bank of Wisconsin ("First Federal Bank"), First Federal Bank and...](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
@@ -34,9 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Payments**. This archive
 - [payments | Dec 05, 2026• PR Newswire / Industry Newsroom /C O R R E C T I O N - TriStar Bank/ They are a well-oiled machine....](https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/)
 - [payments | Dec 05, 2026• PR Newswire / Bank First Corporation Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc. Bank First Corporation (NASDAQ: BFC) ("Bank First"), the holding company of Bank First, N.A., announced today the closing of its acquisition of...](https://cryptocasinomedia.com/press-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-2026/)
 - [payments | Dec 05, 2026• PR Newswire / Industry Newsroom Corgi Hires Former OCC Director Dave Stankiewicz for Proposed Corgi Bank, N.A. Corgi today announced that Dave Stankiewicz has joined the company, bringing extensive experience in federal banking regulation, financial...](https://cryptocasinomedia.com/press-releases/corgi-hires-former-occ-director-dave-stankiewicz-for-proposed-corgi-bank-na-2026/)
-- [payments | Dec 05, 2026• PR Newswire / Industry Newsroom Veridian Credit Union earns Bankrate's highest rating for mortgage lenders Veridian Credit Union has earned a 5-Star rating in the new Bankrate Star Rating for mortgage lenders. The consumer financial services company...](https://cryptocasinomedia.com/press-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026/)
-- [payments | Dec 03, 2026• PR Newswire / Industry Newsroom Former UBS Chairman and Bundesbank President Axel Weber Chairs Vivox AI Advisory Board Axel A. Weber, former chairman of UBS Group and former president of the Deutsche Bundesbank, has joined Vivox AI as chair of its advisory board....](https://cryptocasinomedia.com/press-releases/former-ubs-chairman-and-bundesbank-president-axel-weber-chairs-vivox-ai-advisory-2026/)
-Showing page 1 of 1171 (**23411**releases)
+Showing page 1 of 1171 (**23413**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+payments | Dec 22, 2026• CryptoCasinoMedia Newsroom
+
+#### [Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
+
+02
+payments | Dec 22, 2026• CryptoCasinoMedia Newsroom
+
+#### [Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
+
+03
 payments | Dec 19, 2026• PR Newswire / Industry Newsroom
 
 #### [3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience](https://cryptocasinomedia.com/press-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experienc-2026/)
 
-02
+04
 payments | Dec 18, 2026• PR Newswire / Industry Newsroom
 
 #### [Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments](https://cryptocasinomedia.com/press-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-ban-2026/)
 
-03
+05
 payments | Dec 18, 2026• PR Newswire / Industry Newsroom
 
 #### [FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
-
-04
-payments | Dec 17, 2026• PR Newswire / Industry Newsroom
-
-#### [The Shape of Banking: The Podcast Bank CEOs Should Be Listening To](https://cryptocasinomedia.com/press-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026/)
-
-05
-payments | Dec 16, 2026• PR Newswire / Industry Newsroom
-
-#### [KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/)

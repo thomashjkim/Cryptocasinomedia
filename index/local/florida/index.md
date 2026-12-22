@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Florida medi
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Florida**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **55/100**with primary search focus on **"crypto casino"**across 9 tracked Nielsen DMAs in Florida. For state compliance metrics, see the [Florida regulatory framework](https://cryptocasinomedia.com/regulation/us/florida/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Florida**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **48/100**with primary search focus on **"crypto casino"**across 9 tracked Nielsen DMAs in Florida. For state compliance metrics, see the [Florida regulatory framework](https://cryptocasinomedia.com/regulation/us/florida/) .
 
 ### Is Crypto Casino Gambling Legal in Florida in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Active Enforcement / High Risk (Fla. Stat. § 849.094 requires registration for prize values >k; FGCC enforcement scrutiny)
 Regulator
 Florida Gaming Control Commission (FGCC)
-- [Florida DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Florida this week Search-trend analysis for Florida recorded a relative attention index of 55/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/florida/how-crypto-gaming-search-trends-changed-florida-last-week/)
+- [Florida DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Florida this week Search-trend analysis for Florida recorded a relative attention index of 48/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/florida/how-crypto-gaming-search-trends-changed-florida-last-week/)
 - [Florida RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Florida by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Florida, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/florida/top-10-crypto-casinos-florida/)
 - [Florida LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Florida (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Florida. Read legal guide →](https://cryptocasinomedia.com/local/florida/crypto-gambling-and-advertising-legal-regulatory-guide-florida-2026/)
 - [FLORIDA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Florida: Gambling Winnings & State Rules (2026) Authoritative breakdown of Florida Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Florida. Read tax guide →](https://cryptocasinomedia.com/local/florida/crypto-casino-taxes-florida/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 66 | 55 | +11 |
-| W2 | Sep 27 – Oct 3, 2026 | 44 | 47 | -3 |
-| W3 | Oct 4 – Oct 10, 2026 | 54 | 49 | +5 |
-| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
-| W5 | Oct 18 – Oct 24, 2026 | 47 | 42 | +5 |
-| W6 | Oct 25 – Oct 31, 2026 | 40 | 48 | -8 |
-| W7 | Nov 1 – Nov 7, 2026 | 72 | 45 | +27 |
-| W8 | Nov 8 – Nov 14, 2026 | 38 | 33 | +5 |
-| W9 | Nov 15 – Nov 21, 2026 | 57 | 47 | +10 |
-| W10 | Nov 22 – Nov 28, 2026 | 60 | 72 | -12 |
-| W11 | Nov 29 – Dec 5, 2026 | 52 | 57 | -5 |
-| W12 | Dec 6 – Dec 12, 2026 | 55 | 64 | -9 |
+| W1 | Sep 27 – Oct 3, 2026 | 42 | 44 | -2 |
+| W2 | Oct 4 – Oct 10, 2026 | 54 | 50 | +4 |
+| W3 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
+| W4 | Oct 18 – Oct 24, 2026 | 44 | 39 | +5 |
+| W5 | Oct 25 – Oct 31, 2026 | 23 | 50 | -27 |
+| W6 | Nov 1 – Nov 7, 2026 | 72 | 45 | +27 |
+| W7 | Nov 8 – Nov 14, 2026 | 48 | 33 | +15 |
+| W8 | Nov 15 – Nov 21, 2026 | 50 | 52 | -2 |
+| W9 | Nov 22 – Nov 28, 2026 | 55 | 72 | -17 |
+| W10 | Nov 29 – Dec 5, 2026 | 49 | 59 | -10 |
+| W11 | Dec 6 – Dec 12, 2026 | 50 | 61 | -11 |
+| W12 | Dec 13 – Dec 19, 2026 | 48 | 61 | -13 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Florida**eased from 66/100 in W1 to 55/100 in W12, averaging 51.7/100 (12-week high: 72, low: 35) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Florida**increased from 42/100 in W1 to 48/100 in W12, averaging 47.8/100 (12-week high: 72, low: 23) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Florida Markets (9 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Exclusive monopoly to Seminole Tribe / Hard Rock Bet under 2021 Compact)
 - **Sweepstakes**: Active Enforcement / High Risk (Fla. Stat. § 849.094 requires registration for prize values >k; FGCC enforcement scrutiny)
 - **Regulator**: Florida Gaming Control Commission (FGCC) (Fla. Stat. § 849.01 et seq.; Fla. Stat. § 849.094 (Sweepstakes); Fla. Stat. § 16.71 (FGCC))
-- **Matched Press Releases in 65,041-Article Corpus**: 481
+- **Matched Press Releases in 65,045-Article Corpus**: 481
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/florida/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/florida/)
 

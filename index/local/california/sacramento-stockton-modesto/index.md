@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Sacramento-Stockton-Modesto (Sacramento CA)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **69/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Sacramento-Stockton-Modesto (Sacramento CA)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **54/100**with primary search focus on **"None Detected"**.
 
 [View Sacramento-Stockton-Modesto Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/california/sacramento-stockton-modesto/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Sacramento Stockton
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Sacramento Stockton Modesto or California is experiencing gaming-related concerns, free and confidential support is available 24/7 via **California Council on Problem Gambling: 1-800-GAMBLER (Text 'SUPPORT' to 53342)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Sacramento-Stockton-Modesto DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in Sacramento-Stockton-Modesto this week Search-trend analysis for Sacramento-Stockton-Modesto recorded a relative attention index of 69/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/california/sacramento-stockton-modesto/how-crypto-gaming-search-trends-changed-sacramento-stockton-modesto-last-week/)
+- [Sacramento-Stockton-Modesto DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Sacramento-Stockton-Modesto this week Search-trend analysis for Sacramento-Stockton-Modesto recorded a relative attention index of 54/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/california/sacramento-stockton-modesto/how-crypto-gaming-search-trends-changed-sacramento-stockton-modesto-last-week/)
 - [Sacramento-Stockton-Modesto LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Sacramento-Stockton-Modesto (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Sacramento-Stockton-Modesto. Read legal guide →](https://cryptocasinomedia.com/local/california/sacramento-stockton-modesto/crypto-gambling-and-advertising-legal-regulatory-guide-sacramento-stockton-modesto-2026/)
 
 #### 12-Week Search Attention Trend — Sacramento-Stockton-Modesto
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 50 | 55 | -5 |
-| W2 | Sep 27 – Oct 3, 2026 | 57 | 47 | +10 |
-| W3 | Oct 4 – Oct 10, 2026 | 74 | 49 | +25 |
-| W4 | Oct 11 – Oct 17, 2026 | 61 | 36 | +25 |
-| W5 | Oct 18 – Oct 24, 2026 | 51 | 42 | +9 |
-| W6 | Oct 25 – Oct 31, 2026 | 57 | 48 | +9 |
-| W7 | Nov 1 – Nov 7, 2026 | 59 | 45 | +14 |
-| W8 | Nov 8 – Nov 14, 2026 | 50 | 33 | +17 |
-| W9 | Nov 15 – Nov 21, 2026 | 64 | 47 | +17 |
-| W10 | Nov 22 – Nov 28, 2026 | 67 | 72 | -5 |
-| W11 | Nov 29 – Dec 5, 2026 | 67 | 57 | +10 |
-| W12 | Dec 6 – Dec 12, 2026 | 69 | 64 | +5 |
+| W1 | Sep 27 – Oct 3, 2026 | 59 | 44 | +15 |
+| W2 | Oct 4 – Oct 10, 2026 | 75 | 50 | +25 |
+| W3 | Oct 11 – Oct 17, 2026 | 67 | 36 | +31 |
+| W4 | Oct 18 – Oct 24, 2026 | 57 | 39 | +18 |
+| W5 | Oct 25 – Oct 31, 2026 | 54 | 50 | +4 |
+| W6 | Nov 1 – Nov 7, 2026 | 65 | 45 | +20 |
+| W7 | Nov 8 – Nov 14, 2026 | 56 | 33 | +23 |
+| W8 | Nov 15 – Nov 21, 2026 | 67 | 52 | +15 |
+| W9 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W10 | Nov 29 – Dec 5, 2026 | 66 | 59 | +7 |
+| W11 | Dec 6 – Dec 12, 2026 | 71 | 61 | +10 |
+| W12 | Dec 13 – Dec 19, 2026 | 54 | 61 | -7 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **Sacramento Stockton Modesto, California**increased from 50/100 in W1 to 69/100 in W12, averaging 60.5/100 (12-week high: 74, low: 50) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Sacramento Stockton Modesto, California**eased from 59/100 in W1 to 54/100 in W12, averaging 63.8/100 (12-week high: 75, low: 54) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More California Markets
 

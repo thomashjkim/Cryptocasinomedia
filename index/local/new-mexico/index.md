@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across New Mexico m
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **New Mexico**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"crypto casino"**across 1 tracked Nielsen DMAs in New Mexico. For state compliance metrics, see the [New Mexico regulatory framework](https://cryptocasinomedia.com/regulation/us/new-mexico/) .
+Welcome to the CryptoCasinoMedia coverage hub for **New Mexico**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **60/100**with primary search focus on **"crypto casino"**across 1 tracked Nielsen DMAs in New Mexico. For state compliance metrics, see the [New Mexico regulatory framework](https://cryptocasinomedia.com/regulation/us/new-mexico/) .
 
 ### Is Crypto Casino Gambling Legal in New Mexico in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional sweepstakes under NMSA § 30-19-1)
 Regulator
 New Mexico Gaming Control Board (NMGCB)
-- [New Mexico DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in New Mexico this week Search-trend analysis for New Mexico recorded a relative attention index of 63/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/new-mexico/how-crypto-gaming-search-trends-changed-new-mexico-last-week/)
+- [New Mexico DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in New Mexico this week Search-trend analysis for New Mexico recorded a relative attention index of 60/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/new-mexico/how-crypto-gaming-search-trends-changed-new-mexico-last-week/)
 - [New Mexico RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in New Mexico by Search Interest See which tracked crypto-casino brands are attracting the most search attention in New Mexico, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/new-mexico/top-10-crypto-casinos-new-mexico/)
 - [New Mexico LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: New Mexico (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for New Mexico. Read legal guide →](https://cryptocasinomedia.com/local/new-mexico/crypto-gambling-and-advertising-legal-regulatory-guide-new-mexico-2026/)
 - [NEW MEXICO TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in New Mexico: Gambling Winnings & State Rules (2026) Authoritative breakdown of New Mexico Taxation and Revenue Department policies, IRS federal reporting, loss deductions, and digital asset capital gains for New Mexico. Read tax guide →](https://cryptocasinomedia.com/local/new-mexico/crypto-casino-taxes-new-mexico/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 57 | 55 | +2 |
-| W2 | Sep 27 – Oct 3, 2026 | 47 | 47 | 0 |
-| W3 | Oct 4 – Oct 10, 2026 | 48 | 49 | -1 |
-| W4 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
-| W5 | Oct 18 – Oct 24, 2026 | 43 | 42 | +1 |
-| W6 | Oct 25 – Oct 31, 2026 | 48 | 48 | 0 |
-| W7 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
-| W8 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
-| W9 | Nov 15 – Nov 21, 2026 | 49 | 47 | +2 |
-| W10 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
-| W11 | Nov 29 – Dec 5, 2026 | 56 | 57 | -1 |
-| W12 | Dec 6 – Dec 12, 2026 | 63 | 64 | -1 |
+| W1 | Sep 27 – Oct 3, 2026 | 46 | 44 | +2 |
+| W2 | Oct 4 – Oct 10, 2026 | 50 | 50 | 0 |
+| W3 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
+| W4 | Oct 18 – Oct 24, 2026 | 38 | 39 | -1 |
+| W5 | Oct 25 – Oct 31, 2026 | 51 | 50 | +1 |
+| W6 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
+| W7 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
+| W8 | Nov 15 – Nov 21, 2026 | 54 | 52 | +2 |
+| W9 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W10 | Nov 29 – Dec 5, 2026 | 59 | 59 | 0 |
+| W11 | Dec 6 – Dec 12, 2026 | 60 | 61 | -1 |
+| W12 | Dec 13 – Dec 19, 2026 | 60 | 61 | -1 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **New Mexico**increased from 57/100 in W1 to 63/100 in W12, averaging 49.9/100 (12-week high: 72, low: 35) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **New Mexico**increased from 46/100 in W1 to 60/100 in W12, averaging 50.5/100 (12-week high: 74, low: 34) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore New Mexico Markets (1 DMAs)
 
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Tribal retail on sovereign lands under tribal-state gaming compacts; mobile unauthorized)
 - **Sweepstakes**: Available (Standard promotional sweepstakes under NMSA § 30-19-1)
 - **Regulator**: New Mexico Gaming Control Board (NMGCB) (NMSA § 60-2E-1 et seq.; NMSA § 30-19-1 et seq.)
-- **Matched Press Releases in 65,041-Article Corpus**: 59
+- **Matched Press Releases in 65,045-Article Corpus**: 59
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/new-mexico/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/new-mexico/)
 

@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **St. Louis (St. Louis MO)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **70/100**with primary search focus on **"stake casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **St. Louis (St. Louis MO)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **67/100**with primary search focus on **"stake casino"**.
 
 [View St. Louis Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/missouri/st-louis/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the St Louis metro are 
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in St Louis or Missouri is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Missouri Problem Gambling Helpline: 1-888-BETSOFF (1-888-238-7633)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [St. Louis DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in St. Louis this week Search-trend analysis for St. Louis recorded a relative attention index of 70/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/missouri/st-louis/how-crypto-gaming-search-trends-changed-st-louis-last-week/)
+- [St. Louis DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in St. Louis this week Search-trend analysis for St. Louis recorded a relative attention index of 67/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/missouri/st-louis/how-crypto-gaming-search-trends-changed-st-louis-last-week/)
 - [St. Louis LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: St. Louis (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for St. Louis. Read legal guide →](https://cryptocasinomedia.com/local/missouri/st-louis/crypto-gambling-and-advertising-legal-regulatory-guide-st-louis-2026/)
 
 #### 12-Week Search Attention Trend — St. Louis
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 60 | 55 | +5 |
-| W2 | Sep 27 – Oct 3, 2026 | 53 | 47 | +6 |
-| W3 | Oct 4 – Oct 10, 2026 | 54 | 49 | +5 |
-| W4 | Oct 11 – Oct 17, 2026 | 42 | 36 | +6 |
-| W5 | Oct 18 – Oct 24, 2026 | 47 | 42 | +5 |
-| W6 | Oct 25 – Oct 31, 2026 | 52 | 48 | +4 |
-| W7 | Nov 1 – Nov 7, 2026 | 49 | 45 | +4 |
-| W8 | Nov 8 – Nov 14, 2026 | 38 | 33 | +5 |
-| W9 | Nov 15 – Nov 21, 2026 | 53 | 47 | +6 |
-| W10 | Nov 22 – Nov 28, 2026 | 78 | 72 | +6 |
-| W11 | Nov 29 – Dec 5, 2026 | 62 | 57 | +5 |
-| W12 | Dec 6 – Dec 12, 2026 | 70 | 64 | +6 |
+| W1 | Sep 27 – Oct 3, 2026 | 49 | 44 | +5 |
+| W2 | Oct 4 – Oct 10, 2026 | 56 | 50 | +6 |
+| W3 | Oct 11 – Oct 17, 2026 | 41 | 36 | +5 |
+| W4 | Oct 18 – Oct 24, 2026 | 45 | 39 | +6 |
+| W5 | Oct 25 – Oct 31, 2026 | 55 | 50 | +5 |
+| W6 | Nov 1 – Nov 7, 2026 | 49 | 45 | +4 |
+| W7 | Nov 8 – Nov 14, 2026 | 37 | 33 | +4 |
+| W8 | Nov 15 – Nov 21, 2026 | 57 | 52 | +5 |
+| W9 | Nov 22 – Nov 28, 2026 | 78 | 72 | +6 |
+| W10 | Nov 29 – Dec 5, 2026 | 65 | 59 | +6 |
+| W11 | Dec 6 – Dec 12, 2026 | 66 | 61 | +5 |
+| W12 | Dec 13 – Dec 19, 2026 | 67 | 61 | +6 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **St Louis, Missouri**increased from 60/100 in W1 to 70/100 in W12, averaging 54.8/100 (12-week high: 78, low: 38) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **St Louis, Missouri**increased from 49/100 in W1 to 67/100 in W12, averaging 55.4/100 (12-week high: 78, low: 37) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Missouri Markets
 

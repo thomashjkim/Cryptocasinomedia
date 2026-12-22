@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **El Paso (El Paso TX)**. During the weekly period ending December 12, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **El Paso (El Paso TX)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **60/100**with primary search focus on **"None Detected"**.
 
 [View El Paso Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/texas/el-paso/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the El Paso metro are m
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in El Paso or Texas is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Texas Council on Problem Gambling: 1-888-BETS-OFF (or 1-800-522-4700)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [El Paso DATA REPORT | DEC 16, 2026 How crypto gaming search trends changed in El Paso this week Search-trend analysis for El Paso recorded a relative attention index of 72/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/texas/el-paso/how-crypto-gaming-search-trends-changed-el-paso-last-week/)
+- [El Paso DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in El Paso this week Search-trend analysis for El Paso recorded a relative attention index of 60/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/texas/el-paso/how-crypto-gaming-search-trends-changed-el-paso-last-week/)
 - [El Paso LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: El Paso (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for El Paso. Read legal guide →](https://cryptocasinomedia.com/local/texas/el-paso/crypto-gambling-and-advertising-legal-regulatory-guide-el-paso-2026/)
 
 #### 12-Week Search Attention Trend — El Paso
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 20 – Sep 26, 2026 | 76 | 55 | +21 |
-| W2 | Sep 27 – Oct 3, 2026 | 68 | 47 | +21 |
-| W3 | Oct 4 – Oct 10, 2026 | 72 | 49 | +23 |
-| W4 | Oct 11 – Oct 17, 2026 | 66 | 36 | +30 |
-| W5 | Oct 18 – Oct 24, 2026 | 65 | 42 | +23 |
-| W6 | Oct 25 – Oct 31, 2026 | 62 | 48 | +14 |
-| W7 | Nov 1 – Nov 7, 2026 | 65 | 45 | +20 |
-| W8 | Nov 8 – Nov 14, 2026 | 64 | 33 | +31 |
-| W9 | Nov 15 – Nov 21, 2026 | 61 | 47 | +14 |
-| W10 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
-| W11 | Nov 29 – Dec 5, 2026 | 74 | 57 | +17 |
-| W12 | Dec 6 – Dec 12, 2026 | 72 | 64 | +8 |
+| W1 | Sep 27 – Oct 3, 2026 | 72 | 44 | +28 |
+| W2 | Oct 4 – Oct 10, 2026 | 74 | 50 | +24 |
+| W3 | Oct 11 – Oct 17, 2026 | 60 | 36 | +24 |
+| W4 | Oct 18 – Oct 24, 2026 | 63 | 39 | +24 |
+| W5 | Oct 25 – Oct 31, 2026 | 58 | 50 | +8 |
+| W6 | Nov 1 – Nov 7, 2026 | 66 | 45 | +21 |
+| W7 | Nov 8 – Nov 14, 2026 | 64 | 33 | +31 |
+| W8 | Nov 15 – Nov 21, 2026 | 58 | 52 | +6 |
+| W9 | Nov 22 – Nov 28, 2026 | 76 | 72 | +4 |
+| W10 | Nov 29 – Dec 5, 2026 | 68 | 59 | +9 |
+| W11 | Dec 6 – Dec 12, 2026 | 68 | 61 | +7 |
+| W12 | Dec 13 – Dec 19, 2026 | 60 | 61 | -1 |
 
-Over the 12-week observation cycle (September 20 to December 12, 2026), search attention for crypto casino terms in **El Paso, Texas**eased from 76/100 in W1 to 72/100 in W12, averaging 68.2/100 (12-week high: 76, low: 61) against the national baseline (which moved from 55 to 64).
+Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **El Paso, Texas**eased from 72/100 in W1 to 60/100 in W12, averaging 65.6/100 (12-week high: 76, low: 58) against the national baseline (which moved from 44 to 61).
 
-Data period: September 20 – December 12, 2026 | Last verified: December 16, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Texas Markets
 
