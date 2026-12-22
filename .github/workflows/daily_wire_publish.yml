@@ -49,7 +49,7 @@ jobs:
           git config --global user.name "TK"
           git config --global user.email "tk@eznewswire.com"
           git add .
-          git diff --quiet && git diff --staged --quiet || (git commit -m "feat(auto): daily wire publication" --author="TK <tk@eznewswire.com>" && git push origin main)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "feat(auto): daily wire publication" --author="TK <tk@eznewswire.com>" && (git pull --rebase -X theirs origin main || (git rebase --abort; git pull --no-rebase -X theirs origin main)) && git push origin main)
 
       - name: Trigger Vercel Production Deployment
         env:
