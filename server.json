@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.cryptocasinomedia/newsroom",
   "title": "CryptoCasinoMedia Newsroom & iGaming Intelligence",
-  "description": "Query 30,011+ crypto casino & iGaming press releases, US 51-state sweepstakes/gambling compliance matrices, and first-party stablecoin/operator benchmarks via remote Streamable HTTP MCP.",
-  "websiteUrl": "https://cryptocasinomedia.com/developers/",
+  "description": "Search 68,312+ crypto casino, prediction market, stablecoin & US state iGaming records via MCP.",
+  "websiteUrl": "https://cryptocasinomedia.com/mcp/",
   "repository": {
     "url": "https://github.com/thomashjkim/Cryptocasinomedia",
     "source": "github"
   },
-  "version": "1.2.0",
+  "version": "1.3.0",
   "remotes": [
     {
       "type": "streamable-http",
