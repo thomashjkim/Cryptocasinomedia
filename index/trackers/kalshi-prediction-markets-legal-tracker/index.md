@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/data.json
 - **Category**: Prediction Markets & Law
-- **Last Updated**: 2026-12-23T20:19:15Z
+- **Last Updated**: 2026-12-23T20:51:39Z
 - **Tracked Corpus Releases**: 1,794 (out of 68,316 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
