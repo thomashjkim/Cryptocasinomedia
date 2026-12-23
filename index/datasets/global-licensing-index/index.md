@@ -1,21 +1,11 @@
-# Global Crypto Casino & iGaming Licensing Jurisdictions Index (2026) — CryptoCasinoMedia
+# Global Crypto & iGaming Licensing Index (2026)
 
-- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/global-licensing-index/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/global-licensing-index/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/global-licensing-index/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/global-licensing-index/data.csv
+- **Sample Size**: 68,316 indexed B2B articles (updated 2026-12-23T19:45:00Z)
 
-> Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 68,316 articles.
-
-DATASET 07 · GLOBAL LICENSING & JURISDICTIONS
-
-## Global Crypto & iGaming Licensing Index (2026)
-
-Tracked regulatory and licensing mention volume across major global gaming authorities in 68,316 indexed B2B articles.
-
-[JSON (data.json)](https://cryptocasinomedia.com/datasets/global-licensing-index/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/global-licensing-index/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/global-licensing-index/data.csv)
-
-| Licensing Authority / Jurisdiction | Market Tier | Article Mentions | Corpus Share (%) |
+| Jurisdiction | Tier | Mentions | Share (%) |
 | --- | --- | --- | --- |
 | Brazil (SPA / Ministry of Finance) | Newly Regulated LatAm | 785 | 1.15% |
 | United Kingdom (UKGC) | Tier-1 Regulated | 430 | 0.63% |

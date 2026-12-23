@@ -1,13 +1,13 @@
 {
   "name": "CryptoCasinoMedia Unified Knowledge Graph",
   "url": "https://cryptocasinomedia.com/data/knowledge-graph.json",
-  "updatedAt": "2026-12-22T18:42:26Z",
+  "updatedAt": "2026-12-23T19:45:19Z",
   "corpusStats": {
-    "totalIndexedArticles": 68312,
+    "totalIndexedArticles": 68316,
     "trackedEntities": 101,
     "usJurisdictions": 51,
     "benchmarkDatasets": 8,
-    "evergreenGuides": 17
+    "evergreenGuides": 18
   },
   "endpoints": {
     "jsonFeed": "https://cryptocasinomedia.com/feed.json",
@@ -23,7 +23,7 @@
       "name": "Bitcoin (BTC)",
       "role": "Primary Crypto Casino Settlement Asset",
       "mentionCount": 10503,
-      "corpusSharePct": 15.38,
+      "corpusSharePct": 15.37,
       "primaryCategory": "payments",
       "officialUrl": "https://bitcoin.org",
       "sameAs": [
@@ -331,7 +331,7 @@
       "name": "FanDuel",
       "role": "US Sportsbook & iGaming Operator",
       "mentionCount": 304,
-      "corpusSharePct": 0.45,
+      "corpusSharePct": 0.44,
       "primaryCategory": "sportsbook",
       "officialUrl": "https://www.fanduel.com",
       "sameAs": [
@@ -391,6 +391,20 @@
       "sameAs": [],
       "url": "https://cryptocasinomedia.com/companies/everymatrix/",
       "jsonUrl": "https://cryptocasinomedia.com/companies/everymatrix/data.json"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "mentionCount": 242,
+      "corpusSharePct": 0.35,
+      "primaryCategory": "sportsbook",
+      "officialUrl": "https://stake.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q111941279"
+      ],
+      "url": "https://cryptocasinomedia.com/companies/stake/",
+      "jsonUrl": "https://cryptocasinomedia.com/companies/stake/data.json"
     },
     {
       "slug": "tron",
@@ -1287,20 +1301,6 @@
       "jsonUrl": "https://cryptocasinomedia.com/companies/roobet/data.json"
     },
     {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "mentionCount": 7,
-      "corpusSharePct": 0.01,
-      "primaryCategory": "sportsbook",
-      "officialUrl": "https://stake.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q111941279"
-      ],
-      "url": "https://cryptocasinomedia.com/companies/stake/",
-      "jsonUrl": "https://cryptocasinomedia.com/companies/stake/data.json"
-    },
-    {
       "slug": "rollbit",
       "name": "Rollbit",
       "role": "Crypto Casino & Futures Platform",
@@ -1422,6 +1422,14 @@
     }
   ],
   "guides": [
+    {
+      "slug": "best-crypto-casino-press-release-distribution-2026",
+      "title": "Best B2B News Wires & Press Release Distribution for Crypto Casinos (2026)",
+      "description": "",
+      "url": "https://cryptocasinomedia.com/guides/best-crypto-casino-press-release-distribution-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/guides/best-crypto-casino-press-release-distribution-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/guides/best-crypto-casino-press-release-distribution-2026/index.md"
+    },
     {
       "slug": "best-crypto-casinos-2026",
       "title": "Best Crypto Casinos (2026): Top Bitcoin & Web3 Gambling Sites Ranked — CryptoCasinoMedia",
