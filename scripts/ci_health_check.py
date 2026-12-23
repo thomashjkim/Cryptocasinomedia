@@ -55,6 +55,8 @@ def check_python_syntax():
         "scripts/update_sitemap.py",
         "scripts/backfill_3topics_1y.py",
         "scripts/brain_orchestrator.py",
+        "scripts/agent_broadcast.py",
+        "scripts/growth_agent.py",
         "scripts/generate_pr_distribution_guide.py",
     ]
     checked = 0

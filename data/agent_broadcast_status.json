@@ -1,0 +1,26 @@
+{
+  "ranAt": "2026-12-23T18:56:46Z",
+  "mcpLive": {
+    "status": "PASS",
+    "http": 200,
+    "toolCount": 10
+  },
+  "nlwebLive": {
+    "status": "PASS",
+    "http": 200
+  },
+  "officialRegistry": {
+    "status": "PASS",
+    "name": "com.cryptocasinomedia/newsroom",
+    "version": "1.3.0",
+    "websiteUrl": "https://cryptocasinomedia.com/mcp/"
+  },
+  "websubPings": {
+    "https://pubsubhubbub.appspot.com/": "HTTP 204",
+    "https://pubsubhubbub.superfeedr.com/": "HTTP 204"
+  },
+  "registryAutoPublish": {
+    "status": "SKIP",
+    "note": "No MCP_PUBLISHER_PRIVATE_KEY env var (registry already live at latest version)"
+  }
+}
