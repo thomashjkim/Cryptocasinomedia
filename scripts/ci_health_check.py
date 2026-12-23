@@ -54,6 +54,8 @@ def check_python_syntax():
         "scripts/link_local_corpus.py",
         "scripts/update_sitemap.py",
         "scripts/backfill_3topics_1y.py",
+        "scripts/brain_orchestrator.py",
+        "scripts/generate_pr_distribution_guide.py",
     ]
     checked = 0
     for rel in scripts:
@@ -117,6 +119,8 @@ def check_json_files():
         "index/.well-known/agent-skills/index.json",
         "index/mcp/data.json",
         "index/trackers/data.json",
+        "index/brain/data.json",
+        "server.json",
     ]
     checked = 0
     for rel in targets:

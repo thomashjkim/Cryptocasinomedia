@@ -112,7 +112,7 @@
     {
       "identifier": "urn:air:cryptocasinomedia.com:data:industry-datasets",
       "type": "application/json",
-      "displayName": "Crypto Casino & iGaming Benchmark Datasets (68,312+ Articles)",
+      "displayName": "Crypto Casino & iGaming Benchmark Datasets (68,316+ Articles)",
       "url": "https://cryptocasinomedia.com/datasets/data.json",
       "description": "First-party empirical statistics on monthly market trends, US 51-state & global regulation, crypto payment rails (Bitcoin, USDC/USDT, Ethereum, Solana, L2), and operator momentum (HTML, JSON, Markdown, CSV).",
       "representativeQueries": [
@@ -136,7 +136,7 @@
       "type": "application/json",
       "displayName": "NLWeb Conversational Discovery Endpoint (/api/ask/)",
       "url": "https://cryptocasinomedia.com/api/ask/",
-      "description": "Zero-auth NLWeb natural-language Q&A endpoint returning grounded Schema.org Answer payloads and citations across 68,312+ articles, 51-state US regulations, and industry benchmarks.",
+      "description": "Zero-auth NLWeb natural-language Q&A endpoint returning grounded Schema.org Answer payloads and citations across 68,316+ articles, 51-state US regulations, and industry benchmarks.",
       "representativeQueries": [
         "is sweepstakes legal in California",
         "stablecoin payment adoption in crypto casinos"
@@ -147,7 +147,7 @@
       "type": "application/json",
       "displayName": "CryptoCasinoMedia REST API v1 & Self-Service API Keys",
       "url": "https://cryptocasinomedia.com/api/v1/",
-      "description": "Authenticated REST API v1 for autonomous agents and developers querying 68,312+ articles, benchmark datasets, and 51-state US compliance data. Self-issue an agent-attributed ccm_live_ key via POST /api/v1/keys/ or visit https://cryptocasinomedia.com/developers/.",
+      "description": "Authenticated REST API v1 for autonomous agents and developers querying 68,316+ articles, benchmark datasets, and 51-state US compliance data. Self-issue an agent-attributed ccm_live_ key via POST /api/v1/keys/ or visit https://cryptocasinomedia.com/developers/.",
       "representativeQueries": [
         "cryptocasinomedia api key registration",
         "crypto casino rest api v1 igaming news",
