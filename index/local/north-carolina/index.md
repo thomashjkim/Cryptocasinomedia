@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under N.C.G.S. § 18C-901)
 - **Sweepstakes**: Active Enforcement / High Risk (N.C.G.S. § 14-306.4 bans electronic machines promoting sweepstakes; AG scrutiny)
 - **Regulator**: North Carolina State Lottery Commission (NCSLC) (N.C.G.S. § 18C-901 et seq.; N.C.G.S. § 14-306.4)
-- **Matched Press Releases in 68,312-Article Corpus**: 204
+- **Matched Press Releases in 68,316-Article Corpus**: 204
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/north-carolina/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/north-carolina/)
 

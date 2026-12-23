@@ -1,20 +1,20 @@
-# iGaming & Crypto Casino Industry Statistics & Datasets (68,312 Articles) — CryptoCasinoMedia
+# iGaming & Crypto Casino Industry Statistics & Datasets (68,316 Articles) — CryptoCasinoMedia
 
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 
-> First-party empirical benchmarks derived from 68,312 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
+> First-party empirical benchmarks derived from 68,316 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
 
 FIRST-PARTY EMPIRICAL BENCHMARKS
 
 ## Crypto Casino & iGaming Industry Statistics (2026)
 
-Quantitative industry datasets aggregated directly from **68,312 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-22).
+Quantitative industry datasets aggregated directly from **68,316 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-23).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/data.csv)
-68,312
+68,316
 Unique Articles Analyzed
 51
 US Jurisdictions Tracked
@@ -41,13 +41,13 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 
 [Explore /companies/ →](https://cryptocasinomedia.com/companies/)
 
-### Coverage Distribution by Vertical (68,312 Articles)
+### Coverage Distribution by Vertical (68,316 Articles)
 
 | Vertical | Indexed Articles | Share (%) |
 | --- | --- | --- |
 | payments | 25,575 | 37.44% |
-| sportsbook | 23,322 | 34.14% |
-| crypto-casinos | 9,781 | 14.32% |
+| sportsbook | 23,325 | 34.14% |
+| crypto-casinos | 9,782 | 14.32% |
 | regulation | 9,061 | 13.26% |
 | sweepstakes | 544 | 0.8% |
 | press-releases | 25 | 0.04% |

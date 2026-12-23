@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/data.json",
+  "title": "Majority of Congressional Aides Refuse Gambling on Sports Betting — CryptoCasinoMedia",
+  "description": "As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Majority of Congressional Aides Refuse Gambling on Sports Betting",
+        "description": "As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional...",
+        "datePublished": "2026-12-23T14:00:00Z",
+        "dateModified": "2026-12-23T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026.jpg?v=3",
+          "caption": "Majority of Congressional Aides Refuse Gambling on Sports Betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Industry News",
+        "keywords": "Sportsbook, iGaming, Market Intelligence",
+        "articleBody": "As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional staffers remain overwhelmingly resistant to placing their own bets. A new report highlighted by HillFaith reveals that a decisive 53 percent majority of legislative aides surveyed harbor deep personal reservations toward the sports wagering industry, resisting commercial promotions that have permeated modern sports broadcasting. The findings, drawn from a recent CNCT Capitol Pulse Survey examining workplace sentiment across Capitol Hill, indicate that staff opposition is both substantial and intense. Rather than passive disagreement, nearly a third of all aides surveyed—30 percent—stated that they wish sports betting were outlawed entirely. An additional 23 percent voiced strong disdain for the practice, remarking that they personally cannot stand it. Conversely, enthusiasm for sports gambling remains confined to a modest contingent inside legislative offices. Only 17 percent of surveyed congressional aides identified themselves as genuinely supportive, declaring they are fully in favor of sports wagering. Meanwhile, a neutral group representing 30 percent of respondents adopted an indifferent stance toward the phenomenon, noting that they remain largely unconcerned by the matter either way. A granular analysis of the survey results highlights striking demographic disparities, demonstrating that enthusiasm for sports gambling on Capitol Hill is predominantly concentrated among male staffers. Male respondents made up the overwhelming share of those endorsing wagering activities, with Democratic men accounting for 30 percent of all supporters and Republican men comprising 26 percent. By contrast, female aides expressed minimal enthusiasm. Notably, Democratic women accounted for zero percent of respondents backing sports wagering, while Republican women represented 14 percent of the pro-betting demographic. Partisan workplace settings also appear to correlate with divergent attitudes toward sports wagering. Staff members serving in Republican congressional offices displayed a measurably greater inclination toward supporting sports gambling compared to those working for Democratic lawmakers. Among aides identifying as favorable toward betting, 23 percent were employed in Republican offices, whereas only 10 percent worked in Democratic offices. This pervasive skepticism arrives at a pivotal juncture as federal lawmakers face growing public dialogue surrounding the societal repercussions of legal wagering. Concerns over problem gambling, household financial strain, and aggressive marketing during family broadcasts continue to prompt discussions regarding potential legislative safeguards, consumer protections, and federal regulatory oversight. The survey indicates that industry lobbyists advocating for expanded sports wagering may encounter significant resistance from the very aides who conduct policy research, advise members of Congress, and draft legislative proposals.",
+        "dateline": "WASHINGTON, Dec. 22, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional staffers remain overwhelmingly resistant to placing their own bets. A new report highlighted by HillFaith reveals that a decisive 53 percent majority of legislative aides surveyed harbor deep personal reservations toward the sports wagering industry, resisting commercial promotions that have permeated modern sports broadcasting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The findings, drawn from a recent CNCT Capitol Pulse Survey examining workplace sentiment across Capitol Hill, indicate that staff opposition is both substantial and intense. Rather than passive disagreement, nearly a third of all aides surveyed—30 percent—stated that they wish sports betting were outlawed entirely. An additional 23 percent voiced strong disdain for the practice, remarking that they personally cannot stand it."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Majority of Congressional Aides Refuse Gambling on Sports Betting",
+            "item": "https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-353-majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026",
+    "slug": "majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026",
+    "title": "Majority of Congressional Aides Refuse Gambling on Sports Betting",
+    "publishedAt": "2026-12-23T14:00:00Z",
+    "modifiedAt": "2026-12-23T14:00:00Z",
+    "dateline": "WASHINGTON, Dec. 22, 2026",
+    "company": "Industry Newsroom",
+    "sourceName": "CryptoCasinoMedia Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-302973084.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026.jpg?v=3",
+    "excerpt": "As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional...",
+    "lede": "As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional staffers remain overwhelmingly resistant to placing their own bets. A new report highlighted by HillFaith reveals that a decisive 53 percent majority of legislative aides surveyed harbor deep personal reservations toward the sports wagering industry, resisting commercial promotions that have permeated modern sports broadcasting.",
+    "body": [
+      "As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional staffers remain overwhelmingly resistant to placing their own bets. A new report highlighted by HillFaith reveals that a decisive 53 percent majority of legislative aides surveyed harbor deep personal reservations toward the sports wagering industry, resisting commercial promotions that have permeated modern sports broadcasting.",
+      "The findings, drawn from a recent CNCT Capitol Pulse Survey examining workplace sentiment across Capitol Hill, indicate that staff opposition is both substantial and intense. Rather than passive disagreement, nearly a third of all aides surveyed—30 percent—stated that they wish sports betting were outlawed entirely. An additional 23 percent voiced strong disdain for the practice, remarking that they personally cannot stand it.",
+      "Conversely, enthusiasm for sports gambling remains confined to a modest contingent inside legislative offices. Only 17 percent of surveyed congressional aides identified themselves as genuinely supportive, declaring they are fully in favor of sports wagering. Meanwhile, a neutral group representing 30 percent of respondents adopted an indifferent stance toward the phenomenon, noting that they remain largely unconcerned by the matter either way.",
+      "A granular analysis of the survey results highlights striking demographic disparities, demonstrating that enthusiasm for sports gambling on Capitol Hill is predominantly concentrated among male staffers. Male respondents made up the overwhelming share of those endorsing wagering activities, with Democratic men accounting for 30 percent of all supporters and Republican men comprising 26 percent. By contrast, female aides expressed minimal enthusiasm. Notably, Democratic women accounted for zero percent of respondents backing sports wagering, while Republican women represented 14 percent of the pro-betting demographic.",
+      "Partisan workplace settings also appear to correlate with divergent attitudes toward sports wagering. Staff members serving in Republican congressional offices displayed a measurably greater inclination toward supporting sports gambling compared to those working for Democratic lawmakers. Among aides identifying as favorable toward betting, 23 percent were employed in Republican offices, whereas only 10 percent worked in Democratic offices.",
+      "This pervasive skepticism arrives at a pivotal juncture as federal lawmakers face growing public dialogue surrounding the societal repercussions of legal wagering. Concerns over problem gambling, household financial strain, and aggressive marketing during family broadcasts continue to prompt discussions regarding potential legislative safeguards, consumer protections, and federal regulatory oversight. The survey indicates that industry lobbyists advocating for expanded sports wagering may encounter significant resistance from the very aides who conduct policy research, advise members of Congress, and draft legislative proposals."
+    ]
+  }
+}

@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under C.G.S. § 12-850)
 - **Sweepstakes**: Restricted / Active Scrutiny (DCP Gaming Division regulatory monitoring)
 - **Regulator**: Connecticut Department of Consumer Protection (DCP) Gaming Division (C.G.S. § 12-850 et seq.; CUTPA C.G.S. § 42-110a)
-- **Matched Press Releases in 68,312-Article Corpus**: 279
+- **Matched Press Releases in 68,316-Article Corpus**: 279
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/connecticut/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/connecticut/)
 

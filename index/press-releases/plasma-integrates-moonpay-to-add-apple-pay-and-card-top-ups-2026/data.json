@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/data.json",
+  "title": "Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups — CryptoCasinoMedia",
+  "description": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups",
+        "description": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the...",
+        "datePublished": "2026-12-23T14:00:00Z",
+        "dateModified": "2026-12-23T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026.jpg?v=3",
+          "caption": "Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Industry News",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the global money account for people and businesses that operate between borders, has integrated MoonPay Headless Onramps. Customers can now add stablecoins to their Plasma account using Apple Pay or a bank card, directly in the app. In December 2026, Plasma reached $150 million in cumulative card spending in just under 6 months since public launch. Monthly card spending grew from $127,900 in January 2026 to $25.6 million in September 2026. \"We want Plasma to be the primary account for people whose lives and money span borders. A big part of that is making it easy to get money into Plasma from wherever you hold it today,\" said Paul Faecks, Co-founder and CEO of Plasma. \"Working with MoonPay means you can now do that with the card you already have on your phone.\" With MoonPay Headless Onramps, users can save a card and fund their account with stablecoins in one tap. Plasma controls the full interface and MoonPay handles the rails, so users stay in the app from the first tap. More funded accounts mean more balances in use across spending, saving and rewards. \"Money apps like Plasma are judged by how quickly they solve a problem for users. Plasma is built for people who rely on dollars every day, and MoonPay Headless Onramps let them fund their accounts without leaving the app. We're proud to provide the infrastructure underneath,\" said Andres Lamothe, Vice President of Partnerships at MoonPay. To learn more about MoonPay Headless Onramps, visit moonpay.com/business/ramps.",
+        "dateline": "NEW YORK, Dec. 22, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why have fiat-pegged stablecoins become the dominant transaction method for crypto casino settlement?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the global money account for people and businesses that operate between borders, has integrated MoonPay Headless Onramps. Customers can now add stablecoins to their Plasma account using Apple Pay or a bank card, directly in the app."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In December 2026, Plasma reached $150 million in cumulative card spending in just under 6 months since public launch. Monthly card spending grew from $127,900 in January 2026 to $25.6 million in September 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups",
+            "item": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-354-plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026",
+    "slug": "plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026",
+    "title": "Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups",
+    "publishedAt": "2026-12-23T14:00:00Z",
+    "modifiedAt": "2026-12-23T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 22, 2026",
+    "company": "Industry Newsroom",
+    "sourceName": "CryptoCasinoMedia Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-302973226.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026.jpg?v=3",
+    "excerpt": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the...",
+    "lede": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the global money account for people and businesses that operate between borders, has integrated MoonPay Headless Onramps. Customers can now add stablecoins to their Plasma account using Apple Pay or a bank card, directly in the app.",
+    "body": [
+      "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the global money account for people and businesses that operate between borders, has integrated MoonPay Headless Onramps. Customers can now add stablecoins to their Plasma account using Apple Pay or a bank card, directly in the app.",
+      "In December 2026, Plasma reached $150 million in cumulative card spending in just under 6 months since public launch. Monthly card spending grew from $127,900 in January 2026 to $25.6 million in September 2026.",
+      "\"We want Plasma to be the primary account for people whose lives and money span borders. A big part of that is making it easy to get money into Plasma from wherever you hold it today,\" said Paul Faecks, Co-founder and CEO of Plasma. \"Working with MoonPay means you can now do that with the card you already have on your phone.\"",
+      "With MoonPay Headless Onramps, users can save a card and fund their account with stablecoins in one tap. Plasma controls the full interface and MoonPay handles the rails, so users stay in the app from the first tap. More funded accounts mean more balances in use across spending, saving and rewards.",
+      "\"Money apps like Plasma are judged by how quickly they solve a problem for users. Plasma is built for people who rely on dollars every day, and MoonPay Headless Onramps let them fund their accounts without leaving the app. We're proud to provide the infrastructure underneath,\" said Andres Lamothe, Vice President of Partnerships at MoonPay.",
+      "To learn more about MoonPay Headless Onramps, visit moonpay.com/business/ramps."
+    ]
+  }
+}

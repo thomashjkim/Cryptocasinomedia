@@ -30,7 +30,31 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (58682)
+### Articles & Coverage (58686)
+
+sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
+
+#### [Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
+
+HISSHO won the $630 Sunday High Roller on ACR Poker for $58,730 on December 20 and added $4,464.10 for sixth place in the $215 Sunday Special....
+
+sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
+
+#### [Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
+
+A two-step Survivor Flip qualifier at ACR Poker awards a $250 Day 1 ticket to the 25th Anniversary Grand Finale to players who win both steps....
+
+sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
+
+#### [Majority of Congressional Aides Refuse Gambling on Sports Betting](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)
+
+As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional...
+
+crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
+
+#### [Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
+
+MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the...
 
 sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
 

@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Regulated (Mobile & Retail under 4 Pa.C.S. § 13C01 et seq.)
 - **Sweepstakes**: Restricted / High Scrutiny (PGCB regulatory oversight; licensed real-money operators compete directly)
 - **Regulator**: Pennsylvania Gaming Control Board (PGCB) (4 Pa.C.S. § 1101 et seq.; 18 Pa.C.S. § 5513)
-- **Matched Press Releases in 68,312-Article Corpus**: 616
+- **Matched Press Releases in 68,316-Article Corpus**: 616
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/pennsylvania/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/pennsylvania/)
 

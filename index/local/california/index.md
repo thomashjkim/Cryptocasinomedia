@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Illegal (Cal. Penal Code § 337a)
 - **Sweepstakes**: Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o)
 - **Regulator**: California Gambling Control Commission (CGCC) & Bureau of Gambling Control (Cal. Penal Code § 330, § 337a; Cal. Bus. & Prof. Code § 17500, § 17539.1; UCL § 17200)
-- **Matched Press Releases in 68,312-Article Corpus**: 901
+- **Matched Press Releases in 68,316-Article Corpus**: 901
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/california/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/california/)
 

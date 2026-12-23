@@ -15,6 +15,9 @@ Crypto sports betting, partnership deals, and major global sportsbook news.
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Sportsbook**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale HISSHO won the $630 Sunday High Roller on ACR Poker for $58,730 on December 20 and added $4,464.10 for sixth place in the $215 Sunday Special....](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
+- [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker A two-step Survivor Flip qualifier at ACR Poker awards a $250 Day 1 ticket to the 25th Anniversary Grand Finale to players who win both steps....](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
+- [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Majority of Congressional Aides Refuse Gambling on Sports Betting As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional...](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)
 - [sportsbook | Dec 22, 2026• CryptoCasinoMedia Newsroom ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million ACR Poker Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in...](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
 - [sportsbook | Dec 22, 2026• ZyCrypto Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump CoinShares says a liquidity shortage, not weak network fundamentals, is behind Bitcoin’s sell-off, while Lark Davis expects BTC to reclaim $100,000.](https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/)
 - [sportsbook | Dec 21, 2026• CDC Gaming TIME and Sports Illustrated to integrate Kalshi markets into news stories A week after a fake Person of the Year cover cost Kalshi traders more than $780,000, TIME is preparing to run Kalshi markets alongside its news stories. Predictor, a new prediction market technology platform, announced on Dec. 17 that it has partnered with Kal](https://cryptocasinomedia.com/press-releases/time-and-sports-illustrated-to-integrate-kalshi-markets-into-news-stories-2026/)
@@ -33,10 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Sportsbook**. This archi
 - [sportsbook | Dec 20, 2026• CryptoSlate The best way to launch a token in 2027 My advice for launching a token in 2027 is to list on fewer exchanges and maintain each one properly. In my experience, two or three well-maintained venues often serve traders better than ten thinly traded ones. Many founders still want to launch as widely as](https://cryptocasinomedia.com/press-releases/the-best-way-to-launch-a-token-in-2027/)
 - [sportsbook | Dec 19, 2026• PR Newswire / Industry Newsroom RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS Resorts World New York City (RWNYC) yesterday officially opened three new amenities at the property, advancing RWNYC's vision for a fully...](https://cryptocasinomedia.com/press-releases/resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026/)
 - [sportsbook | Dec 18, 2026• CDC Gaming Coalition of state attorneys general criticize CFTC for trying to regulate sports betting Ohio Attorney General Andy Wilson was joined by Oklahoma Attorney General Gentner Drummond and several other state attorneys general in criticizing the Commodity Futures Trading Commission (CFTC) for trying to regulate sports betting. Both Wilson and Drummond](https://cryptocasinomedia.com/press-releases/coalition-of-state-attorneys-general-criticize-cftc-for-trying-to-regulate-spo-2026/)
-- [sportsbook | Dec 18, 2026• CDC Gaming Underdog releases roulette, blackjack-style games to its digital card-ripping platform Sports gaming company Underdog has released roulette- and blackjack-style games to its digital card-ripping platform, a move an analyst believes is a step beyond a broader industry trend of looking at creative ways to expand their offerings. Jordan Bender, a g](https://cryptocasinomedia.com/press-releases/underdog-releases-roulette-blackjack-style-games-to-its-digital-card-ripping-p-2026/)
-- [sportsbook | Dec 18, 2026• CDC Gaming Hawaii lawmakers look to crack down on prediction market apps like Kalshi Gambling is illegal in Hawaii. Full stop,” said State Representative Scot Matayoshi. Matayoshi said that should include prediction markets like Kalshi. “Prediction markets have tried to circumvent a lot of gambling laws by saying we’re not gambling. We’re actu](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-look-to-crack-down-on-prediction-market-apps-like-kalshi-2026/)
-- [sportsbook | Dec 18, 2026• CDC Gaming As tribes fight prediction markets in court, a handful see a business opportunity For the Redwood Valley Little River Band of Pomo Indians, economic self-reliance has proved elusive. The tribe, which the federal government once tried to dissolve through a policy called termination, retains just 150 acres (61 hectares) of its homelands in ru](https://cryptocasinomedia.com/press-releases/as-tribes-fight-prediction-markets-in-court-a-handful-see-a-business-opportuni-2026/)
-Showing page 1 of 1167 (**23322**releases)
+Showing page 1 of 1167 (**23325**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
+
+#### [Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
+
+02
+sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
+
+#### [Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
+
+03
+sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
+
+#### [Majority of Congressional Aides Refuse Gambling on Sports Betting](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)
+
+04
 sportsbook | Dec 22, 2026• CryptoCasinoMedia Newsroom
 
 #### [ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
 
-02
+05
 sportsbook | Dec 22, 2026• ZyCrypto
 
 #### [Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump](https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/)
-
-03
-sportsbook | Dec 21, 2026• CDC Gaming
-
-#### [TIME and Sports Illustrated to integrate Kalshi markets into news stories](https://cryptocasinomedia.com/press-releases/time-and-sports-illustrated-to-integrate-kalshi-markets-into-news-stories-2026/)
-
-04
-sportsbook | Dec 21, 2026• CDC Gaming
-
-#### [Congress passes bill to ban prediction market bets on deaths, assassinations and wars](https://cryptocasinomedia.com/press-releases/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-an-2026/)
-
-05
-sportsbook | Dec 21, 2026• CDC Gaming
-
-#### [Matchbook partner gains CFTC approval for US predictions launch](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/)
