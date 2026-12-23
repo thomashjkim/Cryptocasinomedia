@@ -7,7 +7,7 @@
 - **Indexed Corpus**: 68,316 unique articles
 - **Data Scope**: Entity mention counts, rankings, and vertical percentages measure media/press coverage share within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 - **Docs URL**: https://cryptocasinomedia.com/mcp/
-- **Last Updated**: 2026-12-23T19:45:24Z
+- **Last Updated**: 2026-12-23T19:50:41Z
 
 ## Quick Setup
 
