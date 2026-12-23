@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/data.json
 - **Category**: Corporate & Capital Markets
-- **Last Updated**: 2026-12-23T20:03:29Z
+- **Last Updated**: 2026-12-23T20:19:15Z
 - **Tracked Corpus Releases**: 2,153 (out of 68,316 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
