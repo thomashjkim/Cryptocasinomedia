@@ -407,6 +407,7 @@ def main():
         "note": f"Synced {total_corpus:,}+ across: {', '.join(synced) if synced else 'already up-to-date'}",
     })
     agent_runs.append(run_step("MCP Docs (/mcp/)", [sys.executable, "scripts/generate_mcp_docs.py"]))
+    agent_runs.append(run_step("Growth & Sales Agent", [sys.executable, "scripts/growth_agent.py"]))
     agent_runs.append(run_step("Sitemap & llms.txt", [sys.executable, "scripts/update_sitemap.py"]))
 
     # Step 3: Auditor Agent (fail-fast code/SEO/SSOT guard)
