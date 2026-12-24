@@ -36,7 +36,7 @@ Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission
 
 ### LATEST NEVADA PRESS RELEASES
 
-1,302 matched in NV
+1,303 matched in NV
 sportsbook | Dec 16, 2026 • CDC Gaming
 [Mike Dreitzer reappointed as Nevada Gaming Control Board chairman](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/)
 sportsbook | Dec 08, 2026 • CDC Gaming
