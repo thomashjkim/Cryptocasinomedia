@@ -1,13 +1,13 @@
-# Daily Growth, PR & Sales Queue (2026-12-23)
+# Daily Growth, PR & Sales Queue (2026-12-24)
 
-- **Generated At**: 2026-12-23T20:56:57Z
+- **Generated At**: 2026-12-24T16:16:58Z
 - **Corpus Size**: 68,316 unique articles
 - **Ready-to-Send Leads**: 7
 - **Signature**: `Dan`
 
 ## 1. Ready-to-Paste LinkedIn Post
 ```text
-Tracking 68,316+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-23:
+Tracking 68,316+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-24:
 
 1. Prediction markets (Kalshi / Polymarket) continue driving the heaviest regulatory & federal-vs-state news volume.
 2. U.S. sweepstakes bans & AG enforcement actions are tracked live state-by-state: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/

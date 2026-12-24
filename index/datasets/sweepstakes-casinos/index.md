@@ -1,23 +1,12 @@
-# US 51-State Sweepstakes Casino Legal & Enforcement Matrix (2026) — CryptoCasinoMedia
+# US 51-State Sweepstakes Casino Legal Matrix (2026)
 
-- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv
+- **Sample Size**: 68,316 articles + 51 US jurisdictions (updated 2026-12-24T16:16:28Z)
 
-> State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 68,316 indexed articles.
-
-DATASET 05 · US SWEEPSTAKES COMPLIANCE
-
-## US 51-State Sweepstakes Casino Legal Matrix (2026)
-
-Complete 51-jurisdiction US sweepstakes legal status tracker paired with empirical enforcement & legislative mention counts across 68,316 indexed articles.
-
-[JSON (data.json)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv)
-
-### Sweepstakes Coverage & Enforcement Signals
-
-| Tracked Signal | Article Mentions | Corpus Share (%) |
+## Sweepstakes Enforcement & Coverage Signals
+| Signal | Mentions | Share (%) |
 | --- | --- | --- |
 | Sweepstakes Casino / Social Casino | 423 | 0.62% |
 | Cease & Desist / AG Enforcement | 96 | 0.14% |
@@ -27,9 +16,8 @@ Complete 51-jurisdiction US sweepstakes legal status tracker paired with empiric
 | High 5 / McLuck / Pulsz | 7 | 0.01% |
 | SPGA / Industry Coalition | 12 | 0.02% |
 
-### US 51-State Sweepstakes Status Matrix
-
-| State / DC | Code | Sweepstakes Legal Status | Real-Money Online Casino |
+## US 51-State Sweepstakes Legal Matrix
+| State | Code | Sweepstakes Status | Online Casino |
 | --- | --- | --- | --- |
 | Alabama | AL | Available (Standard promotional rules under Ala. Code § 13A-12-20) | Unauthorized / Prohibited |
 | Alaska | AK | Available (Standard AMOE required under Alaska Stat. § 11.66.200) | Unauthorized / Prohibited |
