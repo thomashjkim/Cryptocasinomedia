@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under A.R.S. § 5-1301)
 - **Sweepstakes**: Available (Standard promotional compliance under A.R.S. § 13-3301)
 - **Regulator**: Arizona Department of Gaming (ADG) (A.R.S. § 5-1301 et seq.; A.R.S. § 13-3301)
-- **Matched Press Releases in 68,316-Article Corpus**: 296
+- **Matched Press Releases in 68,317-Article Corpus**: 296
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/arizona/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/arizona/)
 

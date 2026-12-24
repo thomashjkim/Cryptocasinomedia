@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/melco-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/melco-resorts/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/melco-resorts/
-- **Indexed Coverage**: 35 articles (0.05% of 68,316-article corpus, 2015-06-29 to 2026-11-08)
+- **Indexed Coverage**: 35 articles (0.05% of 68,317-article corpus, 2015-06-29 to 2026-11-08)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.melco-resorts.com, https://www.wikidata.org/wiki/Q6811859
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Melco Resorts is tracked by CryptoCasinoMedia as a Macau & Global Integrated Casino Resort Group. Across 68,316 indexed B2B articles (2015-06-29 to 2026-11-08), Melco Resorts appears in 35 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (21), regulation (11), sportsbook (2) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2025-Q4): +0.0% coverage volume.
+Melco Resorts is tracked by CryptoCasinoMedia as a Macau & Global Integrated Casino Resort Group. Across 68,317 indexed B2B articles (2015-06-29 to 2026-11-08), Melco Resorts appears in 35 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (21), regulation (11), sportsbook (2) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2025-Q4): +0.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Melco Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 35 unique news articles and press releases mentioning Melco Resorts across its 68,316-article corpus (0.05% share), spanning 2015-06-29 through 2026-11-08.
+- **How frequently is Melco Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 35 unique news articles and press releases mentioning Melco Resorts across its 68,317-article corpus (0.05% share), spanning 2015-06-29 through 2026-11-08.
 - **Which iGaming and crypto verticals are most associated with Melco Resorts?** Across indexed coverage, Melco Resorts (Macau & Global Integrated Casino Resort Group) appears most heavily in crypto-casinos (21), regulation (11), sportsbook (2).
 - **What is the latest indexed announcement involving Melco Resorts?** The most recent indexed release (2026-11-08) is "Melco’s Cyprus resort posts record quarter as weak Macau and poor VIP luck hit group profit", available in HTML, structured data.json, and index.md formats.
 

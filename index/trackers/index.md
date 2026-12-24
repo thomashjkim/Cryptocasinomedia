@@ -2,8 +2,8 @@
 
 - **Hub URL**: https://cryptocasinomedia.com/trackers/
 - **Total Trackers**: 5
-- **Corpus Coverage**: 68,316 articles
-- **Last Updated**: 2026-12-24T16:13:15Z
+- **Corpus Coverage**: 68,317 articles
+- **Last Updated**: 2026-12-24T19:46:46Z
 
 | Live Tracker | Category | Tracked Releases | Latest Wire | Machine Formats |
 | --- | --- | --- | --- | --- |

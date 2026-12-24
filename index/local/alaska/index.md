@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Unauthorized / Prohibited
 - **Sweepstakes**: Available (Standard AMOE required under Alaska Stat. § 11.66.200)
 - **Regulator**: Alaska Department of Law / Division of Banking and Securities (Alaska Stat. § 11.66.200 et seq.)
-- **Matched Press Releases in 68,316-Article Corpus**: 25
+- **Matched Press Releases in 68,317-Article Corpus**: 25
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/alaska/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/alaska/)
 

@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/okx/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/okx/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/okx/
-- **Indexed Coverage**: 56 articles (0.08% of 68,316-article corpus, 2022-03-04 to 2026-11-25)
+- **Indexed Coverage**: 56 articles (0.08% of 68,317-article corpus, 2022-03-04 to 2026-11-25)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.okx.com, https://www.wikidata.org/wiki/Q55627282
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-OKX is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Web3 Wallet. Across 68,316 indexed B2B articles (2022-03-04 to 2026-11-25), OKX appears in 56 unique releases (0.08% corpus coverage share), concentrated primarily in payments (42), sportsbook (13), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +37.5% coverage volume.
+OKX is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Web3 Wallet. Across 68,317 indexed B2B articles (2022-03-04 to 2026-11-25), OKX appears in 56 unique releases (0.08% corpus coverage share), concentrated primarily in payments (42), sportsbook (13), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +37.5% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is OKX covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 56 unique news articles and press releases mentioning OKX across its 68,316-article corpus (0.08% share), spanning 2022-03-04 through 2026-11-25.
+- **How frequently is OKX covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 56 unique news articles and press releases mentioning OKX across its 68,317-article corpus (0.08% share), spanning 2022-03-04 through 2026-11-25.
 - **Which iGaming and crypto verticals are most associated with OKX?** Across indexed coverage, OKX (Global Crypto Exchange & Web3 Wallet) appears most heavily in payments (42), sportsbook (13), regulation (1).
 - **What is the latest indexed announcement involving OKX?** The most recent indexed release (2026-11-25) is "OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers", available in HTML, structured data.json, and index.md formats.
 

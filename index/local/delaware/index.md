@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under Delaware Lottery)
 - **Sweepstakes**: Restricted / Operator Self-Exclusion (Operators restrict dual-currency play due to lottery monopoly)
 - **Regulator**: Delaware Lottery / Delaware Division of Gaming Enforcement (DGE) (29 Del. C. § 4826; 11 Del. C. § 1401 et seq.)
-- **Matched Press Releases in 68,316-Article Corpus**: 204
+- **Matched Press Releases in 68,317-Article Corpus**: 204
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/delaware/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/delaware/)
 

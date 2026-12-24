@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/push-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/push-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/push-gaming/
-- **Indexed Coverage**: 33 articles (0.05% of 68,316-article corpus, 2020-03-17 to 2026-11-08)
+- **Indexed Coverage**: 33 articles (0.05% of 68,317-article corpus, 2020-03-17 to 2026-11-08)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.pushgaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Push Gaming is tracked by CryptoCasinoMedia as a Mobile-First iGaming Slot Developer. Across 68,316 indexed B2B articles (2020-03-17 to 2026-11-08), Push Gaming appears in 33 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (20), sportsbook (9), regulation (3) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Push Gaming is tracked by CryptoCasinoMedia as a Mobile-First iGaming Slot Developer. Across 68,317 indexed B2B articles (2020-03-17 to 2026-11-08), Push Gaming appears in 33 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (20), sportsbook (9), regulation (3) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Push Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Push Gaming across its 68,316-article corpus (0.05% share), spanning 2020-03-17 through 2026-11-08.
+- **How frequently is Push Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Push Gaming across its 68,317-article corpus (0.05% share), spanning 2020-03-17 through 2026-11-08.
 - **Which iGaming and crypto verticals are most associated with Push Gaming?** Across indexed coverage, Push Gaming (Mobile-First iGaming Slot Developer) appears most heavily in crypto-casinos (20), sportsbook (9), regulation (3).
 - **What is the latest indexed announcement involving Push Gaming?** The most recent indexed release (2026-11-08) is "Digital card rips launches by PrizePicks, OG.com push gaming deeper into murky space", available in HTML, structured data.json, and index.md formats.
 

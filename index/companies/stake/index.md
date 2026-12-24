@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/stake/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/stake/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/stake/
-- **Indexed Coverage**: 242 articles (0.35% of 68,316-article corpus, 2014-03-19 to 2026-12-03)
+- **Indexed Coverage**: 242 articles (0.35% of 68,317-article corpus, 2014-03-19 to 2026-12-03)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://stake.com, https://www.wikidata.org/wiki/Q111941279
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Stake is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook. Across 68,316 indexed B2B articles (2014-03-19 to 2026-12-03), Stake appears in 242 unique releases (0.35% corpus coverage share), concentrated primarily in sportsbook (105), payments (65), regulation (26) and most frequently reported by SBC News, CasinoBeats, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
+Stake is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook. Across 68,317 indexed B2B articles (2014-03-19 to 2026-12-03), Stake appears in 242 unique releases (0.35% corpus coverage share), concentrated primarily in sportsbook (105), payments (65), regulation (26) and most frequently reported by SBC News, CasinoBeats, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 242 unique news articles and press releases mentioning Stake across its 68,316-article corpus (0.35% share), spanning 2014-03-19 through 2026-12-03.
+- **How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 242 unique news articles and press releases mentioning Stake across its 68,317-article corpus (0.35% share), spanning 2014-03-19 through 2026-12-03.
 - **Which iGaming and crypto verticals are most associated with Stake?** Across indexed coverage, Stake (Crypto Casino & Sportsbook) appears most heavily in sportsbook (105), payments (65), regulation (26).
 - **What is the latest indexed announcement involving Stake?** The most recent indexed release (2026-12-03) is "Babylon’s Bitcoin stake plunges 85% as Aave risk adviser proposes a 20 BTC collateral cap", available in HTML, structured data.json, and index.md formats.
 

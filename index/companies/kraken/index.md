@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kraken/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kraken/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/kraken/
-- **Indexed Coverage**: 149 articles (0.22% of 68,316-article corpus, 2017-10-11 to 2026-12-16)
+- **Indexed Coverage**: 149 articles (0.22% of 68,317-article corpus, 2017-10-11 to 2026-12-16)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.kraken.com, https://www.wikidata.org/wiki/Q16998501
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Kraken is tracked by CryptoCasinoMedia as a Regulated Crypto Exchange & Payment Partner. Across 68,316 indexed B2B articles (2017-10-11 to 2026-12-16), Kraken appears in 149 unique releases (0.22% corpus coverage share), concentrated primarily in payments (114), sportsbook (25), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +155.6% coverage volume.
+Kraken is tracked by CryptoCasinoMedia as a Regulated Crypto Exchange & Payment Partner. Across 68,317 indexed B2B articles (2017-10-11 to 2026-12-16), Kraken appears in 149 unique releases (0.22% corpus coverage share), concentrated primarily in payments (114), sportsbook (25), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +155.6% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 149 unique news articles and press releases mentioning Kraken across its 68,316-article corpus (0.22% share), spanning 2017-10-11 through 2026-12-16.
+- **How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 149 unique news articles and press releases mentioning Kraken across its 68,317-article corpus (0.22% share), spanning 2017-10-11 through 2026-12-16.
 - **Which iGaming and crypto verticals are most associated with Kraken?** Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (114), sportsbook (25), crypto-casinos (5).
 - **What is the latest indexed announcement involving Kraken?** The most recent indexed release (2026-12-16) is "Kraken warns liquidation alerts for its new Bitcoin loans may come too late", available in HTML, structured data.json, and index.md formats.
 

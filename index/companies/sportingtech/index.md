@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sportingtech/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sportingtech/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sportingtech/
-- **Indexed Coverage**: 13 articles (0.02% of 68,316-article corpus, 2020-11-11 to 2026-04-07)
+- **Indexed Coverage**: 13 articles (0.02% of 68,317-article corpus, 2020-11-11 to 2026-04-07)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://sportingtech.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Sportingtech is tracked by CryptoCasinoMedia as a Turnkey iGaming & LatAm Platform Supplier. Across 68,316 indexed B2B articles (2020-11-11 to 2026-04-07), Sportingtech appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (13) and most frequently reported by SBC News, CasinoBeats, iGamingFuture. Recent momentum (2026-Q2 vs 2026-Q1): -50.0% coverage volume.
+Sportingtech is tracked by CryptoCasinoMedia as a Turnkey iGaming & LatAm Platform Supplier. Across 68,317 indexed B2B articles (2020-11-11 to 2026-04-07), Sportingtech appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (13) and most frequently reported by SBC News, CasinoBeats, iGamingFuture. Recent momentum (2026-Q2 vs 2026-Q1): -50.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Sportingtech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Sportingtech across its 68,316-article corpus (0.02% share), spanning 2020-11-11 through 2026-04-07.
+- **How frequently is Sportingtech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Sportingtech across its 68,317-article corpus (0.02% share), spanning 2020-11-11 through 2026-04-07.
 - **Which iGaming and crypto verticals are most associated with Sportingtech?** Across indexed coverage, Sportingtech (Turnkey iGaming & LatAm Platform Supplier) appears most heavily in sportsbook (13).
 - **What is the latest indexed announcement involving Sportingtech?** The most recent indexed release (2026-04-07) is "Sportingtech enters World Cup with brand new offer", available in HTML, structured data.json, and index.md formats.
 

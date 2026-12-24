@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ukgc/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ukgc/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ukgc/
-- **Indexed Coverage**: 399 articles (0.58% of 68,316-article corpus, 2014-02-21 to 2026-11-12)
+- **Indexed Coverage**: 399 articles (0.58% of 68,317-article corpus, 2014-02-21 to 2026-11-12)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.gamblingcommission.gov.uk, https://www.wikidata.org/wiki/Q5519621
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-UK Gambling Commission (UKGC) is tracked by CryptoCasinoMedia as a United Kingdom Gambling Regulatory Authority. Across 68,316 indexed B2B articles (2014-02-21 to 2026-11-12), UK Gambling Commission (UKGC) appears in 399 unique releases (0.58% corpus coverage share), concentrated primarily in regulation (208), sportsbook (157), payments (33) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -47.8% coverage volume.
+UK Gambling Commission (UKGC) is tracked by CryptoCasinoMedia as a United Kingdom Gambling Regulatory Authority. Across 68,317 indexed B2B articles (2014-02-21 to 2026-11-12), UK Gambling Commission (UKGC) appears in 399 unique releases (0.58% corpus coverage share), concentrated primarily in regulation (208), sportsbook (157), payments (33) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -47.8% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is UK Gambling Commission (UKGC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 399 unique news articles and press releases mentioning UK Gambling Commission (UKGC) across its 68,316-article corpus (0.58% share), spanning 2014-02-21 through 2026-11-12.
+- **How frequently is UK Gambling Commission (UKGC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 399 unique news articles and press releases mentioning UK Gambling Commission (UKGC) across its 68,317-article corpus (0.58% share), spanning 2014-02-21 through 2026-11-12.
 - **Which iGaming and crypto verticals are most associated with UK Gambling Commission (UKGC)?** Across indexed coverage, UK Gambling Commission (UKGC) (United Kingdom Gambling Regulatory Authority) appears most heavily in regulation (208), sportsbook (157), payments (33).
 - **What is the latest indexed announcement involving UK Gambling Commission (UKGC)?** The most recent indexed release (2026-11-12) is "UK Gambling Commission reports 74% of youths have never gambled", available in HTML, structured data.json, and index.md formats.
 

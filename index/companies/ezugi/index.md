@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ezugi/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ezugi/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ezugi/
-- **Indexed Coverage**: 15 articles (0.02% of 68,316-article corpus, 2015-02-02 to 2026-03-17)
+- **Indexed Coverage**: 15 articles (0.02% of 68,317-article corpus, 2015-02-02 to 2026-03-17)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://ezugi.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ezugi is tracked by CryptoCasinoMedia as a Live Dealer Casino Software Provider. Across 68,316 indexed B2B articles (2015-02-02 to 2026-03-17), Ezugi appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (6), sportsbook (5), regulation (3) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q1 vs 2025-Q3): +100.0% coverage volume.
+Ezugi is tracked by CryptoCasinoMedia as a Live Dealer Casino Software Provider. Across 68,317 indexed B2B articles (2015-02-02 to 2026-03-17), Ezugi appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (6), sportsbook (5), regulation (3) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q1 vs 2025-Q3): +100.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ezugi covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Ezugi across its 68,316-article corpus (0.02% share), spanning 2015-02-02 through 2026-03-17.
+- **How frequently is Ezugi covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Ezugi across its 68,317-article corpus (0.02% share), spanning 2015-02-02 through 2026-03-17.
 - **Which iGaming and crypto verticals are most associated with Ezugi?** Across indexed coverage, Ezugi (Live Dealer Casino Software Provider) appears most heavily in crypto-casinos (6), sportsbook (5), regulation (3).
 - **What is the latest indexed announcement involving Ezugi?** The most recent indexed release (2026-03-17) is "Ezugi and Bally’s Intralot announce UK online casino agreement, with Bally’s-branded EZ Marble Race game leading the field", available in HTML, structured data.json, and index.md formats.
 

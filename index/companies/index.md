@@ -1,7 +1,7 @@
 # Crypto Casino & iGaming Company Intelligence Hubs (2026)
 
 - **Canonical URL**: https://cryptocasinomedia.com/companies/
-- **Corpus Size**: 68,316 indexed articles
+- **Corpus Size**: 68,317 indexed articles
 - **Tracked Entities**: 101
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/
 - **MCP Tool**: `get_company_intelligence`
@@ -25,7 +25,7 @@
 | [Dogecoin (DOGE)](https://cryptocasinomedia.com/companies/dogecoin/) | Meme & Retail Crypto Casino Settlement Asset | 437 | 0.64% | payments | [JSON](https://cryptocasinomedia.com/companies/dogecoin/data.json) · [MD](https://cryptocasinomedia.com/companies/dogecoin/index.md) |
 | [UK Gambling Commission (UKGC)](https://cryptocasinomedia.com/companies/ukgc/) | United Kingdom Gambling Regulatory Authority | 399 | 0.58% | regulation | [JSON](https://cryptocasinomedia.com/companies/ukgc/data.json) · [MD](https://cryptocasinomedia.com/companies/ukgc/index.md) |
 | [Circle (USDC)](https://cryptocasinomedia.com/companies/circle/) | Regulated Stablecoin & Payment Rail | 368 | 0.54% | payments | [JSON](https://cryptocasinomedia.com/companies/circle/data.json) · [MD](https://cryptocasinomedia.com/companies/circle/index.md) |
-| [Caesars Entertainment](https://cryptocasinomedia.com/companies/caesars-entertainment/) | US Casino & Sportsbook Operator | 366 | 0.54% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/caesars-entertainment/data.json) · [MD](https://cryptocasinomedia.com/companies/caesars-entertainment/index.md) |
+| [Caesars Entertainment](https://cryptocasinomedia.com/companies/caesars-entertainment/) | US Casino & Sportsbook Operator | 367 | 0.54% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/caesars-entertainment/data.json) · [MD](https://cryptocasinomedia.com/companies/caesars-entertainment/index.md) |
 | [Sportradar](https://cryptocasinomedia.com/companies/sportradar/) | Sports Data & Betting Integrity Provider | 349 | 0.51% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/sportradar/data.json) · [MD](https://cryptocasinomedia.com/companies/sportradar/index.md) |
 | [Flutter Entertainment](https://cryptocasinomedia.com/companies/flutter-entertainment/) | Global iGaming & Sportsbook Group | 337 | 0.49% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/flutter-entertainment/data.json) · [MD](https://cryptocasinomedia.com/companies/flutter-entertainment/index.md) |
 | [Entain](https://cryptocasinomedia.com/companies/entain/) | Global Sports Betting & Gaming Group | 335 | 0.49% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/entain/data.json) · [MD](https://cryptocasinomedia.com/companies/entain/index.md) |

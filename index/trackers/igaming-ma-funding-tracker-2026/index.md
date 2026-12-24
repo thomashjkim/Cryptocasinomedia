@@ -3,8 +3,8 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/data.json
 - **Category**: Corporate & Capital Markets
-- **Last Updated**: 2026-12-24T16:13:15Z
-- **Tracked Corpus Releases**: 2,153 (out of 68,316 indexed articles)
+- **Last Updated**: 2026-12-24T19:46:46Z
+- **Tracked Corpus Releases**: 2,153 (out of 68,317 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
 Capital activity across iGaming, sportsbook data, prediction markets, and crypto gaming in 2026 is driven by B2B platform consolidation, prediction-market venture rounds, LatAm/Brazil market-entry partnerships, and stablecoin payment infrastructure integrations. This live tracker surfaces the latest verified M&A, funding, and commercial deals from our 60,000+ B2B wire corpus.
@@ -45,4 +45,4 @@ Capital activity across iGaming, sportsbook data, prediction markets, and crypto
 The dominant 2026 deal themes are B2B studio and aggregator consolidation, regulated Brazil/LatAm market-entry partnerships, prediction-market venture rounds, and stablecoin payment rail integrations.
 
 ### How is CryptoCasinoMedia's M&A & Funding Tracker sourced?
-Every deal timeline entry is extracted directly from CryptoCasinoMedia's 68,316-article B2B press release and industry news corpus, linked to machine-readable JSON and Markdown endpoints.
+Every deal timeline entry is extracted directly from CryptoCasinoMedia's 68,317-article B2B press release and industry news corpus, linked to machine-readable JSON and Markdown endpoints.

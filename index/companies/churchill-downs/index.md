@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/churchill-downs/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/churchill-downs/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/churchill-downs/
-- **Indexed Coverage**: 117 articles (0.17% of 68,316-article corpus, 2014-05-02 to 2026-11-23)
+- **Indexed Coverage**: 117 articles (0.17% of 68,317-article corpus, 2014-05-02 to 2026-11-23)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.churchilldownsincorporated.com, https://www.wikidata.org/wiki/Q5118193
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Churchill Downs is tracked by CryptoCasinoMedia as a US Racing, Casino & Historical Gaming Operator. Across 68,316 indexed B2B articles (2014-05-02 to 2026-11-23), Churchill Downs appears in 117 unique releases (0.17% corpus coverage share), concentrated primarily in sportsbook (86), regulation (17), crypto-casinos (11) and most frequently reported by CDC Gaming, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
+Churchill Downs is tracked by CryptoCasinoMedia as a US Racing, Casino & Historical Gaming Operator. Across 68,317 indexed B2B articles (2014-05-02 to 2026-11-23), Churchill Downs appears in 117 unique releases (0.17% corpus coverage share), concentrated primarily in sportsbook (86), regulation (17), crypto-casinos (11) and most frequently reported by CDC Gaming, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Churchill Downs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Churchill Downs across its 68,316-article corpus (0.17% share), spanning 2014-05-02 through 2026-11-23.
+- **How frequently is Churchill Downs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Churchill Downs across its 68,317-article corpus (0.17% share), spanning 2014-05-02 through 2026-11-23.
 - **Which iGaming and crypto verticals are most associated with Churchill Downs?** Across indexed coverage, Churchill Downs (US Racing, Casino & Historical Gaming Operator) appears most heavily in sportsbook (86), regulation (17), crypto-casinos (11).
 - **What is the latest indexed announcement involving Churchill Downs?** The most recent indexed release (2026-11-23) is "Wall Street Bets: Grandstand Limited, Churchill Downs, Bally’s, Genius Sports", available in HTML, structured data.json, and index.md formats.
 

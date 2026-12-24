@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/endorphina/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/endorphina/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/endorphina/
-- **Indexed Coverage**: 56 articles (0.08% of 68,316-article corpus, 2018-08-31 to 2026-11-04)
+- **Indexed Coverage**: 56 articles (0.08% of 68,317-article corpus, 2018-08-31 to 2026-11-04)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://endorphina.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Endorphina is tracked by CryptoCasinoMedia as a Online Slot Software Provider. Across 68,316 indexed B2B articles (2018-08-31 to 2026-11-04), Endorphina appears in 56 unique releases (0.08% corpus coverage share), concentrated primarily in crypto-casinos (35), regulation (10), sportsbook (9) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Endorphina is tracked by CryptoCasinoMedia as a Online Slot Software Provider. Across 68,317 indexed B2B articles (2018-08-31 to 2026-11-04), Endorphina appears in 56 unique releases (0.08% corpus coverage share), concentrated primarily in crypto-casinos (35), regulation (10), sportsbook (9) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Endorphina covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 56 unique news articles and press releases mentioning Endorphina across its 68,316-article corpus (0.08% share), spanning 2018-08-31 through 2026-11-04.
+- **How frequently is Endorphina covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 56 unique news articles and press releases mentioning Endorphina across its 68,317-article corpus (0.08% share), spanning 2018-08-31 through 2026-11-04.
 - **Which iGaming and crypto verticals are most associated with Endorphina?** Across indexed coverage, Endorphina (Online Slot Software Provider) appears most heavily in crypto-casinos (35), regulation (10), sportsbook (9).
 - **What is the latest indexed announcement involving Endorphina?** The most recent indexed release (2026-11-04) is "Ksa issues binding instruction to slot supplier Endorphina over games on illegal Dutch sites", available in HTML, structured data.json, and index.md formats.
 

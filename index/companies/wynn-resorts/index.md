@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wynn-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wynn-resorts/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/wynn-resorts/
-- **Indexed Coverage**: 169 articles (0.25% of 68,316-article corpus, 2015-01-06 to 2026-11-24)
+- **Indexed Coverage**: 169 articles (0.25% of 68,317-article corpus, 2015-01-06 to 2026-11-24)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.wynnresorts.com, https://www.wikidata.org/wiki/Q2595866
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Wynn Resorts is tracked by CryptoCasinoMedia as a Luxury Casino & Integrated Resort Operator. Across 68,316 indexed B2B articles (2015-01-06 to 2026-11-24), Wynn Resorts appears in 169 unique releases (0.25% corpus coverage share), concentrated primarily in regulation (81), crypto-casinos (48), sportsbook (30) and most frequently reported by CDC Gaming, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -42.9% coverage volume.
+Wynn Resorts is tracked by CryptoCasinoMedia as a Luxury Casino & Integrated Resort Operator. Across 68,317 indexed B2B articles (2015-01-06 to 2026-11-24), Wynn Resorts appears in 169 unique releases (0.25% corpus coverage share), concentrated primarily in regulation (81), crypto-casinos (48), sportsbook (30) and most frequently reported by CDC Gaming, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -42.9% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Wynn Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 169 unique news articles and press releases mentioning Wynn Resorts across its 68,316-article corpus (0.25% share), spanning 2015-01-06 through 2026-11-24.
+- **How frequently is Wynn Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 169 unique news articles and press releases mentioning Wynn Resorts across its 68,317-article corpus (0.25% share), spanning 2015-01-06 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Wynn Resorts?** Across indexed coverage, Wynn Resorts (Luxury Casino & Integrated Resort Operator) appears most heavily in regulation (81), crypto-casinos (48), sportsbook (30).
 - **What is the latest indexed announcement involving Wynn Resorts?** The most recent indexed release (2026-11-24) is "WYNN LAS VEGAS RECEIVES EIGHT AWARDS AT 2026 SOUTHERN NEVADA HOTEL CONCIERGE ASSOCIATION HONORS", available in HTML, structured data.json, and index.md formats.
 

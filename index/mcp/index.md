@@ -4,10 +4,10 @@
 - **Server Name**: `com.cryptocasinomedia/newsroom`
 - **Transport**: Streamable HTTP
 - **Authentication**: Free / No API key required
-- **Indexed Corpus**: 68,316 unique articles
+- **Indexed Corpus**: 68,317 unique articles
 - **Data Scope**: Entity mention counts, rankings, and vertical percentages measure media/press coverage share within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 - **Docs URL**: https://cryptocasinomedia.com/mcp/
-- **Last Updated**: 2026-12-24T16:16:52Z
+- **Last Updated**: 2026-12-24T19:50:36Z
 
 ## Quick Setup
 
@@ -54,8 +54,8 @@ codex mcp add cryptocasinomedia --url https://cryptocasinomedia.com/api/mcp/
 ## Available Tools (10)
 | Tool Name | Parameters | Mode | Description |
 | --- | --- | --- | --- |
-| get_newsroom_metrics | None | Read-only | Live newsroom counts (68,316 articles), category totals, and latest headlines. |
-| search_articles | query, category?, state?, limit? | Read-only | Full-text search across 68,316 press releases & news by keyword, vertical, or U.S. state. |
+| get_newsroom_metrics | None | Read-only | Live newsroom counts (68,317 articles), category totals, and latest headlines. |
+| search_articles | query, category?, state?, limit? | Read-only | Full-text search across 68,317 press releases & news by keyword, vertical, or U.S. state. |
 | get_article_details | slug (required) | Read-only | Full structured article text, metadata, image attribution, canonical, JSON & MD URLs. |
 | get_industry_statistics | dataset? | Read-only | First-party benchmarks: overview, monthly_trends, payment_rails, regulation, operators (coverage share, not revenue share). |
 | get_local_market_intelligence | state?, limit? | Read-only | 51-jurisdiction U.S. regulatory status (casino, sportsbook, sweepstakes) + state-matched news. |

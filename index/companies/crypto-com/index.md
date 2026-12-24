@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/crypto-com/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/crypto-com/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/crypto-com/
-- **Indexed Coverage**: 127 articles (0.19% of 68,316-article corpus, 2020-06-17 to 2026-12-11)
+- **Indexed Coverage**: 127 articles (0.19% of 68,317-article corpus, 2020-06-17 to 2026-12-11)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://crypto.com, https://www.wikidata.org/wiki/Q65079430
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Sports Event Markets. Across 68,316 indexed B2B articles (2020-06-17 to 2026-12-11), Crypto.com appears in 127 unique releases (0.19% corpus coverage share), concentrated primarily in payments (64), sportsbook (62), sweepstakes (1) and most frequently reported by CryptoPotato, CryptoSlate, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -44.4% coverage volume.
+Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Sports Event Markets. Across 68,317 indexed B2B articles (2020-06-17 to 2026-12-11), Crypto.com appears in 127 unique releases (0.19% corpus coverage share), concentrated primarily in payments (64), sportsbook (62), sweepstakes (1) and most frequently reported by CryptoPotato, CryptoSlate, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -44.4% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 127 unique news articles and press releases mentioning Crypto.com across its 68,316-article corpus (0.19% share), spanning 2020-06-17 through 2026-12-11.
+- **How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 127 unique news articles and press releases mentioning Crypto.com across its 68,317-article corpus (0.19% share), spanning 2020-06-17 through 2026-12-11.
 - **Which iGaming and crypto verticals are most associated with Crypto.com?** Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in payments (64), sportsbook (62), sweepstakes (1).
 - **What is the latest indexed announcement involving Crypto.com?** The most recent indexed release (2026-12-11) is "NCLGS urges U.S. Supreme Court review of Crypto.com’s case against Nevada", available in HTML, structured data.json, and index.md formats.
 

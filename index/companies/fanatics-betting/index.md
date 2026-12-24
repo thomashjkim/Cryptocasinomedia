@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fanatics-betting/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fanatics-betting/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/fanatics-betting/
-- **Indexed Coverage**: 21 articles (0.03% of 68,316-article corpus, 2023-03-29 to 2026-11-01)
+- **Indexed Coverage**: 21 articles (0.03% of 68,317-article corpus, 2023-03-29 to 2026-11-01)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://sportsbook.fanatics.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Fanatics Betting & Gaming is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 68,316 indexed B2B articles (2023-03-29 to 2026-11-01), Fanatics Betting & Gaming appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (15), crypto-casinos (4), regulation (2) and most frequently reported by Gambling Insider, iGamingFuture, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Fanatics Betting & Gaming is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 68,317 indexed B2B articles (2023-03-29 to 2026-11-01), Fanatics Betting & Gaming appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (15), crypto-casinos (4), regulation (2) and most frequently reported by Gambling Insider, iGamingFuture, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Fanatics Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 68,316-article corpus (0.03% share), spanning 2023-03-29 through 2026-11-01.
+- **How frequently is Fanatics Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 68,317-article corpus (0.03% share), spanning 2023-03-29 through 2026-11-01.
 - **Which iGaming and crypto verticals are most associated with Fanatics Betting & Gaming?** Across indexed coverage, Fanatics Betting & Gaming (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (15), crypto-casinos (4), regulation (2).
 - **What is the latest indexed announcement involving Fanatics Betting & Gaming?** The most recent indexed release (2026-11-01) is "Fanatics to shutter predictions in Utah", available in HTML, structured data.json, and index.md formats.
 

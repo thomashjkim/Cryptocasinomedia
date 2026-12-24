@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mgm-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mgm-resorts/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mgm-resorts/
-- **Indexed Coverage**: 317 articles (0.46% of 68,316-article corpus, 2015-01-26 to 2026-11-25)
+- **Indexed Coverage**: 317 articles (0.46% of 68,317-article corpus, 2015-01-26 to 2026-11-25)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.mgmresorts.com, https://www.wikidata.org/wiki/Q1536692
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-MGM Resorts is tracked by CryptoCasinoMedia as a Global Casino & Hospitality Operator. Across 68,316 indexed B2B articles (2015-01-26 to 2026-11-25), MGM Resorts appears in 317 unique releases (0.46% corpus coverage share), concentrated primarily in sportsbook (127), regulation (98), crypto-casinos (83) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -14.7% coverage volume.
+MGM Resorts is tracked by CryptoCasinoMedia as a Global Casino & Hospitality Operator. Across 68,317 indexed B2B articles (2015-01-26 to 2026-11-25), MGM Resorts appears in 317 unique releases (0.46% corpus coverage share), concentrated primarily in sportsbook (127), regulation (98), crypto-casinos (83) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -14.7% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is MGM Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 317 unique news articles and press releases mentioning MGM Resorts across its 68,316-article corpus (0.46% share), spanning 2015-01-26 through 2026-11-25.
+- **How frequently is MGM Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 317 unique news articles and press releases mentioning MGM Resorts across its 68,317-article corpus (0.46% share), spanning 2015-01-26 through 2026-11-25.
 - **Which iGaming and crypto verticals are most associated with MGM Resorts?** Across indexed coverage, MGM Resorts (Global Casino & Hospitality Operator) appears most heavily in sportsbook (127), regulation (98), crypto-casinos (83).
 - **What is the latest indexed announcement involving MGM Resorts?** The most recent indexed release (2026-11-25) is "MGM Resorts International to receive approximately $200 million Special Dividend from MGM China", available in HTML, structured data.json, and index.md formats.
 

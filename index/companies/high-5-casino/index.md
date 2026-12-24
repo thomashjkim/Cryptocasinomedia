@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/high-5-casino/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/high-5-casino/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/high-5-casino/
-- **Indexed Coverage**: 14 articles (0.02% of 68,316-article corpus, 2015-07-10 to 2025-11-19)
+- **Indexed Coverage**: 14 articles (0.02% of 68,317-article corpus, 2015-07-10 to 2025-11-19)
 - **Primary Vertical**: sweepstakes
 - **Official / Wikidata**: https://www.high5games.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-High 5 Games / Casino is tracked by CryptoCasinoMedia as a Social Casino & Slot Content Provider. Across 68,316 indexed B2B articles (2015-07-10 to 2025-11-19), High 5 Games / Casino appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in sweepstakes (9), sportsbook (2), regulation (2) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2025-Q4 vs 2025-Q3): +0.0% coverage volume.
+High 5 Games / Casino is tracked by CryptoCasinoMedia as a Social Casino & Slot Content Provider. Across 68,317 indexed B2B articles (2015-07-10 to 2025-11-19), High 5 Games / Casino appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in sweepstakes (9), sportsbook (2), regulation (2) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2025-Q4 vs 2025-Q3): +0.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is High 5 Games / Casino covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning High 5 Games / Casino across its 68,316-article corpus (0.02% share), spanning 2015-07-10 through 2025-11-19.
+- **How frequently is High 5 Games / Casino covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning High 5 Games / Casino across its 68,317-article corpus (0.02% share), spanning 2015-07-10 through 2025-11-19.
 - **Which iGaming and crypto verticals are most associated with High 5 Games / Casino?** Across indexed coverage, High 5 Games / Casino (Social Casino & Slot Content Provider) appears most heavily in sweepstakes (9), sportsbook (2), regulation (2).
 - **What is the latest indexed announcement involving High 5 Games / Casino?** The most recent indexed release (2025-11-19) is "Stake.us, High 5 & Others to Leave Tennessee, as Some Sweepstakes Casinos Reenter the State", available in HTML, structured data.json, and index.md formats.
 

@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fdj-united/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fdj-united/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/fdj-united/
-- **Indexed Coverage**: 95 articles (0.14% of 68,316-article corpus, 2014-10-06 to 2026-11-17)
+- **Indexed Coverage**: 95 articles (0.14% of 68,317-article corpus, 2014-10-06 to 2026-11-17)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.groupefdj.com, https://www.wikidata.org/wiki/Q18150645
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-FDJ UNITED is tracked by CryptoCasinoMedia as a European Lottery & Online Gaming Group. Across 68,316 indexed B2B articles (2014-10-06 to 2026-11-17), FDJ UNITED appears in 95 unique releases (0.14% corpus coverage share), concentrated primarily in sportsbook (52), regulation (23), crypto-casinos (15) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +16.7% coverage volume.
+FDJ UNITED is tracked by CryptoCasinoMedia as a European Lottery & Online Gaming Group. Across 68,317 indexed B2B articles (2014-10-06 to 2026-11-17), FDJ UNITED appears in 95 unique releases (0.14% corpus coverage share), concentrated primarily in sportsbook (52), regulation (23), crypto-casinos (15) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +16.7% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is FDJ UNITED covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 95 unique news articles and press releases mentioning FDJ UNITED across its 68,316-article corpus (0.14% share), spanning 2014-10-06 through 2026-11-17.
+- **How frequently is FDJ UNITED covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 95 unique news articles and press releases mentioning FDJ UNITED across its 68,317-article corpus (0.14% share), spanning 2014-10-06 through 2026-11-17.
 - **Which iGaming and crypto verticals are most associated with FDJ UNITED?** Across indexed coverage, FDJ UNITED (European Lottery & Online Gaming Group) appears most heavily in sportsbook (52), regulation (23), crypto-casinos (15).
 - **What is the latest indexed announcement involving FDJ UNITED?** The most recent indexed release (2026-11-17) is "FDJ United takes Meta to court over fake casino ads using its brands", available in HTML, structured data.json, and index.md formats.
 

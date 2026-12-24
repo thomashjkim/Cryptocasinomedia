@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/playn-go/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/playn-go/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/playn-go/
-- **Indexed Coverage**: 179 articles (0.26% of 68,316-article corpus, 2015-01-09 to 2026-11-17)
+- **Indexed Coverage**: 179 articles (0.26% of 68,317-article corpus, 2015-01-09 to 2026-11-17)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.playngo.com, https://www.wikidata.org/wiki/Q28404998
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Play'n GO is tracked by CryptoCasinoMedia as a Global Regulated Online Casino Slot Supplier. Across 68,316 indexed B2B articles (2015-01-09 to 2026-11-17), Play'n GO appears in 179 unique releases (0.26% corpus coverage share), concentrated primarily in crypto-casinos (111), regulation (41), sportsbook (23) and most frequently reported by Focus Gaming News, iGamingFuture, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -8.3% coverage volume.
+Play'n GO is tracked by CryptoCasinoMedia as a Global Regulated Online Casino Slot Supplier. Across 68,317 indexed B2B articles (2015-01-09 to 2026-11-17), Play'n GO appears in 179 unique releases (0.26% corpus coverage share), concentrated primarily in crypto-casinos (111), regulation (41), sportsbook (23) and most frequently reported by Focus Gaming News, iGamingFuture, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -8.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Play'n GO covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Play'n GO across its 68,316-article corpus (0.26% share), spanning 2015-01-09 through 2026-11-17.
+- **How frequently is Play'n GO covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Play'n GO across its 68,317-article corpus (0.26% share), spanning 2015-01-09 through 2026-11-17.
 - **Which iGaming and crypto verticals are most associated with Play'n GO?** Across indexed coverage, Play'n GO (Global Regulated Online Casino Slot Supplier) appears most heavily in crypto-casinos (111), regulation (41), sportsbook (23).
 - **What is the latest indexed announcement involving Play'n GO?** The most recent indexed release (2026-11-17) is "Play’n GO’s new GO Momentum feature ups online user experience", available in HTML, structured data.json, and index.md formats.
 

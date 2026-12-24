@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betconstruct/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betconstruct/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betconstruct/
-- **Indexed Coverage**: 224 articles (0.33% of 68,316-article corpus, 2014-02-18 to 2026-11-09)
+- **Indexed Coverage**: 224 articles (0.33% of 68,317-article corpus, 2014-02-18 to 2026-11-09)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.betconstruct.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-BetConstruct is tracked by CryptoCasinoMedia as a iGaming & Crypto Sportsbook Platform Provider. Across 68,316 indexed B2B articles (2014-02-18 to 2026-11-09), BetConstruct appears in 224 unique releases (0.33% corpus coverage share), concentrated primarily in sportsbook (134), crypto-casinos (60), regulation (22) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.
+BetConstruct is tracked by CryptoCasinoMedia as a iGaming & Crypto Sportsbook Platform Provider. Across 68,317 indexed B2B articles (2014-02-18 to 2026-11-09), BetConstruct appears in 224 unique releases (0.33% corpus coverage share), concentrated primarily in sportsbook (134), crypto-casinos (60), regulation (22) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BetConstruct covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning BetConstruct across its 68,316-article corpus (0.33% share), spanning 2014-02-18 through 2026-11-09.
+- **How frequently is BetConstruct covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning BetConstruct across its 68,317-article corpus (0.33% share), spanning 2014-02-18 through 2026-11-09.
 - **Which iGaming and crypto verticals are most associated with BetConstruct?** Across indexed coverage, BetConstruct (iGaming & Crypto Sportsbook Platform Provider) appears most heavily in sportsbook (134), crypto-casinos (60), regulation (22).
 - **What is the latest indexed announcement involving BetConstruct?** The most recent indexed release (2026-11-09) is "Next stop – Cebu: BetConstruct AI at SPiCE International 2026", available in HTML, structured data.json, and index.md formats.
 

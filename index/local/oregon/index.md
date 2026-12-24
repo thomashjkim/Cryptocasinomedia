@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Oregon Lottery monopoly via DraftKings under ORS 461.215)
 - **Sweepstakes**: Available (Standard promotional rules under ORS 167.117)
 - **Regulator**: Oregon State Lottery Commission & Oregon State Police Gaming Division (ORS Chapter 461; ORS § 167.117 et seq.)
-- **Matched Press Releases in 68,316-Article Corpus**: 93
+- **Matched Press Releases in 68,317-Article Corpus**: 93
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/oregon/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/oregon/)
 

@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/catena-media/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/catena-media/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/catena-media/
-- **Indexed Coverage**: 65 articles (0.1% of 68,316-article corpus, 2016-04-04 to 2026-10-19)
+- **Indexed Coverage**: 65 articles (0.1% of 68,317-article corpus, 2016-04-04 to 2026-10-19)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.catenamedia.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Catena Media is tracked by CryptoCasinoMedia as a Online Sports Betting & Casino Affiliate. Across 68,316 indexed B2B articles (2016-04-04 to 2026-10-19), Catena Media appears in 65 unique releases (0.1% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (19), payments (5) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
+Catena Media is tracked by CryptoCasinoMedia as a Online Sports Betting & Casino Affiliate. Across 68,317 indexed B2B articles (2016-04-04 to 2026-10-19), Catena Media appears in 65 unique releases (0.1% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (19), payments (5) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Catena Media covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Catena Media across its 68,316-article corpus (0.1% share), spanning 2016-04-04 through 2026-10-19.
+- **How frequently is Catena Media covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Catena Media across its 68,317-article corpus (0.1% share), spanning 2016-04-04 through 2026-10-19.
 - **Which iGaming and crypto verticals are most associated with Catena Media?** Across indexed coverage, Catena Media (Online Sports Betting & Casino Affiliate) appears most heavily in crypto-casinos (35), sportsbook (19), payments (5).
 - **What is the latest indexed announcement involving Catena Media?** The most recent indexed release (2026-10-19) is "Catena Media withdraws double-digit growth hopes after “weak” Q3", available in HTML, structured data.json, and index.md formats.
 

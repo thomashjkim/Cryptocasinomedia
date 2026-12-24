@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/flutter-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/flutter-entertainment/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/flutter-entertainment/
-- **Indexed Coverage**: 337 articles (0.49% of 68,316-article corpus, 2020-02-05 to 2026-11-16)
+- **Indexed Coverage**: 337 articles (0.49% of 68,317-article corpus, 2020-02-05 to 2026-11-16)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.flutter.com, https://www.wikidata.org/wiki/Q23018725
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Flutter Entertainment is tracked by CryptoCasinoMedia as a Global iGaming & Sportsbook Group. Across 68,316 indexed B2B articles (2020-02-05 to 2026-11-16), Flutter Entertainment appears in 337 unique releases (0.49% corpus coverage share), concentrated primarily in sportsbook (210), crypto-casinos (63), regulation (54) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -36.6% coverage volume.
+Flutter Entertainment is tracked by CryptoCasinoMedia as a Global iGaming & Sportsbook Group. Across 68,317 indexed B2B articles (2020-02-05 to 2026-11-16), Flutter Entertainment appears in 337 unique releases (0.49% corpus coverage share), concentrated primarily in sportsbook (210), crypto-casinos (63), regulation (54) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -36.6% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Flutter Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 337 unique news articles and press releases mentioning Flutter Entertainment across its 68,316-article corpus (0.49% share), spanning 2020-02-05 through 2026-11-16.
+- **How frequently is Flutter Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 337 unique news articles and press releases mentioning Flutter Entertainment across its 68,317-article corpus (0.49% share), spanning 2020-02-05 through 2026-11-16.
 - **Which iGaming and crypto verticals are most associated with Flutter Entertainment?** Across indexed coverage, Flutter Entertainment (Global iGaming & Sportsbook Group) appears most heavily in sportsbook (210), crypto-casinos (63), regulation (54).
 - **What is the latest indexed announcement involving Flutter Entertainment?** The most recent indexed release (2026-11-16) is "Flutter: FanDuel Predicts making strides, users ‘look a lot like’ sportsbook customers", available in HTML, structured data.json, and index.md formats.
 

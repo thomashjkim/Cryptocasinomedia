@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/evoke-888/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/evoke-888/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/evoke-888/
-- **Indexed Coverage**: 536 articles (0.78% of 68,316-article corpus, 2014-01-21 to 2026-11-11)
+- **Indexed Coverage**: 536 articles (0.78% of 68,317-article corpus, 2014-01-21 to 2026-11-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.evokeplc.com, https://www.wikidata.org/wiki/Q274518
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-evoke (888 / William Hill) is tracked by CryptoCasinoMedia as a UK & International Betting Group. Across 68,316 indexed B2B articles (2014-01-21 to 2026-11-11), evoke (888 / William Hill) appears in 536 unique releases (0.78% corpus coverage share), concentrated primarily in sportsbook (381), crypto-casinos (90), regulation (52) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -61.5% coverage volume.
+evoke (888 / William Hill) is tracked by CryptoCasinoMedia as a UK & International Betting Group. Across 68,317 indexed B2B articles (2014-01-21 to 2026-11-11), evoke (888 / William Hill) appears in 536 unique releases (0.78% corpus coverage share), concentrated primarily in sportsbook (381), crypto-casinos (90), regulation (52) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -61.5% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is evoke (888 / William Hill) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 536 unique news articles and press releases mentioning evoke (888 / William Hill) across its 68,316-article corpus (0.78% share), spanning 2014-01-21 through 2026-11-11.
+- **How frequently is evoke (888 / William Hill) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 536 unique news articles and press releases mentioning evoke (888 / William Hill) across its 68,317-article corpus (0.78% share), spanning 2014-01-21 through 2026-11-11.
 - **Which iGaming and crypto verticals are most associated with evoke (888 / William Hill)?** Across indexed coverage, evoke (888 / William Hill) (UK & International Betting Group) appears most heavily in sportsbook (381), crypto-casinos (90), regulation (52).
 - **What is the latest indexed announcement involving evoke (888 / William Hill)?** The most recent indexed release (2026-11-11) is "Bally’s Intralot speeds up UK online growth under 40% duty as evoke deal slips to 2027", available in HTML, structured data.json, and index.md formats.
 

@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/cardano/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cardano/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/cardano/
-- **Indexed Coverage**: 1,010 articles (1.48% of 68,316-article corpus, 2018-07-13 to 2026-12-22)
+- **Indexed Coverage**: 1,010 articles (1.48% of 68,317-article corpus, 2018-07-13 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://cardano.org, https://www.wikidata.org/wiki/Q52796241
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Cardano (ADA) is tracked by CryptoCasinoMedia as a Proof-of-Stake Blockchain Network. Across 68,316 indexed B2B articles (2018-07-13 to 2026-12-22), Cardano (ADA) appears in 1,010 unique releases (1.48% corpus coverage share), concentrated primarily in payments (799), crypto-casinos (110), sportsbook (79) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -17.3% coverage volume.
+Cardano (ADA) is tracked by CryptoCasinoMedia as a Proof-of-Stake Blockchain Network. Across 68,317 indexed B2B articles (2018-07-13 to 2026-12-22), Cardano (ADA) appears in 1,010 unique releases (1.48% corpus coverage share), concentrated primarily in payments (799), crypto-casinos (110), sportsbook (79) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -17.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Cardano (ADA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,010 unique news articles and press releases mentioning Cardano (ADA) across its 68,316-article corpus (1.48% share), spanning 2018-07-13 through 2026-12-22.
+- **How frequently is Cardano (ADA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,010 unique news articles and press releases mentioning Cardano (ADA) across its 68,317-article corpus (1.48% share), spanning 2018-07-13 through 2026-12-22.
 - **Which iGaming and crypto verticals are most associated with Cardano (ADA)?** Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (799), crypto-casinos (110), sportsbook (79).
 - **What is the latest indexed announcement involving Cardano (ADA)?** The most recent indexed release (2026-12-22) is "Top Cardano Price Predictions as ADA Rebounds 5% Weekly", available in HTML, structured data.json, and index.md formats.
 

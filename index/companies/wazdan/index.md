@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wazdan/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wazdan/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/wazdan/
-- **Indexed Coverage**: 51 articles (0.07% of 68,316-article corpus, 2016-04-15 to 2026-11-11)
+- **Indexed Coverage**: 51 articles (0.07% of 68,317-article corpus, 2016-04-15 to 2026-11-11)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://wazdan.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Wazdan is tracked by CryptoCasinoMedia as a iGaming Slot & Engagement Mechanics Provider. Across 68,316 indexed B2B articles (2016-04-15 to 2026-11-11), Wazdan appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in crypto-casinos (25), sportsbook (14), regulation (11) and most frequently reported by CasinoBeats, iGamingFuture, European Gaming. Recent momentum (2026-Q4 vs 2026-Q1): -40.0% coverage volume.
+Wazdan is tracked by CryptoCasinoMedia as a iGaming Slot & Engagement Mechanics Provider. Across 68,317 indexed B2B articles (2016-04-15 to 2026-11-11), Wazdan appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in crypto-casinos (25), sportsbook (14), regulation (11) and most frequently reported by CasinoBeats, iGamingFuture, European Gaming. Recent momentum (2026-Q4 vs 2026-Q1): -40.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Wazdan across its 68,316-article corpus (0.07% share), spanning 2016-04-15 through 2026-11-11.
+- **How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Wazdan across its 68,317-article corpus (0.07% share), spanning 2016-04-15 through 2026-11-11.
 - **Which iGaming and crypto verticals are most associated with Wazdan?** Across indexed coverage, Wazdan (iGaming Slot & Engagement Mechanics Provider) appears most heavily in crypto-casinos (25), sportsbook (14), regulation (11).
 - **What is the latest indexed announcement involving Wazdan?** The most recent indexed release (2026-11-11) is "Wazdan launches 25 Magic Plums built around its Hold the Jackpot bonus round", available in HTML, structured data.json, and index.md formats.
 

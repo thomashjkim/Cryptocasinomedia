@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/operator-momentum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/operator-momentum/data.csv
-- **Sample Size**: 68,316 indexed B2B articles (updated 2026-12-24T16:16:28Z)
+- **Sample Size**: 68,317 indexed B2B articles (updated 2026-12-24T19:50:10Z)
 
 | Rank | Entity | Article Mentions | Corpus Share (%) |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@
 | 4 | DraftKings | 810 | 1.19% |
 | 5 | Polymarket | 727 | 1.06% |
 | 6 | Evolution | 665 | 0.97% |
-| 7 | Caesars | 545 | 0.8% |
+| 7 | Caesars | 546 | 0.8% |
 | 8 | FanDuel | 500 | 0.73% |
 | 9 | Flutter | 497 | 0.73% |
 | 10 | MGM Resorts | 390 | 0.57% |

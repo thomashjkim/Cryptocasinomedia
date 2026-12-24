@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/games-global/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/games-global/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/games-global/
-- **Indexed Coverage**: 20 articles (0.03% of 68,316-article corpus, 2023-03-23 to 2026-11-05)
+- **Indexed Coverage**: 20 articles (0.03% of 68,317-article corpus, 2023-03-23 to 2026-11-05)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.gamesglobal.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Games Global is tracked by CryptoCasinoMedia as a Online Casino Content & Progressive Jackpot Supplier. Across 68,316 indexed B2B articles (2023-03-23 to 2026-11-05), Games Global appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), sportsbook (6), regulation (2) and most frequently reported by Gambling Insider, CasinoBeats, European Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.
+Games Global is tracked by CryptoCasinoMedia as a Online Casino Content & Progressive Jackpot Supplier. Across 68,317 indexed B2B articles (2023-03-23 to 2026-11-05), Games Global appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), sportsbook (6), regulation (2) and most frequently reported by Gambling Insider, CasinoBeats, European Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Games Global covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Games Global across its 68,316-article corpus (0.03% share), spanning 2023-03-23 through 2026-11-05.
+- **How frequently is Games Global covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Games Global across its 68,317-article corpus (0.03% share), spanning 2023-03-23 through 2026-11-05.
 - **Which iGaming and crypto verticals are most associated with Games Global?** Across indexed coverage, Games Global (Online Casino Content & Progressive Jackpot Supplier) appears most heavily in crypto-casinos (12), sportsbook (6), regulation (2).
 - **What is the latest indexed announcement involving Games Global?** The most recent indexed release (2026-11-05) is "Games Global launches Inferno Fortunes Power Combo Extra with gem tokens", available in HTML, structured data.json, and index.md formats.
 

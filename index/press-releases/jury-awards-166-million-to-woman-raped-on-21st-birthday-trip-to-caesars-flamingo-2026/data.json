@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/data.json",
+  "title": "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS — CryptoCasinoMedia",
+  "description": "A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS",
+        "description": "A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...",
+        "datePublished": "2026-12-24T14:00:00Z",
+        "dateModified": "2026-12-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026.jpg?v=3",
+          "caption": "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Industry News",
+        "keywords": "Crypto Casinos, Caesars Entertainment, Nevada, iGaming, Market Intelligence",
+        "articleBody": "A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a man Caesars had banned for life three times in the previous six months. The Dec. 18 award is believed to be the largest jury verdict in a sexual assault case in Nevada history. \"She came here to celebrate turning 21 with her best friends, and she has been living with what happened to her ever since,\" said Kimball Jones, the Bighorn Law partner who represents the woman, identified in court records only as Jane Doe. \"They had this man banned for life, three separate times, in their own system. They did not do what they were supposed to do, and she is the one who has had to carry that every single day.\" Doe had become separated from her friends on March 7, 2024, when a stranger followed her up an escalator to an isolated landing, according to the lawsuit. The attacker, Dutch Yonko, pleaded guilty to sexually motivated coercion and was sentenced to 24 to 60 months in prison. Caesars security had issued Yonko three lifetime bans between September and December 2023, one at the LINQ and two at Caesars Palace. All were in a database open to every property, including the Flamingo, attorneys said. Testimony showed Caesars' written policy called for people with lifetime bans to be loaded into facial recognition, attorneys said. Yonko was not. The company said an unwritten rule made it discretionary, attorneys said. Only after the rape did security add his image and connect him to the bans. Asked during trial what would have happened if Yonko had been entered into facial recognition or removed for his behavior that night, Caesars Vice President of Security and Surveillance Kevin Douglas testified, \"Everything that followed would have been avoided.\"",
+        "dateline": "LAS VEGAS, Dec. 24, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a man Caesars had banned for life three times in the previous six months. The Dec. 18 award is believed to be the largest jury verdict in a sexual assault case in Nevada history."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"She came here to celebrate turning 21 with her best friends, and she has been living with what happened to her ever since,\" said Kimball Jones, the Bighorn Law partner who represents the woman, identified in court records only as Jane Doe. \"They had this man banned for life, three separate times, in their own system. They did not do what they were supposed to do, and she is the one who has had to carry that every single day.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS",
+            "item": "https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-355-jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026",
+    "slug": "jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026",
+    "title": "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS",
+    "publishedAt": "2026-12-24T14:00:00Z",
+    "modifiedAt": "2026-12-24T14:00:00Z",
+    "dateline": "LAS VEGAS, Dec. 24, 2026",
+    "company": "Industry Newsroom",
+    "sourceName": "CryptoCasinoMedia Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/jury-awards-16-6-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-las-vegas-302974900.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "Caesars Entertainment",
+      "Nevada",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026.jpg?v=3",
+    "excerpt": "A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...",
+    "lede": "A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a man Caesars had banned for life three times in the previous six months. The Dec. 18 award is believed to be the largest jury verdict in a sexual assault case in Nevada history.",
+    "body": [
+      "A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a man Caesars had banned for life three times in the previous six months. The Dec. 18 award is believed to be the largest jury verdict in a sexual assault case in Nevada history.",
+      "\"She came here to celebrate turning 21 with her best friends, and she has been living with what happened to her ever since,\" said Kimball Jones, the Bighorn Law partner who represents the woman, identified in court records only as Jane Doe. \"They had this man banned for life, three separate times, in their own system. They did not do what they were supposed to do, and she is the one who has had to carry that every single day.\"",
+      "Doe had become separated from her friends on March 7, 2024, when a stranger followed her up an escalator to an isolated landing, according to the lawsuit. The attacker, Dutch Yonko, pleaded guilty to sexually motivated coercion and was sentenced to 24 to 60 months in prison.",
+      "Caesars security had issued Yonko three lifetime bans between September and December 2023, one at the LINQ and two at Caesars Palace. All were in a database open to every property, including the Flamingo, attorneys said.",
+      "Testimony showed Caesars' written policy called for people with lifetime bans to be loaded into facial recognition, attorneys said. Yonko was not. The company said an unwritten rule made it discretionary, attorneys said. Only after the rape did security add his image and connect him to the bans.",
+      "Asked during trial what would have happened if Yonko had been entered into facial recognition or removed for his behavior that night, Caesars Vice President of Security and Surveillance Kevin Douglas testified, \"Everything that followed would have been avoided.\""
+    ]
+  }
+}

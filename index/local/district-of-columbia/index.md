@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under D.C. Code § 36-621.01)
 - **Sweepstakes**: Available (Standard promotional sweepstakes under D.C. Code § 22-1701)
 - **Regulator**: Office of Lottery and Gaming (OLG) (D.C. Code § 36-621.01 et seq.; D.C. Code § 22-1701)
-- **Matched Press Releases in 68,316-Article Corpus**: 214
+- **Matched Press Releases in 68,317-Article Corpus**: 214
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/district-of-columbia/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/district-of-columbia/)
 

@@ -4,7 +4,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/betmgm-vs-caesars/data.json
 - **Category**: Sportsbook
 - **Last Verified**: 2026-12-24
-- **Corpus Coverage**: BetMGM: 206 articles tracked | Caesars Entertainment: 366 articles tracked
+- **Corpus Coverage**: BetMGM: 206 articles tracked | Caesars Entertainment: 367 articles tracked
 
 ## Quick Answer: BetMGM vs Caesars Entertainment
 BetMGM (50/50 joint venture of MGM Resorts and Entain) dominates regulated U.S. online casino revenue among legacy operators with a deep proprietary slot/jackpot catalog, whereas Caesars Digital leverages the massive Caesars Rewards loyalty database across 50+ retail properties and higher sportsbook promo efficiency.
@@ -17,7 +17,7 @@ BetMGM (50/50 joint venture of MGM Resorts and Entain) dominates regulated U.S. 
 | Loyalty Ecosystem | MGM Rewards (Las Vegas Strip + regional resorts) | Caesars Rewards (65M+ members nationwide) |
 | Tech Stack | Entain proprietary PAM & sportsbook platform | Liberty platform (acquired via William Hill US) |
 | Profitability Focus | Positive EBITDA inflection driven by iGaming margin | Digital EBITDA expansion via lower promo spend |
-| CCM 60k-Article Corpus Mentions | 206 articles tracked | 366 articles tracked |
+| CCM 60k-Article Corpus Mentions | 206 articles tracked | 367 articles tracked |
 
 ## Key Questions & FAQ
 

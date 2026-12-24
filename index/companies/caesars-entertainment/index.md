@@ -4,18 +4,18 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/caesars-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/caesars-entertainment/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/caesars-entertainment/
-- **Indexed Coverage**: 366 articles (0.54% of 68,316-article corpus, 2014-07-18 to 2026-11-06)
+- **Indexed Coverage**: 367 articles (0.54% of 68,317-article corpus, 2014-07-18 to 2026-12-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.caesars.com, https://www.wikidata.org/wiki/Q1025461
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Caesars Entertainment is tracked by CryptoCasinoMedia as a US Casino & Sportsbook Operator. Across 68,316 indexed B2B articles (2014-07-18 to 2026-11-06), Caesars Entertainment appears in 366 unique releases (0.54% corpus coverage share), concentrated primarily in sportsbook (150), regulation (103), crypto-casinos (94) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -85.0% coverage volume.
+Caesars Entertainment is tracked by CryptoCasinoMedia as a US Casino & Sportsbook Operator. Across 68,317 indexed B2B articles (2014-07-18 to 2026-12-24), Caesars Entertainment appears in 367 unique releases (0.54% corpus coverage share), concentrated primarily in sportsbook (150), regulation (103), crypto-casinos (95) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -82.5% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Caesars Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 366 unique news articles and press releases mentioning Caesars Entertainment across its 68,316-article corpus (0.54% share), spanning 2014-07-18 through 2026-11-06.
-- **Which iGaming and crypto verticals are most associated with Caesars Entertainment?** Across indexed coverage, Caesars Entertainment (US Casino & Sportsbook Operator) appears most heavily in sportsbook (150), regulation (103), crypto-casinos (94).
-- **What is the latest indexed announcement involving Caesars Entertainment?** The most recent indexed release (2026-11-06) is "Wynn Q3 profit slides to $17.3m as Las Vegas hold and Macau weigh, UAE spending continues", available in HTML, structured data.json, and index.md formats.
+- **How frequently is Caesars Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 367 unique news articles and press releases mentioning Caesars Entertainment across its 68,317-article corpus (0.54% share), spanning 2014-07-18 through 2026-12-24.
+- **Which iGaming and crypto verticals are most associated with Caesars Entertainment?** Across indexed coverage, Caesars Entertainment (US Casino & Sportsbook Operator) appears most heavily in sportsbook (150), regulation (103), crypto-casinos (95).
+- **What is the latest indexed announcement involving Caesars Entertainment?** The most recent indexed release (2026-12-24) is "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
 - [U.S. iGaming Legislation Tracker (2026)](https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/)
@@ -24,16 +24,16 @@ Caesars Entertainment is tracked by CryptoCasinoMedia as a US Casino & Sportsboo
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 150 | 41.0% |
+| sportsbook | 150 | 40.9% |
 | regulation | 103 | 28.1% |
-| crypto-casinos | 94 | 25.7% |
+| crypto-casinos | 95 | 25.9% |
 | payments | 17 | 4.6% |
 | sweepstakes | 2 | 0.5% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 6 |
+| 2026-Q4 | 7 |
 | 2026-Q3 | 40 |
 | 2026-Q2 | 44 |
 | 2026-Q1 | 27 |
@@ -42,7 +42,8 @@ Caesars Entertainment is tracked by CryptoCasinoMedia as a US Casino & Sportsboo
 | 2025-Q2 | 14 |
 | 2025-Q1 | 9 |
 
-## Latest Indexed Releases (Top 20 of 366)
+## Latest Indexed Releases (Top 20 of 367)
+- [JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/) (2026-12-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/index.md)
 - [Wynn Q3 profit slides to $17.3m as Las Vegas hold and Macau weigh, UAE spending continues](https://cryptocasinomedia.com/press-releases/wynn-q3-profit-slides-to-173m-as-las-vegas-hold-and-macau-weigh-uae-spending-c-2026/) (2026-11-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wynn-q3-profit-slides-to-173m-as-las-vegas-hold-and-macau-weigh-uae-spending-c-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wynn-q3-profit-slides-to-173m-as-las-vegas-hold-and-macau-weigh-uae-spending-c-2026/index.md)
 - [Nevada: William Hill expands sportsbook empire in deal with Terrible’s casinos](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/) (2026-11-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/index.md)
 - [Caesars Q3: Las Vegas earnings slide while regional and digital units keep growing](https://cryptocasinomedia.com/press-releases/caesars-q3-las-vegas-earnings-slide-while-regional-and-digital-units-keep-grow-2026/) (2026-10-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/caesars-q3-las-vegas-earnings-slide-while-regional-and-digital-units-keep-grow-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/caesars-q3-las-vegas-earnings-slide-while-regional-and-digital-units-keep-grow-2026/index.md)
@@ -62,4 +63,3 @@ Caesars Entertainment is tracked by CryptoCasinoMedia as a US Casino & Sportsboo
 - [After 28 Years at Caesars, Dan Real Launches an App to Help Problem Gamblers](https://cryptocasinomedia.com/press-releases/after-28-years-at-caesars-dan-real-launches-an-app-to-help-problem-gamblers-2026/) (2026-08-21 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/after-28-years-at-caesars-dan-real-launches-an-app-to-help-problem-gamblers-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/after-28-years-at-caesars-dan-real-launches-an-app-to-help-problem-gamblers-2026/index.md)
 - [Caesars Virginia to host first World Series of Poker event in the state](https://cryptocasinomedia.com/press-releases/caesars-virginia-to-host-first-world-series-of-poker-event-in-the-state-2026/) (2026-08-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/caesars-virginia-to-host-first-world-series-of-poker-event-in-the-state-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/caesars-virginia-to-host-first-world-series-of-poker-event-in-the-state-2026/index.md)
 - [Caesars Filings Detail Long Bidding War Between Carl Icahn & Fertitta Entertainment](https://cryptocasinomedia.com/press-releases/caesars-filings-detail-long-bidding-war-between-carl-icahn-fertitta-entertainm-2026/) (2026-08-18 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/caesars-filings-detail-long-bidding-war-between-carl-icahn-fertitta-entertainm-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/caesars-filings-detail-long-bidding-war-between-carl-icahn-fertitta-entertainm-2026/index.md)
-- [Caesars proxy filing details months-long bidding war between Icahn, Fertitta](https://cryptocasinomedia.com/press-releases/caesars-proxy-filing-details-months-long-bidding-war-between-icahn-fertitta-2026/) (2026-08-14 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/caesars-proxy-filing-details-months-long-bidding-war-between-icahn-fertitta-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/caesars-proxy-filing-details-months-long-bidding-war-between-icahn-fertitta-2026/index.md)

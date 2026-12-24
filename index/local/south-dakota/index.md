@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal (Retail on Deadwood casino premises only; statewide mobile unauthorized under SDCL § 42-7B-68)
 - **Sweepstakes**: Available (Standard promotional rules under SDCL § 22-25-1)
 - **Regulator**: South Dakota Commission on Gaming (SDCG) (SDCL Chapter 42-7B; SDCL § 22-25-1 et seq.)
-- **Matched Press Releases in 68,316-Article Corpus**: 53
+- **Matched Press Releases in 68,317-Article Corpus**: 53
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/south-dakota/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/south-dakota/)
 

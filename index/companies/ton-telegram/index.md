@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ton-telegram/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ton-telegram/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ton-telegram/
-- **Indexed Coverage**: 93 articles (0.14% of 68,316-article corpus, 2018-02-21 to 2026-12-11)
+- **Indexed Coverage**: 93 articles (0.14% of 68,317-article corpus, 2018-02-21 to 2026-12-11)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ton.org, https://www.wikidata.org/wiki/Q55635293
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-TON / Telegram is tracked by CryptoCasinoMedia as a Telegram Mini-App Casino & TON Blockchain Ecosystem. Across 68,316 indexed B2B articles (2018-02-21 to 2026-12-11), TON / Telegram appears in 93 unique releases (0.14% corpus coverage share), concentrated primarily in payments (70), crypto-casinos (12), regulation (7) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
+TON / Telegram is tracked by CryptoCasinoMedia as a Telegram Mini-App Casino & TON Blockchain Ecosystem. Across 68,317 indexed B2B articles (2018-02-21 to 2026-12-11), TON / Telegram appears in 93 unique releases (0.14% corpus coverage share), concentrated primarily in payments (70), crypto-casinos (12), regulation (7) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is TON / Telegram covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 93 unique news articles and press releases mentioning TON / Telegram across its 68,316-article corpus (0.14% share), spanning 2018-02-21 through 2026-12-11.
+- **How frequently is TON / Telegram covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 93 unique news articles and press releases mentioning TON / Telegram across its 68,317-article corpus (0.14% share), spanning 2018-02-21 through 2026-12-11.
 - **Which iGaming and crypto verticals are most associated with TON / Telegram?** Across indexed coverage, TON / Telegram (Telegram Mini-App Casino & TON Blockchain Ecosystem) appears most heavily in payments (70), crypto-casinos (12), regulation (7).
 - **What is the latest indexed announcement involving TON / Telegram?** The most recent indexed release (2026-12-11) is "Maestro One Brings Cross-Chain Gasless USDC Trading to Telegram", available in HTML, structured data.json, and index.md formats.
 

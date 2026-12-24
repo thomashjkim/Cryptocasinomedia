@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/roobet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/roobet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/roobet/
-- **Indexed Coverage**: 11 articles (0.02% of 68,316-article corpus, 2020-05-21 to 2026-08-11)
+- **Indexed Coverage**: 11 articles (0.02% of 68,317-article corpus, 2020-05-21 to 2026-08-11)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://roobet.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Roobet is tracked by CryptoCasinoMedia as a Crypto Casino & Entertainment Platform. Across 68,316 indexed B2B articles (2020-05-21 to 2026-08-11), Roobet appears in 11 unique releases (0.02% corpus coverage share), concentrated primarily in payments (4), sportsbook (3), sweepstakes (2) and most frequently reported by CryptoPotato, Roobet, iGamingFuture. Recent momentum (2026-Q3 vs 2026-Q2): -66.7% coverage volume.
+Roobet is tracked by CryptoCasinoMedia as a Crypto Casino & Entertainment Platform. Across 68,317 indexed B2B articles (2020-05-21 to 2026-08-11), Roobet appears in 11 unique releases (0.02% corpus coverage share), concentrated primarily in payments (4), sportsbook (3), sweepstakes (2) and most frequently reported by CryptoPotato, Roobet, iGamingFuture. Recent momentum (2026-Q3 vs 2026-Q2): -66.7% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Roobet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Roobet across its 68,316-article corpus (0.02% share), spanning 2020-05-21 through 2026-08-11.
+- **How frequently is Roobet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Roobet across its 68,317-article corpus (0.02% share), spanning 2020-05-21 through 2026-08-11.
 - **Which iGaming and crypto verticals are most associated with Roobet?** Across indexed coverage, Roobet (Crypto Casino & Entertainment Platform) appears most heavily in payments (4), sportsbook (3), sweepstakes (2).
 - **What is the latest indexed announcement involving Roobet?** The most recent indexed release (2026-08-11) is "Roobet Becomes First Major Crypto Casino to Integrate Native Prediction Market for Politics and Pop Culture Events", available in HTML, structured data.json, and index.md formats.
 

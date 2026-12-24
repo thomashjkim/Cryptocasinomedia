@@ -3,8 +3,8 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/data.json
 - **Category**: U.S. Regulation & Policy
-- **Last Updated**: 2026-12-24T16:13:15Z
-- **Tracked Corpus Releases**: 3,205 (out of 68,316 indexed articles)
+- **Last Updated**: 2026-12-24T19:46:46Z
+- **Tracked Corpus Releases**: 3,205 (out of 68,317 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
 Only seven U.S. states currently operate fully regulated real-money online casinos (NJ, PA, MI, WV, CT, DE, RI), while major states including New York, Illinois, Maryland, Indiana, and Ohio debate 2026 iGaming expansion bills to capture tax revenue and counter offshore and sweepstakes competition. This live tracker pairs 51-jurisdiction regulatory status with daily legislative wire coverage.

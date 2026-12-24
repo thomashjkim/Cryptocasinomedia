@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/polymarket/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/polymarket/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/polymarket/
-- **Indexed Coverage**: 508 articles (0.74% of 68,316-article corpus, 2021-09-14 to 2026-12-20)
+- **Indexed Coverage**: 508 articles (0.74% of 68,317-article corpus, 2021-09-14 to 2026-12-20)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://polymarket.com, https://www.wikidata.org/wiki/Q113514756
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Polymarket is tracked by CryptoCasinoMedia as a Crypto Prediction Market. Across 68,316 indexed B2B articles (2021-09-14 to 2026-12-20), Polymarket appears in 508 unique releases (0.74% corpus coverage share), concentrated primarily in sportsbook (340), regulation (84), payments (47) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.0% coverage volume.
+Polymarket is tracked by CryptoCasinoMedia as a Crypto Prediction Market. Across 68,317 indexed B2B articles (2021-09-14 to 2026-12-20), Polymarket appears in 508 unique releases (0.74% corpus coverage share), concentrated primarily in sportsbook (340), regulation (84), payments (47) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Polymarket covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 508 unique news articles and press releases mentioning Polymarket across its 68,316-article corpus (0.74% share), spanning 2021-09-14 through 2026-12-20.
+- **How frequently is Polymarket covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 508 unique news articles and press releases mentioning Polymarket across its 68,317-article corpus (0.74% share), spanning 2021-09-14 through 2026-12-20.
 - **Which iGaming and crypto verticals are most associated with Polymarket?** Across indexed coverage, Polymarket (Crypto Prediction Market) appears most heavily in sportsbook (340), regulation (84), payments (47).
 - **What is the latest indexed announcement involving Polymarket?** The most recent indexed release (2026-12-20) is "US soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster", available in HTML, structured data.json, and index.md formats.
 

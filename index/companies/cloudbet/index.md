@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/cloudbet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cloudbet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/cloudbet/
-- **Indexed Coverage**: 5 articles (0.01% of 68,316-article corpus, 2020-05-28 to 2026-11-04)
+- **Indexed Coverage**: 5 articles (0.01% of 68,317-article corpus, 2020-05-28 to 2026-11-04)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.cloudbet.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Cloudbet is tracked by CryptoCasinoMedia as a Bitcoin & Crypto Sportsbook Operator. Across 68,316 indexed B2B articles (2020-05-28 to 2026-11-04), Cloudbet appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (4), payments (1) and most frequently reported by Gambling Insider, PR Newswire / Cloudbet Corporate Media, CryptoPotato. Recent momentum (2026-Q4 vs 2025-Q2): +0.0% coverage volume.
+Cloudbet is tracked by CryptoCasinoMedia as a Bitcoin & Crypto Sportsbook Operator. Across 68,317 indexed B2B articles (2020-05-28 to 2026-11-04), Cloudbet appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (4), payments (1) and most frequently reported by Gambling Insider, PR Newswire / Cloudbet Corporate Media, CryptoPotato. Recent momentum (2026-Q4 vs 2025-Q2): +0.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Cloudbet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Cloudbet across its 68,316-article corpus (0.01% share), spanning 2020-05-28 through 2026-11-04.
+- **How frequently is Cloudbet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Cloudbet across its 68,317-article corpus (0.01% share), spanning 2020-05-28 through 2026-11-04.
 - **Which iGaming and crypto verticals are most associated with Cloudbet?** Across indexed coverage, Cloudbet (Bitcoin & Crypto Sportsbook Operator) appears most heavily in sportsbook (4), payments (1).
 - **What is the latest indexed announcement involving Cloudbet?** The most recent indexed release (2026-11-04) is "Cloudbet Expands Institutional Crypto Sportsbook Cashier with Zero-Slippage Stablecoin Rails and Automated High-Roller Settlements", available in HTML, structured data.json, and index.md formats.
 

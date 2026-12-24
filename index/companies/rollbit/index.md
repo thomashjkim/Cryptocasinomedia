@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/rollbit/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/rollbit/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/rollbit/
-- **Indexed Coverage**: 7 articles (0.01% of 68,316-article corpus, 2022-09-21 to 2026-11-02)
+- **Indexed Coverage**: 7 articles (0.01% of 68,317-article corpus, 2022-09-21 to 2026-11-02)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://rollbit.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Rollbit is tracked by CryptoCasinoMedia as a Crypto Casino & Futures Platform. Across 68,316 indexed B2B articles (2022-09-21 to 2026-11-02), Rollbit appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (3), payments (2), sportsbook (2) and most frequently reported by Rollbit, CasinoBeats, GlobeNewswire / Rollbit Newsroom. Recent momentum (2026-Q4 vs 2026-Q2): -50.0% coverage volume.
+Rollbit is tracked by CryptoCasinoMedia as a Crypto Casino & Futures Platform. Across 68,317 indexed B2B articles (2022-09-21 to 2026-11-02), Rollbit appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (3), payments (2), sportsbook (2) and most frequently reported by Rollbit, CasinoBeats, GlobeNewswire / Rollbit Newsroom. Recent momentum (2026-Q4 vs 2026-Q2): -50.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Rollbit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Rollbit across its 68,316-article corpus (0.01% share), spanning 2022-09-21 through 2026-11-02.
+- **How frequently is Rollbit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Rollbit across its 68,317-article corpus (0.01% share), spanning 2022-09-21 through 2026-11-02.
 - **Which iGaming and crypto verticals are most associated with Rollbit?** Across indexed coverage, Rollbit (Crypto Casino & Futures Platform) appears most heavily in crypto-casinos (3), payments (2), sportsbook (2).
 - **What is the latest indexed announcement involving Rollbit?** The most recent indexed release (2026-11-02) is "Rollbit Deploys Solana-Based App-Chain to Scale High-Frequency Web3 Casino Operations", available in HTML, structured data.json, and index.md formats.
 

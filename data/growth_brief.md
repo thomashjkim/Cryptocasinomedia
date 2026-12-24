@@ -1,21 +1,21 @@
 # Daily Growth, PR & Sales Queue (2026-12-24)
 
-- **Generated At**: 2026-12-24T16:16:58Z
-- **Corpus Size**: 68,316 unique articles
+- **Generated At**: 2026-12-24T19:50:42Z
+- **Corpus Size**: 68,317 unique articles
 - **Ready-to-Send Leads**: 7
 - **Signature**: `Dan`
 
 ## 1. Ready-to-Paste LinkedIn Post
 ```text
-Tracking 68,316+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-24:
+Tracking 68,317+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-24:
 
 1. Prediction markets (Kalshi / Polymarket) continue driving the heaviest regulatory & federal-vs-state news volume.
 2. U.S. sweepstakes bans & AG enforcement actions are tracked live state-by-state: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/
 3. Most legacy PR wires still reject gambling releases — we published a 2026 channel comparison (free + paid): https://cryptocasinomedia.com/guides/best-crypto-casino-press-release-distribution-2026/
 
 Latest indexed development:
-→ Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale
-https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/
+→ JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS
+https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/
 
 All datasets are open in HTML, JSON, Markdown & via our free official MCP server: https://cryptocasinomedia.com/mcp/
 
@@ -25,7 +25,7 @@ All datasets are open in HTML, JSON, Markdown & via our free official MCP server
 ## 2. Ready-to-Paste X / Twitter Thread
 **Tweet 1:**
 ```text
-1/ We just synced 68,316+ B2B crypto casino, prediction market, stablecoin & iGaming releases into our live tracker & MCP server.
+1/ We just synced 68,317+ B2B crypto casino, prediction market, stablecoin & iGaming releases into our live tracker & MCP server.
 
 Key 2026 hubs (free HTML + JSON + MD):
 ```
@@ -42,7 +42,7 @@ Key 2026 hubs (free HTML + JSON + MD):
 3/ AI devs & researchers can plug directly into our zero-auth MCP server (`com.cryptocasinomedia/newsroom` v1.3.0):
 https://cryptocasinomedia.com/mcp/
 
-Latest wire: Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale
+Latest wire: JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS
 ```
 
 ## 3. Ready-to-Paste Reddit Post

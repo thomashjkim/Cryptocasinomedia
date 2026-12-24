@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/hard-rock-bet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/hard-rock-bet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/hard-rock-bet/
-- **Indexed Coverage**: 60 articles (0.09% of 68,316-article corpus, 2023-01-04 to 2026-12-15)
+- **Indexed Coverage**: 60 articles (0.09% of 68,317-article corpus, 2023-01-04 to 2026-12-15)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.hardrock.bet, https://www.wikidata.org/wiki/Q123338983
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Hard Rock Bet is tracked by CryptoCasinoMedia as a US Sportsbook, Casino & Hospitality Brand. Across 68,316 indexed B2B articles (2023-01-04 to 2026-12-15), Hard Rock Bet appears in 60 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (28), crypto-casinos (19), regulation (10) and most frequently reported by CasinoBeats, Gambling Insider, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +150.0% coverage volume.
+Hard Rock Bet is tracked by CryptoCasinoMedia as a US Sportsbook, Casino & Hospitality Brand. Across 68,317 indexed B2B articles (2023-01-04 to 2026-12-15), Hard Rock Bet appears in 60 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (28), crypto-casinos (19), regulation (10) and most frequently reported by CasinoBeats, Gambling Insider, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +150.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Hard Rock Bet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning Hard Rock Bet across its 68,316-article corpus (0.09% share), spanning 2023-01-04 through 2026-12-15.
+- **How frequently is Hard Rock Bet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning Hard Rock Bet across its 68,317-article corpus (0.09% share), spanning 2023-01-04 through 2026-12-15.
 - **Which iGaming and crypto verticals are most associated with Hard Rock Bet?** Across indexed coverage, Hard Rock Bet (US Sportsbook, Casino & Hospitality Brand) appears most heavily in sportsbook (28), crypto-casinos (19), regulation (10).
 - **What is the latest indexed announcement involving Hard Rock Bet?** The most recent indexed release (2026-12-15) is "Florida: Man faces dozens of charges in $71K debit card fraud case at Seminole Hard Rock casino", available in HTML, structured data.json, and index.md formats.
 

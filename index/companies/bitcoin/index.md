@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bitcoin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bitcoin/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bitcoin/
-- **Indexed Coverage**: 10,503 articles (15.37% of 68,316-article corpus, 2014-06-11 to 2026-12-22)
+- **Indexed Coverage**: 10,503 articles (15.37% of 68,317-article corpus, 2014-06-11 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://bitcoin.org, https://www.wikidata.org/wiki/Q131723
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Bitcoin (BTC) is tracked by CryptoCasinoMedia as a Primary Crypto Casino Settlement Asset. Across 68,316 indexed B2B articles (2014-06-11 to 2026-12-22), Bitcoin (BTC) appears in 10,503 unique releases (15.37% corpus coverage share), concentrated primarily in payments (8,952), sportsbook (1,522), crypto-casinos (18) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -8.9% coverage volume.
+Bitcoin (BTC) is tracked by CryptoCasinoMedia as a Primary Crypto Casino Settlement Asset. Across 68,317 indexed B2B articles (2014-06-11 to 2026-12-22), Bitcoin (BTC) appears in 10,503 unique releases (15.37% corpus coverage share), concentrated primarily in payments (8,952), sportsbook (1,522), crypto-casinos (18) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -8.9% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Bitcoin (BTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 10,503 unique news articles and press releases mentioning Bitcoin (BTC) across its 68,316-article corpus (15.37% share), spanning 2014-06-11 through 2026-12-22.
+- **How frequently is Bitcoin (BTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 10,503 unique news articles and press releases mentioning Bitcoin (BTC) across its 68,317-article corpus (15.37% share), spanning 2014-06-11 through 2026-12-22.
 - **Which iGaming and crypto verticals are most associated with Bitcoin (BTC)?** Across indexed coverage, Bitcoin (BTC) (Primary Crypto Casino Settlement Asset) appears most heavily in payments (8,952), sportsbook (1,522), crypto-casinos (18).
 - **What is the latest indexed announcement involving Bitcoin (BTC)?** The most recent indexed release (2026-12-22) is "Bitcoin’s lending market faces a $319 million liquidation cliff", available in HTML, structured data.json, and index.md formats.
 

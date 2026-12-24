@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/solana/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/solana/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/solana/
-- **Indexed Coverage**: 847 articles (1.24% of 68,316-article corpus, 2020-04-10 to 2026-12-21)
+- **Indexed Coverage**: 847 articles (1.24% of 68,317-article corpus, 2020-04-10 to 2026-12-21)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://solana.com, https://www.wikidata.org/wiki/Q106957364
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Solana (SOL) is tracked by CryptoCasinoMedia as a High-Throughput Crypto Payment Network. Across 68,316 indexed B2B articles (2020-04-10 to 2026-12-21), Solana (SOL) appears in 847 unique releases (1.24% corpus coverage share), concentrated primarily in payments (734), sportsbook (106), crypto-casinos (7) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -18.6% coverage volume.
+Solana (SOL) is tracked by CryptoCasinoMedia as a High-Throughput Crypto Payment Network. Across 68,317 indexed B2B articles (2020-04-10 to 2026-12-21), Solana (SOL) appears in 847 unique releases (1.24% corpus coverage share), concentrated primarily in payments (734), sportsbook (106), crypto-casinos (7) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -18.6% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 847 unique news articles and press releases mentioning Solana (SOL) across its 68,316-article corpus (1.24% share), spanning 2020-04-10 through 2026-12-21.
+- **How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 847 unique news articles and press releases mentioning Solana (SOL) across its 68,317-article corpus (1.24% share), spanning 2020-04-10 through 2026-12-21.
 - **Which iGaming and crypto verticals are most associated with Solana (SOL)?** Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (734), sportsbook (106), crypto-casinos (7).
 - **What is the latest indexed announcement involving Solana (SOL)?** The most recent indexed release (2026-12-21) is "Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange", available in HTML, structured data.json, and index.md formats.
 

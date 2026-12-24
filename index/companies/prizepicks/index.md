@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/prizepicks/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/prizepicks/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/prizepicks/
-- **Indexed Coverage**: 41 articles (0.06% of 68,316-article corpus, 2025-02-03 to 2026-11-23)
+- **Indexed Coverage**: 41 articles (0.06% of 68,317-article corpus, 2025-02-03 to 2026-11-23)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.prizepicks.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-PrizePicks is tracked by CryptoCasinoMedia as a Daily Fantasy Sports & Pick'em Operator. Across 68,316 indexed B2B articles (2025-02-03 to 2026-11-23), PrizePicks appears in 41 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (34), crypto-casinos (4), regulation (3) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +25.0% coverage volume.
+PrizePicks is tracked by CryptoCasinoMedia as a Daily Fantasy Sports & Pick'em Operator. Across 68,317 indexed B2B articles (2025-02-03 to 2026-11-23), PrizePicks appears in 41 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (34), crypto-casinos (4), regulation (3) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +25.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is PrizePicks covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 41 unique news articles and press releases mentioning PrizePicks across its 68,316-article corpus (0.06% share), spanning 2025-02-03 through 2026-11-23.
+- **How frequently is PrizePicks covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 41 unique news articles and press releases mentioning PrizePicks across its 68,317-article corpus (0.06% share), spanning 2025-02-03 through 2026-11-23.
 - **Which iGaming and crypto verticals are most associated with PrizePicks?** Across indexed coverage, PrizePicks (Daily Fantasy Sports & Pick'em Operator) appears most heavily in sportsbook (34), crypto-casinos (4), regulation (3).
 - **What is the latest indexed announcement involving PrizePicks?** The most recent indexed release (2026-11-23) is "Allwyn’s 19% Q3 revenue rise leans on PrizePicks as margin slips to 32.5%", available in HTML, structured data.json, and index.md formats.
 

@@ -69,15 +69,15 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 [View Distribution Plans](https://cryptocasinomedia.com/submit/)
 
 <!-- SYNERGY_LOCAL_START -->
-## 51-Jurisdiction Wire & Regulatory Synergy (68,316 Articles Indexed)
-- **Matched Regional Press Releases**: 9,304 unique articles mapped across US state regulatory hubs (wire datelines filtered).
+## 51-Jurisdiction Wire & Regulatory Synergy (68,317 Articles Indexed)
+- **Matched Regional Press Releases**: 9,305 unique articles mapped across US state regulatory hubs (wire datelines filtered).
 - **REST API v1**: `GET https://cryptocasinomedia.com/api/v1/local/` · `GET https://cryptocasinomedia.com/api/v1/local/{state}/`
 - **NLWeb Q&A**: `GET https://cryptocasinomedia.com/api/ask/?query=is+sweepstakes+legal+in+California`
 - **MCP Tool**: `get_local_market_intelligence` on `https://cryptocasinomedia.com/api/mcp/`
 
 | State | Code | Matched Articles | Online Casino | Sweepstakes | JSON | Markdown |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Nevada](https://cryptocasinomedia.com/local/nevada/) | NV | 1302 | Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital) | Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425) | [data.json](https://cryptocasinomedia.com/local/nevada/data.json) | [index.md](https://cryptocasinomedia.com/local/nevada/index.md) |
+| [Nevada](https://cryptocasinomedia.com/local/nevada/) | NV | 1303 | Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital) | Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425) | [data.json](https://cryptocasinomedia.com/local/nevada/data.json) | [index.md](https://cryptocasinomedia.com/local/nevada/index.md) |
 | [New Jersey](https://cryptocasinomedia.com/local/new-jersey/) | NJ | 1033 | Legal & Regulated (Comprehensive real-money iGaming under N.J.S.A. 5:12-1 et seq.) | Restricted / High Scrutiny (DGE regulatory oversight; licensed real-money operators compete directly) | [data.json](https://cryptocasinomedia.com/local/new-jersey/data.json) | [index.md](https://cryptocasinomedia.com/local/new-jersey/index.md) |
 | [New York](https://cryptocasinomedia.com/local/new-york/) | NY | 950 | Unauthorized / Prohibited under state law | Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited) | [data.json](https://cryptocasinomedia.com/local/new-york/data.json) | [index.md](https://cryptocasinomedia.com/local/new-york/index.md) |
 | [California](https://cryptocasinomedia.com/local/california/) | CA | 901 | Unauthorized / Illegal (Cal. Penal Code § 337a) | Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o) | [data.json](https://cryptocasinomedia.com/local/california/data.json) | [index.md](https://cryptocasinomedia.com/local/california/index.md) |

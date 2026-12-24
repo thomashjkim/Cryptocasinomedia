@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/evolution/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/evolution/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/evolution/
-- **Indexed Coverage**: 201 articles (0.29% of 68,316-article corpus, 2014-02-10 to 2026-12-11)
+- **Indexed Coverage**: 201 articles (0.29% of 68,317-article corpus, 2014-02-10 to 2026-12-11)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.evolution.com, https://www.wikidata.org/wiki/Q28740748
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Evolution is tracked by CryptoCasinoMedia as a Live Casino & iGaming B2B Supplier. Across 68,316 indexed B2B articles (2014-02-10 to 2026-12-11), Evolution appears in 201 unique releases (0.29% corpus coverage share), concentrated primarily in crypto-casinos (74), regulation (66), sportsbook (47) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -70.8% coverage volume.
+Evolution is tracked by CryptoCasinoMedia as a Live Casino & iGaming B2B Supplier. Across 68,317 indexed B2B articles (2014-02-10 to 2026-12-11), Evolution appears in 201 unique releases (0.29% corpus coverage share), concentrated primarily in crypto-casinos (74), regulation (66), sportsbook (47) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -70.8% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Evolution covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning Evolution across its 68,316-article corpus (0.29% share), spanning 2014-02-10 through 2026-12-11.
+- **How frequently is Evolution covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning Evolution across its 68,317-article corpus (0.29% share), spanning 2014-02-10 through 2026-12-11.
 - **Which iGaming and crypto verticals are most associated with Evolution?** Across indexed coverage, Evolution (Live Casino & iGaming B2B Supplier) appears most heavily in crypto-casinos (74), regulation (66), sportsbook (47).
 - **What is the latest indexed announcement involving Evolution?** The most recent indexed release (2026-12-11) is "Focus on IGT: IGT ADVANTAGE X sets a new and improved trend in casino management systems", available in HTML, structured data.json, and index.md formats.
 

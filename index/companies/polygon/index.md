@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/polygon/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/polygon/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/polygon/
-- **Indexed Coverage**: 165 articles (0.24% of 68,316-article corpus, 2019-04-08 to 2026-11-24)
+- **Indexed Coverage**: 165 articles (0.24% of 68,317-article corpus, 2019-04-08 to 2026-11-24)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://polygon.technology, https://www.wikidata.org/wiki/Q107002906
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Polygon (POL) is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Scaling & Prediction Market Rail. Across 68,316 indexed B2B articles (2019-04-08 to 2026-11-24), Polygon (POL) appears in 165 unique releases (0.24% corpus coverage share), concentrated primarily in payments (135), crypto-casinos (15), sportsbook (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
+Polygon (POL) is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Scaling & Prediction Market Rail. Across 68,317 indexed B2B articles (2019-04-08 to 2026-11-24), Polygon (POL) appears in 165 unique releases (0.24% corpus coverage share), concentrated primarily in payments (135), crypto-casinos (15), sportsbook (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Polygon (POL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 165 unique news articles and press releases mentioning Polygon (POL) across its 68,316-article corpus (0.24% share), spanning 2019-04-08 through 2026-11-24.
+- **How frequently is Polygon (POL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 165 unique news articles and press releases mentioning Polygon (POL) across its 68,317-article corpus (0.24% share), spanning 2019-04-08 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Polygon (POL)?** Across indexed coverage, Polygon (POL) (Ethereum Layer-2 Scaling & Prediction Market Rail) appears most heavily in payments (135), crypto-casinos (15), sportsbook (13).
 - **What is the latest indexed announcement involving Polygon (POL)?** The most recent indexed release (2026-11-24) is "XRP, Cardano, Polygon Face Brutal Snub as Crypto Executive Exposes Why He’s Avoiding These Altcoins in 2026", available in HTML, structured data.json, and index.md formats.
 

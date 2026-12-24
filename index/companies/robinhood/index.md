@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/robinhood/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/robinhood/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/robinhood/
-- **Indexed Coverage**: 199 articles (0.29% of 68,316-article corpus, 2018-02-23 to 2026-12-09)
+- **Indexed Coverage**: 199 articles (0.29% of 68,317-article corpus, 2018-02-23 to 2026-12-09)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://robinhood.com, https://www.wikidata.org/wiki/Q19867166
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Robinhood is tracked by CryptoCasinoMedia as a Retail Brokerage, Crypto & Event Contracts. Across 68,316 indexed B2B articles (2018-02-23 to 2026-12-09), Robinhood appears in 199 unique releases (0.29% corpus coverage share), concentrated primarily in payments (103), sportsbook (69), regulation (14) and most frequently reported by CryptoPotato, CryptoSlate, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -42.9% coverage volume.
+Robinhood is tracked by CryptoCasinoMedia as a Retail Brokerage, Crypto & Event Contracts. Across 68,317 indexed B2B articles (2018-02-23 to 2026-12-09), Robinhood appears in 199 unique releases (0.29% corpus coverage share), concentrated primarily in payments (103), sportsbook (69), regulation (14) and most frequently reported by CryptoPotato, CryptoSlate, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -42.9% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Robinhood covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 199 unique news articles and press releases mentioning Robinhood across its 68,316-article corpus (0.29% share), spanning 2018-02-23 through 2026-12-09.
+- **How frequently is Robinhood covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 199 unique news articles and press releases mentioning Robinhood across its 68,317-article corpus (0.29% share), spanning 2018-02-23 through 2026-12-09.
 - **Which iGaming and crypto verticals are most associated with Robinhood?** Across indexed coverage, Robinhood (Retail Brokerage, Crypto & Event Contracts) appears most heavily in payments (103), sportsbook (69), regulation (14).
 - **What is the latest indexed announcement involving Robinhood?** The most recent indexed release (2026-12-09) is "Why checking an AI agent’s trade is easier than judging its hotel pick", available in HTML, structured data.json, and index.md formats.
 
