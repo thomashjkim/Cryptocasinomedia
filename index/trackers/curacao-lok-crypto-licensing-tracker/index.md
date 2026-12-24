@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/curacao-lok-crypto-licensing-tracker/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/curacao-lok-crypto-licensing-tracker/data.json
 - **Category**: Global Licensing & Compliance
-- **Last Updated**: 2026-12-24T19:46:46Z
+- **Last Updated**: 2026-12-24T19:47:17Z
 - **Tracked Corpus Releases**: 181 (out of 68,317 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
