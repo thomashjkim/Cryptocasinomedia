@@ -1,26 +1,16 @@
-# iGaming & Crypto Casino M&A, Funding & Partnerships Index (2026) — CryptoCasinoMedia
+# iGaming & Crypto Casino M&A & Funding Index (2026)
 
-- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.csv
+- **Sample Size**: 68,317 indexed B2B articles (updated 2026-12-25T16:03:14Z)
 
-> Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 68,317 indexed articles.
-
-DATASET 08 · CORPORATE DEAL FLOW
-
-## iGaming & Crypto Casino M&A & Funding Index (2026)
-
-Commercial announcement frequency across M&A, venture funding, earnings, IPOs, and B2B partnerships in 68,317 indexed articles.
-
-[JSON (data.json)](https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/igaming-ma-funding/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.csv)
-
-| Deal / Corporate Event Category | Article Mentions | Corpus Share (%) |
+| Deal Category | Mentions | Share (%) |
 | --- | --- | --- |
-| B2B Partnerships & Content Integrations | 6,958 | 10.18% |
-| Financial Results / Quarterly Earnings | 3,955 | 5.79% |
-| Acquisitions & Mergers (M&A) | 1,500 | 2.2% |
-| Sponsorships & Brand Deals | 1,107 | 1.62% |
+| B2B Partnerships & Content Integrations | 6958 | 10.18% |
+| Financial Results / Quarterly Earnings | 3955 | 5.79% |
+| Acquisitions & Mergers (M&A) | 1500 | 2.2% |
+| Sponsorships & Brand Deals | 1107 | 1.62% |
 | IPOs, Listings & Debt Refinancing | 977 | 1.43% |
 | Funding Rounds & Venture Capital | 380 | 0.56% |
 | Market Entry & Licensing Approvals | 334 | 0.49% |
