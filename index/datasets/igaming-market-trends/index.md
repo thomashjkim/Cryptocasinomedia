@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-market-trends/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv
-- **Sample Size**: 68,317 unique B2B articles (updated 2026-12-25T19:36:10Z)
+- **Sample Size**: 68,317 unique B2B articles (updated 2026-12-25T19:40:57Z)
 
 ## Last 12 Months by Vertical
 | Month | Total | Sportsbook | Crypto Casinos | Regulation | Payments | Sweepstakes |
