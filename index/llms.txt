@@ -419,7 +419,7 @@ CryptoCasinoMedia currently indexes **68,317 total articles** (355 active editor
 - Root Markdown Index: https://cryptocasinomedia.com/index.md
 - Complete JSON Sitemap (69769 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
 - Complete Markdown Sitemap (69769 pages): https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml
-- Complete Sitemap Index (146 child sitemaps including 136 split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
+- Complete Sitemap Index (145 child sitemaps including 136 split archive sitemaps): https://cryptocasinomedia.com/sitemap.xml
 - JSON Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
 - Markdown Pattern: Append `index.md` or `.md` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/index.md` or `https://cryptocasinomedia.com/press-releases/<slug>.md`)
 - Remote Streamable HTTP MCP Server: https://cryptocasinomedia.com/api/mcp/ (`com.cryptocasinomedia/newsroom`)
