@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/global-licensing-index/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/global-licensing-index/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/global-licensing-index/data.csv
-- **Sample Size**: 68,317 indexed B2B articles (updated 2026-12-27T19:27:52Z)
+- **Sample Size**: 68,317 indexed B2B articles (updated 2026-12-27T20:00:32Z)
 
 | Jurisdiction | Tier | Mentions | Share (%) |
 | --- | --- | --- | --- |
