@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "x402-discovery-1.0",
+  "provider": {
+    "name": "CryptoCasinoMedia",
+    "website": "https://cryptocasinomedia.com",
+    "mcpRegistry": "com.cryptocasinomedia/newsroom",
+    "mcpVersion": "1.3.0",
+    "contact": "cryptocasinomedia@gmail.com"
+  },
+  "status": "free-tier-live-paid-tiers-spec",
+  "protocolCompatibility": [
+    "x402 (HTTP 402 Payment Required)",
+    "x402-mcp",
+    "AWS Bedrock AgentCore Payments (USD Marketplace pass-through)",
+    "Coinbase Agentic Market / PayAPI Market catalog"
+  ],
+  "freeZeroAuthEndpoints": [
+    {
+      "path": "/api/mcp/",
+      "method": "POST",
+      "description": "Streamable HTTP MCP server (10 tools covering 73,320+ indexed articles, 101 companies, 51 U.S. jurisdictions, 9 benchmark datasets).",
+      "priceUsd": 0,
+      "auth": "none"
+    },
+    {
+      "path": "/api/ask/",
+      "method": "GET",
+      "description": "Zero-auth NLWeb natural-language Q&A returning grounded Schema.org Answer payloads and citations.",
+      "priceUsd": 0,
+      "auth": "none"
+    },
+    {
+      "path": "/data/moltbook-brief.json",
+      "method": "GET",
+      "description": "Daily structured briefing for autonomous agent communities (Moltbook, OpenClaw).",
+      "priceUsd": 0,
+      "auth": "none"
+    },
+    {
+      "path": "/data/knowledge-graph.json",
+      "method": "GET",
+      "description": "Public entity graph (101 entities, 51 U.S. states, benchmark datasets, guides).",
+      "priceUsd": 0,
+      "auth": "none"
+    }
+  ],
+  "plannedPaidTiers": [
+    {
+      "id": "x402-deep-intel",
+      "model": "pay-per-call",
+      "settlement": ["Base (USDC)", "Solana (USDC)", "AWS AgentCore Payments (USD)"],
+      "indicativePriceUsd": 0.01,
+      "unit": "request",
+      "scope": "High-volume bulk queries across M&A deals, regulatory enforcement fines, executive movements, 13-year Pulse Index, and entity co-occurrence matrices."
+    },
+    {
+      "id": "b2b-webhook-oracle",
+      "model": "subscription",
+      "indicativePriceUsd": 99,
+      "unit": "month",
+      "scope": "Real-time webhook alerts on U.S. 51-state gambling law changes, sweepstakes enforcement actions, and Kalshi/Polymarket litigation updates + SLA."
+    },
+    {
+      "id": "agent-pr-fasttrack",
+      "model": "pay-per-release",
+      "indicativePriceUsd": 199,
+      "unit": "press_release",
+      "scope": "Priority editorial verification, permanent HTML/JSON/MD canonical publishing, IndexNow dispatch, and Moltbook/MCP distribution."
+    }
+  ],
+  "marketplaces": {
+    "officialMcpRegistry": "https://registry.modelcontextprotocol.io/?q=cryptocasino",
+    "clawhubSkill": "https://cryptocasinomedia.com/skills/ccm-igaming-intel/SKILL.md",
+    "agenticMarket": "https://agentic.market/mcp",
+    "payApiMarket": "https://payapi.market"
+  }
+}
