@@ -1,7 +1,9 @@
 # CryptoCasinoMedia Living Brain | Autonomous Agent Status
 
-- **Publisher**: CryptoCasinoMedia
-- **Canonical URL**: https://cryptocasinomedia.com/brain/
+- **Status**: HEALTHY
+- **Last Cycle**: 2026-12-28T14:33:44Z
+- **Total Indexed Corpus**: 68,319 articles
+- **Articles (Last 7 Days)**: 46
 - **JSON Endpoint**: https://cryptocasinomedia.com/brain/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/brain/index.md
 
@@ -26,19 +28,19 @@ HEALTHY
 
 | Agent Step | Status | Duration | Summary |
 | --- | --- | --- | --- |
-| Analyst: Trackers | PASS | 6.5s | - /trackers/igaming-ma-funding-tracker-2026/ (2,153 matched releases, latest: 2026-12-21) |
-| Analyst: Companies | PASS | 35.9s | Top 5 entities: Bitcoin (BTC) (10,503), Ethereum (ETH) (3,024), Ripple (XRP) (2,539), Binance (1,505 |
-| Analyst: Local 51-State | PASS | 148.7s | SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51 |
-| Analyst: Comparisons | PASS | 0.0s | SUCCESS: Generated /compare/ hub + 20 comparison pages (HTML, data.json, index.md). |
-| Analyst: Datasets | PASS | 74.5s | SUCCESS: Added /datasets/ link to Footer 'Sections' on 0 existing static HTML pages. |
-| Analyst: Agent Feeds | PASS | 2.4s | SUCCESS: Generated /feed.json (100 items), /data/latest.jsonl (1000 lines), /data/knowledge-graph.js |
-| MCP & SSOT Sync | PASS | 0.0s | Synced 68,317+ across: already up-to-date |
-| MCP Docs (/mcp/) | PASS | 2.2s | SUCCESS: Generated /mcp/ Quickstart page (HTML, data.json, index.md) with 10 tools. |
+| Analyst: Trackers | PASS | 8.0s | - /trackers/igaming-ma-funding-tracker-2026/ (2,153 matched releases, latest: 2026-12-21) |
+| Analyst: Companies | PASS | 39.5s | Top 5 entities: Bitcoin (BTC) (10,503), Ethereum (ETH) (3,024), Ripple (XRP) (2,539), Binance (1,505 |
+| Analyst: Local 51-State | PASS | 173.9s | SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51  |
+| Analyst: Comparisons | PASS | 0.1s | SUCCESS: Generated /compare/ hub + 20 comparison pages (HTML, data.json, index.md). |
+| Analyst: Datasets | PASS | 86.3s | SUCCESS: Added /datasets/ link to Footer 'Sections' on 0 existing static HTML pages. |
+| Analyst: Agent Feeds | PASS | 3.1s | SUCCESS: Generated /feed.json (100 items), /data/latest.jsonl (1000 lines), /data/knowledge-graph.js |
+| MCP & SSOT Sync | PASS | 0.0s | Synced 68,319+ across: api/mcp.js, index/.well-known/mcp/server-card.json, index/.well-known/ai-cata |
+| MCP Docs (/mcp/) | PASS | 2.9s | SUCCESS: Generated /mcp/ Quickstart page (HTML, data.json, index.md) with 10 tools. |
 | Agent Broadcast (MCP/NLWeb/WebSub) | PASS | 6.7s | SUCCESS: Agent Broadcast completed — MCP=PASS (tools=10), NLWeb=PASS, Registry=1.3.0, WebSub={'https |
-| Growth & Sales Agent | PASS | 2.4s | SUCCESS: Growth Agent generated 7 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work |
-| Sitemap & llms.txt | PASS | 4.0s | SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (162011 |
-| Auditor: CI Health Check | PASS | 0.3s | ALL CHECKS PASSED. |
-| Distribution (Clean IndexNow) | PASS | 0.5s | HTTP 200 — submitted 17 clean HTML URLs |
+| Growth & Sales Agent | PASS | 3.1s | SUCCESS: Growth Agent generated 7 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work |
+| Sitemap & llms.txt | PASS | 4.8s | SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (162796 |
+| Auditor: CI Health Check | PASS | 0.4s | ALL CHECKS PASSED. |
+| Distribution (Clean IndexNow) | PASS | 0.6s | HTTP 200 — submitted 17 clean HTML URLs |
 
 ### Top Tracked Entities (Coverage Share)
 
@@ -53,32 +55,12 @@ HEALTHY
 | Solana (SOL) | 847 | 1.24% |
 | Coinbase | 831 | 1.22% |
 
-### Latest Indexed Headlines
-
--
-2026-12-24[JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
-crypto-casinos
--
-2026-12-23[Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
-sportsbook
--
-2026-12-23[Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
-sportsbook
--
-2026-12-23[Majority of Congressional Aides Refuse Gambling on Sports Betting](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)
-sportsbook
--
-2026-12-23[Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
-crypto-casinos
--
-2026-12-22[ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
-sportsbook
--
-2026-12-22[Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/)
-crypto-casinos
--
-2026-12-22[Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
-payments
-
-Zero manual intervention • Single Source of Truth enforced
-[Brain JSON](https://cryptocasinomedia.com/brain/data.json) · [Brain Markdown](https://cryptocasinomedia.com/brain/index.md) · [MCP Server](https://cryptocasinomedia.com/mcp/)
+## Latest Headlines
+- **2026-12-28** — [Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/) (crypto-casinos)
+- **2026-12-28** — [ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/) (regulation)
+- **2026-12-24** — [JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/) (crypto-casinos)
+- **2026-12-23** — [Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/) (sportsbook)
+- **2026-12-23** — [Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/) (sportsbook)
+- **2026-12-23** — [Majority of Congressional Aides Refuse Gambling on Sports Betting](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/) (sportsbook)
+- **2026-12-23** — [Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/) (crypto-casinos)
+- **2026-12-22** — [ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/) (sportsbook)

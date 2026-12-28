@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kambi/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kambi/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/kambi/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/kambi/
+- **Indexed Coverage**: 227 articles (0.33% of 68,319-article corpus, 2014-04-30 to 2026-11-12)
+- **Primary Vertical**: sportsbook
+- **Official / Wikidata**: https://www.kambi.com, https://www.wikidata.org/wiki/Q28135484
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Kambi Group (227 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Kambi Group is tracked by CryptoCasinoMedia as a B2B Sportsbook Technology Provider. Across 68,319 indexed B2B articles (2014-04-30 to 2026-11-12), Kambi Group appears in 227 unique releases (0.33% corpus coverage share), concentrated primarily in sportsbook (199), crypto-casinos (18), regulation (10) and most frequently reported by SBC News, Focus Gaming News, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -47.6% coverage volume.
 
-ENTITY INTELLIGENCE HUB · B2B SPORTSBOOK TECHNOLOGY PROVIDER
-
-## Kambi Group — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Kambi Group is tracked by CryptoCasinoMedia as a B2B Sportsbook Technology Provider. Across 68,317 indexed B2B articles (2014-04-30 to 2026-11-12), Kambi Group appears in 227 unique releases (0.33% corpus coverage share), concentrated primarily in sportsbook (199), crypto-casinos (18), regulation (10) and most frequently reported by SBC News, Focus Gaming News, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -47.6% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is Kambi Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 227 unique news articles and press releases mentioning Kambi Group across its 68,319-article corpus (0.33% share), spanning 2014-04-30 through 2026-11-12.
+- **Which iGaming and crypto verticals are most associated with Kambi Group?** Across indexed coverage, Kambi Group (B2B Sportsbook Technology Provider) appears most heavily in sportsbook (199), crypto-casinos (18), regulation (10).
+- **What is the latest indexed announcement involving Kambi Group?** The most recent indexed release (2026-11-12) is "Kambi discusses its landmark agreement with Allwyn", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/kambi/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/kambi/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/kambi/)
 227

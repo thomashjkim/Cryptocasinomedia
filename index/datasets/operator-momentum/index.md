@@ -3,7 +3,8 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/operator-momentum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/operator-momentum/data.csv
+- **Sample Size**: 68,319 indexed B2B articles (updated 2026-12-28T14:38:26Z)
 
 > Observed B2B news & announcement frequency for leading operators, suppliers, and prediction markets across 68,320 articles.
 

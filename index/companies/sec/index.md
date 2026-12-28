@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sec/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sec/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/sec/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/sec/
+- **Indexed Coverage**: 736 articles (1.08% of 68,319-article corpus, 2017-03-17 to 2026-12-21)
+- **Primary Vertical**: payments
+- **Official / Wikidata**: https://www.sec.gov, https://www.wikidata.org/wiki/Q953944
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for U.S. SEC (736 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regulator. Across 68,319 indexed B2B articles (2017-03-17 to 2026-12-21), U.S. SEC appears in 736 unique releases (1.08% corpus coverage share), concentrated primarily in payments (572), sportsbook (81), regulation (75) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -29.4% coverage volume.
 
-ENTITY INTELLIGENCE HUB · US SECURITIES & DIGITAL ASSET REGULATOR
-
-## U.S. SEC — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regulator. Across 68,317 indexed B2B articles (2017-03-17 to 2026-12-21), U.S. SEC appears in 736 unique releases (1.08% corpus coverage share), concentrated primarily in payments (572), sportsbook (81), regulation (75) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -29.4% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is U.S. SEC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 736 unique news articles and press releases mentioning U.S. SEC across its 68,319-article corpus (1.08% share), spanning 2017-03-17 through 2026-12-21.
+- **Which iGaming and crypto verticals are most associated with U.S. SEC?** Across indexed coverage, U.S. SEC (US Securities & Digital Asset Regulator) appears most heavily in payments (572), sportsbook (81), regulation (75).
+- **What is the latest indexed announcement involving U.S. SEC?** The most recent indexed release (2026-12-21) is "What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory… and Zero Gains", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/sec/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/sec/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/sec/)
 736

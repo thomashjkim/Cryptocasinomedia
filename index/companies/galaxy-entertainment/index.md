@@ -3,31 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/galaxy-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/galaxy-entertainment/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/galaxy-entertainment/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/galaxy-entertainment/
+- **Indexed Coverage**: 18 articles (0.03% of 68,319-article corpus, 2020-02-27 to 2026-07-30)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://www.galaxyentertainment.com, https://www.wikidata.org/wiki/Q5518146
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Galaxy Entertainment (18 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Galaxy Entertainment is tracked by CryptoCasinoMedia as a Macau Casino & Hospitality Group. Across 68,319 indexed B2B articles (2020-02-27 to 2026-07-30), Galaxy Entertainment appears in 18 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), regulation (5), sportsbook (1) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q2): +0.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · MACAU CASINO & HOSPITALITY GROUP
-
-## Galaxy Entertainment — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Galaxy Entertainment is tracked by CryptoCasinoMedia as a Macau Casino & Hospitality Group. Across 68,317 indexed B2B articles (2020-02-27 to 2026-07-30), Galaxy Entertainment appears in 18 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), regulation (5), sportsbook (1) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q2): +0.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/galaxy-entertainment/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/galaxy-entertainment/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/galaxy-entertainment/)
-18
-Indexed Mentions
-0.03%
-Corpus Share (68,317)
-crypto-casinos
-Primary Vertical
-2026-07-30
-Latest Coverage
-
-### Coverage by Vertical
+## Direct Answers (AEO Summary)
+- **How frequently is Galaxy Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Galaxy Entertainment across its 68,319-article corpus (0.03% share), spanning 2020-02-27 through 2026-07-30.
+- **Which iGaming and crypto verticals are most associated with Galaxy Entertainment?** Across indexed coverage, Galaxy Entertainment (Macau Casino & Hospitality Group) appears most heavily in crypto-casinos (12), regulation (5), sportsbook (1).
+- **What is the latest indexed announcement involving Galaxy Entertainment?** The most recent indexed release (2026-07-30) is "Francis Lui leads Galaxy, Macau into parallel universe", available in HTML, structured data.json, and index.md formats.
 
 | Vertical | Articles | Share |
 | --- | --- | --- |

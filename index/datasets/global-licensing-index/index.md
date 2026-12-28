@@ -3,7 +3,8 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/global-licensing-index/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/global-licensing-index/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/global-licensing-index/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/global-licensing-index/data.csv
+- **Sample Size**: 68,319 indexed B2B articles (updated 2026-12-28T14:38:26Z)
 
 > Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 68,320 articles.
 

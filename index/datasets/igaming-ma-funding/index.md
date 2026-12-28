@@ -3,7 +3,8 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.csv
+- **Sample Size**: 68,319 indexed B2B articles (updated 2026-12-28T14:38:26Z)
 
 > Deal-flow velocity tracking acquisitions, funding rounds, IPOs, market-access agreements, and B2B partnerships across 68,320 indexed articles.
 

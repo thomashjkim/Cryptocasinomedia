@@ -39,11 +39,11 @@ Decentralized finance protocols integrated with gambling mechanics, enabling on-
 
 ### Latest Coverage
 
-- [crypto-casinos — What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/)
 - [crypto-casinos — Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
 - [regulation — ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/)
 - [crypto-casinos — JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
 - [sportsbook — Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
+- [sportsbook — Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
 
 #### Industry Facts
 

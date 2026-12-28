@@ -3,31 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bitstarz/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bitstarz/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bitstarz/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/bitstarz/
+- **Indexed Coverage**: 1 articles (0.0% of 68,319-article corpus, 2026-02-18 to 2026-02-18)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://www.bitstarz.com
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BitStarz (1 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+BitStarz is tracked by CryptoCasinoMedia as a Multi-Currency Crypto Online Casino. Across 68,319 indexed B2B articles (2026-02-18 to 2026-02-18), BitStarz appears in 1 unique releases (0.0% corpus coverage share), concentrated primarily in crypto-casinos (1) and most frequently reported by BitStarz.
 
-ENTITY INTELLIGENCE HUB · MULTI-CURRENCY CRYPTO ONLINE CASINO
-
-## BitStarz — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-BitStarz is tracked by CryptoCasinoMedia as a Multi-Currency Crypto Online Casino. Across 68,317 indexed B2B articles (2026-02-18 to 2026-02-18), BitStarz appears in 1 unique releases (0.0% corpus coverage share), concentrated primarily in crypto-casinos (1) and most frequently reported by BitStarz.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/bitstarz/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/bitstarz/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/bitstarz/)
-1
-Indexed Mentions
-0.0%
-Corpus Share (68,317)
-crypto-casinos
-Primary Vertical
-2026-02-18
-Latest Coverage
-
-### Coverage by Vertical
+## Direct Answers (AEO Summary)
+- **How frequently is BitStarz covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1 unique news articles and press releases mentioning BitStarz across its 68,319-article corpus (0.0% share), spanning 2026-02-18 through 2026-02-18.
+- **Which iGaming and crypto verticals are most associated with BitStarz?** Across indexed coverage, BitStarz (Multi-Currency Crypto Online Casino) appears most heavily in crypto-casinos (1).
+- **What is the latest indexed announcement involving BitStarz?** The most recent indexed release (2026-02-18) is "No Deposit Bonus Casinos 2026: BitStarz Launches 50 Free Spins No Deposit Bonus for Real Money with 10-Minute Withdrawals", available in HTML, structured data.json, and index.md formats.
 
 | Vertical | Articles | Share |
 | --- | --- | --- |

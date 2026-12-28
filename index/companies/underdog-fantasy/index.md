@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/underdog-fantasy/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/underdog-fantasy/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/underdog-fantasy/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/underdog-fantasy/
+- **Indexed Coverage**: 11 articles (0.02% of 68,319-article corpus, 2025-03-17 to 2026-07-20)
+- **Primary Vertical**: sportsbook
+- **Official / Wikidata**: https://underdogfantasy.com
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Underdog (11 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Underdog is tracked by CryptoCasinoMedia as a US Fantasy Sports & Sportsbook Operator. Across 68,319 indexed B2B articles (2025-03-17 to 2026-07-20), Underdog appears in 11 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (11) and most frequently reported by CasinoBeats, CDC Gaming, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q1): +0.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · US FANTASY SPORTS & SPORTSBOOK OPERATOR
-
-## Underdog — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Underdog is tracked by CryptoCasinoMedia as a US Fantasy Sports & Sportsbook Operator. Across 68,317 indexed B2B articles (2025-03-17 to 2026-07-20), Underdog appears in 11 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (11) and most frequently reported by CasinoBeats, CDC Gaming, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q1): +0.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is Underdog covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Underdog across its 68,319-article corpus (0.02% share), spanning 2025-03-17 through 2026-07-20.
+- **Which iGaming and crypto verticals are most associated with Underdog?** Across indexed coverage, Underdog (US Fantasy Sports & Sportsbook Operator) appears most heavily in sportsbook (11).
+- **What is the latest indexed announcement involving Underdog?** The most recent indexed release (2026-07-20) is "Underdog Sports Launches Prediction Market on CFTC-Regulated Exchange", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/underdog-fantasy/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/underdog-fantasy/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/underdog-fantasy/)
 11

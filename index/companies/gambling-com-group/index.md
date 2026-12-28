@@ -3,31 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/gambling-com-group/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gambling-com-group/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/gambling-com-group/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/gambling-com-group/
+- **Indexed Coverage**: 33 articles (0.05% of 68,319-article corpus, 2018-11-29 to 2026-08-14)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://www.gambling.com/corporate
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Gambling.com Group (33 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Gambling.com Group is tracked by CryptoCasinoMedia as a iGaming Performance Marketing & Media Group. Across 68,319 indexed B2B articles (2018-11-29 to 2026-08-14), Gambling.com Group appears in 33 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (15), sportsbook (14), regulation (3) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): -75.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · IGAMING PERFORMANCE MARKETING & MEDIA GROUP
-
-## Gambling.com Group — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Gambling.com Group is tracked by CryptoCasinoMedia as a iGaming Performance Marketing & Media Group. Across 68,317 indexed B2B articles (2018-11-29 to 2026-08-14), Gambling.com Group appears in 33 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (15), sportsbook (14), regulation (3) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): -75.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/gambling-com-group/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/gambling-com-group/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/gambling-com-group/)
-33
-Indexed Mentions
-0.05%
-Corpus Share (68,317)
-crypto-casinos
-Primary Vertical
-2026-08-14
-Latest Coverage
-
-### Coverage by Vertical
+## Direct Answers (AEO Summary)
+- **How frequently is Gambling.com Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Gambling.com Group across its 68,319-article corpus (0.05% share), spanning 2018-11-29 through 2026-08-14.
+- **Which iGaming and crypto verticals are most associated with Gambling.com Group?** Across indexed coverage, Gambling.com Group (iGaming Performance Marketing & Media Group) appears most heavily in crypto-casinos (15), sportsbook (14), regulation (3).
+- **What is the latest indexed announcement involving Gambling.com Group?** The most recent indexed release (2026-08-14) is "Grandstand stands by 2026 targets to end Gambling.com profile", available in HTML, structured data.json, and index.md formats.
 
 | Vertical | Articles | Share |
 | --- | --- | --- |

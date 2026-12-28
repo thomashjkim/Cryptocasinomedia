@@ -3,31 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/litecoin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/litecoin/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/litecoin/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/litecoin/
+- **Indexed Coverage**: 152 articles (0.22% of 68,319-article corpus, 2017-09-21 to 2026-11-05)
+- **Primary Vertical**: payments
+- **Official / Wikidata**: https://litecoin.org, https://www.wikidata.org/wiki/Q3325243
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Litecoin (LTC) (152 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Litecoin (LTC) is tracked by CryptoCasinoMedia as a Fast Low-Fee Crypto Casino Payment Rail. Across 68,319 indexed B2B articles (2017-09-21 to 2026-11-05), Litecoin (LTC) appears in 152 unique releases (0.22% corpus coverage share), concentrated primarily in payments (129), sportsbook (20), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q1): -33.3% coverage volume.
 
-ENTITY INTELLIGENCE HUB · FAST LOW-FEE CRYPTO CASINO PAYMENT RAIL
-
-## Litecoin (LTC) — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Litecoin (LTC) is tracked by CryptoCasinoMedia as a Fast Low-Fee Crypto Casino Payment Rail. Across 68,317 indexed B2B articles (2017-09-21 to 2026-11-05), Litecoin (LTC) appears in 152 unique releases (0.22% corpus coverage share), concentrated primarily in payments (129), sportsbook (20), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q1): -33.3% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/litecoin/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/litecoin/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/litecoin/)
-152
-Indexed Mentions
-0.22%
-Corpus Share (68,317)
-payments
-Primary Vertical
-2026-11-05
-Latest Coverage
-
-### Coverage by Vertical
+## Direct Answers (AEO Summary)
+- **How frequently is Litecoin (LTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 152 unique news articles and press releases mentioning Litecoin (LTC) across its 68,319-article corpus (0.22% share), spanning 2017-09-21 through 2026-11-05.
+- **Which iGaming and crypto verticals are most associated with Litecoin (LTC)?** Across indexed coverage, Litecoin (LTC) (Fast Low-Fee Crypto Casino Payment Rail) appears most heavily in payments (129), sportsbook (20), crypto-casinos (2).
+- **What is the latest indexed announcement involving Litecoin (LTC)?** The most recent indexed release (2026-11-05) is "Litecoin Takes Savage Swipe at XRP With Controversial Post That Has Crypto Community Talking— Here’s What Happened", available in HTML, structured data.json, and index.md formats.
 
 | Vertical | Articles | Share |
 | --- | --- | --- |

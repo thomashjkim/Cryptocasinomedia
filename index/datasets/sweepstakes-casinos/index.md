@@ -3,7 +3,8 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv
+- **Sample Size**: 68,319 articles + 51 US jurisdictions (updated 2026-12-28T14:38:26Z)
 
 > State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 68,320 indexed articles.
 

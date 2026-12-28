@@ -1,6 +1,6 @@
 [
   {
-    "id": "pr-358-acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026",
+    "id": "pr-357-acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026",
     "slug": "acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026",
     "title": "ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win",
     "publishedAt": "2026-12-28T14:00:00Z",
@@ -31,52 +31,6 @@
       "\"You can't control the runouts, but you can control your decision-making,\" Hunichen said.",
       "Hunichen credited three ACR Poker tournament wins in three days with giving him confidence heading into the Bahamas. Playing as 2rich2care, he earned nearly $432,000 across those events. His results included both the Hold'em and Pot-Limit Omaha editions of Mini Phil's Thrill on November 22 and a $365,224 win in the $2,650 Online Super Series Main Event two days later.",
       "Hunichen won his first bracelet in the $100,000 High Roller in Las Vegas in 2024. He said the Paradise victory also earned him a $50,000 Paradise Parlay bonus after he qualified by reaching a WSOP bracelet-event final table earlier in 2026."
-    ]
-  },
-  {
-    "id": "pr-357-what-does-one-bonus-round-buy-checklist-comparing-html5-slot",
-    "slug": "what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026",
-    "title": "What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes",
-    "publishedAt": "2026-12-28T14:20:00Z",
-    "firstPublishedAt": "2026-12-28T14:20:00Z",
-    "modifiedAt": "2026-12-28T14:20:00Z",
-    "dateline": "GLOBAL, Dec. 28, 2026",
-    "thumbnailUrl": "https://cryptocasinomedia.com/images/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026.jpg",
-    "imageUrl": "https://cryptocasinomedia.com/images/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026.jpg",
-    "sourceName": "Giro Games Studio",
-    "sourceUrl": "https://girogames.com/blog/casino-game-development-cost-2026/",
-    "originalUrl": "https://girogames.com/blog/casino-game-development-cost-2026/",
-    "company": "Giro Games Studio",
-    "primaryCategory": "crypto-casinos",
-    "topics": [
-      "iGaming",
-      "HTML5 Slots",
-      "Game Development",
-      "B2B Studios",
-      "Giro Games Studio",
-      "RNG & Round Recovery"
-    ],
-    "region": "Global",
-    "contact": "info@girogames.com",
-    "excerpt": "A practical four-part checklist from Giro Games Studio for separating mathematics, server-side game logic, art/sound, and browser integration when comparing bespoke HTML5 slot development quotes.",
-    "lede": "Two studios quote the same feature. Both proposals say “ten free spins with a retrigger.” One includes a working browser demo with scripted outcomes. The other includes server-side game logic, a connector for one platform and a test for interrupted play.",
-    "expertAnalysis": "",
-    "body": [
-      "Two studios quote the same feature. Both proposals say “ten free spins with a retrigger.” One includes a working browser demo with scripted outcomes. The other includes server-side game logic, a connector for one platform and a test for interrupted play. Both can show the same animation in a sales call. The difference becomes visible when someone closes the tab.",
-      "Before asking for a price, give every bidder the same small test case. Suppose a player earns ten free spins. The third spin awards five more. The server records the result, but the connection drops before the animation finishes. When the game reopens, what should the player see?",
-      "In this example, twelve spins remain. A studio should be able to explain where that number comes from, how the game recovers it and what evidence the buyer will receive. Use the same example to separate four parts of the quote.",
-      "1. Mathematics",
-      "Ask for the rule that triggers the extra spins, any cap on retriggers and the order in which the rules apply. Specify whether the handover includes a readable paytable, the underlying model and a simulation report. A target return percentage alone tells the team very little about how to implement this particular event.",
-      "2. Game logic",
-      "Name the component that owns the round state. Ask for a test record showing the remaining spins before and after the interruption. The development team should also show what happens when the same result arrives twice. A repeated message must not award another five spins. If the buyer already supplies the game server, identify who writes and tests that part.",
-      "3. Art and sound",
-      "List the moments that need assets. The original award, the retrigger and the return to an unfinished round may each need different treatment. In our example the game might replay the award animation or show a short summary. Agree on one approach before the artists quote it. Specify which editable files, exports and sound licences come with the job.",
-      "4. Browser implementation and integration",
-      "Name the target platform, test environment and supported devices. Ask the bidder to distinguish a local demo from a build connected to the buyer’s test server. A useful acceptance test is to interrupt the third spin on a named phone, reopen the game and compare the visible counter with the recorded result.",
-      "For each of those four lines, ask the studio to fill in five fields — deliverable, owner, acceptance test, exclusions and price. Put independent testing, certification work and post-launch fixes on separate lines where applicable. When one bid omits a line, mark it “unpriced” until the vendor confirms who supplies it. That single change makes a comparison much easier to defend.",
-      "“Ask both studios to show the same interrupted round. The moment the browser closes, you can see which parts of the proposal belong to the artist, which belong to the game server and which still have no owner.” — Alex Freeman, Head of Public Relations, Giro Games Studio.",
-      "Background & Technical References",
-      "For a line-by-line production budget breakdown, see Giro Games Studio’s 2026 cost guide: https://girogames.com/blog/casino-game-development-cost-2026/. For technical guidance on verifying whether an interrupted round has been recorded, see: https://girogames.com/blog/unity-slot-round-recovery/. Cover illustration credited to Giro Games Studio."
     ]
   },
   {

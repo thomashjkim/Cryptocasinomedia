@@ -3,31 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/netent/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/netent/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/netent/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/netent/
+- **Indexed Coverage**: 102 articles (0.15% of 68,319-article corpus, 2014-07-08 to 2025-07-16)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://www.netent.com, https://www.wikidata.org/wiki/Q10599581
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for NetEnt (102 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+NetEnt is tracked by CryptoCasinoMedia as a Online Casino Slot & Table Game Studio. Across 68,319 indexed B2B articles (2014-07-08 to 2025-07-16), NetEnt appears in 102 unique releases (0.15% corpus coverage share), concentrated primarily in crypto-casinos (45), regulation (37), sportsbook (18) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q3 vs 2025-Q1): +200.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · ONLINE CASINO SLOT & TABLE GAME STUDIO
-
-## NetEnt — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-NetEnt is tracked by CryptoCasinoMedia as a Online Casino Slot & Table Game Studio. Across 68,317 indexed B2B articles (2014-07-08 to 2025-07-16), NetEnt appears in 102 unique releases (0.15% corpus coverage share), concentrated primarily in crypto-casinos (45), regulation (37), sportsbook (18) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q3 vs 2025-Q1): +200.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/netent/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/netent/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/netent/)
-102
-Indexed Mentions
-0.15%
-Corpus Share (68,317)
-crypto-casinos
-Primary Vertical
-2025-07-16
-Latest Coverage
-
-### Coverage by Vertical
+## Direct Answers (AEO Summary)
+- **How frequently is NetEnt covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 102 unique news articles and press releases mentioning NetEnt across its 68,319-article corpus (0.15% share), spanning 2014-07-08 through 2025-07-16.
+- **Which iGaming and crypto verticals are most associated with NetEnt?** Across indexed coverage, NetEnt (Online Casino Slot & Table Game Studio) appears most heavily in crypto-casinos (45), regulation (37), sportsbook (18).
+- **What is the latest indexed announcement involving NetEnt?** The most recent indexed release (2025-07-16) is "How to Play Starburst: Guide to Slot Paylines, Symbols & Features", available in HTML, structured data.json, and index.md formats.
 
 | Vertical | Articles | Share |
 | --- | --- | --- |

@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betsson/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betsson/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/betsson/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/betsson/
+- **Indexed Coverage**: 234 articles (0.34% of 68,319-article corpus, 2014-10-24 to 2026-11-05)
+- **Primary Vertical**: sportsbook
+- **Official / Wikidata**: https://www.betssongroup.com, https://www.wikidata.org/wiki/Q831494
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Betsson Group (234 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Betsson Group is tracked by CryptoCasinoMedia as a International Online Casino & Sportsbook. Across 68,319 indexed B2B articles (2014-10-24 to 2026-11-05), Betsson Group appears in 234 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (126), regulation (53), crypto-casinos (43) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +116.7% coverage volume.
 
-ENTITY INTELLIGENCE HUB · INTERNATIONAL ONLINE CASINO & SPORTSBOOK
-
-## Betsson Group — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Betsson Group is tracked by CryptoCasinoMedia as a International Online Casino & Sportsbook. Across 68,317 indexed B2B articles (2014-10-24 to 2026-11-05), Betsson Group appears in 234 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (126), regulation (53), crypto-casinos (43) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +116.7% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is Betsson Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 234 unique news articles and press releases mentioning Betsson Group across its 68,319-article corpus (0.34% share), spanning 2014-10-24 through 2026-11-05.
+- **Which iGaming and crypto verticals are most associated with Betsson Group?** Across indexed coverage, Betsson Group (International Online Casino & Sportsbook) appears most heavily in sportsbook (126), regulation (53), crypto-casinos (43).
+- **What is the latest indexed announcement involving Betsson Group?** The most recent indexed release (2026-11-05) is "Peter & Sons enters Lithuania through Betsson partnership", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/betsson/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/betsson/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/betsson/)
 234

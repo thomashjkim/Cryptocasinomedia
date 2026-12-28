@@ -1,9 +1,9 @@
 # Crypto Casino & iGaming Live Trackers (2026) | CryptoCasinoMedia
 
-- **Publisher**: CryptoCasinoMedia
-- **Canonical URL**: https://cryptocasinomedia.com/trackers/
-- **JSON Endpoint**: https://cryptocasinomedia.com/trackers/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/trackers/index.md
+- **Hub URL**: https://cryptocasinomedia.com/trackers/
+- **Total Trackers**: 5
+- **Corpus Coverage**: 68,319 articles
+- **Last Updated**: 2026-12-28T14:33:50Z
 
 > 5 live trackers monitoring U.S. sweepstakes bans, Kalshi prediction market lawsuits, Curacao LOK licensing, U.S. iGaming legislation, and iGaming M&A in 2026.
 

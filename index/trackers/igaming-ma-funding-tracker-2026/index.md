@@ -3,15 +3,9 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/index.md
-
-> Capital activity across iGaming, sportsbook data, prediction markets, and crypto gaming in 2026 is driven by B2B platform consolidation, prediction-market ventu
-
-DEAL FLOW & M&A TRACKER Last Updated: December 27, 2026 • Latest Wire: 2026-12-21
-
-## iGaming & Crypto Gambling M&A, Funding & Partnerships Live Tracker (2026)
-
-Executive Quick Answer (2026 Live Status)
+- **Category**: Corporate & Capital Markets
+- **Last Updated**: 2026-12-28T14:33:50Z
+- **Tracked Corpus Releases**: 2,153 (out of 68,319 indexed articles)
 
 Capital activity across iGaming, sportsbook data, prediction markets, and crypto gaming in 2026 is driven by B2B platform consolidation, prediction-market venture rounds, LatAm/Brazil market-entry partnerships, and stablecoin payment infrastructure integrations. This live tracker surfaces the latest verified M&A, funding, and commercial deals from our 60,000+ B2B wire corpus.
 
@@ -96,9 +90,5 @@ Cryptonews
 
 The dominant 2026 deal themes are B2B studio and aggregator consolidation, regulated Brazil/LatAm market-entry partnerships, prediction-market venture rounds, and stablecoin payment rail integrations.
 
-#### How is CryptoCasinoMedia's M&A & Funding Tracker sourced?
-
-Every deal timeline entry is extracted directly from CryptoCasinoMedia's 68,317-article B2B press release and industry news corpus, linked to machine-readable JSON and Markdown endpoints.
-
-[← All Live Trackers](https://cryptocasinomedia.com/trackers/)  • Updated 2026-12-27T19:56:33Z
-[Tracker JSON](https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/data.json) · [Tracker Markdown](https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/index.md)
+### How is CryptoCasinoMedia's M&A & Funding Tracker sourced?
+Every deal timeline entry is extracted directly from CryptoCasinoMedia's 68,319-article B2B press release and industry news corpus, linked to machine-readable JSON and Markdown endpoints.

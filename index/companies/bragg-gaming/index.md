@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bragg-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bragg-gaming/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bragg-gaming/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/bragg-gaming/
+- **Indexed Coverage**: 73 articles (0.11% of 68,319-article corpus, 2018-08-23 to 2026-11-13)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://bragg.group
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bragg Gaming (73 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Bragg Gaming is tracked by CryptoCasinoMedia as a iGaming Content, PAM & Turnkey Provider. Across 68,319 indexed B2B articles (2018-08-23 to 2026-11-13), Bragg Gaming appears in 73 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (39), sportsbook (16), regulation (13) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · IGAMING CONTENT, PAM & TURNKEY PROVIDER
-
-## Bragg Gaming — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Bragg Gaming is tracked by CryptoCasinoMedia as a iGaming Content, PAM & Turnkey Provider. Across 68,317 indexed B2B articles (2018-08-23 to 2026-11-13), Bragg Gaming appears in 73 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (39), sportsbook (16), regulation (13) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is Bragg Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 73 unique news articles and press releases mentioning Bragg Gaming across its 68,319-article corpus (0.11% share), spanning 2018-08-23 through 2026-11-13.
+- **Which iGaming and crypto verticals are most associated with Bragg Gaming?** Across indexed coverage, Bragg Gaming (iGaming Content, PAM & Turnkey Provider) appears most heavily in crypto-casinos (39), sportsbook (16), regulation (13).
+- **What is the latest indexed announcement involving Bragg Gaming?** The most recent indexed release (2026-11-13) is "Bragg Gaming Group reports revenue of EUR 20.6m in Q3", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/bragg-gaming/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/bragg-gaming/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/bragg-gaming/)
 73

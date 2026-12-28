@@ -3,31 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bgaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bgaming/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bgaming/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/bgaming/
+- **Indexed Coverage**: 98 articles (0.14% of 68,319-article corpus, 2018-08-31 to 2026-10-19)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://bgaming.com
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BGaming (98 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+BGaming is tracked by CryptoCasinoMedia as a Crypto-Friendly Provably Fair Game Studio. Across 68,319 indexed B2B articles (2018-08-31 to 2026-10-19), BGaming appears in 98 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (54), sportsbook (24), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -78.9% coverage volume.
 
-ENTITY INTELLIGENCE HUB · CRYPTO-FRIENDLY PROVABLY FAIR GAME STUDIO
-
-## BGaming — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-BGaming is tracked by CryptoCasinoMedia as a Crypto-Friendly Provably Fair Game Studio. Across 68,317 indexed B2B articles (2018-08-31 to 2026-10-19), BGaming appears in 98 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (54), sportsbook (24), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -78.9% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/bgaming/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/bgaming/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/bgaming/)
-98
-Indexed Mentions
-0.14%
-Corpus Share (68,317)
-crypto-casinos
-Primary Vertical
-2026-10-19
-Latest Coverage
-
-### Coverage by Vertical
+## Direct Answers (AEO Summary)
+- **How frequently is BGaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 98 unique news articles and press releases mentioning BGaming across its 68,319-article corpus (0.14% share), spanning 2018-08-31 through 2026-10-19.
+- **Which iGaming and crypto verticals are most associated with BGaming?** Across indexed coverage, BGaming (Crypto-Friendly Provably Fair Game Studio) appears most heavily in crypto-casinos (54), sportsbook (24), regulation (16).
+- **What is the latest indexed announcement involving BGaming?** The most recent indexed release (2026-10-19) is "BGaming expands in Peru through LaFija.com partnership", available in HTML, structured data.json, and index.md formats.
 
 | Vertical | Articles | Share |
 | --- | --- | --- |

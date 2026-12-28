@@ -2,57 +2,63 @@
   "url": "https://cryptocasinomedia.com/brain/",
   "jsonUrl": "https://cryptocasinomedia.com/brain/data.json",
   "mdUrl": "https://cryptocasinomedia.com/brain/index.md",
-  "updatedAt": "2026-12-27T19:56:29Z",
+  "updatedAt": "2026-12-28T14:33:44Z",
   "overallStatus": "HEALTHY",
-  "totalCorpusArticles": 68317,
-  "ssotFilesUpdated": [],
+  "totalCorpusArticles": 68319,
+  "ssotFilesUpdated": [
+    "api/mcp.js",
+    "index/.well-known/mcp/server-card.json",
+    "index/.well-known/ai-catalog.json",
+    "index/.well-known/agent.json",
+    "server.json"
+  ],
   "agentRuns": [
     {
       "agent": "Analyst: Trackers",
       "status": "PASS",
-      "durationSec": 6.5,
+      "durationSec": 8.0,
       "note": "- /trackers/igaming-ma-funding-tracker-2026/ (2,153 matched releases, latest: 2026-12-21)"
     },
     {
       "agent": "Analyst: Companies",
       "status": "PASS",
-      "durationSec": 35.9,
+      "durationSec": 39.5,
       "note": "Top 5 entities: Bitcoin (BTC) (10,503), Ethereum (ETH) (3,024), Ripple (XRP) (2,539), Binance (1,505), Cardano (ADA) (1,010)"
     },
     {
       "agent": "Analyst: Local 51-State",
       "status": "PASS",
-      "durationSec": 148.7,
+      "durationSec": 173.9,
       "note": "SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51 jurisdictions (9,305 matched articles)."
     },
     {
       "agent": "Analyst: Comparisons",
       "status": "PASS",
-      "durationSec": 0.0,
+      "durationSec": 0.1,
       "note": "SUCCESS: Generated /compare/ hub + 20 comparison pages (HTML, data.json, index.md)."
     },
     {
       "agent": "Analyst: Datasets",
       "status": "PASS",
-      "durationSec": 74.5,
+      "durationSec": 86.3,
       "note": "SUCCESS: Added /datasets/ link to Footer 'Sections' on 0 existing static HTML pages."
     },
     {
       "agent": "Analyst: Agent Feeds",
       "status": "PASS",
-      "durationSec": 2.4,
+      "durationSec": 3.1,
       "note": "SUCCESS: Generated /feed.json (100 items), /data/latest.jsonl (1000 lines), /data/knowledge-graph.json (101 entities, 51 states, 8 datasets, 18 guides)"
     },
     {
       "agent": "MCP & SSOT Sync",
       "status": "PASS",
       "durationSec": 0.0,
-      "note": "Synced 68,317+ across: already up-to-date"
+      "note": "Synced 68,319+ across: api/mcp.js, index/.well-known/mcp/server-card.json, index/.well-known/ai-catalog.json, index/.well-known/agent.json, server.json"
     },
     {
       "agent": "MCP Docs (/mcp/)",
       "status": "PASS",
-      "durationSec": 2.2,
+      "durationSec": 2.9,
       "note": "SUCCESS: Generated /mcp/ Quickstart page (HTML, data.json, index.md) with 10 tools."
     },
     {
@@ -64,46 +70,46 @@
     {
       "agent": "Growth & Sales Agent",
       "status": "PASS",
-      "durationSec": 2.4,
+      "durationSec": 3.1,
       "note": "SUCCESS: Growth Agent generated 7 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/data/growth_brief.md"
     },
     {
       "agent": "Sitemap & llms.txt",
       "status": "PASS",
-      "durationSec": 4.0,
-      "note": "SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (162011 bytes, 355 articles, 51 state entries)."
+      "durationSec": 4.8,
+      "note": "SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (162796 bytes, 357 articles, 51 state entries)."
     },
     {
       "agent": "Auditor: CI Health Check",
       "status": "PASS",
-      "durationSec": 0.3,
+      "durationSec": 0.4,
       "note": "ALL CHECKS PASSED."
     },
     {
       "agent": "Distribution (Clean IndexNow)",
       "status": "PASS",
-      "durationSec": 0.5,
+      "durationSec": 0.6,
       "note": "HTTP 200 — submitted 17 clean HTML URLs"
     }
   ],
   "signals": {
-    "articlesLast7Days": 57,
-    "articlesPrev30Days": 2870,
+    "articlesLast7Days": 46,
+    "articlesPrev30Days": 2815,
     "categoryTotals": {
       "payments": 25576,
       "sportsbook": 23326,
-      "crypto-casinos": 9782,
-      "regulation": 9061,
+      "crypto-casinos": 9783,
+      "regulation": 9062,
       "sweepstakes": 544,
       "press-releases": 24,
       "guides": 3,
       "industry": 1
     },
     "categoryLast7Days": {
-      "payments": 27,
-      "sportsbook": 19,
-      "crypto-casinos": 7,
-      "regulation": 4
+      "payments": 21,
+      "sportsbook": 14,
+      "crypto-casinos": 8,
+      "regulation": 3
     },
     "topEntities": [
       {
@@ -170,6 +176,18 @@
     },
     "latestHeadlines": [
       {
+        "date": "2026-12-28",
+        "title": "Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027",
+        "category": "crypto-casinos",
+        "url": "https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win",
+        "category": "regulation",
+        "url": "https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/"
+      },
+      {
         "date": "2026-12-24",
         "title": "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS",
         "category": "crypto-casinos",
@@ -204,18 +222,6 @@
         "title": "ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million",
         "category": "sportsbook",
         "url": "https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern",
-        "category": "crypto-casinos",
-        "url": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals",
-        "category": "payments",
-        "url": "https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/"
       }
     ]
   }

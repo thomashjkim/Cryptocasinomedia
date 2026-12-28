@@ -3,7 +3,8 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv
+- **Sample Size**: 68,319 indexed B2B articles (updated 2026-12-28T14:38:26Z)
 
 > Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 68,320 B2B articles.
 

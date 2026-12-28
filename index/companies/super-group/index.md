@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/super-group/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/super-group/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/super-group/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/super-group/
+- **Indexed Coverage**: 206 articles (0.3% of 68,319-article corpus, 2014-02-04 to 2026-11-09)
+- **Primary Vertical**: sportsbook
+- **Official / Wikidata**: https://www.supergroup.com, https://www.wikidata.org/wiki/Q4899202
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Super Group (Betway) (206 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Super Group (Betway) is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Holding (SGHC). Across 68,319 indexed B2B articles (2014-02-04 to 2026-11-09), Super Group (Betway) appears in 206 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (151), regulation (29), crypto-casinos (23) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -9.1% coverage volume.
 
-ENTITY INTELLIGENCE HUB · GLOBAL ONLINE SPORTSBOOK & CASINO HOLDING (SGHC)
-
-## Super Group (Betway) — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Super Group (Betway) is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Holding (SGHC). Across 68,317 indexed B2B articles (2014-02-04 to 2026-11-09), Super Group (Betway) appears in 206 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (151), regulation (29), crypto-casinos (23) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -9.1% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is Super Group (Betway) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 206 unique news articles and press releases mentioning Super Group (Betway) across its 68,319-article corpus (0.3% share), spanning 2014-02-04 through 2026-11-09.
+- **Which iGaming and crypto verticals are most associated with Super Group (Betway)?** Across indexed coverage, Super Group (Betway) (Global Online Sportsbook & Casino Holding (SGHC)) appears most heavily in sportsbook (151), regulation (29), crypto-casinos (23).
+- **What is the latest indexed announcement involving Super Group (Betway)?** The most recent indexed release (2026-11-09) is "DGOJ extends Betway Spain’s roulette, blackjack and horse racing licences", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/super-group/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/super-group/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/super-group/)
 206

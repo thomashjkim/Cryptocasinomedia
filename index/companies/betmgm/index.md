@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betmgm/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betmgm/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/betmgm/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/betmgm/
+- **Indexed Coverage**: 206 articles (0.3% of 68,319-article corpus, 2020-02-25 to 2026-11-24)
+- **Primary Vertical**: sportsbook
+- **Official / Wikidata**: https://www.betmgm.com, https://www.wikidata.org/wiki/Q107557795
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BetMGM (206 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+BetMGM is tracked by CryptoCasinoMedia as a US Sportsbook & Online Casino Operator. Across 68,319 indexed B2B articles (2020-02-25 to 2026-11-24), BetMGM appears in 206 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (203), sweepstakes (2), regulation (1) and most frequently reported by CasinoBeats, Gambling Insider, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +55.6% coverage volume.
 
-ENTITY INTELLIGENCE HUB · US SPORTSBOOK & ONLINE CASINO OPERATOR
-
-## BetMGM — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-BetMGM is tracked by CryptoCasinoMedia as a US Sportsbook & Online Casino Operator. Across 68,317 indexed B2B articles (2020-02-25 to 2026-11-24), BetMGM appears in 206 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (203), sweepstakes (2), regulation (1) and most frequently reported by CasinoBeats, Gambling Insider, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +55.6% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is BetMGM covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 206 unique news articles and press releases mentioning BetMGM across its 68,319-article corpus (0.3% share), spanning 2020-02-25 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with BetMGM?** Across indexed coverage, BetMGM (US Sportsbook & Online Casino Operator) appears most heavily in sportsbook (203), sweepstakes (2), regulation (1).
+- **What is the latest indexed announcement involving BetMGM?** The most recent indexed release (2026-11-24) is "Notice of BetMGM Q3 2026 Update and Conference Call", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/betmgm/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/betmgm/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/betmgm/)
 206

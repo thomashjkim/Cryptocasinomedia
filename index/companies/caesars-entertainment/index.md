@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/caesars-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/caesars-entertainment/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/caesars-entertainment/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/caesars-entertainment/
+- **Indexed Coverage**: 367 articles (0.54% of 68,319-article corpus, 2014-07-18 to 2026-12-24)
+- **Primary Vertical**: sportsbook
+- **Official / Wikidata**: https://www.caesars.com, https://www.wikidata.org/wiki/Q1025461
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Caesars Entertainment (367 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Caesars Entertainment is tracked by CryptoCasinoMedia as a US Casino & Sportsbook Operator. Across 68,319 indexed B2B articles (2014-07-18 to 2026-12-24), Caesars Entertainment appears in 367 unique releases (0.54% corpus coverage share), concentrated primarily in sportsbook (150), regulation (103), crypto-casinos (95) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -82.5% coverage volume.
 
-ENTITY INTELLIGENCE HUB · US CASINO & SPORTSBOOK OPERATOR
-
-## Caesars Entertainment — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Caesars Entertainment is tracked by CryptoCasinoMedia as a US Casino & Sportsbook Operator. Across 68,317 indexed B2B articles (2014-07-18 to 2026-12-24), Caesars Entertainment appears in 367 unique releases (0.54% corpus coverage share), concentrated primarily in sportsbook (150), regulation (103), crypto-casinos (95) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -82.5% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is Caesars Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 367 unique news articles and press releases mentioning Caesars Entertainment across its 68,319-article corpus (0.54% share), spanning 2014-07-18 through 2026-12-24.
+- **Which iGaming and crypto verticals are most associated with Caesars Entertainment?** Across indexed coverage, Caesars Entertainment (US Casino & Sportsbook Operator) appears most heavily in sportsbook (150), regulation (103), crypto-casinos (95).
+- **What is the latest indexed announcement involving Caesars Entertainment?** The most recent indexed release (2026-12-24) is "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/caesars-entertainment/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/caesars-entertainment/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/caesars-entertainment/)
 367

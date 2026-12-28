@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fanduel/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fanduel/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/fanduel/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/fanduel/
+- **Indexed Coverage**: 304 articles (0.44% of 68,319-article corpus, 2014-09-05 to 2026-12-20)
+- **Primary Vertical**: sportsbook
+- **Official / Wikidata**: https://www.fanduel.com, https://www.wikidata.org/wiki/Q18150985
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for FanDuel (304 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+FanDuel is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 68,319 indexed B2B articles (2014-09-05 to 2026-12-20), FanDuel appears in 304 unique releases (0.44% corpus coverage share), concentrated primarily in sportsbook (304) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -42.4% coverage volume.
 
-ENTITY INTELLIGENCE HUB · US SPORTSBOOK & IGAMING OPERATOR
-
-## FanDuel — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-FanDuel is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 68,317 indexed B2B articles (2014-09-05 to 2026-12-20), FanDuel appears in 304 unique releases (0.44% corpus coverage share), concentrated primarily in sportsbook (304) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -42.4% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is FanDuel covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 304 unique news articles and press releases mentioning FanDuel across its 68,319-article corpus (0.44% share), spanning 2014-09-05 through 2026-12-20.
+- **Which iGaming and crypto verticals are most associated with FanDuel?** Across indexed coverage, FanDuel (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (304).
+- **What is the latest indexed announcement involving FanDuel?** The most recent indexed release (2026-12-20) is "DraftKings, FanDuel may rethink prediction market spending in January, analysts say", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/fanduel/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/fanduel/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/fanduel/)
 304

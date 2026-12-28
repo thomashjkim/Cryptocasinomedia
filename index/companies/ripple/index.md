@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ripple/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ripple/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ripple/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/ripple/
+- **Indexed Coverage**: 2,539 articles (3.72% of 68,319-article corpus, 2018-03-06 to 2026-12-21)
+- **Primary Vertical**: payments
+- **Official / Wikidata**: https://ripple.com, https://www.wikidata.org/wiki/Q16203966
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Ripple (XRP) (2,539 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 68,319 indexed B2B articles (2018-03-06 to 2026-12-21), Ripple (XRP) appears in 2,539 unique releases (3.72% corpus coverage share), concentrated primarily in payments (1,921), sportsbook (298), crypto-casinos (199) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +0.4% coverage volume.
 
-ENTITY INTELLIGENCE HUB · ENTERPRISE BLOCKCHAIN & PAYMENTS
-
-## Ripple (XRP) — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 68,317 indexed B2B articles (2018-03-06 to 2026-12-21), Ripple (XRP) appears in 2,539 unique releases (3.72% corpus coverage share), concentrated primarily in payments (1,921), sportsbook (298), crypto-casinos (199) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +0.4% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 2,539 unique news articles and press releases mentioning Ripple (XRP) across its 68,319-article corpus (3.72% share), spanning 2018-03-06 through 2026-12-21.
+- **Which iGaming and crypto verticals are most associated with Ripple (XRP)?** Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (1,921), sportsbook (298), crypto-casinos (199).
+- **What is the latest indexed announcement involving Ripple (XRP)?** The most recent indexed release (2026-12-21) is "XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/ripple/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/ripple/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/ripple/)
 2,539

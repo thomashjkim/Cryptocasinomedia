@@ -1,9 +1,8 @@
 # Crypto Casino & iGaming Comparisons (2026) | CryptoCasinoMedia
 
-- **Publisher**: CryptoCasinoMedia
-- **Canonical URL**: https://cryptocasinomedia.com/compare/
-- **JSON Endpoint**: https://cryptocasinomedia.com/compare/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/compare/index.md
+- **Hub URL**: https://cryptocasinomedia.com/compare/
+- **Total Comparisons**: 20
+- **Last Updated**: 2026-12-28
 
 > 20 side-by-side comparisons covering crypto casinos, U.S. sportsbooks, prediction markets, B2B platforms, stablecoins, and gaming licenses.
 

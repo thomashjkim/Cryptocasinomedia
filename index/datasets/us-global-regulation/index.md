@@ -3,7 +3,8 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/us-global-regulation/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/us-global-regulation/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/us-global-regulation/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv
+- **Sample Size**: 68,319 articles + 51 US jurisdictions (updated 2026-12-28T14:38:26Z)
 
 > Regulatory announcement volume across global jurisdictions (UKGC, MGA, Curacao, MiCA, Brazil, US) and 51-state US legal tracker.
 

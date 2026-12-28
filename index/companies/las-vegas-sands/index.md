@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/las-vegas-sands/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/las-vegas-sands/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/las-vegas-sands/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/las-vegas-sands/
+- **Indexed Coverage**: 99 articles (0.14% of 68,319-article corpus, 2014-12-16 to 2026-11-24)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://www.sands.com, https://www.wikidata.org/wiki/Q1345724
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Las Vegas Sands (99 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Las Vegas Sands is tracked by CryptoCasinoMedia as a Global Integrated Resort & Casino Operator. Across 68,319 indexed B2B articles (2014-12-16 to 2026-11-24), Las Vegas Sands appears in 99 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (48), regulation (34), sportsbook (14) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -55.6% coverage volume.
 
-ENTITY INTELLIGENCE HUB · GLOBAL INTEGRATED RESORT & CASINO OPERATOR
-
-## Las Vegas Sands — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Las Vegas Sands is tracked by CryptoCasinoMedia as a Global Integrated Resort & Casino Operator. Across 68,317 indexed B2B articles (2014-12-16 to 2026-11-24), Las Vegas Sands appears in 99 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (48), regulation (34), sportsbook (14) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -55.6% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is Las Vegas Sands covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning Las Vegas Sands across its 68,319-article corpus (0.14% share), spanning 2014-12-16 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Las Vegas Sands?** Across indexed coverage, Las Vegas Sands (Global Integrated Resort & Casino Operator) appears most heavily in crypto-casinos (48), regulation (34), sportsbook (14).
+- **What is the latest indexed announcement involving Las Vegas Sands?** The most recent indexed release (2026-11-24) is "SANDS CHINA ANNOUNCES PRICING OF $1.0 BILLION OF SENIOR UNSECURED NOTES", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/las-vegas-sands/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/las-vegas-sands/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/las-vegas-sands/)
 99

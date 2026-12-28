@@ -3,31 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/boyd-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/boyd-gaming/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/boyd-gaming/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/boyd-gaming/
+- **Indexed Coverage**: 75 articles (0.11% of 68,319-article corpus, 2016-06-01 to 2026-12-07)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://www.boydgaming.com, https://www.wikidata.org/wiki/Q4952336
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Boyd Gaming (75 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Boyd Gaming is tracked by CryptoCasinoMedia as a US Regional Casino & Online Gaming Operator. Across 68,319 indexed B2B articles (2016-06-01 to 2026-12-07), Boyd Gaming appears in 75 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (37), sportsbook (20), regulation (14) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.
 
-ENTITY INTELLIGENCE HUB · US REGIONAL CASINO & ONLINE GAMING OPERATOR
-
-## Boyd Gaming — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Boyd Gaming is tracked by CryptoCasinoMedia as a US Regional Casino & Online Gaming Operator. Across 68,317 indexed B2B articles (2016-06-01 to 2026-12-07), Boyd Gaming appears in 75 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (37), sportsbook (20), regulation (14) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/boyd-gaming/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/boyd-gaming/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/boyd-gaming/)
-75
-Indexed Mentions
-0.11%
-Corpus Share (68,317)
-crypto-casinos
-Primary Vertical
-2026-12-07
-Latest Coverage
-
-### Coverage by Vertical
+## Direct Answers (AEO Summary)
+- **How frequently is Boyd Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 75 unique news articles and press releases mentioning Boyd Gaming across its 68,319-article corpus (0.11% share), spanning 2016-06-01 through 2026-12-07.
+- **Which iGaming and crypto verticals are most associated with Boyd Gaming?** Across indexed coverage, Boyd Gaming (US Regional Casino & Online Gaming Operator) appears most heavily in crypto-casinos (37), sportsbook (20), regulation (14).
+- **What is the latest indexed announcement involving Boyd Gaming?** The most recent indexed release (2026-12-07) is "BOYD GAMING CORPORATION ANNOUNCES PRIVATE OFFERING OF $500.0 MILLION SENIOR NOTES DUE 2034 AND CONDITIONAL REDEMPTION OF 4.750% SENIOR NOTES DUE 2027", available in HTML, structured data.json, and index.md formats.
 
 | Vertical | Articles | Share |
 | --- | --- | --- |

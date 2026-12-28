@@ -3,7 +3,8 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/prediction-markets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/prediction-markets/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/prediction-markets/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/prediction-markets/data.csv
+- **Sample Size**: 68,319 indexed B2B articles (updated 2026-12-28T14:38:26Z)
 
 > Empirical coverage index of Kalshi, Polymarket, Robinhood, Crypto.com, CFTC event contracts, and state regulatory litigation across 68,320 articles.
 

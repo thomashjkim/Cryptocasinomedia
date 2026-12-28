@@ -4,6 +4,8 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/data.csv
+- **Methodology**: Direct empirical aggregation of 68,319 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2026-12-28T14:38:26Z).
 
 > First-party empirical benchmarks derived from 68,320 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
 
@@ -45,10 +47,10 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 
 | Vertical | Indexed Articles | Share (%) |
 | --- | --- | --- |
-| payments | 25,575 | 37.43% |
-| sportsbook | 23,325 | 34.14% |
-| crypto-casinos | 9,785 | 14.32% |
-| regulation | 9,062 | 13.26% |
+| payments | 25575 | 37.43% |
+| sportsbook | 23325 | 34.14% |
+| crypto-casinos | 9784 | 14.32% |
+| regulation | 9062 | 13.26% |
 | sweepstakes | 544 | 0.8% |
 | press-releases | 25 | 0.04% |
 | guides | 3 | 0.0% |

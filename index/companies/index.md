@@ -2,18 +2,10 @@
 
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/
-- **JSON Endpoint**: https://cryptocasinomedia.com/companies/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/index.md
-
-> First-party entity intelligence hubs tracking 101 major crypto casino, sportsbook, prediction market, payment rail, and iGaming companies across 68,317 indexed articles.
-
-FIRST-PARTY ENTITY INTELLIGENCE
-
-## Crypto Casino & iGaming Company Intelligence Hubs (2026)
-
-Aggregated mention velocity, vertical distribution, and chronological press release timelines for **101 tracked industry entities**across **68,317 indexed articles**.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/companies/data.csv) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/)
+- **Corpus Size**: 68,319 indexed articles
+- **Tracked Entities**: 101
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/
+- **MCP Tool**: `get_company_intelligence`
 
 | Company / Entity | Sector Role | Mentions | Share | Top Vertical | Feeds |
 | --- | --- | --- | --- | --- | --- |

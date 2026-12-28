@@ -3,15 +3,9 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/index.md
-
-> FanDuel (Flutter Entertainment) leads U.S. online sports betting GGR share through industry-leading Same Game Parlay (SGP) pricing and higher hold rates, while
-
-COMPARISON MATRIX • SPORTSBOOK • UPDATED DECEMBER 27, 2026
-
-## DraftKings vs FanDuel (2026): U.S. Sportsbook & iGaming Market Intelligence
-
-### Quick Answer: DraftKings vs FanDuel
+- **Category**: Sportsbook
+- **Last Verified**: 2026-12-28
+- **Corpus Coverage**: DraftKings: 484 articles tracked | FanDuel: 304 articles tracked
 
 FanDuel (Flutter Entertainment) leads U.S. online sports betting GGR share through industry-leading Same Game Parlay (SGP) pricing and higher hold rates, while DraftKings leads in iGaming cross-sell, Jackpocket digital lottery integration, and standalone technology ownership. Together they control roughly 70%+ of regulated U.S. online sports betting handle.
 

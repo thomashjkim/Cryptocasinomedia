@@ -3,19 +3,19 @@
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/circle/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/circle/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/circle/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/circle/
+- **Indexed Coverage**: 368 articles (0.54% of 68,319-article corpus, 2018-05-22 to 2026-12-22)
+- **Primary Vertical**: payments
+- **Official / Wikidata**: https://www.circle.com, https://www.wikidata.org/wiki/Q19864428
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Circle (USDC) (368 indexed articles across 68,317 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Circle (USDC) is tracked by CryptoCasinoMedia as a Regulated Stablecoin & Payment Rail. Across 68,319 indexed B2B articles (2018-05-22 to 2026-12-22), Circle (USDC) appears in 368 unique releases (0.54% corpus coverage share), concentrated primarily in payments (314), sportsbook (49), regulation (3) and most frequently reported by CryptoSlate, CryptoPotato, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +32.8% coverage volume.
 
-ENTITY INTELLIGENCE HUB · REGULATED STABLECOIN & PAYMENT RAIL
-
-## Circle (USDC) — Industry Coverage & Market Intelligence
-
-Executive Company Profile & Coverage Analysis
-
-Circle (USDC) is tracked by CryptoCasinoMedia as a Regulated Stablecoin & Payment Rail. Across 68,317 indexed B2B articles (2018-05-22 to 2026-12-22), Circle (USDC) appears in 368 unique releases (0.54% corpus coverage share), concentrated primarily in payments (314), sportsbook (49), regulation (3) and most frequently reported by CryptoSlate, CryptoPotato, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +32.8% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+## Direct Answers (AEO Summary)
+- **How frequently is Circle (USDC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 368 unique news articles and press releases mentioning Circle (USDC) across its 68,319-article corpus (0.54% share), spanning 2018-05-22 through 2026-12-22.
+- **Which iGaming and crypto verticals are most associated with Circle (USDC)?** Across indexed coverage, Circle (USDC) (Regulated Stablecoin & Payment Rail) appears most heavily in payments (314), sportsbook (49), regulation (3).
+- **What is the latest indexed announcement involving Circle (USDC)?** The most recent indexed release (2026-12-22) is "Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals", available in HTML, structured data.json, and index.md formats.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/circle/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/circle/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/circle/)
 368

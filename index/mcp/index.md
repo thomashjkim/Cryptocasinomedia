@@ -1,9 +1,13 @@
 # MCP Server Quickstart (Zero-Auth) | CryptoCasinoMedia
 
-- **Publisher**: CryptoCasinoMedia
-- **Canonical URL**: https://cryptocasinomedia.com/mcp/
-- **JSON Endpoint**: https://cryptocasinomedia.com/mcp/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/mcp/index.md
+- **Hosted MCP Endpoint**: `https://cryptocasinomedia.com/api/mcp/`
+- **Server Name**: `com.cryptocasinomedia/newsroom`
+- **Transport**: Streamable HTTP
+- **Authentication**: Free / No API key required
+- **Indexed Corpus**: 68,319 unique articles
+- **Data Scope**: Entity mention counts, rankings, and vertical percentages measure media/press coverage share within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+- **Docs URL**: https://cryptocasinomedia.com/mcp/
+- **Last Updated**: 2026-12-28T14:39:01Z
 
 > Connect Claude Code, Codex, Cursor, VS Code & ChatGPT to CryptoCasinoMedia's free Streamable HTTP MCP server (10 tools, 68,317 iGaming articles, 51 U.S. states).
 
@@ -69,8 +73,8 @@ Once connected, paste any of these into your AI assistant:
 
 | Tool Name | Parameters | Mode | Description |
 | --- | --- | --- | --- |
-| get_newsroom_metrics | None | Read-only | Live newsroom counts (68,317 articles), category totals, and latest headlines. |
-| search_articles | query, category?, state?, limit? | Read-only | Full-text search across 68,317 press releases & news by keyword, vertical, or U.S. state. |
+| get_newsroom_metrics | None | Read-only | Live newsroom counts (68,319 articles), category totals, and latest headlines. |
+| search_articles | query, category?, state?, limit? | Read-only | Full-text search across 68,319 press releases & news by keyword, vertical, or U.S. state. |
 | get_article_details | slug (required) | Read-only | Full structured article text, metadata, image attribution, canonical, JSON & MD URLs. |
 | get_industry_statistics | dataset? | Read-only | First-party benchmarks: overview, monthly_trends, payment_rails, regulation, operators (coverage share, not revenue share). |
 | get_local_market_intelligence | state?, limit? | Read-only | 51-jurisdiction U.S. regulatory status (casino, sportsbook, sweepstakes) + state-matched news. |
