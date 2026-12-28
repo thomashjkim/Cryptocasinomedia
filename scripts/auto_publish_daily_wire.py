@@ -275,7 +275,7 @@ def rewrite_as_original_editorial(parsed, company, cat, entities_ctx, states_ctx
     corpus_facts = []
     if matched_ents:
         corpus_facts.append(
-            "Tracked entities in CryptoCasinoMedia 65,000+ article database: "
+            "Tracked entities in CryptoCasinoMedia 68,300+ article database: "
             + ", ".join(f"{e['name']} ({e.get('mentionCount', 0):,} indexed releases)" for e in matched_ents)
         )
     if matched_states:
@@ -293,52 +293,72 @@ def rewrite_as_original_editorial(parsed, company, cat, entities_ctx, states_ctx
         try:
             import requests
             prompt = (
-                "You are a senior B2B iGaming & crypto gambling journalist at CryptoCasinoMedia.\n"
-                "Rewrite the source announcement below into a 100% original editorial news & analysis article "
-                "so it does NOT read like a syndicated press release.\n"
+                "You are a senior B2B iGaming, prediction markets & crypto gambling journalist at CryptoCasinoMedia.\n"
+                "Rewrite the source announcement below into a 100% original, in-depth editorial news & analysis article "
+                "(target 550-800 words) so it clearly adds Information Gain over any syndicated press release.\n"
                 "Strict rules:\n"
                 "- Write a fresh, factual headline (under 95 chars) that answers what happened and why it matters.\n"
                 "- Write an 'excerpt' (45-60 words) as a direct Answer Capsule containing who, what, key numbers, and market impact.\n"
-                "- Write 4-5 completely original journalistic body paragraphs (no verbatim copying of PR hype, no '/PRNewswire/', no 'thrilled to announce').\n"
-                "- Write a unique 2-3 sentence 'expertAnalysis' incorporating the first-party CryptoCasinoMedia database context provided below.\n"
+                "- Write 6-8 completely original journalistic body paragraphs (no verbatim copying of PR hype, no '/PRNewswire/', no 'thrilled to announce').\n"
+                "- Cover: (1) core announcement facts, (2) strategic/commercial significance, (3) competitive context for operators/B2B suppliers, "
+                "(4) regulatory/compliance implications where relevant, and (5) what industry decision-makers should watch next.\n"
+                "- Write a unique 3-4 sentence 'expertAnalysis' incorporating the first-party CryptoCasinoMedia database context provided below.\n"
                 "- Provide 4-5 specific 'topics' tags accurately matching this article.\n"
-                "- Never mention AI, LLMs, or automated writing.\n"
+                "- Never mention AI, LLMs, or automated writing. Never invent fake dollar figures or fake quotes.\n"
                 "Return ONLY valid JSON with keys: title, excerpt, lede, body (array of strings), expertAnalysis, topics (array of strings).\n\n"
                 f"Category: {cat}\n"
                 f"Company: {company}\n"
-                f"First-Party Corpus Context: {' | '.join(corpus_facts) or 'Global iGaming & crypto market coverage'}\n"
+                f"First-Party Corpus Context: {' | '.join(corpus_facts) or 'Global iGaming, prediction market, stablecoin & crypto market coverage'}\n"
                 f"Source Headline: {parsed['title']}\n"
-                f"Source Facts:\n" + "\n".join(parsed["body"][:6])
+                f"Source Facts:\n" + "\n".join(parsed["body"][:8])
             )
             url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
-            resp = requests.post(
-                url,
-                headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-                json={
-                    "contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {"temperature": 0.35, "responseMimeType": "application/json"},
-                },
-                timeout=35,
-            )
-            if resp.status_code == 200:
+            resp = None
+            for attempt in range(3):
+                try:
+                    resp = requests.post(
+                        url,
+                        headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+                        json={
+                            "contents": [{"parts": [{"text": prompt}]}],
+                            "generationConfig": {"temperature": 0.35, "responseMimeType": "application/json"},
+                        },
+                        timeout=90,
+                    )
+                    if resp.status_code == 200:
+                        break
+                    if resp.status_code in (429, 500, 502, 503, 504):
+                        wait_s = 5 * (attempt + 1)
+                        print(f"  Gemini HTTP {resp.status_code}, retrying in {wait_s}s (attempt {attempt + 1}/3)...")
+                        time.sleep(wait_s)
+                        continue
+                    break
+                except Exception as retry_err:
+                    if attempt < 2:
+                        wait_s = 4 * (attempt + 1)
+                        print(f"  Gemini {type(retry_err).__name__}, retrying in {wait_s}s (attempt {attempt + 1}/3)...")
+                        time.sleep(wait_s)
+                    else:
+                        raise
+            if resp is not None and resp.status_code == 200:
                 text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
                 rewritten = json.loads(text)
-                if rewritten.get("title") and isinstance(rewritten.get("body"), list) and len(rewritten["body"]) >= 3:
+                if rewritten.get("title") and isinstance(rewritten.get("body"), list) and len(rewritten["body"]) >= 4:
                     return {
                         "title": str(rewritten["title"]).strip(),
-                        "excerpt": str(rewritten.get("excerpt") or parsed["excerpt"]).strip()[:300],
+                        "excerpt": str(rewritten.get("excerpt") or parsed["excerpt"]).strip()[:320],
                         "lede": str(rewritten.get("lede") or rewritten["body"][0]).strip(),
                         "body": [str(p).strip() for p in rewritten["body"] if str(p).strip()],
                         "expertAnalysis": str(rewritten.get("expertAnalysis") or "").strip(),
                         "topics": [str(t).strip() for t in (rewritten.get("topics") or [])[:5] if str(t).strip()],
                     }
         except Exception as e:
-            print(f"  Note: Editorial rewrite fallback used ({type(e).__name__})")
+            print(f"  Note: Editorial rewrite fallback used after retries ({type(e).__name__})")
 
     # Unique, fact-driven fallback (zero copy-paste boilerplate)
     fig_clause = f" Key disclosed figures include {', '.join(uniq_figs)}." if uniq_figs else ""
     ent_clause = (
-        f" In CryptoCasinoMedia's 65,000+ article database, {matched_ents[0]['name']} now accounts for "
+        f" In CryptoCasinoMedia's 68,300+ article database, {matched_ents[0]['name']} now accounts for "
         f"{matched_ents[0].get('mentionCount', 0):,} tracked industry announcements."
         if matched_ents
         else ""
