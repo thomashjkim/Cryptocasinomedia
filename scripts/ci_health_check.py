@@ -193,26 +193,47 @@ def check_robots_txt():
 
 
 def check_single_source_of_truth():
-    print("\n6. Single Source of Truth (No Stale Hardcoded Counts)")
-    stale_re = re.compile(r"\b(30,000\+|30,011\+?|45,000\+|45k\b)")
+    print("\n6. Single Source of Truth (Exact Dynamic Corpus Count Check)")
+    slugs = set()
+    data_files = [os.path.join(ROOT, "data/articles_master.json")] + sorted(
+        glob.glob(os.path.join(ROOT, "data/articles_archive_*.json"))
+    )
+    for fp in data_files:
+        if not os.path.exists(fp):
+            continue
+        with open(fp, "r", encoding="utf-8") as f:
+            for item in json.load(f):
+                if item.get("slug"):
+                    slugs.add(item["slug"])
+    true_count = len(slugs)
+    true_fmt = f"{true_count:,}"
+
+    # Verify index/mcp/data.json exact match
+    mcp_data_path = os.path.join(ROOT, "index/mcp/data.json")
+    if os.path.exists(mcp_data_path):
+        md = json.load(open(mcp_data_path, encoding="utf-8"))
+        if md.get("totalCorpusArticles") != true_count:
+            err(
+                f"index/mcp/data.json: totalCorpusArticles={md.get('totalCorpusArticles')} != true corpus {true_count} (run scripts/sync_all_counts.py)"
+            )
+
+    # Verify MCP server & .well-known discovery files contain the exact current count
     ssot_files = [
         "api/mcp.js",
+        "server.json",
         "index/.well-known/mcp/server-card.json",
         "index/.well-known/ai-catalog.json",
         "index/.well-known/agent.json",
-        "index/mcp/data.json",
-        "index/mcp/index.md",
     ]
     for rel in ssot_files:
         p = os.path.join(ROOT, rel)
         if not os.path.exists(p):
             continue
         content = open(p, encoding="utf-8").read()
-        hits = stale_re.findall(content)
-        if hits:
-            err(f"{rel}: stale hardcoded corpus counts found: {sorted(set(hits))}")
-    if not any("stale hardcoded" in e for e in ERRORS):
-        ok("Zero stale 30k/45k counts found in MCP/.well-known discovery files")
+        if true_fmt not in content:
+            err(f"{rel}: missing current corpus count {true_fmt} (run scripts/sync_all_counts.py)")
+    if not any("run scripts/sync_all_counts.py" in e for e in ERRORS):
+        ok(f"Exact SSOT count {true_fmt} verified across MCP, server.json, .well-known & /mcp/")
 
 
 def main():
