@@ -30,7 +30,13 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (58687)
+### Articles & Coverage (58688)
+
+crypto casinos • Source: Formula Spin • Dec 28, 2026
+
+#### [Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
+
+The game provider heads to Barcelona with original content, custom game development capabilities, configurable RTP, fast localization, and a promotional toolkit built around operator needs.
 
 crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 24, 2026
 
