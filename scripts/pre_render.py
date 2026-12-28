@@ -2112,6 +2112,8 @@ def renderAuthorPage(author):
     expertise_badges = "".join([f'<span class="px-2.5 py-1 bg-blue-50 border border-blue-200 text-blue-800 text-xs font-semibold rounded-sm">{exp}</span>' for exp in author.get('expertise', sorted(list(covered_sections)))])
     topics_badges = "".join([f'<a href="/topic/{t.lower().replace(" ", "-")}/" class="px-2.5 py-1 bg-gray-100 hover:bg-gray-200 text-gray-700 text-xs font-medium rounded-sm transition-colors">{t}</a>' for t in author.get('featured_topics', sorted(list(covered_topics))[:12])])
 
+    max_author_articles = 30
+    visible_author_articles = author_articles[:max_author_articles]
     articles_html = "".join([f"""
                 <div class="border-b border-gray-200 py-6 last:border-0">
                     <div class="flex items-center gap-2 mb-2 text-xs text-gray-500 font-sans">
@@ -2126,7 +2128,14 @@ def renderAuthorPage(author):
                     </h3>
                     <p class="text-sm text-gray-600 font-sans m-0 leading-relaxed">{a['excerpt']}</p>
                 </div>
-            """ for a in author_articles])
+            """ for a in visible_author_articles])
+    if len(author_articles) > max_author_articles:
+        articles_html += f"""
+                <div class="mt-6 pt-4 border-t border-gray-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-gray-600 font-sans">
+                    <span>Showing latest <strong>{max_author_articles}</strong> of <strong>{len(author_articles):,}</strong> articles reviewed or authored by {author['name']}.</span>
+                    <a href="/press-releases/" class="inline-flex items-center font-semibold text-blue-700 hover:underline">Browse full archive →</a>
+                </div>
+            """
             
     avatar_html = f'<img src="{author["avatar"]}" alt="{author["name"]}" class="w-28 h-28 sm:w-32 sm:h-32 rounded-full object-cover shadow-md border-2 border-gray-200 shrink-0" />' if author.get('avatar') else f'<div class="w-24 h-24 rounded-full bg-blue-900 text-white font-bold text-2xl flex items-center justify-center shadow-md border-2 border-blue-800 shrink-0 font-mono">{author.get("initials", author["name"][:2].upper())}</div>'
 
