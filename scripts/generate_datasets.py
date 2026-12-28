@@ -429,7 +429,7 @@ def build_all_datasets():
     src_rows_html = [[html_lib.escape(r["source"]), f'{r["count"]:,}', f'{r["sharePct"]}%'] for r in stats["topSources"]]
     hub_main = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Datasets &amp; Statistics</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Datasets &amp; Statistics</span></nav>
       <div class="border-b border-gray-200 pb-8 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">FIRST-PARTY EMPIRICAL BENCHMARKS</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Crypto Casino &amp; iGaming Industry Statistics (2026)</h1>
@@ -548,7 +548,7 @@ def build_all_datasets():
     t_rows = [[html_lib.escape(r["topic"]), f'{r["count"]:,}'] for r in stats["topTopics"]]
     main1 = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Market Trends</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Market Trends</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 01 · TIME SERIES</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Monthly Crypto Casino &amp; iGaming Market Trends</h1>
@@ -592,7 +592,7 @@ def build_all_datasets():
     st_rows_html = [[f'<a href="{r["url"]}" class="text-blue-700 hover:underline font-medium">{html_lib.escape(r["state"])}</a>', html_lib.escape(r["code"]), html_lib.escape(r["online_casino"]), html_lib.escape(r["sports_betting"]), html_lib.escape(r["sweepstakes"][:65])] for r in stats["usStateRows"]]
     main2 = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">US &amp; Global Regulation</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">US &amp; Global Regulation</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 02 · REGULATORY COMPLIANCE</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">US 51-State &amp; Global Regulatory Index (2026)</h1>
@@ -635,7 +635,7 @@ def build_all_datasets():
     pay_rows_html = [[html_lib.escape(r["rail"]), f'{r["allArticleMentions"]:,}', f'{r["allSharePct"]}%', f'{r["paymentsVerticalMentions"]:,}', f'{r["paymentsVerticalSharePct"]}%'] for r in stats["paymentRails"]]
     main3 = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Payment Rails</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Payment Rails</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 03 · PAYMENTS &amp; SETTLEMENT</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Crypto Payment Rails &amp; Stablecoin Adoption (2026)</h1>
@@ -671,7 +671,7 @@ def build_all_datasets():
     op_rows_html = [[str(i + 1), html_lib.escape(r["entity"]), f'{r["mentions"]:,}', f'{r["sharePct"]}%'] for i, r in enumerate(stats["operatorMomentum"])]
     main4 = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Operator Momentum</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Operator Momentum</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 04 · ENTITY VELOCITY</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Operator &amp; Supplier Coverage Momentum (2026)</h1>
@@ -730,7 +730,7 @@ def build_all_datasets():
     ]
     main5 = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Sweepstakes Casinos</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Sweepstakes Casinos</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 05 · US SWEEPSTAKES COMPLIANCE</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">US 51-State Sweepstakes Casino Legal Matrix (2026)</h1>
@@ -788,7 +788,7 @@ def build_all_datasets():
     pm_rows.sort(key=lambda x: -x["mentions"])
     main6 = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Prediction Markets</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Prediction Markets</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 06 · PREDICTION MARKETS &amp; EVENT CONTRACTS</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Prediction Markets &amp; Event Contracts Index (2026)</h1>
@@ -843,7 +843,7 @@ def build_all_datasets():
     lic_rows.sort(key=lambda x: -x["mentions"])
     main7 = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Global Licensing Index</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Global Licensing Index</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 07 · GLOBAL LICENSING &amp; JURISDICTIONS</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Global Crypto &amp; iGaming Licensing Index (2026)</h1>
@@ -893,7 +893,7 @@ def build_all_datasets():
     deal_rows.sort(key=lambda x: -x["mentions"])
     main8 = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">M&amp;A &amp; Funding</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/datasets/" class="hover:text-gray-900">Datasets</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">M&amp;A &amp; Funding</span></nav>
       <div class="border-b border-gray-200 pb-6 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">DATASET 08 · CORPORATE DEAL FLOW</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">iGaming &amp; Crypto Casino M&amp;A &amp; Funding Index (2026)</h1>

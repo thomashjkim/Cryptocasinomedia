@@ -434,7 +434,7 @@ def build_all_companies():
 
         main_html = f"""
         <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-          <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/companies/" class="hover:text-gray-900">Company Intelligence</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">{html_lib.escape(name)}</span></nav>
+          <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/companies/" class="hover:text-gray-900">Company Intelligence</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">{html_lib.escape(name)}</span></nav>
           <div class="border-b border-gray-200 pb-8 mb-8">
             <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">ENTITY INTELLIGENCE HUB · {html_lib.escape(role.upper())}</div>
             <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">{html_lib.escape(name)} — Industry Coverage &amp; Market Intelligence</h1>
@@ -667,7 +667,7 @@ def build_all_companies():
     ]
     hub_main = f"""
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-      <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Company Intelligence</span></nav>
+      <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Company Intelligence</span></nav>
       <div class="border-b border-gray-200 pb-8 mb-8">
         <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">FIRST-PARTY ENTITY INTELLIGENCE</div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Crypto Casino &amp; iGaming Company Intelligence Hubs (2026)</h1>

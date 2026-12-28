@@ -99,25 +99,26 @@
 </head>
 
 <body class="min-h-screen bg-white text-gray-900 font-sans flex flex-col selection:bg-blue-100 selection:text-blue-900">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     
     <!-- Hidden static forms for Netlify Forms detection -->
     <form hidden method='POST' name='contact'>
         <input type="hidden" name="form-name" value="contact">
-        <input name="name">
-        <input name="email">
-        <input name="subject">
-        <textarea name="message"></textarea>
+        <input tabindex="-1" aria-hidden="true" name="name">
+        <input tabindex="-1" aria-hidden="true" name="email">
+        <input tabindex="-1" aria-hidden="true" name="subject">
+        <textarea tabindex="-1" aria-hidden="true" name="message"></textarea>
     </form>
     <form hidden method='POST' name='press-release'>
         <input type="hidden" name="form-name" value="press-release">
-        <input name="company">
-        <input name="contact-name">
-        <input name="email">
-        <input name="distribution-date">
-        <input name="headline">
-        <select name="category"></select>
-        <textarea name="body"></textarea>
-        <input name="image-url">
+        <input tabindex="-1" aria-hidden="true" name="company">
+        <input tabindex="-1" aria-hidden="true" name="contact-name">
+        <input tabindex="-1" aria-hidden="true" name="email">
+        <input tabindex="-1" aria-hidden="true" name="distribution-date">
+        <input tabindex="-1" aria-hidden="true" name="headline">
+        <select tabindex="-1" aria-hidden="true" name="category"></select>
+        <textarea tabindex="-1" aria-hidden="true" name="body"></textarea>
+        <input tabindex="-1" aria-hidden="true" name="image-url">
     </form>
 
     <!-- 상단 유틸리티 바 -->
@@ -149,7 +150,7 @@
                         <span class="font-semibold tracking-tight text-lg text-gray-900">CryptoCasinoMedia</span>
                     </div>
                 </a>
-                <nav class="hidden lg:flex items-center">
+                <nav aria-label="Primary navigation" class="hidden lg:flex items-center">
                     <a href="/press-releases/" style="margin-right: 1.5rem;" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap flex-shrink-0 text-gray-900">Press Releases</a>
                     <a href="/crypto-casinos/" style="margin-right: 1.5rem;" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap flex-shrink-0 text-gray-900">Crypto Casinos</a>
                     <a href="/sportsbook/" style="margin-right: 1.5rem;" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap flex-shrink-0 text-gray-900">Sportsbook</a>
@@ -158,7 +159,7 @@
                     <!-- More Dropdown (Clickable & Hoverable) -->
                     <div class="relative group" style="margin-right: 1.5rem;">
                         <button type="button" onclick="toggleMoreDropdown(event)" class="text-[13px] font-medium text-gray-900 hover:text-blue-700 py-5 flex items-center gap-1 transition-colors whitespace-nowrap cursor-pointer outline-none">
-                            More <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-gray-400 group-hover:text-blue-700 transition-transform"></i>
+                            More <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-gray-400 group-hover:text-blue-700 transition-transform" aria-hidden="true"></i>
                         </button>
                         <div id="more-dropdown-menu" class="hidden group-hover:block absolute left-0 top-[90%] w-48 bg-white border border-gray-200 rounded-md shadow-lg z-50 py-2">
                             <a href="/payments/" class="block px-4 py-2 text-xs font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-700">Payments</a>
@@ -171,13 +172,13 @@
                 </nav>
                 <div class="hidden lg:flex items-center relative flex-shrink-0" style="margin-left: 2.5rem;">
                     <div class="flex items-center border border-gray-200 rounded-sm px-2.5 py-1 bg-gray-50 focus-within:bg-white focus-within:border-gray-400 transition-colors">
-                        <i data-lucide="search" class="w-[14px] h-[14px] text-gray-400 mr-2"></i>
-                        <input id="search-input" type="text" placeholder="Search news..." class="bg-transparent text-xs outline-none w-36 xl:w-44 text-gray-800 placeholder-gray-400 font-medium">
+                        <i data-lucide="search" class="w-[14px] h-[14px] text-gray-400 mr-2" aria-hidden="true"></i>
+                        <input id="search-input" type="text" placeholder="Search news..." class="bg-transparent text-xs outline-none w-36 xl:w-44 text-gray-800 placeholder-gray-400 font-medium" aria-label="Search news">
                     </div>
                 </div>
                 <div class="lg:hidden flex items-center">
-                    <button onclick="toggleMobileMenu()" class="text-gray-500 hover:text-gray-900 p-2">
-                        <i id="mobile-menu-icon" data-lucide="menu" class="w-6 h-6"></i>
+                    <button onclick="toggleMobileMenu()" class="text-gray-500 hover:text-gray-900 p-2" aria-expanded="false" aria-controls="mobile-menu">
+                        <i id="mobile-menu-icon" data-lucide="menu" class="w-6 h-6" aria-hidden="true"></i>
                     </button>
                 </div>
             </div>
@@ -236,7 +237,7 @@
                                     </span>
                                 </div>
                                 <div class="text-[13px] text-gray-500 flex items-center gap-2">
-                                    <i data-lucide="calendar" class="w-[14px] h-[14px]"></i>
+                                    <i data-lucide="calendar" class="w-[14px] h-[14px]" aria-hidden="true"></i>
                                     <time datetime="2026-09-17T09:00:00Z">September 17, 2026</time>
                                     <span class="text-gray-300">•</span>
                                     <span>Attributed Source</span>
@@ -440,7 +441,7 @@
                     </p>
                 </div>
                 <div>
-                    <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h4>
+                    <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h2>
                     <ul class="space-y-2 text-sm text-gray-400">
                         <li><a href="/local/" class="hover:text-white transition-colors">Local Data Hub</a></li>
                         <li><a href="/press-releases/" class="hover:text-white transition-colors">Press Releases</a></li>
@@ -450,7 +451,7 @@
                     </ul>
                 </div>
                 <div>
-                    <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h4>
+                    <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h2>
                     <ul class="space-y-2 text-sm text-gray-400">
                         <li><a href="/about/" class="hover:text-white transition-colors">About Us</a></li>
                         <li><a href="/editorial-standards/" class="hover:text-white transition-colors">Editorial Standards</a></li>

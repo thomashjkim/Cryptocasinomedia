@@ -2787,3 +2787,26 @@ footer a:hover {
   color: #ffffff;
 }
 
+/* SC 1.4.3 Upgrade muted gray-400 on light surfaces to AA 4.5:1+ (#596170 = 6.3:1 on white) */
+.text-gray-400 {
+  color: #596170;
+}
+
+footer .text-gray-400,
+.bg-gray-900 .text-gray-400,
+.bg-blue-900 .text-gray-400 {
+  color: #d1d5db;
+}
+
+/* SC 2.3.3 Animation from Interactions / Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+

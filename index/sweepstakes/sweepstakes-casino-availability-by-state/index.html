@@ -79,6 +79,7 @@
     <script defer src="/js/view-switcher.js"></script>
 </head>
 <body class="bg-gray-50 text-gray-900 min-h-screen flex flex-col font-sans">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <div id="utility-top-bar" class="hidden lg:block bg-gray-100 border-b border-gray-200 text-[11px] text-gray-600 font-sans">
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex justify-between items-center">
         <div class="font-medium tracking-wide text-gray-700 uppercase">
@@ -107,7 +108,7 @@
     <span class="font-semibold tracking-tight text-lg text-gray-900">CryptoCasinoMedia</span>
 </div>
             </a>
-            <nav class="hidden lg:flex items-center space-x-4 xl:space-x-6">
+            <nav aria-label="Primary navigation" class="hidden lg:flex items-center space-x-4 xl:space-x-6">
                 <a href="/press-releases/" class="text-[13px] font-medium transition-colors py-5 whitespace-nowrap flex-shrink-0 text-gray-900 hover:text-blue-700">Press Releases</a>
                 <a href="/crypto-casinos/" class="text-[13px] font-medium transition-colors py-5 whitespace-nowrap flex-shrink-0 text-gray-900 hover:text-blue-700">Crypto Casinos</a>
                 <a href="/sportsbook/" class="text-[13px] font-medium transition-colors py-5 whitespace-nowrap flex-shrink-0 text-gray-900 hover:text-blue-700">Sportsbook</a>
@@ -121,9 +122,9 @@
                     <svg class="w-3.5 h-3.5 text-gray-400 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                     </svg>
-                    <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-36 xl:w-44 text-gray-800 placeholder-gray-400 font-medium">
+                    <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-36 xl:w-44 text-gray-800 placeholder-gray-400 font-medium" aria-label="Search news">
                 </div>
-                <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
+                <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto" role="status" aria-live="polite"></div>
             </div>
             <div class="lg:hidden flex items-center">
                 <button id="mobile-menu-open-btn" onclick="openMobileMenu()" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer" class="w-11 h-11 flex items-center justify-center text-gray-700 hover:text-gray-900 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600">
@@ -166,7 +167,7 @@
                     <svg class="w-4 h-4 text-gray-400 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                     </svg>
-                    <input id="mobile-search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-sm outline-none w-full text-gray-800 placeholder-gray-500 font-medium">
+                    <input id="mobile-search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-sm outline-none w-full text-gray-800 placeholder-gray-500 font-medium" aria-label="Search news">
                 </div>
             </div>
 
@@ -1381,7 +1382,7 @@
                     </p>
                 </div>
                 <div>
-                    <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h4>
+                    <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h2>
                     <ul class="space-y-2 text-sm text-gray-400">
                         <li><a href="/press-releases/" class="hover:text-white transition-colors">Press Releases</a></li>
                         <li><a href="/crypto-casinos/" class="hover:text-white transition-colors">Crypto Casinos</a></li>

@@ -35,25 +35,26 @@
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
 </head>
 <body class="min-h-screen bg-white text-gray-900 font-sans flex flex-col selection:bg-blue-100 selection:text-blue-900">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- Static forms definition -->
-    <form name="contact" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+    <form name="contact" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden aria-hidden="true">
         <input type="hidden" name="form-name" value="contact">
-        <input name="name">
-        <input name="email">
-        <input name="subject">
-        <textarea name="message"></textarea>
+        <input tabindex="-1" aria-hidden="true" name="name">
+        <input tabindex="-1" aria-hidden="true" name="email">
+        <input tabindex="-1" aria-hidden="true" name="subject">
+        <textarea tabindex="-1" aria-hidden="true" name="message"></textarea>
     </form>
-    <form name="press-release" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+    <form name="press-release" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden aria-hidden="true">
         <input type="hidden" name="form-name" value="press-release">
-        <input name="company">
-        <input name="contact-name">
-        <input name="email">
-        <input name="distribution-date">
-        <input name="headline">
-        <select name="category"></select>
-        <textarea name="body"></textarea>
-        <input name="image-url">
+        <input tabindex="-1" aria-hidden="true" name="company">
+        <input tabindex="-1" aria-hidden="true" name="contact-name">
+        <input tabindex="-1" aria-hidden="true" name="email">
+        <input tabindex="-1" aria-hidden="true" name="distribution-date">
+        <input tabindex="-1" aria-hidden="true" name="headline">
+        <select tabindex="-1" aria-hidden="true" name="category"></select>
+        <textarea tabindex="-1" aria-hidden="true" name="body"></textarea>
+        <input tabindex="-1" aria-hidden="true" name="image-url">
     </form>
 
     <!-- 상단 유틸리티 바 -->
@@ -87,7 +88,7 @@
                 </div>
             
                         </a>
-                        <nav class="hidden lg:flex items-center gap-6 xl:gap-8">
+                        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6 xl:gap-8">
                             
                 <a href="/press-releases/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
                     Press Releases
@@ -121,13 +122,13 @@
                         <div class="hidden lg:flex items-center relative">
                             <div class="flex items-center border border-gray-200 rounded-sm px-2.5 py-1 bg-gray-50 focus-within:bg-white focus-within:border-gray-400 transition-colors">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-400 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
-                                <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-400 font-medium">
+                                <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-400 font-medium" aria-label="Search news">
                             </div>
                             <!-- Live Search Results -->
-                            <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
+                            <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto" role="status" aria-live="polite"></div>
                         </div>
                         <div class="lg:hidden flex items-center">
-                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" class="text-gray-700 hover:text-gray-900 p-2 focus:outline-none">
+                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" class="text-gray-700 hover:text-gray-900 p-2 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu">
                                 <span id="mobile-menu-icon-container">
                                     <svg id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
                                 </span>
@@ -176,7 +177,7 @@
     <!-- 메인 콘텐츠 영역 -->
     <main id="main-content" class="flex-grow">
         <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 animate-fade-in">
-          <nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/companies/" class="hover:text-gray-900">Company Intelligence</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Ethereum (ETH)</span></nav>
+          <nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/companies/" class="hover:text-gray-900">Company Intelligence</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">Ethereum (ETH)</span></nav>
           <div class="border-b border-gray-200 pb-8 mb-8">
             <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">ENTITY INTELLIGENCE HUB · SMART CONTRACT &amp; WEB3 GAMING NETWORK</div>
             <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Ethereum (ETH) — Industry Coverage &amp; Market Intelligence</h1>
@@ -263,7 +264,7 @@
                             </p>
                         </div>
                         <div>
-                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h4>
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h2>
                             <ul class="space-y-2 text-sm text-gray-400">
                                 <li><a href="/press-releases/" class="hover:text-white transition-colors">Press Releases</a></li>
                                 <li><a href="/regulation/" class="hover:text-white transition-colors">Regulation & Compliance</a></li>
@@ -277,7 +278,7 @@
                             </ul>
                         </div>
                         <div>
-                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h4>
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h2>
                             <ul class="space-y-2 text-sm text-gray-400">
                                 <li><a href="/about/" class="hover:text-white transition-colors">About Us</a></li>
                                 <li><a href="/editorial-standards/" class="hover:text-white transition-colors">Editorial Standards</a></li>

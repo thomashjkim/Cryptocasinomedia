@@ -354,12 +354,12 @@ def renderHeader(currentPath):
                                 <input id="search-input" type="text" aria-label="Search news" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-500 font-medium">
                             </div>
                             <!-- Live Search Results -->
-                            <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
+                            <div id="search-results-overlay" role="status" aria-live="polite" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
                         </div>
                         <div class="lg:hidden flex items-center">
-                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" class="text-gray-700 hover:text-gray-900 p-2 focus:outline-none">
+                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="text-gray-700 hover:text-gray-900 p-2">
                                 <span id="mobile-menu-icon-container">
-                                    <svg id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+                                    <svg aria-hidden="true" id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
                                 </span>
                             </button>
                         </div>
@@ -1089,7 +1089,7 @@ def renderArticlePage(slug):
                                 <section id="key-takeaways" data-semantic-role="key-takeaways" class="my-6 bg-slate-50 border border-slate-200 rounded-lg p-5 font-sans">
                                     <div class="flex items-center gap-2 mb-3">
                                         <span class="bg-blue-700 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">AEO Fast Facts</span>
-                                        <h3 class="text-sm font-bold text-gray-900 uppercase tracking-wider m-0">Key Takeaways & Industry Overview</h3>
+                                        <h2 class="text-sm font-bold text-gray-900 uppercase tracking-wider m-0">Key Takeaways & Industry Overview</h2>
                                     </div>
                                     <ul class="space-y-2.5 pl-0 list-none m-0">
                                         {takeaway_lis}
@@ -1656,7 +1656,7 @@ def renderSubmitPage():
         </a>
     </div>
 
-    <div id="pr-success" class="hidden mb-8 p-4 bg-green-50 border border-green-200 text-green-800 text-sm font-medium rounded-sm">
+    <div id="pr-success" role="status" aria-live="polite" class="hidden mb-8 p-4 bg-green-50 border border-green-200 text-green-800 text-sm font-medium rounded-sm">
         Thank you for your submission! Our editorial team will review your press release and follow up within 1-3 business days.
     </div>
 
