@@ -36,7 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Licensing**. This archiv
 - [regulation | Dec 02, 2026• CDC Gaming Senate committee advances CFTC nominees in unanimous vote The Senate Agriculture Committee voted unanimously to advance Nathan Anonick and Matthew Rowland‘s nominations to serve as Commodity Futures Trading Commission commissioners, sending both to the full Senate for confirmation. “Advancing these nominees represent](https://cryptocasinomedia.com/press-releases/senate-committee-advances-cftc-nominees-in-unanimous-vote-2026/)
 - [regulation | Dec 01, 2026• CryptoSlate Nvidia moves to track its AI chips worldwide as Jensen Huang faces national security scrutiny Providers will use Fleet Intelligence for export audits as a separate US rule ties some chip licenses to who can access computing power remotely.](https://cryptocasinomedia.com/press-releases/nvidia-moves-to-track-its-ai-chips-worldwide-as-jensen-huang-faces-national-se-2026/)
 - [regulation | Nov 30, 2026• CDC Gaming End corruption caucus pushes prediction market ban for federal officials U.S. Reps. Jason Crow (D-Colo.) and Mike Levin (D-Calif.) are proposing legislation to ban elected officials and senior federal employees from trading on prediction markets. The Democratic congressmen, who co-chair the End Corruption Caucus with Rep. Alexandri](https://cryptocasinomedia.com/press-releases/end-corruption-caucus-pushes-prediction-market-ban-for-federal-officials-2026/)
-Showing page 1 of 448 (**8956**releases)
+Showing page 1 of 480 (**9595**releases)
 Per page:
 
 ### Section Filter

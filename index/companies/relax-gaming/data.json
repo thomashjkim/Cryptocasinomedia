@@ -10,22 +10,22 @@
     "officialUrl": "https://relax-gaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 101,
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 112,
   "corpusSharePct": 0.15,
-  "qoqChangePct": -77.8,
-  "companyOverview": "Relax Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator & Slot Studio. Across 68,319 indexed B2B articles (2018-08-20 to 2026-10-29), Relax Gaming appears in 101 unique releases (0.15% corpus coverage share), concentrated primarily in crypto-casinos (60), regulation (22), sportsbook (14) and most frequently reported by CasinoBeats, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -77.8% coverage volume.",
+  "qoqChangePct": -53.3,
+  "companyOverview": "Relax Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator & Slot Studio. Across 73,320 indexed B2B articles (2018-08-20 to 2026-11-27), Relax Gaming appears in 112 unique releases (0.15% corpus coverage share), concentrated primarily in crypto-casinos (70), regulation (22), sportsbook (14) and most frequently reported by CasinoBeats, Focus Gaming News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2018-08-20",
-    "latest": "2026-10-29"
+    "latest": "2026-11-27"
   },
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 60
+      "count": 70
     },
     {
       "category": "regulation",
@@ -37,7 +37,7 @@
     },
     {
       "category": "payments",
-      "count": 4
+      "count": 5
     },
     {
       "category": "sweepstakes",
@@ -47,11 +47,11 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 2
+      "count": 7
     },
     {
       "quarter": "2026-Q3",
-      "count": 9
+      "count": 15
     },
     {
       "quarter": "2026-Q2",
@@ -88,16 +88,16 @@
       "count": 30
     },
     {
+      "source": "Gaming Intelligence",
+      "count": 11
+    },
+    {
       "source": "Gambling Insider",
       "count": 8
     },
     {
       "source": "SBC News",
       "count": 7
-    },
-    {
-      "source": "iGamingFuture",
-      "count": 1
     }
   ],
   "intelligenceEvents": [],
@@ -106,18 +106,58 @@
   "faq": [
     {
       "question": "How frequently is Relax Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 101 unique news articles and press releases mentioning Relax Gaming across its 68,319-article corpus (0.15% share), spanning 2018-08-20 through 2026-10-29."
+      "answer": "CryptoCasinoMedia tracks 112 unique news articles and press releases mentioning Relax Gaming across its 73,320-article corpus (0.15% share), spanning 2018-08-20 through 2026-11-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Relax Gaming?",
-      "answer": "Across indexed coverage, Relax Gaming (iGaming Aggregator & Slot Studio) appears most heavily in crypto-casinos (60), regulation (22), sportsbook (14)."
+      "answer": "Across indexed coverage, Relax Gaming (iGaming Aggregator & Slot Studio) appears most heavily in crypto-casinos (70), regulation (22), sportsbook (14)."
     },
     {
       "question": "What is the latest indexed announcement involving Relax Gaming?",
-      "answer": "The most recent indexed release (2026-10-29) is \"Relax Gaming adds cash prizes to fan-favourite series with Nuclear Tumble\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-27) is \"GI Games Round-up featuring Relax Gaming, Pragmatic Play and more\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "GI Games Round-up featuring Relax Gaming, Pragmatic Play and more",
+      "slug": "gi-games-round-up-featuring-relax-gaming-pragmatic-play-and-more-2026",
+      "publishedAt": "2026-11-27T10:55:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-relax-gaming-pragmatic-play-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-relax-gaming-pragmatic-play-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-relax-gaming-pragmatic-play-and-more-2026/index.md"
+    },
+    {
+      "title": "Relax Gaming names Robin Becker as director of marketing",
+      "slug": "relax-gaming-names-robin-becker-as-director-of-marketing-2026",
+      "publishedAt": "2026-11-24T10:21:37Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-names-robin-becker-as-director-of-marketing-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-names-robin-becker-as-director-of-marketing-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-names-robin-becker-as-director-of-marketing-2026/index.md"
+    },
+    {
+      "title": "GI Games Round-up featuring Yggdrasil, BGaming and more",
+      "slug": "gi-games-round-up-featuring-yggdrasil-bgaming-and-more-2026",
+      "publishedAt": "2026-11-20T12:11:10Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-yggdrasil-bgaming-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-yggdrasil-bgaming-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-yggdrasil-bgaming-and-more-2026/index.md"
+    },
+    {
+      "title": "GI Games Round-up featuring Playtech, Relax Gaming and more",
+      "slug": "gi-games-round-up-featuring-playtech-relax-gaming-and-more-2026",
+      "publishedAt": "2026-10-30T11:43:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-relax-gaming-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-relax-gaming-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-relax-gaming-and-more-2026/index.md"
+    },
     {
       "title": "Relax Gaming adds cash prizes to fan-favourite series with Nuclear Tumble",
       "slug": "relax-gaming-adds-cash-prizes-to-fan-favourite-series-with-nuclear-tumble-2026",
@@ -127,6 +167,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-adds-cash-prizes-to-fan-favourite-series-with-nuclear-tumble-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-adds-cash-prizes-to-fan-favourite-series-with-nuclear-tumble-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-adds-cash-prizes-to-fan-favourite-series-with-nuclear-tumble-2026/index.md"
+    },
+    {
+      "title": "GI Games Round-up featuring Relax Gaming, Play’n GO and more",
+      "slug": "gi-games-round-up-featuring-relax-gaming-playn-go-and-more-2026",
+      "publishedAt": "2026-10-09T11:08:42Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-relax-gaming-playn-go-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-relax-gaming-playn-go-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-relax-gaming-playn-go-and-more-2026/index.md"
     },
     {
       "title": "Relax Gaming turns up the voltage with expanding wilds in CloudForge",
@@ -149,6 +199,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gamings-money-train-5-hits-the-tracks-in-highly-anticipated-return-2026/index.md"
     },
     {
+      "title": "Relax Gaming unveils new Money Train 5 slot",
+      "slug": "relax-gaming-unveils-new-money-train-5-slot-2026",
+      "publishedAt": "2026-09-24T08:05:09Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-unveils-new-money-train-5-slot-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-unveils-new-money-train-5-slot-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-unveils-new-money-train-5-slot-2026/index.md"
+    },
+    {
       "title": "Relax Gaming launches Dream Drop in the regulated market of Denmark with FDJ UNITED brands",
       "slug": "relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026",
       "publishedAt": "2026-09-22T11:09:44Z",
@@ -157,6 +217,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026/index.md"
+    },
+    {
+      "title": "Relax Gaming launches Dream Drop in Denmark with FDJ United",
+      "slug": "relax-gaming-launches-dream-drop-in-denmark-with-fdj-united-2026",
+      "publishedAt": "2026-09-22T10:24:44Z",
+      "category": "payments",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-denmark-with-fdj-united-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-denmark-with-fdj-united-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-denmark-with-fdj-united-2026/index.md"
     },
     {
       "title": "Relax Gaming strikes gold with explosive new slot Nugget Ridge",
@@ -169,6 +239,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-strikes-gold-with-explosive-new-slot-nugget-ridge-2026/index.md"
     },
     {
+      "title": "Relax Gaming launches JPX jackpot solution",
+      "slug": "relax-gaming-launches-jpx-jackpot-solution-2026",
+      "publishedAt": "2026-09-01T10:44:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-jackpot-solution-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-jackpot-solution-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-jackpot-solution-2026/index.md"
+    },
+    {
       "title": "Relax Gaming launches JPX, a new side-bet jackpot solution",
       "slug": "relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026",
       "publishedAt": "2026-09-01T09:36:21Z",
@@ -177,6 +257,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-jpx-a-new-side-bet-jackpot-solution-2026/index.md"
+    },
+    {
+      "title": "GI Games Round-up featuring Galaxsys, Play’n GO and more",
+      "slug": "gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026",
+      "publishedAt": "2026-08-21T10:27:08Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026/index.md"
     },
     {
       "title": "Relax Gaming elevates live casino offering through new partnership with Imagine Live",
@@ -199,6 +289,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-beams-up-interstellar-slot-fun-with-agroculture-2026/index.md"
     },
     {
+      "title": "GI Games Round-up featuring Galaxsys, 1spin4win and more",
+      "slug": "gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026",
+      "publishedAt": "2026-07-31T10:01:19Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026/index.md"
+    },
+    {
+      "title": "Relax Gaming enters new game category with Money Plane",
+      "slug": "relax-gaming-enters-new-game-category-with-money-plane-2026",
+      "publishedAt": "2026-07-30T10:37:01Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-enters-new-game-category-with-money-plane-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-enters-new-game-category-with-money-plane-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-enters-new-game-category-with-money-plane-2026/index.md"
+    },
+    {
       "title": "Relax Gaming aims high with arcade-style title Money Plane",
       "slug": "relax-gaming-aims-high-with-arcade-style-title-money-plane-2026",
       "publishedAt": "2026-07-30T08:27:41Z",
@@ -207,116 +317,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-aims-high-with-arcade-style-title-money-plane-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-aims-high-with-arcade-style-title-money-plane-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-aims-high-with-arcade-style-title-money-plane-2026/index.md"
-    },
-    {
-      "title": "Leah Neutel, Relax Gaming: “For me, leadership is about creating the conditions for both performance and wellbeing to thrive”",
-      "slug": "leah-neutel-relax-gaming-for-me-leadership-is-about-creating-the-conditions-fo-2026",
-      "publishedAt": "2026-07-08T04:45:05Z",
-      "category": "crypto-casinos",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/leah-neutel-relax-gaming-for-me-leadership-is-about-creating-the-conditions-fo-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/leah-neutel-relax-gaming-for-me-leadership-is-about-creating-the-conditions-fo-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/leah-neutel-relax-gaming-for-me-leadership-is-about-creating-the-conditions-fo-2026/index.md"
-    },
-    {
-      "title": "Relax Gaming takes full content portfolio live with Starcasino in Netherlands",
-      "slug": "relax-gaming-takes-full-content-portfolio-live-with-starcasino-in-netherlands-2026",
-      "publishedAt": "2026-07-07T07:31:46Z",
-      "category": "regulation",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-takes-full-content-portfolio-live-with-starcasino-in-netherlands-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-takes-full-content-portfolio-live-with-starcasino-in-netherlands-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-takes-full-content-portfolio-live-with-starcasino-in-netherlands-2026/index.md"
-    },
-    {
-      "title": "Relax Gaming plots the ultimate raid in Midnight Marauder ClusterBreaker",
-      "slug": "relax-gaming-plots-the-ultimate-raid-in-midnight-marauder-clusterbreaker-2026",
-      "publishedAt": "2026-06-25T09:57:14Z",
-      "category": "crypto-casinos",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-plots-the-ultimate-raid-in-midnight-marauder-clusterbreaker-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-plots-the-ultimate-raid-in-midnight-marauder-clusterbreaker-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-plots-the-ultimate-raid-in-midnight-marauder-clusterbreaker-2026/index.md"
-    },
-    {
-      "title": "Relax Gaming reveals surprise fifth instalment of record-breaking series",
-      "slug": "relax-gaming-reveals-surprise-fifth-instalment-of-record-breaking-series-2026",
-      "publishedAt": "2026-06-08T08:57:32Z",
-      "category": "payments",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-reveals-surprise-fifth-instalment-of-record-breaking-series-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-reveals-surprise-fifth-instalment-of-record-breaking-series-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-reveals-surprise-fifth-instalment-of-record-breaking-series-2026/index.md"
-    },
-    {
-      "title": "Relax Gaming scores big with World Class Kick Off Dream Drop",
-      "slug": "relax-gaming-scores-big-with-world-class-kick-off-dream-drop-2026",
-      "publishedAt": "2026-06-04T08:20:57Z",
-      "category": "sportsbook",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-scores-big-with-world-class-kick-off-dream-drop-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-scores-big-with-world-class-kick-off-dream-drop-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-scores-big-with-world-class-kick-off-dream-drop-2026/index.md"
-    },
-    {
-      "title": "Relax Gaming amps up progression-driven gameplay with Guitar Quest",
-      "slug": "relax-gaming-amps-up-progression-driven-gameplay-with-guitar-quest-2026",
-      "publishedAt": "2026-05-28T08:45:14Z",
-      "category": "regulation",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-amps-up-progression-driven-gameplay-with-guitar-quest-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-amps-up-progression-driven-gameplay-with-guitar-quest-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-amps-up-progression-driven-gameplay-with-guitar-quest-2026/index.md"
-    },
-    {
-      "title": "Relax Gaming cashes in on jackpot fever with new title Purrrminator Dream Drop",
-      "slug": "relax-gaming-cashes-in-on-jackpot-fever-with-new-title-purrrminator-dream-drop-2026",
-      "publishedAt": "2026-05-21T11:05:36Z",
-      "category": "crypto-casinos",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-cashes-in-on-jackpot-fever-with-new-title-purrrminator-dream-drop-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-cashes-in-on-jackpot-fever-with-new-title-purrrminator-dream-drop-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-cashes-in-on-jackpot-fever-with-new-title-purrrminator-dream-drop-2026/index.md"
-    },
-    {
-      "title": "Tony O’Mahony, Relax Gaming: “We want games to feel like they take players somewhere, rather than just cycling through spins”",
-      "slug": "tony-omahony-relax-gaming-we-want-games-to-feel-like-they-take-players-somewhe-2026",
-      "publishedAt": "2026-05-14T05:11:33Z",
-      "category": "crypto-casinos",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/tony-omahony-relax-gaming-we-want-games-to-feel-like-they-take-players-somewhe-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tony-omahony-relax-gaming-we-want-games-to-feel-like-they-take-players-somewhe-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tony-omahony-relax-gaming-we-want-games-to-feel-like-they-take-players-somewhe-2026/index.md"
-    },
-    {
-      "title": "Ontario’s AGCO Fines Arrise, Relax Gaming Over Unregulated Casino Websites",
-      "slug": "ontarios-agco-fines-arrise-relax-gaming-over-unregulated-casino-websites-2026",
-      "publishedAt": "2026-05-08T13:20:38Z",
-      "category": "regulation",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/ontarios-agco-fines-arrise-relax-gaming-over-unregulated-casino-websites-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ontarios-agco-fines-arrise-relax-gaming-over-unregulated-casino-websites-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ontarios-agco-fines-arrise-relax-gaming-over-unregulated-casino-websites-2026/index.md"
-    },
-    {
-      "title": "Relax Gaming brings fixed jackpot thrills with Bonsai Dragon Blitz",
-      "slug": "relax-gaming-brings-fixed-jackpot-thrills-with-bonsai-dragon-blitz-2026",
-      "publishedAt": "2026-04-16T08:55:07Z",
-      "category": "crypto-casinos",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-brings-fixed-jackpot-thrills-with-bonsai-dragon-blitz-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-brings-fixed-jackpot-thrills-with-bonsai-dragon-blitz-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-brings-fixed-jackpot-thrills-with-bonsai-dragon-blitz-2026/index.md"
-    },
-    {
-      "title": "Relax Gaming accelerates jackpot thrills in Cod of Thunder Dream Drop",
-      "slug": "relax-gaming-accelerates-jackpot-thrills-in-cod-of-thunder-dream-drop-2026",
-      "publishedAt": "2026-03-26T10:09:43Z",
-      "category": "crypto-casinos",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-accelerates-jackpot-thrills-in-cod-of-thunder-dream-drop-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-accelerates-jackpot-thrills-in-cod-of-thunder-dream-drop-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-accelerates-jackpot-thrills-in-cod-of-thunder-dream-drop-2026/index.md"
     }
   ]
 }

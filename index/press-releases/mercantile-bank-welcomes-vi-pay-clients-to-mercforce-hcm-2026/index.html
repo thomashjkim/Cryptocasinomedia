@@ -101,20 +101,36 @@
     <script>
         function toggleMobileMenu() {
             var menu = document.getElementById('mobile-menu');
+            var btn = document.querySelector('button[onclick="toggleMobileMenu()"]');
             var iconContainer = document.getElementById('mobile-menu-icon-container');
             if (!menu) return;
             if (menu.classList.contains('hidden')) {
                 menu.classList.remove('hidden');
+                if (btn) btn.setAttribute('aria-expanded', 'true');
                 if (iconContainer) {
-                    iconContainer.innerHTML = '<svg id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>';
+                    iconContainer.innerHTML = '<svg aria-hidden="true" id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>';
                 }
             } else {
                 menu.classList.add('hidden');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
                 if (iconContainer) {
-                    iconContainer.innerHTML = '<svg id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>';
+                    iconContainer.innerHTML = '<svg aria-hidden="true" id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>';
                 }
             }
         }
+        document.addEventListener('keydown', function(e) {
+            if (e.key !== 'Escape') return;
+            var menu = document.getElementById('mobile-menu');
+            var btn = document.querySelector('button[onclick="toggleMobileMenu()"]');
+            if (menu && !menu.classList.contains('hidden')) {
+                menu.classList.add('hidden');
+                if (btn) { btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
+            }
+            var overlay = document.getElementById('search-results-overlay');
+            if (overlay && !overlay.classList.contains('hidden')) {
+                overlay.classList.add('hidden');
+            }
+        });
         window.toggleMobileMenu = toggleMobileMenu;
     </script>
 </head>
@@ -209,12 +225,12 @@
                                 <input id="search-input" type="text" aria-label="Search news" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-500 font-medium">
                             </div>
                             <!-- Live Search Results -->
-                            <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto" role="status" aria-live="polite"></div>
+                            <div id="search-results-overlay" role="status" aria-live="polite" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
                         </div>
                         <div class="lg:hidden flex items-center">
-                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" class="text-gray-700 hover:text-gray-900 p-2 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu">
+                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="text-gray-700 hover:text-gray-900 p-2">
                                 <span id="mobile-menu-icon-container">
-                                    <svg id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+                                    <svg aria-hidden="true" id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
                                 </span>
                             </button>
                         </div>
@@ -323,7 +339,7 @@
                                             <span class="text-[11px] uppercase tracking-wider text-blue-700 font-semibold">Global</span>
                                         </div>
                                         <div class="text-[13px] text-gray-500 flex items-center gap-2">
-                                            <i data-lucide="calendar" class="w-[14px] h-[14px]" aria-hidden="true"></i>
+                                            <i data-lucide="calendar" class="w-[14px] h-[14px]"></i>
                                             <time datetime="2026-12-01T14:00:00Z">December 01, 2026</time>
                                             <span class="text-gray-300">•</span>
                                             <span>Attributed Source</span>
@@ -355,7 +371,7 @@
                                 <section id="key-takeaways" data-semantic-role="key-takeaways" class="my-6 bg-slate-50 border border-slate-200 rounded-lg p-5 font-sans">
                                     <div class="flex items-center gap-2 mb-3">
                                         <span class="bg-blue-700 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">AEO Fast Facts</span>
-                                        <h3 class="text-sm font-bold text-gray-900 uppercase tracking-wider m-0">Key Takeaways & Industry Overview</h3>
+                                        <h2 class="text-sm font-bold text-gray-900 uppercase tracking-wider m-0">Key Takeaways & Industry Overview</h2>
                                     </div>
                                     <ul class="space-y-2.5 pl-0 list-none m-0">
                                         <li class="flex items-start text-sm text-gray-800 leading-relaxed"><span class="text-blue-700 font-bold mr-2.5 text-base leading-none">•</span><span>GRAND RAPIDS, Mich., Dec. 1, 2026 /PRNewswire/ -- Mercantile Bank has reached an agreement to acquire the client relationships of VI Pay, a West Michigan-based payroll services provider serving businesses throughout the United States. Beginning in January 2027, VI Pay clients will receive payroll services through MercForce, Mercantile Bank's human capital management (HCM) solution.</span></li><li class="flex items-start text-sm text-gray-800 leading-relaxed"><span class="text-blue-700 font-bold mr-2.5 text-base leading-none">•</span><span>The agreement marks continued growth for MercForce, which has provided payroll and workforce management services for 25 years.</span></li><li class="flex items-start text-sm text-gray-800 leading-relaxed"><span class="text-blue-700 font-bold mr-2.5 text-base leading-none">•</span><span>This announcement from Industry Newsroom highlights the accelerating integration between institutional-grade infrastructure and high-frequency digital entertainment.</span></li>
@@ -475,7 +491,7 @@
                                     <div class="p-5 space-y-4 text-sm">
                                         <div>
                                              <span class="block text-gray-500 text-[11px] uppercase tracking-wider mb-1">Original Source</span>
-                                             <a href="https://www.prnewswire.com/news-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-302953008.html" target="_blank" rel="noopener nofollow" class="font-semibold text-blue-700 hover:underline inline-flex items-center">PR Newswire / Industry Newsroom <i data-lucide="external-link" class="w-3 h-3 ml-1" aria-hidden="true"></i></a>
+                                             <a href="https://www.prnewswire.com/news-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-302953008.html" target="_blank" rel="noopener nofollow" class="font-semibold text-blue-700 hover:underline inline-flex items-center">PR Newswire / Industry Newsroom <i data-lucide="external-link" class="w-3 h-3 ml-1"></i></a>
                                          </div>
                                          <div>
                                              <span class="block text-gray-500 text-[11px] uppercase tracking-wider mb-1">Editorial Review</span>
@@ -484,19 +500,19 @@
                                         <div>
                                             <span class="block text-gray-500 text-[11px] uppercase tracking-wider mb-1">Verification Status</span>
                                             <div class="inline-flex items-center px-2 py-0.5 text-[12px] font-medium bg-green-50 text-green-800 border border-green-200 rounded-sm">
-                                                <i data-lucide="check-circle" class="w-3.5 h-3.5 mr-1 text-green-600" aria-hidden="true"></i> Primary Source Confirmed
+                                                <i data-lucide="check-circle" class="w-3.5 h-3.5 mr-1 text-green-600"></i> Primary Source Confirmed
                                             </div>
                                         </div>
                                         <div>
                                              <span class="block text-gray-500 text-[11px] uppercase tracking-wider mb-1">Official Website</span>
                                              <a href="https://www.prnewswire.com/news-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-302953008.html" target="_blank" rel="noopener nofollow" class="inline-flex items-center text-blue-700 hover:underline font-medium text-xs">
-                                                 Visit Site <i data-lucide="external-link" class="w-3 h-3 ml-1" aria-hidden="true"></i>
+                                                 Visit Site <i data-lucide="external-link" class="w-3 h-3 ml-1"></i>
                                              </a>
                                          </div>
                                         <div>
                                             <span class="block text-gray-500 text-[11px] uppercase tracking-wider mb-1">Region</span>
                                             <div class="flex items-center text-gray-900">
-                                                <i data-lucide="map-pin" class="w-[14px] h-[14px] mr-1.5 text-gray-400" aria-hidden="true"></i> Global
+                                                <i data-lucide="map-pin" class="w-[14px] h-[14px] mr-1.5 text-gray-400"></i> Global
                                             </div>
                                         </div>
                                         <div>

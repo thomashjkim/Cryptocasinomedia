@@ -30,7 +30,7 @@ Content published under the Sophia Chen byline undergoes multi-point legal sourc
 Gaming RegulationStablecoin RailsAML/KYC ComplianceCuracao GCB LicensingSweepstakes Legalities
 **Editorial Standards:**Sophia Chen is a specialized CryptoCasinoMedia editorial persona designed for consistent coverage of interactive gaming compliance, statutory updates, and digital payment rails. This persona does not constitute formal legal counsel.
 
-### Articles & Coverage (9600)
+### Articles & Coverage (10291)
 
 regulation • Source: CryptoCasinoMedia Newsroom • Dec 28, 2026
 
@@ -212,7 +212,7 @@ regulation • Source: CDC Gaming • Dec 03, 2026
 
 The Nevada Gaming Control Board (NGCB) on Wednesday recommended approval of amendments to a regulation that requires licensees with gross gaming revenue of more than $1 million to participate in information sharing as part of the USA Patriot Act. “This propose
 
-Showing latest **30**of **9,600**articles reviewed or authored by Sophia Chen. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
+Showing latest **30**of **10,291**articles reviewed or authored by Sophia Chen. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
 
 #### Featured Topics
 

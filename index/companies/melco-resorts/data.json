@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q6811859"
     ]
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 35,
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 37,
   "corpusSharePct": 0.05,
-  "qoqChangePct": 0.0,
-  "companyOverview": "Melco Resorts is tracked by CryptoCasinoMedia as a Macau & Global Integrated Casino Resort Group. Across 68,319 indexed B2B articles (2015-06-29 to 2026-11-08), Melco Resorts appears in 35 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (21), regulation (11), sportsbook (2) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2025-Q4): +0.0% coverage volume.",
+  "qoqChangePct": 100.0,
+  "companyOverview": "Melco Resorts is tracked by CryptoCasinoMedia as a Macau & Global Integrated Casino Resort Group. Across 73,320 indexed B2B articles (2015-06-29 to 2026-11-08), Melco Resorts appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (21), regulation (13), sportsbook (2) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -31,7 +31,7 @@
     },
     {
       "category": "regulation",
-      "count": 11
+      "count": 13
     },
     {
       "category": "sportsbook",
@@ -45,6 +45,10 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
       "count": 1
     },
     {
@@ -70,10 +74,6 @@
     {
       "quarter": "2020-Q4",
       "count": 1
-    },
-    {
-      "quarter": "2020-Q3",
-      "count": 7
     }
   ],
   "topSources": [
@@ -94,8 +94,8 @@
       "count": 4
     },
     {
-      "source": "CDC Gaming",
-      "count": 1
+      "source": "Gaming Intelligence",
+      "count": 2
     }
   ],
   "intelligenceEvents": [],
@@ -104,11 +104,11 @@
   "faq": [
     {
       "question": "How frequently is Melco Resorts covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 35 unique news articles and press releases mentioning Melco Resorts across its 68,319-article corpus (0.05% share), spanning 2015-06-29 through 2026-11-08."
+      "answer": "CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning Melco Resorts across its 73,320-article corpus (0.05% share), spanning 2015-06-29 through 2026-11-08."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Melco Resorts?",
-      "answer": "Across indexed coverage, Melco Resorts (Macau & Global Integrated Casino Resort Group) appears most heavily in crypto-casinos (21), regulation (11), sportsbook (2)."
+      "answer": "Across indexed coverage, Melco Resorts (Macau & Global Integrated Casino Resort Group) appears most heavily in crypto-casinos (21), regulation (13), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Melco Resorts?",
@@ -125,6 +125,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/melcos-cyprus-resort-posts-record-quarter-as-weak-macau-and-poor-vip-luck-hit-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/melcos-cyprus-resort-posts-record-quarter-as-weak-macau-and-poor-vip-luck-hit-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/melcos-cyprus-resort-posts-record-quarter-as-weak-macau-and-poor-vip-luck-hit-2026/index.md"
+    },
+    {
+      "title": "Melco Resort & Entertainment revenue falls 10% in third quarter",
+      "slug": "melco-resort-entertainment-revenue-falls-10-in-third-quarter-2026",
+      "publishedAt": "2026-11-05T08:58:32Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/melco-resort-entertainment-revenue-falls-10-in-third-quarter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/melco-resort-entertainment-revenue-falls-10-in-third-quarter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/melco-resort-entertainment-revenue-falls-10-in-third-quarter-2026/index.md"
+    },
+    {
+      "title": "Melco Resorts & Entertainment second quarter revenue falls 6%",
+      "slug": "melco-resorts-entertainment-second-quarter-revenue-falls-6-2026",
+      "publishedAt": "2026-08-14T13:37:40Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/melco-resorts-entertainment-second-quarter-revenue-falls-6-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/melco-resorts-entertainment-second-quarter-revenue-falls-6-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/melco-resorts-entertainment-second-quarter-revenue-falls-6-2026/index.md"
     },
     {
       "title": "Melco: DICJ approves continued operation of three Mocha slot parlours",
@@ -295,26 +315,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/melco-resorts-revenue-falls-88-for-q2-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/melco-resorts-revenue-falls-88-for-q2-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/melco-resorts-revenue-falls-88-for-q2-2020/index.md"
-    },
-    {
-      "title": "Melco Resorts reports PHP2.4bn Q2 losses",
-      "slug": "melco-resorts-reports-php24bn-q2-losses-2020",
-      "publishedAt": "2020-08-17T09:00:00Z",
-      "category": "crypto-casinos",
-      "sourceName": "Gambling Insider",
-      "url": "https://cryptocasinomedia.com/press-releases/melco-resorts-reports-php24bn-q2-losses-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/melco-resorts-reports-php24bn-q2-losses-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/melco-resorts-reports-php24bn-q2-losses-2020/index.md"
-    },
-    {
-      "title": "Melco commits to combating problematic pollution",
-      "slug": "melco-commits-to-combating-problematic-pollution-2020",
-      "publishedAt": "2020-07-22T13:55:03Z",
-      "category": "crypto-casinos",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/melco-commits-to-combating-problematic-pollution-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/melco-commits-to-combating-problematic-pollution-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/melco-commits-to-combating-problematic-pollution-2020/index.md"
     }
   ]
 }

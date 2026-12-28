@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q106957364"
     ]
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 847,
-  "corpusSharePct": 1.24,
-  "qoqChangePct": -18.6,
-  "companyOverview": "Solana (SOL) is tracked by CryptoCasinoMedia as a High-Throughput Crypto Payment Network. Across 68,319 indexed B2B articles (2020-04-10 to 2026-12-21), Solana (SOL) appears in 847 unique releases (1.24% corpus coverage share), concentrated primarily in payments (734), sportsbook (106), crypto-casinos (7) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -18.6% coverage volume.",
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 982,
+  "corpusSharePct": 1.34,
+  "qoqChangePct": 11.2,
+  "companyOverview": "Solana (SOL) is tracked by CryptoCasinoMedia as a High-Throughput Crypto Payment Network. Across 73,320 indexed B2B articles (2020-04-10 to 2026-12-21), Solana (SOL) appears in 982 unique releases (1.34% corpus coverage share), concentrated primarily in payments (843), sportsbook (132), crypto-casinos (7) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +11.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -27,11 +27,11 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 734
+      "count": 843
     },
     {
       "category": "sportsbook",
-      "count": 106
+      "count": 132
     },
     {
       "category": "crypto-casinos",
@@ -41,15 +41,15 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 114
+      "count": 178
     },
     {
       "quarter": "2026-Q3",
-      "count": 140
+      "count": 160
     },
     {
       "quarter": "2026-Q2",
-      "count": 58
+      "count": 65
     },
     {
       "quarter": "2026-Q1",
@@ -57,7 +57,7 @@
     },
     {
       "quarter": "2025-Q4",
-      "count": 8
+      "count": 52
     },
     {
       "quarter": "2024-Q3",
@@ -75,23 +75,23 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 393
+      "count": 402
     },
     {
       "source": "ZyCrypto",
-      "count": 196
+      "count": 240
     },
     {
       "source": "CryptoSlate",
-      "count": 194
+      "count": 207
+    },
+    {
+      "source": "Crypto.news",
+      "count": 58
     },
     {
       "source": "DailyCoin",
       "count": 44
-    },
-    {
-      "source": "PR Newswire",
-      "count": 10
     }
   ],
   "intelligenceEvents": [
@@ -146,11 +146,11 @@
   "faq": [
     {
       "question": "How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 847 unique news articles and press releases mentioning Solana (SOL) across its 68,319-article corpus (1.24% share), spanning 2020-04-10 through 2026-12-21."
+      "answer": "CryptoCasinoMedia tracks 982 unique news articles and press releases mentioning Solana (SOL) across its 73,320-article corpus (1.34% share), spanning 2020-04-10 through 2026-12-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Solana (SOL)?",
-      "answer": "Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (734), sportsbook (106), crypto-casinos (7)."
+      "answer": "Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (843), sportsbook (132), crypto-casinos (7)."
     },
     {
       "question": "What is the latest indexed announcement involving Solana (SOL)?",
@@ -199,6 +199,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-204-million-2026/index.md"
     },
     {
+      "title": "Solana co-founder pitches quantum ‘bunker mode’ for staked SOL",
+      "slug": "solana-co-founder-pitches-quantum-bunker-mode-for-staked-sol-2026",
+      "publishedAt": "2026-11-30T18:58:11Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-co-founder-pitches-quantum-bunker-mode-for-staked-sol-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-co-founder-pitches-quantum-bunker-mode-for-staked-sol-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-co-founder-pitches-quantum-bunker-mode-for-staked-sol-2026/index.md"
+    },
+    {
+      "title": "WLFI-linked wallets buy USD1 after $8.4M in WETH and SOL sales",
+      "slug": "wlfi-linked-wallets-buy-usd1-after-84m-in-weth-and-sol-sales-2026",
+      "publishedAt": "2026-11-30T18:26:16Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/wlfi-linked-wallets-buy-usd1-after-84m-in-weth-and-sol-sales-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wlfi-linked-wallets-buy-usd1-after-84m-in-weth-and-sol-sales-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wlfi-linked-wallets-buy-usd1-after-84m-in-weth-and-sol-sales-2026/index.md"
+    },
+    {
       "title": "DeepSeek AI Predicts a Wild XRP vs Solana Showdown: Who Wins by 2027?",
       "slug": "deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027",
       "publishedAt": "2026-11-30T10:33:18Z",
@@ -207,6 +227,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/deepseek-ai-predicts-a-wild-xrp-vs-solana-showdown-who-wins-by-2027/index.md"
+    },
+    {
+      "title": "Solana weekly stablecoin transfers climb 97% as monthly senders hit 8.3M",
+      "slug": "solana-weekly-stablecoin-transfers-climb-97-as-monthly-senders-hit-83m-2026",
+      "publishedAt": "2026-11-30T09:32:47Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-weekly-stablecoin-transfers-climb-97-as-monthly-senders-hit-83m-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-weekly-stablecoin-transfers-climb-97-as-monthly-senders-hit-83m-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-weekly-stablecoin-transfers-climb-97-as-monthly-senders-hit-83m-2026/index.md"
+    },
+    {
+      "title": "Solana co-founder reveals all 16 Rust versions of Percolator suffered security failures within 24 hours",
+      "slug": "solana-co-founder-reveals-all-16-rust-versions-of-percolator-suffered-security-2026",
+      "publishedAt": "2026-11-30T09:31:16Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-co-founder-reveals-all-16-rust-versions-of-percolator-suffered-security-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-co-founder-reveals-all-16-rust-versions-of-percolator-suffered-security-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-co-founder-reveals-all-16-rust-versions-of-percolator-suffered-security-2026/index.md"
     },
     {
       "title": "A Solana update can cut off one supply feed while servers still look healthy",
@@ -229,6 +269,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-sol-suffers-its-worst-year-so-far-is-more-pain-ahead-2026/index.md"
     },
     {
+      "title": "Aon says it settled two stablecoin insurance premiums on Solana",
+      "slug": "aon-says-it-settled-two-stablecoin-insurance-premiums-on-solana-2026",
+      "publishedAt": "2026-11-27T20:30:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/aon-says-it-settled-two-stablecoin-insurance-premiums-on-solana-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aon-says-it-settled-two-stablecoin-insurance-premiums-on-solana-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aon-says-it-settled-two-stablecoin-insurance-premiums-on-solana-2026/index.md"
+    },
+    {
       "title": "Solana Playground Adds AI Agent for Smart Contract Developers",
       "slug": "solana-playground-adds-ai-agent-for-smart-contract-developers-2026",
       "publishedAt": "2026-11-27T11:37:00Z",
@@ -237,6 +287,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/solana-playground-adds-ai-agent-for-smart-contract-developers-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-playground-adds-ai-agent-for-smart-contract-developers-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-playground-adds-ai-agent-for-smart-contract-developers-2026/index.md"
+    },
+    {
+      "title": "Solana introduces AI-powered Playground for blockchain developers",
+      "slug": "solana-introduces-ai-powered-playground-for-blockchain-developers-2026",
+      "publishedAt": "2026-11-27T03:32:02Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-introduces-ai-powered-playground-for-blockchain-developers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-introduces-ai-powered-playground-for-blockchain-developers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-introduces-ai-powered-playground-for-blockchain-developers-2026/index.md"
     },
     {
       "title": "Pump.fun Wants to Make Token Launches Fairer: Its New Fee Targets Block0 Buyers",
@@ -249,6 +309,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/pumpfun-wants-to-make-token-launches-fairer-its-new-fee-targets-block0-buyers-2026/index.md"
     },
     {
+      "title": "Inside SBI and SMBC’s plan to put Japanese finance on Solana",
+      "slug": "inside-sbi-and-smbcs-plan-to-put-japanese-finance-on-solana-2026",
+      "publishedAt": "2026-11-26T07:15:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/inside-sbi-and-smbcs-plan-to-put-japanese-finance-on-solana-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inside-sbi-and-smbcs-plan-to-put-japanese-finance-on-solana-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inside-sbi-and-smbcs-plan-to-put-japanese-finance-on-solana-2026/index.md"
+    },
+    {
       "title": "SBI brings Japanese stocks to Solana but investors face a five-day wait to cash out",
       "slug": "sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026",
       "publishedAt": "2026-11-26T04:30:59Z",
@@ -259,6 +329,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/index.md"
     },
     {
+      "title": "Pump.fun to introduce Block0 fees to curb memecoin sniping from Dec. 4",
+      "slug": "pumpfun-to-introduce-block0-fees-to-curb-memecoin-sniping-from-dec-4-2026",
+      "publishedAt": "2026-11-26T03:22:15Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/pumpfun-to-introduce-block0-fees-to-curb-memecoin-sniping-from-dec-4-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pumpfun-to-introduce-block0-fees-to-curb-memecoin-sniping-from-dec-4-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pumpfun-to-introduce-block0-fees-to-curb-memecoin-sniping-from-dec-4-2026/index.md"
+    },
+    {
+      "title": "Solana falls to $66.75 as traders watch the $65 low",
+      "slug": "solana-falls-to-6675-as-traders-watch-the-65-low-2026",
+      "publishedAt": "2026-11-25T15:07:04Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-falls-to-6675-as-traders-watch-the-65-low-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-falls-to-6675-as-traders-watch-the-65-low-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-falls-to-6675-as-traders-watch-the-65-low-2026/index.md"
+    },
+    {
       "title": "VanEck is dropping Gemini from nearly $1 billion in Bitcoin, Ethereum and Solana ETFs",
       "slug": "vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026",
       "publishedAt": "2026-11-25T12:00:24Z",
@@ -267,96 +357,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/index.md"
-    },
-    {
-      "title": "Ansem claims wallet hack after an 87 million ANSEM token dump, but on-chain data raises questions",
-      "slug": "ansem-claims-wallet-hack-after-an-87-million-ansem-token-dump-but-on-chain-dat-2026",
-      "publishedAt": "2026-11-24T21:30:15Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/ansem-claims-wallet-hack-after-an-87-million-ansem-token-dump-but-on-chain-dat-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ansem-claims-wallet-hack-after-an-87-million-ansem-token-dump-but-on-chain-dat-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ansem-claims-wallet-hack-after-an-87-million-ansem-token-dump-but-on-chain-dat-2026/index.md"
-    },
-    {
-      "title": "Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network",
-      "slug": "interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/index.md"
-    },
-    {
-      "title": "Ondo Intelligent Portfolios se expande a Solana",
-      "slug": "ondo-intelligent-portfolios-se-expande-a-solana-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-se-expande-a-solana-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-se-expande-a-solana-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-se-expande-a-solana-2026/index.md"
-    },
-    {
-      "title": "Solana Foundation Launches Solana DvP, an Atomic Settlement Program Built for Financial Institutions",
-      "slug": "solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026/index.md"
-    },
-    {
-      "title": "Tokenized BOXABL stock lists on Solana through Sunrise for eligible non-U.S. investors",
-      "slug": "tokenized-boxabl-stock-lists-on-solana-through-sunrise-for-eligible-non-us-inves-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/tokenized-boxabl-stock-lists-on-solana-through-sunrise-for-eligible-non-us-inves-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tokenized-boxabl-stock-lists-on-solana-through-sunrise-for-eligible-non-us-inves-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tokenized-boxabl-stock-lists-on-solana-through-sunrise-for-eligible-non-us-inves-2026/index.md"
-    },
-    {
-      "title": "Instanodes Introduces Post-Quantum Accounts for Ethereum and Solana",
-      "slug": "instanodes-introduces-post-quantum-accounts-for-ethereum-and-solana-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/instanodes-introduces-post-quantum-accounts-for-ethereum-and-solana-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/instanodes-introduces-post-quantum-accounts-for-ethereum-and-solana-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/instanodes-introduces-post-quantum-accounts-for-ethereum-and-solana-2026/index.md"
-    },
-    {
-      "title": "La gamma Ondo Intelligent Portfolios si espande su Solana",
-      "slug": "la-gamma-ondo-intelligent-portfolios-si-espande-su-solana-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/la-gamma-ondo-intelligent-portfolios-si-espande-su-solana-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/la-gamma-ondo-intelligent-portfolios-si-espande-su-solana-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/la-gamma-ondo-intelligent-portfolios-si-espande-su-solana-2026/index.md"
-    },
-    {
-      "title": "Ondo Intelligent Portfolios erweitert sein Angebot um Solana",
-      "slug": "ondo-intelligent-portfolios-erweitert-sein-angebot-um-solana-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-erweitert-sein-angebot-um-solana-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-erweitert-sein-angebot-um-solana-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-erweitert-sein-angebot-um-solana-2026/index.md"
-    },
-    {
-      "title": "Aanbod van Ondo Intelligent Portfolios uitgebreid naar Solana",
-      "slug": "aanbod-van-ondo-intelligent-portfolios-uitgebreid-naar-solana-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "sportsbook",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/aanbod-van-ondo-intelligent-portfolios-uitgebreid-naar-solana-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aanbod-van-ondo-intelligent-portfolios-uitgebreid-naar-solana-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/aanbod-van-ondo-intelligent-portfolios-uitgebreid-naar-solana-2026/index.md"
     }
   ]
 }

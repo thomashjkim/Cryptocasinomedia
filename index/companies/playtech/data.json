@@ -12,30 +12,30 @@
       "https://www.wikidata.org/wiki/Q2099015"
     ]
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 296,
-  "corpusSharePct": 0.43,
-  "qoqChangePct": -73.3,
-  "companyOverview": "Playtech is tracked by CryptoCasinoMedia as a Global iGaming Software Supplier. Across 68,319 indexed B2B articles (2014-03-05 to 2026-11-11), Playtech appears in 296 unique releases (0.43% corpus coverage share), concentrated primarily in sportsbook (111), crypto-casinos (93), regulation (79) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -73.3% coverage volume.",
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 306,
+  "corpusSharePct": 0.42,
+  "qoqChangePct": -61.9,
+  "companyOverview": "Playtech is tracked by CryptoCasinoMedia as a Global iGaming Software Supplier. Across 73,320 indexed B2B articles (2014-03-05 to 2026-11-23), Playtech appears in 306 unique releases (0.42% corpus coverage share), concentrated primarily in sportsbook (113), crypto-casinos (100), regulation (80) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -61.9% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2014-03-05",
-    "latest": "2026-11-11"
+    "latest": "2026-11-23"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 111
+      "count": 113
     },
     {
       "category": "crypto-casinos",
-      "count": 93
+      "count": 100
     },
     {
       "category": "regulation",
-      "count": 79
+      "count": 80
     },
     {
       "category": "payments",
@@ -49,11 +49,11 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 4
+      "count": 8
     },
     {
       "quarter": "2026-Q3",
-      "count": 15
+      "count": 21
     },
     {
       "quarter": "2026-Q2",
@@ -119,18 +119,28 @@
   "faq": [
     {
       "question": "How frequently is Playtech covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 296 unique news articles and press releases mentioning Playtech across its 68,319-article corpus (0.43% share), spanning 2014-03-05 through 2026-11-11."
+      "answer": "CryptoCasinoMedia tracks 306 unique news articles and press releases mentioning Playtech across its 73,320-article corpus (0.42% share), spanning 2014-03-05 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Playtech?",
-      "answer": "Across indexed coverage, Playtech (Global iGaming Software Supplier) appears most heavily in sportsbook (111), crypto-casinos (93), regulation (79)."
+      "answer": "Across indexed coverage, Playtech (Global iGaming Software Supplier) appears most heavily in sportsbook (113), crypto-casinos (100), regulation (80)."
     },
     {
       "question": "What is the latest indexed announcement involving Playtech?",
-      "answer": "The most recent indexed release (2026-11-11) is \"Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-23) is \"GiG Software brings in Andrew Smith as finance chief\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "GiG Software brings in Andrew Smith as finance chief",
+      "slug": "gig-software-brings-in-andrew-smith-as-finance-chief-2026",
+      "publishedAt": "2026-11-23T10:23:13Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gig-software-brings-in-andrew-smith-as-finance-chief-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gig-software-brings-in-andrew-smith-as-finance-chief-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gig-software-brings-in-andrew-smith-as-finance-chief-2026/index.md"
+    },
     {
       "title": "Playtech’s US Growth, New Suppliers Highlight Hard Rock’s Historical Racing Potential",
       "slug": "playtechs-us-growth-new-suppliers-highlight-hard-rocks-historical-racing-poten-2026",
@@ -162,6 +172,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-lifts-2026-profit-guidance-above-300m-but-warns-2027-will-be-weaker-2026/index.md"
     },
     {
+      "title": "Playtech sees strong growth in the Americas in 2026",
+      "slug": "playtech-sees-strong-growth-in-the-americas-in-2026",
+      "publishedAt": "2026-11-10T10:39:24Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/playtech-sees-strong-growth-in-the-americas-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-sees-strong-growth-in-the-americas-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-sees-strong-growth-in-the-americas-in-2026/index.md"
+    },
+    {
       "title": "Playtech banks on Florida against UK and Brazil gut punches",
       "slug": "playtech-banks-on-florida-against-uk-and-brazil-gut-punches-2026",
       "publishedAt": "2026-11-10T09:10:49Z",
@@ -172,6 +192,36 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-banks-on-florida-against-uk-and-brazil-gut-punches-2026/index.md"
     },
     {
+      "title": "GI Games Round-up featuring Playtech, Relax Gaming and more",
+      "slug": "gi-games-round-up-featuring-playtech-relax-gaming-and-more-2026",
+      "publishedAt": "2026-10-30T11:43:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-relax-gaming-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-relax-gaming-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-relax-gaming-and-more-2026/index.md"
+    },
+    {
+      "title": "GI Games Round-up featuring Play’n GO, Pragmatic Play and more",
+      "slug": "gi-games-round-up-featuring-playn-go-pragmatic-play-and-more-2026",
+      "publishedAt": "2026-10-02T10:21:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-pragmatic-play-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-pragmatic-play-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-pragmatic-play-and-more-2026/index.md"
+    },
+    {
+      "title": "GI Games Round-up featuring Playtech, BGaming and more",
+      "slug": "gi-games-round-up-featuring-playtech-bgaming-and-more-2026",
+      "publishedAt": "2026-09-18T10:26:21Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-bgaming-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-bgaming-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-bgaming-and-more-2026/index.md"
+    },
+    {
       "title": "Playtech returns to profitability with strong H1 results",
       "slug": "playtech-returns-to-profitability-with-strong-h1-results-2026",
       "publishedAt": "2026-09-15T20:09:50Z",
@@ -180,6 +230,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/playtech-returns-to-profitability-with-strong-h1-results-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-returns-to-profitability-with-strong-h1-results-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-returns-to-profitability-with-strong-h1-results-2026/index.md"
+    },
+    {
+      "title": "Playtech partners Hippodrome Casino to launch new live casino portfolio",
+      "slug": "playtech-partners-hippodrome-casino-to-launch-new-live-casino-portfolio-2026",
+      "publishedAt": "2026-09-15T09:50:18Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/playtech-partners-hippodrome-casino-to-launch-new-live-casino-portfolio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-partners-hippodrome-casino-to-launch-new-live-casino-portfolio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-partners-hippodrome-casino-to-launch-new-live-casino-portfolio-2026/index.md"
     },
     {
       "title": "The Gambling Wire: Connecticut Targets Prediction Markets, Playtech Revenue Jumps",
@@ -252,6 +312,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026/index.md"
     },
     {
+      "title": "Americas growth takes Playtech’s first half revenue to €425.1 million",
+      "slug": "americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026",
+      "publishedAt": "2026-09-10T08:16:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026/index.md"
+    },
+    {
       "title": "Allwyn boosts responsible gaming leadership with Playtech veteran",
       "slug": "allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026",
       "publishedAt": "2026-09-09T16:58:22Z",
@@ -260,76 +330,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026/index.md"
-    },
-    {
-      "title": "Playtech highlights Evolution compliance failures as Spectrum Gaming report is released",
-      "slug": "playtech-highlights-evolution-compliance-failures-as-spectrum-gaming-report-is-2026",
-      "publishedAt": "2026-09-09T12:17:41Z",
-      "category": "regulation",
-      "sourceName": "iGaming Business",
-      "url": "https://cryptocasinomedia.com/press-releases/playtech-highlights-evolution-compliance-failures-as-spectrum-gaming-report-is-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-highlights-evolution-compliance-failures-as-spectrum-gaming-report-is-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-highlights-evolution-compliance-failures-as-spectrum-gaming-report-is-2026/index.md"
-    },
-    {
-      "title": "Playtech: Public Spectrum Report corroborates key Black Cube findings",
-      "slug": "playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026",
-      "publishedAt": "2026-09-09T12:12:23Z",
-      "category": "regulation",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-public-spectrum-report-corroborates-key-black-cube-findings-2026/index.md"
-    },
-    {
-      "title": "SBC Stock Ticker: Playtech and Evolution on the up while MGM hinders Entain progress",
-      "slug": "sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026",
-      "publishedAt": "2026-08-03T09:05:00Z",
-      "category": "sportsbook",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbc-stock-ticker-playtech-and-evolution-on-the-up-while-mgm-hinders-entain-pro-2026/index.md"
-    },
-    {
-      "title": "Gaming Stocks Last Week: Playtech Led Gainers While Bally’s Corporation Tanked",
-      "slug": "gaming-stocks-last-week-playtech-led-gainers-while-ballys-corporation-tanked-2026",
-      "publishedAt": "2026-07-13T15:38:21Z",
-      "category": "sportsbook",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/gaming-stocks-last-week-playtech-led-gainers-while-ballys-corporation-tanked-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-stocks-last-week-playtech-led-gainers-while-ballys-corporation-tanked-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-stocks-last-week-playtech-led-gainers-while-ballys-corporation-tanked-2026/index.md"
-    },
-    {
-      "title": "Playtech’s above-expectations H1 strength in Americas leads to raised FY26 guidance",
-      "slug": "playtechs-above-expectations-h1-strength-in-americas-leads-to-raised-fy26-guid-2026",
-      "publishedAt": "2026-07-09T10:47:22Z",
-      "category": "crypto-casinos",
-      "sourceName": "iGaming Business",
-      "url": "https://cryptocasinomedia.com/press-releases/playtechs-above-expectations-h1-strength-in-americas-leads-to-raised-fy26-guid-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtechs-above-expectations-h1-strength-in-americas-leads-to-raised-fy26-guid-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtechs-above-expectations-h1-strength-in-americas-leads-to-raised-fy26-guid-2026/index.md"
-    },
-    {
-      "title": "Playtech steadfast in H1 but rest-of-year uncertainty remains",
-      "slug": "playtech-steadfast-in-h1-but-rest-of-year-uncertainty-remains-2026",
-      "publishedAt": "2026-07-09T09:45:00Z",
-      "category": "crypto-casinos",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/playtech-steadfast-in-h1-but-rest-of-year-uncertainty-remains-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-steadfast-in-h1-but-rest-of-year-uncertainty-remains-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-steadfast-in-h1-but-rest-of-year-uncertainty-remains-2026/index.md"
-    },
-    {
-      "title": "New Jersey court rules against Evolution’s request to add Playtech to defamation lawsuit",
-      "slug": "new-jersey-court-rules-against-evolutions-request-to-add-playtech-to-defamatio-2026",
-      "publishedAt": "2026-06-17T15:00:00Z",
-      "category": "regulation",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-court-rules-against-evolutions-request-to-add-playtech-to-defamatio-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-court-rules-against-evolutions-request-to-add-playtech-to-defamatio-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-court-rules-against-evolutions-request-to-add-playtech-to-defamatio-2026/index.md"
     }
   ]
 }

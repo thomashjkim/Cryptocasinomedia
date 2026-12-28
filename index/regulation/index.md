@@ -36,7 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Regulation**. This archi
 - [regulation | Dec 09, 2026• CryptoPotato Polymarket’s $1B Funding Round Stalls as Investors Weigh Kalshi and Political Risk: FT Polymarket’s $1 billion funding round has stalled as investors weigh competition from Kalshi and a political backlash, the Financial Times (FT) reported on Wednesday.](https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/)
 - [regulation | Dec 08, 2026• CDC Gaming NYC Council proposes risk warnings for prediction markets advertising ahead of hearing The New York City Council wants to tighten how prediction markets operate and study their harms. Ahead of a scheduled prediction markets-focused hearing on Monday, December 14, councilmembers proposed three bills on Monday, December 7. “Prediction market compa](https://cryptocasinomedia.com/press-releases/nyc-council-proposes-risk-warnings-for-prediction-markets-advertising-ahead-of-2026/)
 - [regulation | Dec 06, 2026• CDC Gaming Federal judge denies CFTC’s request for temporary restraining order blocking Utah’s crackdown A federal judge has rejected the Commodity Futures Trading Commission’s (CFTC) request for a temporary restraining order blocking Utah from enforcing its prohibition against gambling. In a 32-page ruling issued Friday, U.S. District Court Judge Robert Shelby c](https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftcs-request-for-temporary-restraining-order-blocking-ut-2026/)
-Showing page 1 of 454 (**9062**releases)
+Showing page 1 of 485 (**9701**releases)
 Per page:
 
 ### Section Filter

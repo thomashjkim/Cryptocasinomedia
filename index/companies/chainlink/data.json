@@ -12,52 +12,56 @@
       "https://www.wikidata.org/wiki/Q63801688"
     ]
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 199,
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 215,
   "corpusSharePct": 0.29,
-  "qoqChangePct": -54.2,
-  "companyOverview": "Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 68,319 indexed B2B articles (2018-02-23 to 2026-11-28), Chainlink (LINK) appears in 199 unique releases (0.29% corpus coverage share), concentrated primarily in payments (171), crypto-casinos (14), sportsbook (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -54.2% coverage volume.",
+  "qoqChangePct": -26.9,
+  "companyOverview": "Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 73,320 indexed B2B articles (2018-02-23 to 2026-11-30), Chainlink (LINK) appears in 215 unique releases (0.29% corpus coverage share), concentrated primarily in payments (181), crypto-casinos (16), sportsbook (14) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -26.9% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-02-23",
-    "latest": "2026-11-28"
+    "latest": "2026-11-30"
   },
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 171
+      "count": 181
     },
     {
       "category": "crypto-casinos",
-      "count": 14
+      "count": 16
     },
     {
       "category": "sportsbook",
-      "count": 11
+      "count": 14
     },
     {
       "category": "regulation",
-      "count": 3
+      "count": 4
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 11
+      "count": 19
     },
     {
       "quarter": "2026-Q3",
-      "count": 24
+      "count": 26
     },
     {
       "quarter": "2026-Q2",
-      "count": 6
+      "count": 7
     },
     {
       "quarter": "2026-Q1",
       "count": 8
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 5
     },
     {
       "quarter": "2024-Q3",
@@ -70,16 +74,12 @@
     {
       "quarter": "2023-Q3",
       "count": 6
-    },
-    {
-      "quarter": "2023-Q2",
-      "count": 1
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 122
+      "count": 123
     },
     {
       "source": "CryptoSlate",
@@ -87,15 +87,15 @@
     },
     {
       "source": "ZyCrypto",
-      "count": 16
+      "count": 21
     },
     {
       "source": "DailyCoin",
       "count": 7
     },
     {
-      "source": "PR Newswire",
-      "count": 3
+      "source": "Cryptonews",
+      "count": 6
     }
   ],
   "intelligenceEvents": [
@@ -115,18 +115,28 @@
   "faq": [
     {
       "question": "How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 199 unique news articles and press releases mentioning Chainlink (LINK) across its 68,319-article corpus (0.29% share), spanning 2018-02-23 through 2026-11-28."
+      "answer": "CryptoCasinoMedia tracks 215 unique news articles and press releases mentioning Chainlink (LINK) across its 73,320-article corpus (0.29% share), spanning 2018-02-23 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Chainlink (LINK)?",
-      "answer": "Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (171), crypto-casinos (14), sportsbook (11)."
+      "answer": "Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (181), crypto-casinos (16), sportsbook (14)."
     },
     {
       "question": "What is the latest indexed announcement involving Chainlink (LINK)?",
-      "answer": "The most recent indexed release (2026-11-28) is \"Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-30) is \"Chainlink tests $9 after a bruising November. What’s next?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Chainlink tests $9 after a bruising November. What’s next?",
+      "slug": "chainlink-tests-9-after-a-bruising-november-whats-next-2026",
+      "publishedAt": "2026-11-30T16:39:45Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/chainlink-tests-9-after-a-bruising-november-whats-next-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-tests-9-after-a-bruising-november-whats-next-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-tests-9-after-a-bruising-november-whats-next-2026/index.md"
+    },
     {
       "title": "Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund",
       "slug": "fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026",
@@ -188,6 +198,36 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-link-vs-avax-which-goes-higher-in-2027/index.md"
     },
     {
+      "title": "UBS taps Chainlink to automate tokenized structured notes on Ethereum",
+      "slug": "ubs-taps-chainlink-to-automate-tokenized-structured-notes-on-ethereum-2026",
+      "publishedAt": "2026-11-19T14:54:47Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ubs-taps-chainlink-to-automate-tokenized-structured-notes-on-ethereum-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ubs-taps-chainlink-to-automate-tokenized-structured-notes-on-ethereum-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ubs-taps-chainlink-to-automate-tokenized-structured-notes-on-ethereum-2026/index.md"
+    },
+    {
+      "title": "7 best altcoins to watch in 2027: Top crypto projects with real utility",
+      "slug": "7-best-altcoins-to-watch-in-2027-top-crypto-projects-with-real-utility-2026",
+      "publishedAt": "2026-11-17T12:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/7-best-altcoins-to-watch-in-2027-top-crypto-projects-with-real-utility-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/7-best-altcoins-to-watch-in-2027-top-crypto-projects-with-real-utility-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/7-best-altcoins-to-watch-in-2027-top-crypto-projects-with-real-utility-2026/index.md"
+    },
+    {
+      "title": "Charles Schwab Adds Solana, Avalanche and Chainlink to Crypto Trading Platform",
+      "slug": "charles-schwab-adds-solana-avalanche-and-chainlink-to-crypto-trading-platform-2026",
+      "publishedAt": "2026-11-10T15:30:41Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/charles-schwab-adds-solana-avalanche-and-chainlink-to-crypto-trading-platform-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-adds-solana-avalanche-and-chainlink-to-crypto-trading-platform-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-adds-solana-avalanche-and-chainlink-to-crypto-trading-platform-2026/index.md"
+    },
+    {
       "title": "Schwab adds Solana, Avalanche and Chainlink as crypto trading slows",
       "slug": "schwab-adds-solana-avalanche-and-chainlink-as-crypto-trading-slows-2026",
       "publishedAt": "2026-11-10T10:49:40Z",
@@ -196,6 +236,26 @@
       "url": "https://cryptocasinomedia.com/press-releases/schwab-adds-solana-avalanche-and-chainlink-as-crypto-trading-slows-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/schwab-adds-solana-avalanche-and-chainlink-as-crypto-trading-slows-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/schwab-adds-solana-avalanche-and-chainlink-as-crypto-trading-slows-2026/index.md"
+    },
+    {
+      "title": "Charles Schwab opens Solana, Avalanche and Chainlink trading to US clients",
+      "slug": "charles-schwab-opens-solana-avalanche-and-chainlink-trading-to-us-clients-2026",
+      "publishedAt": "2026-11-09T14:28:47Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/charles-schwab-opens-solana-avalanche-and-chainlink-trading-to-us-clients-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-opens-solana-avalanche-and-chainlink-trading-to-us-clients-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-opens-solana-avalanche-and-chainlink-trading-to-us-clients-2026/index.md"
+    },
+    {
+      "title": "These 3 altcoins flash buy signals after October selloff: What’s next?",
+      "slug": "these-3-altcoins-flash-buy-signals-after-october-selloff-whats-next-2026",
+      "publishedAt": "2026-11-04T09:30:35Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/these-3-altcoins-flash-buy-signals-after-october-selloff-whats-next-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/these-3-altcoins-flash-buy-signals-after-october-selloff-whats-next-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/these-3-altcoins-flash-buy-signals-after-october-selloff-whats-next-2026/index.md"
     },
     {
       "title": "Aave Horizon taps perpetual futures to price stock collateral on weekends, Chainlink says",
@@ -218,6 +278,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/index.md"
     },
     {
+      "title": "Microsoft Copilot AI Predicts Unbelievable Chainlink (LINK) Price",
+      "slug": "microsoft-copilot-ai-predicts-unbelievable-chainlink-link-price-2026",
+      "publishedAt": "2026-10-14T23:37:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-unbelievable-chainlink-link-price-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-unbelievable-chainlink-link-price-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-unbelievable-chainlink-link-price-2026/index.md"
+    },
+    {
       "title": "LINK Is Up 24% in Weeks: But This Key Growth Metric Is Barely Moving",
       "slug": "link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026",
       "publishedAt": "2026-10-07T16:36:46Z",
@@ -226,6 +296,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/index.md"
+    },
+    {
+      "title": "Microsoft Copilot AI Predicts Chainlink (LINK) Could Hit $100 in 2026",
+      "slug": "microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026",
+      "publishedAt": "2026-10-05T23:21:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026/index.md"
     },
     {
       "title": "Chainlink SWIFT Deal Could Put LINK Closer to Thousands of Banks",
@@ -238,94 +318,14 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/index.md"
     },
     {
-      "title": "Chainlink Rally Brings Profit-Taking, While CCIP 2.0 Targets Institutional Money",
-      "slug": "chainlink-rally-brings-profit-taking-while-ccip-20-targets-institutional-money-2026",
-      "publishedAt": "2026-09-29T19:55:36Z",
+      "title": "Mark Zuckerberg Meta AI Predicts Chainlink to $300 (LINK) if This Happens",
+      "slug": "mark-zuckerberg-meta-ai-predicts-chainlink-to-300-link-if-this-happens-2026",
+      "publishedAt": "2026-09-29T22:45:00Z",
       "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/chainlink-rally-brings-profit-taking-while-ccip-20-targets-institutional-money-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-rally-brings-profit-taking-while-ccip-20-targets-institutional-money-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-rally-brings-profit-taking-while-ccip-20-targets-institutional-money-2026/index.md"
-    },
-    {
-      "title": "Chainlink (LINK) Rockets by 11% Daily, Bitcoin (BTC) Reclaims $84K: Market Watch",
-      "slug": "chainlink-link-rockets-by-11-daily-bitcoin-btc-reclaims-84k-market-watch-2026",
-      "publishedAt": "2026-09-29T08:44:03Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/chainlink-link-rockets-by-11-daily-bitcoin-btc-reclaims-84k-market-watch-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-link-rockets-by-11-daily-bitcoin-btc-reclaims-84k-market-watch-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-link-rockets-by-11-daily-bitcoin-btc-reclaims-84k-market-watch-2026/index.md"
-    },
-    {
-      "title": "Chainlink CCIP 2.0 exposes bridge risk, and issuer gates trigger stalls",
-      "slug": "chainlink-ccip-20-exposes-bridge-risk-and-issuer-gates-trigger-stalls-2026",
-      "publishedAt": "2026-09-29T08:00:09Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/chainlink-ccip-20-exposes-bridge-risk-and-issuer-gates-trigger-stalls-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-ccip-20-exposes-bridge-risk-and-issuer-gates-trigger-stalls-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-ccip-20-exposes-bridge-risk-and-issuer-gates-trigger-stalls-2026/index.md"
-    },
-    {
-      "title": "XRP and DOGE Are Deep in the Red: Could That Be a Bullish Signal?",
-      "slug": "xrp-and-doge-are-deep-in-the-red-could-that-be-a-bullish-signal-2026",
-      "publishedAt": "2026-09-24T17:52:01Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/xrp-and-doge-are-deep-in-the-red-could-that-be-a-bullish-signal-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-and-doge-are-deep-in-the-red-could-that-be-a-bullish-signal-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-and-doge-are-deep-in-the-red-could-that-be-a-bullish-signal-2026/index.md"
-    },
-    {
-      "title": "Chainlink Whales Accumulate $120M in LINK as Market Dip Triggers 17% Correction",
-      "slug": "chainlink-whales-accumulate-120m-in-link-as-market-dip-triggers-17-correction-2026",
-      "publishedAt": "2026-09-21T21:55:36Z",
-      "category": "crypto-casinos",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/chainlink-whales-accumulate-120m-in-link-as-market-dip-triggers-17-correction-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-whales-accumulate-120m-in-link-as-market-dip-triggers-17-correction-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-whales-accumulate-120m-in-link-as-market-dip-triggers-17-correction-2026/index.md"
-    },
-    {
-      "title": "Chainlink’s 95% Surge Triggers Bearish Signal, Raising Profit-Taking Risk",
-      "slug": "chainlinks-95-surge-triggers-bearish-signal-raising-profit-taking-risk-2026",
-      "publishedAt": "2026-09-14T15:44:11Z",
-      "category": "crypto-casinos",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/chainlinks-95-surge-triggers-bearish-signal-raising-profit-taking-risk-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlinks-95-surge-triggers-bearish-signal-raising-profit-taking-risk-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlinks-95-surge-triggers-bearish-signal-raising-profit-taking-risk-2026/index.md"
-    },
-    {
-      "title": "3 Red Flags Are Emerging for Chainlink After LINK’s Powerful 95% Rally",
-      "slug": "3-red-flags-are-emerging-for-chainlink-after-links-powerful-95-rally-2026",
-      "publishedAt": "2026-09-08T18:31:32Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/3-red-flags-are-emerging-for-chainlink-after-links-powerful-95-rally-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/3-red-flags-are-emerging-for-chainlink-after-links-powerful-95-rally-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/3-red-flags-are-emerging-for-chainlink-after-links-powerful-95-rally-2026/index.md"
-    },
-    {
-      "title": "Charles Schwab On Why Solana, Avalanche, And Chainlink Offer Next Top Liquidity for Investors",
-      "slug": "charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026",
-      "publishedAt": "2026-08-29T21:24:32Z",
-      "category": "payments",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026/index.md"
-    },
-    {
-      "title": "Wall Street just poured nearly $90 million into altcoins as XRP, SOL and HYPE rip higher",
-      "slug": "wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026",
-      "publishedAt": "2026-08-23T21:10:58Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-ri-2026/index.md"
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-chainlink-to-300-link-if-this-happens-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-chainlink-to-300-link-if-this-happens-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-chainlink-to-300-link-if-this-happens-2026/index.md"
     }
   ]
 }

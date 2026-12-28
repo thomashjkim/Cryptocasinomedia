@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md
 
-> State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 68,320 indexed articles.
+> State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 73,320 indexed articles.
 
 DATASET 05 · US SWEEPSTAKES COMPLIANCE
 
 ## US 51-State Sweepstakes Casino Legal Matrix (2026)
 
-Complete 51-jurisdiction US sweepstakes legal status tracker paired with empirical enforcement & legislative mention counts across 68,320 indexed articles.
+Complete 51-jurisdiction US sweepstakes legal status tracker paired with empirical enforcement & legislative mention counts across 73,320 indexed articles.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv)
 
@@ -19,11 +19,11 @@ Complete 51-jurisdiction US sweepstakes legal status tracker paired with empiric
 
 | Tracked Signal | Article Mentions | Corpus Share (%) |
 | --- | --- | --- |
-| Sweepstakes Casino / Social Casino | 423 | 0.62% |
-| Cease & Desist / AG Enforcement | 96 | 0.14% |
-| Sweepstakes Ban Legislation | 216 | 0.32% |
-| VGW / Chumba / Luckyland | 76 | 0.11% |
-| Stake.us | 21 | 0.03% |
+| Sweepstakes Casino / Social Casino | 457 | 0.62% |
+| Cease & Desist / AG Enforcement | 102 | 0.14% |
+| Sweepstakes Ban Legislation | 226 | 0.31% |
+| VGW / Chumba / Luckyland | 82 | 0.11% |
+| Stake.us | 23 | 0.03% |
 | High 5 / McLuck / Pulsz | 7 | 0.01% |
 | SPGA / Industry Coalition | 12 | 0.02% |
 

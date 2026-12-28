@@ -5,23 +5,23 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md
 
-> Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 68,320 B2B articles.
+> Adoption and discussion share of Bitcoin, USDC/USDT stablecoins, Ethereum, Solana, Layer-2s, fast withdrawals, and KYC/AML across 73,320 B2B articles.
 
 DATASET 03 · PAYMENTS & SETTLEMENT
 
 ## Crypto Payment Rails & Stablecoin Adoption (2026)
 
-Observed keyword and technology mention rates across all 68,320 indexed articles and the Payments vertical.
+Observed keyword and technology mention rates across all 73,320 indexed articles and the Payments vertical.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv)
 
 | Payment Rail / Technology | All-Corpus Mentions | All-Corpus Share (%) | Payments Vertical Mentions | Payments Vertical Share (%) |
 | --- | --- | --- | --- | --- |
-| Bitcoin / BTC | 12,179 | 17.83% | 10,317 | 40.34% |
-| Stablecoins (USDC / USDT) | 2,740 | 4.01% | 2,399 | 9.38% |
-| Ethereum / ETH | 5,099 | 7.46% | 4,400 | 17.2% |
-| Solana / SOL | 1,306 | 1.91% | 1,086 | 4.25% |
-| Layer-2 / Rollups | 914 | 1.34% | 661 | 2.58% |
-| Fast Withdrawals / Instant Payout | 28 | 0.04% | 21 | 0.08% |
-| KYC / AML / Compliance | 751 | 1.1% | 289 | 1.13% |
-| Fiat / Open Banking / Cards | 865 | 1.27% | 684 | 2.67% |
+| Bitcoin / BTC | 13,141 | 17.92% | 11,087 | 40.28% |
+| Stablecoins (USDC / USDT) | 3,030 | 4.13% | 2,658 | 9.66% |
+| Ethereum / ETH | 5,457 | 7.44% | 4,699 | 17.07% |
+| Solana / SOL | 1,503 | 2.05% | 1,243 | 4.52% |
+| Layer-2 / Rollups | 964 | 1.31% | 701 | 2.55% |
+| Fast Withdrawals / Instant Payout | 31 | 0.04% | 24 | 0.09% |
+| KYC / AML / Compliance | 775 | 1.06% | 303 | 1.1% |
+| Fiat / Open Banking / Cards | 918 | 1.25% | 723 | 2.63% |

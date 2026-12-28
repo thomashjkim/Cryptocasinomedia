@@ -23,11 +23,10 @@
     <meta name="twitter:description" content="5 live trackers monitoring U.S. sweepstakes bans, Kalshi prediction market lawsuits, Curacao LOK licensing, U.S. iGaming legislation, and iGaming M&amp;A in 2026.">
     <meta name="twitter:image" content="https://cryptocasinomedia.com/og-image.jpg">
     <meta name="twitter:site" content="@CryptoCasinoM">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Crypto Casino, Prediction Markets & iGaming Live Trackers (2026)", "url": "https://cryptocasinomedia.com/trackers/", "dateModified": "2026-12-28T15:11:44Z", "numberOfItems": 5}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Crypto Casino, Prediction Markets & iGaming Live Trackers (2026)", "url": "https://cryptocasinomedia.com/trackers/", "dateModified": "2026-12-28T20:25:17Z", "numberOfItems": 5}</script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-248GHH3FQZ"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-248GHH3FQZ');</script>
     <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
-    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
     <script defer src="/_vercel/insights/script.js"></script>
     <script defer src="/js/view-switcher.js"></script>
     <link rel="stylesheet" href="/tailwind.css">
@@ -37,24 +36,24 @@
 <body class="min-h-screen bg-white text-gray-900 font-sans flex flex-col selection:bg-blue-100 selection:text-blue-900">
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Static forms definition -->
+    <!-- Static forms definition (netlify/slapform schema only, hidden from AT) -->
     <form name="contact" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden aria-hidden="true">
         <input type="hidden" name="form-name" value="contact">
-        <input tabindex="-1" aria-hidden="true" name="name">
-        <input tabindex="-1" aria-hidden="true" name="email">
-        <input tabindex="-1" aria-hidden="true" name="subject">
-        <textarea tabindex="-1" aria-hidden="true" name="message"></textarea>
+        <input name="name" tabindex="-1" aria-hidden="true">
+        <input name="email" tabindex="-1" aria-hidden="true">
+        <input name="subject" tabindex="-1" aria-hidden="true">
+        <textarea name="message" tabindex="-1" aria-hidden="true"></textarea>
     </form>
     <form name="press-release" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden aria-hidden="true">
         <input type="hidden" name="form-name" value="press-release">
-        <input tabindex="-1" aria-hidden="true" name="company">
-        <input tabindex="-1" aria-hidden="true" name="contact-name">
-        <input tabindex="-1" aria-hidden="true" name="email">
-        <input tabindex="-1" aria-hidden="true" name="distribution-date">
-        <input tabindex="-1" aria-hidden="true" name="headline">
-        <select tabindex="-1" aria-hidden="true" name="category"></select>
-        <textarea tabindex="-1" aria-hidden="true" name="body"></textarea>
-        <input tabindex="-1" aria-hidden="true" name="image-url">
+        <input name="company" tabindex="-1" aria-hidden="true">
+        <input name="contact-name" tabindex="-1" aria-hidden="true">
+        <input name="email" tabindex="-1" aria-hidden="true">
+        <input name="distribution-date" tabindex="-1" aria-hidden="true">
+        <input name="headline" tabindex="-1" aria-hidden="true">
+        <select name="category" tabindex="-1" aria-hidden="true"></select>
+        <textarea name="body" tabindex="-1" aria-hidden="true"></textarea>
+        <input name="image-url" tabindex="-1" aria-hidden="true">
     </form>
 
     <!-- 상단 유틸리티 바 -->
@@ -121,16 +120,16 @@
                         </nav>
                         <div class="hidden lg:flex items-center relative">
                             <div class="flex items-center border border-gray-200 rounded-sm px-2.5 py-1 bg-gray-50 focus-within:bg-white focus-within:border-gray-400 transition-colors">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-400 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
-                                <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-400 font-medium" aria-label="Search news">
+                                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-500 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                                <input id="search-input" type="text" aria-label="Search news" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-500 font-medium">
                             </div>
                             <!-- Live Search Results -->
-                            <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto" role="status" aria-live="polite"></div>
+                            <div id="search-results-overlay" role="status" aria-live="polite" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
                         </div>
                         <div class="lg:hidden flex items-center">
-                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" class="text-gray-700 hover:text-gray-900 p-2 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu">
+                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="text-gray-700 hover:text-gray-900 p-2">
                                 <span id="mobile-menu-icon-container">
-                                    <svg id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+                                    <svg aria-hidden="true" id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
                                 </span>
                             </button>
                         </div>
@@ -178,17 +177,17 @@
     <main id="main-content" class="flex-grow">
     <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-10 font-sans">
         <div class="mb-8 border-b border-gray-200 pb-6">
-            <div class="text-xs uppercase tracking-widest font-semibold text-blue-700 mb-2 font-mono">LIVE INTELLIGENCE HUBS &bull; AUTO-SYNCED WITH 68,319 ARTICLES</div>
+            <div class="text-xs uppercase tracking-widest font-semibold text-blue-700 mb-2 font-mono">LIVE INTELLIGENCE HUBS &bull; AUTO-SYNCED WITH 73,320 ARTICLES</div>
             <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-gray-900 mb-3">Crypto Casino, Prediction Markets &amp; iGaming Live Trackers (2026)</h1>
             <p class="text-gray-600 text-base max-w-3xl leading-relaxed">
-                Continuously updated regulatory, litigation, licensing, and M&amp;A trackers aggregating status tables and chronological wire developments from CryptoCasinoMedia&apos;s 68,319-article B2B database. Every tracker is available in HTML, JSON, and Markdown.
+                Continuously updated regulatory, litigation, licensing, and M&amp;A trackers aggregating status tables and chronological wire developments from CryptoCasinoMedia&apos;s 73,320-article B2B database. Every tracker is available in HTML, JSON, and Markdown.
             </p>
         </div>
         <div class="grid grid-cols-1 gap-5 mb-10">
                 <a href="/trackers/us-sweepstakes-bans-2026/" class="block p-6 bg-white border border-gray-200 rounded-sm hover:border-blue-600 transition-colors">
                     <div class="flex items-center justify-between gap-2 mb-2">
                         <span class="text-[11px] uppercase tracking-wider font-mono text-blue-700 font-semibold">Sweepstakes &amp; Regulation</span>
-                        <span class="text-[11px] font-mono text-gray-500">417 tracked releases</span>
+                        <span class="text-[11px] font-mono text-gray-500">451 tracked releases</span>
                     </div>
                     <h2 class="text-xl font-semibold text-gray-900 mb-2 leading-snug">U.S. Sweepstakes Casino Bans &amp; AG Actions Live Tracker (2026)</h2>
                     <p class="text-sm text-gray-600 leading-relaxed mb-3">In 2026, U.S. sweepstakes casinos face escalating state-level bans, Attorney General cease-and-desist orders, and legislative restrictions across major markets including New York, California, Michigan, Connecticut, Montana, and Washington. This live tracker consolidates state regulatory status and chronological enforcement developments from CryptoCasinoMedia&#x27;s 60,000+ article database.</p>
@@ -197,7 +196,7 @@
                 <a href="/trackers/kalshi-prediction-markets-legal-tracker/" class="block p-6 bg-white border border-gray-200 rounded-sm hover:border-blue-600 transition-colors">
                     <div class="flex items-center justify-between gap-2 mb-2">
                         <span class="text-[11px] uppercase tracking-wider font-mono text-blue-700 font-semibold">Prediction Markets &amp; Law</span>
-                        <span class="text-[11px] font-mono text-gray-500">1,794 tracked releases</span>
+                        <span class="text-[11px] font-mono text-gray-500">2,253 tracked releases</span>
                     </div>
                     <h2 class="text-xl font-semibold text-gray-900 mb-2 leading-snug">Kalshi &amp; Prediction Markets Legal Battles Live Tracker (2026)</h2>
                     <p class="text-sm text-gray-600 leading-relaxed mb-3">Kalshi and U.S. prediction markets sit at the center of a landmark 2026 jurisdictional clash between federal CFTC Designated Contract Market (DCM) preemption and state gaming commissions challenging sports-linked event contracts. This live tracker monitors federal court rulings, state AG actions, and Polymarket/Kalshi market shifts in real time.</p>
@@ -206,7 +205,7 @@
                 <a href="/trackers/curacao-lok-crypto-licensing-tracker/" class="block p-6 bg-white border border-gray-200 rounded-sm hover:border-blue-600 transition-colors">
                     <div class="flex items-center justify-between gap-2 mb-2">
                         <span class="text-[11px] uppercase tracking-wider font-mono text-blue-700 font-semibold">Global Licensing &amp; Compliance</span>
-                        <span class="text-[11px] font-mono text-gray-500">181 tracked releases</span>
+                        <span class="text-[11px] font-mono text-gray-500">190 tracked releases</span>
                     </div>
                     <h2 class="text-xl font-semibold text-gray-900 mb-2 leading-snug">Curacao LOK &amp; Global Crypto Casino Licensing Live Tracker (2026)</h2>
                     <p class="text-sm text-gray-600 leading-relaxed mb-3">In 2026, Curacao&#x27;s National Ordinance for Games of Chance (LOK) replaced the legacy master-sublicense system with direct Curacao Gaming Authority (CGA) B2C/B2B licensing, stricter AML/KYC, and local substance mandates—triggering operator migration toward Anjouan, Tobique, MGA, and newly regulated national markets like Brazil (SPA) and Ontario (iGO).</p>
@@ -215,7 +214,7 @@
                 <a href="/trackers/us-igaming-legislation-tracker-2026/" class="block p-6 bg-white border border-gray-200 rounded-sm hover:border-blue-600 transition-colors">
                     <div class="flex items-center justify-between gap-2 mb-2">
                         <span class="text-[11px] uppercase tracking-wider font-mono text-blue-700 font-semibold">U.S. Regulation &amp; Policy</span>
-                        <span class="text-[11px] font-mono text-gray-500">3,205 tracked releases</span>
+                        <span class="text-[11px] font-mono text-gray-500">3,315 tracked releases</span>
                     </div>
                     <h2 class="text-xl font-semibold text-gray-900 mb-2 leading-snug">U.S. State Online Casino (iGaming) Legislation Live Tracker (2026)</h2>
                     <p class="text-sm text-gray-600 leading-relaxed mb-3">Only seven U.S. states currently operate fully regulated real-money online casinos (NJ, PA, MI, WV, CT, DE, RI), while major states including New York, Illinois, Maryland, Indiana, and Ohio debate 2026 iGaming expansion bills to capture tax revenue and counter offshore and sweepstakes competition. This live tracker pairs 51-jurisdiction regulatory status with daily legislative wire coverage.</p>
@@ -224,7 +223,7 @@
                 <a href="/trackers/igaming-ma-funding-tracker-2026/" class="block p-6 bg-white border border-gray-200 rounded-sm hover:border-blue-600 transition-colors">
                     <div class="flex items-center justify-between gap-2 mb-2">
                         <span class="text-[11px] uppercase tracking-wider font-mono text-blue-700 font-semibold">Corporate &amp; Capital Markets</span>
-                        <span class="text-[11px] font-mono text-gray-500">2,153 tracked releases</span>
+                        <span class="text-[11px] font-mono text-gray-500">2,272 tracked releases</span>
                     </div>
                     <h2 class="text-xl font-semibold text-gray-900 mb-2 leading-snug">iGaming &amp; Crypto Gambling M&amp;A, Funding &amp; Partnerships Live Tracker (2026)</h2>
                     <p class="text-sm text-gray-600 leading-relaxed mb-3">Capital activity across iGaming, sportsbook data, prediction markets, and crypto gaming in 2026 is driven by B2B platform consolidation, prediction-market venture rounds, LatAm/Brazil market-entry partnerships, and stablecoin payment infrastructure integrations. This live tracker surfaces the latest verified M&amp;A, funding, and commercial deals from our 60,000+ B2B wire corpus.</p>
@@ -263,8 +262,8 @@
                             </p>
                         </div>
                         <div>
-                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h2>
-                            <ul class="space-y-2 text-sm text-gray-400">
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-200">Sections</h2>
+                            <ul class="space-y-2 text-sm text-gray-300">
                                 <li><a href="/press-releases/" class="hover:text-white transition-colors">Press Releases</a></li>
                                 <li><a href="/regulation/" class="hover:text-white transition-colors">Regulation & Compliance</a></li>
                                 <li><a href="/payments/" class="hover:text-white transition-colors">Payments & Tech</a></li>
@@ -277,8 +276,8 @@
                             </ul>
                         </div>
                         <div>
-                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h2>
-                            <ul class="space-y-2 text-sm text-gray-400">
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-200">Corporate</h2>
+                            <ul class="space-y-2 text-sm text-gray-300">
                                 <li><a href="/about/" class="hover:text-white transition-colors">About Us</a></li>
                                 <li><a href="/editorial-standards/" class="hover:text-white transition-colors">Editorial Standards</a></li>
                                 <li><a href="/advertise/" class="hover:text-white transition-colors">Advertise</a></li>

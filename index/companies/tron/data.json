@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q50380501"
     ]
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 241,
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 253,
   "corpusSharePct": 0.35,
-  "qoqChangePct": -29.4,
-  "companyOverview": "TRON (TRX) is tracked by CryptoCasinoMedia as a High-Volume USDT Stablecoin Settlement Network. Across 68,319 indexed B2B articles (2018-10-31 to 2026-12-18), TRON (TRX) appears in 241 unique releases (0.35% corpus coverage share), concentrated primarily in payments (203), sportsbook (18), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -29.4% coverage volume.",
+  "qoqChangePct": 16.7,
+  "companyOverview": "TRON (TRX) is tracked by CryptoCasinoMedia as a High-Volume USDT Stablecoin Settlement Network. Across 73,320 indexed B2B articles (2018-10-31 to 2026-12-18), TRON (TRX) appears in 253 unique releases (0.35% corpus coverage share), concentrated primarily in payments (213), sportsbook (18), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +16.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -27,7 +27,7 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 203
+      "count": 213
     },
     {
       "category": "sportsbook",
@@ -35,7 +35,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 11
+      "count": 13
     },
     {
       "category": "regulation",
@@ -45,11 +45,11 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 12
+      "count": 21
     },
     {
       "quarter": "2026-Q3",
-      "count": 17
+      "count": 18
     },
     {
       "quarter": "2026-Q2",
@@ -61,7 +61,7 @@
     },
     {
       "quarter": "2025-Q4",
-      "count": 1
+      "count": 3
     },
     {
       "quarter": "2024-Q3",
@@ -87,7 +87,11 @@
     },
     {
       "source": "ZyCrypto",
-      "count": 21
+      "count": 23
+    },
+    {
+      "source": "Crypto.news",
+      "count": 9
     },
     {
       "source": "PR Newswire / ACR Poker",
@@ -100,11 +104,11 @@
   "faq": [
     {
       "question": "How frequently is TRON (TRX) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 241 unique news articles and press releases mentioning TRON (TRX) across its 68,319-article corpus (0.35% share), spanning 2018-10-31 through 2026-12-18."
+      "answer": "CryptoCasinoMedia tracks 253 unique news articles and press releases mentioning TRON (TRX) across its 73,320-article corpus (0.35% share), spanning 2018-10-31 through 2026-12-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with TRON (TRX)?",
-      "answer": "Across indexed coverage, TRON (TRX) (High-Volume USDT Stablecoin Settlement Network) appears most heavily in payments (203), sportsbook (18), crypto-casinos (11)."
+      "answer": "Across indexed coverage, TRON (TRX) (High-Volume USDT Stablecoin Settlement Network) appears most heavily in payments (213), sportsbook (18), crypto-casinos (13)."
     },
     {
       "question": "What is the latest indexed announcement involving TRON (TRX)?",
@@ -123,6 +127,36 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back-2026/index.md"
     },
     {
+      "title": "TRON’s average burned transaction fee falls to a record low of $0.038",
+      "slug": "trons-average-burned-transaction-fee-falls-to-a-record-low-of-0038-2026",
+      "publishedAt": "2026-11-30T08:59:57Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/trons-average-burned-transaction-fee-falls-to-a-record-low-of-0038-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trons-average-burned-transaction-fee-falls-to-a-record-low-of-0038-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trons-average-burned-transaction-fee-falls-to-a-record-low-of-0038-2026/index.md"
+    },
+    {
+      "title": "Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%",
+      "slug": "justin-sun-calls-for-wlfi-and-usd1-delistings-as-wlfi-sinks-53-2026",
+      "publishedAt": "2026-11-28T08:25:37Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/justin-sun-calls-for-wlfi-and-usd1-delistings-as-wlfi-sinks-53-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-calls-for-wlfi-and-usd1-delistings-as-wlfi-sinks-53-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-calls-for-wlfi-and-usd1-delistings-as-wlfi-sinks-53-2026/index.md"
+    },
+    {
+      "title": "OFAC sanctions Comancheros commander, lists Tron address",
+      "slug": "ofac-sanctions-comancheros-commander-lists-tron-address-2026",
+      "publishedAt": "2026-11-19T21:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ofac-sanctions-comancheros-commander-lists-tron-address-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ofac-sanctions-comancheros-commander-lists-tron-address-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ofac-sanctions-comancheros-commander-lists-tron-address-2026/index.md"
+    },
+    {
       "title": "Aave App taps $91B Tron liquidity as it opens Android early access",
       "slug": "aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026",
       "publishedAt": "2026-11-19T07:30:59Z",
@@ -131,6 +165,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026/index.md"
+    },
+    {
+      "title": "Tron price prediction as TRX holds above $0.30 during the sell-off",
+      "slug": "tron-price-prediction-as-trx-holds-above-030-during-the-sell-off-2026",
+      "publishedAt": "2026-11-18T07:32:17Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tron-price-prediction-as-trx-holds-above-030-during-the-sell-off-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-price-prediction-as-trx-holds-above-030-during-the-sell-off-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-price-prediction-as-trx-holds-above-030-during-the-sell-off-2026/index.md"
     },
     {
       "title": "ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements",
@@ -153,6 +197,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-combat-illicit-usdt-activity-2026/index.md"
     },
     {
+      "title": "Tron, Tether and Chainalysis launch task force to fight AI crypto scams",
+      "slug": "tron-tether-and-chainalysis-launch-task-force-to-fight-ai-crypto-scams-2026",
+      "publishedAt": "2026-11-12T11:53:17Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-fight-ai-crypto-scams-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-fight-ai-crypto-scams-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-fight-ai-crypto-scams-2026/index.md"
+    },
+    {
+      "title": "TRON surpasses 413 million accounts, but what do network stats show?",
+      "slug": "tron-surpasses-413-million-accounts-but-what-do-network-stats-show-2026",
+      "publishedAt": "2026-11-10T07:29:38Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tron-surpasses-413-million-accounts-but-what-do-network-stats-show-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-surpasses-413-million-accounts-but-what-do-network-stats-show-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-surpasses-413-million-accounts-but-what-do-network-stats-show-2026/index.md"
+    },
+    {
       "title": "Zero-click iOS exploits drain $4M USDT from active TRON wallets",
       "slug": "zero-click-ios-exploits-drain-4m-usdt-from-active-tron-wallets-2026",
       "publishedAt": "2026-11-07T03:30:04Z",
@@ -171,6 +235,36 @@
       "url": "https://cryptocasinomedia.com/press-releases/justin-sun-warns-quantum-threat-could-hit-crypto-within-2-years-as-tron-pursue-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-warns-quantum-threat-could-hit-crypto-within-2-years-as-tron-pursue-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-warns-quantum-threat-could-hit-crypto-within-2-years-as-tron-pursue-2026/index.md"
+    },
+    {
+      "title": "Justin Sun seeks sanctions against World Liberty Financial over UAE disclosure",
+      "slug": "justin-sun-seeks-sanctions-against-world-liberty-financial-over-uae-disclosure-2026",
+      "publishedAt": "2026-11-03T15:00:49Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/justin-sun-seeks-sanctions-against-world-liberty-financial-over-uae-disclosure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-seeks-sanctions-against-world-liberty-financial-over-uae-disclosure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-seeks-sanctions-against-world-liberty-financial-over-uae-disclosure-2026/index.md"
+    },
+    {
+      "title": "TRON Proposal 108 goes live as TRX price rebounds 2%",
+      "slug": "tron-proposal-108-goes-live-as-trx-price-rebounds-2-2026",
+      "publishedAt": "2026-11-03T14:24:03Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tron-proposal-108-goes-live-as-trx-price-rebounds-2-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-proposal-108-goes-live-as-trx-price-rebounds-2-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-proposal-108-goes-live-as-trx-price-rebounds-2-2026/index.md"
+    },
+    {
+      "title": "TRON overtakes Ethereum in USDT as stablecoin supply hits $92.25B",
+      "slug": "tron-overtakes-ethereum-in-usdt-as-stablecoin-supply-hits-9225b-2026",
+      "publishedAt": "2026-11-02T20:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tron-overtakes-ethereum-in-usdt-as-stablecoin-supply-hits-9225b-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-overtakes-ethereum-in-usdt-as-stablecoin-supply-hits-9225b-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-overtakes-ethereum-in-usdt-as-stablecoin-supply-hits-9225b-2026/index.md"
     },
     {
       "title": "Tron CEO Says Ethereum’s “Fragile Double Top” Prompted Him to Sell 80-90% of ETH Holdings",
@@ -221,96 +315,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/tron-moved-22-trillion-in-stablecoins-while-trx-supply-grew-for-108-straight-d-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-moved-22-trillion-in-stablecoins-while-trx-supply-grew-for-108-straight-d-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-moved-22-trillion-in-stablecoins-while-trx-supply-grew-for-108-straight-d-2026/index.md"
-    },
-    {
-      "title": "Tether freezes $1.4M in TRON vaults and THORChain stalls",
-      "slug": "tether-freezes-14m-in-tron-vaults-and-thorchain-stalls-2026",
-      "publishedAt": "2026-10-09T23:30:53Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/tether-freezes-14m-in-tron-vaults-and-thorchain-stalls-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-freezes-14m-in-tron-vaults-and-thorchain-stalls-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-freezes-14m-in-tron-vaults-and-thorchain-stalls-2026/index.md"
-    },
-    {
-      "title": "Why TRON’s $30 trillion lifetime volume could become a trap",
-      "slug": "why-trons-30-trillion-lifetime-volume-could-become-a-trap-2026",
-      "publishedAt": "2026-09-24T21:20:14Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/why-trons-30-trillion-lifetime-volume-could-become-a-trap-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-trons-30-trillion-lifetime-volume-could-become-a-trap-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-trons-30-trillion-lifetime-volume-could-become-a-trap-2026/index.md"
-    },
-    {
-      "title": "Tron Leads the Stablecoin Race as Market Cap Grows $4.8B in Three Months — Here’s Why",
-      "slug": "tron-leads-the-stablecoin-race-as-market-cap-grows-48b-in-three-months-heres-w-2026",
-      "publishedAt": "2026-09-23T22:36:51Z",
-      "category": "payments",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/tron-leads-the-stablecoin-race-as-market-cap-grows-48b-in-three-months-heres-w-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-leads-the-stablecoin-race-as-market-cap-grows-48b-in-three-months-heres-w-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-leads-the-stablecoin-race-as-market-cap-grows-48b-in-three-months-heres-w-2026/index.md"
-    },
-    {
-      "title": "Moscow Exchange launches 5 crypto perpetual futures as demand tops 600 billion rubles",
-      "slug": "moscow-exchange-launches-5-crypto-perpetual-futures-as-demand-tops-600-billion-2026",
-      "publishedAt": "2026-09-22T12:30:07Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/moscow-exchange-launches-5-crypto-perpetual-futures-as-demand-tops-600-billion-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/moscow-exchange-launches-5-crypto-perpetual-futures-as-demand-tops-600-billion-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/moscow-exchange-launches-5-crypto-perpetual-futures-as-demand-tops-600-billion-2026/index.md"
-    },
-    {
-      "title": "NOWPayments Releases Cross-Chain Payout Data Revealing Key Performance Benchmarks Across TRON, BNB Chain, and Solana",
-      "slug": "nowpayments-releases-cross-chain-payout-data-revealing-key-performance-benchma-2026",
-      "publishedAt": "2026-09-21T16:33:27Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-revealing-key-performance-benchma-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-revealing-key-performance-benchma-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-revealing-key-performance-benchma-2026/index.md"
-    },
-    {
-      "title": "NOWPayments Releases Cross-Chain Payout Data With Performance Benchmarks Across TRON, BNB Chain, and Solana",
-      "slug": "nowpayments-releases-cross-chain-payout-data-with-performance-benchmarks-acros-2026",
-      "publishedAt": "2026-09-21T16:09:44Z",
-      "category": "payments",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-with-performance-benchmarks-acros-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-with-performance-benchmarks-acros-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-with-performance-benchmarks-acros-2026/index.md"
-    },
-    {
-      "title": "Chainflip to reset TRON USDT provider balances to zero following $736,000 exploit",
-      "slug": "chainflip-to-reset-tron-usdt-provider-balances-to-zero-following-736000-exploi-2026",
-      "publishedAt": "2026-09-17T08:00:08Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/chainflip-to-reset-tron-usdt-provider-balances-to-zero-following-736000-exploi-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainflip-to-reset-tron-usdt-provider-balances-to-zero-following-736000-exploi-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainflip-to-reset-tron-usdt-provider-balances-to-zero-following-736000-exploi-2026/index.md"
-    },
-    {
-      "title": "TRON’s quantum plan could leave some wallets able to pay but unable to replace their keys",
-      "slug": "trons-quantum-plan-could-leave-some-wallets-able-to-pay-but-unable-to-replace-2026",
-      "publishedAt": "2026-09-14T19:45:57Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/trons-quantum-plan-could-leave-some-wallets-able-to-pay-but-unable-to-replace-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trons-quantum-plan-could-leave-some-wallets-able-to-pay-but-unable-to-replace-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/trons-quantum-plan-could-leave-some-wallets-able-to-pay-but-unable-to-replace-2026/index.md"
-    },
-    {
-      "title": "TRON H1 2026 Strategy Report: Dual-Engine Growth via DeFi and AI Delivers Record Traction",
-      "slug": "tron-h1-2026-strategy-report-dual-engine-growth-via-defi-and-ai-delivers-recor-2026",
-      "publishedAt": "2026-09-02T14:15:18Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/tron-h1-2026-strategy-report-dual-engine-growth-via-defi-and-ai-delivers-recor-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-h1-2026-strategy-report-dual-engine-growth-via-defi-and-ai-delivers-recor-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-h1-2026-strategy-report-dual-engine-growth-via-defi-and-ai-delivers-recor-2026/index.md"
     }
   ]
 }

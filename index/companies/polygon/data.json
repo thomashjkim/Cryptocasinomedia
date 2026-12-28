@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q107002906"
     ]
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 165,
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 173,
   "corpusSharePct": 0.24,
-  "qoqChangePct": 50.0,
-  "companyOverview": "Polygon (POL) is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Scaling & Prediction Market Rail. Across 68,319 indexed B2B articles (2019-04-08 to 2026-11-24), Polygon (POL) appears in 165 unique releases (0.24% corpus coverage share), concentrated primarily in payments (135), crypto-casinos (15), sportsbook (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.",
+  "qoqChangePct": 120.0,
+  "companyOverview": "Polygon (POL) is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Scaling & Prediction Market Rail. Across 73,320 indexed B2B articles (2019-04-08 to 2026-11-24), Polygon (POL) appears in 173 unique releases (0.24% corpus coverage share), concentrated primarily in payments (142), crypto-casinos (15), sportsbook (14) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +120.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -27,7 +27,7 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 135
+      "count": 142
     },
     {
       "category": "crypto-casinos",
@@ -35,7 +35,7 @@
     },
     {
       "category": "sportsbook",
-      "count": 13
+      "count": 14
     },
     {
       "category": "regulation",
@@ -45,11 +45,11 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 6
+      "count": 11
     },
     {
       "quarter": "2026-Q3",
-      "count": 4
+      "count": 5
     },
     {
       "quarter": "2026-Q2",
@@ -58,6 +58,10 @@
     {
       "quarter": "2026-Q1",
       "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
     },
     {
       "quarter": "2024-Q3",
@@ -69,10 +73,6 @@
     },
     {
       "quarter": "2023-Q3",
-      "count": 1
-    },
-    {
-      "quarter": "2023-Q2",
       "count": 1
     }
   ],
@@ -87,15 +87,15 @@
     },
     {
       "source": "ZyCrypto",
-      "count": 21
+      "count": 23
+    },
+    {
+      "source": "Crypto.news",
+      "count": 4
     },
     {
       "source": "DailyCoin",
       "count": 2
-    },
-    {
-      "source": "SBC News",
-      "count": 1
     }
   ],
   "intelligenceEvents": [],
@@ -104,11 +104,11 @@
   "faq": [
     {
       "question": "How frequently is Polygon (POL) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 165 unique news articles and press releases mentioning Polygon (POL) across its 68,319-article corpus (0.24% share), spanning 2019-04-08 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 173 unique news articles and press releases mentioning Polygon (POL) across its 73,320-article corpus (0.24% share), spanning 2019-04-08 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Polygon (POL)?",
-      "answer": "Across indexed coverage, Polygon (POL) (Ethereum Layer-2 Scaling & Prediction Market Rail) appears most heavily in payments (135), crypto-casinos (15), sportsbook (13)."
+      "answer": "Across indexed coverage, Polygon (POL) (Ethereum Layer-2 Scaling & Prediction Market Rail) appears most heavily in payments (142), crypto-casinos (15), sportsbook (14)."
     },
     {
       "question": "What is the latest indexed announcement involving Polygon (POL)?",
@@ -127,6 +127,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-cardano-polygon-face-brutal-snub-as-crypto-executive-exposes-why-hes-avoid-2026/index.md"
     },
     {
+      "title": "Polygon Labs launches Agglayer v1.0 with cross-chain settlement under 2 minutes",
+      "slug": "polygon-labs-launches-agglayer-v10-with-cross-chain-settlement-under-2-minutes-2026",
+      "publishedAt": "2026-11-23T14:45:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/polygon-labs-launches-agglayer-v10-with-cross-chain-settlement-under-2-minutes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-labs-launches-agglayer-v10-with-cross-chain-settlement-under-2-minutes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-labs-launches-agglayer-v10-with-cross-chain-settlement-under-2-minutes-2026/index.md"
+    },
+    {
+      "title": "K3 Capital, Reental lose nearly $3.9M in separate DeFi exploits",
+      "slug": "k3-capital-reental-lose-nearly-39m-in-separate-defi-exploits-2026",
+      "publishedAt": "2026-11-18T13:47:50Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/k3-capital-reental-lose-nearly-39m-in-separate-defi-exploits-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/k3-capital-reental-lose-nearly-39m-in-separate-defi-exploits-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/k3-capital-reental-lose-nearly-39m-in-separate-defi-exploits-2026/index.md"
+    },
+    {
       "title": "Polygon to move 70 million POL without wallet owners’ signatures",
       "slug": "polygon-to-move-70-million-pol-without-wallet-owners-signatures-2026",
       "publishedAt": "2026-11-09T10:08:06Z",
@@ -137,6 +157,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-to-move-70-million-pol-without-wallet-owners-signatures-2026/index.md"
     },
     {
+      "title": "Binance and Polymarket Propose Polygon Hard Fork To Recover About $6,500,000 in Hacked Crypto",
+      "slug": "binance-and-polymarket-propose-polygon-hard-fork-to-recover-about-6500000-in-h-2026",
+      "publishedAt": "2026-11-06T12:45:40Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-and-polymarket-propose-polygon-hard-fork-to-recover-about-6500000-in-h-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-and-polymarket-propose-polygon-hard-fork-to-recover-about-6500000-in-h-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-and-polymarket-propose-polygon-hard-fork-to-recover-about-6500000-in-h-2026/index.md"
+    },
+    {
+      "title": "How Polygon would return 70 million stolen POL to recovery wallets",
+      "slug": "how-polygon-would-return-70-million-stolen-pol-to-recovery-wallets-2026",
+      "publishedAt": "2026-11-06T08:14:49Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/how-polygon-would-return-70-million-stolen-pol-to-recovery-wallets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-polygon-would-return-70-million-stolen-pol-to-recovery-wallets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-polygon-would-return-70-million-stolen-pol-to-recovery-wallets-2026/index.md"
+    },
+    {
       "title": "Polygon Eyes Hard Fork to Recover 70.49 Million POL Stolen in Polymarket and Binance Hacks",
       "slug": "polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026",
       "publishedAt": "2026-11-05T19:38:34Z",
@@ -145,6 +185,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-eyes-hard-fork-to-recover-7049-million-pol-stolen-in-polymarket-and-bi-2026/index.md"
+    },
+    {
+      "title": "Polygon considers hard fork to return $6.5M stolen in Binance, Polymarket hacks",
+      "slug": "polygon-considers-hard-fork-to-return-65m-stolen-in-binance-polymarket-hacks-2026",
+      "publishedAt": "2026-11-05T04:38:45Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/polygon-considers-hard-fork-to-return-65m-stolen-in-binance-polymarket-hacks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-considers-hard-fork-to-return-65m-stolen-in-binance-polymarket-hacks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-considers-hard-fork-to-return-65m-stolen-in-binance-polymarket-hacks-2026/index.md"
     },
     {
       "title": "Polygon brings US banking access to Solana’s $15 billion stablecoin market",
@@ -175,6 +225,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/polygons-8-million-usdt0-holders-face-scrutiny-as-58-of-growth-matches-scam-pa-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygons-8-million-usdt0-holders-face-scrutiny-as-58-of-growth-matches-scam-pa-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/polygons-8-million-usdt0-holders-face-scrutiny-as-58-of-growth-matches-scam-pa-2026/index.md"
+    },
+    {
+      "title": "Solana News: Ex-Binance and Polygon Execs Join the Solana Foundation",
+      "slug": "solana-news-ex-binance-and-polygon-execs-join-the-solana-foundation-2026",
+      "publishedAt": "2026-09-27T15:30:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-news-ex-binance-and-polygon-execs-join-the-solana-foundation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-news-ex-binance-and-polygon-execs-join-the-solana-foundation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-news-ex-binance-and-polygon-execs-join-the-solana-foundation-2026/index.md"
     },
     {
       "title": "Polygon Quietly Patched Serious Security Flaws Before Public Disclosure",
@@ -255,66 +315,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/polygon-ceo-says-stablecoins-could-replace-banking-rails-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-ceo-says-stablecoins-could-replace-banking-rails-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-ceo-says-stablecoins-could-replace-banking-rails-2026/index.md"
-    },
-    {
-      "title": "Polygon Targets Faster Finality as Giugliano Upgrade Goes Live April 8",
-      "slug": "polygon-targets-faster-finality-as-giugliano-upgrade-goes-live-april-8-2026",
-      "publishedAt": "2026-04-07T19:22:31Z",
-      "category": "regulation",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/polygon-targets-faster-finality-as-giugliano-upgrade-goes-live-april-8-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-targets-faster-finality-as-giugliano-upgrade-goes-live-april-8-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-targets-faster-finality-as-giugliano-upgrade-goes-live-april-8-2026/index.md"
-    },
-    {
-      "title": "Polygon Axes 30% Workforce, Eyes Stablecoin Domination Post-Acquisitions",
-      "slug": "polygon-axes-30-workforce-eyes-stablecoin-domination-post-acquisitions-2026",
-      "publishedAt": "2026-01-16T17:10:14Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/polygon-axes-30-workforce-eyes-stablecoin-domination-post-acquisitions-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-axes-30-workforce-eyes-stablecoin-domination-post-acquisitions-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-axes-30-workforce-eyes-stablecoin-domination-post-acquisitions-2026/index.md"
-    },
-    {
-      "title": "Polygon Begins Transition from MATIC to POL: Here’s What You Need to Know",
-      "slug": "polygon-begins-transition-from-matic-to-pol-heres-what-you-need-to-know-2024",
-      "publishedAt": "2024-09-04T08:53:16Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/polygon-begins-transition-from-matic-to-pol-heres-what-you-need-to-know-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-begins-transition-from-matic-to-pol-heres-what-you-need-to-know-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-begins-transition-from-matic-to-pol-heres-what-you-need-to-know-2024/index.md"
-    },
-    {
-      "title": "Centralization Threats Loom as Polygon and Shiba Inu Exhibit High Concentration Among Top Wallets",
-      "slug": "centralization-threats-loom-as-polygon-and-shiba-inu-exhibit-high-concentratio-2024",
-      "publishedAt": "2024-08-30T21:58:03Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/centralization-threats-loom-as-polygon-and-shiba-inu-exhibit-high-concentratio-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/centralization-threats-loom-as-polygon-and-shiba-inu-exhibit-high-concentratio-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/centralization-threats-loom-as-polygon-and-shiba-inu-exhibit-high-concentratio-2024/index.md"
-    },
-    {
-      "title": "Network Activity Decline for Polygon (MATIC) but Bullish Reversal Signals Emerge",
-      "slug": "network-activity-decline-for-polygon-matic-but-bullish-reversal-signals-emerge-2024",
-      "publishedAt": "2024-08-29T18:36:15Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/network-activity-decline-for-polygon-matic-but-bullish-reversal-signals-emerge-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/network-activity-decline-for-polygon-matic-but-bullish-reversal-signals-emerge-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/network-activity-decline-for-polygon-matic-but-bullish-reversal-signals-emerge-2024/index.md"
-    },
-    {
-      "title": "Bitcoin (BTC) Price Headed Toward $62K, Polygon (MATIC) Soars 12% Daily (Market Watch)",
-      "slug": "bitcoin-btc-price-headed-toward-62k-polygon-matic-soars-12-daily-market-watch-2024",
-      "publishedAt": "2024-08-22T08:54:47Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-btc-price-headed-toward-62k-polygon-matic-soars-12-daily-market-watch-2024/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-btc-price-headed-toward-62k-polygon-matic-soars-12-daily-market-watch-2024/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-btc-price-headed-toward-62k-polygon-matic-soars-12-daily-market-watch-2024/index.md"
     }
   ]
 }

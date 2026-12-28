@@ -12,17 +12,17 @@
       "https://www.wikidata.org/wiki/Q55605327"
     ]
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 82,
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 85,
   "corpusSharePct": 0.12,
-  "qoqChangePct": 0.0,
-  "companyOverview": "Better Collective is tracked by CryptoCasinoMedia as a Global Digital Sports Media & Betting Affiliate. Across 68,319 indexed B2B articles (2014-06-30 to 2026-10-20), Better Collective appears in 82 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (58), crypto-casinos (17), payments (4) and most frequently reported by SBC News, Gambling Insider, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
+  "qoqChangePct": 33.3,
+  "companyOverview": "Better Collective is tracked by CryptoCasinoMedia as a Global Digital Sports Media & Betting Affiliate. Across 73,320 indexed B2B articles (2014-06-30 to 2026-11-19), Better Collective appears in 85 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (58), crypto-casinos (20), payments (4) and most frequently reported by SBC News, Gambling Insider, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2014-06-30",
-    "latest": "2026-10-20"
+    "latest": "2026-11-19"
   },
   "categoryBreakdown": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 17
+      "count": 20
     },
     {
       "category": "payments",
@@ -45,11 +45,11 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 2
+      "count": 4
     },
     {
       "quarter": "2026-Q3",
-      "count": 2
+      "count": 3
     },
     {
       "quarter": "2026-Q2",
@@ -90,11 +90,11 @@
       "count": 5
     },
     {
-      "source": "CasinoBeats",
-      "count": 2
+      "source": "Gaming Intelligence",
+      "count": 3
     },
     {
-      "source": "Focus Gaming News",
+      "source": "CasinoBeats",
       "count": 2
     }
   ],
@@ -104,18 +104,38 @@
   "faq": [
     {
       "question": "How frequently is Better Collective covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 82 unique news articles and press releases mentioning Better Collective across its 68,319-article corpus (0.12% share), spanning 2014-06-30 through 2026-10-20."
+      "answer": "CryptoCasinoMedia tracks 85 unique news articles and press releases mentioning Better Collective across its 73,320-article corpus (0.12% share), spanning 2014-06-30 through 2026-11-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Better Collective?",
-      "answer": "Across indexed coverage, Better Collective (Global Digital Sports Media & Betting Affiliate) appears most heavily in sportsbook (58), crypto-casinos (17), payments (4)."
+      "answer": "Across indexed coverage, Better Collective (Global Digital Sports Media & Betting Affiliate) appears most heavily in sportsbook (58), crypto-casinos (20), payments (4)."
     },
     {
       "question": "What is the latest indexed announcement involving Better Collective?",
-      "answer": "The most recent indexed release (2026-10-20) is \"Better Collective debuts Prediction Pro ahead of US midterms\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-19) is \"North America drives Better Collective revenue growth in Q3 2026\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "North America drives Better Collective revenue growth in Q3 2026",
+      "slug": "north-america-drives-better-collective-revenue-growth-in-q3-2026",
+      "publishedAt": "2026-11-19T10:58:12Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/north-america-drives-better-collective-revenue-growth-in-q3-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/north-america-drives-better-collective-revenue-growth-in-q3-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/north-america-drives-better-collective-revenue-growth-in-q3-2026/index.md"
+    },
+    {
+      "title": "Better Collective adopts new leadership structure",
+      "slug": "better-collective-adopts-new-leadership-structure-2026",
+      "publishedAt": "2026-11-19T10:27:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/better-collective-adopts-new-leadership-structure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/better-collective-adopts-new-leadership-structure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/better-collective-adopts-new-leadership-structure-2026/index.md"
+    },
     {
       "title": "Better Collective debuts Prediction Pro ahead of US midterms",
       "slug": "better-collective-debuts-prediction-pro-ahead-of-us-midterms-2026",
@@ -155,6 +175,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/better-collective-resets-us-engine-against-new-drags-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/better-collective-resets-us-engine-against-new-drags-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/better-collective-resets-us-engine-against-new-drags-2026/index.md"
+    },
+    {
+      "title": "Better Collective posts 9% revenue growth in second quarter",
+      "slug": "better-collective-posts-9-revenue-growth-in-second-quarter-2026",
+      "publishedAt": "2026-08-21T09:56:50Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/better-collective-posts-9-revenue-growth-in-second-quarter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/better-collective-posts-9-revenue-growth-in-second-quarter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/better-collective-posts-9-revenue-growth-in-second-quarter-2026/index.md"
     },
     {
       "title": "Affiliate Leaders magazine: Issue five out now",
@@ -285,36 +315,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/federico-grinberg-announces-better-collective-departure-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/federico-grinberg-announces-better-collective-departure-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/federico-grinberg-announces-better-collective-departure-2025/index.md"
-    },
-    {
-      "title": "Better Collective makes NFL play as season gets underway",
-      "slug": "better-collective-makes-nfl-play-as-season-gets-underway-2025",
-      "publishedAt": "2025-09-15T13:00:02Z",
-      "category": "sportsbook",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/better-collective-makes-nfl-play-as-season-gets-underway-2025/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/better-collective-makes-nfl-play-as-season-gets-underway-2025/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/better-collective-makes-nfl-play-as-season-gets-underway-2025/index.md"
-    },
-    {
-      "title": "Better Collective’s Q2 revenue drops 18% but firm’s 2025 targets unchanged",
-      "slug": "better-collectives-q2-revenue-drops-18-but-firms-2025-targets-unchanged-2025",
-      "publishedAt": "2025-08-21T09:57:22Z",
-      "category": "sportsbook",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/better-collectives-q2-revenue-drops-18-but-firms-2025-targets-unchanged-2025/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/better-collectives-q2-revenue-drops-18-but-firms-2025-targets-unchanged-2025/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/better-collectives-q2-revenue-drops-18-but-firms-2025-targets-unchanged-2025/index.md"
-    },
-    {
-      "title": "Better Collective to report on esports as standalone segment",
-      "slug": "better-collective-to-report-on-esports-as-standalone-segment-2025",
-      "publishedAt": "2025-08-14T10:15:48Z",
-      "category": "sportsbook",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/better-collective-to-report-on-esports-as-standalone-segment-2025/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/better-collective-to-report-on-esports-as-standalone-segment-2025/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/better-collective-to-report-on-esports-as-standalone-segment-2025/index.md"
     }
   ]
 }

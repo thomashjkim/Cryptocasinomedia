@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q19864428"
     ]
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 368,
-  "corpusSharePct": 0.54,
-  "qoqChangePct": 32.8,
-  "companyOverview": "Circle (USDC) is tracked by CryptoCasinoMedia as a Regulated Stablecoin & Payment Rail. Across 68,319 indexed B2B articles (2018-05-22 to 2026-12-22), Circle (USDC) appears in 368 unique releases (0.54% corpus coverage share), concentrated primarily in payments (314), sportsbook (49), regulation (3) and most frequently reported by CryptoSlate, CryptoPotato, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +32.8% coverage volume.",
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 405,
+  "corpusSharePct": 0.55,
+  "qoqChangePct": 79.4,
+  "companyOverview": "Circle (USDC) is tracked by CryptoCasinoMedia as a Regulated Stablecoin & Payment Rail. Across 73,320 indexed B2B articles (2018-05-22 to 2026-12-22), Circle (USDC) appears in 405 unique releases (0.55% corpus coverage share), concentrated primarily in payments (346), sportsbook (54), regulation (3) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +79.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -27,11 +27,11 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 314
+      "count": 346
     },
     {
       "category": "sportsbook",
-      "count": 49
+      "count": 54
     },
     {
       "category": "regulation",
@@ -45,11 +45,11 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 89
+      "count": 122
     },
     {
       "quarter": "2026-Q3",
-      "count": 67
+      "count": 68
     },
     {
       "quarter": "2026-Q2",
@@ -61,7 +61,7 @@
     },
     {
       "quarter": "2025-Q4",
-      "count": 2
+      "count": 5
     },
     {
       "quarter": "2024-Q3",
@@ -86,16 +86,16 @@
       "count": 141
     },
     {
+      "source": "Crypto.news",
+      "count": 28
+    },
+    {
       "source": "ZyCrypto",
-      "count": 17
+      "count": 20
     },
     {
       "source": "DailyCoin",
       "count": 13
-    },
-    {
-      "source": "PR Newswire",
-      "count": 3
     }
   ],
   "intelligenceEvents": [
@@ -150,11 +150,11 @@
   "faq": [
     {
       "question": "How frequently is Circle (USDC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 368 unique news articles and press releases mentioning Circle (USDC) across its 68,319-article corpus (0.54% share), spanning 2018-05-22 through 2026-12-22."
+      "answer": "CryptoCasinoMedia tracks 405 unique news articles and press releases mentioning Circle (USDC) across its 73,320-article corpus (0.55% share), spanning 2018-05-22 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Circle (USDC)?",
-      "answer": "Across indexed coverage, Circle (USDC) (Regulated Stablecoin & Payment Rail) appears most heavily in payments (314), sportsbook (49), regulation (3)."
+      "answer": "Across indexed coverage, Circle (USDC) (Regulated Stablecoin & Payment Rail) appears most heavily in payments (346), sportsbook (54), regulation (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Circle (USDC)?",
@@ -313,6 +313,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market-2026/index.md"
     },
     {
+      "title": "Circle CEO sees South Africa opening up to digital assets",
+      "slug": "circle-ceo-sees-south-africa-opening-up-to-digital-assets-2026",
+      "publishedAt": "2026-11-30T19:30:04Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/circle-ceo-sees-south-africa-opening-up-to-digital-assets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circle-ceo-sees-south-africa-opening-up-to-digital-assets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-ceo-sees-south-africa-opening-up-to-digital-assets-2026/index.md"
+    },
+    {
       "title": "Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out",
       "slug": "binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026",
       "publishedAt": "2026-11-30T06:20:33Z",
@@ -321,6 +331,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/index.md"
+    },
+    {
+      "title": "Binance to add 500 million USDC to SAFU, move 7,500 BTC",
+      "slug": "binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026",
+      "publishedAt": "2026-11-28T07:28:28Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026/index.md"
     },
     {
       "title": "Tether commits $14.5 million to a fintech that uses rival Circle’s USDC for Visa settlement",
@@ -341,26 +361,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/index.md"
-    },
-    {
-      "title": "PNC Bank Launches Incoming Stablecoin Payments for Corporate and Institutional Banking Clients",
-      "slug": "pnc-bank-launches-incoming-stablecoin-payments-for-corporate-and-institutional-b-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "sportsbook",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/pnc-bank-launches-incoming-stablecoin-payments-for-corporate-and-institutional-b-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pnc-bank-launches-incoming-stablecoin-payments-for-corporate-and-institutional-b-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/pnc-bank-launches-incoming-stablecoin-payments-for-corporate-and-institutional-b-2026/index.md"
-    },
-    {
-      "title": "Sky Protocol Shows Resilience Through Record $2 Billion Day as Review Finds CoinDesk Report Misleading",
-      "slug": "sky-protocol-shows-resilience-through-record-2-billion-day-as-review-finds-coind-2026",
-      "publishedAt": "2026-11-24T14:00:00Z",
-      "category": "payments",
-      "sourceName": "PR Newswire",
-      "url": "https://cryptocasinomedia.com/press-releases/sky-protocol-shows-resilience-through-record-2-billion-day-as-review-finds-coind-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-protocol-shows-resilience-through-record-2-billion-day-as-review-finds-coind-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-protocol-shows-resilience-through-record-2-billion-day-as-review-finds-coind-2026/index.md"
     }
   ]
 }

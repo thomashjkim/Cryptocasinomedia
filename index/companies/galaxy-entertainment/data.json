@@ -12,17 +12,17 @@
       "https://www.wikidata.org/wiki/Q5518146"
     ]
   },
-  "updatedAt": "2026-12-28T15:11:50Z",
-  "totalCorpusArticles": 68319,
-  "mentionCount": 18,
+  "updatedAt": "2026-12-28T20:24:48Z",
+  "totalCorpusArticles": 73320,
+  "mentionCount": 20,
   "corpusSharePct": 0.03,
-  "qoqChangePct": 0.0,
-  "companyOverview": "Galaxy Entertainment is tracked by CryptoCasinoMedia as a Macau Casino & Hospitality Group. Across 68,319 indexed B2B articles (2020-02-27 to 2026-07-30), Galaxy Entertainment appears in 18 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), regulation (5), sportsbook (1) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q2): +0.0% coverage volume.",
+  "qoqChangePct": -50.0,
+  "companyOverview": "Galaxy Entertainment is tracked by CryptoCasinoMedia as a Macau Casino & Hospitality Group. Across 73,320 indexed B2B articles (2020-02-27 to 2026-11-09), Galaxy Entertainment appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), regulation (7), sportsbook (1) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2020-02-27",
-    "latest": "2026-07-30"
+    "latest": "2026-11-09"
   },
   "categoryBreakdown": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "category": "regulation",
-      "count": 5
+      "count": 7
     },
     {
       "category": "sportsbook",
@@ -40,8 +40,12 @@
   ],
   "quarterlyVelocity": [
     {
-      "quarter": "2026-Q3",
+      "quarter": "2026-Q4",
       "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
     },
     {
       "quarter": "2026-Q2",
@@ -66,10 +70,6 @@
     {
       "quarter": "2020-Q4",
       "count": 1
-    },
-    {
-      "quarter": "2020-Q3",
-      "count": 3
     }
   ],
   "topSources": [
@@ -84,6 +84,10 @@
     {
       "source": "iGaming Business",
       "count": 3
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 2
     }
   ],
   "intelligenceEvents": [],
@@ -92,18 +96,38 @@
   "faq": [
     {
       "question": "How frequently is Galaxy Entertainment covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Galaxy Entertainment across its 68,319-article corpus (0.03% share), spanning 2020-02-27 through 2026-07-30."
+      "answer": "CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Galaxy Entertainment across its 73,320-article corpus (0.03% share), spanning 2020-02-27 through 2026-11-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Galaxy Entertainment?",
-      "answer": "Across indexed coverage, Galaxy Entertainment (Macau Casino & Hospitality Group) appears most heavily in crypto-casinos (12), regulation (5), sportsbook (1)."
+      "answer": "Across indexed coverage, Galaxy Entertainment (Macau Casino & Hospitality Group) appears most heavily in crypto-casinos (12), regulation (7), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Galaxy Entertainment?",
-      "answer": "The most recent indexed release (2026-07-30) is \"Francis Lui leads Galaxy, Macau into parallel universe\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-09) is \"Galaxy Entertainment grows third quarter revenue to HK$12.7 billion\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Galaxy Entertainment grows third quarter revenue to HK$12.7 billion",
+      "slug": "galaxy-entertainment-grows-third-quarter-revenue-to-hk127-billion-2026",
+      "publishedAt": "2026-11-09T07:18:36Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-entertainment-grows-third-quarter-revenue-to-hk127-billion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-entertainment-grows-third-quarter-revenue-to-hk127-billion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-entertainment-grows-third-quarter-revenue-to-hk127-billion-2026/index.md"
+    },
+    {
+      "title": "Galaxy Entertainment sees first half revenue grow to HK$24.23 billion",
+      "slug": "galaxy-entertainment-sees-first-half-revenue-grow-to-hk2423-billion-2026",
+      "publishedAt": "2026-08-13T15:04:01Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-entertainment-sees-first-half-revenue-grow-to-hk2423-billion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-entertainment-sees-first-half-revenue-grow-to-hk2423-billion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-entertainment-sees-first-half-revenue-grow-to-hk2423-billion-2026/index.md"
+    },
     {
       "title": "Francis Lui leads Galaxy, Macau into parallel universe",
       "slug": "francis-lui-leads-galaxy-macau-into-parallel-universe-2026",
