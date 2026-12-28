@@ -9,20 +9,22 @@
 
 ## Crypto Casino & iGaming Industry News, Regulations, and Analysis
 
-- [crypto casinos | Dec 28, 2026• Formula Spin Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027 Formula Spin is heading to ICE Barcelona 2027, January 18-20, with a portfolio of more than 40 games and a business proposition that extends well beyond off-the-shelf content.](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
+- [crypto casinos | Dec 28, 2026• Giro Games Studio What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes Two studios quote the same feature. Both proposals say “ten free spins with a retrigger.” One includes a working browser demo with scripted outcomes. The other includes server-side game logic, a connector for one platform and a test for interrupted play.](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/)
 
 ### Top Stories
 
+- [crypto casinos | Dec 28, 2026• Formula Spin Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027 The game provider heads to Barcelona with original content, custom game development capabilities, configurable RTP, fast localization, and a promotional toolkit built around operator needs.](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
 - [regulation | Dec 28, 2026• CryptoCasinoMedia Newsroom ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win ACR Poker Pro Chris "Big Huni" Hunichen won the $26,000 High Roller Turbo No-Limit Hold'em at WSOP Paradise on December 16, earning $1,022,524...](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/)
 - [crypto casinos | Dec 24, 2026• CryptoCasinoMedia Newsroom JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
 - [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale HISSHO won the $630 Sunday High Roller on ACR Poker for $58,730 on December 20 and added $4,464.10 for sixth place in the $215 Sunday Special....](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
 - [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker A two-step Survivor Flip qualifier at ACR Poker awards a $250 Day 1 ticket to the 25th Anniversary Grand Finale to players who win both steps....](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
 - [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Majority of Congressional Aides Refuse Gambling on Sports Betting As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional...](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)
-- [crypto casinos | Dec 23, 2026• CryptoCasinoMedia Newsroom Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the...](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
 [View all news & releases](https://cryptocasinomedia.com/press-releases/)
 
 ### Latest Updates
 
+crypto casinos | Dec 23, 2026• CryptoCasinoMedia Newsroom
+[Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
 sportsbook | Dec 22, 2026• CryptoCasinoMedia Newsroom
 [ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
 crypto casinos | Dec 22, 2026• CryptoCasinoMedia Newsroom
@@ -31,8 +33,6 @@ payments | Dec 22, 2026• CryptoCasinoMedia Newsroom
 [Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
 payments | Dec 22, 2026• CryptoCasinoMedia Newsroom
 [Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
-payments | Dec 22, 2026• CryptoPotato
-[Top Cardano Price Predictions as ADA Rebounds 5% Weekly](https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/)
 
 ### Trending Topics
 
@@ -47,13 +47,13 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 ### Operator Expansion
 
 [See all](https://cryptocasinomedia.com/press-releases/)
+- [payments | Dec 22, 2026• CryptoPotato Top Cardano Price Predictions as ADA Rebounds 5% Weekly](https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/)
 - [payments | Dec 22, 2026• CryptoSlate Bitcoin’s lending market faces a $319 million liquidation cliff](https://cryptocasinomedia.com/press-releases/bitcoins-lending-market-faces-a-319-million-liquidation-cliff-2026/)
 - [payments | Dec 22, 2026• CryptoPotato Binance Account Closures: What European Users Need to Know](https://cryptocasinomedia.com/press-releases/binance-account-closures-what-european-users-need-to-know-2026/)
-- [payments | Dec 22, 2026• CryptoSlate Coinbase could bring stablecoins to 43 million users without convincing them to own crypto](https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/)
 
 ### Industry Insights & Guides
 
 [See all](https://cryptocasinomedia.com/guides/)
+- [payments | Dec 22, 2026• CryptoSlate Coinbase could bring stablecoins to 43 million users without convincing them to own crypto](https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/)
 - [sportsbook | Dec 22, 2026• ZyCrypto Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump](https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/)
 - [payments | Dec 22, 2026• CryptoSlate Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited](https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/)
-- [payments | Dec 22, 2026• CryptoPotato Ethereum Price Analysis: ETH’s Rejection at $1.55K Puts $1.25K on the Map](https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/)
