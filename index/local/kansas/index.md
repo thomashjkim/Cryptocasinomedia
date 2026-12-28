@@ -36,27 +36,27 @@ Kansas Racing and Gaming Commission (KRGC) & Kansas Lottery
 
 ### LATEST KANSAS PRESS RELEASES
 
-195 matched in KS
+252 matched in KS
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Sunlife and Kansas City Royals help students build healthy habits through Royal Moves fitness program](https://cryptocasinomedia.com/press-releases/sunlife-and-kansas-city-royals-help-students-build-healthy-habits-through-royal-2026/)
+sportsbook | Nov 24, 2026 • Gaming Intelligence
+[Kansas sports handle drops 12% in October to $270 million](https://cryptocasinomedia.com/press-releases/kansas-sports-handle-drops-12-in-october-to-270-million-2026/)
+crypto casinos | Nov 20, 2026 • Gaming Intelligence
+[Kansas Lottery reports 22% jump in sales for October](https://cryptocasinomedia.com/press-releases/kansas-lottery-reports-22-jump-in-sales-for-october-2026/)
+crypto casinos | Nov 20, 2026 • Gaming Intelligence
+[Kansas casinos win $36.4 million in October revenue](https://cryptocasinomedia.com/press-releases/kansas-casinos-win-364-million-in-october-revenue-2026/)
 sportsbook | Nov 17, 2026 • CDC Gaming
 [Kansas casino revenue rises to $36.4 million in October, up 1.5% year-over-year](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-to-364-million-in-october-up-15-year-over-year-2026/)
+crypto casinos | Nov 12, 2026 • The Daily Hodl
+[Missouri and Kansas Brothers Convicted in Texas of $240,000,000 Cattle Fraud Scheme](https://cryptocasinomedia.com/press-releases/missouri-and-kansas-brothers-convicted-in-texas-of-240000000-cattle-fraud-sche-2026/)
+crypto casinos | Oct 20, 2026 • Gaming Intelligence
+[Kansas Lottery sales increase by 6% in September](https://cryptocasinomedia.com/press-releases/kansas-lottery-sales-increase-by-6-in-september-2026/)
 sportsbook | Oct 19, 2026 • CDC Gaming
 [Kansas casino revenue rises 3.8% to $34.4 million in September](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-38-to-344-million-in-september-2026/)
-sportsbook | Sep 15, 2026 • CDC Gaming
-[Kansas casino revenue falls 1.8% to $36.7 million in August](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-falls-18-to-367-million-in-august-2026/)
-sportsbook | Aug 17, 2026 • CDC Gaming
-[Kansas casino revenue rises 3.2% to $37.3 million in July](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-32-to-373-million-in-july-2026/)
-sportsbook | Jul 22, 2026 • CDC Gaming
-[Kansas casino revenue down 0.4% to $34.1 million in June](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-down-04-to-341-million-in-june-2026/)
-sportsbook | Jul 08, 2026 • DailyCoin
-[XRP Scores Big With Kansas Jayhawks Partnership](https://cryptocasinomedia.com/press-releases/xrp-scores-big-with-kansas-jayhawks-partnership-2026/)
-regulation | Jun 26, 2026 • CDC Gaming
-[Kansas: Class 2 Gathering Charity Golf Tournament raises $129,300 for Boys & Girls Club of the Prairie Band Potawatomi Nation](https://cryptocasinomedia.com/press-releases/kansas-class-2-gathering-charity-golf-tournament-raises-129300-for-boys-girls-2026/)
-sportsbook | Jun 15, 2026 • CDC Gaming
-[Kansas casino revenue hits $39.8 million in May, up 5.5%](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-hits-398-million-in-may-up-55-2026/)
-payments | Jun 03, 2026 • CDC Gaming
-[Kansas: Everi deploys mobile gaming solution Vi at Prairie Band Casino & Resort](https://cryptocasinomedia.com/press-releases/kansas-everi-deploys-mobile-gaming-solution-vi-at-prairie-band-casino-resort-2026/)
+regulation | Oct 18, 2026 • The Daily Hodl
+[Two Florida Men Sentenced in Kansas for $897,405 Medicare Fraud Scheme](https://cryptocasinomedia.com/press-releases/two-florida-men-sentenced-in-kansas-for-897405-medicare-fraud-scheme-2026/)
+crypto casinos | Oct 17, 2026 • The Daily Hodl
+[Kansas CEO Masterminds $1,000,000,0000 Medicare Fraud, Sentenced to 19 Years Behind Bars](https://cryptocasinomedia.com/press-releases/kansas-ceo-masterminds-10000000000-medicare-fraud-sentenced-to-19-years-behind-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/kansas/data.json) · [Markdown](https://cryptocasinomedia.com/local/kansas/index.md)
 

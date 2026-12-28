@@ -36,27 +36,27 @@ Oregon State Lottery Commission & Oregon State Police Gaming Division
 
 ### LATEST OREGON PRESS RELEASES
 
-93 matched in OR
+115 matched in OR
 sportsbook | Nov 23, 2026 • CDC Gaming
 [Should Oregon get a cut of prediction market fees? Some lawmakers say yes](https://cryptocasinomedia.com/press-releases/should-oregon-get-a-cut-of-prediction-market-fees-some-lawmakers-say-yes-2026/)
 crypto casinos | Nov 23, 2026 • CDC Gaming
 [Oregon: Wipfli modernizing Ko-Kwel gaming’s finance and accounting capabilities](https://cryptocasinomedia.com/press-releases/oregon-wipfli-modernizing-ko-kwel-gamings-finance-and-accounting-capabilities-2026/)
 crypto casinos | Nov 23, 2026 • CDC Gaming
 [Oregon: Wipfil modernizing Ko-Kwel gaming’s finance and accounting capabilities](https://cryptocasinomedia.com/press-releases/oregon-wipfil-modernizing-ko-kwel-gamings-finance-and-accounting-capabilities-2026/)
-crypto casinos | Jun 24, 2026 • CDC Gaming
-[Brightstar Lottery extends agreement with Oregon Lottery](https://cryptocasinomedia.com/press-releases/brightstar-lottery-extends-agreement-with-oregon-lottery-2026/)
-regulation | Jun 22, 2026 • CDC Gaming
-[Oregon: Three Rivers Foundation donates $850,000 to community groups](https://cryptocasinomedia.com/press-releases/oregon-three-rivers-foundation-donates-850000-to-community-groups-2026/)
-sportsbook | May 27, 2026 • CDC Gaming
-[Oregon: Couple hits consecutive jackpots at Three Card Poker](https://cryptocasinomedia.com/press-releases/oregon-couple-hits-consecutive-jackpots-at-three-card-poker-2026/)
-crypto casinos | May 26, 2026 • CDC Gaming
-[Oregon: Wildhorse Foundation awards $495,000 to charities and non-profits](https://cryptocasinomedia.com/press-releases/oregon-wildhorse-foundation-awards-495000-to-charities-and-non-profits-2026/)
-sportsbook | Mar 30, 2026 • Gambling Insider
-[DraftKings to Adjust DK Replay in Oregon After Lottery Review](https://cryptocasinomedia.com/press-releases/draftkings-to-adjust-dk-replay-in-oregon-after-lottery-review-2026/)
-crypto casinos | Jan 28, 2026 • CDC Gaming
-[Oregon: Three Rivers Casino Resort initiates program for charities](https://cryptocasinomedia.com/press-releases/oregon-three-rivers-casino-resort-initiates-program-for-charities-2026/)
-sportsbook | Jan 07, 2026 • CasinoBeats
-[Oregon vs. Indiana CFP Semifinal Odds, Prediction, Picks](https://cryptocasinomedia.com/press-releases/oregon-vs-indiana-cfp-semifinal-odds-prediction-picks-2026/)
+sportsbook | Nov 20, 2026 • Sports Handle
+[Kalshi Promo Code HANDLE55: Trade $25, Get $55 for Oregon vs. MSU](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-trade-25-get-55-for-oregon-vs-msu-2026/)
+sportsbook | Nov 13, 2026 • Gaming Intelligence
+[Oregon Lottery sees October sports wagers drop 11%](https://cryptocasinomedia.com/press-releases/oregon-lottery-sees-october-sports-wagers-drop-11-2026/)
+sportsbook | Oct 09, 2026 • Gaming Intelligence
+[Oregon sports betting drops by 5% in September](https://cryptocasinomedia.com/press-releases/oregon-sports-betting-drops-by-5-in-september-2026/)
+payments | Sep 30, 2026 • The Daily Hodl
+[Oregon Men Accused of Altering Stolen Checks, Routing Cash Through Sham Logistics Firm](https://cryptocasinomedia.com/press-releases/oregon-men-accused-of-altering-stolen-checks-routing-cash-through-sham-logisti-2026/)
+sportsbook | Sep 21, 2026 • Gaming Intelligence
+[Oregon Lottery sees 20% rise in August sports handle](https://cryptocasinomedia.com/press-releases/oregon-lottery-sees-20-rise-in-august-sports-handle-2026/)
+regulation | Sep 17, 2026 • The Daily Hodl
+[Oregon Man Admits Role in Scheme to Pass Army Secrets to China](https://cryptocasinomedia.com/press-releases/oregon-man-admits-role-in-scheme-to-pass-army-secrets-to-china-2026/)
+sportsbook | Sep 05, 2026 • Sports Handle
+[Boise State vs. Oregon Prediction: Novig Promo Code HANDLE Turns $10 Into $25](https://cryptocasinomedia.com/press-releases/boise-state-vs-oregon-prediction-novig-promo-code-handle-turns-10-into-25-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/oregon/data.json) · [Markdown](https://cryptocasinomedia.com/local/oregon/index.md)
 

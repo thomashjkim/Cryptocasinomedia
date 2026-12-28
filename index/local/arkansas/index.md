@@ -36,27 +36,27 @@ Arkansas Racing Commission (ARC)
 
 ### LATEST ARKANSAS PRESS RELEASES
 
-72 matched in AR
+86 matched in AR
 regulation | Nov 13, 2026 • CDC Gaming
 [CFTC sues Arkansas as agency defends its jurisdiction over prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-arkansas-as-agency-defends-its-jurisdiction-over-prediction-markets-2026/)
 regulation | Nov 13, 2026 • Focus Gaming News
 [DOJ and CFTC sue Arkansas over Kalshi event contract action](https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/)
 sportsbook | Nov 13, 2026 • Gambling Insider
 [The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/)
+regulation | Nov 13, 2026 • Crypto.news
+[CFTC, DOJ sue Arkansas to stop Kalshi gambling lawsuit](https://cryptocasinomedia.com/press-releases/cftc-doj-sue-arkansas-to-stop-kalshi-gambling-lawsuit-2026/)
 sweepstakes | Nov 05, 2026 • CDC Gaming
 [Arkansas sues Kalshi and VGW over alleged illegal gambling](https://cryptocasinomedia.com/press-releases/arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/)
+sweepstakes | Nov 05, 2026 • Gaming Intelligence
+[Arkansas Attorney General sues Kalshi and VGW for illegal gambling](https://cryptocasinomedia.com/press-releases/arkansas-attorney-general-sues-kalshi-and-vgw-for-illegal-gambling-2026/)
 sweepstakes | Nov 05, 2026 • Gambling Insider
 [The Gambling Wire: Arkansas Sues Kalshi and VGW Over Alleged Illegal Gambling](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/)
-sportsbook | Mar 02, 2026 • iGamingFuture
-[DraftKings Gains Arkansas Licence with Southland](https://cryptocasinomedia.com/press-releases/draftkings-gains-arkansas-licence-with-southland-2026/)
-sportsbook | Feb 27, 2026 • Focus Gaming News
-[DraftKings receives OK for online sportsbook in Arkansas](https://cryptocasinomedia.com/press-releases/draftkings-receives-ok-for-online-sportsbook-in-arkansas-2026/)
-sportsbook | Feb 19, 2026 • CasinoBeats
-[FanDuel, DraftKings File Applications to Enter Arkansas Sports Betting Market](https://cryptocasinomedia.com/press-releases/fanduel-draftkings-file-applications-to-enter-arkansas-sports-betting-market-2026/)
-sportsbook | Feb 19, 2026 • Gambling Insider
-[DraftKings, FanDuel Apply for Mobile Sports Betting Licenses in Arkansas](https://cryptocasinomedia.com/press-releases/draftkings-fanduel-apply-for-mobile-sports-betting-licenses-in-arkansas-2026/)
-sportsbook | Dec 18, 2025 • CDC Gaming
-[Arkansas: Southland Casino hotel donates $180,000 to support food pantries](https://cryptocasinomedia.com/press-releases/arkansas-southland-casino-hotel-donates-180000-to-support-food-pantries-2025/)
+sportsbook | Nov 05, 2026 • Crypto.news
+[Kalshi hit with Arkansas lawsuit over unlicensed sports betting](https://cryptocasinomedia.com/press-releases/kalshi-hit-with-arkansas-lawsuit-over-unlicensed-sports-betting-2026/)
+crypto casinos | Nov 04, 2026 • Gaming Intelligence
+[Arkansas casinos win 8% rise in revenue for September](https://cryptocasinomedia.com/press-releases/arkansas-casinos-win-8-rise-in-revenue-for-september-2026/)
+regulation | Oct 01, 2026 • The Daily Hodl
+[Arkansas Bank Issues Warning After Vendor Misdirected Customer File — SSNs and Accounts at Risk](https://cryptocasinomedia.com/press-releases/arkansas-bank-issues-warning-after-vendor-misdirected-customer-file-ssns-and-a-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/arkansas/data.json) · [Markdown](https://cryptocasinomedia.com/local/arkansas/index.md)
 

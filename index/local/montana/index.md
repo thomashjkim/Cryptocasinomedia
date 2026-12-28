@@ -36,7 +36,15 @@ Montana Department of Justice Gambling Control Division & Montana Lottery
 
 ### LATEST MONTANA PRESS RELEASES
 
-95 matched in MT
+111 matched in MT
+sportsbook | Nov 20, 2026 • Gaming Intelligence
+[Montana sports wagers fall 14% in October](https://cryptocasinomedia.com/press-releases/montana-sports-wagers-fall-14-in-october-2026/)
+sportsbook | Oct 09, 2026 • Gaming Intelligence
+[Montana sports betting drops by 25% in September](https://cryptocasinomedia.com/press-releases/montana-sports-betting-drops-by-25-in-september-2026/)
+payments | Oct 02, 2026 • The Daily Hodl
+[$80,000,000+ in JPMorgan Chase and Wells Fargo Belonging to Montana Payments Firm Abruptly Seized Over Potential Fraud](https://cryptocasinomedia.com/press-releases/80000000-in-jpmorgan-chase-and-wells-fargo-belonging-to-montana-payments-firm-2026/)
+sportsbook | Sep 16, 2026 • Gaming Intelligence
+[Montana sports betting falls by 27% in August](https://cryptocasinomedia.com/press-releases/montana-sports-betting-falls-by-27-in-august-2026/)
 crypto casinos | May 06, 2026 • CDC Gaming
 [IGA meets with Montana gaming tribe leaders in conjunction with casino opening](https://cryptocasinomedia.com/press-releases/iga-meets-with-montana-gaming-tribe-leaders-in-conjunction-with-casino-opening-2026/)
 crypto casinos | May 06, 2026 • CDC Gaming
@@ -49,14 +57,6 @@ sweepstakes | May 27, 2025 • CasinoBeats
 [Montana Becomes the First State to Officially Ban Sweepstakes Casinos](https://cryptocasinomedia.com/press-releases/montana-becomes-the-first-state-to-officially-ban-sweepstakes-casinos-2025/)
 payments | Apr 13, 2023 • CryptoSlate
 [Montana on the verge of passing bill protecting right to mine cryptocurrencies](https://cryptocasinomedia.com/press-releases/montana-on-the-verge-of-passing-bill-protecting-right-to-mine-cryptocurrencies-2023/)
-payments | Feb 24, 2023 • CryptoSlate
-[Montana passes “right to mine” crypto bill](https://cryptocasinomedia.com/press-releases/montana-passes-right-to-mine-crypto-bill-2023/)
-crypto casinos | Jul 29, 2020 • CasinoBeats
-[Scientific Games continues as Montana Lottery supplier](https://cryptocasinomedia.com/press-releases/scientific-games-continues-as-montana-lottery-supplier-2020/)
-regulation | May 04, 2020 • CDC Gaming
-[Casinos, restaurants, bars open as Montana lifts more virus Closures](https://cryptocasinomedia.com/press-releases/casinos-restaurants-bars-open-as-montana-lifts-more-virus-closures-2020/)
-sportsbook | Oct 30, 2019 • CDC Gaming
-[Sports wagering in Montana moves forward](https://cryptocasinomedia.com/press-releases/sports-wagering-in-montana-moves-forward-2019/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/montana/data.json) · [Markdown](https://cryptocasinomedia.com/local/montana/index.md)
 

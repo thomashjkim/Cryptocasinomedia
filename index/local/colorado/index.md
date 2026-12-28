@@ -36,7 +36,7 @@ Colorado Division of Gaming
 
 ### LATEST COLORADO PRESS RELEASES
 
-278 matched in CO
+306 matched in CO
 sportsbook | Sep 29, 2026 • Focus Gaming News
 [Colorado sees record betting tax revenue](https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/)
 regulation | Dec 22, 2025 • CasinoBeats
@@ -53,10 +53,10 @@ crypto casinos | Jan 29, 2026 • Focus Gaming News
 [Colorado casino revenue reaches $93.7m in December](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-reaches-937m-in-december-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Outdoor Living Spaces Expert Klint Reiber Outlines Colorado Springs Deck Permit Requirements](https://cryptocasinomedia.com/press-releases/outdoor-living-spaces-expert-klint-reiber-outlines-colorado-springs-deck-permit-2026/)
-crypto casinos | Oct 30, 2026 • CDC Gaming
-[Colorado casino revenue rises 3.4% to $97.5 million in September](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-rises-34-to-975-million-in-september-2026/)
-sportsbook | Oct 12, 2026 • CDC Gaming
-[Colorado: UNLV study finds high problem gambling rate among sports bettors](https://cryptocasinomedia.com/press-releases/colorado-unlv-study-finds-high-problem-gambling-rate-among-sports-bettors-2026/)
+sportsbook | Nov 12, 2026 • Gaming Intelligence
+[Colorado reports 10% decline in September sports handle](https://cryptocasinomedia.com/press-releases/colorado-reports-10-decline-in-september-sports-handle-2026/)
+crypto casinos | Nov 03, 2026 • Gaming Intelligence
+[Colorado land-based gaming revenue rises 8% in September](https://cryptocasinomedia.com/press-releases/colorado-land-based-gaming-revenue-rises-8-in-september-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/colorado/data.json) · [Markdown](https://cryptocasinomedia.com/local/colorado/index.md)
 

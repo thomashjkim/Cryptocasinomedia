@@ -36,7 +36,7 @@ Pennsylvania Gaming Control Board (PGCB)
 
 ### LATEST PENNSYLVANIA PRESS RELEASES
 
-616 matched in PA
+706 matched in PA
 payments | Dec 16, 2026 • CDC Gaming
 [Pennsylvania: Hollywood Casino at Penn National Race Course fined $70,000 for underage gambling](https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/)
 sportsbook | Dec 09, 2026 • CDC Gaming
@@ -53,10 +53,10 @@ regulation | Oct 15, 2026 • CDC Gaming
 [Pennsylvania Gaming Control Board renews Live! Casino’s license, places players on exclusion list](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-renews-live-casinos-license-places-players-o-2026/)
 regulation | Oct 06, 2026 • CasinoBeats
 [Pennsylvania gambling exclusions top 30,000 amid record revenue](https://cryptocasinomedia.com/press-releases/pennsylvania-gambling-exclusions-top-30000-amid-record-revenue-2026/)
+regulation | Sep 28, 2026 • Gaming Intelligence
+[Octoplay readies rollout in Pennsylvania iGaming market](https://cryptocasinomedia.com/press-releases/octoplay-readies-rollout-in-pennsylvania-igaming-market-2026/)
 regulation | Sep 24, 2026 • CDC Gaming
 [Pennsylvania: Gaming regulators fine MGM Resorts, CountR GmbH](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulators-fine-mgm-resorts-countr-gmbh-2026/)
-crypto casinos | Sep 17, 2026 • CDC Gaming
-[Pennsylvania revenue down 2.2% to $569.7 million in August](https://cryptocasinomedia.com/press-releases/pennsylvania-revenue-down-22-to-5697-million-in-august-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/pennsylvania/data.json) · [Markdown](https://cryptocasinomedia.com/local/pennsylvania/index.md)
 

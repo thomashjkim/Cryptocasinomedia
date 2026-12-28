@@ -36,27 +36,27 @@ Wyoming Gaming Commission (WGC)
 
 ### LATEST WYOMING PRESS RELEASES
 
-104 matched in WY
+117 matched in WY
 payments | Nov 24, 2026 • PR Newswire
 [Wyoming Stable Token Commission Adopts Chainlink Proof of Reserve To Set New U.S. Standard for Digital Asset Transparency](https://cryptocasinomedia.com/press-releases/wyoming-stable-token-commission-adopts-chainlink-proof-of-reserve-to-set-new-us-2026/)
+sportsbook | Nov 20, 2026 • Gaming Intelligence
+[Wyoming sports betting falls by 7% in October](https://cryptocasinomedia.com/press-releases/wyoming-sports-betting-falls-by-7-in-october-2026/)
+sweepstakes | Nov 16, 2026 • Gaming Intelligence
+[Wyoming lawmakers consider felony penalties for sweepstakes](https://cryptocasinomedia.com/press-releases/wyoming-lawmakers-consider-felony-penalties-for-sweepstakes-2026/)
+sportsbook | Oct 27, 2026 • Gaming Intelligence
+[Wyoming sportsbooks see 14% fall in September wagers](https://cryptocasinomedia.com/press-releases/wyoming-sportsbooks-see-14-fall-in-september-wagers-2026/)
+sportsbook | Oct 23, 2026 • Gaming Intelligence
+[Chickasaw Nation diversifies portfolio with Wyoming Horse Racing acquisition](https://cryptocasinomedia.com/press-releases/chickasaw-nation-diversifies-portfolio-with-wyoming-horse-racing-acquisition-2026/)
 sweepstakes | Oct 08, 2026 • CasinoBeats
 [Wyoming Gaming Review Leaves Sweepstakes Casino Path Unsettled](https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/)
+regulation | Oct 01, 2026 • The Daily Hodl
+[Wyoming Bank Customers Still Seeing Surprise Charges a Week After Cyber Outage](https://cryptocasinomedia.com/press-releases/wyoming-bank-customers-still-seeing-surprise-charges-a-week-after-cyber-outage-2026/)
+crypto casinos | Sep 30, 2026 • The Daily Hodl
+[Wyoming Bookkeeper Heading To Prison for Stealing $1,484,105 From Family Hospitality Business](https://cryptocasinomedia.com/press-releases/wyoming-bookkeeper-heading-to-prison-for-stealing-1484105-from-family-hospital-2026/)
+sportsbook | Sep 29, 2026 • Gaming Intelligence
+[Wyoming reports 1% growth in August sports betting](https://cryptocasinomedia.com/press-releases/wyoming-reports-1-growth-in-august-sports-betting-2026/)
 sportsbook | Aug 04, 2026 • CDC Gaming
 [Development sites near Wyoming’s borders with Colorado and Utah up for bid by gaming operators](https://cryptocasinomedia.com/press-releases/development-sites-near-wyomings-borders-with-colorado-and-utah-up-for-bid-by-g-2026/)
-sportsbook | Apr 29, 2026 • CDC Gaming
-[Wyoming: Joint venture will invest $180 million in new gaming facilities and renovations to properties](https://cryptocasinomedia.com/press-releases/wyoming-joint-venture-will-invest-180-million-in-new-gaming-facilities-and-ren-2026/)
-sportsbook | Sep 08, 2025 • CasinoBeats
-[Wyoming Faces Criticism for Investing in Gambling Stocks, Despite Practice Being Commonplace](https://cryptocasinomedia.com/press-releases/wyoming-faces-criticism-for-investing-in-gambling-stocks-despite-practice-bein-2025/)
-sportsbook | Jun 17, 2025 • CasinoBeats
-[Wyoming Sports Betting Tax Could Double Under New Proposal](https://cryptocasinomedia.com/press-releases/wyoming-sports-betting-tax-could-double-under-new-proposal-2025/)
-regulation | Feb 05, 2025 • CasinoBeats
-[HB 162 Stalls: Wyoming’s Online Casino Hopes on Hold Once Again](https://cryptocasinomedia.com/press-releases/hb-162-stalls-wyomings-online-casino-hopes-on-hold-once-again-2025/)
-payments | Feb 03, 2025 • iGaming Business
-[Wyoming committee fails to move legal igaming forward](https://cryptocasinomedia.com/press-releases/wyoming-committee-fails-to-move-legal-igaming-forward-2025/)
-sportsbook | May 27, 2023 • Focus Gaming News
-[Wyoming sports betting handle reports $12.62m in April](https://cryptocasinomedia.com/press-releases/wyoming-sports-betting-handle-reports-1262m-in-april-2023/)
-sportsbook | Jan 11, 2023 • CDC Gaming
-[Exacta Systems to provide historical horse racing to Wyoming Downs](https://cryptocasinomedia.com/press-releases/exacta-systems-to-provide-historical-horse-racing-to-wyoming-downs-2023/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/wyoming/data.json) · [Markdown](https://cryptocasinomedia.com/local/wyoming/index.md)
 

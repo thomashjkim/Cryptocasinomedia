@@ -36,7 +36,7 @@ Missouri Gaming Commission (MGC)
 
 ### LATEST MISSOURI PRESS RELEASES
 
-272 matched in MO
+310 matched in MO
 sportsbook | Oct 29, 2026 • CDC Gaming
 [Missouri: Kalshi sues state over sports event contracts](https://cryptocasinomedia.com/press-releases/missouri-kalshi-sues-state-over-sports-event-contracts-2026/)
 sportsbook | Oct 28, 2026 • Gambling Insider
@@ -45,18 +45,18 @@ regulation | Oct 20, 2026 • CDC Gaming
 [Missouri casino revenue rises 5.5% to $165.1 million in September](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/)
 sportsbook | Sep 22, 2026 • Focus Gaming News
 [Missouri orders six prediction markets to stop offering sports contracts](https://cryptocasinomedia.com/press-releases/missouri-orders-six-prediction-markets-to-stop-offering-sports-contracts-2026/)
+sportsbook | Sep 21, 2026 • Gaming Intelligence
+[Missouri AG issues cease-and-desist letters to leading prediction markets](https://cryptocasinomedia.com/press-releases/missouri-ag-issues-cease-and-desist-letters-to-leading-prediction-markets-2026/)
 regulation | Sep 11, 2026 • CDC Gaming
 [Missouri casino revenue falls 3.5% to $171.4 million in August](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-falls-35-to-1714-million-in-august-2026/)
 regulation | Aug 13, 2026 • CDC Gaming
 [Missouri casino revenue up 5.4% to $176.8 million in July](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-up-54-to-1768-million-in-july-2026/)
+sportsbook | Jul 23, 2026 • Sports Handle
+[Volume vs. Value: Decoding the Battle Strategies of Missouri’s Online Sportsbooks](https://cryptocasinomedia.com/press-releases/volume-vs-value-decoding-the-battle-strategies-of-missouris-online-sportsbooks-2026/)
+sportsbook | Jul 21, 2026 • Sports Handle
+[The 6-Month Verdict: How Missouri’s Sports Betting Market Stabilized After an Explosive Start](https://cryptocasinomedia.com/press-releases/the-6-month-verdict-how-missouris-sports-betting-market-stabilized-after-an-ex-2026/)
 regulation | Jul 13, 2026 • CDC Gaming
 [Missouri casino revenue hits $164.2 million in June, up 1.8%](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-hits-1642-million-in-june-up-18-2026/)
-regulation | Jun 11, 2026 • CDC Gaming
-[Missouri casinos record $183.3 million in revenue for May, up 3.2%](https://cryptocasinomedia.com/press-releases/missouri-casinos-record-1833-million-in-revenue-for-may-up-32-2026/)
-regulation | May 12, 2026 • CDC Gaming
-[Missouri casinos report $170.9 million in revenue for April, up 1.1%](https://cryptocasinomedia.com/press-releases/missouri-casinos-report-1709-million-in-revenue-for-april-up-11-2026/)
-regulation | Apr 13, 2026 • CDC Gaming
-[Missouri casinos generate $175M in March revenue, down 1.6%](https://cryptocasinomedia.com/press-releases/missouri-casinos-generate-175m-in-march-revenue-down-16-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/missouri/data.json) · [Markdown](https://cryptocasinomedia.com/local/missouri/index.md)
 

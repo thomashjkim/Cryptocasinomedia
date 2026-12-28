@@ -36,9 +36,13 @@ Minnesota Alcohol and Gambling Enforcement Division (AGED) / Minnesota Attorney 
 
 ### LATEST MINNESOTA PRESS RELEASES
 
-145 matched in MN
+190 matched in MN
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Scientific Games Technology to Power the Minnesota Lottery's Omnichannel Sales](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/)
+sportsbook | Sep 11, 2026 • Gaming Intelligence
+[BetMGM becomes official partner of NFL’s Minnesota Vikings in Canada](https://cryptocasinomedia.com/press-releases/betmgm-becomes-official-partner-of-nfls-minnesota-vikings-in-canada-2026/)
+regulation | Sep 06, 2026 • The Daily Hodl
+[Minnesota Man Charged After Allegedly Draining $12,760 From Missouri Victim’s U.S. Bank Accounts: Report](https://cryptocasinomedia.com/press-releases/minnesota-man-charged-after-allegedly-draining-12760-from-missouri-victims-us-2026/)
 regulation | Aug 25, 2026 • CDC Gaming
 [Minnesota: Mike Heavner named General Manager at Treasure Island Resort & Casino](https://cryptocasinomedia.com/press-releases/minnesota-mike-heavner-named-general-manager-at-treasure-island-resort-casino-2026/)
 sportsbook | Aug 13, 2026 • CDC Gaming
@@ -47,16 +51,12 @@ regulation | Aug 05, 2026 • CDC Gaming
 [Minnesota lawmaker asks NCPG to end ‘unholy alliance’ with Kalshi](https://cryptocasinomedia.com/press-releases/minnesota-lawmaker-asks-ncpg-to-end-unholy-alliance-with-kalshi-2026/)
 regulation | Jul 30, 2026 • CDC Gaming
 [Minnesota governor bars insider bets by state employees on prediction markets](https://cryptocasinomedia.com/press-releases/minnesota-governor-bars-insider-bets-by-state-employees-on-prediction-markets-2026/)
+regulation | Jul 30, 2026 • Gaming Intelligence
+[Minnesota bans state employees from prediction markets insider trading](https://cryptocasinomedia.com/press-releases/minnesota-bans-state-employees-from-prediction-markets-insider-trading-2026/)
 sportsbook | Jul 29, 2026 • CasinoBeats
 [Minnesota Could Still Enforce Sports Betting Laws on Kalshi & Polymarket, Says Gaming Lawyer](https://cryptocasinomedia.com/press-releases/minnesota-could-still-enforce-sports-betting-laws-on-kalshi-polymarket-says-ga-2026/)
 regulation | Jul 28, 2026 • CDC Gaming
 [Prediction markets still legal in Minnesota, but Kalshi at risk of New York ban](https://cryptocasinomedia.com/press-releases/prediction-markets-still-legal-in-minnesota-but-kalshi-at-risk-of-new-york-ban-2026/)
-payments | Jul 28, 2026 • CryptoPotato
-[Minnesota’s Prediction Market Ban Hits Legal Roadblock After Federal Court Ruling](https://cryptocasinomedia.com/press-releases/minnesotas-prediction-market-ban-hits-legal-roadblock-after-federal-court-ruli-2026/)
-sportsbook | Jul 28, 2026 • CryptoSlate
-[Federal court shields Kalshi and Polymarket from Minnesota’s felony crackdown days before deadline](https://cryptocasinomedia.com/press-releases/federal-court-shields-kalshi-and-polymarket-from-minnesotas-felony-crackdown-d-2026/)
-sportsbook | Jul 28, 2026 • CasinoBeats
-[Minnesota Judge Rules in Favor of Prediction Markets, Going Against Congress’ Intent](https://cryptocasinomedia.com/press-releases/minnesota-judge-rules-in-favor-of-prediction-markets-going-against-congress-in-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/minnesota/data.json) · [Markdown](https://cryptocasinomedia.com/local/minnesota/index.md)
 

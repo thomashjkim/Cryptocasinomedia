@@ -36,7 +36,19 @@ South Carolina Attorney General
 
 ### LATEST SOUTH CAROLINA PRESS RELEASES
 
-37 matched in SC
+57 matched in SC
+crypto casinos | Nov 21, 2026 • Sports Handle
+[Kalshi Promo Code HANDLE55: Trade $25, Get $55 for UGA-South Carolina](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-trade-25-get-55-for-uga-south-carolina-2026/)
+payments | Nov 21, 2026 • Sports Handle
+[Novig Promo Code HANDLE: $50 Credits for Georgia vs. South Carolina](https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-credits-for-georgia-vs-south-carolina-2026/)
+regulation | Nov 01, 2026 • The Daily Hodl
+[$72,360 Wired Out of Wells Fargo Accounts Overnight, South Carolina Couple Sues After Bank Denies Fraud Claim](https://cryptocasinomedia.com/press-releases/72360-wired-out-of-wells-fargo-accounts-overnight-south-carolina-couple-sues-a-2026/)
+regulation | Oct 30, 2026 • The Daily Hodl
+[South Carolina Woman Drains $37,645 From Four West Virginia Bank Accounts Using Stolen Identities and Forged Signatures](https://cryptocasinomedia.com/press-releases/south-carolina-woman-drains-37645-from-four-west-virginia-bank-accounts-using-2026/)
+sportsbook | Oct 24, 2026 • Sports Handle
+[Best College Football Game Lines Today | Trade Tennessee vs South Carolina Prediction (Oct. 23)](https://cryptocasinomedia.com/press-releases/best-college-football-game-lines-today-trade-tennessee-vs-south-carolina-predi-2026/)
+crypto casinos | Sep 30, 2026 • The Daily Hodl
+[South Carolina Man Admits To Draining $1,600,000 From New York Medical Supplier](https://cryptocasinomedia.com/press-releases/south-carolina-man-admits-to-draining-1600000-from-new-york-medical-supplier-2026/)
 sportsbook | Jul 31, 2026 • CDC Gaming
 [South Carolina: Polymarket, DraftKings accused of violating ban on sports betting](https://cryptocasinomedia.com/press-releases/south-carolina-polymarket-draftkings-accused-of-violating-ban-on-sports-bettin-2026/)
 sportsbook | Apr 02, 2026 • Gambling Insider
@@ -45,18 +57,6 @@ sportsbook | Feb 18, 2026 • iGaming Business
 [South Carolina legislators mull online sports betting, governor still a roadblock](https://cryptocasinomedia.com/press-releases/south-carolina-legislators-mull-online-sports-betting-governor-still-a-roadblo-2026/)
 regulation | Jan 21, 2026 • CasinoBeats
 [South Carolina Ready to Debate Legalizing Casinos After Agreeing on Revenue Sharing](https://cryptocasinomedia.com/press-releases/south-carolina-ready-to-debate-legalizing-casinos-after-agreeing-on-revenue-sh-2026/)
-regulation | May 13, 2025 • CasinoBeats
-[Lawmakers Advance Casino Bill in South Carolina Despite Governor’s Opposition](https://cryptocasinomedia.com/press-releases/lawmakers-advance-casino-bill-in-south-carolina-despite-governors-opposition-2025/)
-sportsbook | Apr 06, 2023 • CDC Gaming
-[South Carolina: Horse gambling beats long odds; passes House](https://cryptocasinomedia.com/press-releases/south-carolina-horse-gambling-beats-long-odds-passes-house-2023/)
-crypto casinos | Apr 21, 2020 • CasinoBeats
-[Scientific Games secures six-year South Carolina deal](https://cryptocasinomedia.com/press-releases/scientific-games-secures-six-year-south-carolina-deal-2020/)
-sportsbook | Mar 23, 2026 • Focus Gaming News
-[South Carolina Senate committee approves online wagering on horse races](https://cryptocasinomedia.com/press-releases/south-carolina-senate-committee-approves-online-wagering-on-horse-races-2026/)
-sportsbook | Mar 19, 2026 • iGaming Business
-[South Carolina advances bill for on-site horse racing wagers](https://cryptocasinomedia.com/press-releases/south-carolina-advances-bill-for-on-site-horse-racing-wagers-2026/)
-crypto casinos | Nov 24, 2026 • PR Newswire
-[Century Complete Celebrates Model Home Grand Opening at Cates Bay Crossing in Conway, South Carolina](https://cryptocasinomedia.com/press-releases/century-complete-celebrates-model-home-grand-opening-at-cates-bay-crossing-in-co-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/south-carolina/data.json) · [Markdown](https://cryptocasinomedia.com/local/south-carolina/index.md)
 

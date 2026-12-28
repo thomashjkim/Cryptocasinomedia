@@ -36,7 +36,7 @@ California Gambling Control Commission (CGCC) & Bureau of Gambling Control
 
 ### LATEST CALIFORNIA PRESS RELEASES
 
-901 matched in CA
+1,023 matched in CA
 sportsbook | Dec 08, 2026 • CDC Gaming
 [Underdog, OG.com sue California to head off prediction markets crackdown](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/)
 regulation | May 22, 2026 • iGaming Business

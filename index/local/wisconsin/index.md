@@ -36,27 +36,27 @@ Wisconsin Department of Administration - Division of Gaming
 
 ### LATEST WISCONSIN PRESS RELEASES
 
-123 matched in WI
+142 matched in WI
 payments | Dec 18, 2026 • PR Newswire / Industry Newsroom
 [FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire
 [WPS Health Launches Medicare Supplement High-Deductible Plan for Wisconsin Seniors as Some Medicare Advantage Plans Exit](https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/)
+regulation | Nov 13, 2026 • The Daily Hodl
+[Wisconsin Retiree Loses More Than $400,000 in Gold Courier Scam, Even After Her Bank Questioned Her Cash Withdrawals](https://cryptocasinomedia.com/press-releases/wisconsin-retiree-loses-more-than-400000-in-gold-courier-scam-even-after-her-b-2026/)
+payments | Nov 09, 2026 • The Daily Hodl
+[Wisconsin Company Offering Up To $5,000 Per Person in Data Breach Settlement Covering 578,699 People](https://cryptocasinomedia.com/press-releases/wisconsin-company-offering-up-to-5000-per-person-in-data-breach-settlement-cov-2026/)
+regulation | Nov 05, 2026 • The Daily Hodl
+[Wisconsin School District Loses $450,000 to Bank Impersonation Scam](https://cryptocasinomedia.com/press-releases/wisconsin-school-district-loses-450000-to-bank-impersonation-scam-2026/)
+crypto casinos | Sep 10, 2026 • The Daily Hodl
+[Wisconsin Man Drains $14,250,000 From 190 Investors, Spends Funds on Private Planes, Cars, Motorcycles and Snowmobiles](https://cryptocasinomedia.com/press-releases/wisconsin-man-drains-14250000-from-190-investors-spends-funds-on-private-plane-2026/)
+sportsbook | Sep 06, 2026 • Sports Handle
+[College Football Betting Apps: Best Welcome Offers for Wisconsin-Notre Dame & Louisville vs. Ole Miss](https://cryptocasinomedia.com/press-releases/college-football-betting-apps-best-welcome-offers-for-wisconsin-notre-dame-lou-2026/)
 sportsbook | Aug 19, 2026 • Focus Gaming News
 [Novig sues Wisconsin over sports prediction market regulations](https://cryptocasinomedia.com/press-releases/novig-sues-wisconsin-over-sports-prediction-market-regulations-2026/)
+sportsbook | Aug 17, 2026 • Gaming Intelligence
+[Wisconsin officials sued by Novig over sports-related events contracts](https://cryptocasinomedia.com/press-releases/wisconsin-officials-sued-by-novig-over-sports-related-events-contracts-2026/)
 regulation | Jul 30, 2026 • CasinoBeats
 [Prediction Markets Lose Big in New York & Wisconsin Rulings](https://cryptocasinomedia.com/press-releases/prediction-markets-lose-big-in-new-york-wisconsin-rulings-2026/)
-sportsbook | Jul 30, 2026 • Gambling Insider
-[Federal Judge Denies CFTC Bid to Block Wisconsin Prediction Market Enforcement](https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftc-bid-to-block-wisconsin-prediction-market-enforcement-2026/)
-sportsbook | Jul 22, 2026 • CasinoBeats
-[Wisconsin Threatens Residents Could Lose Right to Vote for Gambling on Prediction Markets](https://cryptocasinomedia.com/press-releases/wisconsin-threatens-residents-could-lose-right-to-vote-for-gambling-on-predict-2026/)
-sportsbook | Jul 22, 2026 • Gambling Insider
-[Wisconsin Warns Election Prediction Market Traders They Could Face Felony Charges](https://cryptocasinomedia.com/press-releases/wisconsin-warns-election-prediction-market-traders-they-could-face-felony-char-2026/)
-regulation | Jun 11, 2026 • Gambling Insider
-[Prediction Market Lawsuits Advance in Wisconsin, Rhode Island, Illinois, and New Mexico](https://cryptocasinomedia.com/press-releases/prediction-market-lawsuits-advance-in-wisconsin-rhode-island-illinois-and-new-2026/)
-sportsbook | May 12, 2026 • Gambling Insider
-[Wisconsin Judge Allows Tribal IGRA Claims Against Kalshi to Proceed](https://cryptocasinomedia.com/press-releases/wisconsin-judge-allows-tribal-igra-claims-against-kalshi-to-proceed-2026/)
-sportsbook | May 11, 2026 • CDC Gaming
-[Wisconsin’s prediction market feud could land in the Supreme Court](https://cryptocasinomedia.com/press-releases/wisconsins-prediction-market-feud-could-land-in-the-supreme-court-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/wisconsin/data.json) · [Markdown](https://cryptocasinomedia.com/local/wisconsin/index.md)
 

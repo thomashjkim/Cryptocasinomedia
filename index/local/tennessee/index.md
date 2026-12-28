@@ -36,7 +36,7 @@ Tennessee Sports Wagering Advisory Council (SWAC) & Tennessee Attorney General
 
 ### LATEST TENNESSEE PRESS RELEASES
 
-181 matched in TN
+217 matched in TN
 sportsbook | Oct 17, 2026 • CasinoBeats
 [Underdog seeks injunction over Tennessee event-contract exchange](https://cryptocasinomedia.com/press-releases/underdog-seeks-injunction-over-tennessee-event-contract-exchange-2026/)
 sportsbook | Oct 16, 2026 • CDC Gaming

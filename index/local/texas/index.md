@@ -36,27 +36,27 @@ Texas Attorney General & Texas Department of Banking
 
 ### LATEST TEXAS PRESS RELEASES
 
-531 matched in TX
+644 matched in TX
 regulation | Nov 29, 2026 • CDC Gaming
 [Oklahoma: Choctaw executive believes it’s too early to make predictions on Texas gambling](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/)
 payments | Nov 29, 2026 • CryptoSlate
 [Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/)
+sportsbook | Nov 26, 2026 • Sports Handle
+[Polymarket Promo Code HANDLE: $25 Credit for TCU vs. Texas Tech](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/)
+sportsbook | Nov 26, 2026 • Sports Handle
+[Kalshi Promo Code HANDLE55: Trade $25, Get $55 for TCU-Texas Tech](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-trade-25-get-55-for-tcu-texas-tech-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Crunch Franchise Brings Premier Fitness Destination to El Paso, Texas](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/)
+payments | Nov 21, 2026 • Sports Handle
+[Polymarket Promo Code HANDLE: $25 Credit for Texas Tech vs. Baylor](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-texas-tech-vs-baylor-2026/)
 sportsbook | Nov 12, 2026 • Focus Gaming News
 [Texas lawmaker proposes amendment for 10 casinos and sports betting](https://cryptocasinomedia.com/press-releases/texas-lawmaker-proposes-amendment-for-10-casinos-and-sports-betting-2026/)
 sportsbook | Nov 11, 2026 • CDC Gaming
 [Texas prediction markets bill stops short of sports contract ban](https://cryptocasinomedia.com/press-releases/texas-prediction-markets-bill-stops-short-of-sports-contract-ban-2026/)
+payments | Nov 11, 2026 • Crypto.news
+[Texas bill would open $10M crypto investments to cities and counties](https://cryptocasinomedia.com/press-releases/texas-bill-would-open-10m-crypto-investments-to-cities-and-counties-2026/)
 sportsbook | Nov 10, 2026 • CDC Gaming
 [Texas: Lawmakers prefile casino, sports betting resolutions](https://cryptocasinomedia.com/press-releases/texas-lawmakers-prefile-casino-sports-betting-resolutions-2026/)
-regulation | Nov 06, 2026 • Gambling Insider
-[PENN Q3 Revenue Hits $1.84B as Texas Opportunities Emerge, Interactive Losses Narrow](https://cryptocasinomedia.com/press-releases/penn-q3-revenue-hits-184b-as-texas-opportunities-emerge-interactive-losses-nar-2026/)
-sportsbook | Nov 05, 2026 • Gambling Insider
-[Trading Cards Draw Growing Attention Amid Texas Gambling Bust, FanDuel Rips Trial](https://cryptocasinomedia.com/press-releases/trading-cards-draw-growing-attention-amid-texas-gambling-bust-fanduel-rips-tri-2026/)
-sportsbook | Nov 04, 2026 • Gambling Insider
-[Texas Elections Remove Major Gambling Roadblock, but Legalization Still Faces Hurdles](https://cryptocasinomedia.com/press-releases/texas-elections-remove-major-gambling-roadblock-but-legalization-still-faces-h-2026/)
-sportsbook | Nov 02, 2026 • CDC Gaming
-[Texas midterms could reshape 2027 gambling expansion debate](https://cryptocasinomedia.com/press-releases/texas-midterms-could-reshape-2027-gambling-expansion-debate-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/texas/data.json) · [Markdown](https://cryptocasinomedia.com/local/texas/index.md)
 

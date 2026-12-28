@@ -36,7 +36,7 @@ Alaska Department of Law / Division of Banking and Securities
 
 ### LATEST ALASKA PRESS RELEASES
 
-25 matched in AK
+28 matched in AK
 sportsbook | Feb 03, 2026 • CasinoBeats
 [Alaska Online Sports Betting Bill Back Under Consideration](https://cryptocasinomedia.com/press-releases/alaska-online-sports-betting-bill-back-under-consideration-2026/)
 regulation | Jun 09, 2026 • Focus Gaming News
@@ -55,8 +55,8 @@ regulation | Nov 24, 2026 • PR Newswire
 [GoPro Named Official POV Camera Partner of the Freeride World Tour, the World](https://cryptocasinomedia.com/press-releases/gopro-named-official-pov-camera-partner-of-the-freeride-world-tour-the-world-2026/)
 regulation | Nov 16, 2026 • CDC Gaming
 [Democrats win the gavel, not the veto: What the midterms mean for the CFTC and prediction markets](https://cryptocasinomedia.com/press-releases/democrats-win-the-gavel-not-the-veto-what-the-midterms-mean-for-the-cftc-and-p-2026/)
-sportsbook | Sep 18, 2026 • iGaming Business
-[Prediction market roundup: Sides clash at heated legislative hearing in Texas](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/)
+regulation | Nov 07, 2026 • Crypto.news
+[Kalshi tops $2.5b in midterm trading, nearly doubling 2024 volume](https://cryptocasinomedia.com/press-releases/kalshi-tops-25b-in-midterm-trading-nearly-doubling-2024-volume-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/alaska/data.json) · [Markdown](https://cryptocasinomedia.com/local/alaska/index.md)
 

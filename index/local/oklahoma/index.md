@@ -36,13 +36,15 @@ Oklahoma Indian Gaming Association / Oklahoma Office of Management and Enterpris
 
 ### LATEST OKLAHOMA PRESS RELEASES
 
-185 matched in OK
+224 matched in OK
 regulation | Nov 29, 2026 • CDC Gaming
 [Oklahoma: Choctaw executive believes it’s too early to make predictions on Texas gambling](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/)
 sweepstakes | Oct 29, 2026 • Gambling Insider
 [Sweepstakes Casino Monthly Update October 2026: Oklahoma Exits Accelerate Ahead of Ban](https://cryptocasinomedia.com/press-releases/sweepstakes-casino-monthly-update-october-2026-oklahoma-exits-accelerate-ahead-2026/)
 sweepstakes | Oct 14, 2026 • American Social Gaming Regulatory Council
 [U.S. Sweepstakes Platforms Enforce Enhanced Geofencing Ahead of Oklahoma November 2026 Dual-Currency Restriction](https://cryptocasinomedia.com/press-releases/us-sweepstakes-casinos-oklahoma-ban-dual-currency-geofencing-compliance-2026/)
+regulation | Sep 30, 2026 • The Daily Hodl
+[Oklahoma Man Admits Role in Fraud Scheme Tied to Failed Local Bank](https://cryptocasinomedia.com/press-releases/oklahoma-man-admits-role-in-fraud-scheme-tied-to-failed-local-bank-2026/)
 sportsbook | Sep 01, 2026 • CDC Gaming
 [Oklahoma tribes raise concerns over prediction markets like Kalshi](https://cryptocasinomedia.com/press-releases/oklahoma-tribes-raise-concerns-over-prediction-markets-like-kalshi-2026/)
 crypto casinos | Jul 20, 2026 • CDC Gaming
@@ -55,8 +57,6 @@ crypto casinos | Jun 24, 2026 • CDC Gaming
 [Oklahoma: Choctaw Casino & Resort – Pocola announces $140 million expansion and renovation](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-casino-resort-pocola-announces-140-million-expansion-and-reno-2026/)
 sportsbook | Jun 22, 2026 • CasinoBeats
 [UNC vs. Oklahoma Game 3 Odds & Predictions: College World Series Champion Crowned Tonight](https://cryptocasinomedia.com/press-releases/unc-vs-oklahoma-game-3-odds-predictions-college-world-series-champion-crowned-2026/)
-crypto casinos | Jun 18, 2026 • CDC Gaming
-[Oklahoma: Harrah’s Oklahoma celebrates Route 66 centennial](https://cryptocasinomedia.com/press-releases/oklahoma-harrahs-oklahoma-celebrates-route-66-centennial-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/oklahoma/data.json) · [Markdown](https://cryptocasinomedia.com/local/oklahoma/index.md)
 

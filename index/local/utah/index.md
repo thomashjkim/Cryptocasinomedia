@@ -36,7 +36,7 @@ Utah Attorney General
 
 ### LATEST UTAH PRESS RELEASES
 
-98 matched in UT
+122 matched in UT
 sportsbook | Dec 11, 2026 • CDC Gaming
 [Utah: Google blocks prediction market ads](https://cryptocasinomedia.com/press-releases/utah-google-blocks-prediction-market-ads-2026/)
 sportsbook | Dec 10, 2026 • CDC Gaming
@@ -49,14 +49,14 @@ sportsbook | Nov 30, 2026 • CDC Gaming
 [OPINION: Utah’s fight against online sports betting is about more than gambling](https://cryptocasinomedia.com/press-releases/opinion-utahs-fight-against-online-sports-betting-is-about-more-than-gambling-2026/)
 crypto casinos | Nov 26, 2026 • CryptoSlate
 [Utah drops 14 criminal charges against Kalshi but threatens to bring them back if trading resumes](https://cryptocasinomedia.com/press-releases/utah-drops-14-criminal-charges-against-kalshi-but-threatens-to-bring-them-back-2026/)
+regulation | Nov 25, 2026 • Gaming Intelligence
+[Utah moves to dismiss Kalshi criminal case](https://cryptocasinomedia.com/press-releases/utah-moves-to-dismiss-kalshi-criminal-case-2026/)
 sportsbook | Nov 24, 2026 • CryptoPotato
 [177,000 Users Hit as Kalshi Suspends Utah Operations Over Gambling Dispute](https://cryptocasinomedia.com/press-releases/177000-users-hit-as-kalshi-suspends-utah-operations-over-gambling-dispute-2026/)
+regulation | Nov 24, 2026 • Crypto.news
+[Kalshi halts prediction market trading in Utah after federal court loss](https://cryptocasinomedia.com/press-releases/kalshi-halts-prediction-market-trading-in-utah-after-federal-court-loss-2026/)
 regulation | Nov 24, 2026 • CDC Gaming
 [After judge signals ‘steep hill’ in regulatory case, Kalshi pauses operations in Utah](https://cryptocasinomedia.com/press-releases/after-judge-signals-steep-hill-in-regulatory-case-kalshi-pauses-operations-in-2026/)
-sportsbook | Nov 23, 2026 • CDC Gaming
-[Utah: Federal law lets CFTC revoke registration for gambling crimes](https://cryptocasinomedia.com/press-releases/utah-federal-law-lets-cftc-revoke-registration-for-gambling-crimes-2026/)
-regulation | Nov 23, 2026 • CDC Gaming
-[Federal judge to decide the fate of Utah’s Kalshi crackdown](https://cryptocasinomedia.com/press-releases/federal-judge-to-decide-the-fate-of-utahs-kalshi-crackdown-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/utah/data.json) · [Markdown](https://cryptocasinomedia.com/local/utah/index.md)
 

@@ -36,9 +36,13 @@ New Mexico Gaming Control Board (NMGCB)
 
 ### LATEST NEW MEXICO PRESS RELEASES
 
-70 matched in NM
+81 matched in NM
 sportsbook | Nov 24, 2026 • CDC Gaming
 [New Mexico tribes win injunction to halt Kalshi’s sports contracts on their land](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-win-injunction-to-halt-kalshis-sports-contracts-on-their-lan-2026/)
+regulation | Oct 22, 2026 • The Daily Hodl
+[Meta Ordered To Pay New Mexico $25,000,000,000 After Jury Finds 43,899,720 Privacy Violations](https://cryptocasinomedia.com/press-releases/meta-ordered-to-pay-new-mexico-25000000000-after-jury-finds-43899720-privacy-v-2026/)
+sportsbook | Sep 10, 2026 • Gaming Intelligence
+[New Mexico Tribes push for emergency order against Kalshi’s sports betting app](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-push-for-emergency-order-against-kalshis-sports-betting-app-2026/)
 sportsbook | Sep 08, 2026 • CDC Gaming
 [New Mexico tribe and pueblos wrap up case that Kalshi sports betting hurts their sovereignty](https://cryptocasinomedia.com/press-releases/new-mexico-tribe-and-pueblos-wrap-up-case-that-kalshi-sports-betting-hurts-the-2026/)
 sportsbook | Aug 26, 2026 • Focus Gaming News
@@ -53,10 +57,6 @@ sportsbook | Jun 15, 2026 • CasinoBeats
 [CFTC Sues New Mexico as US Prediction Market Legal Battle Continues](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-as-us-prediction-market-legal-battle-continues-2026/)
 sportsbook | Jun 15, 2026 • CDC Gaming
 [New Mexico: CFTC sues state over prediction market regulation](https://cryptocasinomedia.com/press-releases/new-mexico-cftc-sues-state-over-prediction-market-regulation-2026/)
-sportsbook | Jun 05, 2026 • CDC Gaming
-[New Mexico attorney general sues Kalshi](https://cryptocasinomedia.com/press-releases/new-mexico-attorney-general-sues-kalshi-2026/)
-sportsbook | Jun 05, 2026 • Gambling Insider
-[New Mexico Sues Kalshi, Says It ‘Looks and Quacks Like a Sportsbook’](https://cryptocasinomedia.com/press-releases/new-mexico-sues-kalshi-says-it-looks-and-quacks-like-a-sportsbook-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-mexico/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-mexico/index.md)
 

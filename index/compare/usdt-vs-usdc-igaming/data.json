@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Tether (USDT)": "556 articles tracked",
-      "Circle (USDC)": "368 articles tracked"
+      "Tether (USDT)": "622 articles tracked",
+      "Circle (USDC)": "405 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "tether",
-      "mentionCount": 556,
+      "mentionCount": 622,
       "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
     },
     "entityB": {
       "slug": "circle",
-      "mentionCount": 368,
+      "mentionCount": 405,
       "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=tether&b=circle"

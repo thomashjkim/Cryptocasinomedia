@@ -36,11 +36,13 @@ Hawaii Attorney General / Department of Commerce and Consumer Affairs (DCCA)
 
 ### LATEST HAWAII PRESS RELEASES
 
-77 matched in HI
+84 matched in HI
 sportsbook | Dec 18, 2026 • CDC Gaming
 [Hawaii lawmakers look to crack down on prediction market apps like Kalshi](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-look-to-crack-down-on-prediction-market-apps-like-kalshi-2026/)
 sportsbook | Dec 02, 2026 • CDC Gaming
 [Hawaii: Sports prediction markets face legal challenges as resident sues Kalshi](https://cryptocasinomedia.com/press-releases/hawaii-sports-prediction-markets-face-legal-challenges-as-resident-sues-kalshi-2026/)
+crypto casinos | Oct 28, 2026 • The Daily Hodl
+[Ghana Twins and Hawaii Woman Drains More Than $9,000,000 in Romance Scam That Targeted Mostly Elderly Victims](https://cryptocasinomedia.com/press-releases/ghana-twins-and-hawaii-woman-drains-more-than-9000000-in-romance-scam-that-tar-2026/)
 sweepstakes | Feb 25, 2026 • CasinoBeats
 [Tennessee & Hawaii Take Steps to Ban Sweepstakes Casinos](https://cryptocasinomedia.com/press-releases/tennessee-hawaii-take-steps-to-ban-sweepstakes-casinos-2026/)
 sportsbook | Feb 10, 2026 • iGamingFuture
@@ -55,8 +57,6 @@ sweepstakes | Jan 30, 2026 • Gambling Insider
 [US Gambling Bills That Mattered This Week: Virginia Leads, Hawaii Explores, Sweepstakes Debate Continues](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-leads-hawaii-explores-sweep-2026/)
 sportsbook | Jan 29, 2026 • CasinoBeats
 [Hawaii Moves to Close Legal Loophole With Prediction Market Ban](https://cryptocasinomedia.com/press-releases/hawaii-moves-to-close-legal-loophole-with-prediction-market-ban-2026/)
-sportsbook | Jan 27, 2026 • CDC Gaming
-[Hawaii lawmakers seek to ban prediction markets](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-seek-to-ban-prediction-markets-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/hawaii/data.json) · [Markdown](https://cryptocasinomedia.com/local/hawaii/index.md)
 

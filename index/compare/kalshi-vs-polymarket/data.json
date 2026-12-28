@@ -44,19 +44,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Kalshi": "928 articles tracked",
-      "Polymarket": "508 articles tracked"
+      "Kalshi": "1,134 articles tracked",
+      "Polymarket": "703 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "kalshi",
-      "mentionCount": 928,
+      "mentionCount": 1134,
       "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
     },
     "entityB": {
       "slug": "polymarket",
-      "mentionCount": 508,
+      "mentionCount": 703,
       "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=kalshi&b=polymarket"

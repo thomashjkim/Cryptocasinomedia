@@ -36,7 +36,7 @@ Washington State Gambling Commission (WSGC)
 
 ### LATEST WASHINGTON PRESS RELEASES
 
-561 matched in WA
+635 matched in WA
 payments | Nov 26, 2026 • CryptoPotato
 [Washington’s Crypto Policy Showdown: 3 Battles to Watch, Including the Bitcoin Reserve Bill](https://cryptocasinomedia.com/press-releases/washingtons-crypto-policy-showdown-3-battles-to-watch-including-the-bitcoin-re-2026/)
 crypto casinos | Nov 24, 2026 • CDC Gaming
@@ -47,16 +47,16 @@ crypto casinos | Nov 24, 2026 • PR Newswire
 [GovCIO Announces Partnership with the Washington Commanders to Honor Those Who Serve](https://cryptocasinomedia.com/press-releases/govcio-announces-partnership-with-the-washington-commanders-to-honor-those-who-s-2026/)
 sportsbook | Nov 11, 2026 • CDC Gaming
 [Washington: Man sues Kalshi after losing $308,000 gambling online](https://cryptocasinomedia.com/press-releases/washington-man-sues-kalshi-after-losing-308000-gambling-online-2026/)
+regulation | Nov 05, 2026 • The Daily Hodl
+[Washington Resident Pleads Guilty to Wire Fraud in $333,249 Romance Scam](https://cryptocasinomedia.com/press-releases/washington-resident-pleads-guilty-to-wire-fraud-in-333249-romance-scam-2026/)
 payments | Sep 26, 2026 • CryptoSlate
 [Washington has $114 billion reasons to want Tether around](https://cryptocasinomedia.com/press-releases/washington-has-114-billion-reasons-to-want-tether-around-2026/)
 payments | Sep 17, 2026 • CryptoSlate
 [Stani’s Aave “Uber plan” could turn everyday crypto savers into Washington’s worst political nightmare](https://cryptocasinomedia.com/press-releases/stanis-aave-uber-plan-could-turn-everyday-crypto-savers-into-washingtons-worst-2026/)
-sportsbook | Aug 14, 2026 • Focus Gaming News
-[Kalshi ordered to restrict operations in Washington state](https://cryptocasinomedia.com/press-releases/kalshi-ordered-to-restrict-operations-in-washington-state-2026/)
-sportsbook | Aug 14, 2026 • CDC Gaming
-[Tribes expect Supreme Court intervention after Kalshi ordered to block Washington bets](https://cryptocasinomedia.com/press-releases/tribes-expect-supreme-court-intervention-after-kalshi-ordered-to-block-washing-2026/)
-sportsbook | Aug 14, 2026 • CasinoBeats
-[Washington Judge Orders Kalshi to Block Access as Baltimore Also Sues Company](https://cryptocasinomedia.com/press-releases/washington-judge-orders-kalshi-to-block-access-as-baltimore-also-sues-company-2026/)
+regulation | Sep 12, 2026 • The Daily Hodl
+[Washington State Women Orchestrate Identity Theft and Bank Fraud Operation, Hitting Over 250 People](https://cryptocasinomedia.com/press-releases/washington-state-women-orchestrate-identity-theft-and-bank-fraud-operation-hit-2026/)
+payments | Sep 06, 2026 • Sports Handle
+[Washington State vs. Washington Prediction: Polymarket Promo Code HANDLE Unlocks $50 Bonus](https://cryptocasinomedia.com/press-releases/washington-state-vs-washington-prediction-polymarket-promo-code-handle-unlocks-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/washington/data.json) · [Markdown](https://cryptocasinomedia.com/local/washington/index.md)
 

@@ -36,7 +36,9 @@ Connecticut Department of Consumer Protection (DCP) Gaming Division
 
 ### LATEST CONNECTICUT PRESS RELEASES
 
-279 matched in CT
+329 matched in CT
+sportsbook | Sep 23, 2026 • Sports Handle
+[Connecticut Orders Nine Sports Prediction Markets To Stop](https://cryptocasinomedia.com/press-releases/connecticut-orders-nine-sports-prediction-markets-to-stop-2026/)
 sportsbook | Sep 14, 2026 • CDC Gaming
 [Connecticut orders nine prediction market companies to stop offering sports bets](https://cryptocasinomedia.com/press-releases/connecticut-orders-nine-prediction-market-companies-to-stop-offering-sports-be-2026/)
 sportsbook | Aug 27, 2026 • Gambling Insider
@@ -55,8 +57,6 @@ sweepstakes | Mar 20, 2025 • iGaming Business
 [Will Connecticut suspension of High 5 Games have spillover effect in other states?](https://cryptocasinomedia.com/press-releases/will-connecticut-suspension-of-high-5-games-have-spillover-effect-in-other-sta-2025/)
 sportsbook | May 22, 2023 • Focus Gaming News
 [Connecticut sports betting handle reaches $126m in April](https://cryptocasinomedia.com/press-releases/connecticut-sports-betting-handle-reaches-126m-in-april-2023/)
-sportsbook | Apr 19, 2023 • Focus Gaming News
-[Connecticut sports betting handle reaches $160m in March](https://cryptocasinomedia.com/press-releases/connecticut-sports-betting-handle-reaches-160m-in-march-2023/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/connecticut/data.json) · [Markdown](https://cryptocasinomedia.com/local/connecticut/index.md)
 

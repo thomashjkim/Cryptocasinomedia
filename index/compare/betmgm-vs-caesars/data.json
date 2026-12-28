@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "BetMGM": "206 articles tracked",
-      "Caesars Entertainment": "367 articles tracked"
+      "BetMGM": "251 articles tracked",
+      "Caesars Entertainment": "405 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "betmgm",
-      "mentionCount": 206,
+      "mentionCount": 251,
       "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
     },
     "entityB": {
       "slug": "caesars-entertainment",
-      "mentionCount": 367,
+      "mentionCount": 405,
       "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=betmgm&b=caesars-entertainment"

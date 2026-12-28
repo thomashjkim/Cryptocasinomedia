@@ -36,9 +36,19 @@ Alabama Attorney General / Alabama Securities Commission
 
 ### LATEST ALABAMA PRESS RELEASES
 
-92 matched in AL
+114 matched in AL
 regulation | Nov 09, 2026 • CDC Gaming
 [Alabama-Quassarte faction sues Kalshi to stop PokkeTrades app](https://cryptocasinomedia.com/press-releases/alabama-quassarte-faction-sues-kalshi-to-stop-pokketrades-app-2026/)
+sportsbook | Oct 17, 2026 • Sports Handle
+[Alabama vs. Tennessee College Football Betting Promos: Odds, Prediction, How to Watch](https://cryptocasinomedia.com/press-releases/alabama-vs-tennessee-college-football-betting-promos-odds-prediction-how-to-wa-2026/)
+sportsbook | Oct 10, 2026 • Sports Handle
+[Georgia vs. Alabama Betting Promos: Claim Sportsbook Bonuses Before Saturday’s Primetime Showdown](https://cryptocasinomedia.com/press-releases/georgia-vs-alabama-betting-promos-claim-sportsbook-bonuses-before-saturdays-pr-2026/)
+sportsbook | Oct 10, 2026 • Sports Handle
+[Georgia vs. Alabama Prediction Markets: Use Polymarket Promo Code HANDLE for $25 Bonus](https://cryptocasinomedia.com/press-releases/georgia-vs-alabama-prediction-markets-use-polymarket-promo-code-handle-for-25-2026/)
+payments | Sep 27, 2026 • The Daily Hodl
+[TikTok Pays Alabama $100,000,000 in First State Settlement Over Child Addiction Claims](https://cryptocasinomedia.com/press-releases/tiktok-pays-alabama-100000000-in-first-state-settlement-over-child-addiction-c-2026/)
+payments | Sep 23, 2026 • The Daily Hodl
+[Alabama Company Loses Nearly $191,000 After Accounting Manager Diverts Funds, Splurges on Personal Expenses and a Luxury Car](https://cryptocasinomedia.com/press-releases/alabama-company-loses-nearly-191000-after-accounting-manager-diverts-funds-spl-2026/)
 sportsbook | Jun 08, 2026 • CasinoBeats
 [NCAA Bans 4 Alabama State Basketball Players as Match-Fixing Penalties Continue](https://cryptocasinomedia.com/press-releases/ncaa-bans-4-alabama-state-basketball-players-as-match-fixing-penalties-continu-2026/)
 sportsbook | May 18, 2026 • CasinoBeats
@@ -47,16 +57,6 @@ sweepstakes | Apr 08, 2026 • Gambling Insider
 [Alabama Governor Candidate Tommy Tuberville Received Donations From Sweepstakes Operator, Florida Casino](https://cryptocasinomedia.com/press-releases/alabama-governor-candidate-tommy-tuberville-received-donations-from-sweepstake-2026/)
 sportsbook | Mar 17, 2026 • Gambling Insider
 [Gambling Interests Pour Money Into Alabama Campaigns Ahead of Potential Future Expansion](https://cryptocasinomedia.com/press-releases/gambling-interests-pour-money-into-alabama-campaigns-ahead-of-potential-future-2026/)
-sportsbook | Feb 04, 2026 • Gambling Insider
-[Alabama SB 257 Would Let Voters Decide on Lottery, Casinos, and Online Sports Betting](https://cryptocasinomedia.com/press-releases/alabama-sb-257-would-let-voters-decide-on-lottery-casinos-and-online-sports-be-2026/)
-crypto casinos | Jan 13, 2026 • iGaming Business
-[Alabama gambling legislation faces steep uphill climb](https://cryptocasinomedia.com/press-releases/alabama-gambling-legislation-faces-steep-uphill-climb-2026/)
-sweepstakes | Jan 07, 2026 • CasinoBeats
-[Alabama Sweepstakes Casinos Facing 21 New Lawsuits](https://cryptocasinomedia.com/press-releases/alabama-sweepstakes-casinos-facing-21-new-lawsuits-2026/)
-sportsbook | Dec 19, 2025 • CasinoBeats
-[Alabama vs. Oklahoma Odds & Picks: Best Bets for Low-Scoring CFP First Round Game](https://cryptocasinomedia.com/press-releases/alabama-vs-oklahoma-odds-picks-best-bets-for-low-scoring-cfp-first-round-game-2025/)
-sweepstakes | Aug 13, 2025 • CasinoBeats
-[McLuck, Others Restore Sweepstakes Casino Access in Alabama and Georgia](https://cryptocasinomedia.com/press-releases/mcluck-others-restore-sweepstakes-casino-access-in-alabama-and-georgia-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/alabama/data.json) · [Markdown](https://cryptocasinomedia.com/local/alabama/index.md)
 

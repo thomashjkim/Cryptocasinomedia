@@ -36,27 +36,27 @@ Georgia Lottery Corporation / Georgia Attorney General
 
 ### LATEST GEORGIA PRESS RELEASES
 
-258 matched in GA
+303 matched in GA
 payments | Nov 24, 2026 • PR Newswire
 [Unlock Makes Home Equity Agreements Available to Georgia Homeowners](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/)
 payments | Nov 24, 2026 • PR Newswire
 [The Georgia High School Association Brings Avive Connect AED®s to Member Schools](https://cryptocasinomedia.com/press-releases/the-georgia-high-school-association-brings-avive-connect-aeds-to-member-schools-2026/)
+payments | Nov 21, 2026 • Sports Handle
+[Novig Promo Code HANDLE: $50 Credits for Georgia vs. South Carolina](https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-credits-for-georgia-vs-south-carolina-2026/)
+regulation | Nov 03, 2026 • The Daily Hodl
+[Georgia Resident Pleads Guilty in Stolen Check-Washing Scheme](https://cryptocasinomedia.com/press-releases/georgia-resident-pleads-guilty-in-stolen-check-washing-scheme-2026/)
+crypto casinos | Oct 27, 2026 • The Daily Hodl
+[Feds Say Three Men Collected 16,000 IRS Refund Checks Worth $74,000,000 and Cashed Them at Georgia Gas Station](https://cryptocasinomedia.com/press-releases/feds-say-three-men-collected-16000-irs-refund-checks-worth-74000000-and-cashed-2026/)
+crypto casinos | Oct 24, 2026 • The Daily Hodl
+[Georgia Social Media Star Allegedly Siphons $4,000,000 in Food Benefits Through 350+ Fake SNAP Accounts](https://cryptocasinomedia.com/press-releases/georgia-social-media-star-allegedly-siphons-4000000-in-food-benefits-through-3-2026/)
+crypto casinos | Oct 23, 2026 • The Daily Hodl
+[Georgia Man and Florida Attorney Charged in Alleged Ponzi Schemes That Promised 16x Returns in Under Three Months](https://cryptocasinomedia.com/press-releases/georgia-man-and-florida-attorney-charged-in-alleged-ponzi-schemes-that-promise-2026/)
+sportsbook | Oct 10, 2026 • Sports Handle
+[Georgia vs. Alabama Betting Promos: Claim Sportsbook Bonuses Before Saturday’s Primetime Showdown](https://cryptocasinomedia.com/press-releases/georgia-vs-alabama-betting-promos-claim-sportsbook-bonuses-before-saturdays-pr-2026/)
+sportsbook | Oct 10, 2026 • Sports Handle
+[Georgia vs. Alabama Prediction Markets: Use Polymarket Promo Code HANDLE for $25 Bonus](https://cryptocasinomedia.com/press-releases/georgia-vs-alabama-prediction-markets-use-polymarket-promo-code-handle-for-25-2026/)
 payments | Sep 29, 2026 • Focus Gaming News
 [Georgia igaming licensing framework launched in bid to attract international operators](https://cryptocasinomedia.com/press-releases/georgia-igaming-licensing-framework-launched-in-bid-to-attract-international-o-2026/)
-payments | Sep 29, 2026 • SBC News
-[Georgia unlocks all utilities for full launch of International iGaming Licence regime](https://cryptocasinomedia.com/press-releases/georgia-unlocks-all-utilities-for-full-launch-of-international-igaming-licence-2026/)
-regulation | Sep 02, 2026 • CDC Gaming
-[Are Georgia skill games paying enough? Lawmaker says no](https://cryptocasinomedia.com/press-releases/are-georgia-skill-games-paying-enough-lawmaker-says-no-2026/)
-sportsbook | Aug 20, 2026 • CasinoBeats
-[Sports Betting Advocates Splash Cash on Georgia Elections](https://cryptocasinomedia.com/press-releases/sports-betting-advocates-splash-cash-on-georgia-elections-2026/)
-regulation | Jul 16, 2026 • SBC News
-[Georgia to reveal its iGaming export regime in August](https://cryptocasinomedia.com/press-releases/georgia-to-reveal-its-igaming-export-regime-in-august-2026/)
-sportsbook | Jun 24, 2026 • SBC News
-[Georgia sets out to offer dedicated foreign licences with 5% gambling tax](https://cryptocasinomedia.com/press-releases/georgia-sets-out-to-offer-dedicated-foreign-licences-with-5-gambling-tax-2026/)
-payments | May 25, 2026 • CryptoSlate
-[Tether’s Georgia stablecoin plan moves early on national payment rails](https://cryptocasinomedia.com/press-releases/tethers-georgia-stablecoin-plan-moves-early-on-national-payment-rails-2026/)
-crypto casinos | Apr 14, 2026 • Gambling Insider
-[Georgia Gubernatorial Candidate Bottoms Proposes Casino Revenue as Means To Fund Education](https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/georgia/data.json) · [Markdown](https://cryptocasinomedia.com/local/georgia/index.md)
 

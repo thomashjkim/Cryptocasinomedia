@@ -34,19 +34,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "DraftKings": "484 articles tracked",
-      "BetMGM": "206 articles tracked"
+      "DraftKings": "502 articles tracked",
+      "BetMGM": "251 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "draftkings",
-      "mentionCount": 484,
+      "mentionCount": 502,
       "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
     },
     "entityB": {
       "slug": "betmgm",
-      "mentionCount": 206,
+      "mentionCount": 251,
       "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=draftkings&b=betmgm"

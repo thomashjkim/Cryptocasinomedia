@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Evolution": "201 articles tracked",
-      "Pragmatic Play": "186 articles tracked"
+      "Evolution": "206 articles tracked",
+      "Pragmatic Play": "200 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "evolution",
-      "mentionCount": 201,
+      "mentionCount": 206,
       "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
     },
     "entityB": {
       "slug": "pragmatic-play",
-      "mentionCount": 186,
+      "mentionCount": 200,
       "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=evolution&b=pragmatic-play"

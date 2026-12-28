@@ -36,27 +36,27 @@ Office of Lottery and Gaming (OLG)
 
 ### LATEST DISTRICT OF COLUMBIA PRESS RELEASES
 
-214 matched in DC
+274 matched in DC
+sportsbook | Nov 25, 2026 • Gaming Intelligence
+[Washington DC sports wagers top $95 million in October](https://cryptocasinomedia.com/press-releases/washington-dc-sports-wagers-top-95-million-in-october-2026/)
+sportsbook | Oct 15, 2026 • Gaming Intelligence
+[Washington DC sportsbooks take $80 million in September bets](https://cryptocasinomedia.com/press-releases/washington-dc-sportsbooks-take-80-million-in-september-bets-2026/)
+sportsbook | Sep 28, 2026 • Gaming Intelligence
+[Washington DC sports wagers drop by 1% in August](https://cryptocasinomedia.com/press-releases/washington-dc-sports-wagers-drop-by-1-in-august-2026/)
+sportsbook | Sep 09, 2026 • Gaming Intelligence
+[bet365 partners MSE sports teams and goes live in Washington DC](https://cryptocasinomedia.com/press-releases/bet365-partners-mse-sports-teams-and-goes-live-in-washington-dc-2026/)
 sportsbook | Sep 08, 2026 • CDC Gaming
 [Washington, D.C.: Bet365 expands footprint with launch in district](https://cryptocasinomedia.com/press-releases/washington-dc-bet365-expands-footprint-with-launch-in-district-2026/)
 sportsbook | Sep 08, 2026 • SBC News
 [bet365 announces Washington D.C. launch](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/)
+sportsbook | Aug 20, 2026 • Gaming Intelligence
+[Washington DC sports wagering nears $65 million in July](https://cryptocasinomedia.com/press-releases/washington-dc-sports-wagering-nears-65-million-in-july-2026/)
 sportsbook | Jun 25, 2026 • Gambling Insider
 [No Betting Allowed at 2027 NFL Draft in Washington, DC](https://cryptocasinomedia.com/press-releases/no-betting-allowed-at-2027-nfl-draft-in-washington-dc-2026/)
 payments | May 15, 2026 • ZyCrypto
 [E-Estate Marks One Year Live With a Washington DC Summit as Real Estate Tokenization Matures](https://cryptocasinomedia.com/press-releases/e-estate-marks-one-year-live-with-a-washington-dc-summit-as-real-estate-tokeni-2026/)
 sweepstakes | Apr 15, 2026 • Gambling Insider
 [Washington D.C. Moves to Legalize Online Casinos and Ban Sweepstakes Gaming](https://cryptocasinomedia.com/press-releases/washington-dc-moves-to-legalize-online-casinos-and-ban-sweepstakes-gaming-2026/)
-sweepstakes | Apr 14, 2026 • CasinoBeats
-[New Washington DC Bill Proposes Legalizing iGaming & Banning Sweepstake Casinos](https://cryptocasinomedia.com/press-releases/new-washington-dc-bill-proposes-legalizing-igaming-banning-sweepstake-casinos-2026/)
-sportsbook | Jan 27, 2026 • CDC Gaming
-[Kalshi intensifies U.S. lobbying efforts with Washington, D.C., office](https://cryptocasinomedia.com/press-releases/kalshi-intensifies-us-lobbying-efforts-with-washington-dc-office-2026/)
-sportsbook | Jan 22, 2025 • Gambling Insider
-[ESPN Bet launches in Washington DC through new partnership](https://cryptocasinomedia.com/press-releases/espn-bet-launches-in-washington-dc-through-new-partnership-2025/)
-sportsbook | May 20, 2023 • Focus Gaming News
-[Washington DC sports betting handle drops in April](https://cryptocasinomedia.com/press-releases/washington-dc-sports-betting-handle-drops-in-april-2023/)
-payments | Sep 22, 2021 • CryptoSlate
-[Cardano’s Charles Hoskinson heads to Washington DC to sort out Infrastructure Bill](https://cryptocasinomedia.com/press-releases/cardanos-charles-hoskinson-heads-to-washington-dc-to-sort-out-infrastructure-b-2021/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/district-of-columbia/data.json) · [Markdown](https://cryptocasinomedia.com/local/district-of-columbia/index.md)
 

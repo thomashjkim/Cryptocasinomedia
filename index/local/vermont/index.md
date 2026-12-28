@@ -36,7 +36,15 @@ Vermont Department of Liquor and Lottery (DLL)
 
 ### LATEST VERMONT PRESS RELEASES
 
-37 matched in VT
+46 matched in VT
+sportsbook | Nov 20, 2026 • Gaming Intelligence
+[Vermont sports betting down 20% in October](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-down-20-in-october-2026/)
+sportsbook | Oct 19, 2026 • Gaming Intelligence
+[Vermont sports handle slips to $19.8 million in September](https://cryptocasinomedia.com/press-releases/vermont-sports-handle-slips-to-198-million-in-september-2026/)
+sportsbook | Sep 23, 2026 • Gaming Intelligence
+[Vermont sports betting shows 1% growth in August](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-shows-1-growth-in-august-2026/)
+sportsbook | Aug 20, 2026 • Gaming Intelligence
+[Vermont soccer betting sets new record in July](https://cryptocasinomedia.com/press-releases/vermont-soccer-betting-sets-new-record-in-july-2026/)
 sportsbook | Mar 03, 2026 • Gambling Insider
 [Vermont Bill Would Copy Illinois’ Per-Bet Tax Model, Moves to Ban Prediction Markets](https://cryptocasinomedia.com/press-releases/vermont-bill-would-copy-illinois-per-bet-tax-model-moves-to-ban-prediction-mar-2026/)
 sportsbook | Mar 02, 2026 • CasinoBeats
@@ -49,14 +57,6 @@ sportsbook | Dec 15, 2022 • CDC Gaming
 [Group commissioned by legislature says Vermont should legalize sports betting](https://cryptocasinomedia.com/press-releases/group-commissioned-by-legislature-says-vermont-should-legalize-sports-betting-2022/)
 payments | Jul 13, 2022 • CryptoPotato
 [Celsius Engaged in an Unregistered Securities Offering, Alleged Vermont’s Financial Regulator](https://cryptocasinomedia.com/press-releases/celsius-engaged-in-an-unregistered-securities-offering-alleged-vermonts-financ-2022/)
-crypto casinos | Jul 21, 2020 • Focus Gaming News
-[INTRALOT signs new deal in Vermont](https://cryptocasinomedia.com/press-releases/intralot-signs-new-deal-in-vermont-2020/)
-sportsbook | Jun 17, 2026 • Focus Gaming News
-[Vermont sports betting handle decreases in May](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-decreases-in-may-2026/)
-sportsbook | May 18, 2026 • Focus Gaming News
-[Vermont sports betting handle increases in April](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-increases-in-april-2026/)
-sportsbook | Apr 15, 2026 • Focus Gaming News
-[Vermont sports betting handle declines in March](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-handle-declines-in-march-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/vermont/data.json) · [Markdown](https://cryptocasinomedia.com/local/vermont/index.md)
 

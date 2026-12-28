@@ -36,7 +36,11 @@ West Virginia Lottery Commission
 
 ### LATEST WEST VIRGINIA PRESS RELEASES
 
-194 matched in WV
+225 matched in WV
+regulation | Oct 09, 2026 • Gaming Intelligence
+[Games Global enters West Virginia iGaming market](https://cryptocasinomedia.com/press-releases/games-global-enters-west-virginia-igaming-market-2026/)
+regulation | Jun 29, 2026 • Sports Handle
+[West Virginia Delays Greenbrier Casino License Renewal](https://cryptocasinomedia.com/press-releases/west-virginia-delays-greenbrier-casino-license-renewal-2026/)
 sportsbook | Aug 30, 2018 • CDC Gaming
 [Sports betting debuts in West Virginia](https://cryptocasinomedia.com/press-releases/sports-betting-debuts-in-west-virginia-2018/)
 sportsbook | Jun 26, 2018 • CDC Gaming
@@ -51,12 +55,8 @@ payments | Nov 24, 2026 • PR Newswire
 [West Virginia University Health System Selects Waystar's AI-Powered Platform to Transform End-to-End Revenue Cycle Operations](https://cryptocasinomedia.com/press-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026/)
 payments | Nov 24, 2026 • PR Newswire
 [FIGHT FOR CONTROL OF PROFITABLE WEST VIRGINIA POWER PLANT ESCALATES WITH MOTION TO DISMISS BANKRUPTCY](https://cryptocasinomedia.com/press-releases/fight-for-control-of-profitable-west-virginia-power-plant-escalates-with-motion-2026/)
-payments | Jun 24, 2026 • CDC Gaming
-[Could greyhound racing in West Virginia soon come to end?](https://cryptocasinomedia.com/press-releases/could-greyhound-racing-in-west-virginia-soon-come-to-end-2026/)
-regulation | Mar 30, 2026 • iGamingFuture
-[RubyPlay Enters West Virginia iGaming Market](https://cryptocasinomedia.com/press-releases/rubyplay-enters-west-virginia-igaming-market-2026/)
-regulation | Feb 24, 2026 • CasinoBeats
-[Man Found Naked At West Virginia Casino Allegedly Shot and Killed Father Hours Earlier](https://cryptocasinomedia.com/press-releases/man-found-naked-at-west-virginia-casino-allegedly-shot-and-killed-father-hours-2026/)
+sportsbook | Nov 04, 2026 • Gaming Intelligence
+[West Virginia sports and iGaming wagers rise 21% in September](https://cryptocasinomedia.com/press-releases/west-virginia-sports-and-igaming-wagers-rise-21-in-september-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/west-virginia/data.json) · [Markdown](https://cryptocasinomedia.com/local/west-virginia/index.md)
 

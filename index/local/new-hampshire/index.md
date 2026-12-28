@@ -36,27 +36,27 @@ New Hampshire Lottery Commission (NHLC)
 
 ### LATEST NEW HAMPSHIRE PRESS RELEASES
 
-101 matched in NH
+123 matched in NH
 sportsbook | Dec 20, 2026 • CDC Gaming
 [New Hampshire bill would classify event contracts as sports betting](https://cryptocasinomedia.com/press-releases/new-hampshire-bill-would-classify-event-contracts-as-sports-betting-2026/)
+crypto casinos | Nov 30, 2026 • Gaming Intelligence
+[New Hampshire gaming revenue nears $400 million in 9M 2026](https://cryptocasinomedia.com/press-releases/new-hampshire-gaming-revenue-nears-400-million-in-9m-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Tickets Now on Sale for Ice Castles New Hampshire and Ice Castles Montréal](https://cryptocasinomedia.com/press-releases/tickets-now-on-sale-for-ice-castles-new-hampshire-and-ice-castles-montral-2026/)
+sportsbook | Nov 12, 2026 • Gaming Intelligence
+[New Hampshire sports betting tops $85 million in September](https://cryptocasinomedia.com/press-releases/new-hampshire-sports-betting-tops-85-million-in-september-2026/)
+regulation | Oct 02, 2026 • The Daily Hodl
+[New Hampshire Bank ATM Loader Accused of Stealing $259,574, Spending the Loot on Cars, Luxury Cruise](https://cryptocasinomedia.com/press-releases/new-hampshire-bank-atm-loader-accused-of-stealing-259574-spending-the-loot-on-2026/)
+crypto casinos | Oct 02, 2026 • Gaming Intelligence
+[New Hampshire gaming revenue nears $48 million in August](https://cryptocasinomedia.com/press-releases/new-hampshire-gaming-revenue-nears-48-million-in-august-2026/)
 sportsbook | Oct 01, 2026 • CDC Gaming
 [New Hampshire casino revenue up 27.3% to $47.9 million in August](https://cryptocasinomedia.com/press-releases/new-hampshire-casino-revenue-up-273-to-479-million-in-august-2026/)
+sportsbook | Oct 01, 2026 • Gaming Intelligence
+[New Hampshire sports handle drops by 3% in August](https://cryptocasinomedia.com/press-releases/new-hampshire-sports-handle-drops-by-3-in-august-2026/)
+sportsbook | Sep 11, 2026 • Gaming Intelligence
+[New Hampshire sports betting nears $70 million in July](https://cryptocasinomedia.com/press-releases/new-hampshire-sports-betting-nears-70-million-in-july-2026/)
 regulation | Aug 04, 2026 • CDC Gaming
 [New Hampshire’s gaming revenue up 31% in June to $42.4 million](https://cryptocasinomedia.com/press-releases/new-hampshires-gaming-revenue-up-31-in-june-to-424-million-2026/)
-sportsbook | Jul 09, 2026 • CDC Gaming
-[New Hampshire charitable casino revenue rises 30.2% to $46.9 million in May](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-casino-revenue-rises-302-to-469-million-in-may-2026/)
-sportsbook | Jun 01, 2026 • CDC Gaming
-[New Hampshire charitable casino revenue up 25.7% to $42.3 million in April](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-casino-revenue-up-257-to-423-million-in-april-2026/)
-sportsbook | May 19, 2026 • CDC Gaming
-[New Hampshire charitable gaming revenue reaches $44.9 million in March, up 21.9%, boosted by VLTs](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-gaming-revenue-reaches-449-million-in-march-up-219-bo-2026/)
-crypto casinos | Apr 30, 2026 • CDC Gaming
-[New Hampshire: Granite State plans to build new casino](https://cryptocasinomedia.com/press-releases/new-hampshire-granite-state-plans-to-build-new-casino-2026/)
-crypto casinos | Apr 16, 2026 • Gambling Insider
-[Arizona, New Hampshire Announce New Responsible Gambling Initiatives](https://cryptocasinomedia.com/press-releases/arizona-new-hampshire-announce-new-responsible-gambling-initiatives-2026/)
-sportsbook | Mar 27, 2026 • CDC Gaming
-[New Hampshire charitable gaming revenue grows 64.4% year-over-year in February](https://cryptocasinomedia.com/press-releases/new-hampshire-charitable-gaming-revenue-grows-644-year-over-year-in-february-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-hampshire/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-hampshire/index.md)
 

@@ -36,27 +36,27 @@ Mississippi Gaming Commission (MGC)
 
 ### LATEST MISSISSIPPI PRESS RELEASES
 
-232 matched in MS
+249 matched in MS
+crypto casinos | Nov 24, 2026 • Gaming Intelligence
+[Mississippi casinos win almost $200 million in October](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-almost-200-million-in-october-2026/)
 sportsbook | Nov 19, 2026 • CDC Gaming
 [Mississippi casino revenue slips 0.2% to $198.4 million in October](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-slips-02-to-1984-million-in-october-2026/)
+crypto casinos | Nov 14, 2026 • The Daily Hodl
+[Romance Scammers Use Mississippi Man’s Stolen Photos To Drain About $1,400,000 From Victims](https://cryptocasinomedia.com/press-releases/romance-scammers-use-mississippi-mans-stolen-photos-to-drain-about-1400000-fro-2026/)
+crypto casinos | Oct 19, 2026 • Gaming Intelligence
+[Mississippi casinos see September gaming revenue climb 4%](https://cryptocasinomedia.com/press-releases/mississippi-casinos-see-september-gaming-revenue-climb-4-2026/)
 sportsbook | Oct 16, 2026 • CDC Gaming
 [Mississippi casino revenue rises 4.5% to $195.6 million in September](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-rises-45-to-1956-million-in-september-2026/)
 crypto casinos | Oct 08, 2026 • Focus Gaming News
 [Land deal delayed for possible casino resort in Jackson, Mississippi](https://cryptocasinomedia.com/press-releases/land-deal-delayed-for-possible-casino-resort-in-jackson-mississippi-2026/)
+payments | Sep 30, 2026 • The Daily Hodl
+[Mississippi Credit Union CEO Pleads Guilty After Embezzling Over $69,000,000 From Lender](https://cryptocasinomedia.com/press-releases/mississippi-credit-union-ceo-pleads-guilty-after-embezzling-over-69000000-from-2026/)
+sportsbook | Sep 25, 2026 • Gaming Intelligence
+[Mississippi casinos win $201.4 million in August revenue](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-2014-million-in-august-revenue-2026/)
 sportsbook | Sep 21, 2026 • CDC Gaming
 [Mississippi casino revenue drops 6.5% in August to $201.4 million](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-drops-65-in-august-to-2014-million-2026/)
-sportsbook | Aug 20, 2026 • CDC Gaming
-[Mississippi casino revenue drops 0.9% to $208.7 million in July](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-drops-09-to-2087-million-in-july-2026/)
-sportsbook | Aug 13, 2026 • Focus Gaming News
-[NCAA disciplines two Mississippi State athletes over sports betting](https://cryptocasinomedia.com/press-releases/ncaa-disciplines-two-mississippi-state-athletes-over-sports-betting-2026/)
-sportsbook | Jul 16, 2026 • CDC Gaming
-[Mississippi casino revenue drops 1.5% to $194.6 million in June](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-drops-15-to-1946-million-in-june-2026/)
-regulation | Jun 22, 2026 • Focus Gaming News
-[Ilitch family to buy Atlantic City and Mississippi casinos under new gaming division](https://cryptocasinomedia.com/press-releases/ilitch-family-to-buy-atlantic-city-and-mississippi-casinos-under-new-gaming-di-2026/)
-sportsbook | Jun 21, 2026 • CDC Gaming
-[Mississippi casinos earn $217.9 million in May revenue, down 2.6%](https://cryptocasinomedia.com/press-releases/mississippi-casinos-earn-2179-million-in-may-revenue-down-26-2026/)
-sportsbook | May 22, 2026 • CDC Gaming
-[Mississippi casinos remain stable with $196 million in revenue in April](https://cryptocasinomedia.com/press-releases/mississippi-casinos-remain-stable-with-196-million-in-revenue-in-april-2026/)
+crypto casinos | Aug 21, 2026 • Gaming Intelligence
+[Mississippi casinos win $208 million in revenue for July](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-208-million-in-revenue-for-july-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/mississippi/data.json) · [Markdown](https://cryptocasinomedia.com/local/mississippi/index.md)
 

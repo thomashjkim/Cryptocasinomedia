@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Stake": "242 articles tracked",
-      "BC.Game": "67 articles tracked"
+      "Stake": "264 articles tracked",
+      "BC.Game": "68 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "stake",
-      "mentionCount": 242,
+      "mentionCount": 264,
       "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
     },
     "entityB": {
       "slug": "bc-game",
-      "mentionCount": 67,
+      "mentionCount": 68,
       "hubUrl": "https://cryptocasinomedia.com/companies/bc-game/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=stake&b=bc-game"

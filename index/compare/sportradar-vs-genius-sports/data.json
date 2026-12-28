@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Sportradar": "349 articles tracked",
-      "Genius Sports": "143 articles tracked"
+      "Sportradar": "358 articles tracked",
+      "Genius Sports": "145 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "sportradar",
-      "mentionCount": 349,
+      "mentionCount": 358,
       "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
     },
     "entityB": {
       "slug": "genius-sports",
-      "mentionCount": 143,
+      "mentionCount": 145,
       "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=sportradar&b=genius-sports"

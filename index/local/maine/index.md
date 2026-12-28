@@ -36,27 +36,27 @@ Maine Gambling Control Unit (MGCU)
 
 ### LATEST MAINE PRESS RELEASES
 
-99 matched in ME
+118 matched in ME
 regulation | Nov 24, 2026 • PR Newswire
 [Berman & Simmons Attorneys Secure Record $23.1 Million Medical Malpractice Verdict in Maine](https://cryptocasinomedia.com/press-releases/berman-simmons-attorneys-secure-record-231-million-medical-malpractice-verdict-i-2026/)
+crypto casinos | Nov 18, 2026 • Gaming Intelligence
+[Maine land-based casinos win 4% rise in October gaming revenue](https://cryptocasinomedia.com/press-releases/maine-land-based-casinos-win-4-rise-in-october-gaming-revenue-2026/)
+sportsbook | Nov 17, 2026 • Gaming Intelligence
+[Maine sports betting grows 2% in October](https://cryptocasinomedia.com/press-releases/maine-sports-betting-grows-2-in-october-2026/)
 crypto casinos | Nov 13, 2026 • CDC Gaming
 [Maine casino revenue increases 3.7% to $14.5 million in October](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-increases-37-to-145-million-in-october-2026/)
+crypto casinos | Oct 23, 2026 • Gaming Intelligence
+[Maine land-based gaming revenue nears $130 million in 9M 2026](https://cryptocasinomedia.com/press-releases/maine-land-based-gaming-revenue-nears-130-million-in-9m-2026/)
 crypto casinos | Oct 16, 2026 • CDC Gaming
 [Maine casino revenue rises 7.5% to $15.4 million in September](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-75-to-154-million-in-september-2026/)
+sportsbook | Oct 12, 2026 • Gaming Intelligence
+[Maine sports handle hits $450 million in 9M 2026](https://cryptocasinomedia.com/press-releases/maine-sports-handle-hits-450-million-in-9m-2026/)
 regulation | Oct 08, 2026 • Gambling Insider
 [Maine Gaming Regulator Points to Q1 2027 iGaming Launch](https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/)
+crypto casinos | Oct 01, 2026 • Gaming Intelligence
+[Maine casinos report $16 million in August gaming revenue](https://cryptocasinomedia.com/press-releases/maine-casinos-report-16-million-in-august-gaming-revenue-2026/)
 crypto casinos | Sep 17, 2026 • CDC Gaming
 [Maine casino revenue rises 3.6% to $16 million in August](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-36-to-16-million-in-august-2026/)
-crypto casinos | Aug 18, 2026 • CDC Gaming
-[Maine casino revenue rises 3.5% to $15.6 million in July](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-35-to-156-million-in-july-2026/)
-crypto casinos | Jul 14, 2026 • CDC Gaming
-[Maine casino revenue up 1.1% to $13.8 million in June](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-up-11-to-138-million-in-june-2026/)
-sportsbook | Jun 25, 2026 • Gambling Insider
-[Caesars Lands Deals for Three of Maine’s Four iGaming Skins](https://cryptocasinomedia.com/press-releases/caesars-lands-deals-for-three-of-maines-four-igaming-skins-2026/)
-crypto casinos | Jun 12, 2026 • CDC Gaming
-[Maine casino revenue remains steady in May with $14.9 million](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-remains-steady-in-may-with-149-million-2026/)
-crypto casinos | May 14, 2026 • CDC Gaming
-[Maine casinos generate $14.2 million in revenue for April, down 0.9%](https://cryptocasinomedia.com/press-releases/maine-casinos-generate-142-million-in-revenue-for-april-down-09-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/maine/data.json) · [Markdown](https://cryptocasinomedia.com/local/maine/index.md)
 

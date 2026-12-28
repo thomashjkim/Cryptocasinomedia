@@ -36,11 +36,13 @@ Nebraska Racing and Gaming Commission (NRGC)
 
 ### LATEST NEBRASKA PRESS RELEASES
 
-86 matched in NE
+103 matched in NE
 sportsbook | Dec 20, 2026 • CDC Gaming
 [Nebraska engages in flurry of litigation against prediction market operators](https://cryptocasinomedia.com/press-releases/nebraska-engages-in-flurry-of-litigation-against-prediction-market-operators-2026/)
 sportsbook | Dec 11, 2026 • CDC Gaming
 [Nebraska sues Kalshi over alleged illegal online gambling](https://cryptocasinomedia.com/press-releases/nebraska-sues-kalshi-over-alleged-illegal-online-gambling-2026/)
+sportsbook | Nov 21, 2026 • Sports Handle
+[Kalshi Promo Code HANDLE55: $25 Trade, $55 Bonus for OSU-Nebraska](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-25-trade-55-bonus-for-osu-nebraska-2026/)
 sportsbook | Nov 04, 2026 • Focus Gaming News
 [Nebraska voters reject online sports betting](https://cryptocasinomedia.com/press-releases/nebraska-voters-reject-online-sports-betting-2026/)
 sportsbook | Nov 04, 2026 • Gambling Insider
@@ -51,12 +53,10 @@ sportsbook | Nov 02, 2026 • CDC Gaming
 [Voters in Nebraska, Indiana, and Virginia to decide gaming ballot measures](https://cryptocasinomedia.com/press-releases/voters-in-nebraska-indiana-and-virginia-to-decide-gaming-ballot-measures-2026/)
 sportsbook | Oct 21, 2026 • CDC Gaming
 [Nebraska casino revenue rises 17.9% to $25.9 million in September](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-179-to-259-million-in-september-2026/)
+crypto casinos | Oct 16, 2026 • Gaming Intelligence
+[Nebraska casinos earn 18% increase in September revenue](https://cryptocasinomedia.com/press-releases/nebraska-casinos-earn-18-increase-in-september-revenue-2026/)
 sportsbook | Oct 07, 2026 • CDC Gaming
 [Major gaming operators double down on Nebraska’s online sports betting referendum](https://cryptocasinomedia.com/press-releases/major-gaming-operators-double-down-on-nebraskas-online-sports-betting-referend-2026/)
-sportsbook | Sep 24, 2026 • CDC Gaming
-[Nebraska casino revenue rises 16.5% to $27.5 million in August](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-165-to-275-million-in-august-2026/)
-sportsbook | Aug 28, 2026 • Gambling Insider
-[Nebraska Voters Will Consider Online Sports Betting After Petition Drives Succeed](https://cryptocasinomedia.com/press-releases/nebraska-voters-will-consider-online-sports-betting-after-petition-drives-succ-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/nebraska/data.json) · [Markdown](https://cryptocasinomedia.com/local/nebraska/index.md)
 

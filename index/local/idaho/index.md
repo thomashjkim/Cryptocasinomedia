@@ -36,7 +36,9 @@ Idaho State Lottery Commission / Idaho Attorney General
 
 ### LATEST IDAHO PRESS RELEASES
 
-36 matched in ID
+41 matched in ID
+sportsbook | Sep 03, 2026 • Sports Handle
+[Polymarket Promo Code HANDLE: Get $50 in CFB Bonuses for Idaho vs. Utah (Sept. 3)](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-get-50-in-cfb-bonuses-for-idaho-vs-utah-sept-3-2026/)
 regulation | Sep 03, 2026 • CDC Gaming
 [Idaho: Nautice Pham named chief financial officer of Coeur d’Alene Casino Resort Hotel](https://cryptocasinomedia.com/press-releases/idaho-nautice-pham-named-chief-financial-officer-of-coeur-dalene-casino-resort-2026/)
 regulation | Mar 09, 2026 • CDC Gaming
@@ -55,8 +57,6 @@ sportsbook | Feb 16, 2026 • CDC Gaming
 [Two sportsbooks open in Nevada, and gaming regulators consider prediction market impact on Super Bowl betting](https://cryptocasinomedia.com/press-releases/two-sportsbooks-open-in-nevada-and-gaming-regulators-consider-prediction-marke-2026/)
 sweepstakes | Jun 25, 2025 • CasinoBeats
 [Sweepstakes Casinos Exit Multiple States Amid Crackdowns in CT, LA, MD, NY, and NV](https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-exit-multiple-states-amid-crackdowns-in-ct-la-md-ny-and-nv-2025/)
-sportsbook | Apr 23, 2018 • CDC Gaming
-[Horse racing initiative backers accuse tribe of breaking law](https://cryptocasinomedia.com/press-releases/horse-racing-initiative-backers-accuse-tribe-of-breaking-law-2018/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/idaho/data.json) · [Markdown](https://cryptocasinomedia.com/local/idaho/index.md)
 

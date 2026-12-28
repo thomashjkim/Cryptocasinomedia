@@ -36,7 +36,7 @@ Arizona Department of Gaming (ADG)
 
 ### LATEST ARIZONA PRESS RELEASES
 
-296 matched in AZ
+347 matched in AZ
 crypto casinos | Sep 22, 2026 • Focus Gaming News
 [Arizona tribal casinos contribute $47.6m to state funds in Q1](https://cryptocasinomedia.com/press-releases/arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026/)
 sportsbook | Aug 04, 2026 • Focus Gaming News

@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Bitcoin (BTC)": "10,503 articles tracked",
-      "Solana (SOL)": "847 articles tracked"
+      "Bitcoin (BTC)": "11,340 articles tracked",
+      "Solana (SOL)": "982 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "bitcoin",
-      "mentionCount": 10503,
+      "mentionCount": 11340,
       "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
     },
     "entityB": {
       "slug": "solana",
-      "mentionCount": 847,
+      "mentionCount": 982,
       "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=bitcoin&b=solana"

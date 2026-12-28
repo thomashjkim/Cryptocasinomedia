@@ -36,13 +36,19 @@ New Jersey Division of Gaming Enforcement (DGE) & Casino Control Commission
 
 ### LATEST NEW JERSEY PRESS RELEASES
 
-1,033 matched in NJ
+1,141 matched in NJ
 regulation | Nov 23, 2026 • CDC Gaming
 [Ember Casino partners with New Jersey Devils, Prudential Center](https://cryptocasinomedia.com/press-releases/ember-casino-partners-with-new-jersey-devils-prudential-center-2026/)
 crypto casinos | Nov 23, 2026 • PR Newswire / Industry Newsroom
 [Ember Casino Named Official Partner of the New Jersey Devils and Prudential Center](https://cryptocasinomedia.com/press-releases/ember-casino-named-official-partner-of-the-new-jersey-devils-and-prudential-cent-2026/)
 press releases | Nov 11, 2026 • PR Newswire / CasinoReviews.net
 [Britain Fines Gambling Firms Ten Times More Than New Jersey for Letting Vulnerable Players Bet, Regulatory Study Reveals](https://cryptocasinomedia.com/press-releases/britain-fines-gambling-firms-ten-times-more-than-new-jersey-2026/)
+sportsbook | Aug 27, 2026 • Gaming Intelligence
+[Caesars Sportsbook fined in New Jersey for responsible gambling violations](https://cryptocasinomedia.com/press-releases/caesars-sportsbook-fined-in-new-jersey-for-responsible-gambling-violations-2026/)
+payments | May 20, 2026 • Sports Handle
+[New Jersey Online Casnos Hit $263M in April as Growth Continues](https://cryptocasinomedia.com/press-releases/new-jersey-online-casnos-hit-263m-in-april-as-growth-continues-2026/)
+regulation | May 18, 2026 • Sports Handle
+[New Jersey Casino Revenue Surges Again](https://cryptocasinomedia.com/press-releases/new-jersey-casino-revenue-surges-again-2026/)
 sportsbook | Apr 07, 2026 • CasinoBeats
 [Kalshi Wins Landmark Ruling in New Jersey to Offer Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/kalshi-wins-landmark-ruling-in-new-jersey-to-offer-sports-prediction-markets-2026/)
 sportsbook | Dec 17, 2025 • iGaming Business
@@ -51,12 +57,6 @@ sportsbook | Oct 20, 2025 • iGaming Business
 [New Jersey gambling revenue rises in September despite sports betting dip](https://cryptocasinomedia.com/press-releases/new-jersey-gambling-revenue-rises-in-september-despite-sports-betting-dip-2025/)
 regulation | Sep 17, 2025 • iGaming Business
 [New Jersey smashes iGaming revenue record in August](https://cryptocasinomedia.com/press-releases/new-jersey-smashes-igaming-revenue-record-in-august-2025/)
-sweepstakes | Aug 20, 2025 • CasinoBeats
-[Novig Exits New Jersey Following Sweepstakes Ban](https://cryptocasinomedia.com/press-releases/novig-exits-new-jersey-following-sweepstakes-ban-2025/)
-sweepstakes | Aug 18, 2025 • CasinoBeats
-[New Jersey Reports Record Gaming Revenue in July as Gov. Murphy Signs Off on Sweeps Ban](https://cryptocasinomedia.com/press-releases/new-jersey-reports-record-gaming-revenue-in-july-as-gov-murphy-signs-off-on-sw-2025/)
-regulation | Jun 17, 2025 • iGaming Business
-[New Jersey sets online gambling revenue record in May](https://cryptocasinomedia.com/press-releases/new-jersey-sets-online-gambling-revenue-record-in-may-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-jersey/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-jersey/index.md)
 

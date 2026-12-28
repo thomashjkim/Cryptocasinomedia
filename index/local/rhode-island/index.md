@@ -36,27 +36,27 @@ Rhode Island Lottery & Department of Business Regulation
 
 ### LATEST RHODE ISLAND PRESS RELEASES
 
-131 matched in RI
+154 matched in RI
+crypto casinos | Nov 03, 2026 • Gaming Intelligence
+[Rhode Island gaming revenue climbs to $51.4 million in September](https://cryptocasinomedia.com/press-releases/rhode-island-gaming-revenue-climbs-to-514-million-in-september-2026/)
+sportsbook | Nov 02, 2026 • Gaming Intelligence
+[Rhode Island sports and iGaming wagering climbs 3% in September](https://cryptocasinomedia.com/press-releases/rhode-island-sports-and-igaming-wagering-climbs-3-in-september-2026/)
+crypto casinos | Nov 02, 2026 • Gaming Intelligence
+[Rhode Island Lottery sales decline 15% in September](https://cryptocasinomedia.com/press-releases/rhode-island-lottery-sales-decline-15-in-september-2026/)
 crypto casinos | Oct 30, 2026 • CDC Gaming
 [Rhode Island casino revenue rises 0.3% to $51.4 million in September](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-rises-03-to-514-million-in-september-2026/)
+payments | Oct 14, 2026 • The Daily Hodl
+[Rhode Island Pharmacy Chain CVS To Pay $315,000,000 Over Allegations of Unlawful Opioid Dispensing](https://cryptocasinomedia.com/press-releases/rhode-island-pharmacy-chain-cvs-to-pay-315000000-over-allegations-of-unlawful-2026/)
+crypto casinos | Oct 07, 2026 • Gaming Intelligence
+[Rhode Island casinos post 4% decline in August revenue](https://cryptocasinomedia.com/press-releases/rhode-island-casinos-post-4-decline-in-august-revenue-2026/)
+crypto casinos | Oct 06, 2026 • Gaming Intelligence
+[Rhode Island Lottery reports 3% sales fall in August](https://cryptocasinomedia.com/press-releases/rhode-island-lottery-reports-3-sales-fall-in-august-2026/)
+sportsbook | Oct 05, 2026 • Gaming Intelligence
+[Rhode Island sports and iGaming bets near $175 million in August](https://cryptocasinomedia.com/press-releases/rhode-island-sports-and-igaming-bets-near-175-million-in-august-2026/)
 crypto casinos | Oct 01, 2026 • CDC Gaming
 [Rhode Island casino revenue drops 4% to $55.1 million in August](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-drops-4-to-551-million-in-august-2026/)
-crypto casinos | Sep 01, 2026 • CDC Gaming
-[Rhode Island casino revenue grows 2.7% to $54.6 million in July](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-grows-27-to-546-million-in-july-2026/)
-crypto casinos | Jul 31, 2026 • CDC Gaming
-[Lincoln tops Tiverton in June gaming revenue at Rhode Island’s two casinos](https://cryptocasinomedia.com/press-releases/lincoln-tops-tiverton-in-june-gaming-revenue-at-rhode-islands-two-casinos-2026/)
-crypto casinos | Jun 30, 2026 • CDC Gaming
-[Rhode Island casino revenue hits $57.6 million in May, down 2.4%](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-hits-576-million-in-may-down-24-2026/)
-crypto casinos | Jun 01, 2026 • CDC Gaming
-[Rhode Island casino revenue hits $55 million in April, up 5.5% year-over-year](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-hits-55-million-in-april-up-55-year-over-year-2026/)
-sportsbook | May 22, 2026 • CDC Gaming
-[Rhode Island attorney general sues Kalshi and Polymarket](https://cryptocasinomedia.com/press-releases/rhode-island-attorney-general-sues-kalshi-and-polymarket-2026/)
-sportsbook | May 22, 2026 • Gambling Insider
-[Kalshi Sues Rhode Island Before State Files Lawsuit Against Kalshi and Polymarket](https://cryptocasinomedia.com/press-releases/kalshi-sues-rhode-island-before-state-files-lawsuit-against-kalshi-and-polymar-2026/)
-sportsbook | May 15, 2026 • Gambling Insider
-[Bally’s Selected for Rhode Island’s Second Online Sportsbook License](https://cryptocasinomedia.com/press-releases/ballys-selected-for-rhode-islands-second-online-sportsbook-license-2026/)
-crypto casinos | May 06, 2026 • CDC Gaming
-[Rhode Island casino revenue hits $57.6 million in March, down 2.9%](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-hits-576-million-in-march-down-29-2026/)
+payments | Sep 28, 2026 • The Daily Hodl
+[Rhode Island State Police Arrest Four in Newport Bank Fraud Scheme](https://cryptocasinomedia.com/press-releases/rhode-island-state-police-arrest-four-in-newport-bank-fraud-scheme-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/rhode-island/data.json) · [Markdown](https://cryptocasinomedia.com/local/rhode-island/index.md)
 

@@ -36,7 +36,15 @@ Virginia Lottery
 
 ### LATEST VIRGINIA PRESS RELEASES
 
-486 matched in VA
+568 matched in VA
+regulation | Oct 09, 2026 • Gaming Intelligence
+[Games Global enters West Virginia iGaming market](https://cryptocasinomedia.com/press-releases/games-global-enters-west-virginia-igaming-market-2026/)
+sportsbook | Aug 28, 2026 • Gaming Intelligence
+[BETER enters 10th US state with Virginia approval](https://cryptocasinomedia.com/press-releases/beter-enters-10th-us-state-with-virginia-approval-2026/)
+regulation | Jul 15, 2026 • Sports Handle
+[Virginia Casinos Revenue Hits $92M in June](https://cryptocasinomedia.com/press-releases/virginia-casinos-revenue-hits-92m-in-june-2026/)
+regulation | Jun 29, 2026 • Sports Handle
+[West Virginia Delays Greenbrier Casino License Renewal](https://cryptocasinomedia.com/press-releases/west-virginia-delays-greenbrier-casino-license-renewal-2026/)
 sportsbook | Mar 05, 2026 • Gambling Insider
 [Virginia House and Senate Pass Competing iGaming and Gambling Bills, Sending Them to Conference](https://cryptocasinomedia.com/press-releases/virginia-house-and-senate-pass-competing-igaming-and-gambling-bills-sending-th-2026/)
 regulation | Feb 25, 2026 • Gambling Insider
@@ -49,14 +57,6 @@ sportsbook | Jan 28, 2026 • Gambling Insider
 [Virginia Advances 10% DFS Tax as Lawmakers Move to Rein In Fantasy Sports](https://cryptocasinomedia.com/press-releases/virginia-advances-10-dfs-tax-as-lawmakers-move-to-rein-in-fantasy-sports-2026/)
 regulation | Jan 26, 2026 • Gambling Insider
 [Virginia Gaming Subcommittee Advances Regulatory Bills, Blocks iGaming and Skill Games](https://cryptocasinomedia.com/press-releases/virginia-gaming-subcommittee-advances-regulatory-bills-blocks-igaming-and-skil-2026/)
-sportsbook | Jan 08, 2026 • iGaming Business
-[Virginia eyes online casino legalisation, gambling commission in 2026 session](https://cryptocasinomedia.com/press-releases/virginia-eyes-online-casino-legalisation-gambling-commission-in-2026-session-2026/)
-sportsbook | Jan 05, 2026 • iGaming Business
-[Virginia smashes sports betting revenue record in November](https://cryptocasinomedia.com/press-releases/virginia-smashes-sports-betting-revenue-record-in-november-2026/)
-crypto casinos | Dec 16, 2025 • CDC Gaming
-[Virginia: New casinos boost casino revenue year-over-year in November](https://cryptocasinomedia.com/press-releases/virginia-new-casinos-boost-casino-revenue-year-over-year-in-november-2025/)
-sportsbook | Dec 02, 2025 • iGaming Business
-[Virginia sports betting handle hits record $831.6 million in October](https://cryptocasinomedia.com/press-releases/virginia-sports-betting-handle-hits-record-8316-million-in-october-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/virginia/data.json) · [Markdown](https://cryptocasinomedia.com/local/virginia/index.md)
 

@@ -36,27 +36,27 @@ South Dakota Commission on Gaming (SDCG)
 
 ### LATEST SOUTH DAKOTA PRESS RELEASES
 
-53 matched in SD
+62 matched in SD
+crypto casinos | Oct 30, 2026 • Gaming Intelligence
+[South Dakota reports 11% rise in gambling turnover for September](https://cryptocasinomedia.com/press-releases/south-dakota-reports-11-rise-in-gambling-turnover-for-september-2026/)
 crypto casinos | Oct 28, 2026 • CDC Gaming
 [South Dakota: Deadwood casino revenue surges 11% to $16.9 million in September](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-surges-11-to-169-million-in-september-2026/)
+payments | Oct 23, 2026 • The Daily Hodl
+[South Dakota Woman Accused of Hiding Husband’s Death To Keep Collecting His Social Security Disability Payments](https://cryptocasinomedia.com/press-releases/south-dakota-woman-accused-of-hiding-husbands-death-to-keep-collecting-his-soc-2026/)
+crypto casinos | Oct 02, 2026 • Gaming Intelligence
+[South Dakota gambling turnover hits $175 million in August](https://cryptocasinomedia.com/press-releases/south-dakota-gambling-turnover-hits-175-million-in-august-2026/)
+regulation | Sep 28, 2026 • The Daily Hodl
+[South Dakota Salon Customer Says Worker Processed 15% Tip – Without Permission](https://cryptocasinomedia.com/press-releases/south-dakota-salon-customer-says-worker-processed-15-tip-without-permission-2026/)
 crypto casinos | Sep 28, 2026 • CDC Gaming
 [South Dakota: Deadwood casino revenue rises 8.2% to $17 million in August](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-rises-82-to-17-million-in-august-2026/)
 crypto casinos | Aug 28, 2026 • CDC Gaming
 [South Dakota: Deadwood casino revenue rises 4.7% to $16.7 million in July](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-rises-47-to-167-million-in-july-2026/)
+crypto casinos | Jul 31, 2026 • Gaming Intelligence
+[South Dakota gambling turnover surpasses $150 million in June](https://cryptocasinomedia.com/press-releases/south-dakota-gambling-turnover-surpasses-150-million-in-june-2026/)
 sportsbook | Jul 24, 2026 • CDC Gaming
 [South Dakota: Deadwood casino revenue up 13.6% to $15.2 million in June](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-up-136-to-152-million-in-june-2026/)
 sportsbook | Jun 29, 2026 • CDC Gaming
 [South Dakota: Deadwood casino revenue rises 1.7% to $13.3 million in May](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-rises-17-to-133-million-in-may-2026/)
-sportsbook | May 29, 2026 • CDC Gaming
-[South Dakota: Deadwood casino revenue up 11.9% to $13.8 million in April](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-up-119-to-138-million-in-april-2026/)
-sportsbook | Apr 27, 2026 • CDC Gaming
-[South Dakota: Deadwood casinos make $13.2 million in revenue in March, down 2.6%](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casinos-make-132-million-in-revenue-in-march-down-26-2026/)
-sportsbook | Apr 07, 2026 • CDC Gaming
-[South Dakota: Deadwood casinos hit $12 million in revenue for February, up 14.4% year-over-year](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casinos-hit-12-million-in-revenue-for-february-up-144-ye-2026/)
-crypto casinos | Mar 29, 2026 • CDC Gaming
-[Light & Wonder renews agreements with properties in New York, South Dakota](https://cryptocasinomedia.com/press-releases/light-wonder-renews-agreements-with-properties-in-new-york-south-dakota-2026/)
-sportsbook | Feb 26, 2026 • iGaming Business
-[South Dakota online sports betting rejected in House, but not for good](https://cryptocasinomedia.com/press-releases/south-dakota-online-sports-betting-rejected-in-house-but-not-for-good-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/south-dakota/data.json) · [Markdown](https://cryptocasinomedia.com/local/south-dakota/index.md)
 
