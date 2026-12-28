@@ -30,7 +30,13 @@ Content published under the Sophia Chen byline undergoes multi-point legal sourc
 Gaming RegulationStablecoin RailsAML/KYC ComplianceCuracao GCB LicensingSweepstakes Legalities
 **Editorial Standards:**Sophia Chen is a specialized CryptoCasinoMedia editorial persona designed for consistent coverage of interactive gaming compliance, statutory updates, and digital payment rails. This persona does not constitute formal legal counsel.
 
-### Articles & Coverage (9599)
+### Articles & Coverage (9600)
+
+regulation • Source: CryptoCasinoMedia Newsroom • Dec 28, 2026
+
+#### [ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/)
+
+ACR Poker Pro Chris "Big Huni" Hunichen won the $26,000 High Roller Turbo No-Limit Hold'em at WSOP Paradise on December 16, earning $1,022,524...
 
 regulation • Source: CDC Gaming • Dec 21, 2026
 

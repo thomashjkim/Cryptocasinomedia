@@ -15,6 +15,7 @@ Regulatory compliance, licensing standards, and legal updates in key jurisdictio
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Regulation**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [regulation | Dec 28, 2026• CryptoCasinoMedia Newsroom ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win ACR Poker Pro Chris "Big Huni" Hunichen won the $26,000 High Roller Turbo No-Limit Hold'em at WSOP Paradise on December 16, earning $1,022,524...](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/)
 - [regulation | Dec 21, 2026• CDC Gaming Frank Floor Talk: Is gambling hurting our nation’s defense? What do young men, boredom, video games and addictive behavior have in common? Two things: online gambling and military service. If you need proof that young men believe they have time and money to burn, look no further than “Grand Theft Auto VI.” Rockstar’s l](https://cryptocasinomedia.com/press-releases/frank-floor-talk-is-gambling-hurting-our-nations-defense-2026/)
 - [regulation | Dec 21, 2026• CryptoPotato Anthropic to Block Claude From AI Pretraining as Musk and Hugging Face CEO Push Back Anthropic will block its next Opus model from helping with large language model (LLM) pretraining, drawing immediate fire from some of the biggest names in the industry.](https://cryptocasinomedia.com/press-releases/anthropic-to-block-claude-from-ai-pretraining-as-musk-and-hugging-face-ceo-pus-2026/)
 - [regulation | Dec 20, 2026• CDC Gaming US soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster A US soldier accused of using his knowledge of secret plans to capture then-Venezuelan President Nicolas Maduro to win more than $400,000 on Polymarket was convicted of wire ​fraud on Friday but acquitted of four other charges at his insider trading trial. A j](https://cryptocasinomedia.com/press-releases/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026/)
@@ -35,8 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Regulation**. This archi
 - [regulation | Dec 09, 2026• CryptoPotato Polymarket’s $1B Funding Round Stalls as Investors Weigh Kalshi and Political Risk: FT Polymarket’s $1 billion funding round has stalled as investors weigh competition from Kalshi and a political backlash, the Financial Times (FT) reported on Wednesday.](https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/)
 - [regulation | Dec 08, 2026• CDC Gaming NYC Council proposes risk warnings for prediction markets advertising ahead of hearing The New York City Council wants to tighten how prediction markets operate and study their harms. Ahead of a scheduled prediction markets-focused hearing on Monday, December 14, councilmembers proposed three bills on Monday, December 7. “Prediction market compa](https://cryptocasinomedia.com/press-releases/nyc-council-proposes-risk-warnings-for-prediction-markets-advertising-ahead-of-2026/)
 - [regulation | Dec 06, 2026• CDC Gaming Federal judge denies CFTC’s request for temporary restraining order blocking Utah’s crackdown A federal judge has rejected the Commodity Futures Trading Commission’s (CFTC) request for a temporary restraining order blocking Utah from enforcing its prohibition against gambling. In a 32-page ruling issued Friday, U.S. District Court Judge Robert Shelby c](https://cryptocasinomedia.com/press-releases/federal-judge-denies-cftcs-request-for-temporary-restraining-order-blocking-ut-2026/)
-- [regulation | Dec 05, 2026• CDC Gaming Louisiana’s prediction market case heads toward 2027 hearing A federal judge is aiming to hear Louisiana’s prediction market dispute in January or February, with arguments over where the state’s lawsuit belongs set to run through mid-January. Kalshi remained unavailable to traders in Louisiana this week, following a Nov](https://cryptocasinomedia.com/press-releases/louisianas-prediction-market-case-heads-toward-2027-hearing-2026/)
-Showing page 1 of 453 (**9061**releases)
+Showing page 1 of 454 (**9062**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+regulation | Dec 28, 2026• CryptoCasinoMedia Newsroom
+
+#### [ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/)
+
+02
 regulation | Dec 21, 2026• CDC Gaming
 
 #### [Frank Floor Talk: Is gambling hurting our nation’s defense?](https://cryptocasinomedia.com/press-releases/frank-floor-talk-is-gambling-hurting-our-nations-defense-2026/)
 
-02
+03
 regulation | Dec 21, 2026• CryptoPotato
 
 #### [Anthropic to Block Claude From AI Pretraining as Musk and Hugging Face CEO Push Back](https://cryptocasinomedia.com/press-releases/anthropic-to-block-claude-from-ai-pretraining-as-musk-and-hugging-face-ceo-pus-2026/)
 
-03
+04
 regulation | Dec 20, 2026• CDC Gaming
 
 #### [US soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster](https://cryptocasinomedia.com/press-releases/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026/)
 
-04
+05
 regulation | Dec 20, 2026• CryptoPotato
 
 #### [Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz](https://cryptocasinomedia.com/press-releases/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-2026/)
-
-05
-regulation | Dec 17, 2026• CDC Gaming
-
-#### [OPINION: Prediction markets are knocking on the free-speech door](https://cryptocasinomedia.com/press-releases/opinion-prediction-markets-are-knocking-on-the-free-speech-door-2026/)
