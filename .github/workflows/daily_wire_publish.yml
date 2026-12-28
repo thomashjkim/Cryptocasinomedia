@@ -54,6 +54,12 @@ jobs:
           python3 scripts/sync_all_counts.py
           python3 scripts/ci_health_check.py
 
+      - name: Post Daily Briefing to Moltbook (if MOLTBOOK_API_KEY configured)
+        env:
+          MOLTBOOK_API_KEY: ${{ secrets.MOLTBOOK_API_KEY }}
+        run: |
+          python3 scripts/post_moltbook.py --submolt general || true
+
       - name: Commit & Push to Main
         run: |
           git config --global user.name "TK"
