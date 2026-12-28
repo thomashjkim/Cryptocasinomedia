@@ -3,7 +3,7 @@
   "title": "CryptoCasinoMedia — B2B Crypto Casino & iGaming Wire",
   "home_page_url": "https://cryptocasinomedia.com/",
   "feed_url": "https://cryptocasinomedia.com/feed.json",
-  "description": "Machine-readable JSON Feed 1.1 of the latest B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory intelligence (68,318 total indexed articles).",
+  "description": "Machine-readable JSON Feed 1.1 of the latest B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory intelligence (68,320 total indexed articles).",
   "language": "en-US",
   "authors": [
     {
@@ -12,6 +12,35 @@
     }
   ],
   "items": [
+    {
+      "id": "pr-357-what-does-one-bonus-round-buy-checklist-comparing-html5-slot",
+      "url": "https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/",
+      "title": "What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes",
+      "summary": "A practical four-part checklist from Giro Games Studio for separating mathematics, server-side game logic, art/sound, and browser integration when comparing bespoke HTML5 slot development quotes.",
+      "content_text": "Two studios quote the same feature. Both proposals say “ten free spins with a retrigger.” One includes a working browser demo with scripted outcomes. The other includes server-side game logic, a connector for one platform and a test for interrupted play. Both can show the same animation in a sales call. The difference becomes visible when someone closes the tab.\n\nBefore asking for a price, give every bidder the same small test case. Suppose a player earns ten free spins. The third spin awards five more. The server records the result, but the connection drops before the animation finishes. When the game reopens, what should the player see?\n\nIn this example, twelve spins remain. A studio should be able to explain where that number comes from, how the game recovers it and what evidence the buyer will receive. Use the same example to separate four parts of the quote.\n\n1. Mathematics\n\nAsk for the rule that triggers the extra spins, any cap on retriggers and the order in which the rules apply. Specify whether the handover includes a readable paytable, the underlying model and a simulation report. A target return percentage alone tells the team very little about how to implement this particular event.\n\n2. Game logic\n\nName the component that owns the round state. Ask for a test record showing the remaining spins before and after the interruption. The development team should also show what happens when the same result arrives twice. A repeated message must not award another five spins. If the buyer already supplies the game server, identify who writes and tests that part.\n\n3. Art and sound\n\nList the moments that need assets. The original award, the retrigger and the return to an unfinished round may each need different treatment. In our example the game might replay the award animation or show a short summary. Agree on one approach before the artists quote it. Specify which editable files, exports and sound licences come with the job.\n\n4. Browser implementation and integration\n\nName the target platform, test environment and supported devices. Ask the bidder to distinguish a local demo from a build connected to the buyer’s test server. A useful acceptance test is to interrupt the third spin on a named phone, reopen the game and compare the visible counter with the recorded result.\n\nFor each of those four lines, ask the studio to fill in five fields — deliverable, owner, acceptance test, exclusions and price. Put independent testing, certification work and post-launch fixes on separate lines where applicable. When one bid omits a line, mark it “unpriced” until the vendor confirms who supplies it. That single change makes a comparison much easier to defend.\n\n“Ask both studios to show the same interrupted round. The moment the browser closes, you can see which parts of the proposal belong to the artist, which belong to the game server and which still have no owner.” — Alex Freeman, Head of Public Relations, Giro Games Studio.\n\nBackground & Technical References\n\nFor a line-by-line production budget breakdown, see Giro Games Studio’s 2026 cost guide: https://girogames.com/blog/casino-game-development-cost-2026/. For technical guidance on verifying whether an interrupted round has been recorded, see: https://girogames.com/blog/unity-slot-round-recovery/. Cover illustration credited to Giro Games Studio.",
+      "date_published": "2026-12-28T14:20:00Z",
+      "tags": [
+        "crypto-casinos",
+        "iGaming",
+        "HTML5 Slots",
+        "Game Development",
+        "B2B Studios",
+        "Giro Games Studio",
+        "RNG & Round Recovery"
+      ],
+      "authors": [
+        {
+          "name": "Giro Games Studio"
+        }
+      ],
+      "_ccm": {
+        "json_url": "https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/data.json",
+        "markdown_url": "https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/index.md",
+        "category": "crypto-casinos",
+        "region": "Global"
+      },
+      "image": "https://cryptocasinomedia.com/images/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026.jpg"
+    },
     {
       "id": "pr-356-formula-spin-brings-growing-game-portfolio-promotional-tools",
       "url": "https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/",
@@ -40,6 +69,32 @@
         "region": "Global"
       },
       "image": "https://cryptocasinomedia.com/images/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027.jpg"
+    },
+    {
+      "id": "pr-358-acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026",
+      "url": "https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/",
+      "title": "ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win",
+      "summary": "ACR Poker Pro Chris &quot;Big Huni&quot; Hunichen won the $26,000 High Roller Turbo No-Limit Hold'em at WSOP Paradise on December 16, earning $1,022,524...",
+      "content_text": "In a new interview, he explains how he rallied from about 13 big blinds to win $1,022,524 at WSOP Paradise.\n\nSAN JOSÉ, Costa Rica, Dec. 28, 2026 /PRNewswire/ -- ACR Poker&nbsp;Pro Chris \"Big Huni\" Hunichen won the $26,000 High Roller Turbo No-Limit Hold'em at WSOP Paradise on December 16, earning $1,022,524 and his second World Series of Poker bracelet. In a new interview with ACR Poker, Hunichen explains how he came back to win at Baha Mar in Nassau.\n\nHunichen reached the final table with about 13 big blinds after holding roughly twice as many chips as his nearest rival at dinner. With four players left, he doubled into the lead when his king-jack suited beat Andy Dinh's ace-ten after a jack came on the flop. Hunichen defeated Rodrigo Selouan heads-up in the 172-entry event.\n\n\"You can't control the runouts, but you can control your decision-making,\" Hunichen said.\n\nHunichen credited three ACR Poker tournament wins in three days with giving him confidence heading into the Bahamas. Playing as 2rich2care, he earned nearly $432,000 across those events. His results included both the Hold'em and Pot-Limit Omaha editions of Mini Phil's Thrill on November 22 and a $365,224 win in the $2,650 Online Super Series Main Event two days later.\n\nHunichen won his first bracelet in the $100,000 High Roller in Las Vegas in 2024. He said the Paradise victory also earned him a $50,000 Paradise Parlay bonus after he qualified by reaching a WSOP bracelet-event final table earlier in 2026.",
+      "date_published": "2026-12-28T14:00:00Z",
+      "tags": [
+        "regulation",
+        "Regulation",
+        "iGaming",
+        "Market Intelligence"
+      ],
+      "authors": [
+        {
+          "name": "CryptoCasinoMedia Newsroom"
+        }
+      ],
+      "_ccm": {
+        "json_url": "https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/data.json",
+        "markdown_url": "https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/index.md",
+        "category": "regulation",
+        "region": "Global"
+      },
+      "image": "https://cryptocasinomedia.com/images/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026.jpg"
     },
     {
       "id": "pr-355-jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026",
@@ -2661,60 +2716,6 @@
         "region": "Global"
       },
       "image": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-disclosure-silent-horn.webp"
-    },
-    {
-      "id": "igw1y-changpeng-zhao-sold-2b-o",
-      "url": "https://cryptocasinomedia.com/press-releases/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-s-2026/",
-      "title": "Changpeng Zhao Sold $2B of Trump’s USD1 for Bitcoin and Other Assets Before $3B Slide",
-      "summary": "Binance founder Changpeng Zhao (CZ) offloaded the $2 billion in USD1 stablecoin he received from MGX before the token’s recent slide.",
-      "content_text": "Binance founder Changpeng Zhao (CZ) offloaded the $2 billion in USD1 stablecoin he received from MGX before the token’s recent slide.\n\nZhao’s spokesperson told Bloomberg he used the USD1 to invest in Bitcoin (BTC) and other assets. The tokens reached him last year through MGX’s investment in Binance, according to the report. World Liberty Financial co-founder Zach Witkoff had announced in May 2025 that the deal would settle in USD1.\n\nSimilarly, Zhao posted on X on December 7 that he had bought BTC on a near-daily basis over the previous month or so, with no selling and no leverage. Those weeks included an early-December dip that took Bitcoin to about $41,000, its lowest in nearly three years.\n\n“Ran out of stablecoins now, which is my usual state.”\n\nUSD1’s market value peaked at $5.4 billion on February 12, according to CoinGecko. It stood at about $2 billion on Thursday, down about a third in a month, close to the level USD1 reached shortly after the MGX deal. For comparison, Circle’s USDC supply barely moved over the same month, Bloomberg added.\n\nThe token traded as low as about 94 cents on Binance on November 28. Its issuer, BitGo, did not delay or miss any redemptions during that dip, CEO Mike Belshe wrote on X.",
-      "date_published": "2026-12-17T18:18:01Z",
-      "tags": [
-        "payments",
-        "Stablecoins",
-        "Payment Rails",
-        "Compliance",
-        "Payments"
-      ],
-      "authors": [
-        {
-          "name": "CryptoPotato"
-        }
-      ],
-      "_ccm": {
-        "json_url": "https://cryptocasinomedia.com/press-releases/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-s-2026/data.json",
-        "markdown_url": "https://cryptocasinomedia.com/press-releases/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-s-2026/index.md",
-        "category": "payments",
-        "region": "Global"
-      },
-      "image": "https://cryptopotato.com/wp-content/uploads/2025/11/Trump_CZ.jpg"
-    },
-    {
-      "id": "igw1y-eu-threatens-court-actio",
-      "url": "https://cryptocasinomedia.com/press-releases/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026/",
-      "title": "EU threatens court action against Poland and Romania over unfinished crypto rules",
-      "summary": "The EU gave both governments two months to respond. For customers, the route starts with the company holding their Bitcoin.",
-      "content_text": "The European Union has given Poland and Romania two months to address gaps in implementing its landmark crypto regulations.\n\nThe European Commission said on Dec. 16 that it had issued formal warnings to both countries over outstanding obligations under the Markets in Crypto-Assets Regulation, known as MiCA.\n\nFailure to address the shortcomings within the stipulated period could result in the Commission referring both countries to the European Court of Justice.\n\nThe enforcement action highlights the challenges facing the EU's ambition to establish a unified cryptocurrency market, where companies can operate across national borders under common regulatory standards while investors receive consistent protections.\n\nAccording to the Commission, Poland and Romania missed a December 2024 deadline to incorporate MiCA-related amendments to the EU's Capital Requirements Directive into national legislation.\n\nBoth countries also failed to complete the implementation of administrative penalties for regulatory violations by June 30, 2025.",
-      "date_published": "2026-12-17T17:50:20Z",
-      "tags": [
-        "payments",
-        "Stablecoins",
-        "Payment Rails",
-        "Compliance",
-        "Payments"
-      ],
-      "authors": [
-        {
-          "name": "CryptoSlate"
-        }
-      ],
-      "_ccm": {
-        "json_url": "https://cryptocasinomedia.com/press-releases/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026/data.json",
-        "markdown_url": "https://cryptocasinomedia.com/press-releases/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026/index.md",
-        "category": "payments",
-        "region": "Global"
-      },
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/mica-enforcement-deadline.webp"
     }
   ]
 }
