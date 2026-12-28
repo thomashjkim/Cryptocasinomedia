@@ -7,8 +7,6 @@
 
 > Understanding the $4B US sweepstakes model, Gold Coins/Sweeps Coins mechanics, and state-by-state legality.
 
-[Home](https://cryptocasinomedia.com/) /[Guides](https://cryptocasinomedia.com/guides/) /Sweepstakes Casinos: Market Size & Legal Framework
-
 ## Sweepstakes Casinos: Market Size & Legal Framework 2026
 
 ### The Sweepstakes Model Explained

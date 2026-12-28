@@ -7,8 +7,6 @@
 
 > A comprehensive B2B guide covering Curacao LOK, EU MiCA impact, and emerging LatAm regulatory frameworks.
 
-[Home](https://cryptocasinomedia.com/) /[Guides](https://cryptocasinomedia.com/guides/) /The 2026 Crypto Casino Regulatory Guide
-
 ## The 2026 Crypto Casino Regulatory Guide
 
 ### Executive Summary

@@ -119,25 +119,26 @@
     </script>
 </head>
 <body class="min-h-screen bg-white text-gray-900 font-sans flex flex-col selection:bg-blue-100 selection:text-blue-900">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Static forms definition -->
-    <form name="contact" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+    <!-- Static forms definition (netlify/slapform schema only, hidden from AT) -->
+    <form name="contact" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden aria-hidden="true">
         <input type="hidden" name="form-name" value="contact">
-        <input name="name">
-        <input name="email">
-        <input name="subject">
-        <textarea name="message"></textarea>
+        <input name="name" tabindex="-1" aria-hidden="true">
+        <input name="email" tabindex="-1" aria-hidden="true">
+        <input name="subject" tabindex="-1" aria-hidden="true">
+        <textarea name="message" tabindex="-1" aria-hidden="true"></textarea>
     </form>
-    <form name="press-release" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+    <form name="press-release" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden aria-hidden="true">
         <input type="hidden" name="form-name" value="press-release">
-        <input name="company">
-        <input name="contact-name">
-        <input name="email">
-        <input name="distribution-date">
-        <input name="headline">
-        <select name="category"></select>
-        <textarea name="body"></textarea>
-        <input name="image-url">
+        <input name="company" tabindex="-1" aria-hidden="true">
+        <input name="contact-name" tabindex="-1" aria-hidden="true">
+        <input name="email" tabindex="-1" aria-hidden="true">
+        <input name="distribution-date" tabindex="-1" aria-hidden="true">
+        <input name="headline" tabindex="-1" aria-hidden="true">
+        <select name="category" tabindex="-1" aria-hidden="true"></select>
+        <textarea name="body" tabindex="-1" aria-hidden="true"></textarea>
+        <input name="image-url" tabindex="-1" aria-hidden="true">
     </form>
 
     <!-- 상단 유틸리티 바 -->
@@ -171,7 +172,7 @@
                 </div>
             
                         </a>
-                        <nav class="hidden lg:flex items-center gap-6 xl:gap-8">
+                        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6 xl:gap-8">
                             
                 <a href="/press-releases/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-blue-700 border-b-2 border-blue-700">
                     Press Releases
@@ -204,8 +205,8 @@
                         </nav>
                         <div class="hidden lg:flex items-center relative">
                             <div class="flex items-center border border-gray-200 rounded-sm px-2.5 py-1 bg-gray-50 focus-within:bg-white focus-within:border-gray-400 transition-colors">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-400 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
-                                <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-400 font-medium">
+                                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-500 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                                <input id="search-input" type="text" aria-label="Search news" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-500 font-medium">
                             </div>
                             <!-- Live Search Results -->
                             <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
@@ -257,7 +258,7 @@
     <!-- 콘텍스트 L2 서브 네비게이션 -->
     <div id="context-sub-nav" class="bg-white border-b border-gray-200 overflow-x-auto no-scrollbar">
                 <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
-                    <nav class="flex space-x-6 py-2">
+                    <nav aria-label="Section navigation" class="flex space-x-6 py-2">
                         
                     <a href="/press-releases/" class="text-xs uppercase tracking-wider whitespace-nowrap py-2 transition-colors text-gray-500 hover:text-gray-900">
                         All
@@ -398,7 +399,7 @@
         
                                         
                                     <div class="mt-4 pt-3 border-t border-gray-200">
-                                        <h3 class="text-xs font-semibold uppercase tracking-wider text-gray-700 mb-2">Primary Reference & Verification Sources:</h3>
+                                        <h2 class="text-xs font-semibold uppercase tracking-wider text-gray-700 mb-2">Primary Reference & Verification Sources:</h2>
                                         <ul class="list-disc pl-5 space-y-1">
                                             <li class="text-xs text-blue-700 hover:underline"><a href="https://www.prnewswire.com/news-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-301984210.html" target="_blank" rel="noopener nofollow">PR Newswire / Soft2Bet Corporate Newsroom Official Reference / Portal</a></li>
                                         </ul>
@@ -410,15 +411,15 @@
                                 
                                 
                                 <section id="article-faq" class="my-10 border-t border-gray-200 pt-8 font-sans">
-                                    <h3 class="text-lg font-bold text-gray-900 mb-6">Frequently Asked Questions</h3>
+                                    <h2 class="text-lg font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
                                     <div class="space-y-6">
                                         
                                 <div class="border-b border-gray-100 pb-4">
-                                    <h4 class="text-sm font-semibold text-gray-900 mb-1">What technical advantages do high-throughput Layer-1 and Layer-2 blockchains provide for on-chain wagering?</h4>
+                                    <h3 class="text-sm font-semibold text-gray-900 mb-1">What technical advantages do high-throughput Layer-1 and Layer-2 blockchains provide for on-chain wagering?</h3>
                                     <p class="text-sm text-gray-600 leading-relaxed">Soft2Bet announced the full deployment of its proprietary Layer-2 stablecoin payment gateway across its tier-one crypto casino network, addressing historical friction points of high on-chain gas fees and slow settlement times during peak traffic events.</p>
                                 </div>
                                 <div class="border-b border-gray-100 pb-4">
-                                    <h4 class="text-sm font-semibold text-gray-900 mb-1">What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?</h4>
+                                    <h3 class="text-sm font-semibold text-gray-900 mb-1">What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?</h3>
                                     <p class="text-sm text-gray-600 leading-relaxed">According to internal operational metrics released by Soft2Bet, average deposit finality has dropped to 0.4 seconds, while player withdrawal processing costs have decreased by over 94 percent compared to legacy ERC-20 token transfers.</p>
                                 </div>
                                     </div>
@@ -489,29 +490,29 @@
                                         <div>
                                             <span class="block text-gray-500 text-[11px] uppercase tracking-wider mb-2">Topics</span>
                                             <div class="flex flex-wrap gap-2">
-                                                <a href="/guides/regulation-2026/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> Regulation 2026</a><a href="/guides/sweepstakes-market/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> Sweepstakes</a><a href="/guides/gamblefi-telegram/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> GambleFi</a>
+                                                <a href="/guides/regulation-2026/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Regulation 2026</a><a href="/guides/sweepstakes-market/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Sweepstakes</a><a href="/guides/gamblefi-telegram/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> GambleFi</a>
                 <a href="/topic/layer-2-scaling/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors">
-                    <i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> Layer-2 Scaling
+                    <i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Layer-2 Scaling
                 </a>
             
                 <a href="/topic/stablecoin-cashier/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors">
-                    <i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> Stablecoin Cashier
+                    <i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Stablecoin Cashier
                 </a>
             
                 <a href="/topic/cross-border-payments/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors">
-                    <i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> Cross-Border Payments
+                    <i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Cross-Border Payments
                 </a>
             
                 <a href="/topic/gas-optimization/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors">
-                    <i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> Gas Optimization
+                    <i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Gas Optimization
                 </a>
             
                 <a href="/topic/instant-payouts/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors">
-                    <i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> Instant Payouts
+                    <i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Instant Payouts
                 </a>
             
                 <a href="/topic/b2b-gaming-infrastructure/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors">
-                    <i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> B2B Gaming Infrastructure
+                    <i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> B2B Gaming Infrastructure
                 </a>
             
                                             </div>
@@ -614,8 +615,8 @@
                             </p>
                         </div>
                         <div>
-                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h4>
-                            <ul class="space-y-2 text-sm text-gray-400">
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-200">Sections</h2>
+                            <ul class="space-y-2 text-sm text-gray-300">
                                 <li><a href="/press-releases/" class="hover:text-white transition-colors">Press Releases</a></li>
                                 <li><a href="/regulation/" class="hover:text-white transition-colors">Regulation & Compliance</a></li>
                                 <li><a href="/payments/" class="hover:text-white transition-colors">Payments & Tech</a></li>
@@ -628,8 +629,8 @@
                             </ul>
                         </div>
                         <div>
-                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h4>
-                            <ul class="space-y-2 text-sm text-gray-400">
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-200">Corporate</h2>
+                            <ul class="space-y-2 text-sm text-gray-300">
                                 <li><a href="/about/" class="hover:text-white transition-colors">About Us</a></li>
                                 <li><a href="/editorial-standards/" class="hover:text-white transition-colors">Editorial Standards</a></li>
                                 <li><a href="/advertise/" class="hover:text-white transition-colors">Advertise</a></li>

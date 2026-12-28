@@ -345,13 +345,13 @@ def renderHeader(currentPath):
                         <a href="/" class="flex-shrink-0 flex items-center">
                             {getLogoHTML()}
                         </a>
-                        <nav class="hidden lg:flex items-center gap-6 xl:gap-8">
+                        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6 xl:gap-8">
                             {desktopNav}
                         </nav>
                         <div class="hidden lg:flex items-center relative">
                             <div class="flex items-center border border-gray-200 rounded-sm px-2.5 py-1 bg-gray-50 focus-within:bg-white focus-within:border-gray-400 transition-colors">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-400 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
-                                <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-400 font-medium">
+                                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-500 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                                <input id="search-input" type="text" aria-label="Search news" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-500 font-medium">
                             </div>
                             <!-- Live Search Results -->
                             <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
@@ -395,7 +395,7 @@ def renderSubNav(currentPath):
 
     return f"""
                 <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
-                    <nav class="flex space-x-6 py-2">
+                    <nav aria-label="Section navigation" class="flex space-x-6 py-2">
                         {items}
                     </nav>
                 </div>
@@ -414,8 +414,8 @@ def renderFooter():
                             </p>
                         </div>
                         <div>
-                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h4>
-                            <ul class="space-y-2 text-sm text-gray-400">
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-200">Sections</h2>
+                            <ul class="space-y-2 text-sm text-gray-300">
                                 <li><a href="/press-releases" class="hover:text-white transition-colors">Press Releases</a></li>
                                 <li><a href="/regulation" class="hover:text-white transition-colors">Regulation & Compliance</a></li>
                                 <li><a href="/payments" class="hover:text-white transition-colors">Payments & Tech</a></li>
@@ -428,8 +428,8 @@ def renderFooter():
                             </ul>
                         </div>
                         <div>
-                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h4>
-                            <ul class="space-y-2 text-sm text-gray-400">
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-200">Corporate</h2>
+                            <ul class="space-y-2 text-sm text-gray-300">
                                 <li><a href="/about" class="hover:text-white transition-colors">About Us</a></li>
                                 <li><a href="/editorial-standards" class="hover:text-white transition-colors">Editorial Standards</a></li>
                                 <li><a href="/advertise" class="hover:text-white transition-colors">Advertise</a></li>
@@ -1156,13 +1156,13 @@ def renderArticlePage(slug):
     for faq in faqs:
         faq_items_html += f"""
                                 <div class="border-b border-gray-100 pb-4">
-                                    <h4 class="text-sm font-semibold text-gray-900 mb-1">{faq['question']}</h4>
+                                    <h3 class="text-sm font-semibold text-gray-900 mb-1">{faq['question']}</h3>
                                     <p class="text-sm text-gray-600 leading-relaxed">{faq['answer']}</p>
                                 </div>"""
     
     faq_section_html = f"""
                                 <section id="article-faq" class="my-10 border-t border-gray-200 pt-8 font-sans">
-                                    <h3 class="text-lg font-bold text-gray-900 mb-6">Frequently Asked Questions</h3>
+                                    <h2 class="text-lg font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
                                     <div class="space-y-6">
                                         {faq_items_html}
                                     </div>
@@ -1210,7 +1210,7 @@ def renderArticlePage(slug):
         links_list = "".join([f'<li class="text-xs text-blue-700 hover:underline"><a href="{url}" target="_blank" rel="noopener nofollow">{name} Official Reference / Portal</a></li>' for name, url in matched_sources])
         source_links_html = f"""
                                     <div class="mt-4 pt-3 border-t border-gray-200">
-                                        <h3 class="text-xs font-semibold uppercase tracking-wider text-gray-700 mb-2">Primary Reference & Verification Sources:</h3>
+                                        <h2 class="text-xs font-semibold uppercase tracking-wider text-gray-700 mb-2">Primary Reference & Verification Sources:</h2>
                                         <ul class="list-disc pl-5 space-y-1">
                                             {links_list}
                                         </ul>
@@ -1268,10 +1268,10 @@ def renderArticlePage(slug):
                 </div>
             """ for rel in relatedArticles])
 
-    promoted_aside_html = """<a href="/guides/regulation-2026" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> Regulation 2026</a><a href="/guides/sweepstakes-market" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> Sweepstakes</a><a href="/guides/gamblefi-telegram" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> GambleFi</a>"""
+    promoted_aside_html = """<a href="/guides/regulation-2026" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Regulation 2026</a><a href="/guides/sweepstakes-market" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Sweepstakes</a><a href="/guides/gamblefi-telegram" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> GambleFi</a>"""
     topicsHtml = promoted_aside_html + "".join([f"""
                 <a href="/topic/{topic.lower().replace(' ', '-')}/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors">
-                    <i data-lucide="tag" class="w-[10px] h-[10px] mr-1"></i> {topic}
+                    <i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> {topic}
                 </a>
             """ for topic in article['topics']])
 
@@ -1559,7 +1559,7 @@ def renderIndustryPage(industry):
     relatedHtml = "".join([f'<a href="{r["path"]}" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200 transition-colors">{r["label"]}</a>' for r in d['related']])
     latestCoverageHtml = "".join([f'<a href="/press-releases/{a["slug"]}" class="block border-b border-gray-100 pb-3 hover:text-blue-700"><span class="text-xs text-gray-400 uppercase tracking-wider">{a["primaryCategory"]}</span><h4 class="text-sm font-medium text-gray-900 hover:text-blue-700 mt-0.5">{a["title"]}</h4></a>' for a in articles_sorted[:5]])
 
-    return f"""<div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in"><div class="flex flex-col lg:flex-row gap-12"><div class="lg:w-[65%]"><nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><span>Industry</span><span class="mx-2">/</span><span class="text-gray-900 font-medium">{d['title']}</span></nav><h1 class="text-4xl font-semibold tracking-tight text-gray-900 mb-4">{d['title']}</h1><p class="text-lg text-gray-600 leading-relaxed mb-8">{d['description']}</p><section class="mb-10"><h2 class="text-xl font-semibold text-gray-900 mb-4">Key Concepts</h2><div class="grid grid-cols-1 sm:grid-cols-2 gap-3">{conceptsHtml}</div></section><section class="mb-10"><h2 class="text-xl font-semibold text-gray-900 mb-4">Related Sections</h2><div class="flex flex-wrap gap-2">{relatedHtml}</div></section><section><h2 class="text-xl font-semibold text-gray-900 mb-4">Latest Coverage</h2><div class="space-y-4">{latestCoverageHtml}</div></section></div><aside class="lg:w-[35%]"><div class="sticky top-24"><div class="bg-white border border-gray-200 p-6"><h3 class="text-xs uppercase tracking-widest font-semibold text-gray-900 mb-4">Industry Facts</h3><div>{factsHtml}</div></div></div></aside></div></div>"""
+    return f"""<div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in"><div class="flex flex-col lg:flex-row gap-12"><div class="lg:w-[65%]"><nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-6"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2" aria-hidden="true">/</span><span>Industry</span><span class="mx-2">/</span><span class="text-gray-900 font-medium">{d['title']}</span></nav><h1 class="text-4xl font-semibold tracking-tight text-gray-900 mb-4">{d['title']}</h1><p class="text-lg text-gray-600 leading-relaxed mb-8">{d['description']}</p><section class="mb-10"><h2 class="text-xl font-semibold text-gray-900 mb-4">Key Concepts</h2><div class="grid grid-cols-1 sm:grid-cols-2 gap-3">{conceptsHtml}</div></section><section class="mb-10"><h2 class="text-xl font-semibold text-gray-900 mb-4">Related Sections</h2><div class="flex flex-wrap gap-2">{relatedHtml}</div></section><section><h2 class="text-xl font-semibold text-gray-900 mb-4">Latest Coverage</h2><div class="space-y-4">{latestCoverageHtml}</div></section></div><aside class="lg:w-[35%]"><div class="sticky top-24"><div class="bg-white border border-gray-200 p-6"><h3 class="text-xs uppercase tracking-widest font-semibold text-gray-900 mb-4">Industry Facts</h3><div>{factsHtml}</div></div></div></aside></div></div>"""
 
 def renderKnowledgePage(type):
     pages = {
@@ -1633,10 +1633,10 @@ def renderKnowledgePage(type):
     }
     p = pages[type] if type in pages else pages['how']
     sectionsHtml = "".join([f'<section class="mb-8"><h2 class="text-xl font-semibold text-gray-900 mb-3">{s["heading"]}</h2><p class="text-gray-700 leading-relaxed">{s["body"]}</p></section>' for s in p['sections']])
-    return f"""<div class="max-w-[900px] mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in"><nav class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-8"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2">/</span><a href="/guides" class="hover:text-gray-900">Guides</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">{p['title']}</span></nav><h1 class="text-4xl font-semibold tracking-tight text-gray-900 mb-6">{p['h1']}</h1><div class="mt-8">{sectionsHtml}</div><div class="mt-10 pt-8 border-t border-gray-200"><h3 class="text-sm font-semibold uppercase tracking-wider text-gray-900 mb-3">Related Knowledge</h3><div class="flex flex-wrap gap-2"><a href="/how-crypto-casino-news-works" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">How Distribution Works</a><a href="/aeo-best-practices" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">AEO Best Practices</a><a href="/press-release-seo" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">Press Release SEO</a><a href="/industry/crypto" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">Crypto Industry</a><a href="/industry/igaming" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">iGaming Industry</a></div></div></div>"""
+    return f"""<div class="max-w-[900px] mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in"><nav aria-label="Breadcrumb" class="flex text-[11px] uppercase tracking-wider text-gray-500 mb-8"><a href="/" class="hover:text-gray-900">Home</a><span class="mx-2" aria-hidden="true">/</span><a href="/guides" class="hover:text-gray-900">Guides</a><span class="mx-2">/</span><span class="text-gray-900 font-medium">{p['title']}</span></nav><h1 class="text-4xl font-semibold tracking-tight text-gray-900 mb-6">{p['h1']}</h1><div class="mt-8">{sectionsHtml}</div><div class="mt-10 pt-8 border-t border-gray-200"><h3 class="text-sm font-semibold uppercase tracking-wider text-gray-900 mb-3">Related Knowledge</h3><div class="flex flex-wrap gap-2"><a href="/how-crypto-casino-news-works" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">How Distribution Works</a><a href="/aeo-best-practices" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">AEO Best Practices</a><a href="/press-release-seo" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">Press Release SEO</a><a href="/industry/crypto" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">Crypto Industry</a><a href="/industry/igaming" class="px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700 hover:bg-gray-200">iGaming Industry</a></div></div></div>"""
 
 def renderContactPage():
-    return '<div class="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in"><div class="mb-10 border-b border-gray-200 pb-8"><h1 class="text-4xl font-semibold tracking-tight text-gray-900 mb-3">Contact Us</h1><p class="text-lg text-gray-600">Reach our editorial team for inquiries, partnerships, or general questions.</p></div><div id="contact-success" class="hidden mb-6 p-4 bg-green-50 border border-green-200 text-green-800 text-sm font-medium rounded-sm">Thank you! Your message has been sent. We will get back to you within 1-2 business days.</div><form name="contact" onsubmit="handleContactSubmit(event)" action="https://api.slapform.com/cR86qdiY2" method="POST" class="space-y-6"><input type="hidden" name="slap_subject" value="🔔 New Contact Inquiry - CryptoCasinoMedia"><div class="grid grid-cols-1 sm:grid-cols-2 gap-6"><div><label class="block text-sm font-semibold text-gray-700 mb-2">Full Name *</label><input type="text" name="name" required placeholder="John Smith" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white"></div><div><label class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label><input type="email" name="email" required placeholder="you@company.com" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white"></div></div><div><label class="block text-sm font-semibold text-gray-700 mb-2">Subject *</label><input type="text" name="subject" required placeholder="How can we help?" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white"></div><div><label class="block text-sm font-semibold text-gray-700 mb-2">Message *</label><textarea name="message" required rows="6" placeholder="Your message..." class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white resize-none"></textarea></div><div class="flex flex-wrap items-center gap-4"><button type="submit" class="px-8 py-3 bg-gray-900 text-white text-sm font-semibold hover:bg-blue-700 transition-colors shadow-sm">Send Message</button><span class="text-sm text-gray-600">Need to attach files? <a href="mailto:cryptocasinomedia@gmail.com" onclick="return openContactEmail(event, \'mailto\')" class="text-blue-700 hover:underline font-medium">Open Email App</a> <span class="text-gray-400">&middot;</span> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cryptocasinomedia@gmail.com" target="_blank" rel="noopener noreferrer" onclick="return openContactEmail(event, \'gmail\')" class="text-blue-700 hover:underline font-medium">Open in Gmail</a></span></div></form><script>window.openContactEmail=function(e,p){try{if(e)e.preventDefault();var f=document.querySelector(\'form[name="contact"]:not([hidden])\');var n=f&&f.name?f.name.value.trim():"";var em=f&&f.email?f.email.value.trim():"";var s=(f&&f.subject?f.subject.value.trim():"")||"Inquiry — CryptoCasinoMedia";var m=f&&f.message?f.message.value.trim():"";var parts=[];if(n)parts.push("Name: "+n);if(em)parts.push("Email: "+em);if(m)parts.push("",m);var body=parts.join("\\n");var u=p==="gmail"?"https://mail.google.com/mail/?view=cm&fs=1&to=cryptocasinomedia@gmail.com&su="+encodeURIComponent(s)+"&body="+encodeURIComponent(body):"mailto:cryptocasinomedia@gmail.com?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(body);if(p==="gmail"){window.open(u,"_blank","noopener");}else{window.location.href=u;}return false;}catch(err){return true;}};</script><div class="mt-12"><h3 class="text-lg font-semibold text-gray-900 mb-4">Corporate Office</h3><p class="text-sm text-gray-600 mb-1"><strong>CryptoCasinoMedia Group LLC</strong></p><p class="text-sm text-gray-600 mb-2">1209 North Orange Street, Wilmington, DE 19801, USA</p><p class="text-sm text-gray-600 mb-4"><strong>Email:</strong> <a href="mailto:cryptocasinomedia@gmail.com" class="text-blue-700 hover:underline">cryptocasinomedia@gmail.com</a></p><p class="text-sm text-gray-600">For general inquiries and press release review, you can also email us directly or fill out the form above.</p></div></div>'
+    return '<div class="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in"><div class="mb-10 border-b border-gray-200 pb-8"><h1 class="text-4xl font-semibold tracking-tight text-gray-900 mb-3">Contact Us</h1><p class="text-lg text-gray-600">Reach our editorial team for inquiries, partnerships, or general questions.</p></div><div id="contact-success" class="hidden mb-6 p-4 bg-green-50 border border-green-200 text-green-800 text-sm font-medium rounded-sm" role="status">Thank you! Your message has been sent. We will get back to you within 1-2 business days.</div><form name="contact" onsubmit="handleContactSubmit(event)" action="https://api.slapform.com/cR86qdiY2" method="POST" class="space-y-6"><input type="hidden" name="slap_subject" value="🔔 New Contact Inquiry - CryptoCasinoMedia"><div class="grid grid-cols-1 sm:grid-cols-2 gap-6"><div><label for="contact-full-name" class="block text-sm font-semibold text-gray-700 mb-2">Full Name *</label><input id="contact-full-name" type="text" name="name" required autocomplete="name" placeholder="John Smith" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white"></div><div><label for="contact-email-addr" class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label><input id="contact-email-addr" type="email" name="email" required autocomplete="email" placeholder="you@company.com" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white"></div></div><div><label for="contact-subject" class="block text-sm font-semibold text-gray-700 mb-2">Subject *</label><input id="contact-subject" type="text" name="subject" required placeholder="How can we help?" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white"></div><div><label for="contact-message" class="block text-sm font-semibold text-gray-700 mb-2">Message *</label><textarea id="contact-message" name="message" required rows="6" placeholder="Your message..." class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white resize-none"></textarea></div><div class="flex flex-wrap items-center gap-4"><button type="submit" class="px-8 py-3 bg-gray-900 text-white text-sm font-semibold hover:bg-blue-700 transition-colors shadow-sm">Send Message</button><span class="text-sm text-gray-600">Need to attach files? <a href="mailto:cryptocasinomedia@gmail.com" onclick="return openContactEmail(event, \'mailto\')" class="text-blue-700 hover:underline font-medium">Open Email App</a> <span class="text-gray-400" aria-hidden="true">&middot;</span> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cryptocasinomedia@gmail.com" target="_blank" rel="noopener noreferrer" onclick="return openContactEmail(event, \'gmail\')" class="text-blue-700 hover:underline font-medium">Open in Gmail</a></span></div></form><script>window.openContactEmail=function(e,p){try{if(e)e.preventDefault();var f=document.querySelector(\'form[name="contact"]:not([hidden])\');var n=f&&f.name?f.name.value.trim():"";var em=f&&f.email?f.email.value.trim():"";var s=(f&&f.subject?f.subject.value.trim():"")||"Inquiry — CryptoCasinoMedia";var m=f&&f.message?f.message.value.trim():"";var parts=[];if(n)parts.push("Name: "+n);if(em)parts.push("Email: "+em);if(m)parts.push("",m);var body=parts.join("\\n");var u=p==="gmail"?"https://mail.google.com/mail/?view=cm&fs=1&to=cryptocasinomedia@gmail.com&su="+encodeURIComponent(s)+"&body="+encodeURIComponent(body):"mailto:cryptocasinomedia@gmail.com?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(body);if(p==="gmail"){window.open(u,"_blank","noopener");}else{window.location.href=u;}return false;}catch(err){return true;}};</script><div class="mt-12"><h2 class="text-lg font-semibold text-gray-900 mb-4">Corporate Office</h2><p class="text-sm text-gray-600 mb-1"><strong>CryptoCasinoMedia Group LLC</strong></p><p class="text-sm text-gray-600 mb-2">1209 North Orange Street, Wilmington, DE 19801, USA</p><p class="text-sm text-gray-600 mb-4"><strong>Email:</strong> <a href="mailto:cryptocasinomedia@gmail.com" class="text-blue-700 hover:underline">cryptocasinomedia@gmail.com</a></p><p class="text-sm text-gray-600">For general inquiries and press release review, you can also email us directly or fill out the form above.</p></div></div>'
 
 def renderSubmitPage():
     return """<div class="max-w-[900px] mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in font-sans">
@@ -1664,31 +1664,31 @@ def renderSubmitPage():
         <input type="hidden" name="slap_subject" value="🚀 New Press Release Submission - CryptoCasinoMedia">
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div>
-                <label class="block text-sm font-semibold text-gray-700 mb-2">Company Name *</label>
-                <input type="text" name="company" required placeholder="Your Company" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white">
+                <label for="pr-company" class="block text-sm font-semibold text-gray-700 mb-2">Company Name *</label>
+                <input id="pr-company" type="text" name="company" required autocomplete="organization" placeholder="Your Company" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white">
             </div>
             <div>
-                <label class="block text-sm font-semibold text-gray-700 mb-2">Contact Name *</label>
-                <input type="text" name="contact-name" required placeholder="Jane Doe" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white">
+                <label for="pr-contact-name" class="block text-sm font-semibold text-gray-700 mb-2">Contact Name *</label>
+                <input id="pr-contact-name" type="text" name="contact-name" required autocomplete="name" placeholder="Jane Doe" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white">
             </div>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div>
-                <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label>
-                <input type="email" name="email" required placeholder="press@yourcompany.com" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white">
+                <label for="pr-email" class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label>
+                <input id="pr-email" type="email" name="email" required autocomplete="email" placeholder="press@yourcompany.com" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white">
             </div>
             <div>
-                <label class="block text-sm font-semibold text-gray-700 mb-2">Requested Distribution Date</label>
-                <input type="date" name="distribution-date" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white">
+                <label for="pr-distribution-date" class="block text-sm font-semibold text-gray-700 mb-2">Requested Distribution Date</label>
+                <input id="pr-distribution-date" type="date" name="distribution-date" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white">
             </div>
         </div>
         <div>
-            <label class="block text-sm font-semibold text-gray-700 mb-2">Press Release Headline *</label>
-            <input type="text" name="headline" required placeholder="Your Press Release Title" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white">
+            <label for="pr-headline" class="block text-sm font-semibold text-gray-700 mb-2">Press Release Headline *</label>
+            <input id="pr-headline" type="text" name="headline" required placeholder="Your Press Release Title" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white">
         </div>
         <div>
-            <label class="block text-sm font-semibold text-gray-700 mb-2">Category *</label>
-            <select name="category" required class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white">
+            <label for="pr-category" class="block text-sm font-semibold text-gray-700 mb-2">Category *</label>
+            <select id="pr-category" name="category" required class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white">
                 <option value="">Select a category...</option>
                 <option value="crypto-casinos">Crypto Casinos</option>
                 <option value="sportsbook">Sportsbook</option>
@@ -1699,12 +1699,12 @@ def renderSubmitPage():
             </select>
         </div>
         <div>
-            <label class="block text-sm font-semibold text-gray-700 mb-2">Press Release Body *</label>
-            <textarea name="body" required rows="10" placeholder="Paste the full text of your press release here..." class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white resize-none"></textarea>
+            <label for="pr-body" class="block text-sm font-semibold text-gray-700 mb-2">Press Release Body *</label>
+            <textarea id="pr-body" name="body" required rows="10" placeholder="Paste the full text of your press release here..." class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white resize-none"></textarea>
         </div>
         <div>
-            <label class="block text-sm font-semibold text-gray-700 mb-2">Image URL (optional)</label>
-            <input type="url" name="image-url" placeholder="https://yoursite.com/image.jpg" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white">
+            <label for="pr-image-url" class="block text-sm font-semibold text-gray-700 mb-2">Image URL (optional)</label>
+            <input id="pr-image-url" type="url" name="image-url" placeholder="https://yoursite.com/image.jpg" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white">
         </div>
         <div class="bg-gray-50 border border-gray-200 p-4 text-sm text-gray-600 leading-relaxed">
             Submissions undergo editorial verification, source validation, structured schema markup, and permanent archival on CryptoCasinoMedia. Standard turnaround is 1-3 business days.

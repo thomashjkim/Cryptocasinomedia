@@ -7,8 +7,6 @@
 
 > The rise of no-KYC Telegram bots, decentralized on-chain casinos, and revenue-sharing tokenomics.
 
-[Home](https://cryptocasinomedia.com/) /[Guides](https://cryptocasinomedia.com/guides/) /GambleFi & Telegram Casinos: Web3 Betting
-
 ## GambleFi & Telegram Casinos: The Future of Web3 Betting
 
 ### What is GambleFi?

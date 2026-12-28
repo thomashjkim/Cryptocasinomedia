@@ -119,25 +119,26 @@
     </script>
 </head>
 <body class="min-h-screen bg-white text-gray-900 font-sans flex flex-col selection:bg-blue-100 selection:text-blue-900">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Static forms definition -->
-    <form name="contact" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+    <!-- Static forms definition (netlify/slapform schema only, hidden from AT) -->
+    <form name="contact" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden aria-hidden="true">
         <input type="hidden" name="form-name" value="contact">
-        <input name="name">
-        <input name="email">
-        <input name="subject">
-        <textarea name="message"></textarea>
+        <input name="name" tabindex="-1" aria-hidden="true">
+        <input name="email" tabindex="-1" aria-hidden="true">
+        <input name="subject" tabindex="-1" aria-hidden="true">
+        <textarea name="message" tabindex="-1" aria-hidden="true"></textarea>
     </form>
-    <form name="press-release" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden>
+    <form name="press-release" action="https://api.slapform.com/cR86qdiY2" method="POST" hidden aria-hidden="true">
         <input type="hidden" name="form-name" value="press-release">
-        <input name="company">
-        <input name="contact-name">
-        <input name="email">
-        <input name="distribution-date">
-        <input name="headline">
-        <select name="category"></select>
-        <textarea name="body"></textarea>
-        <input name="image-url">
+        <input name="company" tabindex="-1" aria-hidden="true">
+        <input name="contact-name" tabindex="-1" aria-hidden="true">
+        <input name="email" tabindex="-1" aria-hidden="true">
+        <input name="distribution-date" tabindex="-1" aria-hidden="true">
+        <input name="headline" tabindex="-1" aria-hidden="true">
+        <select name="category" tabindex="-1" aria-hidden="true"></select>
+        <textarea name="body" tabindex="-1" aria-hidden="true"></textarea>
+        <input name="image-url" tabindex="-1" aria-hidden="true">
     </form>
 
     <!-- 상단 유틸리티 바 -->
@@ -171,7 +172,7 @@
                 </div>
             
                         </a>
-                        <nav class="hidden lg:flex items-center gap-6 xl:gap-8">
+                        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6 xl:gap-8">
                             
                 <a href="/press-releases/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
                     Press Releases
@@ -204,8 +205,8 @@
                         </nav>
                         <div class="hidden lg:flex items-center relative">
                             <div class="flex items-center border border-gray-200 rounded-sm px-2.5 py-1 bg-gray-50 focus-within:bg-white focus-within:border-gray-400 transition-colors">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-400 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
-                                <input id="search-input" type="text" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-400 font-medium">
+                                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-500 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                                <input id="search-input" type="text" aria-label="Search news" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-500 font-medium">
                             </div>
                             <!-- Live Search Results -->
                             <div id="search-results-overlay" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
@@ -258,7 +259,7 @@
     <div id="context-sub-nav" class="bg-white border-b border-gray-200 overflow-x-auto no-scrollbar hidden"></div>
 
     <!-- 메인 콘텐츠 영역 -->
-    <main id="main-content" class="flex-grow"><div class="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in"><div class="mb-10 border-b border-gray-200 pb-8"><h1 class="text-4xl font-semibold tracking-tight text-gray-900 mb-3">Contact Us</h1><p class="text-lg text-gray-600">Reach our editorial team for inquiries, partnerships, or general questions.</p></div><div id="contact-success" class="hidden mb-6 p-4 bg-green-50 border border-green-200 text-green-800 text-sm font-medium rounded-sm">Thank you! Your message has been sent. We will get back to you within 1-2 business days.</div><form name="contact" onsubmit="handleContactSubmit(event)" action="https://api.slapform.com/cR86qdiY2" method="POST" class="space-y-6"><input type="hidden" name="slap_subject" value="🔔 New Contact Inquiry - CryptoCasinoMedia"><div class="grid grid-cols-1 sm:grid-cols-2 gap-6"><div><label class="block text-sm font-semibold text-gray-700 mb-2">Full Name *</label><input type="text" name="name" required placeholder="John Smith" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white"></div><div><label class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label><input type="email" name="email" required placeholder="you@company.com" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white"></div></div><div><label class="block text-sm font-semibold text-gray-700 mb-2">Subject *</label><input type="text" name="subject" required placeholder="How can we help?" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white"></div><div><label class="block text-sm font-semibold text-gray-700 mb-2">Message *</label><textarea name="message" required rows="6" placeholder="Your message..." class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:outline-none focus:border-gray-900 bg-white resize-none"></textarea></div><div class="flex flex-wrap items-center gap-4"><button type="submit" class="px-8 py-3 bg-gray-900 text-white text-sm font-semibold hover:bg-blue-700 transition-colors shadow-sm">Send Message</button><span class="text-sm text-gray-600">Need to attach files? <a href="mailto:cryptocasinomedia@gmail.com" onclick="return openContactEmail(event, 'mailto')" class="text-blue-700 hover:underline font-medium">Open Email App</a> <span class="text-gray-400">&middot;</span> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cryptocasinomedia@gmail.com" target="_blank" rel="noopener noreferrer" onclick="return openContactEmail(event, 'gmail')" class="text-blue-700 hover:underline font-medium">Open in Gmail</a></span></div></form><script>window.openContactEmail=function(e,p){try{if(e)e.preventDefault();var f=document.querySelector('form[name="contact"]:not([hidden])');var n=f&&f.name?f.name.value.trim():"";var em=f&&f.email?f.email.value.trim():"";var s=(f&&f.subject?f.subject.value.trim():"")||"Inquiry — CryptoCasinoMedia";var m=f&&f.message?f.message.value.trim():"";var parts=[];if(n)parts.push("Name: "+n);if(em)parts.push("Email: "+em);if(m)parts.push("",m);var body=parts.join("\n");var u=p==="gmail"?"https://mail.google.com/mail/?view=cm&fs=1&to=cryptocasinomedia@gmail.com&su="+encodeURIComponent(s)+"&body="+encodeURIComponent(body):"mailto:cryptocasinomedia@gmail.com?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(body);if(p==="gmail"){window.open(u,"_blank","noopener");}else{window.location.href=u;}return false;}catch(err){return true;}};</script><div class="mt-12"><h3 class="text-lg font-semibold text-gray-900 mb-4">Corporate Office</h3><p class="text-sm text-gray-600 mb-1"><strong>CryptoCasinoMedia Group LLC</strong></p><p class="text-sm text-gray-600 mb-2">1209 North Orange Street, Wilmington, DE 19801, USA</p><p class="text-sm text-gray-600 mb-4"><strong>Email:</strong> <a href="mailto:cryptocasinomedia@gmail.com" class="text-blue-700 hover:underline">cryptocasinomedia@gmail.com</a></p><p class="text-sm text-gray-600">For general inquiries and press release review, you can also email us directly or fill out the form above.</p></div></div></main>
+    <main id="main-content" class="flex-grow"><div class="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 py-16 animate-fade-in"><div class="mb-10 border-b border-gray-200 pb-8"><h1 class="text-4xl font-semibold tracking-tight text-gray-900 mb-3">Contact Us</h1><p class="text-lg text-gray-600">Reach our editorial team for inquiries, partnerships, or general questions.</p></div><div id="contact-success" class="hidden mb-6 p-4 bg-green-50 border border-green-200 text-green-800 text-sm font-medium rounded-sm" role="status">Thank you! Your message has been sent. We will get back to you within 1-2 business days.</div><form name="contact" onsubmit="handleContactSubmit(event)" action="https://api.slapform.com/cR86qdiY2" method="POST" class="space-y-6"><input type="hidden" name="slap_subject" value="🔔 New Contact Inquiry - CryptoCasinoMedia"><div class="grid grid-cols-1 sm:grid-cols-2 gap-6"><div><label for="contact-full-name" class="block text-sm font-semibold text-gray-700 mb-2">Full Name *</label><input id="contact-full-name" type="text" name="name" required autocomplete="name" placeholder="John Smith" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white"></div><div><label for="contact-email-addr" class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label><input id="contact-email-addr" type="email" name="email" required autocomplete="email" placeholder="you@company.com" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white"></div></div><div><label for="contact-subject" class="block text-sm font-semibold text-gray-700 mb-2">Subject *</label><input id="contact-subject" type="text" name="subject" required placeholder="How can we help?" class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white"></div><div><label for="contact-message" class="block text-sm font-semibold text-gray-700 mb-2">Message *</label><textarea id="contact-message" name="message" required rows="6" placeholder="Your message..." class="w-full border border-gray-300 px-4 py-2.5 text-sm focus:border-gray-900 bg-white resize-none"></textarea></div><div class="flex flex-wrap items-center gap-4"><button type="submit" class="px-8 py-3 bg-gray-900 text-white text-sm font-semibold hover:bg-blue-700 transition-colors shadow-sm">Send Message</button><span class="text-sm text-gray-600">Need to attach files? <a href="mailto:cryptocasinomedia@gmail.com" onclick="return openContactEmail(event, 'mailto')" class="text-blue-700 hover:underline font-medium">Open Email App</a> <span class="text-gray-400" aria-hidden="true">&middot;</span> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cryptocasinomedia@gmail.com" target="_blank" rel="noopener noreferrer" onclick="return openContactEmail(event, 'gmail')" class="text-blue-700 hover:underline font-medium">Open in Gmail</a></span></div></form><script>window.openContactEmail=function(e,p){try{if(e)e.preventDefault();var f=document.querySelector('form[name="contact"]:not([hidden])');var n=f&&f.name?f.name.value.trim():"";var em=f&&f.email?f.email.value.trim():"";var s=(f&&f.subject?f.subject.value.trim():"")||"Inquiry — CryptoCasinoMedia";var m=f&&f.message?f.message.value.trim():"";var parts=[];if(n)parts.push("Name: "+n);if(em)parts.push("Email: "+em);if(m)parts.push("",m);var body=parts.join("\n");var u=p==="gmail"?"https://mail.google.com/mail/?view=cm&fs=1&to=cryptocasinomedia@gmail.com&su="+encodeURIComponent(s)+"&body="+encodeURIComponent(body):"mailto:cryptocasinomedia@gmail.com?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(body);if(p==="gmail"){window.open(u,"_blank","noopener");}else{window.location.href=u;}return false;}catch(err){return true;}};</script><div class="mt-12"><h2 class="text-lg font-semibold text-gray-900 mb-4">Corporate Office</h2><p class="text-sm text-gray-600 mb-1"><strong>CryptoCasinoMedia Group LLC</strong></p><p class="text-sm text-gray-600 mb-2">1209 North Orange Street, Wilmington, DE 19801, USA</p><p class="text-sm text-gray-600 mb-4"><strong>Email:</strong> <a href="mailto:cryptocasinomedia@gmail.com" class="text-blue-700 hover:underline">cryptocasinomedia@gmail.com</a></p><p class="text-sm text-gray-600">For general inquiries and press release review, you can also email us directly or fill out the form above.</p></div></div></main>
 
     <!-- 푸터 -->
     <footer id="footer" class="bg-gray-900 text-white mt-16 py-12">
@@ -281,8 +282,8 @@
                             </p>
                         </div>
                         <div>
-                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Sections</h4>
-                            <ul class="space-y-2 text-sm text-gray-400">
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-200">Sections</h2>
+                            <ul class="space-y-2 text-sm text-gray-300">
                                 <li><a href="/press-releases/" class="hover:text-white transition-colors">Press Releases</a></li>
                                 <li><a href="/regulation/" class="hover:text-white transition-colors">Regulation & Compliance</a></li>
                                 <li><a href="/payments/" class="hover:text-white transition-colors">Payments & Tech</a></li>
@@ -295,8 +296,8 @@
                             </ul>
                         </div>
                         <div>
-                            <h4 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-300">Corporate</h4>
-                            <ul class="space-y-2 text-sm text-gray-400">
+                            <h2 class="text-sm font-semibold uppercase tracking-wider mb-4 text-gray-200">Corporate</h2>
+                            <ul class="space-y-2 text-sm text-gray-300">
                                 <li><a href="/about/" class="hover:text-white transition-colors">About Us</a></li>
                                 <li><a href="/editorial-standards/" class="hover:text-white transition-colors">Editorial Standards</a></li>
                                 <li><a href="/advertise/" class="hover:text-white transition-colors">Advertise</a></li>

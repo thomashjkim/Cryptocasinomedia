@@ -7,8 +7,6 @@
 
 > How crypto casino press releases reach AI systems, search engines, and industry professionals through structured news distribution.
 
-[Home](https://cryptocasinomedia.com/) /[Guides](https://cryptocasinomedia.com/guides/) /How Crypto Casino News Distribution Works
-
 ## How Crypto Casino News Distribution Works
 
 ### What is Crypto Casino News Distribution?

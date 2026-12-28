@@ -7,8 +7,6 @@
 
 > Answer Engine Optimization guide for crypto casino and iGaming publishers. Structure content for ChatGPT, Perplexity, and Google AI.
 
-[Home](https://cryptocasinomedia.com/) /[Guides](https://cryptocasinomedia.com/guides/) /AEO Best Practices for Crypto and iGaming
-
 ## Answer Engine Optimization (AEO) for iGaming Publishers
 
 ### What is AEO?

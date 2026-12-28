@@ -7,8 +7,6 @@
 
 > How to structure press releases for maximum SEO and AI visibility. Semantic URLs, schema markup, and content strategy.
 
-[Home](https://cryptocasinomedia.com/) /[Guides](https://cryptocasinomedia.com/guides/) /Press Release SEO for Crypto and iGaming Operators
-
 ## Press Release SEO: How to Maximize Organic Visibility
 
 ### What is Press Release SEO?
