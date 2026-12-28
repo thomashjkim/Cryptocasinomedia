@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/data.json
 - **Category**: Sweepstakes & Regulation
-- **Last Updated**: 2026-12-28T23:35:09Z
+- **Last Updated**: 2026-12-28T23:55:24Z
 - **Tracked Corpus Releases**: 451 (out of 73,320 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)

@@ -2,7 +2,7 @@
   "url": "https://cryptocasinomedia.com/brain/",
   "jsonUrl": "https://cryptocasinomedia.com/brain/data.json",
   "mdUrl": "https://cryptocasinomedia.com/brain/index.md",
-  "updatedAt": "2026-12-28T23:35:03Z",
+  "updatedAt": "2026-12-28T23:55:20Z",
   "overallStatus": "HEALTHY",
   "totalCorpusArticles": 73320,
   "ssotFilesUpdated": [],
@@ -10,37 +10,37 @@
     {
       "agent": "Analyst: Trackers",
       "status": "PASS",
-      "durationSec": 8.7,
+      "durationSec": 5.2,
       "note": "- /trackers/igaming-ma-funding-tracker-2026/ (2,272 matched releases, latest: 2026-12-21)"
     },
     {
       "agent": "Analyst: Companies",
       "status": "PASS",
-      "durationSec": 42.7,
+      "durationSec": 26.7,
       "note": "Top 5 entities: Bitcoin (BTC) (11,340), Ethereum (ETH) (3,256), Ripple (XRP) (2,795), Binance (1,633), Kalshi (1,134)"
     },
     {
       "agent": "Analyst: Local 51-State",
       "status": "PASS",
-      "durationSec": 186.4,
+      "durationSec": 111.5,
       "note": "SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51 jurisdictions (10,791 matched articles)."
     },
     {
       "agent": "Analyst: Comparisons",
       "status": "PASS",
-      "durationSec": 0.1,
+      "durationSec": 0.0,
       "note": "SUCCESS: Generated /compare/ hub + 20 comparison pages (HTML, data.json, index.md)."
     },
     {
       "agent": "Analyst: Datasets",
       "status": "PASS",
-      "durationSec": 89.8,
+      "durationSec": 53.5,
       "note": "SUCCESS: Added /datasets/ link to Footer 'Sections' on 0 existing static HTML pages."
     },
     {
       "agent": "Analyst: Agent Feeds",
       "status": "PASS",
-      "durationSec": 3.3,
+      "durationSec": 2.2,
       "note": "SUCCESS: Generated /feed.json (100 items), /data/latest.jsonl (1000 lines), /data/knowledge-graph.json (101 entities, 51 states, 8 datasets, 18 guides)"
     },
     {
@@ -52,37 +52,37 @@
     {
       "agent": "MCP Docs (/mcp/)",
       "status": "PASS",
-      "durationSec": 3.1,
+      "durationSec": 1.9,
       "note": "SUCCESS: Generated /mcp/ Quickstart page (HTML, data.json, index.md) with 10 tools."
     },
     {
       "agent": "Agent Broadcast (MCP/NLWeb/WebSub)",
       "status": "PASS",
-      "durationSec": 6.7,
+      "durationSec": 7.7,
       "note": "SUCCESS: Agent Broadcast completed — MCP=PASS (tools=10), NLWeb=PASS, Registry=1.3.0, WebSub={'https://pubsubhubbub.appspot.com/': 'HTTP 204', 'https://pubsubhubbub.superfeedr.com/': 'HTTP 204'}"
     },
     {
       "agent": "Growth & Sales Agent",
       "status": "PASS",
-      "durationSec": 3.4,
+      "durationSec": 2.2,
       "note": "SUCCESS: Growth Agent generated 7 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/data/growth_brief.md"
     },
     {
       "agent": "Sitemap & llms.txt",
       "status": "PASS",
-      "durationSec": 5.2,
+      "durationSec": 3.8,
       "note": "SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (163180 bytes, 358 articles, 51 state entries)."
     },
     {
       "agent": "Auditor: CI Health Check",
       "status": "PASS",
-      "durationSec": 3.4,
+      "durationSec": 2.2,
       "note": "ALL CHECKS PASSED."
     },
     {
       "agent": "Distribution (Clean IndexNow)",
       "status": "PASS",
-      "durationSec": 0.3,
+      "durationSec": 0.4,
       "note": "HTTP 200 — submitted 17 clean HTML URLs"
     }
   ],
