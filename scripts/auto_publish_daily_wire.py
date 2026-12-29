@@ -86,12 +86,35 @@ OFF_TOPIC_EXCLUSIONS = [
     'first-federal-bank', 'keybank', 'royal-bank-of-canada'
 ]
 
-def slugify(text):
-    text = re.sub(r"[^\w\s-]", "", text.lower())
-    text = re.sub(r"[\s_-]+", "-", text).strip("-")
-    slug = text[:80].strip("-")
+SLUG_STOP_WORDS = {
+    "a", "an", "the", "and", "or", "of", "for", "to", "in", "on", "at",
+    "by", "as", "is", "it", "its", "with", "from", "into", "over", "than",
+}
+
+def slugify(text, max_len=60):
+    clean = re.sub(r"[^\w\s-]", "", text.lower())
+    clean = re.sub(r"[\s_-]+", "-", clean).strip("-")
+    words = [w for w in clean.split("-") if w]
+    filtered = [w for w in words if w not in SLUG_STOP_WORDS]
+    chosen = filtered if len(filtered) >= 3 else words
+
     year = datetime.datetime.now().strftime("%Y")
-    if not slug.endswith(year):
+    has_year = bool(re.search(r"\b202[0-9]\b", " ".join(chosen)))
+    budget = max_len if has_year else max_len - len(year) - 1
+
+    parts = []
+    cur_len = 0
+    for w in chosen:
+        add_len = len(w) + (1 if parts else 0)
+        if parts and cur_len + add_len > budget:
+            break
+        parts.append(w)
+        cur_len += add_len
+
+    slug = "-".join(parts).strip("-")
+    if not slug:
+        slug = clean[:budget].strip("-")
+    if not re.search(r"(^|-)202[0-9](-|$)", slug):
         slug = f"{slug}-{year}"
     return slug
 
