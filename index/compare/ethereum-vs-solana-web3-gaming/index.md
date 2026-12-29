@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/ethereum-vs-solana-web3-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/ethereum-vs-solana-web3-gaming/data.json
 - **Category**: Crypto Payments
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: Ethereum (ETH + L2s): 3,256 articles tracked | Solana (SOL): 982 articles tracked
 
 ## Quick Answer: Ethereum (ETH + L2s) vs Solana (SOL)

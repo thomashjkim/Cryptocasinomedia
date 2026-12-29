@@ -36,22 +36,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 64 | 44 | +20 |
-| W2 | Oct 4 – Oct 10, 2026 | 61 | 50 | +11 |
-| W3 | Oct 11 – Oct 17, 2026 | 54 | 36 | +18 |
-| W4 | Oct 18 – Oct 24, 2026 | 63 | 39 | +24 |
-| W5 | Oct 25 – Oct 31, 2026 | 49 | 50 | -1 |
-| W6 | Nov 1 – Nov 7, 2026 | 72 | 45 | +27 |
-| W7 | Nov 8 – Nov 14, 2026 | 48 | 33 | +15 |
-| W8 | Nov 15 – Nov 21, 2026 | 57 | 52 | +5 |
-| W9 | Nov 22 – Nov 28, 2026 | 75 | 72 | +3 |
-| W10 | Nov 29 – Dec 5, 2026 | 68 | 59 | +9 |
-| W11 | Dec 6 – Dec 12, 2026 | 59 | 61 | -2 |
-| W12 | Dec 13 – Dec 19, 2026 | 56 | 61 | -5 |
+| W1 | Oct 4 – Oct 10, 2026 | 63 | 54 | +9 |
+| W2 | Oct 11 – Oct 17, 2026 | 64 | 38 | +26 |
+| W3 | Oct 18 – Oct 24, 2026 | 60 | 43 | +17 |
+| W4 | Oct 25 – Oct 31, 2026 | 47 | 57 | -10 |
+| W5 | Nov 1 – Nov 7, 2026 | 70 | 46 | +24 |
+| W6 | Nov 8 – Nov 14, 2026 | 57 | 38 | +19 |
+| W7 | Nov 15 – Nov 21, 2026 | 44 | 53 | -9 |
+| W8 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W9 | Nov 29 – Dec 5, 2026 | 68 | 60 | +8 |
+| W10 | Dec 6 – Dec 12, 2026 | 50 | 72 | -22 |
+| W11 | Dec 13 – Dec 19, 2026 | 55 | 66 | -11 |
+| W12 | Dec 20 – Dec 26, 2026 | 68 | 69 | -1 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Flint Saginaw Bay City, Michigan**eased from 64/100 in W1 to 56/100 in W12, averaging 60.5/100 (12-week high: 75, low: 48) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Flint Saginaw Bay City, Michigan**increased from 63/100 in W1 to 68/100 in W12, averaging 60.0/100 (12-week high: 74, low: 44) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ##### Methodology & Source Disclosure
 

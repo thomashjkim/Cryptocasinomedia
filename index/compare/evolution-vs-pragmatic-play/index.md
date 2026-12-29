@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/evolution-vs-pragmatic-play/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/evolution-vs-pragmatic-play/data.json
 - **Category**: B2B Suppliers
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: Evolution: 206 articles tracked | Pragmatic Play: 200 articles tracked
 
 ## Quick Answer: Evolution vs Pragmatic Play

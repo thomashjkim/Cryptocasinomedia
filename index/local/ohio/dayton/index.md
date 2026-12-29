@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Dayton (Dayton OH)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"prediction market"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Dayton (Dayton OH)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **75/100**with primary search focus on **"prediction market"**.
 
 [View Dayton Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/ohio/dayton/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Dayton metro are mo
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Dayton or Ohio is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Ohio Problem Gambling Helpline: 1-800-589-9966 (Text '4HOPE' to 741741)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Dayton DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Dayton this week Search-trend analysis for Dayton recorded a relative attention index of 71/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/ohio/dayton/how-crypto-gaming-search-trends-changed-dayton-last-week/)
+- [Dayton DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Dayton this week Search-trend analysis for Dayton recorded a relative attention index of 75/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/ohio/dayton/how-crypto-gaming-search-trends-changed-dayton-last-week/)
 - [Dayton LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Dayton (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Dayton. Read legal guide →](https://cryptocasinomedia.com/local/ohio/dayton/crypto-gambling-and-advertising-legal-regulatory-guide-dayton-2026/)
 
 #### 12-Week Search Attention Trend — Dayton
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 33 | 44 | -11 |
-| W2 | Oct 4 – Oct 10, 2026 | 22 | 50 | -28 |
-| W3 | Oct 11 – Oct 17, 2026 | 17 | 36 | -19 |
-| W4 | Oct 18 – Oct 24, 2026 | 30 | 39 | -9 |
-| W5 | Oct 25 – Oct 31, 2026 | 38 | 50 | -12 |
-| W6 | Nov 1 – Nov 7, 2026 | 23 | 45 | -22 |
-| W7 | Nov 8 – Nov 14, 2026 | 55 | 33 | +22 |
-| W8 | Nov 15 – Nov 21, 2026 | 34 | 52 | -18 |
-| W9 | Nov 22 – Nov 28, 2026 | 53 | 72 | -19 |
-| W10 | Nov 29 – Dec 5, 2026 | 16 | 59 | -43 |
-| W11 | Dec 6 – Dec 12, 2026 | 75 | 61 | +14 |
-| W12 | Dec 13 – Dec 19, 2026 | 71 | 61 | +10 |
+| W1 | Oct 4 – Oct 10, 2026 | 39 | 54 | -15 |
+| W2 | Oct 11 – Oct 17, 2026 | 34 | 38 | -4 |
+| W3 | Oct 18 – Oct 24, 2026 | 34 | 43 | -9 |
+| W4 | Oct 25 – Oct 31, 2026 | 40 | 57 | -17 |
+| W5 | Nov 1 – Nov 7, 2026 | 38 | 46 | -8 |
+| W6 | Nov 8 – Nov 14, 2026 | 56 | 38 | +18 |
+| W7 | Nov 15 – Nov 21, 2026 | 31 | 53 | -22 |
+| W8 | Nov 22 – Nov 28, 2026 | 32 | 72 | -40 |
+| W9 | Nov 29 – Dec 5, 2026 | 18 | 60 | -42 |
+| W10 | Dec 6 – Dec 12, 2026 | 16 | 72 | -56 |
+| W11 | Dec 13 – Dec 19, 2026 | 53 | 66 | -13 |
+| W12 | Dec 20 – Dec 26, 2026 | 75 | 69 | +6 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Dayton, Ohio**increased from 33/100 in W1 to 71/100 in W12, averaging 38.9/100 (12-week high: 75, low: 16) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Dayton, Ohio**increased from 39/100 in W1 to 75/100 in W12, averaging 38.8/100 (12-week high: 75, low: 16) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Ohio Markets
 

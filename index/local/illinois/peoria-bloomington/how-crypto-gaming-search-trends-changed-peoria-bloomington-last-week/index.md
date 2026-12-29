@@ -36,22 +36,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 16 | 44 | -28 |
-| W2 | Oct 4 – Oct 10, 2026 | 29 | 50 | -21 |
-| W3 | Oct 11 – Oct 17, 2026 | 62 | 36 | +26 |
-| W4 | Oct 18 – Oct 24, 2026 | 26 | 39 | -13 |
-| W5 | Oct 25 – Oct 31, 2026 | 33 | 50 | -17 |
-| W6 | Nov 1 – Nov 7, 2026 | 32 | 45 | -13 |
-| W7 | Nov 8 – Nov 14, 2026 | 46 | 33 | +13 |
-| W8 | Nov 15 – Nov 21, 2026 | 55 | 52 | +3 |
-| W9 | Nov 22 – Nov 28, 2026 | 46 | 72 | -26 |
-| W10 | Nov 29 – Dec 5, 2026 | 43 | 59 | -16 |
-| W11 | Dec 6 – Dec 12, 2026 | 75 | 61 | +14 |
-| W12 | Dec 13 – Dec 19, 2026 | 64 | 61 | +3 |
+| W1 | Oct 4 – Oct 10, 2026 | 49 | 54 | -5 |
+| W2 | Oct 11 – Oct 17, 2026 | 31 | 38 | -7 |
+| W3 | Oct 18 – Oct 24, 2026 | 32 | 43 | -11 |
+| W4 | Oct 25 – Oct 31, 2026 | 43 | 57 | -14 |
+| W5 | Nov 1 – Nov 7, 2026 | 63 | 46 | +17 |
+| W6 | Nov 8 – Nov 14, 2026 | 37 | 38 | -1 |
+| W7 | Nov 15 – Nov 21, 2026 | 12 | 53 | -41 |
+| W8 | Nov 22 – Nov 28, 2026 | 51 | 72 | -21 |
+| W9 | Nov 29 – Dec 5, 2026 | 27 | 60 | -33 |
+| W10 | Dec 6 – Dec 12, 2026 | 39 | 72 | -33 |
+| W11 | Dec 13 – Dec 19, 2026 | 54 | 66 | -12 |
+| W12 | Dec 20 – Dec 26, 2026 | 75 | 69 | +6 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Peoria Bloomington, Illinois**increased from 16/100 in W1 to 64/100 in W12, averaging 43.9/100 (12-week high: 75, low: 16) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Peoria Bloomington, Illinois**increased from 49/100 in W1 to 75/100 in W12, averaging 42.8/100 (12-week high: 75, low: 12) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ##### Methodology & Source Disclosure
 

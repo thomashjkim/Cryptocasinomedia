@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Michigan med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Michigan**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **54/100**with primary search focus on **"solana casino"**across 7 tracked Nielsen DMAs in Michigan. For state compliance metrics, see the [Michigan regulatory framework](https://cryptocasinomedia.com/regulation/us/michigan/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Michigan**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"solana casino"**across 7 tracked Nielsen DMAs in Michigan. For state compliance metrics, see the [Michigan regulatory framework](https://cryptocasinomedia.com/regulation/us/michigan/) .
 
 ### Is Crypto Casino Gambling Legal in Michigan in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Prohibited (MGCB cease-and-desist enforcement against unlicensed dual-currency operators under MCL § 750.372)
 Regulator
 Michigan Gaming Control Board (MGCB)
-- [Michigan DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Michigan this week Search-trend analysis for Michigan recorded a relative attention index of 54/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/michigan/how-crypto-gaming-search-trends-changed-michigan-last-week/)
+- [Michigan DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Michigan this week Search-trend analysis for Michigan recorded a relative attention index of 66/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/michigan/how-crypto-gaming-search-trends-changed-michigan-last-week/)
 - [Michigan RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Michigan by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Michigan, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/michigan/top-10-crypto-casinos-michigan/)
 - [Michigan LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Michigan (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Michigan. Read legal guide →](https://cryptocasinomedia.com/local/michigan/crypto-gambling-and-advertising-legal-regulatory-guide-michigan-2026/)
 - [MICHIGAN TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Michigan: Gambling Winnings & State Rules (2026) Authoritative breakdown of Michigan Department of Treasury policies, IRS federal reporting, loss deductions, and digital asset capital gains for Michigan. Read tax guide →](https://cryptocasinomedia.com/local/michigan/crypto-casino-taxes-michigan/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 61 | 44 | +17 |
-| W2 | Oct 4 – Oct 10, 2026 | 58 | 50 | +8 |
-| W3 | Oct 11 – Oct 17, 2026 | 52 | 36 | +16 |
-| W4 | Oct 18 – Oct 24, 2026 | 60 | 39 | +21 |
-| W5 | Oct 25 – Oct 31, 2026 | 47 | 50 | -3 |
-| W6 | Nov 1 – Nov 7, 2026 | 70 | 45 | +25 |
-| W7 | Nov 8 – Nov 14, 2026 | 46 | 33 | +13 |
-| W8 | Nov 15 – Nov 21, 2026 | 55 | 52 | +3 |
-| W9 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
-| W10 | Nov 29 – Dec 5, 2026 | 65 | 59 | +6 |
-| W11 | Dec 6 – Dec 12, 2026 | 56 | 61 | -5 |
-| W12 | Dec 13 – Dec 19, 2026 | 54 | 61 | -7 |
+| W1 | Oct 4 – Oct 10, 2026 | 60 | 54 | +6 |
+| W2 | Oct 11 – Oct 17, 2026 | 61 | 38 | +23 |
+| W3 | Oct 18 – Oct 24, 2026 | 58 | 43 | +15 |
+| W4 | Oct 25 – Oct 31, 2026 | 44 | 57 | -13 |
+| W5 | Nov 1 – Nov 7, 2026 | 68 | 46 | +22 |
+| W6 | Nov 8 – Nov 14, 2026 | 55 | 38 | +17 |
+| W7 | Nov 15 – Nov 21, 2026 | 42 | 53 | -11 |
+| W8 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W9 | Nov 29 – Dec 5, 2026 | 65 | 60 | +5 |
+| W10 | Dec 6 – Dec 12, 2026 | 47 | 72 | -25 |
+| W11 | Dec 13 – Dec 19, 2026 | 52 | 66 | -14 |
+| W12 | Dec 20 – Dec 26, 2026 | 66 | 69 | -3 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Michigan**eased from 61/100 in W1 to 54/100 in W12, averaging 58.0/100 (12-week high: 72, low: 46) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Michigan**increased from 60/100 in W1 to 66/100 in W12, averaging 57.5/100 (12-week high: 72, low: 42) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Michigan Markets (7 DMAs)
 

@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Delaware med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Delaware**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **33/100**with primary search focus on **"sports betting"**across 3 tracked Nielsen DMAs in Delaware. For state compliance metrics, see the [Delaware regulatory framework](https://cryptocasinomedia.com/regulation/us/delaware/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Delaware**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **37/100**with primary search focus on **"sports betting"**across 3 tracked Nielsen DMAs in Delaware. For state compliance metrics, see the [Delaware regulatory framework](https://cryptocasinomedia.com/regulation/us/delaware/) .
 
 ### Is Crypto Casino Gambling Legal in Delaware in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Restricted / Operator Self-Exclusion (Operators restrict dual-currency play due to lottery monopoly)
 Regulator
 Delaware Lottery / Delaware Division of Gaming Enforcement (DGE)
-- [Delaware DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Delaware this week Search-trend analysis for Delaware recorded a relative attention index of 33/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/delaware/how-crypto-gaming-search-trends-changed-delaware-last-week/)
+- [Delaware DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Delaware this week Search-trend analysis for Delaware recorded a relative attention index of 37/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/delaware/how-crypto-gaming-search-trends-changed-delaware-last-week/)
 - [Delaware RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Delaware by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Delaware, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/delaware/top-10-crypto-casinos-delaware/)
 - [Delaware LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Delaware (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Delaware. Read legal guide →](https://cryptocasinomedia.com/local/delaware/crypto-gambling-and-advertising-legal-regulatory-guide-delaware-2026/)
 - [DELAWARE TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Delaware: Gambling Winnings & State Rules (2026) Authoritative breakdown of Delaware Division of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Delaware. Read tax guide →](https://cryptocasinomedia.com/local/delaware/crypto-casino-taxes-delaware/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 25 | 44 | -19 |
-| W2 | Oct 4 – Oct 10, 2026 | 28 | 50 | -22 |
-| W3 | Oct 11 – Oct 17, 2026 | 19 | 36 | -17 |
-| W4 | Oct 18 – Oct 24, 2026 | 20 | 39 | -19 |
-| W5 | Oct 25 – Oct 31, 2026 | 27 | 50 | -23 |
-| W6 | Nov 1 – Nov 7, 2026 | 26 | 45 | -19 |
-| W7 | Nov 8 – Nov 14, 2026 | 20 | 33 | -13 |
-| W8 | Nov 15 – Nov 21, 2026 | 31 | 52 | -21 |
-| W9 | Nov 22 – Nov 28, 2026 | 41 | 72 | -31 |
-| W10 | Nov 29 – Dec 5, 2026 | 32 | 59 | -27 |
-| W11 | Dec 6 – Dec 12, 2026 | 33 | 61 | -28 |
-| W12 | Dec 13 – Dec 19, 2026 | 33 | 61 | -28 |
+| W1 | Oct 4 – Oct 10, 2026 | 31 | 54 | -23 |
+| W2 | Oct 11 – Oct 17, 2026 | 21 | 38 | -17 |
+| W3 | Oct 18 – Oct 24, 2026 | 23 | 43 | -20 |
+| W4 | Oct 25 – Oct 31, 2026 | 30 | 57 | -27 |
+| W5 | Nov 1 – Nov 7, 2026 | 24 | 46 | -22 |
+| W6 | Nov 8 – Nov 14, 2026 | 22 | 38 | -16 |
+| W7 | Nov 15 – Nov 21, 2026 | 31 | 53 | -22 |
+| W8 | Nov 22 – Nov 28, 2026 | 42 | 72 | -30 |
+| W9 | Nov 29 – Dec 5, 2026 | 34 | 60 | -26 |
+| W10 | Dec 6 – Dec 12, 2026 | 40 | 72 | -32 |
+| W11 | Dec 13 – Dec 19, 2026 | 35 | 66 | -31 |
+| W12 | Dec 20 – Dec 26, 2026 | 37 | 69 | -32 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Delaware**increased from 25/100 in W1 to 33/100 in W12, averaging 27.9/100 (12-week high: 41, low: 19) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Delaware**increased from 31/100 in W1 to 37/100 in W12, averaging 30.8/100 (12-week high: 42, low: 21) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Delaware Markets (3 DMAs)
 

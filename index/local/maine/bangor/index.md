@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Bangor (Bangor ME)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **37/100**with primary search focus on **"prediction market"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Bangor (Bangor ME)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **41/100**with primary search focus on **"prediction market"**.
 
 [View Bangor Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/maine/bangor/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Bangor metro are mo
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Bangor or Maine is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Maine Problem Gambling Helpline: 2-1-1 Maine (or 1-800-GAMBLER)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Bangor DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Bangor this week Search-trend analysis for Bangor recorded a relative attention index of 37/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/maine/bangor/how-crypto-gaming-search-trends-changed-bangor-last-week/)
+- [Bangor DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Bangor this week Search-trend analysis for Bangor recorded a relative attention index of 41/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/maine/bangor/how-crypto-gaming-search-trends-changed-bangor-last-week/)
 - [Bangor LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Bangor (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Bangor. Read legal guide →](https://cryptocasinomedia.com/local/maine/bangor/crypto-gambling-and-advertising-legal-regulatory-guide-bangor-2026/)
 
 #### 12-Week Search Attention Trend — Bangor
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 25 | 44 | -19 |
-| W2 | Oct 4 – Oct 10, 2026 | 28 | 50 | -22 |
-| W3 | Oct 11 – Oct 17, 2026 | 22 | 36 | -14 |
-| W4 | Oct 18 – Oct 24, 2026 | 23 | 39 | -16 |
-| W5 | Oct 25 – Oct 31, 2026 | 28 | 50 | -22 |
-| W6 | Nov 1 – Nov 7, 2026 | 27 | 45 | -18 |
-| W7 | Nov 8 – Nov 14, 2026 | 19 | 33 | -14 |
-| W8 | Nov 15 – Nov 21, 2026 | 29 | 52 | -23 |
-| W9 | Nov 22 – Nov 28, 2026 | 41 | 72 | -31 |
-| W10 | Nov 29 – Dec 5, 2026 | 33 | 59 | -26 |
-| W11 | Dec 6 – Dec 12, 2026 | 36 | 61 | -25 |
-| W12 | Dec 13 – Dec 19, 2026 | 37 | 61 | -24 |
+| W1 | Oct 4 – Oct 10, 2026 | 31 | 54 | -23 |
+| W2 | Oct 11 – Oct 17, 2026 | 21 | 38 | -17 |
+| W3 | Oct 18 – Oct 24, 2026 | 26 | 43 | -17 |
+| W4 | Oct 25 – Oct 31, 2026 | 33 | 57 | -24 |
+| W5 | Nov 1 – Nov 7, 2026 | 25 | 46 | -21 |
+| W6 | Nov 8 – Nov 14, 2026 | 23 | 38 | -15 |
+| W7 | Nov 15 – Nov 21, 2026 | 30 | 53 | -23 |
+| W8 | Nov 22 – Nov 28, 2026 | 40 | 72 | -32 |
+| W9 | Nov 29 – Dec 5, 2026 | 34 | 60 | -26 |
+| W10 | Dec 6 – Dec 12, 2026 | 41 | 72 | -31 |
+| W11 | Dec 13 – Dec 19, 2026 | 38 | 66 | -28 |
+| W12 | Dec 20 – Dec 26, 2026 | 41 | 69 | -28 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Bangor, Maine**increased from 25/100 in W1 to 37/100 in W12, averaging 29.0/100 (12-week high: 41, low: 19) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Bangor, Maine**increased from 31/100 in W1 to 41/100 in W12, averaging 31.9/100 (12-week high: 41, low: 21) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Maine Markets
 

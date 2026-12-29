@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/usdt-vs-usdc-igaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/usdt-vs-usdc-igaming/data.json
 - **Category**: Crypto Payments
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: Tether (USDT): 622 articles tracked | Circle (USDC): 405 articles tracked
 
 ## Quick Answer: Tether (USDT) vs Circle (USDC)

@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Nevada media
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Nevada**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **38/100**with primary search focus on **"online casino"**across 3 tracked Nielsen DMAs in Nevada. For state compliance metrics, see the [Nevada regulatory framework](https://cryptocasinomedia.com/regulation/us/nevada/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Nevada**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **48/100**with primary search focus on **"online casino"**across 3 tracked Nielsen DMAs in Nevada. For state compliance metrics, see the [Nevada regulatory framework](https://cryptocasinomedia.com/regulation/us/nevada/) .
 
 ### Is Crypto Casino Gambling Legal in Nevada in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425)
 Regulator
 Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission
-- [Nevada DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Nevada this week Search-trend analysis for Nevada recorded a relative attention index of 38/100 with top search term "online casino". Read full data report →](https://cryptocasinomedia.com/local/nevada/how-crypto-gaming-search-trends-changed-nevada-last-week/)
+- [Nevada DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Nevada this week Search-trend analysis for Nevada recorded a relative attention index of 48/100 with top search term "online casino". Read full data report →](https://cryptocasinomedia.com/local/nevada/how-crypto-gaming-search-trends-changed-nevada-last-week/)
 - [Nevada RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Nevada by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Nevada, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/nevada/top-10-crypto-casinos-nevada/)
 - [Nevada LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Nevada (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Nevada. Read legal guide →](https://cryptocasinomedia.com/local/nevada/crypto-gambling-and-advertising-legal-regulatory-guide-nevada-2026/)
 - [NEVADA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Nevada: Gambling Winnings & State Rules (2026) Authoritative breakdown of Nevada Department of Taxation policies, IRS federal reporting, loss deductions, and digital asset capital gains for Nevada. Read tax guide →](https://cryptocasinomedia.com/local/nevada/crypto-casino-taxes-nevada/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 10 | 44 | -34 |
-| W2 | Oct 4 – Oct 10, 2026 | 24 | 50 | -26 |
-| W3 | Oct 11 – Oct 17, 2026 | 72 | 36 | +36 |
-| W4 | Oct 18 – Oct 24, 2026 | 10 | 39 | -29 |
-| W5 | Oct 25 – Oct 31, 2026 | 10 | 50 | -40 |
-| W6 | Nov 1 – Nov 7, 2026 | 10 | 45 | -35 |
-| W7 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
-| W8 | Nov 15 – Nov 21, 2026 | 10 | 52 | -42 |
-| W9 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
-| W10 | Nov 29 – Dec 5, 2026 | 20 | 59 | -39 |
-| W11 | Dec 6 – Dec 12, 2026 | 53 | 61 | -8 |
-| W12 | Dec 13 – Dec 19, 2026 | 38 | 61 | -23 |
+| W1 | Oct 4 – Oct 10, 2026 | 22 | 54 | -32 |
+| W2 | Oct 11 – Oct 17, 2026 | 72 | 38 | +34 |
+| W3 | Oct 18 – Oct 24, 2026 | 21 | 43 | -22 |
+| W4 | Oct 25 – Oct 31, 2026 | 10 | 57 | -47 |
+| W5 | Nov 1 – Nov 7, 2026 | 10 | 46 | -36 |
+| W6 | Nov 8 – Nov 14, 2026 | 10 | 38 | -28 |
+| W7 | Nov 15 – Nov 21, 2026 | 25 | 53 | -28 |
+| W8 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
+| W9 | Nov 29 – Dec 5, 2026 | 10 | 60 | -50 |
+| W10 | Dec 6 – Dec 12, 2026 | 10 | 72 | -62 |
+| W11 | Dec 13 – Dec 19, 2026 | 26 | 66 | -40 |
+| W12 | Dec 20 – Dec 26, 2026 | 48 | 69 | -21 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Nevada**increased from 10/100 in W1 to 38/100 in W12, averaging 23.1/100 (12-week high: 72, low: 10) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Nevada**increased from 22/100 in W1 to 48/100 in W12, averaging 22.8/100 (12-week high: 72, low: 10) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Nevada Markets (3 DMAs)
 

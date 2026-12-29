@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/prediction-markets-vs-sportsbooks/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/prediction-markets-vs-sportsbooks/data.json
 - **Category**: Prediction Markets
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: Prediction Markets (Kalshi / Polymarket): 1,134 articles tracked | Traditional Sportsbooks (DraftKings / FanDuel): 502 articles tracked
 
 ## Quick Answer: Prediction Markets (Kalshi / Polymarket) vs Traditional Sportsbooks (DraftKings / FanDuel)

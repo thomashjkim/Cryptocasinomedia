@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Colorado med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Colorado**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"bitcoin casino"**across 3 tracked Nielsen DMAs in Colorado. For state compliance metrics, see the [Colorado regulatory framework](https://cryptocasinomedia.com/regulation/us/colorado/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Colorado**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"bitcoin casino"**across 3 tracked Nielsen DMAs in Colorado. For state compliance metrics, see the [Colorado regulatory framework](https://cryptocasinomedia.com/regulation/us/colorado/) .
 
 ### Is Crypto Casino Gambling Legal in Colorado in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional sweepstakes under C.R.S. § 18-10-102)
 Regulator
 Colorado Division of Gaming
-- [Colorado DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Colorado this week Search-trend analysis for Colorado recorded a relative attention index of 72/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/colorado/how-crypto-gaming-search-trends-changed-colorado-last-week/)
+- [Colorado DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Colorado this week Search-trend analysis for Colorado recorded a relative attention index of 72/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/colorado/how-crypto-gaming-search-trends-changed-colorado-last-week/)
 - [Colorado RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Colorado by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Colorado, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/colorado/top-10-crypto-casinos-colorado/)
 - [Colorado LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Colorado (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Colorado. Read legal guide →](https://cryptocasinomedia.com/local/colorado/crypto-gambling-and-advertising-legal-regulatory-guide-colorado-2026/)
 - [COLORADO TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Colorado: Gambling Winnings & State Rules (2026) Authoritative breakdown of Colorado Department of Revenue - Taxation Division policies, IRS federal reporting, loss deductions, and digital asset capital gains for Colorado. Read tax guide →](https://cryptocasinomedia.com/local/colorado/crypto-casino-taxes-colorado/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 21 | 44 | -23 |
-| W2 | Oct 4 – Oct 10, 2026 | 29 | 50 | -21 |
-| W3 | Oct 11 – Oct 17, 2026 | 24 | 36 | -12 |
-| W4 | Oct 18 – Oct 24, 2026 | 47 | 39 | +8 |
-| W5 | Oct 25 – Oct 31, 2026 | 10 | 50 | -40 |
-| W6 | Nov 1 – Nov 7, 2026 | 24 | 45 | -21 |
-| W7 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
-| W8 | Nov 15 – Nov 21, 2026 | 33 | 52 | -19 |
-| W9 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
-| W10 | Nov 29 – Dec 5, 2026 | 10 | 59 | -49 |
-| W11 | Dec 6 – Dec 12, 2026 | 65 | 61 | +4 |
-| W12 | Dec 13 – Dec 19, 2026 | 72 | 61 | +11 |
+| W1 | Oct 4 – Oct 10, 2026 | 10 | 54 | -44 |
+| W2 | Oct 11 – Oct 17, 2026 | 10 | 38 | -28 |
+| W3 | Oct 18 – Oct 24, 2026 | 10 | 43 | -33 |
+| W4 | Oct 25 – Oct 31, 2026 | 10 | 57 | -47 |
+| W5 | Nov 1 – Nov 7, 2026 | 52 | 46 | +6 |
+| W6 | Nov 8 – Nov 14, 2026 | 10 | 38 | -28 |
+| W7 | Nov 15 – Nov 21, 2026 | 22 | 53 | -31 |
+| W8 | Nov 22 – Nov 28, 2026 | 10 | 72 | -62 |
+| W9 | Nov 29 – Dec 5, 2026 | 10 | 60 | -50 |
+| W10 | Dec 6 – Dec 12, 2026 | 49 | 72 | -23 |
+| W11 | Dec 13 – Dec 19, 2026 | 47 | 66 | -19 |
+| W12 | Dec 20 – Dec 26, 2026 | 72 | 69 | +3 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Colorado**increased from 21/100 in W1 to 72/100 in W12, averaging 29.6/100 (12-week high: 72, low: 10) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Colorado**increased from 10/100 in W1 to 72/100 in W12, averaging 26.0/100 (12-week high: 72, low: 10) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Colorado Markets (3 DMAs)
 

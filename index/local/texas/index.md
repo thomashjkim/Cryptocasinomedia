@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Texas media 
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Texas**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **57/100**with primary search focus on **"sweepstakes casino"**across 16 tracked Nielsen DMAs in Texas. For state compliance metrics, see the [Texas regulatory framework](https://cryptocasinomedia.com/regulation/us/texas/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Texas**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **52/100**with primary search focus on **"sweepstakes casino"**across 16 tracked Nielsen DMAs in Texas. For state compliance metrics, see the [Texas regulatory framework](https://cryptocasinomedia.com/regulation/us/texas/) .
 
 ### Is Crypto Casino Gambling Legal in Texas in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under Tex. Bus. & Com. Code § 621.001; Tex. Penal Code § 47.01)
 Regulator
 Texas Attorney General & Texas Department of Banking
-- [Texas DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Texas this week Search-trend analysis for Texas recorded a relative attention index of 57/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/texas/how-crypto-gaming-search-trends-changed-texas-last-week/)
+- [Texas DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Texas this week Search-trend analysis for Texas recorded a relative attention index of 52/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/texas/how-crypto-gaming-search-trends-changed-texas-last-week/)
 - [Texas RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Texas by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Texas, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/texas/top-10-crypto-casinos-texas/)
 - [Texas LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Texas (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Texas. Read legal guide →](https://cryptocasinomedia.com/local/texas/crypto-gambling-and-advertising-legal-regulatory-guide-texas-2026/)
 - [TEXAS TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Texas: Gambling Winnings & State Rules (2026) Authoritative breakdown of Texas Comptroller of Public Accounts policies, IRS federal reporting, loss deductions, and digital asset capital gains for Texas. Read tax guide →](https://cryptocasinomedia.com/local/texas/crypto-casino-taxes-texas/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 68 | 44 | +24 |
-| W2 | Oct 4 – Oct 10, 2026 | 70 | 50 | +20 |
-| W3 | Oct 11 – Oct 17, 2026 | 56 | 36 | +20 |
-| W4 | Oct 18 – Oct 24, 2026 | 59 | 39 | +20 |
-| W5 | Oct 25 – Oct 31, 2026 | 55 | 50 | +5 |
-| W6 | Nov 1 – Nov 7, 2026 | 62 | 45 | +17 |
-| W7 | Nov 8 – Nov 14, 2026 | 61 | 33 | +28 |
-| W8 | Nov 15 – Nov 21, 2026 | 54 | 52 | +2 |
-| W9 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
-| W10 | Nov 29 – Dec 5, 2026 | 64 | 59 | +5 |
-| W11 | Dec 6 – Dec 12, 2026 | 65 | 61 | +4 |
-| W12 | Dec 13 – Dec 19, 2026 | 57 | 61 | -4 |
+| W1 | Oct 4 – Oct 10, 2026 | 72 | 54 | +18 |
+| W2 | Oct 11 – Oct 17, 2026 | 61 | 38 | +23 |
+| W3 | Oct 18 – Oct 24, 2026 | 56 | 43 | +13 |
+| W4 | Oct 25 – Oct 31, 2026 | 55 | 57 | -2 |
+| W5 | Nov 1 – Nov 7, 2026 | 64 | 46 | +18 |
+| W6 | Nov 8 – Nov 14, 2026 | 55 | 38 | +17 |
+| W7 | Nov 15 – Nov 21, 2026 | 59 | 53 | +6 |
+| W8 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W9 | Nov 29 – Dec 5, 2026 | 67 | 60 | +7 |
+| W10 | Dec 6 – Dec 12, 2026 | 69 | 72 | -3 |
+| W11 | Dec 13 – Dec 19, 2026 | 58 | 66 | -8 |
+| W12 | Dec 20 – Dec 26, 2026 | 52 | 69 | -17 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Texas**eased from 68/100 in W1 to 57/100 in W12, averaging 61.9/100 (12-week high: 72, low: 54) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Texas**eased from 72/100 in W1 to 52/100 in W12, averaging 61.7/100 (12-week high: 72, low: 52) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Texas Markets (16 DMAs)
 

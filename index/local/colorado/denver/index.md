@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Denver (Denver CO)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **74/100**with primary search focus on **"bitcoin casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Denver (Denver CO)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **74/100**with primary search focus on **"bitcoin casino"**.
 
 [View Denver Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/colorado/denver/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Denver metro are mo
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Denver or Colorado is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Problem Gambling Coalition of Colorado: 1-800-GAMBLER**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Denver DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Denver this week Search-trend analysis for Denver recorded a relative attention index of 74/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/colorado/denver/how-crypto-gaming-search-trends-changed-denver-last-week/)
+- [Denver DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Denver this week Search-trend analysis for Denver recorded a relative attention index of 74/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/colorado/denver/how-crypto-gaming-search-trends-changed-denver-last-week/)
 - [Denver LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Denver (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Denver. Read legal guide →](https://cryptocasinomedia.com/local/colorado/denver/crypto-gambling-and-advertising-legal-regulatory-guide-denver-2026/)
 
 #### 12-Week Search Attention Trend — Denver
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 22 | 44 | -22 |
-| W2 | Oct 4 – Oct 10, 2026 | 31 | 50 | -19 |
-| W3 | Oct 11 – Oct 17, 2026 | 26 | 36 | -10 |
-| W4 | Oct 18 – Oct 24, 2026 | 49 | 39 | +10 |
-| W5 | Oct 25 – Oct 31, 2026 | 12 | 50 | -38 |
-| W6 | Nov 1 – Nov 7, 2026 | 25 | 45 | -20 |
-| W7 | Nov 8 – Nov 14, 2026 | 11 | 33 | -22 |
-| W8 | Nov 15 – Nov 21, 2026 | 34 | 52 | -18 |
-| W9 | Nov 22 – Nov 28, 2026 | 11 | 72 | -61 |
-| W10 | Nov 29 – Dec 5, 2026 | 12 | 59 | -47 |
-| W11 | Dec 6 – Dec 12, 2026 | 66 | 61 | +5 |
-| W12 | Dec 13 – Dec 19, 2026 | 74 | 61 | +13 |
+| W1 | Oct 4 – Oct 10, 2026 | 11 | 54 | -43 |
+| W2 | Oct 11 – Oct 17, 2026 | 12 | 38 | -26 |
+| W3 | Oct 18 – Oct 24, 2026 | 12 | 43 | -31 |
+| W4 | Oct 25 – Oct 31, 2026 | 12 | 57 | -45 |
+| W5 | Nov 1 – Nov 7, 2026 | 54 | 46 | +8 |
+| W6 | Nov 8 – Nov 14, 2026 | 11 | 38 | -27 |
+| W7 | Nov 15 – Nov 21, 2026 | 23 | 53 | -30 |
+| W8 | Nov 22 – Nov 28, 2026 | 11 | 72 | -61 |
+| W9 | Nov 29 – Dec 5, 2026 | 11 | 60 | -49 |
+| W10 | Dec 6 – Dec 12, 2026 | 51 | 72 | -21 |
+| W11 | Dec 13 – Dec 19, 2026 | 48 | 66 | -18 |
+| W12 | Dec 20 – Dec 26, 2026 | 74 | 69 | +5 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Denver, Colorado**increased from 22/100 in W1 to 74/100 in W12, averaging 31.1/100 (12-week high: 74, low: 11) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Denver, Colorado**increased from 11/100 in W1 to 74/100 in W12, averaging 27.5/100 (12-week high: 74, low: 11) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Colorado Markets
 

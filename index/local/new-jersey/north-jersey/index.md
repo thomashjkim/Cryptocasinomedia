@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **North Jersey-NY Metro (North Jersey NJ)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"bitcoin casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **North Jersey-NY Metro (North Jersey NJ)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"bitcoin casino"**.
 
 [View North Jersey-NY Metro Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/new-jersey/north-jersey/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the North Jersey metro 
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in North Jersey or New Jersey is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Council on Compulsive Gambling of New Jersey: 1-800-GAMBLER (800gambler.org)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [North Jersey-NY Metro DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in North Jersey-NY Metro this week Search-trend analysis for North Jersey-NY Metro recorded a relative attention index of 72/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/new-jersey/north-jersey/how-crypto-gaming-search-trends-changed-north-jersey-last-week/)
+- [North Jersey-NY Metro DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in North Jersey-NY Metro this week Search-trend analysis for North Jersey-NY Metro recorded a relative attention index of 71/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/new-jersey/north-jersey/how-crypto-gaming-search-trends-changed-north-jersey-last-week/)
 - [North Jersey-NY Metro LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: North Jersey-NY Metro (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for North Jersey-NY Metro. Read legal guide →](https://cryptocasinomedia.com/local/new-jersey/north-jersey/crypto-gambling-and-advertising-legal-regulatory-guide-north-jersey-2026/)
 
 #### 12-Week Search Attention Trend — North Jersey-NY Metro
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 71 | 44 | +27 |
-| W2 | Oct 4 – Oct 10, 2026 | 75 | 50 | +25 |
-| W3 | Oct 11 – Oct 17, 2026 | 57 | 36 | +21 |
-| W4 | Oct 18 – Oct 24, 2026 | 57 | 39 | +18 |
-| W5 | Oct 25 – Oct 31, 2026 | 64 | 50 | +14 |
-| W6 | Nov 1 – Nov 7, 2026 | 42 | 45 | -3 |
-| W7 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
-| W8 | Nov 15 – Nov 21, 2026 | 48 | 52 | -4 |
-| W9 | Nov 22 – Nov 28, 2026 | 57 | 72 | -15 |
-| W10 | Nov 29 – Dec 5, 2026 | 59 | 59 | 0 |
-| W11 | Dec 6 – Dec 12, 2026 | 65 | 61 | +4 |
-| W12 | Dec 13 – Dec 19, 2026 | 72 | 61 | +11 |
+| W1 | Oct 4 – Oct 10, 2026 | 70 | 54 | +16 |
+| W2 | Oct 11 – Oct 17, 2026 | 46 | 38 | +8 |
+| W3 | Oct 18 – Oct 24, 2026 | 66 | 43 | +23 |
+| W4 | Oct 25 – Oct 31, 2026 | 70 | 57 | +13 |
+| W5 | Nov 1 – Nov 7, 2026 | 47 | 46 | +1 |
+| W6 | Nov 8 – Nov 14, 2026 | 46 | 38 | +8 |
+| W7 | Nov 15 – Nov 21, 2026 | 38 | 53 | -15 |
+| W8 | Nov 22 – Nov 28, 2026 | 49 | 72 | -23 |
+| W9 | Nov 29 – Dec 5, 2026 | 55 | 60 | -5 |
+| W10 | Dec 6 – Dec 12, 2026 | 67 | 72 | -5 |
+| W11 | Dec 13 – Dec 19, 2026 | 74 | 66 | +8 |
+| W12 | Dec 20 – Dec 26, 2026 | 71 | 69 | +2 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **North Jersey, New Jersey**increased from 71/100 in W1 to 72/100 in W12, averaging 58.2/100 (12-week high: 75, low: 32) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **North Jersey, New Jersey**increased from 70/100 in W1 to 71/100 in W12, averaging 58.2/100 (12-week high: 74, low: 38) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More New Jersey Markets
 

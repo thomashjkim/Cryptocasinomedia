@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/data.json
 - **Category**: Sweepstakes & Regulation
-- **Last Updated**: 2026-12-28T23:55:24Z
+- **Last Updated**: 2026-12-29T00:17:05Z
 - **Tracked Corpus Releases**: 451 (out of 73,320 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
@@ -59,4 +59,4 @@ States with active bans, explicit exclusions, or cease-and-desist enforcement ag
 State gaming regulators and Attorneys General argue that dual-currency Gold Coin / Sweeps Coin models constitute unlicensed online gambling when Sweeps Coins are redeemable for cash prizes without a state iGaming license.
 
 ### How frequently is this U.S. Sweepstakes Bans Tracker updated?
-This tracker is automatically synchronized with CryptoCasinoMedia's 73,320-article B2B wire corpus and 51-jurisdiction U.S. regulatory index (last updated December 28, 2026).
+This tracker is automatically synchronized with CryptoCasinoMedia's 73,320-article B2B wire corpus and 51-jurisdiction U.S. regulatory index (last updated December 29, 2026).

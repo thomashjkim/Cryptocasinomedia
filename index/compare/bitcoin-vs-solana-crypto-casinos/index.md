@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/bitcoin-vs-solana-crypto-casinos/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/bitcoin-vs-solana-crypto-casinos/data.json
 - **Category**: Crypto Payments
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: Bitcoin (BTC): 11,340 articles tracked | Solana (SOL): 982 articles tracked
 
 ## Quick Answer: Bitcoin (BTC) vs Solana (SOL)

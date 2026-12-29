@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/stake-vs-rollbit/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/stake-vs-rollbit/data.json
 - **Category**: Crypto Casinos
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: Stake: 264 articles tracked | Rollbit: 7 articles tracked
 
 ## Quick Answer: Stake vs Rollbit

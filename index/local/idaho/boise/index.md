@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Boise (Boise ID)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **60/100**with primary search focus on **"sports betting"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Boise (Boise ID)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **37/100**with primary search focus on **"sports betting"**.
 
 [View Boise Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/idaho/boise/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Boise metro are mon
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Boise or Idaho is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Idaho Council on Problem Gambling: 1-800-GAMBLER**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Boise DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Boise this week Search-trend analysis for Boise recorded a relative attention index of 60/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/idaho/boise/how-crypto-gaming-search-trends-changed-boise-last-week/)
+- [Boise DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Boise this week Search-trend analysis for Boise recorded a relative attention index of 37/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/idaho/boise/how-crypto-gaming-search-trends-changed-boise-last-week/)
 - [Boise LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Boise (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Boise. Read legal guide →](https://cryptocasinomedia.com/local/idaho/boise/crypto-gambling-and-advertising-legal-regulatory-guide-boise-2026/)
 
 #### 12-Week Search Attention Trend — Boise
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 42 | 44 | -2 |
-| W2 | Oct 4 – Oct 10, 2026 | 50 | 50 | 0 |
-| W3 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
-| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
-| W5 | Oct 25 – Oct 31, 2026 | 50 | 50 | 0 |
-| W6 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
-| W7 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
-| W8 | Nov 15 – Nov 21, 2026 | 54 | 52 | +2 |
-| W9 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
-| W10 | Nov 29 – Dec 5, 2026 | 60 | 59 | +1 |
-| W11 | Dec 6 – Dec 12, 2026 | 62 | 61 | +1 |
-| W12 | Dec 13 – Dec 19, 2026 | 60 | 61 | -1 |
+| W1 | Oct 4 – Oct 10, 2026 | 28 | 54 | -26 |
+| W2 | Oct 11 – Oct 17, 2026 | 21 | 38 | -17 |
+| W3 | Oct 18 – Oct 24, 2026 | 26 | 43 | -17 |
+| W4 | Oct 25 – Oct 31, 2026 | 31 | 57 | -26 |
+| W5 | Nov 1 – Nov 7, 2026 | 25 | 46 | -21 |
+| W6 | Nov 8 – Nov 14, 2026 | 22 | 38 | -16 |
+| W7 | Nov 15 – Nov 21, 2026 | 30 | 53 | -23 |
+| W8 | Nov 22 – Nov 28, 2026 | 42 | 72 | -30 |
+| W9 | Nov 29 – Dec 5, 2026 | 32 | 60 | -28 |
+| W10 | Dec 6 – Dec 12, 2026 | 41 | 72 | -31 |
+| W11 | Dec 13 – Dec 19, 2026 | 37 | 66 | -29 |
+| W12 | Dec 20 – Dec 26, 2026 | 37 | 69 | -32 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Boise, Idaho**increased from 42/100 in W1 to 60/100 in W12, averaging 50.5/100 (12-week high: 71, low: 34) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Boise, Idaho**increased from 28/100 in W1 to 37/100 in W12, averaging 31.0/100 (12-week high: 42, low: 21) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Idaho Markets
 

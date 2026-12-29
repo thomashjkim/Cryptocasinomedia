@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Alaska media
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Alaska**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"stake casino"**across 3 tracked Nielsen DMAs in Alaska. For state compliance metrics, see the [Alaska regulatory framework](https://cryptocasinomedia.com/regulation/us/alaska/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Alaska**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **38/100**with primary search focus on **"stake casino"**across 3 tracked Nielsen DMAs in Alaska. For state compliance metrics, see the [Alaska regulatory framework](https://cryptocasinomedia.com/regulation/us/alaska/) .
 
 ### Is Crypto Casino Gambling Legal in Alaska in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard AMOE required under Alaska Stat. § 11.66.200)
 Regulator
 Alaska Department of Law / Division of Banking and Securities
-- [Alaska DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Alaska this week Search-trend analysis for Alaska recorded a relative attention index of 61/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/alaska/how-crypto-gaming-search-trends-changed-alaska-last-week/)
+- [Alaska DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Alaska this week Search-trend analysis for Alaska recorded a relative attention index of 38/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/alaska/how-crypto-gaming-search-trends-changed-alaska-last-week/)
 - [Alaska RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Alaska by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Alaska, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/alaska/top-10-crypto-casinos-alaska/)
 - [Alaska LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Alaska (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Alaska. Read legal guide →](https://cryptocasinomedia.com/local/alaska/crypto-gambling-and-advertising-legal-regulatory-guide-alaska-2026/)
 - [ALASKA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Alaska: Gambling Winnings & State Rules (2026) Authoritative breakdown of Alaska Department of Revenue - Tax Division policies, IRS federal reporting, loss deductions, and digital asset capital gains for Alaska. Read tax guide →](https://cryptocasinomedia.com/local/alaska/crypto-casino-taxes-alaska/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 45 | 44 | +1 |
-| W2 | Oct 4 – Oct 10, 2026 | 50 | 50 | 0 |
-| W3 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
-| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
-| W5 | Oct 25 – Oct 31, 2026 | 51 | 50 | +1 |
-| W6 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
-| W7 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
-| W8 | Nov 15 – Nov 21, 2026 | 54 | 52 | +2 |
-| W9 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
-| W10 | Nov 29 – Dec 5, 2026 | 59 | 59 | 0 |
-| W11 | Dec 6 – Dec 12, 2026 | 62 | 61 | +1 |
-| W12 | Dec 13 – Dec 19, 2026 | 61 | 61 | 0 |
+| W1 | Oct 4 – Oct 10, 2026 | 31 | 54 | -23 |
+| W2 | Oct 11 – Oct 17, 2026 | 21 | 38 | -17 |
+| W3 | Oct 18 – Oct 24, 2026 | 25 | 43 | -18 |
+| W4 | Oct 25 – Oct 31, 2026 | 31 | 57 | -26 |
+| W5 | Nov 1 – Nov 7, 2026 | 26 | 46 | -20 |
+| W6 | Nov 8 – Nov 14, 2026 | 23 | 38 | -15 |
+| W7 | Nov 15 – Nov 21, 2026 | 31 | 53 | -22 |
+| W8 | Nov 22 – Nov 28, 2026 | 42 | 72 | -30 |
+| W9 | Nov 29 – Dec 5, 2026 | 34 | 60 | -26 |
+| W10 | Dec 6 – Dec 12, 2026 | 40 | 72 | -32 |
+| W11 | Dec 13 – Dec 19, 2026 | 37 | 66 | -29 |
+| W12 | Dec 20 – Dec 26, 2026 | 38 | 69 | -31 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Alaska**increased from 45/100 in W1 to 61/100 in W12, averaging 51.1/100 (12-week high: 73, low: 35) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Alaska**increased from 31/100 in W1 to 38/100 in W12, averaging 31.6/100 (12-week high: 42, low: 21) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Alaska Markets (3 DMAs)
 

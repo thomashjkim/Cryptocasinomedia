@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Florida medi
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Florida**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **48/100**with primary search focus on **"crypto casino"**across 9 tracked Nielsen DMAs in Florida. For state compliance metrics, see the [Florida regulatory framework](https://cryptocasinomedia.com/regulation/us/florida/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Florida**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **51/100**with primary search focus on **"crypto casino"**across 9 tracked Nielsen DMAs in Florida. For state compliance metrics, see the [Florida regulatory framework](https://cryptocasinomedia.com/regulation/us/florida/) .
 
 ### Is Crypto Casino Gambling Legal in Florida in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Active Enforcement / High Risk (Fla. Stat. § 849.094 requires registration for prize values >k; FGCC enforcement scrutiny)
 Regulator
 Florida Gaming Control Commission (FGCC)
-- [Florida DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Florida this week Search-trend analysis for Florida recorded a relative attention index of 48/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/florida/how-crypto-gaming-search-trends-changed-florida-last-week/)
+- [Florida DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Florida this week Search-trend analysis for Florida recorded a relative attention index of 51/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/florida/how-crypto-gaming-search-trends-changed-florida-last-week/)
 - [Florida RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Florida by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Florida, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/florida/top-10-crypto-casinos-florida/)
 - [Florida LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Florida (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Florida. Read legal guide →](https://cryptocasinomedia.com/local/florida/crypto-gambling-and-advertising-legal-regulatory-guide-florida-2026/)
 - [FLORIDA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Florida: Gambling Winnings & State Rules (2026) Authoritative breakdown of Florida Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Florida. Read tax guide →](https://cryptocasinomedia.com/local/florida/crypto-casino-taxes-florida/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 42 | 44 | -2 |
-| W2 | Oct 4 – Oct 10, 2026 | 54 | 50 | +4 |
-| W3 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
-| W4 | Oct 18 – Oct 24, 2026 | 44 | 39 | +5 |
-| W5 | Oct 25 – Oct 31, 2026 | 23 | 50 | -27 |
-| W6 | Nov 1 – Nov 7, 2026 | 72 | 45 | +27 |
-| W7 | Nov 8 – Nov 14, 2026 | 48 | 33 | +15 |
-| W8 | Nov 15 – Nov 21, 2026 | 50 | 52 | -2 |
-| W9 | Nov 22 – Nov 28, 2026 | 55 | 72 | -17 |
-| W10 | Nov 29 – Dec 5, 2026 | 49 | 59 | -10 |
-| W11 | Dec 6 – Dec 12, 2026 | 50 | 61 | -11 |
-| W12 | Dec 13 – Dec 19, 2026 | 48 | 61 | -13 |
+| W1 | Oct 4 – Oct 10, 2026 | 56 | 54 | +2 |
+| W2 | Oct 11 – Oct 17, 2026 | 40 | 38 | +2 |
+| W3 | Oct 18 – Oct 24, 2026 | 51 | 43 | +8 |
+| W4 | Oct 25 – Oct 31, 2026 | 31 | 57 | -26 |
+| W5 | Nov 1 – Nov 7, 2026 | 72 | 46 | +26 |
+| W6 | Nov 8 – Nov 14, 2026 | 40 | 38 | +2 |
+| W7 | Nov 15 – Nov 21, 2026 | 57 | 53 | +4 |
+| W8 | Nov 22 – Nov 28, 2026 | 54 | 72 | -18 |
+| W9 | Nov 29 – Dec 5, 2026 | 49 | 60 | -11 |
+| W10 | Dec 6 – Dec 12, 2026 | 58 | 72 | -14 |
+| W11 | Dec 13 – Dec 19, 2026 | 53 | 66 | -13 |
+| W12 | Dec 20 – Dec 26, 2026 | 51 | 69 | -18 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Florida**increased from 42/100 in W1 to 48/100 in W12, averaging 47.8/100 (12-week high: 72, low: 23) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Florida**eased from 56/100 in W1 to 51/100 in W12, averaging 51.0/100 (12-week high: 72, low: 31) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Florida Markets (9 DMAs)
 

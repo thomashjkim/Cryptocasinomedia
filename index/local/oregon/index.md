@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Oregon media
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Oregon**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **63/100**with primary search focus on **"crypto casino"**across 4 tracked Nielsen DMAs in Oregon. For state compliance metrics, see the [Oregon regulatory framework](https://cryptocasinomedia.com/regulation/us/oregon/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Oregon**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"crypto casino"**across 4 tracked Nielsen DMAs in Oregon. For state compliance metrics, see the [Oregon regulatory framework](https://cryptocasinomedia.com/regulation/us/oregon/) .
 
 ### Is Crypto Casino Gambling Legal in Oregon in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under ORS 167.117)
 Regulator
 Oregon State Lottery Commission & Oregon State Police Gaming Division
-- [Oregon DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Oregon this week Search-trend analysis for Oregon recorded a relative attention index of 63/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/oregon/how-crypto-gaming-search-trends-changed-oregon-last-week/)
+- [Oregon DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Oregon this week Search-trend analysis for Oregon recorded a relative attention index of 71/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/oregon/how-crypto-gaming-search-trends-changed-oregon-last-week/)
 - [Oregon RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Oregon by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Oregon, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/oregon/top-10-crypto-casinos-oregon/)
 - [Oregon LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Oregon (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Oregon. Read legal guide →](https://cryptocasinomedia.com/local/oregon/crypto-gambling-and-advertising-legal-regulatory-guide-oregon-2026/)
 - [OREGON TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Oregon: Gambling Winnings & State Rules (2026) Authoritative breakdown of Oregon Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Oregon. Read tax guide →](https://cryptocasinomedia.com/local/oregon/crypto-casino-taxes-oregon/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 43 | 44 | -1 |
-| W2 | Oct 4 – Oct 10, 2026 | 51 | 50 | +1 |
-| W3 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
-| W4 | Oct 18 – Oct 24, 2026 | 41 | 39 | +2 |
-| W5 | Oct 25 – Oct 31, 2026 | 50 | 50 | 0 |
-| W6 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
-| W7 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
-| W8 | Nov 15 – Nov 21, 2026 | 54 | 52 | +2 |
-| W9 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
-| W10 | Nov 29 – Dec 5, 2026 | 60 | 59 | +1 |
-| W11 | Dec 6 – Dec 12, 2026 | 63 | 61 | +2 |
-| W12 | Dec 13 – Dec 19, 2026 | 63 | 61 | +2 |
+| W1 | Oct 4 – Oct 10, 2026 | 53 | 54 | -1 |
+| W2 | Oct 11 – Oct 17, 2026 | 39 | 38 | +1 |
+| W3 | Oct 18 – Oct 24, 2026 | 45 | 43 | +2 |
+| W4 | Oct 25 – Oct 31, 2026 | 59 | 57 | +2 |
+| W5 | Nov 1 – Nov 7, 2026 | 46 | 46 | 0 |
+| W6 | Nov 8 – Nov 14, 2026 | 39 | 38 | +1 |
+| W7 | Nov 15 – Nov 21, 2026 | 55 | 53 | +2 |
+| W8 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W9 | Nov 29 – Dec 5, 2026 | 59 | 60 | -1 |
+| W10 | Dec 6 – Dec 12, 2026 | 73 | 72 | +1 |
+| W11 | Dec 13 – Dec 19, 2026 | 68 | 66 | +2 |
+| W12 | Dec 20 – Dec 26, 2026 | 71 | 69 | +2 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Oregon**increased from 43/100 in W1 to 63/100 in W12, averaging 51.2/100 (12-week high: 71, low: 35) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Oregon**increased from 53/100 in W1 to 71/100 in W12, averaging 56.8/100 (12-week high: 74, low: 39) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Oregon Markets (4 DMAs)
 

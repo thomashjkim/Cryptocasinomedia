@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Johnstown-Altoona-State College (Johnstown PA)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **53/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Johnstown-Altoona-State College (Johnstown PA)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **52/100**with primary search focus on **"None Detected"**.
 
 [View Johnstown-Altoona-State College Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/pennsylvania/johnstown-altoona-state-college/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Johnstown Altoona S
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Johnstown Altoona State College or Pennsylvania is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Council on Compulsive Gambling of Pennsylvania: 1-800-GAMBLER**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Johnstown-Altoona-State College DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Johnstown-Altoona-State College this week Search-trend analysis for Johnstown-Altoona-State College recorded a relative attention index of 53/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/pennsylvania/johnstown-altoona-state-college/how-crypto-gaming-search-trends-changed-johnstown-altoona-state-college-last-week/)
+- [Johnstown-Altoona-State College DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Johnstown-Altoona-State College this week Search-trend analysis for Johnstown-Altoona-State College recorded a relative attention index of 52/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/pennsylvania/johnstown-altoona-state-college/how-crypto-gaming-search-trends-changed-johnstown-altoona-state-college-last-week/)
 - [Johnstown-Altoona-State College LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Johnstown-Altoona-State College (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Johnstown-Altoona-State College. Read legal guide →](https://cryptocasinomedia.com/local/pennsylvania/johnstown-altoona-state-college/crypto-gambling-and-advertising-legal-regulatory-guide-johnstown-altoona-state-college-2026/)
 
 #### 12-Week Search Attention Trend — Johnstown-Altoona-State College
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 55 | 44 | +11 |
-| W2 | Oct 4 – Oct 10, 2026 | 67 | 50 | +17 |
-| W3 | Oct 11 – Oct 17, 2026 | 71 | 36 | +35 |
-| W4 | Oct 18 – Oct 24, 2026 | 58 | 39 | +19 |
-| W5 | Oct 25 – Oct 31, 2026 | 60 | 50 | +10 |
-| W6 | Nov 1 – Nov 7, 2026 | 55 | 45 | +10 |
-| W7 | Nov 8 – Nov 14, 2026 | 50 | 33 | +17 |
-| W8 | Nov 15 – Nov 21, 2026 | 57 | 52 | +5 |
-| W9 | Nov 22 – Nov 28, 2026 | 64 | 72 | -8 |
-| W10 | Nov 29 – Dec 5, 2026 | 43 | 59 | -16 |
-| W11 | Dec 6 – Dec 12, 2026 | 52 | 61 | -9 |
-| W12 | Dec 13 – Dec 19, 2026 | 53 | 61 | -8 |
+| W1 | Oct 4 – Oct 10, 2026 | 57 | 54 | +3 |
+| W2 | Oct 11 – Oct 17, 2026 | 72 | 38 | +34 |
+| W3 | Oct 18 – Oct 24, 2026 | 52 | 43 | +9 |
+| W4 | Oct 25 – Oct 31, 2026 | 52 | 57 | -5 |
+| W5 | Nov 1 – Nov 7, 2026 | 51 | 46 | +5 |
+| W6 | Nov 8 – Nov 14, 2026 | 48 | 38 | +10 |
+| W7 | Nov 15 – Nov 21, 2026 | 54 | 53 | +1 |
+| W8 | Nov 22 – Nov 28, 2026 | 41 | 72 | -31 |
+| W9 | Nov 29 – Dec 5, 2026 | 53 | 60 | -7 |
+| W10 | Dec 6 – Dec 12, 2026 | 55 | 72 | -17 |
+| W11 | Dec 13 – Dec 19, 2026 | 58 | 66 | -8 |
+| W12 | Dec 20 – Dec 26, 2026 | 52 | 69 | -17 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Johnstown Altoona State College, Pennsylvania**eased from 55/100 in W1 to 53/100 in W12, averaging 57.1/100 (12-week high: 71, low: 43) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Johnstown Altoona State College, Pennsylvania**eased from 57/100 in W1 to 52/100 in W12, averaging 53.8/100 (12-week high: 72, low: 41) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Pennsylvania Markets
 

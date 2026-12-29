@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across New Hampshir
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **New Hampshire**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **62/100**with primary search focus on **"prediction market"**across 2 tracked Nielsen DMAs in New Hampshire. For state compliance metrics, see the [New Hampshire regulatory framework](https://cryptocasinomedia.com/regulation/us/new-hampshire/) .
+Welcome to the CryptoCasinoMedia coverage hub for **New Hampshire**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **70/100**with primary search focus on **"prediction market"**across 2 tracked Nielsen DMAs in New Hampshire. For state compliance metrics, see the [New Hampshire regulatory framework](https://cryptocasinomedia.com/regulation/us/new-hampshire/) .
 
 ### Is Crypto Casino Gambling Legal in New Hampshire in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under RSA 647:2)
 Regulator
 New Hampshire Lottery Commission (NHLC)
-- [New Hampshire DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in New Hampshire this week Search-trend analysis for New Hampshire recorded a relative attention index of 62/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/new-hampshire/how-crypto-gaming-search-trends-changed-new-hampshire-last-week/)
+- [New Hampshire DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in New Hampshire this week Search-trend analysis for New Hampshire recorded a relative attention index of 70/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/new-hampshire/how-crypto-gaming-search-trends-changed-new-hampshire-last-week/)
 - [New Hampshire RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in New Hampshire by Search Interest See which tracked crypto-casino brands are attracting the most search attention in New Hampshire, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/new-hampshire/top-10-crypto-casinos-new-hampshire/)
 - [New Hampshire LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: New Hampshire (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for New Hampshire. Read legal guide →](https://cryptocasinomedia.com/local/new-hampshire/crypto-gambling-and-advertising-legal-regulatory-guide-new-hampshire-2026/)
 - [NEW HAMPSHIRE TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in New Hampshire: Gambling Winnings & State Rules (2026) Authoritative breakdown of New Hampshire Department of Revenue Administration (NHDRA) policies, IRS federal reporting, loss deductions, and digital asset capital gains for New Hampshire. Read tax guide →](https://cryptocasinomedia.com/local/new-hampshire/crypto-casino-taxes-new-hampshire/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 45 | 44 | +1 |
-| W2 | Oct 4 – Oct 10, 2026 | 50 | 50 | 0 |
-| W3 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
-| W4 | Oct 18 – Oct 24, 2026 | 40 | 39 | +1 |
-| W5 | Oct 25 – Oct 31, 2026 | 50 | 50 | 0 |
-| W6 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
-| W7 | Nov 8 – Nov 14, 2026 | 33 | 33 | 0 |
-| W8 | Nov 15 – Nov 21, 2026 | 51 | 52 | -1 |
-| W9 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
-| W10 | Nov 29 – Dec 5, 2026 | 59 | 59 | 0 |
-| W11 | Dec 6 – Dec 12, 2026 | 60 | 61 | -1 |
-| W12 | Dec 13 – Dec 19, 2026 | 62 | 61 | +1 |
+| W1 | Oct 4 – Oct 10, 2026 | 55 | 54 | +1 |
+| W2 | Oct 11 – Oct 17, 2026 | 38 | 38 | 0 |
+| W3 | Oct 18 – Oct 24, 2026 | 42 | 43 | -1 |
+| W4 | Oct 25 – Oct 31, 2026 | 58 | 57 | +1 |
+| W5 | Nov 1 – Nov 7, 2026 | 46 | 46 | 0 |
+| W6 | Nov 8 – Nov 14, 2026 | 39 | 38 | +1 |
+| W7 | Nov 15 – Nov 21, 2026 | 53 | 53 | 0 |
+| W8 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W9 | Nov 29 – Dec 5, 2026 | 61 | 60 | +1 |
+| W10 | Dec 6 – Dec 12, 2026 | 72 | 72 | 0 |
+| W11 | Dec 13 – Dec 19, 2026 | 65 | 66 | -1 |
+| W12 | Dec 20 – Dec 26, 2026 | 70 | 69 | +1 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **New Hampshire**increased from 45/100 in W1 to 62/100 in W12, averaging 50.3/100 (12-week high: 73, low: 33) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **New Hampshire**increased from 55/100 in W1 to 70/100 in W12, averaging 55.8/100 (12-week high: 72, low: 38) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore New Hampshire Markets (2 DMAs)
 

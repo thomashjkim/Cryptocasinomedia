@@ -36,22 +36,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 11 | 44 | -33 |
-| W2 | Oct 4 – Oct 10, 2026 | 11 | 50 | -39 |
-| W3 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
-| W4 | Oct 18 – Oct 24, 2026 | 10 | 39 | -29 |
-| W5 | Oct 25 – Oct 31, 2026 | 10 | 50 | -40 |
-| W6 | Nov 1 – Nov 7, 2026 | 32 | 45 | -13 |
-| W7 | Nov 8 – Nov 14, 2026 | 10 | 33 | -23 |
-| W8 | Nov 15 – Nov 21, 2026 | 11 | 52 | -41 |
-| W9 | Nov 22 – Nov 28, 2026 | 11 | 72 | -61 |
-| W10 | Nov 29 – Dec 5, 2026 | 10 | 59 | -49 |
-| W11 | Dec 6 – Dec 12, 2026 | 67 | 61 | +6 |
-| W12 | Dec 13 – Dec 19, 2026 | 73 | 61 | +12 |
+| W1 | Oct 4 – Oct 10, 2026 | 26 | 54 | -28 |
+| W2 | Oct 11 – Oct 17, 2026 | 11 | 38 | -27 |
+| W3 | Oct 18 – Oct 24, 2026 | 10 | 43 | -33 |
+| W4 | Oct 25 – Oct 31, 2026 | 10 | 57 | -47 |
+| W5 | Nov 1 – Nov 7, 2026 | 40 | 46 | -6 |
+| W6 | Nov 8 – Nov 14, 2026 | 32 | 38 | -6 |
+| W7 | Nov 15 – Nov 21, 2026 | 10 | 53 | -43 |
+| W8 | Nov 22 – Nov 28, 2026 | 11 | 72 | -61 |
+| W9 | Nov 29 – Dec 5, 2026 | 11 | 60 | -49 |
+| W10 | Dec 6 – Dec 12, 2026 | 10 | 72 | -62 |
+| W11 | Dec 13 – Dec 19, 2026 | 49 | 66 | -17 |
+| W12 | Dec 20 – Dec 26, 2026 | 73 | 69 | +4 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Lafayette In, Indiana**increased from 11/100 in W1 to 73/100 in W12, averaging 22.2/100 (12-week high: 73, low: 10) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Lafayette In, Indiana**increased from 26/100 in W1 to 73/100 in W12, averaging 24.4/100 (12-week high: 73, low: 10) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ##### Methodology & Source Disclosure
 

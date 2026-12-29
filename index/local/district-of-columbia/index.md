@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across District of 
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **District of Columbia**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **33/100**with primary search focus on **"None Detected"**across 1 tracked Nielsen DMAs in District of Columbia. For state compliance metrics, see the [District of Columbia regulatory framework](https://cryptocasinomedia.com/regulation/us/district-of-columbia/) .
+Welcome to the CryptoCasinoMedia coverage hub for **District of Columbia**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **68/100**with primary search focus on **"None Detected"**across 1 tracked Nielsen DMAs in District of Columbia. For state compliance metrics, see the [District of Columbia regulatory framework](https://cryptocasinomedia.com/regulation/us/district-of-columbia/) .
 
 ### Is Crypto Casino Gambling Legal in District of Columbia in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional sweepstakes under D.C. Code § 22-1701)
 Regulator
 Office of Lottery and Gaming (OLG)
-- [District of Columbia DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in District of Columbia this week Search-trend analysis for District of Columbia recorded a relative attention index of 33/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/district-of-columbia/how-crypto-gaming-search-trends-changed-district-of-columbia-last-week/)
+- [District of Columbia DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in District of Columbia this week Search-trend analysis for District of Columbia recorded a relative attention index of 68/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/district-of-columbia/how-crypto-gaming-search-trends-changed-district-of-columbia-last-week/)
 - [District of Columbia RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in District of Columbia by Search Interest See which tracked crypto-casino brands are attracting the most search attention in District of Columbia, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/district-of-columbia/top-10-crypto-casinos-district-of-columbia/)
 - [District of Columbia LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: District of Columbia (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for District of Columbia. Read legal guide →](https://cryptocasinomedia.com/local/district-of-columbia/crypto-gambling-and-advertising-legal-regulatory-guide-district-of-columbia-2026/)
 - [DISTRICT OF COLUMBIA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in District of Columbia: Gambling Winnings & State Rules (2026) Authoritative breakdown of District of Columbia Office of Tax and Revenue (OTR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for District of Columbia. Read tax guide →](https://cryptocasinomedia.com/local/district-of-columbia/crypto-casino-taxes-district-of-columbia/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 26 | 44 | -18 |
-| W2 | Oct 4 – Oct 10, 2026 | 30 | 50 | -20 |
-| W3 | Oct 11 – Oct 17, 2026 | 20 | 36 | -16 |
-| W4 | Oct 18 – Oct 24, 2026 | 20 | 39 | -19 |
-| W5 | Oct 25 – Oct 31, 2026 | 27 | 50 | -23 |
-| W6 | Nov 1 – Nov 7, 2026 | 26 | 45 | -19 |
-| W7 | Nov 8 – Nov 14, 2026 | 18 | 33 | -15 |
-| W8 | Nov 15 – Nov 21, 2026 | 30 | 52 | -22 |
-| W9 | Nov 22 – Nov 28, 2026 | 42 | 72 | -30 |
-| W10 | Nov 29 – Dec 5, 2026 | 34 | 59 | -25 |
-| W11 | Dec 6 – Dec 12, 2026 | 34 | 61 | -27 |
-| W12 | Dec 13 – Dec 19, 2026 | 33 | 61 | -28 |
+| W1 | Oct 4 – Oct 10, 2026 | 56 | 54 | +2 |
+| W2 | Oct 11 – Oct 17, 2026 | 40 | 38 | +2 |
+| W3 | Oct 18 – Oct 24, 2026 | 43 | 43 | 0 |
+| W4 | Oct 25 – Oct 31, 2026 | 56 | 57 | -1 |
+| W5 | Nov 1 – Nov 7, 2026 | 45 | 46 | -1 |
+| W6 | Nov 8 – Nov 14, 2026 | 39 | 38 | +1 |
+| W7 | Nov 15 – Nov 21, 2026 | 53 | 53 | 0 |
+| W8 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
+| W9 | Nov 29 – Dec 5, 2026 | 62 | 60 | +2 |
+| W10 | Dec 6 – Dec 12, 2026 | 74 | 72 | +2 |
+| W11 | Dec 13 – Dec 19, 2026 | 66 | 66 | 0 |
+| W12 | Dec 20 – Dec 26, 2026 | 68 | 69 | -1 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **District of Columbia**increased from 26/100 in W1 to 33/100 in W12, averaging 28.3/100 (12-week high: 42, low: 18) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **District of Columbia**increased from 56/100 in W1 to 68/100 in W12, averaging 56.2/100 (12-week high: 74, low: 39) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore District of Columbia Markets (1 DMAs)
 

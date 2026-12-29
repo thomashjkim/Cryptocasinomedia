@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Harrisburg-Lancaster-Lebanon-York (Harrisburg PA)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **56/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Harrisburg-Lancaster-Lebanon-York (Harrisburg PA)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **55/100**with primary search focus on **"None Detected"**.
 
 [View Harrisburg-Lancaster-Lebanon-York Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/pennsylvania/harrisburg-lancaster-lebanon-york/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Harrisburg Lancaste
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Harrisburg Lancaster Lebanon York or Pennsylvania is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Council on Compulsive Gambling of Pennsylvania: 1-800-GAMBLER**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Harrisburg-Lancaster-Lebanon-York DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Harrisburg-Lancaster-Lebanon-York this week Search-trend analysis for Harrisburg-Lancaster-Lebanon-York recorded a relative attention index of 56/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/pennsylvania/harrisburg-lancaster-lebanon-york/how-crypto-gaming-search-trends-changed-harrisburg-lancaster-lebanon-york-last-week/)
+- [Harrisburg-Lancaster-Lebanon-York DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Harrisburg-Lancaster-Lebanon-York this week Search-trend analysis for Harrisburg-Lancaster-Lebanon-York recorded a relative attention index of 55/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/pennsylvania/harrisburg-lancaster-lebanon-york/how-crypto-gaming-search-trends-changed-harrisburg-lancaster-lebanon-york-last-week/)
 - [Harrisburg-Lancaster-Lebanon-York LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Harrisburg-Lancaster-Lebanon-York (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Harrisburg-Lancaster-Lebanon-York. Read legal guide →](https://cryptocasinomedia.com/local/pennsylvania/harrisburg-lancaster-lebanon-york/crypto-gambling-and-advertising-legal-regulatory-guide-harrisburg-lancaster-lebanon-york-2026/)
 
 #### 12-Week Search Attention Trend — Harrisburg-Lancaster-Lebanon-York
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 57 | 44 | +13 |
-| W2 | Oct 4 – Oct 10, 2026 | 68 | 50 | +18 |
-| W3 | Oct 11 – Oct 17, 2026 | 74 | 36 | +38 |
-| W4 | Oct 18 – Oct 24, 2026 | 60 | 39 | +21 |
-| W5 | Oct 25 – Oct 31, 2026 | 63 | 50 | +13 |
-| W6 | Nov 1 – Nov 7, 2026 | 58 | 45 | +13 |
-| W7 | Nov 8 – Nov 14, 2026 | 51 | 33 | +18 |
-| W8 | Nov 15 – Nov 21, 2026 | 59 | 52 | +7 |
-| W9 | Nov 22 – Nov 28, 2026 | 65 | 72 | -7 |
-| W10 | Nov 29 – Dec 5, 2026 | 46 | 59 | -13 |
-| W11 | Dec 6 – Dec 12, 2026 | 54 | 61 | -7 |
-| W12 | Dec 13 – Dec 19, 2026 | 56 | 61 | -5 |
+| W1 | Oct 4 – Oct 10, 2026 | 59 | 54 | +5 |
+| W2 | Oct 11 – Oct 17, 2026 | 73 | 38 | +35 |
+| W3 | Oct 18 – Oct 24, 2026 | 55 | 43 | +12 |
+| W4 | Oct 25 – Oct 31, 2026 | 54 | 57 | -3 |
+| W5 | Nov 1 – Nov 7, 2026 | 54 | 46 | +8 |
+| W6 | Nov 8 – Nov 14, 2026 | 51 | 38 | +13 |
+| W7 | Nov 15 – Nov 21, 2026 | 55 | 53 | +2 |
+| W8 | Nov 22 – Nov 28, 2026 | 43 | 72 | -29 |
+| W9 | Nov 29 – Dec 5, 2026 | 54 | 60 | -6 |
+| W10 | Dec 6 – Dec 12, 2026 | 58 | 72 | -14 |
+| W11 | Dec 13 – Dec 19, 2026 | 60 | 66 | -6 |
+| W12 | Dec 20 – Dec 26, 2026 | 55 | 69 | -14 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Harrisburg Lancaster Lebanon York, Pennsylvania**eased from 57/100 in W1 to 56/100 in W12, averaging 59.2/100 (12-week high: 74, low: 46) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Harrisburg Lancaster Lebanon York, Pennsylvania**eased from 59/100 in W1 to 55/100 in W12, averaging 55.9/100 (12-week high: 73, low: 43) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Pennsylvania Markets
 

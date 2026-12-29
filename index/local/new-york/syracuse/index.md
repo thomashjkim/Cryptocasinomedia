@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Syracuse (Syracuse NY)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **45/100**with primary search focus on **"bitcoin casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Syracuse (Syracuse NY)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **51/100**with primary search focus on **"bitcoin casino"**.
 
 [View Syracuse Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/new-york/syracuse/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Syracuse metro are 
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Syracuse or New York is experiencing gaming-related concerns, free and confidential support is available 24/7 via **New York State Problem Gambling Resource Centers: 1-877-8-HOPENY (Text HOPENY to 467369)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Syracuse DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Syracuse this week Search-trend analysis for Syracuse recorded a relative attention index of 45/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/new-york/syracuse/how-crypto-gaming-search-trends-changed-syracuse-last-week/)
+- [Syracuse DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Syracuse this week Search-trend analysis for Syracuse recorded a relative attention index of 51/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/new-york/syracuse/how-crypto-gaming-search-trends-changed-syracuse-last-week/)
 - [Syracuse LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Syracuse (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Syracuse. Read legal guide →](https://cryptocasinomedia.com/local/new-york/syracuse/crypto-gambling-and-advertising-legal-regulatory-guide-syracuse-2026/)
 
 #### 12-Week Search Attention Trend — Syracuse
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 49 | 44 | +5 |
-| W2 | Oct 4 – Oct 10, 2026 | 74 | 50 | +24 |
-| W3 | Oct 11 – Oct 17, 2026 | 59 | 36 | +23 |
-| W4 | Oct 18 – Oct 24, 2026 | 58 | 39 | +19 |
-| W5 | Oct 25 – Oct 31, 2026 | 51 | 50 | +1 |
-| W6 | Nov 1 – Nov 7, 2026 | 49 | 45 | +4 |
-| W7 | Nov 8 – Nov 14, 2026 | 36 | 33 | +3 |
-| W8 | Nov 15 – Nov 21, 2026 | 46 | 52 | -6 |
-| W9 | Nov 22 – Nov 28, 2026 | 53 | 72 | -19 |
-| W10 | Nov 29 – Dec 5, 2026 | 43 | 59 | -16 |
-| W11 | Dec 6 – Dec 12, 2026 | 52 | 61 | -9 |
-| W12 | Dec 13 – Dec 19, 2026 | 45 | 61 | -16 |
+| W1 | Oct 4 – Oct 10, 2026 | 74 | 54 | +20 |
+| W2 | Oct 11 – Oct 17, 2026 | 62 | 38 | +24 |
+| W3 | Oct 18 – Oct 24, 2026 | 61 | 43 | +18 |
+| W4 | Oct 25 – Oct 31, 2026 | 55 | 57 | -2 |
+| W5 | Nov 1 – Nov 7, 2026 | 51 | 46 | +5 |
+| W6 | Nov 8 – Nov 14, 2026 | 33 | 38 | -5 |
+| W7 | Nov 15 – Nov 21, 2026 | 45 | 53 | -8 |
+| W8 | Nov 22 – Nov 28, 2026 | 55 | 72 | -17 |
+| W9 | Nov 29 – Dec 5, 2026 | 46 | 60 | -14 |
+| W10 | Dec 6 – Dec 12, 2026 | 57 | 72 | -15 |
+| W11 | Dec 13 – Dec 19, 2026 | 48 | 66 | -18 |
+| W12 | Dec 20 – Dec 26, 2026 | 51 | 69 | -18 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Syracuse, New York**eased from 49/100 in W1 to 45/100 in W12, averaging 51.2/100 (12-week high: 74, low: 36) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Syracuse, New York**eased from 74/100 in W1 to 51/100 in W12, averaging 53.2/100 (12-week high: 74, low: 33) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More New York Markets
 

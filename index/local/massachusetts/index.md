@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Massachusett
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Massachusetts**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **65/100**with primary search focus on **"sports betting"**across 3 tracked Nielsen DMAs in Massachusetts. For state compliance metrics, see the [Massachusetts regulatory framework](https://cryptocasinomedia.com/regulation/us/massachusetts/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Massachusetts**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"sports betting"**across 3 tracked Nielsen DMAs in Massachusetts. For state compliance metrics, see the [Massachusetts regulatory framework](https://cryptocasinomedia.com/regulation/us/massachusetts/) .
 
 ### Is Crypto Casino Gambling Legal in Massachusetts in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under M.G.L. c. 271 § 7)
 Regulator
 Massachusetts Gaming Commission (MGC)
-- [Massachusetts DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Massachusetts this week Search-trend analysis for Massachusetts recorded a relative attention index of 65/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/massachusetts/how-crypto-gaming-search-trends-changed-massachusetts-last-week/)
+- [Massachusetts DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Massachusetts this week Search-trend analysis for Massachusetts recorded a relative attention index of 72/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/massachusetts/how-crypto-gaming-search-trends-changed-massachusetts-last-week/)
 - [Massachusetts RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Massachusetts by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Massachusetts, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/massachusetts/top-10-crypto-casinos-massachusetts/)
 - [Massachusetts LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Massachusetts (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Massachusetts. Read legal guide →](https://cryptocasinomedia.com/local/massachusetts/crypto-gambling-and-advertising-legal-regulatory-guide-massachusetts-2026/)
 - [MASSACHUSETTS TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Massachusetts: Gambling Winnings & State Rules (2026) Authoritative breakdown of Massachusetts Department of Revenue (DOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Massachusetts. Read tax guide →](https://cryptocasinomedia.com/local/massachusetts/crypto-casino-taxes-massachusetts/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 10 | 44 | -34 |
-| W2 | Oct 4 – Oct 10, 2026 | 38 | 50 | -12 |
-| W3 | Oct 11 – Oct 17, 2026 | 10 | 36 | -26 |
-| W4 | Oct 18 – Oct 24, 2026 | 10 | 39 | -29 |
-| W5 | Oct 25 – Oct 31, 2026 | 53 | 50 | +3 |
-| W6 | Nov 1 – Nov 7, 2026 | 10 | 45 | -35 |
-| W7 | Nov 8 – Nov 14, 2026 | 65 | 33 | +32 |
-| W8 | Nov 15 – Nov 21, 2026 | 10 | 52 | -42 |
-| W9 | Nov 22 – Nov 28, 2026 | 26 | 72 | -46 |
-| W10 | Nov 29 – Dec 5, 2026 | 61 | 59 | +2 |
-| W11 | Dec 6 – Dec 12, 2026 | 72 | 61 | +11 |
-| W12 | Dec 13 – Dec 19, 2026 | 65 | 61 | +4 |
+| W1 | Oct 4 – Oct 10, 2026 | 10 | 54 | -44 |
+| W2 | Oct 11 – Oct 17, 2026 | 10 | 38 | -28 |
+| W3 | Oct 18 – Oct 24, 2026 | 26 | 43 | -17 |
+| W4 | Oct 25 – Oct 31, 2026 | 26 | 57 | -31 |
+| W5 | Nov 1 – Nov 7, 2026 | 54 | 46 | +8 |
+| W6 | Nov 8 – Nov 14, 2026 | 10 | 38 | -28 |
+| W7 | Nov 15 – Nov 21, 2026 | 10 | 53 | -43 |
+| W8 | Nov 22 – Nov 28, 2026 | 33 | 72 | -39 |
+| W9 | Nov 29 – Dec 5, 2026 | 63 | 60 | +3 |
+| W10 | Dec 6 – Dec 12, 2026 | 10 | 72 | -62 |
+| W11 | Dec 13 – Dec 19, 2026 | 51 | 66 | -15 |
+| W12 | Dec 20 – Dec 26, 2026 | 72 | 69 | +3 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Massachusetts**increased from 10/100 in W1 to 65/100 in W12, averaging 35.8/100 (12-week high: 72, low: 10) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Massachusetts**increased from 10/100 in W1 to 72/100 in W12, averaging 31.2/100 (12-week high: 72, low: 10) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Massachusetts Markets (3 DMAs)
 

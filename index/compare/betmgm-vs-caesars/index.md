@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/betmgm-vs-caesars/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/betmgm-vs-caesars/data.json
 - **Category**: Sportsbook
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: BetMGM: 251 articles tracked | Caesars Entertainment: 405 articles tracked
 
 ## Quick Answer: BetMGM vs Caesars Entertainment

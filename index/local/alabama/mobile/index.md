@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Mobile-Pensacola (Mobile AL)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **59/100**with primary search focus on **"sweepstakes casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Mobile-Pensacola (Mobile AL)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **67/100**with primary search focus on **"sweepstakes casino"**.
 
 [View Mobile-Pensacola Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/alabama/mobile/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Mobile metro are mo
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Mobile or Alabama is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Alabama Council on Compulsive Gambling: 1-334-279-8601 (or 1-800-GAMBLER)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Mobile-Pensacola DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Mobile-Pensacola this week Search-trend analysis for Mobile-Pensacola recorded a relative attention index of 59/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/alabama/mobile/how-crypto-gaming-search-trends-changed-mobile-last-week/)
+- [Mobile-Pensacola DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Mobile-Pensacola this week Search-trend analysis for Mobile-Pensacola recorded a relative attention index of 67/100 with top search term "sweepstakes casino". Read full data report →](https://cryptocasinomedia.com/local/alabama/mobile/how-crypto-gaming-search-trends-changed-mobile-last-week/)
 - [Mobile-Pensacola LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Mobile-Pensacola (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Mobile-Pensacola. Read legal guide →](https://cryptocasinomedia.com/local/alabama/mobile/crypto-gambling-and-advertising-legal-regulatory-guide-mobile-2026/)
 
 #### 12-Week Search Attention Trend — Mobile-Pensacola
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 43 | 44 | -1 |
-| W2 | Oct 4 – Oct 10, 2026 | 48 | 50 | -2 |
-| W3 | Oct 11 – Oct 17, 2026 | 35 | 36 | -1 |
-| W4 | Oct 18 – Oct 24, 2026 | 38 | 39 | -1 |
-| W5 | Oct 25 – Oct 31, 2026 | 49 | 50 | -1 |
-| W6 | Nov 1 – Nov 7, 2026 | 44 | 45 | -1 |
-| W7 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
-| W8 | Nov 15 – Nov 21, 2026 | 54 | 52 | +2 |
-| W9 | Nov 22 – Nov 28, 2026 | 70 | 72 | -2 |
-| W10 | Nov 29 – Dec 5, 2026 | 58 | 59 | -1 |
-| W11 | Dec 6 – Dec 12, 2026 | 59 | 61 | -2 |
-| W12 | Dec 13 – Dec 19, 2026 | 59 | 61 | -2 |
+| W1 | Oct 4 – Oct 10, 2026 | 53 | 54 | -1 |
+| W2 | Oct 11 – Oct 17, 2026 | 36 | 38 | -2 |
+| W3 | Oct 18 – Oct 24, 2026 | 42 | 43 | -1 |
+| W4 | Oct 25 – Oct 31, 2026 | 56 | 57 | -1 |
+| W5 | Nov 1 – Nov 7, 2026 | 45 | 46 | -1 |
+| W6 | Nov 8 – Nov 14, 2026 | 37 | 38 | -1 |
+| W7 | Nov 15 – Nov 21, 2026 | 54 | 53 | +1 |
+| W8 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
+| W9 | Nov 29 – Dec 5, 2026 | 58 | 60 | -2 |
+| W10 | Dec 6 – Dec 12, 2026 | 71 | 72 | -1 |
+| W11 | Dec 13 – Dec 19, 2026 | 64 | 66 | -2 |
+| W12 | Dec 20 – Dec 26, 2026 | 67 | 69 | -2 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Mobile, Alabama**increased from 43/100 in W1 to 59/100 in W12, averaging 49.2/100 (12-week high: 70, low: 34) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Mobile, Alabama**increased from 53/100 in W1 to 67/100 in W12, averaging 54.8/100 (12-week high: 74, low: 36) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Alabama Markets
 

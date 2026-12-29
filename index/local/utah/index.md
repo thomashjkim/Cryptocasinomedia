@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Utah media m
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Utah**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"solana casino"**across 1 tracked Nielsen DMAs in Utah. For state compliance metrics, see the [Utah regulatory framework](https://cryptocasinomedia.com/regulation/us/utah/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Utah**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **69/100**with primary search focus on **"solana casino"**across 1 tracked Nielsen DMAs in Utah. For state compliance metrics, see the [Utah regulatory framework](https://cryptocasinomedia.com/regulation/us/utah/) .
 
 ### Is Crypto Casino Gambling Legal in Utah in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Prohibited (Utah Code § 76-10-1102; explicit constitutional ban prohibits all gambling and simulated sweepstakes with prizes)
 Regulator
 Utah Attorney General
-- [Utah DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Utah this week Search-trend analysis for Utah recorded a relative attention index of 61/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/utah/how-crypto-gaming-search-trends-changed-utah-last-week/)
+- [Utah DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Utah this week Search-trend analysis for Utah recorded a relative attention index of 69/100 with top search term "solana casino". Read full data report →](https://cryptocasinomedia.com/local/utah/how-crypto-gaming-search-trends-changed-utah-last-week/)
 - [Utah RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Utah by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Utah, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/utah/top-10-crypto-casinos-utah/)
 - [Utah LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Utah (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Utah. Read legal guide →](https://cryptocasinomedia.com/local/utah/crypto-gambling-and-advertising-legal-regulatory-guide-utah-2026/)
 - [UTAH TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Utah: Gambling Winnings & State Rules (2026) Authoritative breakdown of Utah State Tax Commission policies, IRS federal reporting, loss deductions, and digital asset capital gains for Utah. Read tax guide →](https://cryptocasinomedia.com/local/utah/crypto-casino-taxes-utah/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 46 | 44 | +2 |
-| W2 | Oct 4 – Oct 10, 2026 | 50 | 50 | 0 |
-| W3 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
-| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
-| W5 | Oct 25 – Oct 31, 2026 | 49 | 50 | -1 |
-| W6 | Nov 1 – Nov 7, 2026 | 46 | 45 | +1 |
-| W7 | Nov 8 – Nov 14, 2026 | 35 | 33 | +2 |
-| W8 | Nov 15 – Nov 21, 2026 | 52 | 52 | 0 |
-| W9 | Nov 22 – Nov 28, 2026 | 74 | 72 | +2 |
-| W10 | Nov 29 – Dec 5, 2026 | 59 | 59 | 0 |
-| W11 | Dec 6 – Dec 12, 2026 | 62 | 61 | +1 |
-| W12 | Dec 13 – Dec 19, 2026 | 61 | 61 | 0 |
+| W1 | Oct 4 – Oct 10, 2026 | 56 | 54 | +2 |
+| W2 | Oct 11 – Oct 17, 2026 | 38 | 38 | 0 |
+| W3 | Oct 18 – Oct 24, 2026 | 44 | 43 | +1 |
+| W4 | Oct 25 – Oct 31, 2026 | 57 | 57 | 0 |
+| W5 | Nov 1 – Nov 7, 2026 | 45 | 46 | -1 |
+| W6 | Nov 8 – Nov 14, 2026 | 39 | 38 | +1 |
+| W7 | Nov 15 – Nov 21, 2026 | 55 | 53 | +2 |
+| W8 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W9 | Nov 29 – Dec 5, 2026 | 62 | 60 | +2 |
+| W10 | Dec 6 – Dec 12, 2026 | 72 | 72 | 0 |
+| W11 | Dec 13 – Dec 19, 2026 | 67 | 66 | +1 |
+| W12 | Dec 20 – Dec 26, 2026 | 69 | 69 | 0 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Utah**increased from 46/100 in W1 to 61/100 in W12, averaging 50.8/100 (12-week high: 74, low: 35) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Utah**increased from 56/100 in W1 to 69/100 in W12, averaging 56.3/100 (12-week high: 72, low: 38) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Utah Markets (1 DMAs)
 

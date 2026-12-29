@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Nebraska med
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Nebraska**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"bitcoin casino"**across 5 tracked Nielsen DMAs in Nebraska. For state compliance metrics, see the [Nebraska regulatory framework](https://cryptocasinomedia.com/regulation/us/nebraska/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Nebraska**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **69/100**with primary search focus on **"bitcoin casino"**across 5 tracked Nielsen DMAs in Nebraska. For state compliance metrics, see the [Nebraska regulatory framework](https://cryptocasinomedia.com/regulation/us/nebraska/) .
 
 ### Is Crypto Casino Gambling Legal in Nebraska in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional rules under Neb. Rev. Stat. § 28-1101)
 Regulator
 Nebraska Racing and Gaming Commission (NRGC)
-- [Nebraska DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Nebraska this week Search-trend analysis for Nebraska recorded a relative attention index of 61/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/nebraska/how-crypto-gaming-search-trends-changed-nebraska-last-week/)
+- [Nebraska DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Nebraska this week Search-trend analysis for Nebraska recorded a relative attention index of 69/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/nebraska/how-crypto-gaming-search-trends-changed-nebraska-last-week/)
 - [Nebraska RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Nebraska by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Nebraska, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/nebraska/top-10-crypto-casinos-nebraska/)
 - [Nebraska LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Nebraska (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Nebraska. Read legal guide →](https://cryptocasinomedia.com/local/nebraska/crypto-gambling-and-advertising-legal-regulatory-guide-nebraska-2026/)
 - [NEBRASKA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Nebraska: Gambling Winnings & State Rules (2026) Authoritative breakdown of Nebraska Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Nebraska. Read tax guide →](https://cryptocasinomedia.com/local/nebraska/crypto-casino-taxes-nebraska/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 43 | 44 | -1 |
-| W2 | Oct 4 – Oct 10, 2026 | 51 | 50 | +1 |
-| W3 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
-| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
-| W5 | Oct 25 – Oct 31, 2026 | 51 | 50 | +1 |
-| W6 | Nov 1 – Nov 7, 2026 | 47 | 45 | +2 |
-| W7 | Nov 8 – Nov 14, 2026 | 33 | 33 | 0 |
-| W8 | Nov 15 – Nov 21, 2026 | 51 | 52 | -1 |
-| W9 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
-| W10 | Nov 29 – Dec 5, 2026 | 60 | 59 | +1 |
-| W11 | Dec 6 – Dec 12, 2026 | 63 | 61 | +2 |
-| W12 | Dec 13 – Dec 19, 2026 | 61 | 61 | 0 |
+| W1 | Oct 4 – Oct 10, 2026 | 53 | 54 | -1 |
+| W2 | Oct 11 – Oct 17, 2026 | 39 | 38 | +1 |
+| W3 | Oct 18 – Oct 24, 2026 | 45 | 43 | +2 |
+| W4 | Oct 25 – Oct 31, 2026 | 57 | 57 | 0 |
+| W5 | Nov 1 – Nov 7, 2026 | 47 | 46 | +1 |
+| W6 | Nov 8 – Nov 14, 2026 | 40 | 38 | +2 |
+| W7 | Nov 15 – Nov 21, 2026 | 53 | 53 | 0 |
+| W8 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W9 | Nov 29 – Dec 5, 2026 | 59 | 60 | -1 |
+| W10 | Dec 6 – Dec 12, 2026 | 73 | 72 | +1 |
+| W11 | Dec 13 – Dec 19, 2026 | 68 | 66 | +2 |
+| W12 | Dec 20 – Dec 26, 2026 | 69 | 69 | 0 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Nebraska**increased from 43/100 in W1 to 61/100 in W12, averaging 50.7/100 (12-week high: 71, low: 33) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Nebraska**increased from 53/100 in W1 to 69/100 in W12, averaging 56.2/100 (12-week high: 73, low: 39) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Nebraska Markets (5 DMAs)
 

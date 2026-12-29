@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Salisbury (Salisbury MD)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **29/100**with primary search focus on **"bitcoin casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Salisbury (Salisbury MD)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **33/100**with primary search focus on **"bitcoin casino"**.
 
 [View Salisbury Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/maryland/salisbury/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Salisbury metro are
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Salisbury or Maryland is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Maryland Center of Excellence on Problem Gambling: 1-800-GAMBLER**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Salisbury DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Salisbury this week Search-trend analysis for Salisbury recorded a relative attention index of 29/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/maryland/salisbury/how-crypto-gaming-search-trends-changed-salisbury-last-week/)
+- [Salisbury DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Salisbury this week Search-trend analysis for Salisbury recorded a relative attention index of 33/100 with top search term "bitcoin casino". Read full data report →](https://cryptocasinomedia.com/local/maryland/salisbury/how-crypto-gaming-search-trends-changed-salisbury-last-week/)
 - [Salisbury LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Salisbury (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Salisbury. Read legal guide →](https://cryptocasinomedia.com/local/maryland/salisbury/crypto-gambling-and-advertising-legal-regulatory-guide-salisbury-2026/)
 
 #### 12-Week Search Attention Trend — Salisbury
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 11 | 44 | -33 |
-| W2 | Oct 4 – Oct 10, 2026 | 31 | 50 | -19 |
-| W3 | Oct 11 – Oct 17, 2026 | 11 | 36 | -25 |
-| W4 | Oct 18 – Oct 24, 2026 | 11 | 39 | -28 |
-| W5 | Oct 25 – Oct 31, 2026 | 32 | 50 | -18 |
-| W6 | Nov 1 – Nov 7, 2026 | 74 | 45 | +29 |
-| W7 | Nov 8 – Nov 14, 2026 | 12 | 33 | -21 |
-| W8 | Nov 15 – Nov 21, 2026 | 26 | 52 | -26 |
-| W9 | Nov 22 – Nov 28, 2026 | 30 | 72 | -42 |
-| W10 | Nov 29 – Dec 5, 2026 | 12 | 59 | -47 |
-| W11 | Dec 6 – Dec 12, 2026 | 28 | 61 | -33 |
-| W12 | Dec 13 – Dec 19, 2026 | 29 | 61 | -32 |
+| W1 | Oct 4 – Oct 10, 2026 | 14 | 54 | -40 |
+| W2 | Oct 11 – Oct 17, 2026 | 18 | 38 | -20 |
+| W3 | Oct 18 – Oct 24, 2026 | 11 | 43 | -32 |
+| W4 | Oct 25 – Oct 31, 2026 | 11 | 57 | -46 |
+| W5 | Nov 1 – Nov 7, 2026 | 73 | 46 | +27 |
+| W6 | Nov 8 – Nov 14, 2026 | 12 | 38 | -26 |
+| W7 | Nov 15 – Nov 21, 2026 | 20 | 53 | -33 |
+| W8 | Nov 22 – Nov 28, 2026 | 57 | 72 | -15 |
+| W9 | Nov 29 – Dec 5, 2026 | 11 | 60 | -49 |
+| W10 | Dec 6 – Dec 12, 2026 | 12 | 72 | -60 |
+| W11 | Dec 13 – Dec 19, 2026 | 23 | 66 | -43 |
+| W12 | Dec 20 – Dec 26, 2026 | 33 | 69 | -36 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Salisbury, Maryland**increased from 11/100 in W1 to 29/100 in W12, averaging 25.6/100 (12-week high: 74, low: 11) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Salisbury, Maryland**increased from 14/100 in W1 to 33/100 in W12, averaging 24.6/100 (12-week high: 73, low: 11) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Maryland Markets
 

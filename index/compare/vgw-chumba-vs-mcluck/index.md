@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/vgw-chumba-vs-mcluck/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/vgw-chumba-vs-mcluck/data.json
 - **Category**: Sweepstakes
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: VGW (Chumba / Luckyland): 77 articles tracked | McLuck (B2Services): 5 articles tracked
 
 ## Quick Answer: VGW (Chumba / Luckyland) vs McLuck (B2Services)

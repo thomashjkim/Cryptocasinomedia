@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/prizepicks-vs-underdog/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/prizepicks-vs-underdog/data.json
 - **Category**: Sportsbook & DFS
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: PrizePicks: 41 articles tracked | Underdog: 11 articles tracked
 
 ## Quick Answer: PrizePicks vs Underdog

@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Augusta-Aiken (Augusta GA)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **68/100**with primary search focus on **"sports betting"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Augusta-Aiken (Augusta GA)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **71/100**with primary search focus on **"sports betting"**.
 
 [View Augusta-Aiken Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/georgia/augusta/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Augusta metro are m
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Augusta or Georgia is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Georgia Council on Problem Gambling: 1-800-GAMBLER (1-800-426-2537)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Augusta-Aiken DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Augusta-Aiken this week Search-trend analysis for Augusta-Aiken recorded a relative attention index of 68/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/georgia/augusta/how-crypto-gaming-search-trends-changed-augusta-last-week/)
+- [Augusta-Aiken DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Augusta-Aiken this week Search-trend analysis for Augusta-Aiken recorded a relative attention index of 71/100 with top search term "sports betting". Read full data report →](https://cryptocasinomedia.com/local/georgia/augusta/how-crypto-gaming-search-trends-changed-augusta-last-week/)
 - [Augusta-Aiken LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Augusta-Aiken (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Augusta-Aiken. Read legal guide →](https://cryptocasinomedia.com/local/georgia/augusta/crypto-gambling-and-advertising-legal-regulatory-guide-augusta-2026/)
 
 #### 12-Week Search Attention Trend — Augusta-Aiken
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 32 | 44 | -12 |
-| W2 | Oct 4 – Oct 10, 2026 | 72 | 50 | +22 |
-| W3 | Oct 11 – Oct 17, 2026 | 63 | 36 | +27 |
-| W4 | Oct 18 – Oct 24, 2026 | 35 | 39 | -4 |
-| W5 | Oct 25 – Oct 31, 2026 | 9 | 50 | -41 |
-| W6 | Nov 1 – Nov 7, 2026 | 24 | 45 | -21 |
-| W7 | Nov 8 – Nov 14, 2026 | 31 | 33 | -2 |
-| W8 | Nov 15 – Nov 21, 2026 | 35 | 52 | -17 |
-| W9 | Nov 22 – Nov 28, 2026 | 35 | 72 | -37 |
-| W10 | Nov 29 – Dec 5, 2026 | 38 | 59 | -21 |
-| W11 | Dec 6 – Dec 12, 2026 | 64 | 61 | +3 |
-| W12 | Dec 13 – Dec 19, 2026 | 68 | 61 | +7 |
+| W1 | Oct 4 – Oct 10, 2026 | 57 | 54 | +3 |
+| W2 | Oct 11 – Oct 17, 2026 | 44 | 38 | +6 |
+| W3 | Oct 18 – Oct 24, 2026 | 35 | 43 | -8 |
+| W4 | Oct 25 – Oct 31, 2026 | 12 | 57 | -45 |
+| W5 | Nov 1 – Nov 7, 2026 | 24 | 46 | -22 |
+| W6 | Nov 8 – Nov 14, 2026 | 12 | 38 | -26 |
+| W7 | Nov 15 – Nov 21, 2026 | 34 | 53 | -19 |
+| W8 | Nov 22 – Nov 28, 2026 | 38 | 72 | -34 |
+| W9 | Nov 29 – Dec 5, 2026 | 14 | 60 | -46 |
+| W10 | Dec 6 – Dec 12, 2026 | 15 | 72 | -57 |
+| W11 | Dec 13 – Dec 19, 2026 | 49 | 66 | -17 |
+| W12 | Dec 20 – Dec 26, 2026 | 71 | 69 | +2 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Augusta, Georgia**increased from 32/100 in W1 to 68/100 in W12, averaging 42.2/100 (12-week high: 72, low: 9) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Augusta, Georgia**increased from 57/100 in W1 to 71/100 in W12, averaging 33.8/100 (12-week high: 71, low: 12) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Georgia Markets
 

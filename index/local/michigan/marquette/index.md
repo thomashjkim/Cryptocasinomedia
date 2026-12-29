@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Marquette (Marquette MI)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **58/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Marquette (Marquette MI)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **70/100**with primary search focus on **"None Detected"**.
 
 [View Marquette Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/michigan/marquette/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Marquette metro are
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Marquette or Michigan is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Michigan Department of Health & Human Services Gambling Helpline: 1-800-270-7117**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Marquette DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Marquette this week Search-trend analysis for Marquette recorded a relative attention index of 58/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/michigan/marquette/how-crypto-gaming-search-trends-changed-marquette-last-week/)
+- [Marquette DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Marquette this week Search-trend analysis for Marquette recorded a relative attention index of 70/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/michigan/marquette/how-crypto-gaming-search-trends-changed-marquette-last-week/)
 - [Marquette LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Marquette (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Marquette. Read legal guide →](https://cryptocasinomedia.com/local/michigan/marquette/crypto-gambling-and-advertising-legal-regulatory-guide-marquette-2026/)
 
 #### 12-Week Search Attention Trend — Marquette
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 65 | 44 | +21 |
-| W2 | Oct 4 – Oct 10, 2026 | 61 | 50 | +11 |
-| W3 | Oct 11 – Oct 17, 2026 | 55 | 36 | +19 |
-| W4 | Oct 18 – Oct 24, 2026 | 63 | 39 | +24 |
-| W5 | Oct 25 – Oct 31, 2026 | 50 | 50 | 0 |
-| W6 | Nov 1 – Nov 7, 2026 | 73 | 45 | +28 |
-| W7 | Nov 8 – Nov 14, 2026 | 49 | 33 | +16 |
-| W8 | Nov 15 – Nov 21, 2026 | 59 | 52 | +7 |
-| W9 | Nov 22 – Nov 28, 2026 | 75 | 72 | +3 |
-| W10 | Nov 29 – Dec 5, 2026 | 69 | 59 | +10 |
-| W11 | Dec 6 – Dec 12, 2026 | 60 | 61 | -1 |
-| W12 | Dec 13 – Dec 19, 2026 | 58 | 61 | -3 |
+| W1 | Oct 4 – Oct 10, 2026 | 64 | 54 | +10 |
+| W2 | Oct 11 – Oct 17, 2026 | 64 | 38 | +26 |
+| W3 | Oct 18 – Oct 24, 2026 | 61 | 43 | +18 |
+| W4 | Oct 25 – Oct 31, 2026 | 47 | 57 | -10 |
+| W5 | Nov 1 – Nov 7, 2026 | 71 | 46 | +25 |
+| W6 | Nov 8 – Nov 14, 2026 | 58 | 38 | +20 |
+| W7 | Nov 15 – Nov 21, 2026 | 45 | 53 | -8 |
+| W8 | Nov 22 – Nov 28, 2026 | 76 | 72 | +4 |
+| W9 | Nov 29 – Dec 5, 2026 | 68 | 60 | +8 |
+| W10 | Dec 6 – Dec 12, 2026 | 51 | 72 | -21 |
+| W11 | Dec 13 – Dec 19, 2026 | 56 | 66 | -10 |
+| W12 | Dec 20 – Dec 26, 2026 | 70 | 69 | +1 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Marquette, Michigan**eased from 65/100 in W1 to 58/100 in W12, averaging 61.4/100 (12-week high: 75, low: 49) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Marquette, Michigan**increased from 64/100 in W1 to 70/100 in W12, averaging 60.9/100 (12-week high: 76, low: 45) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Michigan Markets
 

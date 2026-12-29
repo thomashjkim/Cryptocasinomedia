@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Mississippi 
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Mississippi**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"prediction market"**across 7 tracked Nielsen DMAs in Mississippi. For state compliance metrics, see the [Mississippi regulatory framework](https://cryptocasinomedia.com/regulation/us/mississippi/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Mississippi**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **69/100**with primary search focus on **"prediction market"**across 7 tracked Nielsen DMAs in Mississippi. For state compliance metrics, see the [Mississippi regulatory framework](https://cryptocasinomedia.com/regulation/us/mississippi/) .
 
 ### Is Crypto Casino Gambling Legal in Mississippi in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional sweepstakes under Miss. Code Ann. § 97-33-1)
 Regulator
 Mississippi Gaming Commission (MGC)
-- [Mississippi DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Mississippi this week Search-trend analysis for Mississippi recorded a relative attention index of 61/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/mississippi/how-crypto-gaming-search-trends-changed-mississippi-last-week/)
+- [Mississippi DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Mississippi this week Search-trend analysis for Mississippi recorded a relative attention index of 69/100 with top search term "prediction market". Read full data report →](https://cryptocasinomedia.com/local/mississippi/how-crypto-gaming-search-trends-changed-mississippi-last-week/)
 - [Mississippi RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Mississippi by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Mississippi, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/mississippi/top-10-crypto-casinos-mississippi/)
 - [Mississippi LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Mississippi (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Mississippi. Read legal guide →](https://cryptocasinomedia.com/local/mississippi/crypto-gambling-and-advertising-legal-regulatory-guide-mississippi-2026/)
 - [MISSISSIPPI TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Mississippi: Gambling Winnings & State Rules (2026) Authoritative breakdown of Mississippi Department of Revenue policies, IRS federal reporting, loss deductions, and digital asset capital gains for Mississippi. Read tax guide →](https://cryptocasinomedia.com/local/mississippi/crypto-casino-taxes-mississippi/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 45 | 44 | +1 |
-| W2 | Oct 4 – Oct 10, 2026 | 52 | 50 | +2 |
-| W3 | Oct 11 – Oct 17, 2026 | 38 | 36 | +2 |
-| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
-| W5 | Oct 25 – Oct 31, 2026 | 51 | 50 | +1 |
-| W6 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
-| W7 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
-| W8 | Nov 15 – Nov 21, 2026 | 52 | 52 | 0 |
-| W9 | Nov 22 – Nov 28, 2026 | 73 | 72 | +1 |
-| W10 | Nov 29 – Dec 5, 2026 | 61 | 59 | +2 |
-| W11 | Dec 6 – Dec 12, 2026 | 63 | 61 | +2 |
-| W12 | Dec 13 – Dec 19, 2026 | 61 | 61 | 0 |
+| W1 | Oct 4 – Oct 10, 2026 | 55 | 54 | +1 |
+| W2 | Oct 11 – Oct 17, 2026 | 40 | 38 | +2 |
+| W3 | Oct 18 – Oct 24, 2026 | 45 | 43 | +2 |
+| W4 | Oct 25 – Oct 31, 2026 | 57 | 57 | 0 |
+| W5 | Nov 1 – Nov 7, 2026 | 47 | 46 | +1 |
+| W6 | Nov 8 – Nov 14, 2026 | 38 | 38 | 0 |
+| W7 | Nov 15 – Nov 21, 2026 | 54 | 53 | +1 |
+| W8 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W9 | Nov 29 – Dec 5, 2026 | 61 | 60 | +1 |
+| W10 | Dec 6 – Dec 12, 2026 | 74 | 72 | +2 |
+| W11 | Dec 13 – Dec 19, 2026 | 68 | 66 | +2 |
+| W12 | Dec 20 – Dec 26, 2026 | 69 | 69 | 0 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Mississippi**increased from 45/100 in W1 to 61/100 in W12, averaging 51.2/100 (12-week high: 73, low: 34) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Mississippi**increased from 55/100 in W1 to 69/100 in W12, averaging 56.7/100 (12-week high: 74, low: 38) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Mississippi Markets (7 DMAs)
 

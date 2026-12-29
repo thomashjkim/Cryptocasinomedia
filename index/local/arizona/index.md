@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across Arizona medi
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Arizona**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **66/100**with primary search focus on **"stake casino"**across 3 tracked Nielsen DMAs in Arizona. For state compliance metrics, see the [Arizona regulatory framework](https://cryptocasinomedia.com/regulation/us/arizona/) .
+Welcome to the CryptoCasinoMedia coverage hub for **Arizona**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **72/100**with primary search focus on **"stake casino"**across 3 tracked Nielsen DMAs in Arizona. For state compliance metrics, see the [Arizona regulatory framework](https://cryptocasinomedia.com/regulation/us/arizona/) .
 
 ### Is Crypto Casino Gambling Legal in Arizona in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Available (Standard promotional compliance under A.R.S. § 13-3301)
 Regulator
 Arizona Department of Gaming (ADG)
-- [Arizona DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Arizona this week Search-trend analysis for Arizona recorded a relative attention index of 66/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/arizona/how-crypto-gaming-search-trends-changed-arizona-last-week/)
+- [Arizona DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Arizona this week Search-trend analysis for Arizona recorded a relative attention index of 72/100 with top search term "stake casino". Read full data report →](https://cryptocasinomedia.com/local/arizona/how-crypto-gaming-search-trends-changed-arizona-last-week/)
 - [Arizona RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in Arizona by Search Interest See which tracked crypto-casino brands are attracting the most search attention in Arizona, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/arizona/top-10-crypto-casinos-arizona/)
 - [Arizona LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Arizona (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Arizona. Read legal guide →](https://cryptocasinomedia.com/local/arizona/crypto-gambling-and-advertising-legal-regulatory-guide-arizona-2026/)
 - [ARIZONA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in Arizona: Gambling Winnings & State Rules (2026) Authoritative breakdown of Arizona Department of Revenue (ADOR) policies, IRS federal reporting, loss deductions, and digital asset capital gains for Arizona. Read tax guide →](https://cryptocasinomedia.com/local/arizona/crypto-casino-taxes-arizona/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 20 | 44 | -24 |
-| W2 | Oct 4 – Oct 10, 2026 | 10 | 50 | -40 |
-| W3 | Oct 11 – Oct 17, 2026 | 20 | 36 | -16 |
-| W4 | Oct 18 – Oct 24, 2026 | 34 | 39 | -5 |
-| W5 | Oct 25 – Oct 31, 2026 | 18 | 50 | -32 |
-| W6 | Nov 1 – Nov 7, 2026 | 21 | 45 | -24 |
-| W7 | Nov 8 – Nov 14, 2026 | 22 | 33 | -11 |
-| W8 | Nov 15 – Nov 21, 2026 | 10 | 52 | -42 |
-| W9 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
-| W10 | Nov 29 – Dec 5, 2026 | 38 | 59 | -21 |
-| W11 | Dec 6 – Dec 12, 2026 | 61 | 61 | 0 |
-| W12 | Dec 13 – Dec 19, 2026 | 66 | 61 | +5 |
+| W1 | Oct 4 – Oct 10, 2026 | 41 | 54 | -13 |
+| W2 | Oct 11 – Oct 17, 2026 | 10 | 38 | -28 |
+| W3 | Oct 18 – Oct 24, 2026 | 14 | 43 | -29 |
+| W4 | Oct 25 – Oct 31, 2026 | 14 | 57 | -43 |
+| W5 | Nov 1 – Nov 7, 2026 | 19 | 46 | -27 |
+| W6 | Nov 8 – Nov 14, 2026 | 66 | 38 | +28 |
+| W7 | Nov 15 – Nov 21, 2026 | 15 | 53 | -38 |
+| W8 | Nov 22 – Nov 28, 2026 | 26 | 72 | -46 |
+| W9 | Nov 29 – Dec 5, 2026 | 54 | 60 | -6 |
+| W10 | Dec 6 – Dec 12, 2026 | 29 | 72 | -43 |
+| W11 | Dec 13 – Dec 19, 2026 | 49 | 66 | -17 |
+| W12 | Dec 20 – Dec 26, 2026 | 72 | 69 | +3 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Arizona**increased from 20/100 in W1 to 66/100 in W12, averaging 32.7/100 (12-week high: 72, low: 10) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Arizona**increased from 41/100 in W1 to 72/100 in W12, averaging 34.1/100 (12-week high: 72, low: 10) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore Arizona Markets (3 DMAs)
 

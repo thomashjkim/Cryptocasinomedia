@@ -36,22 +36,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 26 | 44 | -18 |
-| W2 | Oct 4 – Oct 10, 2026 | 28 | 50 | -22 |
-| W3 | Oct 11 – Oct 17, 2026 | 31 | 36 | -5 |
-| W4 | Oct 18 – Oct 24, 2026 | 72 | 39 | +33 |
-| W5 | Oct 25 – Oct 31, 2026 | 27 | 50 | -23 |
-| W6 | Nov 1 – Nov 7, 2026 | 25 | 45 | -20 |
-| W7 | Nov 8 – Nov 14, 2026 | 36 | 33 | +3 |
-| W8 | Nov 15 – Nov 21, 2026 | 29 | 52 | -23 |
-| W9 | Nov 22 – Nov 28, 2026 | 12 | 72 | -60 |
-| W10 | Nov 29 – Dec 5, 2026 | 12 | 59 | -47 |
-| W11 | Dec 6 – Dec 12, 2026 | 73 | 61 | +12 |
-| W12 | Dec 13 – Dec 19, 2026 | 74 | 61 | +13 |
+| W1 | Oct 4 – Oct 10, 2026 | 74 | 54 | +20 |
+| W2 | Oct 11 – Oct 17, 2026 | 52 | 38 | +14 |
+| W3 | Oct 18 – Oct 24, 2026 | 12 | 43 | -31 |
+| W4 | Oct 25 – Oct 31, 2026 | 12 | 57 | -45 |
+| W5 | Nov 1 – Nov 7, 2026 | 30 | 46 | -16 |
+| W6 | Nov 8 – Nov 14, 2026 | 25 | 38 | -13 |
+| W7 | Nov 15 – Nov 21, 2026 | 12 | 53 | -41 |
+| W8 | Nov 22 – Nov 28, 2026 | 28 | 72 | -44 |
+| W9 | Nov 29 – Dec 5, 2026 | 36 | 60 | -24 |
+| W10 | Dec 6 – Dec 12, 2026 | 12 | 72 | -60 |
+| W11 | Dec 13 – Dec 19, 2026 | 54 | 66 | -12 |
+| W12 | Dec 20 – Dec 26, 2026 | 74 | 69 | +5 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Yakima Pasco Richland Kennewick, Washington**increased from 26/100 in W1 to 74/100 in W12, averaging 37.1/100 (12-week high: 74, low: 12) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Yakima Pasco Richland Kennewick, Washington**held steady from 74/100 in W1 to 74/100 in W12, averaging 35.1/100 (12-week high: 74, low: 12) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ##### Methodology & Source Disclosure
 

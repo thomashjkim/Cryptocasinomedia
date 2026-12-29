@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Lima (Lima OH)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **69/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Lima (Lima OH)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **73/100**with primary search focus on **"None Detected"**.
 
 [View Lima Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/ohio/lima/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Lima metro are moni
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Lima or Ohio is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Ohio Problem Gambling Helpline: 1-800-589-9966 (Text '4HOPE' to 741741)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Lima DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Lima this week Search-trend analysis for Lima recorded a relative attention index of 69/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/ohio/lima/how-crypto-gaming-search-trends-changed-lima-last-week/)
+- [Lima DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Lima this week Search-trend analysis for Lima recorded a relative attention index of 73/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/ohio/lima/how-crypto-gaming-search-trends-changed-lima-last-week/)
 - [Lima LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Lima (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Lima. Read legal guide →](https://cryptocasinomedia.com/local/ohio/lima/crypto-gambling-and-advertising-legal-regulatory-guide-lima-2026/)
 
 #### 12-Week Search Attention Trend — Lima
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 29 | 44 | -15 |
-| W2 | Oct 4 – Oct 10, 2026 | 19 | 50 | -31 |
-| W3 | Oct 11 – Oct 17, 2026 | 13 | 36 | -23 |
-| W4 | Oct 18 – Oct 24, 2026 | 28 | 39 | -11 |
-| W5 | Oct 25 – Oct 31, 2026 | 36 | 50 | -14 |
-| W6 | Nov 1 – Nov 7, 2026 | 19 | 45 | -26 |
-| W7 | Nov 8 – Nov 14, 2026 | 52 | 33 | +19 |
-| W8 | Nov 15 – Nov 21, 2026 | 31 | 52 | -21 |
-| W9 | Nov 22 – Nov 28, 2026 | 50 | 72 | -22 |
-| W10 | Nov 29 – Dec 5, 2026 | 14 | 59 | -45 |
-| W11 | Dec 6 – Dec 12, 2026 | 73 | 61 | +12 |
-| W12 | Dec 13 – Dec 19, 2026 | 69 | 61 | +8 |
+| W1 | Oct 4 – Oct 10, 2026 | 35 | 54 | -19 |
+| W2 | Oct 11 – Oct 17, 2026 | 31 | 38 | -7 |
+| W3 | Oct 18 – Oct 24, 2026 | 30 | 43 | -13 |
+| W4 | Oct 25 – Oct 31, 2026 | 38 | 57 | -19 |
+| W5 | Nov 1 – Nov 7, 2026 | 36 | 46 | -10 |
+| W6 | Nov 8 – Nov 14, 2026 | 52 | 38 | +14 |
+| W7 | Nov 15 – Nov 21, 2026 | 28 | 53 | -25 |
+| W8 | Nov 22 – Nov 28, 2026 | 29 | 72 | -43 |
+| W9 | Nov 29 – Dec 5, 2026 | 15 | 60 | -45 |
+| W10 | Dec 6 – Dec 12, 2026 | 14 | 72 | -58 |
+| W11 | Dec 13 – Dec 19, 2026 | 51 | 66 | -15 |
+| W12 | Dec 20 – Dec 26, 2026 | 73 | 69 | +4 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Lima, Ohio**increased from 29/100 in W1 to 69/100 in W12, averaging 36.1/100 (12-week high: 73, low: 13) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Lima, Ohio**increased from 35/100 in W1 to 73/100 in W12, averaging 36.0/100 (12-week high: 73, low: 14) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Ohio Markets
 

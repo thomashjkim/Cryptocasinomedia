@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/kambi-vs-betconstruct/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/kambi-vs-betconstruct/data.json
 - **Category**: B2B Platforms
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: Kambi Group: 233 articles tracked | BetConstruct: 224 articles tracked
 
 ## Quick Answer: Kambi Group vs BetConstruct

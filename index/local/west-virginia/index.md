@@ -15,7 +15,7 @@ Search-trend, legal regulatory analysis, and market coverage across West Virgini
 
 ### Category Overview & Local Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **West Virginia**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in West Virginia. For state compliance metrics, see the [West Virginia regulatory framework](https://cryptocasinomedia.com/regulation/us/west-virginia/) .
+Welcome to the CryptoCasinoMedia coverage hub for **West Virginia**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **69/100**with primary search focus on **"crypto casino"**across 6 tracked Nielsen DMAs in West Virginia. For state compliance metrics, see the [West Virginia regulatory framework](https://cryptocasinomedia.com/regulation/us/west-virginia/) .
 
 ### Is Crypto Casino Gambling Legal in West Virginia in 2026?
 
@@ -29,7 +29,7 @@ Sweepstakes
 Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly)
 Regulator
 West Virginia Lottery Commission
-- [West Virginia DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in West Virginia this week Search-trend analysis for West Virginia recorded a relative attention index of 61/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/west-virginia/how-crypto-gaming-search-trends-changed-west-virginia-last-week/)
+- [West Virginia DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in West Virginia this week Search-trend analysis for West Virginia recorded a relative attention index of 69/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/west-virginia/how-crypto-gaming-search-trends-changed-west-virginia-last-week/)
 - [West Virginia RANKING INDEX | SEP 17, 2026 Top 10 Crypto Casinos in West Virginia by Search Interest See which tracked crypto-casino brands are attracting the most search attention in West Virginia, based on CryptoCasinoMedia's Local Attention Score using public Google search-interest data. Read full rankings →](https://cryptocasinomedia.com/local/west-virginia/top-10-crypto-casinos-west-virginia/)
 - [West Virginia LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: West Virginia (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for West Virginia. Read legal guide →](https://cryptocasinomedia.com/local/west-virginia/crypto-gambling-and-advertising-legal-regulatory-guide-west-virginia-2026/)
 - [WEST VIRGINIA TAX & REVENUE GUIDE | SEP 17, 2026 Crypto Casino Taxes in West Virginia: Gambling Winnings & State Rules (2026) Authoritative breakdown of West Virginia State Tax Department policies, IRS federal reporting, loss deductions, and digital asset capital gains for West Virginia. Read tax guide →](https://cryptocasinomedia.com/local/west-virginia/crypto-casino-taxes-west-virginia/)
@@ -71,22 +71,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 44 | 44 | 0 |
-| W2 | Oct 4 – Oct 10, 2026 | 49 | 50 | -1 |
-| W3 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
-| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
-| W5 | Oct 25 – Oct 31, 2026 | 51 | 50 | +1 |
-| W6 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
-| W7 | Nov 8 – Nov 14, 2026 | 32 | 33 | -1 |
-| W8 | Nov 15 – Nov 21, 2026 | 51 | 52 | -1 |
-| W9 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
-| W10 | Nov 29 – Dec 5, 2026 | 58 | 59 | -1 |
-| W11 | Dec 6 – Dec 12, 2026 | 62 | 61 | +1 |
-| W12 | Dec 13 – Dec 19, 2026 | 61 | 61 | 0 |
+| W1 | Oct 4 – Oct 10, 2026 | 54 | 54 | 0 |
+| W2 | Oct 11 – Oct 17, 2026 | 37 | 38 | -1 |
+| W3 | Oct 18 – Oct 24, 2026 | 44 | 43 | +1 |
+| W4 | Oct 25 – Oct 31, 2026 | 57 | 57 | 0 |
+| W5 | Nov 1 – Nov 7, 2026 | 47 | 46 | +1 |
+| W6 | Nov 8 – Nov 14, 2026 | 38 | 38 | 0 |
+| W7 | Nov 15 – Nov 21, 2026 | 52 | 53 | -1 |
+| W8 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
+| W9 | Nov 29 – Dec 5, 2026 | 60 | 60 | 0 |
+| W10 | Dec 6 – Dec 12, 2026 | 71 | 72 | -1 |
+| W11 | Dec 13 – Dec 19, 2026 | 67 | 66 | +1 |
+| W12 | Dec 20 – Dec 26, 2026 | 69 | 69 | 0 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **West Virginia**increased from 44/100 in W1 to 61/100 in W12, averaging 50.1/100 (12-week high: 72, low: 32) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **West Virginia**increased from 54/100 in W1 to 69/100 in W12, averaging 55.6/100 (12-week high: 71, low: 37) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore West Virginia Markets (6 DMAs)
 

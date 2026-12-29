@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-ma-funding/data.csv
-- **Sample Size**: 73,320 indexed B2B articles (updated 2026-12-28T23:58:23Z)
+- **Sample Size**: 73,320 indexed B2B articles (updated 2026-12-29T00:19:54Z)
 
 | Deal Category | Mentions | Share (%) |
 | --- | --- | --- |

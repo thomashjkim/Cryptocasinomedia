@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Rochester-Mason City-Austin (Rochester MN)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **61/100**with primary search focus on **"None Detected"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Rochester-Mason City-Austin (Rochester MN)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **69/100**with primary search focus on **"None Detected"**.
 
 [View Rochester-Mason City-Austin Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/minnesota/rochester-mason-city-austin/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Rochester Mason Cit
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Rochester Mason City Austin or Minnesota is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Minnesota Problem Gambling Helpline: 1-800-333-HOPE (1-800-333-4673)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Rochester-Mason City-Austin DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Rochester-Mason City-Austin this week Search-trend analysis for Rochester-Mason City-Austin recorded a relative attention index of 61/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/minnesota/rochester-mason-city-austin/how-crypto-gaming-search-trends-changed-rochester-mason-city-austin-last-week/)
+- [Rochester-Mason City-Austin DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Rochester-Mason City-Austin this week Search-trend analysis for Rochester-Mason City-Austin recorded a relative attention index of 69/100 with top search term "None Detected". Read full data report →](https://cryptocasinomedia.com/local/minnesota/rochester-mason-city-austin/how-crypto-gaming-search-trends-changed-rochester-mason-city-austin-last-week/)
 - [Rochester-Mason City-Austin LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Rochester-Mason City-Austin (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Rochester-Mason City-Austin. Read legal guide →](https://cryptocasinomedia.com/local/minnesota/rochester-mason-city-austin/crypto-gambling-and-advertising-legal-regulatory-guide-rochester-mason-city-austin-2026/)
 
 #### 12-Week Search Attention Trend — Rochester-Mason City-Austin
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 44 | 44 | 0 |
-| W2 | Oct 4 – Oct 10, 2026 | 48 | 50 | -2 |
-| W3 | Oct 11 – Oct 17, 2026 | 33 | 36 | -3 |
-| W4 | Oct 18 – Oct 24, 2026 | 38 | 39 | -1 |
-| W5 | Oct 25 – Oct 31, 2026 | 50 | 50 | 0 |
-| W6 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
-| W7 | Nov 8 – Nov 14, 2026 | 34 | 33 | +1 |
-| W8 | Nov 15 – Nov 21, 2026 | 50 | 52 | -2 |
-| W9 | Nov 22 – Nov 28, 2026 | 71 | 72 | -1 |
-| W10 | Nov 29 – Dec 5, 2026 | 58 | 59 | -1 |
-| W11 | Dec 6 – Dec 12, 2026 | 58 | 61 | -3 |
-| W12 | Dec 13 – Dec 19, 2026 | 61 | 61 | 0 |
+| W1 | Oct 4 – Oct 10, 2026 | 54 | 54 | 0 |
+| W2 | Oct 11 – Oct 17, 2026 | 36 | 38 | -2 |
+| W3 | Oct 18 – Oct 24, 2026 | 40 | 43 | -3 |
+| W4 | Oct 25 – Oct 31, 2026 | 56 | 57 | -1 |
+| W5 | Nov 1 – Nov 7, 2026 | 46 | 46 | 0 |
+| W6 | Nov 8 – Nov 14, 2026 | 38 | 38 | 0 |
+| W7 | Nov 15 – Nov 21, 2026 | 54 | 53 | +1 |
+| W8 | Nov 22 – Nov 28, 2026 | 70 | 72 | -2 |
+| W9 | Nov 29 – Dec 5, 2026 | 59 | 60 | -1 |
+| W10 | Dec 6 – Dec 12, 2026 | 71 | 72 | -1 |
+| W11 | Dec 13 – Dec 19, 2026 | 63 | 66 | -3 |
+| W12 | Dec 20 – Dec 26, 2026 | 69 | 69 | 0 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Rochester Mason City Austin, Minnesota**increased from 44/100 in W1 to 61/100 in W12, averaging 49.2/100 (12-week high: 71, low: 33) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Rochester Mason City Austin, Minnesota**increased from 54/100 in W1 to 69/100 in W12, averaging 54.7/100 (12-week high: 71, low: 36) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Minnesota Markets
 

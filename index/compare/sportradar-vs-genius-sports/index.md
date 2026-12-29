@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/sportradar-vs-genius-sports/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/sportradar-vs-genius-sports/data.json
 - **Category**: Sports Data B2B
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: Sportradar: 358 articles tracked | Genius Sports: 145 articles tracked
 
 ## Quick Answer: Sportradar vs Genius Sports

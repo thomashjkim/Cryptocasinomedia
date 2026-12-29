@@ -15,7 +15,7 @@ Metropolitan search-trend, legal regulatory analysis, and weekly data stories fo
 
 ### Category Overview & Metro Market Scope
 
-Welcome to the CryptoCasinoMedia coverage hub for **Portland OR (Portland OR)**. During the weekly period ending December 19, 2026, relative search activity reached a CCM Attention Index score of **62/100**with primary search focus on **"crypto casino"**.
+Welcome to the CryptoCasinoMedia coverage hub for **Portland OR (Portland OR)**. During the weekly period ending December 26, 2026, relative search activity reached a CCM Attention Index score of **70/100**with primary search focus on **"crypto casino"**.
 
 [View Portland OR Regulatory Overview & Directory →](https://cryptocasinomedia.com/regulation/us/oregon/portland/)
 Local Intelligence
@@ -39,7 +39,7 @@ Digital asset transmissions and payment solutions within the Portland metro are 
 
 **Responsible Gaming & Local Crisis Support:** If you or a household member in Portland or Oregon is experiencing gaming-related concerns, free and confidential support is available 24/7 via **Oregon Problem Gambling Resource: 1-877-MY-LIMIT (1-877-695-4648)**or the National Problem Gambling Helpline at **1-800-GAMBLER (1-800-522-4700)**.
 [Confidential Help 24/7 →](https://www.ncpgambling.org)
-- [Portland OR DATA REPORT | DEC 21, 2026 How crypto gaming search trends changed in Portland OR this week Search-trend analysis for Portland OR recorded a relative attention index of 62/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/oregon/portland/how-crypto-gaming-search-trends-changed-portland-last-week/)
+- [Portland OR DATA REPORT | DEC 29, 2026 How crypto gaming search trends changed in Portland OR this week Search-trend analysis for Portland OR recorded a relative attention index of 70/100 with top search term "crypto casino". Read full data report →](https://cryptocasinomedia.com/local/oregon/portland/how-crypto-gaming-search-trends-changed-portland-last-week/)
 - [Portland OR LEGAL & REGULATORY | SEP 17, 2026 Crypto Gambling & Advertising Legal Regulatory Guide: Portland OR (2026) Authoritative legal framework, consumer protection statutes, advertising disclosures, and digital asset regulations for Portland OR. Read legal guide →](https://cryptocasinomedia.com/local/oregon/portland/crypto-gambling-and-advertising-legal-regulatory-guide-portland-2026/)
 
 #### 12-Week Search Attention Trend — Portland OR
@@ -53,22 +53,22 @@ U.S. Avg
 
 | Week | Observation Window | Market Score | U.S. Benchmark | Spread |
 | --- | --- | --- | --- | --- |
-| W1 | Sep 27 – Oct 3, 2026 | 41 | 44 | -3 |
-| W2 | Oct 4 – Oct 10, 2026 | 49 | 50 | -1 |
-| W3 | Oct 11 – Oct 17, 2026 | 37 | 36 | +1 |
-| W4 | Oct 18 – Oct 24, 2026 | 39 | 39 | 0 |
-| W5 | Oct 25 – Oct 31, 2026 | 48 | 50 | -2 |
-| W6 | Nov 1 – Nov 7, 2026 | 45 | 45 | 0 |
-| W7 | Nov 8 – Nov 14, 2026 | 33 | 33 | 0 |
-| W8 | Nov 15 – Nov 21, 2026 | 52 | 52 | 0 |
-| W9 | Nov 22 – Nov 28, 2026 | 69 | 72 | -3 |
-| W10 | Nov 29 – Dec 5, 2026 | 59 | 59 | 0 |
-| W11 | Dec 6 – Dec 12, 2026 | 61 | 61 | 0 |
-| W12 | Dec 13 – Dec 19, 2026 | 62 | 61 | +1 |
+| W1 | Oct 4 – Oct 10, 2026 | 51 | 54 | -3 |
+| W2 | Oct 11 – Oct 17, 2026 | 37 | 38 | -1 |
+| W3 | Oct 18 – Oct 24, 2026 | 44 | 43 | +1 |
+| W4 | Oct 25 – Oct 31, 2026 | 57 | 57 | 0 |
+| W5 | Nov 1 – Nov 7, 2026 | 44 | 46 | -2 |
+| W6 | Nov 8 – Nov 14, 2026 | 38 | 38 | 0 |
+| W7 | Nov 15 – Nov 21, 2026 | 53 | 53 | 0 |
+| W8 | Nov 22 – Nov 28, 2026 | 72 | 72 | 0 |
+| W9 | Nov 29 – Dec 5, 2026 | 57 | 60 | -3 |
+| W10 | Dec 6 – Dec 12, 2026 | 72 | 72 | 0 |
+| W11 | Dec 13 – Dec 19, 2026 | 66 | 66 | 0 |
+| W12 | Dec 20 – Dec 26, 2026 | 70 | 69 | +1 |
 
-Over the 12-week observation cycle (September 27 to December 19, 2026), search attention for crypto casino terms in **Portland, Oregon**increased from 41/100 in W1 to 62/100 in W12, averaging 49.6/100 (12-week high: 69, low: 33) against the national baseline (which moved from 44 to 61).
+Over the 12-week observation cycle (October 4 to December 26, 2026), search attention for crypto casino terms in **Portland, Oregon**increased from 51/100 in W1 to 70/100 in W12, averaging 55.1/100 (12-week high: 72, low: 37) against the national baseline (which moved from 54 to 69).
 
-Data period: September 27 – December 19, 2026 | Last verified: December 21, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
+Data period: October 4 – December 26, 2026 | Last verified: December 29, 2026 | Source: Google Trends Live Dataset via CryptoCasinoMedia Research
 
 ### Explore More Oregon Markets
 

@@ -2,7 +2,7 @@
 
 - **Hub URL**: https://cryptocasinomedia.com/compare/
 - **Total Comparisons**: 20
-- **Last Updated**: 2026-12-28
+- **Last Updated**: 2026-12-29
 
 | Comparison | Category | Machine Formats |
 | --- | --- | --- |

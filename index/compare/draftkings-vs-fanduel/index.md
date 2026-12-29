@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/data.json
 - **Category**: Sportsbook
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: DraftKings: 502 articles tracked | FanDuel: 345 articles tracked
 
 ## Quick Answer: DraftKings vs FanDuel

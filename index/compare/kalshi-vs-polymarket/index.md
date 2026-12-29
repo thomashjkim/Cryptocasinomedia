@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/kalshi-vs-polymarket/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/kalshi-vs-polymarket/data.json
 - **Category**: Prediction Markets
-- **Last Verified**: 2026-12-28
+- **Last Verified**: 2026-12-29
 - **Corpus Coverage**: Kalshi: 1,134 articles tracked | Polymarket: 703 articles tracked
 
 ## Quick Answer: Kalshi vs Polymarket
