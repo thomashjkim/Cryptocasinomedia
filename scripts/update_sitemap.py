@@ -409,7 +409,10 @@ for idx in range(0, len(archive_all), chunk_size):
 if archive_sitemap_defs:
     print(f"SUCCESS: Generated {len(archive_sitemap_defs)} split archive sitemaps covering {len(archive_all)} historical wire releases (500 URLs/file)!")
 
-# 4. Generate root sitemap index (sitemap.xml) referencing ONLY leaf <urlset> child sitemaps (no nested sitemapindex)
+# 4. Generate root sitemap index (sitemap.xml) referencing ONLY canonical HTML leaf <urlset> child sitemaps
+# Machine-readable JSON/MD feed indexes (json-feeds.xml & markdown-feeds.xml, 5,000 URLs/chunk) remain live
+# as standalone indexes linked from /llms.txt and HTTP Link headers so AI crawlers get 100% coverage
+# while Googlebot focuses crawl budget exclusively on canonical HTML pages.
 child_sitemaps_defs = [
     ("https://cryptocasinomedia.com/sitemaps/static.xml", static_sitemap_path),
     ("https://cryptocasinomedia.com/sitemaps/articles.xml", articles_sitemap_path),
@@ -418,7 +421,7 @@ child_sitemaps_defs = [
     ("https://cryptocasinomedia.com/sitemaps/authors.xml", authors_sitemap_path),
     ("https://cryptocasinomedia.com/sitemaps/topics.xml", os.path.join(PROJECT_ROOT, "index/sitemaps/topics.xml")),
     ("https://cryptocasinomedia.com/local-sitemap.xml", os.path.join(PROJECT_ROOT, "index/local-sitemap.xml")),
-] + json_feed_defs + md_feed_defs + archive_sitemap_defs
+] + archive_sitemap_defs
 
 # Only include news sitemap in index when there are active news articles published within 48h
 if recent_articles:
