@@ -92,7 +92,7 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What wagering terms and redemption rules govern the promotional incentives outlined in this update?",
+            "name": "Why can two quotes for the same bonus round differ?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Two studios quote the same feature. Both proposals say “ten free spins with a retrigger.” One includes a working browser demo with scripted outcomes. The other includes server-side game logic, a connector for one platform and a test for interrupted play."
@@ -100,7 +100,7 @@
           },
           {
             "@type": "Question",
-            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "name": "What test case should every bidder receive?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Before asking for a price, give every bidder the same small test case. Suppose a player earns ten free spins. The third spin awards five more. The server records the result, but the connection drops before the animation finishes. When the game reopens, what should the player see?"

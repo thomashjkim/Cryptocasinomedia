@@ -960,6 +960,18 @@ def clean_faq_subject(title):
     return t
 
 def generate_article_faqs(article):
+    custom_faqs = article.get('faqs')
+    if custom_faqs and isinstance(custom_faqs, list):
+        normalized = []
+        for f in custom_faqs:
+            if not isinstance(f, dict):
+                continue
+            q = f.get('question') or f.get('q') or f.get('name') or ''
+            a = f.get('answer') or f.get('a') or f.get('text') or ''
+            if q and a:
+                normalized.append({'question': q, 'answer': a})
+        if normalized:
+            return normalized
     title = article.get('title', '')
     comp = (article.get('company') or '').strip()
     lede = article.get('lede') or article.get('excerpt', '')
@@ -1141,6 +1153,12 @@ def renderArticlePage(slug):
     bodyHtml = f'<section id="core-announcement" data-semantic-role="body" data-key-entities="{", ".join(article["topics"])}">'
     for idx, p in enumerate(article['body'][1:]):
         p_formatted = inject_sponsored_rel(p)
+        if '<a ' not in p_formatted and 'https://' in p_formatted:
+            p_formatted = re.sub(
+                r'(https://[^\s<>"\')]+?)(?=[.,;:!?]*(?:\s|$))',
+                r'<a href="\1" target="_blank" rel="noopener nofollow" class="text-blue-700 underline hover:text-blue-900">\1</a>',
+                p_formatted
+            )
         if p.startswith('"') or p.startswith('“') or p.startswith('`'):
             bodyHtml += f'<blockquote id="quote-{idx+1}" data-semantic-role="editorial-quote" class="pl-4 border-l-4 border-blue-600 italic my-6 text-gray-700 font-serif font-medium text-lg leading-relaxed">{p_formatted}</blockquote>'
         else:

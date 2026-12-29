@@ -43,6 +43,16 @@
       "“Ask both studios to show the same interrupted round. The moment the browser closes, you can see which parts of the proposal belong to the artist, which belong to the game server and which still have no owner.” — Alex Freeman, Head of Public Relations, Giro Games Studio.",
       "Background & Technical References",
       "For a line-by-line production budget breakdown, see Giro Games Studio’s 2026 cost guide: https://girogames.com/blog/casino-game-development-cost-2026/. For technical guidance on verifying whether an interrupted round has been recorded, see: https://girogames.com/blog/unity-slot-round-recovery/. Cover illustration credited to Giro Games Studio."
+    ],
+    "faqs": [
+      {
+        "question": "Why can two quotes for the same bonus round differ?",
+        "answer": "Two studios quote the same feature. Both proposals say “ten free spins with a retrigger.” One includes a working browser demo with scripted outcomes. The other includes server-side game logic, a connector for one platform and a test for interrupted play."
+      },
+      {
+        "question": "What test case should every bidder receive?",
+        "answer": "Before asking for a price, give every bidder the same small test case. Suppose a player earns ten free spins. The third spin awards five more. The server records the result, but the connection drops before the animation finishes. When the game reopens, what should the player see?"
+      }
     ]
   },
   {
