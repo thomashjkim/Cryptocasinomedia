@@ -2,27 +2,27 @@
   "url": "https://cryptocasinomedia.com/brain/",
   "jsonUrl": "https://cryptocasinomedia.com/brain/data.json",
   "mdUrl": "https://cryptocasinomedia.com/brain/index.md",
-  "updatedAt": "2026-12-29T00:17:01Z",
+  "updatedAt": "2026-12-29T15:10:14Z",
   "overallStatus": "HEALTHY",
-  "totalCorpusArticles": 73320,
+  "totalCorpusArticles": 73322,
   "ssotFilesUpdated": [],
   "agentRuns": [
     {
       "agent": "Analyst: Trackers",
       "status": "PASS",
-      "durationSec": 4.9,
+      "durationSec": 5.5,
       "note": "- /trackers/igaming-ma-funding-tracker-2026/ (2,272 matched releases, latest: 2026-12-21)"
     },
     {
       "agent": "Analyst: Companies",
       "status": "PASS",
-      "durationSec": 25.4,
+      "durationSec": 30.6,
       "note": "Top 5 entities: Bitcoin (BTC) (11,340), Ethereum (ETH) (3,256), Ripple (XRP) (2,795), Binance (1,633), Kalshi (1,134)"
     },
     {
       "agent": "Analyst: Local 51-State",
       "status": "PASS",
-      "durationSec": 105.2,
+      "durationSec": 128.6,
       "note": "SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51 jurisdictions (10,791 matched articles)."
     },
     {
@@ -34,64 +34,64 @@
     {
       "agent": "Analyst: Datasets",
       "status": "PASS",
-      "durationSec": 50.6,
+      "durationSec": 63.1,
       "note": "SUCCESS: Added /datasets/ link to Footer 'Sections' on 0 existing static HTML pages."
     },
     {
       "agent": "Analyst: Agent Feeds",
       "status": "PASS",
-      "durationSec": 2.0,
+      "durationSec": 1.9,
       "note": "SUCCESS: Generated /feed.json (100 items), /data/latest.jsonl (1000 lines), /data/knowledge-graph.json (101 entities, 51 states, 8 datasets, 18 guides)"
     },
     {
       "agent": "MCP & SSOT Sync",
       "status": "PASS",
       "durationSec": 0.0,
-      "note": "Synced 73,320+ across: already up-to-date"
+      "note": "Synced 73,322+ across: already up-to-date"
     },
     {
       "agent": "MCP Docs (/mcp/)",
       "status": "PASS",
-      "durationSec": 1.8,
+      "durationSec": 1.7,
       "note": "SUCCESS: Generated /mcp/ Quickstart page (HTML, data.json, index.md) with 10 tools."
     },
     {
       "agent": "Agent Broadcast (MCP/NLWeb/WebSub)",
       "status": "PASS",
-      "durationSec": 7.6,
+      "durationSec": 7.7,
       "note": "SUCCESS: Agent Broadcast completed — MCP=PASS (tools=10), NLWeb=PASS, Registry=1.3.0, WebSub={'https://pubsubhubbub.appspot.com/': 'HTTP 204', 'https://pubsubhubbub.superfeedr.com/': 'HTTP 204'}"
     },
     {
       "agent": "Growth & Sales Agent",
       "status": "PASS",
-      "durationSec": 2.0,
+      "durationSec": 1.9,
       "note": "SUCCESS: Growth Agent generated 7 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/data/growth_brief.md"
     },
     {
       "agent": "Sitemap & llms.txt",
       "status": "PASS",
-      "durationSec": 3.6,
-      "note": "SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (163180 bytes, 358 articles, 51 state entries)."
+      "durationSec": 2.8,
+      "note": "SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (163921 bytes, 360 articles, 51 state entries)."
     },
     {
       "agent": "Auditor: CI Health Check",
       "status": "PASS",
-      "durationSec": 2.0,
+      "durationSec": 1.8,
       "note": "ALL CHECKS PASSED."
     },
     {
       "agent": "Distribution (Clean IndexNow)",
       "status": "PASS",
-      "durationSec": 0.4,
+      "durationSec": 0.7,
       "note": "HTTP 200 — submitted 17 clean HTML URLs"
     }
   ],
   "signals": {
-    "articlesLast7Days": 21,
+    "articlesLast7Days": 23,
     "articlesPrev30Days": 3256,
     "categoryTotals": {
       "payments": 27529,
-      "sportsbook": 24929,
+      "sportsbook": 24931,
       "crypto-casinos": 10537,
       "regulation": 9701,
       "sweepstakes": 596,
@@ -101,8 +101,8 @@
     },
     "categoryLast7Days": {
       "payments": 10,
+      "sportsbook": 7,
       "crypto-casinos": 5,
-      "sportsbook": 5,
       "regulation": 1
     },
     "topEntities": [
@@ -170,6 +170,18 @@
     },
     "latestHeadlines": [
       {
+        "date": "2026-12-29",
+        "title": "Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap",
+        "category": "sportsbook",
+        "url": "https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event",
+        "category": "sportsbook",
+        "url": "https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/"
+      },
+      {
         "date": "2026-12-28",
         "title": "What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes",
         "category": "crypto-casinos",
@@ -204,18 +216,6 @@
         "title": "Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker",
         "category": "sportsbook",
         "url": "https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Majority of Congressional Aides Refuse Gambling on Sports Betting",
-        "category": "sportsbook",
-        "url": "https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups",
-        "category": "crypto-casinos",
-        "url": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/"
       }
     ]
   }
