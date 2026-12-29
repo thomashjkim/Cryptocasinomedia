@@ -4,18 +4,18 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ripple/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ripple/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ripple/
-- **Indexed Coverage**: 2,795 articles (3.81% of 73,322-article corpus, 2018-03-06 to 2026-12-21)
+- **Indexed Coverage**: 2,883 articles (3.83% of 75,233-article corpus, 2018-03-06 to 2026-12-29)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ripple.com, https://www.wikidata.org/wiki/Q16203966
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 73,322 indexed B2B articles (2018-03-06 to 2026-12-21), Ripple (XRP) appears in 2,795 unique releases (3.81% corpus coverage share), concentrated primarily in payments (2,078), sportsbook (343), crypto-casinos (234) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +7.3% coverage volume.
+Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 75,233 indexed B2B articles (2018-03-06 to 2026-12-29), Ripple (XRP) appears in 2,883 unique releases (3.83% corpus coverage share), concentrated primarily in payments (2,105), sportsbook (352), crypto-casinos (286) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +7.4% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 2,795 unique news articles and press releases mentioning Ripple (XRP) across its 73,322-article corpus (3.81% share), spanning 2018-03-06 through 2026-12-21.
-- **Which iGaming and crypto verticals are most associated with Ripple (XRP)?** Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (2,078), sportsbook (343), crypto-casinos (234).
-- **What is the latest indexed announcement involving Ripple (XRP)?** The most recent indexed release (2026-12-21) is "XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance", available in HTML, structured data.json, and index.md formats.
+- **How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 2,883 unique news articles and press releases mentioning Ripple (XRP) across its 75,233-article corpus (3.83% share), spanning 2018-03-06 through 2026-12-29.
+- **Which iGaming and crypto verticals are most associated with Ripple (XRP)?** Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (2,105), sportsbook (352), crypto-casinos (286).
+- **What is the latest indexed announcement involving Ripple (XRP)?** The most recent indexed release (2026-12-29) is "Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (8)
 - **[M&A / Funding]** 2026-11-27 · Undisclosed — [Ripple Valuation Gap Hits 70% Across Two Funds, SEC Filing Shows](https://cryptocasinomedia.com/press-releases/ripple-valuation-gap-hits-70-across-two-funds-sec-filing-shows-2026/)
@@ -30,24 +30,25 @@ Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Paymen
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 2,078 | 74.3% |
-| sportsbook | 343 | 12.3% |
-| crypto-casinos | 234 | 8.4% |
-| regulation | 140 | 5.0% |
+| payments | 2,105 | 73.0% |
+| sportsbook | 352 | 12.2% |
+| crypto-casinos | 286 | 9.9% |
+| regulation | 140 | 4.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 591 |
+| 2026-Q4 | 592 |
 | 2026-Q3 | 551 |
-| 2026-Q2 | 273 |
-| 2026-Q1 | 286 |
-| 2025-Q4 | 102 |
-| 2025-Q1 | 1 |
-| 2024-Q3 | 127 |
-| 2024-Q2 | 3 |
+| 2026-Q2 | 277 |
+| 2026-Q1 | 287 |
+| 2025-Q4 | 118 |
+| 2025-Q3 | 12 |
+| 2025-Q2 | 32 |
+| 2025-Q1 | 23 |
 
-## Latest Indexed Releases (Top 20 of 2,795)
+## Latest Indexed Releases (Top 20 of 2,883)
+- [Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/) (2026-12-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/index.md)
 - [XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance](https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/) (2026-12-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/index.md)
 - [XRP Slumps Below $1 as ETF Outflows Mount, but Network Activity Keeps Climbing](https://cryptocasinomedia.com/press-releases/xrp-slumps-below-1-as-etf-outflows-mount-but-network-activity-keeps-climbing-2026/) (2026-12-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-slumps-below-1-as-etf-outflows-mount-but-network-activity-keeps-climbing-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-slumps-below-1-as-etf-outflows-mount-but-network-activity-keeps-climbing-2026/index.md)
 - [What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory… and Zero Gains](https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/) (2026-12-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/index.md)
@@ -67,4 +68,3 @@ Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Paymen
 - [Important Ripple News and XRP Price Update: December 11](https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-december-11-2026/) (2026-12-11 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-december-11-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-december-11-2026/index.md)
 - [Top Ripple Price Predictions as XRP Hovers Around $0.80](https://cryptocasinomedia.com/press-releases/top-ripple-price-predictions-as-xrp-hovers-around-080-2026/) (2026-12-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/top-ripple-price-predictions-as-xrp-hovers-around-080-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/top-ripple-price-predictions-as-xrp-hovers-around-080-2026/index.md)
 - [Japan’s SBI is building an XRP distribution network hiding in plain sight](https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/) (2026-12-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/index.md)
-- [Ripple (XRP) Price Predictions for this Week (December 10th)](https://cryptocasinomedia.com/press-releases/ripple-xrp-price-predictions-for-this-week-december-10th-2026/) (2026-12-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ripple-xrp-price-predictions-for-this-week-december-10th-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ripple-xrp-price-predictions-for-this-week-december-10th-2026/index.md)

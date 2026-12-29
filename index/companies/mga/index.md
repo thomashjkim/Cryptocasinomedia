@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mga/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mga/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mga/
-- **Indexed Coverage**: 122 articles (0.17% of 73,322-article corpus, 2015-06-17 to 2026-11-24)
+- **Indexed Coverage**: 122 articles (0.16% of 75,233-article corpus, 2015-06-17 to 2026-11-24)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.mga.org.mt, https://www.wikidata.org/wiki/Q25053023
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Malta Gaming Authority (MGA) is tracked by CryptoCasinoMedia as a European iGaming Licensing & Regulatory Body. Across 73,322 indexed B2B articles (2015-06-17 to 2026-11-24), Malta Gaming Authority (MGA) appears in 122 unique releases (0.17% corpus coverage share), concentrated primarily in regulation (78), sportsbook (40), payments (4) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.
+Malta Gaming Authority (MGA) is tracked by CryptoCasinoMedia as a European iGaming Licensing & Regulatory Body. Across 75,233 indexed B2B articles (2015-06-17 to 2026-11-24), Malta Gaming Authority (MGA) appears in 122 unique releases (0.16% corpus coverage share), concentrated primarily in regulation (78), sportsbook (40), payments (4) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Malta Gaming Authority (MGA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 122 unique news articles and press releases mentioning Malta Gaming Authority (MGA) across its 73,322-article corpus (0.17% share), spanning 2015-06-17 through 2026-11-24.
+- **How frequently is Malta Gaming Authority (MGA) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 122 unique news articles and press releases mentioning Malta Gaming Authority (MGA) across its 75,233-article corpus (0.16% share), spanning 2015-06-17 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Malta Gaming Authority (MGA)?** Across indexed coverage, Malta Gaming Authority (MGA) (European iGaming Licensing & Regulatory Body) appears most heavily in regulation (78), sportsbook (40), payments (4).
 - **What is the latest indexed announcement involving Malta Gaming Authority (MGA)?** The most recent indexed release (2026-11-24) is "MSI MGA and Red Bull Reunite to Define a New Benchmark for Global Esports", available in HTML, structured data.json, and index.md formats.
 

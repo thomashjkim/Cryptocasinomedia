@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/tether/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/tether/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/tether/
-- **Indexed Coverage**: 622 articles (0.85% of 73,322-article corpus, 2018-01-30 to 2026-12-21)
+- **Indexed Coverage**: 695 articles (0.92% of 75,233-article corpus, 2018-01-30 to 2026-12-21)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://tether.to, https://www.wikidata.org/wiki/Q51881548
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Tether (USDT) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Payment Rail. Across 73,322 indexed B2B articles (2018-01-30 to 2026-12-21), Tether (USDT) appears in 622 unique releases (0.85% corpus coverage share), concentrated primarily in payments (551), sportsbook (52), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +78.0% coverage volume.
+Tether (USDT) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Payment Rail. Across 75,233 indexed B2B articles (2018-01-30 to 2026-12-21), Tether (USDT) appears in 695 unique releases (0.92% corpus coverage share), concentrated primarily in payments (623), sportsbook (53), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +77.1% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Tether (USDT) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 622 unique news articles and press releases mentioning Tether (USDT) across its 73,322-article corpus (0.85% share), spanning 2018-01-30 through 2026-12-21.
-- **Which iGaming and crypto verticals are most associated with Tether (USDT)?** Across indexed coverage, Tether (USDT) (Stablecoin Issuer & Payment Rail) appears most heavily in payments (551), sportsbook (52), crypto-casinos (11).
+- **How frequently is Tether (USDT) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 695 unique news articles and press releases mentioning Tether (USDT) across its 75,233-article corpus (0.92% share), spanning 2018-01-30 through 2026-12-21.
+- **Which iGaming and crypto verticals are most associated with Tether (USDT)?** Across indexed coverage, Tether (USDT) (Stablecoin Issuer & Payment Rail) appears most heavily in payments (623), sportsbook (53), crypto-casinos (11).
 - **What is the latest indexed announcement involving Tether (USDT)?** The most recent indexed release (2026-12-21) is "Tether’s $55 million USDT wind-down reveals a growing liquidity divide", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
@@ -32,24 +32,24 @@ Tether (USDT) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Payment R
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 551 | 88.6% |
-| sportsbook | 52 | 8.4% |
-| crypto-casinos | 11 | 1.8% |
-| regulation | 8 | 1.3% |
+| payments | 623 | 89.6% |
+| sportsbook | 53 | 7.6% |
+| crypto-casinos | 11 | 1.6% |
+| regulation | 8 | 1.2% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 146 |
-| 2026-Q3 | 82 |
+| 2026-Q4 | 147 |
+| 2026-Q3 | 83 |
 | 2026-Q2 | 45 |
 | 2026-Q1 | 42 |
-| 2025-Q4 | 9 |
-| 2024-Q3 | 16 |
-| 2024-Q2 | 1 |
-| 2023-Q4 | 24 |
+| 2025-Q4 | 21 |
+| 2025-Q3 | 21 |
+| 2025-Q2 | 24 |
+| 2025-Q1 | 14 |
 
-## Latest Indexed Releases (Top 20 of 622)
+## Latest Indexed Releases (Top 20 of 695)
 - [Tether’s $55 million USDT wind-down reveals a growing liquidity divide](https://cryptocasinomedia.com/press-releases/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide-2026/) (2026-12-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide-2026/index.md)
 - [Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short](https://cryptocasinomedia.com/press-releases/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026/) (2026-12-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026/index.md)
 - [Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation](https://cryptocasinomedia.com/press-releases/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026/) (2026-12-19 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026/index.md)

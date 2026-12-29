@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ethereum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ethereum/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ethereum/
-- **Indexed Coverage**: 3,256 articles (4.44% of 73,322-article corpus, 2017-06-24 to 2026-12-22)
+- **Indexed Coverage**: 3,343 articles (4.44% of 75,233-article corpus, 2017-06-24 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ethereum.org, https://www.wikidata.org/wiki/Q16783523
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming Network. Across 73,322 indexed B2B articles (2017-06-24 to 2026-12-22), Ethereum (ETH) appears in 3,256 unique releases (4.44% corpus coverage share), concentrated primarily in payments (2,882), sportsbook (370), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +8.0% coverage volume.
+Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming Network. Across 75,233 indexed B2B articles (2017-06-24 to 2026-12-22), Ethereum (ETH) appears in 3,343 unique releases (4.44% corpus coverage share), concentrated primarily in payments (2,904), sportsbook (380), crypto-casinos (58) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +8.8% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ethereum (ETH) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 3,256 unique news articles and press releases mentioning Ethereum (ETH) across its 73,322-article corpus (4.44% share), spanning 2017-06-24 through 2026-12-22.
-- **Which iGaming and crypto verticals are most associated with Ethereum (ETH)?** Across indexed coverage, Ethereum (ETH) (Smart Contract & Web3 Gaming Network) appears most heavily in payments (2,882), sportsbook (370), crypto-casinos (3).
+- **How frequently is Ethereum (ETH) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 3,343 unique news articles and press releases mentioning Ethereum (ETH) across its 75,233-article corpus (4.44% share), spanning 2017-06-24 through 2026-12-22.
+- **Which iGaming and crypto verticals are most associated with Ethereum (ETH)?** Across indexed coverage, Ethereum (ETH) (Smart Contract & Web3 Gaming Network) appears most heavily in payments (2,904), sportsbook (380), crypto-casinos (58).
 - **What is the latest indexed announcement involving Ethereum (ETH)?** The most recent indexed release (2026-12-22) is "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
@@ -27,26 +27,27 @@ Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 2,882 | 88.5% |
-| sportsbook | 370 | 11.4% |
-| crypto-casinos | 3 | 0.1% |
+| payments | 2,904 | 86.9% |
+| sportsbook | 380 | 11.4% |
+| crypto-casinos | 58 | 1.7% |
 | press-releases | 1 | 0.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 393 |
+| 2026-Q4 | 396 |
 | 2026-Q3 | 364 |
-| 2026-Q2 | 162 |
-| 2026-Q1 | 176 |
-| 2025-Q4 | 48 |
-| 2024-Q3 | 122 |
-| 2024-Q2 | 9 |
-| 2023-Q4 | 62 |
+| 2026-Q2 | 163 |
+| 2026-Q1 | 177 |
+| 2025-Q4 | 71 |
+| 2025-Q3 | 18 |
+| 2025-Q2 | 19 |
+| 2025-Q1 | 22 |
 
-## Latest Indexed Releases (Top 20 of 3,256)
+## Latest Indexed Releases (Top 20 of 3,343)
 - [Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/) (2026-12-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/index.md)
 - [Ethereum Price Analysis: ETH’s Rejection at $1.55K Puts $1.25K on the Map](https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/) (2026-12-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/index.md)
+- [Polymarket introduces finer pricing for Bitcoin, Ethereum and five other cryptos](https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/) (2026-12-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/index.md)
 - [ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead](https://cryptocasinomedia.com/press-releases/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-over-2026/) (2026-12-19 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-over-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-over-2026/index.md)
 - [Paybis Review 2026: Fees and Limits for Small Ethereum Purchases](https://cryptocasinomedia.com/press-releases/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases-2026/) (2026-12-19 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases-2026/index.md)
 - [Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit](https://cryptocasinomedia.com/press-releases/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-apr-2026/) (2026-12-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-apr-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-apr-2026/index.md)
@@ -64,4 +65,3 @@ Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming
 - [Crypto hacker returns 100 ETH after user pleads for lost life savings](https://cryptocasinomedia.com/press-releases/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings-2026/) (2026-12-09 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings-2026/index.md)
 - [Aave cleared nearly $400 million in liquidated debt with less than $1 in losses](https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/) (2026-12-09 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/index.md)
 - [Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash](https://cryptocasinomedia.com/press-releases/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash-2026/) (2026-12-09 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash-2026/index.md)
-- [One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue why](https://cryptocasinomedia.com/press-releases/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026/) (2026-12-08 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026/index.md)

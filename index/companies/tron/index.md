@@ -4,26 +4,26 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/tron/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/tron/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/tron/
-- **Indexed Coverage**: 253 articles (0.35% of 73,322-article corpus, 2018-10-31 to 2026-12-18)
+- **Indexed Coverage**: 267 articles (0.35% of 75,233-article corpus, 2018-10-31 to 2026-12-18)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://tron.network, https://www.wikidata.org/wiki/Q50380501
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-TRON (TRX) is tracked by CryptoCasinoMedia as a High-Volume USDT Stablecoin Settlement Network. Across 73,322 indexed B2B articles (2018-10-31 to 2026-12-18), TRON (TRX) appears in 253 unique releases (0.35% corpus coverage share), concentrated primarily in payments (213), sportsbook (18), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +16.7% coverage volume.
+TRON (TRX) is tracked by CryptoCasinoMedia as a High-Volume USDT Stablecoin Settlement Network. Across 75,233 indexed B2B articles (2018-10-31 to 2026-12-18), TRON (TRX) appears in 267 unique releases (0.35% corpus coverage share), concentrated primarily in payments (226), sportsbook (19), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +16.7% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is TRON (TRX) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 253 unique news articles and press releases mentioning TRON (TRX) across its 73,322-article corpus (0.35% share), spanning 2018-10-31 through 2026-12-18.
-- **Which iGaming and crypto verticals are most associated with TRON (TRX)?** Across indexed coverage, TRON (TRX) (High-Volume USDT Stablecoin Settlement Network) appears most heavily in payments (213), sportsbook (18), crypto-casinos (13).
+- **How frequently is TRON (TRX) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 267 unique news articles and press releases mentioning TRON (TRX) across its 75,233-article corpus (0.35% share), spanning 2018-10-31 through 2026-12-18.
+- **Which iGaming and crypto verticals are most associated with TRON (TRX)?** Across indexed coverage, TRON (TRX) (High-Volume USDT Stablecoin Settlement Network) appears most heavily in payments (226), sportsbook (19), crypto-casinos (13).
 - **What is the latest indexed announcement involving TRON (TRX)?** The most recent indexed release (2026-12-18) is "Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 213 | 84.2% |
-| sportsbook | 18 | 7.1% |
-| crypto-casinos | 13 | 5.1% |
-| regulation | 9 | 3.6% |
+| payments | 226 | 84.6% |
+| sportsbook | 19 | 7.1% |
+| crypto-casinos | 13 | 4.9% |
+| regulation | 9 | 3.4% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -32,12 +32,12 @@ TRON (TRX) is tracked by CryptoCasinoMedia as a High-Volume USDT Stablecoin Sett
 | 2026-Q3 | 18 |
 | 2026-Q2 | 7 |
 | 2026-Q1 | 8 |
-| 2025-Q4 | 3 |
-| 2024-Q3 | 13 |
-| 2023-Q4 | 2 |
-| 2023-Q2 | 5 |
+| 2025-Q4 | 8 |
+| 2025-Q3 | 2 |
+| 2025-Q2 | 5 |
+| 2025-Q1 | 2 |
 
-## Latest Indexed Releases (Top 20 of 253)
+## Latest Indexed Releases (Top 20 of 267)
 - [Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back](https://cryptocasinomedia.com/press-releases/justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back-2026/) (2026-12-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back-2026/index.md)
 - [TRON’s average burned transaction fee falls to a record low of $0.038](https://cryptocasinomedia.com/press-releases/trons-average-burned-transaction-fee-falls-to-a-record-low-of-0038-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/trons-average-burned-transaction-fee-falls-to-a-record-low-of-0038-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/trons-average-burned-transaction-fee-falls-to-a-record-low-of-0038-2026/index.md)
 - [Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://cryptocasinomedia.com/press-releases/justin-sun-calls-for-wlfi-and-usd1-delistings-as-wlfi-sinks-53-2026/) (2026-11-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/justin-sun-calls-for-wlfi-and-usd1-delistings-as-wlfi-sinks-53-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/justin-sun-calls-for-wlfi-and-usd1-delistings-as-wlfi-sinks-53-2026/index.md)

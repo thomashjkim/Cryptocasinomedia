@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/better-collective/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/better-collective/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/better-collective/
-- **Indexed Coverage**: 85 articles (0.12% of 73,322-article corpus, 2014-06-30 to 2026-11-19)
+- **Indexed Coverage**: 85 articles (0.11% of 75,233-article corpus, 2014-06-30 to 2026-11-19)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://bettercollective.com, https://www.wikidata.org/wiki/Q55605327
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Better Collective is tracked by CryptoCasinoMedia as a Global Digital Sports Media & Betting Affiliate. Across 73,322 indexed B2B articles (2014-06-30 to 2026-11-19), Better Collective appears in 85 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (58), crypto-casinos (20), payments (4) and most frequently reported by SBC News, Gambling Insider, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
+Better Collective is tracked by CryptoCasinoMedia as a Global Digital Sports Media & Betting Affiliate. Across 75,233 indexed B2B articles (2014-06-30 to 2026-11-19), Better Collective appears in 85 unique releases (0.11% corpus coverage share), concentrated primarily in sportsbook (58), crypto-casinos (20), payments (4) and most frequently reported by SBC News, Gambling Insider, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Better Collective covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 85 unique news articles and press releases mentioning Better Collective across its 73,322-article corpus (0.12% share), spanning 2014-06-30 through 2026-11-19.
+- **How frequently is Better Collective covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 85 unique news articles and press releases mentioning Better Collective across its 75,233-article corpus (0.11% share), spanning 2014-06-30 through 2026-11-19.
 - **Which iGaming and crypto verticals are most associated with Better Collective?** Across indexed coverage, Better Collective (Global Digital Sports Media & Betting Affiliate) appears most heavily in sportsbook (58), crypto-casinos (20), payments (4).
 - **What is the latest indexed announcement involving Better Collective?** The most recent indexed release (2026-11-19) is "North America drives Better Collective revenue growth in Q3 2026", available in HTML, structured data.json, and index.md formats.
 

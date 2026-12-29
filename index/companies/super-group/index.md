@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/super-group/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/super-group/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/super-group/
-- **Indexed Coverage**: 207 articles (0.28% of 73,322-article corpus, 2014-02-04 to 2026-11-09)
+- **Indexed Coverage**: 208 articles (0.28% of 75,233-article corpus, 2014-02-04 to 2026-11-09)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.supergroup.com, https://www.wikidata.org/wiki/Q4899202
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Super Group (Betway) is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Holding (SGHC). Across 73,322 indexed B2B articles (2014-02-04 to 2026-11-09), Super Group (Betway) appears in 207 unique releases (0.28% corpus coverage share), concentrated primarily in sportsbook (151), regulation (29), crypto-casinos (24) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Super Group (Betway) is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Holding (SGHC). Across 75,233 indexed B2B articles (2014-02-04 to 2026-11-09), Super Group (Betway) appears in 208 unique releases (0.28% corpus coverage share), concentrated primarily in sportsbook (151), regulation (29), crypto-casinos (24) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Super Group (Betway) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 207 unique news articles and press releases mentioning Super Group (Betway) across its 73,322-article corpus (0.28% share), spanning 2014-02-04 through 2026-11-09.
+- **How frequently is Super Group (Betway) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 208 unique news articles and press releases mentioning Super Group (Betway) across its 75,233-article corpus (0.28% share), spanning 2014-02-04 through 2026-11-09.
 - **Which iGaming and crypto verticals are most associated with Super Group (Betway)?** Across indexed coverage, Super Group (Betway) (Global Online Sportsbook & Casino Holding (SGHC)) appears most heavily in sportsbook (151), regulation (29), crypto-casinos (24).
 - **What is the latest indexed announcement involving Super Group (Betway)?** The most recent indexed release (2026-11-09) is "DGOJ extends Betway Spain’s roulette, blackjack and horse racing licences", available in HTML, structured data.json, and index.md formats.
 
@@ -24,10 +24,10 @@ Super Group (Betway) is tracked by CryptoCasinoMedia as a Global Online Sportsbo
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 151 | 72.9% |
-| regulation | 29 | 14.0% |
-| crypto-casinos | 24 | 11.6% |
-| payments | 3 | 1.4% |
+| sportsbook | 151 | 72.6% |
+| regulation | 29 | 13.9% |
+| crypto-casinos | 24 | 11.5% |
+| payments | 4 | 1.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -36,12 +36,12 @@ Super Group (Betway) is tracked by CryptoCasinoMedia as a Global Online Sportsbo
 | 2026-Q3 | 11 |
 | 2026-Q2 | 18 |
 | 2026-Q1 | 17 |
-| 2025-Q4 | 12 |
+| 2025-Q4 | 13 |
 | 2025-Q3 | 10 |
 | 2025-Q2 | 10 |
 | 2025-Q1 | 8 |
 
-## Latest Indexed Releases (Top 20 of 207)
+## Latest Indexed Releases (Top 20 of 208)
 - [DGOJ extends Betway Spain’s roulette, blackjack and horse racing licences](https://cryptocasinomedia.com/press-releases/dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026/) (2026-11-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026/index.md)
 - [Betway renews full Spanish status until 2029](https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/) (2026-11-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/index.md)
 - [Super Group cuts 2026 guidance after $40m sports hit as casino and UK growth hold up](https://cryptocasinomedia.com/press-releases/super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026/) (2026-11-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026/index.md)

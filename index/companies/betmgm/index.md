@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betmgm/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betmgm/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betmgm/
-- **Indexed Coverage**: 251 articles (0.34% of 73,322-article corpus, 2020-02-25 to 2026-11-24)
+- **Indexed Coverage**: 252 articles (0.33% of 75,233-article corpus, 2020-02-25 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.betmgm.com, https://www.wikidata.org/wiki/Q107557795
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-BetMGM is tracked by CryptoCasinoMedia as a US Sportsbook & Online Casino Operator. Across 73,322 indexed B2B articles (2020-02-25 to 2026-11-24), BetMGM appears in 251 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (248), sweepstakes (2), regulation (1) and most frequently reported by CasinoBeats, Gambling Insider, Sports Handle. Recent momentum (2026-Q4 vs 2026-Q3): +4.2% coverage volume.
+BetMGM is tracked by CryptoCasinoMedia as a US Sportsbook & Online Casino Operator. Across 75,233 indexed B2B articles (2020-02-25 to 2026-11-24), BetMGM appears in 252 unique releases (0.33% corpus coverage share), concentrated primarily in sportsbook (249), sweepstakes (2), regulation (1) and most frequently reported by CasinoBeats, Gambling Insider, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +4.2% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BetMGM covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 251 unique news articles and press releases mentioning BetMGM across its 73,322-article corpus (0.34% share), spanning 2020-02-25 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with BetMGM?** Across indexed coverage, BetMGM (US Sportsbook & Online Casino Operator) appears most heavily in sportsbook (248), sweepstakes (2), regulation (1).
+- **How frequently is BetMGM covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 252 unique news articles and press releases mentioning BetMGM across its 75,233-article corpus (0.33% share), spanning 2020-02-25 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with BetMGM?** Across indexed coverage, BetMGM (US Sportsbook & Online Casino Operator) appears most heavily in sportsbook (249), sweepstakes (2), regulation (1).
 - **What is the latest indexed announcement involving BetMGM?** The most recent indexed release (2026-11-24) is "Notice of BetMGM Q3 2026 Update and Conference Call", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
@@ -27,7 +27,7 @@ BetMGM is tracked by CryptoCasinoMedia as a US Sportsbook & Online Casino Operat
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 248 | 98.8% |
+| sportsbook | 249 | 98.8% |
 | sweepstakes | 2 | 0.8% |
 | regulation | 1 | 0.4% |
 
@@ -38,12 +38,12 @@ BetMGM is tracked by CryptoCasinoMedia as a US Sportsbook & Online Casino Operat
 | 2026-Q3 | 24 |
 | 2026-Q2 | 32 |
 | 2026-Q1 | 36 |
-| 2025-Q4 | 14 |
+| 2025-Q4 | 15 |
 | 2025-Q3 | 15 |
 | 2025-Q2 | 18 |
 | 2025-Q1 | 24 |
 
-## Latest Indexed Releases (Top 20 of 251)
+## Latest Indexed Releases (Top 20 of 252)
 - [Notice of BetMGM Q3 2026 Update and Conference Call](https://cryptocasinomedia.com/press-releases/notice-of-betmgm-q3-2026-update-and-conference-call-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/notice-of-betmgm-q3-2026-update-and-conference-call-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/notice-of-betmgm-q3-2026-update-and-conference-call-2026/index.md)
 - [BetMGM Voted Most Trusted Online Casino Brand* in the 2026 BrandSpark Most Trusted® Awards](https://cryptocasinomedia.com/press-releases/betmgm-voted-most-trusted-online-casino-brand-in-the-2026-brandspark-most-truste-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/betmgm-voted-most-trusted-online-casino-brand-in-the-2026-brandspark-most-truste-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/betmgm-voted-most-trusted-online-casino-brand-in-the-2026-brandspark-most-truste-2026/index.md)
 - [Notice of BetMGM 2Q 2026 Update and Conference Call](https://cryptocasinomedia.com/press-releases/notice-of-betmgm-2q-2026-update-and-conference-call-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/notice-of-betmgm-2q-2026-update-and-conference-call-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/notice-of-betmgm-2q-2026-update-and-conference-call-2026/index.md)

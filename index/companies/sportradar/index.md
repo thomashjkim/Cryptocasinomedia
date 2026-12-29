@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sportradar/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sportradar/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sportradar/
-- **Indexed Coverage**: 358 articles (0.49% of 73,322-article corpus, 2014-01-29 to 2026-11-24)
+- **Indexed Coverage**: 358 articles (0.48% of 75,233-article corpus, 2014-01-29 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://sportradar.com, https://www.wikidata.org/wiki/Q16950922
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Sportradar is tracked by CryptoCasinoMedia as a Sports Data & Betting Integrity Provider. Across 73,322 indexed B2B articles (2014-01-29 to 2026-11-24), Sportradar appears in 358 unique releases (0.49% corpus coverage share), concentrated primarily in sportsbook (358) and most frequently reported by SBC News, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +30.0% coverage volume.
+Sportradar is tracked by CryptoCasinoMedia as a Sports Data & Betting Integrity Provider. Across 75,233 indexed B2B articles (2014-01-29 to 2026-11-24), Sportradar appears in 358 unique releases (0.48% corpus coverage share), concentrated primarily in sportsbook (358) and most frequently reported by SBC News, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +30.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Sportradar covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 358 unique news articles and press releases mentioning Sportradar across its 73,322-article corpus (0.49% share), spanning 2014-01-29 through 2026-11-24.
+- **How frequently is Sportradar covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 358 unique news articles and press releases mentioning Sportradar across its 75,233-article corpus (0.48% share), spanning 2014-01-29 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Sportradar?** Across indexed coverage, Sportradar (Sports Data & Betting Integrity Provider) appears most heavily in sportsbook (358).
 - **What is the latest indexed announcement involving Sportradar?** The most recent indexed release (2026-11-24) is "DATA.BET alimente désormais Unified Odds Feed de Sportradar", available in HTML, structured data.json, and index.md formats.
 

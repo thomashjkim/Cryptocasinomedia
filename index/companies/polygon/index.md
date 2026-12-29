@@ -4,40 +4,40 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/polygon/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/polygon/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/polygon/
-- **Indexed Coverage**: 173 articles (0.24% of 73,322-article corpus, 2019-04-08 to 2026-11-24)
+- **Indexed Coverage**: 184 articles (0.24% of 75,233-article corpus, 2019-04-08 to 2026-11-24)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://polygon.technology, https://www.wikidata.org/wiki/Q107002906
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Polygon (POL) is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Scaling & Prediction Market Rail. Across 73,322 indexed B2B articles (2019-04-08 to 2026-11-24), Polygon (POL) appears in 173 unique releases (0.24% corpus coverage share), concentrated primarily in payments (142), crypto-casinos (15), sportsbook (14) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +120.0% coverage volume.
+Polygon (POL) is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Scaling & Prediction Market Rail. Across 75,233 indexed B2B articles (2019-04-08 to 2026-11-24), Polygon (POL) appears in 184 unique releases (0.24% corpus coverage share), concentrated primarily in payments (150), sportsbook (17), crypto-casinos (15) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +120.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Polygon (POL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 173 unique news articles and press releases mentioning Polygon (POL) across its 73,322-article corpus (0.24% share), spanning 2019-04-08 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Polygon (POL)?** Across indexed coverage, Polygon (POL) (Ethereum Layer-2 Scaling & Prediction Market Rail) appears most heavily in payments (142), crypto-casinos (15), sportsbook (14).
+- **How frequently is Polygon (POL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 184 unique news articles and press releases mentioning Polygon (POL) across its 75,233-article corpus (0.24% share), spanning 2019-04-08 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Polygon (POL)?** Across indexed coverage, Polygon (POL) (Ethereum Layer-2 Scaling & Prediction Market Rail) appears most heavily in payments (150), sportsbook (17), crypto-casinos (15).
 - **What is the latest indexed announcement involving Polygon (POL)?** The most recent indexed release (2026-11-24) is "XRP, Cardano, Polygon Face Brutal Snub as Crypto Executive Exposes Why He’s Avoiding These Altcoins in 2026", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 142 | 82.1% |
-| crypto-casinos | 15 | 8.7% |
-| sportsbook | 14 | 8.1% |
-| regulation | 2 | 1.2% |
+| payments | 150 | 81.5% |
+| sportsbook | 17 | 9.2% |
+| crypto-casinos | 15 | 8.2% |
+| regulation | 2 | 1.1% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 11 |
 | 2026-Q3 | 5 |
-| 2026-Q2 | 5 |
+| 2026-Q2 | 6 |
 | 2026-Q1 | 1 |
-| 2025-Q4 | 2 |
+| 2025-Q4 | 7 |
+| 2025-Q3 | 2 |
+| 2025-Q2 | 3 |
 | 2024-Q3 | 6 |
-| 2023-Q4 | 9 |
-| 2023-Q3 | 1 |
 
-## Latest Indexed Releases (Top 20 of 173)
+## Latest Indexed Releases (Top 20 of 184)
 - [XRP, Cardano, Polygon Face Brutal Snub as Crypto Executive Exposes Why He’s Avoiding These Altcoins in 2026](https://cryptocasinomedia.com/press-releases/xrp-cardano-polygon-face-brutal-snub-as-crypto-executive-exposes-why-hes-avoid-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-cardano-polygon-face-brutal-snub-as-crypto-executive-exposes-why-hes-avoid-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-cardano-polygon-face-brutal-snub-as-crypto-executive-exposes-why-hes-avoid-2026/index.md)
 - [Polygon Labs launches Agglayer v1.0 with cross-chain settlement under 2 minutes](https://cryptocasinomedia.com/press-releases/polygon-labs-launches-agglayer-v10-with-cross-chain-settlement-under-2-minutes-2026/) (2026-11-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/polygon-labs-launches-agglayer-v10-with-cross-chain-settlement-under-2-minutes-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polygon-labs-launches-agglayer-v10-with-cross-chain-settlement-under-2-minutes-2026/index.md)
 - [K3 Capital, Reental lose nearly $3.9M in separate DeFi exploits](https://cryptocasinomedia.com/press-releases/k3-capital-reental-lose-nearly-39m-in-separate-defi-exploits-2026/) (2026-11-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/k3-capital-reental-lose-nearly-39m-in-separate-defi-exploits-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/k3-capital-reental-lose-nearly-39m-in-separate-defi-exploits-2026/index.md)

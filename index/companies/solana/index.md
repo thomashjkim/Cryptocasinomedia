@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/solana/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/solana/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/solana/
-- **Indexed Coverage**: 982 articles (1.34% of 73,322-article corpus, 2020-04-10 to 2026-12-21)
+- **Indexed Coverage**: 1,070 articles (1.42% of 75,233-article corpus, 2020-04-10 to 2026-12-21)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://solana.com, https://www.wikidata.org/wiki/Q106957364
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Solana (SOL) is tracked by CryptoCasinoMedia as a High-Throughput Crypto Payment Network. Across 73,322 indexed B2B articles (2020-04-10 to 2026-12-21), Solana (SOL) appears in 982 unique releases (1.34% corpus coverage share), concentrated primarily in payments (843), sportsbook (132), crypto-casinos (7) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +11.2% coverage volume.
+Solana (SOL) is tracked by CryptoCasinoMedia as a High-Throughput Crypto Payment Network. Across 75,233 indexed B2B articles (2020-04-10 to 2026-12-21), Solana (SOL) appears in 1,070 unique releases (1.42% corpus coverage share), concentrated primarily in payments (871), sportsbook (149), crypto-casinos (50) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +11.2% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 982 unique news articles and press releases mentioning Solana (SOL) across its 73,322-article corpus (1.34% share), spanning 2020-04-10 through 2026-12-21.
-- **Which iGaming and crypto verticals are most associated with Solana (SOL)?** Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (843), sportsbook (132), crypto-casinos (7).
+- **How frequently is Solana (SOL) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,070 unique news articles and press releases mentioning Solana (SOL) across its 75,233-article corpus (1.42% share), spanning 2020-04-10 through 2026-12-21.
+- **Which iGaming and crypto verticals are most associated with Solana (SOL)?** Across indexed coverage, Solana (SOL) (High-Throughput Crypto Payment Network) appears most heavily in payments (871), sportsbook (149), crypto-casinos (50).
 - **What is the latest indexed announcement involving Solana (SOL)?** The most recent indexed release (2026-12-21) is "Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
@@ -29,23 +29,23 @@ Solana (SOL) is tracked by CryptoCasinoMedia as a High-Throughput Crypto Payment
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 843 | 85.8% |
-| sportsbook | 132 | 13.4% |
-| crypto-casinos | 7 | 0.7% |
+| payments | 871 | 81.4% |
+| sportsbook | 149 | 13.9% |
+| crypto-casinos | 50 | 4.7% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 178 |
 | 2026-Q3 | 160 |
-| 2026-Q2 | 65 |
-| 2026-Q1 | 74 |
-| 2025-Q4 | 52 |
-| 2024-Q3 | 44 |
-| 2024-Q2 | 4 |
-| 2023-Q4 | 43 |
+| 2026-Q2 | 67 |
+| 2026-Q1 | 75 |
+| 2025-Q4 | 71 |
+| 2025-Q3 | 13 |
+| 2025-Q2 | 24 |
+| 2025-Q1 | 29 |
 
-## Latest Indexed Releases (Top 20 of 982)
+## Latest Indexed Releases (Top 20 of 1,070)
 - [Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/) (2026-12-21 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/index.md)
 - [How Solana lost market share even as its tokenized stock trading grew 28-fold](https://cryptocasinomedia.com/press-releases/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold-2026/) (2026-12-19 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold-2026/index.md)
 - [Why Loopscale paused two Solana vaults after the Hylo attack](https://cryptocasinomedia.com/press-releases/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026/) (2026-12-13 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack-2026/index.md)

@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/stake/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/stake/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/stake/
-- **Indexed Coverage**: 264 articles (0.36% of 73,322-article corpus, 2014-03-19 to 2026-12-03)
+- **Indexed Coverage**: 267 articles (0.35% of 75,233-article corpus, 2014-03-19 to 2026-12-03)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://stake.com, https://www.wikidata.org/wiki/Q111941279
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Stake is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook. Across 73,322 indexed B2B articles (2014-03-19 to 2026-12-03), Stake appears in 264 unique releases (0.36% corpus coverage share), concentrated primarily in sportsbook (114), payments (73), regulation (29) and most frequently reported by SBC News, CasinoBeats, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +9.4% coverage volume.
+Stake is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook. Across 75,233 indexed B2B articles (2014-03-19 to 2026-12-03), Stake appears in 267 unique releases (0.35% corpus coverage share), concentrated primarily in sportsbook (115), payments (75), regulation (29) and most frequently reported by SBC News, CasinoBeats, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +9.4% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 264 unique news articles and press releases mentioning Stake across its 73,322-article corpus (0.36% share), spanning 2014-03-19 through 2026-12-03.
-- **Which iGaming and crypto verticals are most associated with Stake?** Across indexed coverage, Stake (Crypto Casino & Sportsbook) appears most heavily in sportsbook (114), payments (73), regulation (29).
+- **How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 267 unique news articles and press releases mentioning Stake across its 75,233-article corpus (0.35% share), spanning 2014-03-19 through 2026-12-03.
+- **Which iGaming and crypto verticals are most associated with Stake?** Across indexed coverage, Stake (Crypto Casino & Sportsbook) appears most heavily in sportsbook (115), payments (75), regulation (29).
 - **What is the latest indexed announcement involving Stake?** The most recent indexed release (2026-12-03) is "Babylon’s Bitcoin stake plunges 85% as Aave risk adviser proposes a 20 BTC collateral cap", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
@@ -30,11 +30,11 @@ Stake is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook. Across 73
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 114 | 43.2% |
-| payments | 73 | 27.7% |
-| regulation | 29 | 11.0% |
-| sweepstakes | 27 | 10.2% |
-| crypto-casinos | 21 | 8.0% |
+| sportsbook | 115 | 43.1% |
+| payments | 75 | 28.1% |
+| regulation | 29 | 10.9% |
+| sweepstakes | 27 | 10.1% |
+| crypto-casinos | 21 | 7.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -44,11 +44,11 @@ Stake is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook. Across 73
 | 2026-Q2 | 21 |
 | 2026-Q1 | 25 |
 | 2025-Q4 | 14 |
-| 2025-Q3 | 12 |
+| 2025-Q3 | 14 |
 | 2025-Q2 | 8 |
-| 2025-Q1 | 17 |
+| 2025-Q1 | 18 |
 
-## Latest Indexed Releases (Top 20 of 264)
+## Latest Indexed Releases (Top 20 of 267)
 - [Babylon’s Bitcoin stake plunges 85% as Aave risk adviser proposes a 20 BTC collateral cap](https://cryptocasinomedia.com/press-releases/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-colla-2026/) (2026-12-03 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-colla-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-colla-2026/index.md)
 - [South Korea’s crypto bill could redraw who controls its exchanges](https://cryptocasinomedia.com/press-releases/south-koreas-crypto-bill-could-redraw-who-controls-its-exchanges-2026/) (2026-11-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/south-koreas-crypto-bill-could-redraw-who-controls-its-exchanges-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/south-koreas-crypto-bill-could-redraw-who-controls-its-exchanges-2026/index.md)
 - [Stake launches in second Argentinean province](https://cryptocasinomedia.com/press-releases/stake-launches-in-second-argentinean-province-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/stake-launches-in-second-argentinean-province-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/stake-launches-in-second-argentinean-province-2026/index.md)

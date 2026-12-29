@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/pragmatic-play/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pragmatic-play/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/pragmatic-play/
-- **Indexed Coverage**: 200 articles (0.27% of 73,322-article corpus, 2019-01-28 to 2026-11-30)
+- **Indexed Coverage**: 200 articles (0.27% of 75,233-article corpus, 2019-01-28 to 2026-11-30)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.pragmaticplay.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Pragmatic Play is tracked by CryptoCasinoMedia as a iGaming Slots & Live Casino Supplier. Across 73,322 indexed B2B articles (2019-01-28 to 2026-11-30), Pragmatic Play appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (120), sportsbook (53), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +56.5% coverage volume.
+Pragmatic Play is tracked by CryptoCasinoMedia as a iGaming Slots & Live Casino Supplier. Across 75,233 indexed B2B articles (2019-01-28 to 2026-11-30), Pragmatic Play appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (120), sportsbook (53), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +56.5% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Pragmatic Play covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Pragmatic Play across its 73,322-article corpus (0.27% share), spanning 2019-01-28 through 2026-11-30.
+- **How frequently is Pragmatic Play covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Pragmatic Play across its 75,233-article corpus (0.27% share), spanning 2019-01-28 through 2026-11-30.
 - **Which iGaming and crypto verticals are most associated with Pragmatic Play?** Across indexed coverage, Pragmatic Play (iGaming Slots & Live Casino Supplier) appears most heavily in crypto-casinos (120), sportsbook (53), regulation (16).
 - **What is the latest indexed announcement involving Pragmatic Play?** The most recent indexed release (2026-11-30) is "Pragmatic Play celebrates global release of Sugar Megarush", available in HTML, structured data.json, and index.md formats.
 

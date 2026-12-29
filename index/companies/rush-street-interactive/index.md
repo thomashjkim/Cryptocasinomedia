@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/rush-street-interactive/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/rush-street-interactive/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/rush-street-interactive/
-- **Indexed Coverage**: 60 articles (0.08% of 73,322-article corpus, 2020-03-09 to 2026-11-24)
+- **Indexed Coverage**: 60 articles (0.08% of 75,233-article corpus, 2020-03-09 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.rushstreetinteractive.com, https://www.wikidata.org/wiki/Q105490488
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Rush Street Interactive is tracked by CryptoCasinoMedia as a US & LatAm Online Casino Operator (BetRivers). Across 73,322 indexed B2B articles (2020-03-09 to 2026-11-24), Rush Street Interactive appears in 60 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (28), crypto-casinos (24), regulation (7) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
+Rush Street Interactive is tracked by CryptoCasinoMedia as a US & LatAm Online Casino Operator (BetRivers). Across 75,233 indexed B2B articles (2020-03-09 to 2026-11-24), Rush Street Interactive appears in 60 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (28), crypto-casinos (24), regulation (7) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Rush Street Interactive covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning Rush Street Interactive across its 73,322-article corpus (0.08% share), spanning 2020-03-09 through 2026-11-24.
+- **How frequently is Rush Street Interactive covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning Rush Street Interactive across its 75,233-article corpus (0.08% share), spanning 2020-03-09 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Rush Street Interactive?** Across indexed coverage, Rush Street Interactive (US & LatAm Online Casino Operator (BetRivers)) appears most heavily in sportsbook (28), crypto-casinos (24), regulation (7).
 - **What is the latest indexed announcement involving Rush Street Interactive?** The most recent indexed release (2026-11-24) is "Hacksaw Gaming goes live in sixth US state", available in HTML, structured data.json, and index.md formats.
 

@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/underdog-fantasy/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/underdog-fantasy/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/underdog-fantasy/
-- **Indexed Coverage**: 11 articles (0.02% of 73,322-article corpus, 2025-03-17 to 2026-07-20)
+- **Indexed Coverage**: 12 articles (0.02% of 75,233-article corpus, 2025-03-17 to 2026-07-20)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://underdogfantasy.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Underdog is tracked by CryptoCasinoMedia as a US Fantasy Sports & Sportsbook Operator. Across 73,322 indexed B2B articles (2025-03-17 to 2026-07-20), Underdog appears in 11 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (11) and most frequently reported by CasinoBeats, CDC Gaming, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q1): +0.0% coverage volume.
+Underdog is tracked by CryptoCasinoMedia as a US Fantasy Sports & Sportsbook Operator. Across 75,233 indexed B2B articles (2025-03-17 to 2026-07-20), Underdog appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (12) and most frequently reported by CasinoBeats, CDC Gaming, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q1): +0.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Underdog covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Underdog across its 73,322-article corpus (0.02% share), spanning 2025-03-17 through 2026-07-20.
-- **Which iGaming and crypto verticals are most associated with Underdog?** Across indexed coverage, Underdog (US Fantasy Sports & Sportsbook Operator) appears most heavily in sportsbook (11).
+- **How frequently is Underdog covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Underdog across its 75,233-article corpus (0.02% share), spanning 2025-03-17 through 2026-07-20.
+- **Which iGaming and crypto verticals are most associated with Underdog?** Across indexed coverage, Underdog (US Fantasy Sports & Sportsbook Operator) appears most heavily in sportsbook (12).
 - **What is the latest indexed announcement involving Underdog?** The most recent indexed release (2026-07-20) is "Underdog Sports Launches Prediction Market on CFTC-Regulated Exchange", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
@@ -23,23 +23,24 @@ Underdog is tracked by CryptoCasinoMedia as a US Fantasy Sports & Sportsbook Ope
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 11 | 100.0% |
+| sportsbook | 12 | 100.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q3 | 1 |
 | 2026-Q1 | 1 |
-| 2025-Q4 | 4 |
+| 2025-Q4 | 5 |
 | 2025-Q3 | 3 |
 | 2025-Q2 | 1 |
 | 2025-Q1 | 1 |
 
-## Latest Indexed Releases (Top 11 of 11)
+## Latest Indexed Releases (Top 12 of 12)
 - [Underdog Sports Launches Prediction Market on CFTC-Regulated Exchange](https://cryptocasinomedia.com/press-releases/underdog-sports-launches-prediction-market-on-cftc-regulated-exchange-2026/) (2026-07-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/underdog-sports-launches-prediction-market-on-cftc-regulated-exchange-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/underdog-sports-launches-prediction-market-on-cftc-regulated-exchange-2026/index.md)
 - [Underdog lays off employees as it expands into prediction markets](https://cryptocasinomedia.com/press-releases/underdog-lays-off-employees-as-it-expands-into-prediction-markets-2026/) (2026-03-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/underdog-lays-off-employees-as-it-expands-into-prediction-markets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/underdog-lays-off-employees-as-it-expands-into-prediction-markets-2026/index.md)
 - [Arizona Moves to Revoke Underdog’s DFS License Over Crypto.com Prediction Markets](https://cryptocasinomedia.com/press-releases/arizona-moves-to-revoke-underdogs-dfs-license-over-cryptocom-prediction-market-2025/) (2025-12-15 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/arizona-moves-to-revoke-underdogs-dfs-license-over-cryptocom-prediction-market-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/arizona-moves-to-revoke-underdogs-dfs-license-over-cryptocom-prediction-market-2025/index.md)
 - [Missouri Launches Sports Betting With Eight Sportsbooks Now Live Today](https://cryptocasinomedia.com/press-releases/missouri-launches-sports-betting-with-eight-sportsbooks-now-live-today-2025/) (2025-12-01 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/missouri-launches-sports-betting-with-eight-sportsbooks-now-live-today-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/missouri-launches-sports-betting-with-eight-sportsbooks-now-live-today-2025/index.md)
+- [Underdog withdraws from licensed Missouri sports betting days before launch, chooses prediction market](https://cryptocasinomedia.com/press-releases/underdog-withdraws-from-licensed-missouri-sports-2025/) (2025-11-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/underdog-withdraws-from-licensed-missouri-sports-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/underdog-withdraws-from-licensed-missouri-sports-2025/index.md)
 - [Underdog Plans to Offload Risk at Prediction Market Platforms Including Kalshi & Crypto.com](https://cryptocasinomedia.com/press-releases/underdog-plans-to-offload-risk-at-prediction-market-platforms-including-kalshi-2025/) (2025-10-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/underdog-plans-to-offload-risk-at-prediction-market-platforms-including-kalshi-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/underdog-plans-to-offload-risk-at-prediction-market-platforms-including-kalshi-2025/index.md)
 - [Underdog Named 3rd Best Startup in US as it Expands into Prediction Markets](https://cryptocasinomedia.com/press-releases/underdog-named-3rd-best-startup-in-us-as-it-expands-into-prediction-markets-2025/) (2025-10-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/underdog-named-3rd-best-startup-in-us-as-it-expands-into-prediction-markets-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/underdog-named-3rd-best-startup-in-us-as-it-expands-into-prediction-markets-2025/index.md)
 - [Underdog Fantasy Shifts to Peer-to-Peer Format in California Following AG Opinion on DFS](https://cryptocasinomedia.com/press-releases/underdog-fantasy-shifts-to-peer-to-peer-format-in-california-following-ag-opin-2025/) (2025-07-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/underdog-fantasy-shifts-to-peer-to-peer-format-in-california-following-ag-opin-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/underdog-fantasy-shifts-to-peer-to-peer-format-in-california-following-ag-opin-2025/index.md)

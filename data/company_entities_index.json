@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T15:10:23Z",
-  "totalCorpusArticles": 73322,
+  "updatedAt": "2026-12-29T20:59:42Z",
+  "totalCorpusArticles": 75233,
   "totalTrackedEntities": 101,
   "entities": [
     {
@@ -12,10 +12,10 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q131723"
       ],
-      "mentionCount": 11340,
-      "corpusSharePct": 15.47,
+      "mentionCount": 11587,
+      "corpusSharePct": 15.4,
       "primaryCategory": "payments",
-      "latestDate": "2026-12-22",
+      "latestDate": "2026-12-29",
       "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/bitcoin/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/bitcoin/index.md"
@@ -29,7 +29,7 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q16783523"
       ],
-      "mentionCount": 3256,
+      "mentionCount": 3343,
       "corpusSharePct": 4.44,
       "primaryCategory": "payments",
       "latestDate": "2026-12-22",
@@ -46,10 +46,10 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q16203966"
       ],
-      "mentionCount": 2795,
-      "corpusSharePct": 3.81,
+      "mentionCount": 2883,
+      "corpusSharePct": 3.83,
       "primaryCategory": "payments",
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-29",
       "hubUrl": "https://cryptocasinomedia.com/companies/ripple/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/ripple/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/ripple/index.md"
@@ -63,8 +63,8 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q47528550"
       ],
-      "mentionCount": 1633,
-      "corpusSharePct": 2.23,
+      "mentionCount": 1666,
+      "corpusSharePct": 2.21,
       "primaryCategory": "payments",
       "latestDate": "2026-12-22",
       "hubUrl": "https://cryptocasinomedia.com/companies/binance/",
@@ -80,10 +80,10 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q109535432"
       ],
-      "mentionCount": 1134,
-      "corpusSharePct": 1.55,
+      "mentionCount": 1507,
+      "corpusSharePct": 2.0,
       "primaryCategory": "sportsbook",
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-29",
       "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/kalshi/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/kalshi/index.md"
@@ -97,8 +97,8 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q52796241"
       ],
-      "mentionCount": 1094,
-      "corpusSharePct": 1.49,
+      "mentionCount": 1113,
+      "corpusSharePct": 1.48,
       "primaryCategory": "payments",
       "latestDate": "2026-12-22",
       "hubUrl": "https://cryptocasinomedia.com/companies/cardano/",
@@ -114,13 +114,30 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q106957364"
       ],
-      "mentionCount": 982,
-      "corpusSharePct": 1.34,
+      "mentionCount": 1070,
+      "corpusSharePct": 1.42,
       "primaryCategory": "payments",
       "latestDate": "2026-12-21",
       "hubUrl": "https://cryptocasinomedia.com/companies/solana/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/solana/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/solana/index.md"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "pattern": "\\bpolymarket\\b",
+      "officialUrl": "https://polymarket.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q113514756"
+      ],
+      "mentionCount": 1009,
+      "corpusSharePct": 1.34,
+      "primaryCategory": "sportsbook",
+      "latestDate": "2026-12-28",
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/polymarket/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/polymarket/index.md"
     },
     {
       "slug": "coinbase",
@@ -131,8 +148,8 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q16987895"
       ],
-      "mentionCount": 879,
-      "corpusSharePct": 1.2,
+      "mentionCount": 945,
+      "corpusSharePct": 1.26,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-12-22",
       "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/",
@@ -148,47 +165,13 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q953944"
       ],
-      "mentionCount": 776,
-      "corpusSharePct": 1.06,
+      "mentionCount": 805,
+      "corpusSharePct": 1.07,
       "primaryCategory": "payments",
       "latestDate": "2026-12-21",
       "hubUrl": "https://cryptocasinomedia.com/companies/sec/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/sec/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/sec/index.md"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "pattern": "\\bpolymarket\\b",
-      "officialUrl": "https://polymarket.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q113514756"
-      ],
-      "mentionCount": 703,
-      "corpusSharePct": 0.96,
-      "primaryCategory": "sportsbook",
-      "latestDate": "2026-12-20",
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/polymarket/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/polymarket/index.md"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "pattern": "\\btether\\b|\\busdt\\b",
-      "officialUrl": "https://tether.to",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q51881548"
-      ],
-      "mentionCount": 622,
-      "corpusSharePct": 0.85,
-      "primaryCategory": "payments",
-      "latestDate": "2026-12-21",
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/tether/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/tether/index.md"
     },
     {
       "slug": "cftc",
@@ -199,13 +182,30 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q1115794"
       ],
-      "mentionCount": 549,
-      "corpusSharePct": 0.75,
+      "mentionCount": 741,
+      "corpusSharePct": 0.98,
       "primaryCategory": "sportsbook",
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-27",
       "hubUrl": "https://cryptocasinomedia.com/companies/cftc/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/cftc/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/cftc/index.md"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "pattern": "\\btether\\b|\\busdt\\b",
+      "officialUrl": "https://tether.to",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q51881548"
+      ],
+      "mentionCount": 695,
+      "corpusSharePct": 0.92,
+      "primaryCategory": "payments",
+      "latestDate": "2026-12-21",
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/tether/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/tether/index.md"
     },
     {
       "slug": "evoke-888",
@@ -217,7 +217,7 @@
         "https://www.wikidata.org/wiki/Q274518"
       ],
       "mentionCount": 540,
-      "corpusSharePct": 0.74,
+      "corpusSharePct": 0.72,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-11",
       "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/",
@@ -233,30 +233,13 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q18150606"
       ],
-      "mentionCount": 502,
-      "corpusSharePct": 0.68,
+      "mentionCount": 528,
+      "corpusSharePct": 0.7,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-12-20",
       "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/draftkings/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/draftkings/index.md"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "pattern": "\\bdogecoin\\b|\\bdoge\\b(?=.*(?:coin|crypto|price|etf|casino|payment))",
-      "officialUrl": "https://dogecoin.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q15301334"
-      ],
-      "mentionCount": 452,
-      "corpusSharePct": 0.62,
-      "primaryCategory": "payments",
-      "latestDate": "2026-11-24",
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/dogecoin/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/dogecoin/index.md"
     },
     {
       "slug": "circle",
@@ -267,13 +250,30 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q19864428"
       ],
-      "mentionCount": 405,
-      "corpusSharePct": 0.55,
+      "mentionCount": 522,
+      "corpusSharePct": 0.69,
       "primaryCategory": "payments",
       "latestDate": "2026-12-22",
       "hubUrl": "https://cryptocasinomedia.com/companies/circle/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/circle/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/circle/index.md"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "pattern": "\\bdogecoin\\b|\\bdoge\\b(?=.*(?:coin|crypto|price|etf|casino|payment))",
+      "officialUrl": "https://dogecoin.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q15301334"
+      ],
+      "mentionCount": 463,
+      "corpusSharePct": 0.62,
+      "primaryCategory": "payments",
+      "latestDate": "2026-11-24",
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/dogecoin/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/dogecoin/index.md"
     },
     {
       "slug": "caesars-entertainment",
@@ -285,7 +285,7 @@
         "https://www.wikidata.org/wiki/Q1025461"
       ],
       "mentionCount": 405,
-      "corpusSharePct": 0.55,
+      "corpusSharePct": 0.54,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-12-24",
       "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/",
@@ -301,13 +301,30 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q5519621"
       ],
-      "mentionCount": 399,
-      "corpusSharePct": 0.54,
+      "mentionCount": 400,
+      "corpusSharePct": 0.53,
       "primaryCategory": "regulation",
       "latestDate": "2026-11-12",
       "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/ukgc/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/ukgc/index.md"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "pattern": "\\bfanduel\\b",
+      "officialUrl": "https://www.fanduel.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q18150985"
+      ],
+      "mentionCount": 365,
+      "corpusSharePct": 0.49,
+      "primaryCategory": "sportsbook",
+      "latestDate": "2026-12-20",
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/fanduel/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/fanduel/index.md"
     },
     {
       "slug": "sportradar",
@@ -319,7 +336,7 @@
         "https://www.wikidata.org/wiki/Q16950922"
       ],
       "mentionCount": 358,
-      "corpusSharePct": 0.49,
+      "corpusSharePct": 0.48,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-24",
       "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/",
@@ -335,30 +352,13 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q23018725"
       ],
-      "mentionCount": 348,
+      "mentionCount": 357,
       "corpusSharePct": 0.47,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-16",
       "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/index.md"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "pattern": "\\bfanduel\\b",
-      "officialUrl": "https://www.fanduel.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q18150985"
-      ],
-      "mentionCount": 345,
-      "corpusSharePct": 0.47,
-      "primaryCategory": "sportsbook",
-      "latestDate": "2026-12-20",
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/fanduel/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/fanduel/index.md"
     },
     {
       "slug": "mgm-resorts",
@@ -369,8 +369,8 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q1536692"
       ],
-      "mentionCount": 341,
-      "corpusSharePct": 0.47,
+      "mentionCount": 342,
+      "corpusSharePct": 0.45,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-25",
       "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/",
@@ -386,8 +386,8 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q5514848"
       ],
-      "mentionCount": 340,
-      "corpusSharePct": 0.46,
+      "mentionCount": 341,
+      "corpusSharePct": 0.45,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-28",
       "hubUrl": "https://cryptocasinomedia.com/companies/entain/",
@@ -404,7 +404,7 @@
         "https://www.wikidata.org/wiki/Q2099015"
       ],
       "mentionCount": 306,
-      "corpusSharePct": 0.42,
+      "corpusSharePct": 0.41,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-23",
       "hubUrl": "https://cryptocasinomedia.com/companies/playtech/",
@@ -419,7 +419,7 @@
       "officialUrl": "https://www.softswiss.com",
       "sameAs": [],
       "mentionCount": 289,
-      "corpusSharePct": 0.39,
+      "corpusSharePct": 0.38,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-24",
       "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/",
@@ -436,12 +436,29 @@
         "https://www.wikidata.org/wiki/Q1666564"
       ],
       "mentionCount": 277,
-      "corpusSharePct": 0.38,
+      "corpusSharePct": 0.37,
       "primaryCategory": "crypto-casinos",
       "latestDate": "2026-12-21",
       "hubUrl": "https://cryptocasinomedia.com/companies/igt/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/igt/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/igt/index.md"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "pattern": "\\brobinhood\\b",
+      "officialUrl": "https://robinhood.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q19867166"
+      ],
+      "mentionCount": 276,
+      "corpusSharePct": 0.37,
+      "primaryCategory": "sportsbook",
+      "latestDate": "2026-12-25",
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/robinhood/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/robinhood/index.md"
     },
     {
       "slug": "stake",
@@ -452,13 +469,30 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q111941279"
       ],
-      "mentionCount": 264,
-      "corpusSharePct": 0.36,
+      "mentionCount": 267,
+      "corpusSharePct": 0.35,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-12-03",
       "hubUrl": "https://cryptocasinomedia.com/companies/stake/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/stake/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/stake/index.md"
+    },
+    {
+      "slug": "tron",
+      "name": "TRON (TRX)",
+      "role": "High-Volume USDT Stablecoin Settlement Network",
+      "pattern": "\\btron\\b(?=.*(?:usdt|crypto|trx|blockchain|justin\\s+sun|network))|\\btrx\\b(?=.*(?:crypto|tron|usdt))",
+      "officialUrl": "https://tron.network",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q50380501"
+      ],
+      "mentionCount": 267,
+      "corpusSharePct": 0.35,
+      "primaryCategory": "payments",
+      "latestDate": "2026-12-18",
+      "hubUrl": "https://cryptocasinomedia.com/companies/tron/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/tron/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/tron/index.md"
     },
     {
       "slug": "bet365",
@@ -470,7 +504,7 @@
         "https://www.wikidata.org/wiki/Q4897797"
       ],
       "mentionCount": 263,
-      "corpusSharePct": 0.36,
+      "corpusSharePct": 0.35,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-12",
       "hubUrl": "https://cryptocasinomedia.com/companies/bet365/",
@@ -485,29 +519,12 @@
       "officialUrl": "https://everymatrix.com",
       "sameAs": [],
       "mentionCount": 255,
-      "corpusSharePct": 0.35,
+      "corpusSharePct": 0.34,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-06",
       "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/everymatrix/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/everymatrix/index.md"
-    },
-    {
-      "slug": "tron",
-      "name": "TRON (TRX)",
-      "role": "High-Volume USDT Stablecoin Settlement Network",
-      "pattern": "\\btron\\b(?=.*(?:usdt|crypto|trx|blockchain|justin\\s+sun|network))|\\btrx\\b(?=.*(?:crypto|tron|usdt))",
-      "officialUrl": "https://tron.network",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q50380501"
-      ],
-      "mentionCount": 253,
-      "corpusSharePct": 0.35,
-      "primaryCategory": "payments",
-      "latestDate": "2026-12-18",
-      "hubUrl": "https://cryptocasinomedia.com/companies/tron/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/tron/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/tron/index.md"
     },
     {
       "slug": "betmgm",
@@ -518,8 +535,8 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q107557795"
       ],
-      "mentionCount": 251,
-      "corpusSharePct": 0.34,
+      "mentionCount": 252,
+      "corpusSharePct": 0.33,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-24",
       "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/",
@@ -536,7 +553,7 @@
         "https://www.wikidata.org/wiki/Q831494"
       ],
       "mentionCount": 239,
-      "corpusSharePct": 0.33,
+      "corpusSharePct": 0.32,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-06",
       "hubUrl": "https://cryptocasinomedia.com/companies/betsson/",
@@ -553,7 +570,7 @@
         "https://www.wikidata.org/wiki/Q28135484"
       ],
       "mentionCount": 233,
-      "corpusSharePct": 0.32,
+      "corpusSharePct": 0.31,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-12",
       "hubUrl": "https://cryptocasinomedia.com/companies/kambi/",
@@ -568,29 +585,12 @@
       "officialUrl": "https://www.betconstruct.com",
       "sameAs": [],
       "mentionCount": 224,
-      "corpusSharePct": 0.31,
+      "corpusSharePct": 0.3,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-09",
       "hubUrl": "https://cryptocasinomedia.com/companies/betconstruct/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/betconstruct/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/betconstruct/index.md"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "pattern": "\\brobinhood\\b",
-      "officialUrl": "https://robinhood.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q19867166"
-      ],
-      "mentionCount": 220,
-      "corpusSharePct": 0.3,
-      "primaryCategory": "payments",
-      "latestDate": "2026-12-09",
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/robinhood/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/robinhood/index.md"
     },
     {
       "slug": "chainlink",
@@ -601,8 +601,8 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q63801688"
       ],
-      "mentionCount": 215,
-      "corpusSharePct": 0.29,
+      "mentionCount": 222,
+      "corpusSharePct": 0.3,
       "primaryCategory": "payments",
       "latestDate": "2026-11-30",
       "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/",
@@ -618,7 +618,7 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q4899202"
       ],
-      "mentionCount": 207,
+      "mentionCount": 208,
       "corpusSharePct": 0.28,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-09",
@@ -653,7 +653,7 @@
         "https://www.wikidata.org/wiki/Q28740748"
       ],
       "mentionCount": 206,
-      "corpusSharePct": 0.28,
+      "corpusSharePct": 0.27,
       "primaryCategory": "crypto-casinos",
       "latestDate": "2026-12-11",
       "hubUrl": "https://cryptocasinomedia.com/companies/evolution/",
@@ -685,7 +685,7 @@
         "https://www.wikidata.org/wiki/Q1756019"
       ],
       "mentionCount": 198,
-      "corpusSharePct": 0.27,
+      "corpusSharePct": 0.26,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-09-23",
       "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/",
@@ -719,29 +719,12 @@
         "https://www.wikidata.org/wiki/Q693221"
       ],
       "mentionCount": 187,
-      "corpusSharePct": 0.26,
+      "corpusSharePct": 0.25,
       "primaryCategory": "crypto-casinos",
       "latestDate": "2026-11-18",
       "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/novomatic/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/novomatic/index.md"
-    },
-    {
-      "slug": "wynn-resorts",
-      "name": "Wynn Resorts",
-      "role": "Luxury Casino & Integrated Resort Operator",
-      "pattern": "\\bwynn\\b",
-      "officialUrl": "https://www.wynnresorts.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q2595866"
-      ],
-      "mentionCount": 178,
-      "corpusSharePct": 0.24,
-      "primaryCategory": "regulation",
-      "latestDate": "2026-11-24",
-      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/index.md"
     },
     {
       "slug": "polygon",
@@ -752,13 +735,47 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q107002906"
       ],
-      "mentionCount": 173,
+      "mentionCount": 184,
       "corpusSharePct": 0.24,
       "primaryCategory": "payments",
       "latestDate": "2026-11-24",
       "hubUrl": "https://cryptocasinomedia.com/companies/polygon/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/polygon/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/polygon/index.md"
+    },
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "pattern": "\\bwynn\\b",
+      "officialUrl": "https://www.wynnresorts.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q2595866"
+      ],
+      "mentionCount": 181,
+      "corpusSharePct": 0.24,
+      "primaryCategory": "regulation",
+      "latestDate": "2026-11-24",
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/index.md"
+    },
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "pattern": "\\bcrypto\\.com\\b",
+      "officialUrl": "https://crypto.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q65079430"
+      ],
+      "mentionCount": 179,
+      "corpusSharePct": 0.24,
+      "primaryCategory": "sportsbook",
+      "latestDate": "2026-12-25",
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/crypto-com/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/crypto-com/index.md"
     },
     {
       "slug": "kraken",
@@ -769,13 +786,30 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q16998501"
       ],
-      "mentionCount": 157,
-      "corpusSharePct": 0.21,
+      "mentionCount": 164,
+      "corpusSharePct": 0.22,
       "primaryCategory": "payments",
       "latestDate": "2026-12-16",
       "hubUrl": "https://cryptocasinomedia.com/companies/kraken/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/kraken/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/kraken/index.md"
+    },
+    {
+      "slug": "litecoin",
+      "name": "Litecoin (LTC)",
+      "role": "Fast Low-Fee Crypto Casino Payment Rail",
+      "pattern": "\\blitecoin\\b|\\bltc\\b(?=.*(?:crypto|coin|price|etf|payment|casino))",
+      "officialUrl": "https://litecoin.org",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q3325243"
+      ],
+      "mentionCount": 163,
+      "corpusSharePct": 0.22,
+      "primaryCategory": "payments",
+      "latestDate": "2026-11-23",
+      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/litecoin/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/litecoin/index.md"
     },
     {
       "slug": "light-and-wonder",
@@ -795,23 +829,6 @@
       "hubMdUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/index.md"
     },
     {
-      "slug": "litecoin",
-      "name": "Litecoin (LTC)",
-      "role": "Fast Low-Fee Crypto Casino Payment Rail",
-      "pattern": "\\blitecoin\\b|\\bltc\\b(?=.*(?:crypto|coin|price|etf|payment|casino))",
-      "officialUrl": "https://litecoin.org",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q3325243"
-      ],
-      "mentionCount": 156,
-      "corpusSharePct": 0.21,
-      "primaryCategory": "payments",
-      "latestDate": "2026-11-23",
-      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/litecoin/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/litecoin/index.md"
-    },
-    {
       "slug": "genius-sports",
       "name": "Genius Sports",
       "role": "Official Sports Data & Betting Technology",
@@ -821,7 +838,7 @@
         "https://www.wikidata.org/wiki/Q106570221"
       ],
       "mentionCount": 145,
-      "corpusSharePct": 0.2,
+      "corpusSharePct": 0.19,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-23",
       "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/",
@@ -829,21 +846,21 @@
       "hubMdUrl": "https://cryptocasinomedia.com/companies/genius-sports/index.md"
     },
     {
-      "slug": "crypto-com",
-      "name": "Crypto.com",
-      "role": "Crypto Exchange, Payments & Sports Event Markets",
-      "pattern": "\\bcrypto\\.com\\b",
-      "officialUrl": "https://crypto.com",
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
+      "pattern": "\\bbybit\\b",
+      "officialUrl": "https://www.bybit.com",
       "sameAs": [
-        "https://www.wikidata.org/wiki/Q65079430"
+        "https://www.wikidata.org/wiki/Q106957369"
       ],
-      "mentionCount": 137,
-      "corpusSharePct": 0.19,
+      "mentionCount": 132,
+      "corpusSharePct": 0.18,
       "primaryCategory": "payments",
-      "latestDate": "2026-12-11",
-      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/crypto-com/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/crypto-com/index.md"
+      "latestDate": "2026-12-04",
+      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/bybit/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/bybit/index.md"
     },
     {
       "slug": "churchill-downs",
@@ -855,29 +872,12 @@
         "https://www.wikidata.org/wiki/Q5118193"
       ],
       "mentionCount": 130,
-      "corpusSharePct": 0.18,
+      "corpusSharePct": 0.17,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-23",
       "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/churchill-downs/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/churchill-downs/index.md"
-    },
-    {
-      "slug": "bybit",
-      "name": "Bybit",
-      "role": "Global Crypto Derivatives & Spot Exchange",
-      "pattern": "\\bbybit\\b",
-      "officialUrl": "https://www.bybit.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q106957369"
-      ],
-      "mentionCount": 125,
-      "corpusSharePct": 0.17,
-      "primaryCategory": "payments",
-      "latestDate": "2026-12-04",
-      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/bybit/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/bybit/index.md"
     },
     {
       "slug": "yggdrasil",
@@ -887,7 +887,7 @@
       "officialUrl": "https://www.yggdrasilgaming.com",
       "sameAs": [],
       "mentionCount": 122,
-      "corpusSharePct": 0.17,
+      "corpusSharePct": 0.16,
       "primaryCategory": "crypto-casinos",
       "latestDate": "2026-11-27",
       "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/",
@@ -904,7 +904,7 @@
         "https://www.wikidata.org/wiki/Q25053023"
       ],
       "mentionCount": 122,
-      "corpusSharePct": 0.17,
+      "corpusSharePct": 0.16,
       "primaryCategory": "regulation",
       "latestDate": "2026-11-24",
       "hubUrl": "https://cryptocasinomedia.com/companies/mga/",
@@ -970,7 +970,7 @@
         "https://www.wikidata.org/wiki/Q1345724"
       ],
       "mentionCount": 107,
-      "corpusSharePct": 0.15,
+      "corpusSharePct": 0.14,
       "primaryCategory": "crypto-casinos",
       "latestDate": "2026-11-24",
       "hubUrl": "https://cryptocasinomedia.com/companies/las-vegas-sands/",
@@ -985,7 +985,7 @@
       "officialUrl": "https://bgaming.com",
       "sameAs": [],
       "mentionCount": 107,
-      "corpusSharePct": 0.15,
+      "corpusSharePct": 0.14,
       "primaryCategory": "crypto-casinos",
       "latestDate": "2026-11-27",
       "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/",
@@ -1019,7 +1019,7 @@
         "https://www.wikidata.org/wiki/Q55635293"
       ],
       "mentionCount": 101,
-      "corpusSharePct": 0.14,
+      "corpusSharePct": 0.13,
       "primaryCategory": "payments",
       "latestDate": "2026-12-11",
       "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/",
@@ -1036,7 +1036,7 @@
         "https://www.wikidata.org/wiki/Q18150645"
       ],
       "mentionCount": 100,
-      "corpusSharePct": 0.14,
+      "corpusSharePct": 0.13,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-17",
       "hubUrl": "https://cryptocasinomedia.com/companies/fdj-united/",
@@ -1051,7 +1051,7 @@
       "officialUrl": "https://www.digitain.com",
       "sameAs": [],
       "mentionCount": 93,
-      "corpusSharePct": 0.13,
+      "corpusSharePct": 0.12,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-16",
       "hubUrl": "https://cryptocasinomedia.com/companies/digitain/",
@@ -1068,7 +1068,7 @@
         "https://www.wikidata.org/wiki/Q55605327"
       ],
       "mentionCount": 85,
-      "corpusSharePct": 0.12,
+      "corpusSharePct": 0.11,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-11-19",
       "hubUrl": "https://cryptocasinomedia.com/companies/better-collective/",
@@ -1115,7 +1115,7 @@
       "officialUrl": "https://www.vgw.co",
       "sameAs": [],
       "mentionCount": 77,
-      "corpusSharePct": 0.11,
+      "corpusSharePct": 0.1,
       "primaryCategory": "sweepstakes",
       "latestDate": "2026-12-18",
       "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/",
@@ -1145,7 +1145,7 @@
       "officialUrl": "https://www.catenamedia.com",
       "sameAs": [],
       "mentionCount": 70,
-      "corpusSharePct": 0.1,
+      "corpusSharePct": 0.09,
       "primaryCategory": "crypto-casinos",
       "latestDate": "2026-11-11",
       "hubUrl": "https://cryptocasinomedia.com/companies/catena-media/",
@@ -1202,6 +1202,23 @@
       "hubMdUrl": "https://cryptocasinomedia.com/companies/cirsa/index.md"
     },
     {
+      "slug": "okx",
+      "name": "OKX",
+      "role": "Global Crypto Exchange & Web3 Wallet",
+      "pattern": "\\bokx\\b",
+      "officialUrl": "https://www.okx.com",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q55627282"
+      ],
+      "mentionCount": 66,
+      "corpusSharePct": 0.09,
+      "primaryCategory": "payments",
+      "latestDate": "2026-11-25",
+      "hubUrl": "https://cryptocasinomedia.com/companies/okx/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/okx/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/okx/index.md"
+    },
+    {
       "slug": "hard-rock-bet",
       "name": "Hard Rock Bet",
       "role": "US Sportsbook, Casino & Hospitality Brand",
@@ -1210,7 +1227,7 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q123338983"
       ],
-      "mentionCount": 64,
+      "mentionCount": 65,
       "corpusSharePct": 0.09,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-12-15",
@@ -1234,23 +1251,6 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/index.md"
-    },
-    {
-      "slug": "okx",
-      "name": "OKX",
-      "role": "Global Crypto Exchange & Web3 Wallet",
-      "pattern": "\\bokx\\b",
-      "officialUrl": "https://www.okx.com",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q55627282"
-      ],
-      "mentionCount": 61,
-      "corpusSharePct": 0.08,
-      "primaryCategory": "payments",
-      "latestDate": "2026-11-25",
-      "hubUrl": "https://cryptocasinomedia.com/companies/okx/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/okx/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/okx/index.md"
     },
     {
       "slug": "rush-street-interactive",
@@ -1277,7 +1277,7 @@
       "officialUrl": "https://endorphina.com",
       "sameAs": [],
       "mentionCount": 56,
-      "corpusSharePct": 0.08,
+      "corpusSharePct": 0.07,
       "primaryCategory": "crypto-casinos",
       "latestDate": "2026-11-04",
       "hubUrl": "https://cryptocasinomedia.com/companies/endorphina/",
@@ -1315,6 +1315,21 @@
       "hubMdUrl": "https://cryptocasinomedia.com/companies/wazdan/index.md"
     },
     {
+      "slug": "prizepicks",
+      "name": "PrizePicks",
+      "role": "Daily Fantasy Sports & Pick'em Operator",
+      "pattern": "\\bprizepicks\\b",
+      "officialUrl": "https://www.prizepicks.com",
+      "sameAs": [],
+      "mentionCount": 50,
+      "corpusSharePct": 0.07,
+      "primaryCategory": "sportsbook",
+      "latestDate": "2026-11-23",
+      "hubUrl": "https://cryptocasinomedia.com/companies/prizepicks/",
+      "hubJsonUrl": "https://cryptocasinomedia.com/companies/prizepicks/data.json",
+      "hubMdUrl": "https://cryptocasinomedia.com/companies/prizepicks/index.md"
+    },
+    {
       "slug": "fanatics-betting",
       "name": "Fanatics Betting & Gaming",
       "role": "US Sportsbook & iGaming Operator",
@@ -1328,21 +1343,6 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/fanatics-betting/",
       "hubJsonUrl": "https://cryptocasinomedia.com/companies/fanatics-betting/data.json",
       "hubMdUrl": "https://cryptocasinomedia.com/companies/fanatics-betting/index.md"
-    },
-    {
-      "slug": "prizepicks",
-      "name": "PrizePicks",
-      "role": "Daily Fantasy Sports & Pick'em Operator",
-      "pattern": "\\bprizepicks\\b",
-      "officialUrl": "https://www.prizepicks.com",
-      "sameAs": [],
-      "mentionCount": 41,
-      "corpusSharePct": 0.06,
-      "primaryCategory": "sportsbook",
-      "latestDate": "2026-11-23",
-      "hubUrl": "https://cryptocasinomedia.com/companies/prizepicks/",
-      "hubJsonUrl": "https://cryptocasinomedia.com/companies/prizepicks/data.json",
-      "hubMdUrl": "https://cryptocasinomedia.com/companies/prizepicks/index.md"
     },
     {
       "slug": "melco-resorts",
@@ -1399,7 +1399,7 @@
       "officialUrl": "https://www.pushgaming.com",
       "sameAs": [],
       "mentionCount": 33,
-      "corpusSharePct": 0.05,
+      "corpusSharePct": 0.04,
       "primaryCategory": "crypto-casinos",
       "latestDate": "2026-11-08",
       "hubUrl": "https://cryptocasinomedia.com/companies/push-gaming/",
@@ -1550,7 +1550,7 @@
       "pattern": "\\bunderdog\\s+(fantasy|sports)\\b",
       "officialUrl": "https://underdogfantasy.com",
       "sameAs": [],
-      "mentionCount": 11,
+      "mentionCount": 12,
       "corpusSharePct": 0.02,
       "primaryCategory": "sportsbook",
       "latestDate": "2026-07-20",
@@ -1566,7 +1566,7 @@
       "officialUrl": "https://roobet.com",
       "sameAs": [],
       "mentionCount": 11,
-      "corpusSharePct": 0.02,
+      "corpusSharePct": 0.01,
       "primaryCategory": "payments",
       "latestDate": "2026-08-11",
       "hubUrl": "https://cryptocasinomedia.com/companies/roobet/",

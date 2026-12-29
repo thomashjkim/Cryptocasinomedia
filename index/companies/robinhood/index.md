@@ -4,18 +4,18 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/robinhood/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/robinhood/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/robinhood/
-- **Indexed Coverage**: 220 articles (0.3% of 73,322-article corpus, 2018-02-23 to 2026-12-09)
-- **Primary Vertical**: payments
+- **Indexed Coverage**: 276 articles (0.37% of 75,233-article corpus, 2018-02-23 to 2026-12-25)
+- **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://robinhood.com, https://www.wikidata.org/wiki/Q19867166
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Robinhood is tracked by CryptoCasinoMedia as a Retail Brokerage, Crypto & Event Contracts. Across 73,322 indexed B2B articles (2018-02-23 to 2026-12-09), Robinhood appears in 220 unique releases (0.3% corpus coverage share), concentrated primarily in payments (120), sportsbook (72), regulation (14) and most frequently reported by CryptoPotato, CryptoSlate, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
+Robinhood is tracked by CryptoCasinoMedia as a Retail Brokerage, Crypto & Event Contracts. Across 75,233 indexed B2B articles (2018-02-23 to 2026-12-25), Robinhood appears in 276 unique releases (0.37% corpus coverage share), concentrated primarily in sportsbook (121), payments (120), crypto-casinos (19) and most frequently reported by CryptoPotato, CryptoSlate, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -41.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Robinhood covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 220 unique news articles and press releases mentioning Robinhood across its 73,322-article corpus (0.3% share), spanning 2018-02-23 through 2026-12-09.
-- **Which iGaming and crypto verticals are most associated with Robinhood?** Across indexed coverage, Robinhood (Retail Brokerage, Crypto & Event Contracts) appears most heavily in payments (120), sportsbook (72), regulation (14).
-- **What is the latest indexed announcement involving Robinhood?** The most recent indexed release (2026-12-09) is "Why checking an AI agent’s trade is easier than judging its hotel pick", available in HTML, structured data.json, and index.md formats.
+- **How frequently is Robinhood covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 276 unique news articles and press releases mentioning Robinhood across its 75,233-article corpus (0.37% share), spanning 2018-02-23 through 2026-12-25.
+- **Which iGaming and crypto verticals are most associated with Robinhood?** Across indexed coverage, Robinhood (Retail Brokerage, Crypto & Event Contracts) appears most heavily in sportsbook (121), payments (120), crypto-casinos (19).
+- **What is the latest indexed announcement involving Robinhood?** The most recent indexed release (2026-12-25) is "Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (3)
 - **[Partnership]** 2026-11-24 — [Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network](https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/)
@@ -25,25 +25,26 @@ Robinhood is tracked by CryptoCasinoMedia as a Retail Brokerage, Crypto & Event 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 120 | 54.5% |
-| sportsbook | 72 | 32.7% |
-| regulation | 14 | 6.4% |
-| crypto-casinos | 12 | 5.5% |
-| sweepstakes | 2 | 0.9% |
+| sportsbook | 121 | 43.8% |
+| payments | 120 | 43.5% |
+| crypto-casinos | 19 | 6.9% |
+| regulation | 14 | 5.1% |
+| sweepstakes | 2 | 0.7% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 36 |
-| 2026-Q3 | 60 |
-| 2026-Q2 | 20 |
-| 2026-Q1 | 7 |
-| 2025-Q4 | 7 |
-| 2025-Q3 | 9 |
-| 2025-Q2 | 5 |
-| 2025-Q1 | 6 |
+| 2026-Q4 | 37 |
+| 2026-Q3 | 63 |
+| 2026-Q2 | 23 |
+| 2026-Q1 | 10 |
+| 2025-Q4 | 22 |
+| 2025-Q3 | 19 |
+| 2025-Q2 | 13 |
+| 2025-Q1 | 19 |
 
-## Latest Indexed Releases (Top 20 of 220)
+## Latest Indexed Releases (Top 20 of 276)
+- [Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8](https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/) (2026-12-25 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/index.md)
 - [Why checking an AI agent’s trade is easier than judging its hotel pick](https://cryptocasinomedia.com/press-releases/why-checking-an-ai-agents-trade-is-easier-than-judging-its-hotel-pick-2026/) (2026-12-09 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/why-checking-an-ai-agents-trade-is-easier-than-judging-its-hotel-pick-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/why-checking-an-ai-agents-trade-is-easier-than-judging-its-hotel-pick-2026/index.md)
 - [OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/) (2026-11-25 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/index.md)
 - [Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network](https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/index.md)
@@ -63,4 +64,3 @@ Robinhood is tracked by CryptoCasinoMedia as a Retail Brokerage, Crypto & Event 
 - [Four more companies agree to drop sports contracts in Ohio](https://cryptocasinomedia.com/press-releases/four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026/) (2026-11-06 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026/index.md)
 - [Pump.fun moves $6.85m in SOL to Kraken as traders back Robinhood](https://cryptocasinomedia.com/press-releases/pumpfun-moves-685m-in-sol-to-kraken-as-traders-back-robinhood-2026/) (2026-11-06 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pumpfun-moves-685m-in-sol-to-kraken-as-traders-back-robinhood-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pumpfun-moves-685m-in-sol-to-kraken-as-traders-back-robinhood-2026/index.md)
 - [Robinhood Q3: Revenue Hits $1.42B as Crypto Income Falls 55%](https://cryptocasinomedia.com/press-releases/robinhood-q3-revenue-hits-142b-as-crypto-income-falls-55-2026/) (2026-11-01 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/robinhood-q3-revenue-hits-142b-as-crypto-income-falls-55-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/robinhood-q3-revenue-hits-142b-as-crypto-income-falls-55-2026/index.md)
-- [Prediction markets bring Robinhood $173 million as crypto revenue slumps](https://cryptocasinomedia.com/press-releases/prediction-markets-bring-robinhood-173-million-as-crypto-revenue-slumps-2026/) (2026-10-31 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/prediction-markets-bring-robinhood-173-million-as-crypto-revenue-slumps-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prediction-markets-bring-robinhood-173-million-as-crypto-revenue-slumps-2026/index.md)

@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/circle/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/circle/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/circle/
-- **Indexed Coverage**: 405 articles (0.55% of 73,322-article corpus, 2018-05-22 to 2026-12-22)
+- **Indexed Coverage**: 522 articles (0.69% of 75,233-article corpus, 2018-05-22 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.circle.com, https://www.wikidata.org/wiki/Q19864428
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Circle (USDC) is tracked by CryptoCasinoMedia as a Regulated Stablecoin & Payment Rail. Across 73,322 indexed B2B articles (2018-05-22 to 2026-12-22), Circle (USDC) appears in 405 unique releases (0.55% corpus coverage share), concentrated primarily in payments (346), sportsbook (54), regulation (3) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +79.4% coverage volume.
+Circle (USDC) is tracked by CryptoCasinoMedia as a Regulated Stablecoin & Payment Rail. Across 75,233 indexed B2B articles (2018-05-22 to 2026-12-22), Circle (USDC) appears in 522 unique releases (0.69% corpus coverage share), concentrated primarily in payments (459), sportsbook (58), regulation (3) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +80.9% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Circle (USDC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 405 unique news articles and press releases mentioning Circle (USDC) across its 73,322-article corpus (0.55% share), spanning 2018-05-22 through 2026-12-22.
-- **Which iGaming and crypto verticals are most associated with Circle (USDC)?** Across indexed coverage, Circle (USDC) (Regulated Stablecoin & Payment Rail) appears most heavily in payments (346), sportsbook (54), regulation (3).
+- **How frequently is Circle (USDC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 522 unique news articles and press releases mentioning Circle (USDC) across its 75,233-article corpus (0.69% share), spanning 2018-05-22 through 2026-12-22.
+- **Which iGaming and crypto verticals are most associated with Circle (USDC)?** Across indexed coverage, Circle (USDC) (Regulated Stablecoin & Payment Rail) appears most heavily in payments (459), sportsbook (58), regulation (3).
 - **What is the latest indexed announcement involving Circle (USDC)?** The most recent indexed release (2026-12-22) is "Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
@@ -29,28 +29,29 @@ Circle (USDC) is tracked by CryptoCasinoMedia as a Regulated Stablecoin & Paymen
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 346 | 85.4% |
-| sportsbook | 54 | 13.3% |
-| regulation | 3 | 0.7% |
-| crypto-casinos | 2 | 0.5% |
+| payments | 459 | 87.9% |
+| sportsbook | 58 | 11.1% |
+| regulation | 3 | 0.6% |
+| crypto-casinos | 2 | 0.4% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 122 |
+| 2026-Q4 | 123 |
 | 2026-Q3 | 68 |
-| 2026-Q2 | 31 |
+| 2026-Q2 | 32 |
 | 2026-Q1 | 17 |
-| 2025-Q4 | 5 |
-| 2024-Q3 | 3 |
-| 2024-Q2 | 1 |
-| 2023-Q4 | 8 |
+| 2025-Q4 | 23 |
+| 2025-Q3 | 42 |
+| 2025-Q2 | 29 |
+| 2025-Q1 | 26 |
 
-## Latest Indexed Releases (Top 20 of 405)
+## Latest Indexed Releases (Top 20 of 522)
 - [Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/) (2026-12-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/index.md)
 - [Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited](https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/) (2026-12-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/index.md)
 - [SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX](https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/) (2026-12-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/index.md)
 - [How a gold loss can push Bitcoin futures closer to liquidation on Binance](https://cryptocasinomedia.com/press-releases/how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026/) (2026-12-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/how-a-gold-loss-can-push-bitcoin-futures-closer-to-liquidation-on-binance-2026/index.md)
+- [Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad](https://cryptocasinomedia.com/press-releases/coinbase-lists-57-stock-perpetual-futures-for-us-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/coinbase-lists-57-stock-perpetual-futures-for-us-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/coinbase-lists-57-stock-perpetual-futures-for-us-2026/index.md)
 - [Initia’s token jumps more than 25% in a day despite a third hack in eight weeks](https://cryptocasinomedia.com/press-releases/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks-2026/index.md)
 - [Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%](https://cryptocasinomedia.com/press-releases/third-hack-in-54-days-initia-loses-about-35m-usdc-but-init-jumps-25-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/third-hack-in-54-days-initia-loses-about-35m-usdc-but-init-jumps-25-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/third-hack-in-54-days-initia-loses-about-35m-usdc-but-init-jumps-25-2026/index.md)
 - [Circle plans quantum-proof wallet registry with no guarantee of USDC recovery](https://cryptocasinomedia.com/press-releases/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery-2026/) (2026-12-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery-2026/index.md)
@@ -66,4 +67,3 @@ Circle (USDC) is tracked by CryptoCasinoMedia as a Regulated Stablecoin & Paymen
 - [Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/index.md)
 - [Binance to add 500 million USDC to SAFU, move 7,500 BTC](https://cryptocasinomedia.com/press-releases/binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026/) (2026-11-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026/index.md)
 - [Tether commits $14.5 million to a fintech that uses rival Circle’s USDC for Visa settlement](https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/) (2026-11-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/index.md)
-- [SBI brings Japanese stocks to Solana but investors face a five-day wait to cash out](https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/) (2026-11-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sbi-brings-japanese-stocks-to-solana-but-investors-face-a-five-day-wait-to-cas-2026/index.md)

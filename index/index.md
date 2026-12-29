@@ -9,30 +9,30 @@
 
 ## Crypto Casino & iGaming Industry News, Regulations, and Analysis
 
-- [sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap Foxen won his fifth bracelet and was named WSOP Player of the Year on December 17.](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/)
+- [crypto casinos | Dec 29, 2026• ZyCrypto Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet 2026 was supposed to be Ripple’s breakout year, and in many ways, it was. The San Francisco-based blockchain giant made history with a landmark banking breakthrough, strengthened its institutional ambitions, and pushed deeper into traditional finance. But there was one glaring contradiction: its payments-focused XRP cryptocurrency failed to ride the wave of corporate victories.](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/)
 
 ### Top Stories
 
+- [sportsbook | Dec 29, 2026• CDC Gaming Kalshi faces U.S. scrutiny over small-business hedging claims An admission that Kalshi promoted small businesses that had never placed a hedge has reignited questions about an operation that could prove central to the prediction market operator’s case for its own economic utility. When it comes to unlikely protagonists in the ongoing prediction market wars, no](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/)
+- [crypto casinos | Dec 29, 2026• CryptoPotato Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027 As if 2026 wasn’t chaotic enough, Haseeb Qureshi now expects 2027 to be another “chaotic year” for the crypto industry. In his latest set of predictions, the Dragonfly managing partner expects Bitcoin to finish 2027 at $80,000, but believes altcoins will outperform BTC by a significant margin.](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/)
+- [sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap ACR Poker Pro Alex Foxen won a career-best $8 million in the WSOP Paradise Super Main Event at Baha Mar. His December 17 victory and WSOP...](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/)
 - [sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event GoodRefresh won $75,166 on Sunday, December 27, in the $500,000 guaranteed Mini Online Super Series (Mini OSS) Main Event at ACR Poker. The $66...](https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/)
-- [crypto casinos | Dec 28, 2026• Giro Games Studio What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes A practical four-part checklist from Giro Games Studio for separating mathematics, server-side game logic, art/sound, and browser integration when comparing bespoke HTML5 slot development quotes.](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/)
-- [crypto casinos | Dec 28, 2026• Formula Spin Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027 The game provider heads to Barcelona with original content, custom game development capabilities, configurable RTP, fast localization, and a promotional toolkit built around operator needs.](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
-- [regulation | Dec 28, 2026• CryptoCasinoMedia Newsroom ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win ACR Poker Pro Chris "Big Huni" Hunichen won the $26,000 High Roller Turbo No-Limit Hold'em at WSOP Paradise on December 16, earning $1,022,524...](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/)
-- [crypto casinos | Dec 24, 2026• CryptoCasinoMedia Newsroom JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
-- [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale HISSHO won the $630 Sunday High Roller on ACR Poker for $58,730 on December 20 and added $4,464.10 for sixth place in the $215 Sunday Special....](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
+- [crypto casinos | Dec 28, 2026• CDC Gaming OPINION: Dana White blunders with online casino, sportsbook purchase Dana White is notoriously blunt. He deserves the same. So here it is: The UFC’s CEO screwed up. Big time. It happened last week when White announced he bought an international online crypto casino and sportsbook. The timing of the purchase was mind-boggling. Earlier this month, federal prosecutors u](https://cryptocasinomedia.com/press-releases/opinion-dana-white-blunders-with-online-casino-2026/)
+- [sportsbook | Dec 28, 2026• CDC Gaming LeBron’s New Gambling Ad Glorifies Never Giving Up “Do you stop or do you come back tomorrow?” LeBron James asked his tens of millions of followers in a new online gambling advertisement posted on Christmas Day. The ad featuring the NBA star makes a subtle but reckless analogy between working hard in sports to overcome adversity and using a so-calle](https://cryptocasinomedia.com/press-releases/lebrons-new-gambling-ad-glorifies-never-giving-up-2026/)
 [View all news & releases](https://cryptocasinomedia.com/press-releases/)
 
 ### Latest Updates
 
-sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
-[Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
-sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
-[Majority of Congressional Aides Refuse Gambling on Sports Betting](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)
-crypto casinos | Dec 23, 2026• CryptoCasinoMedia Newsroom
-[Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
-sportsbook | Dec 22, 2026• CryptoCasinoMedia Newsroom
-[ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
-crypto casinos | Dec 22, 2026• CryptoCasinoMedia Newsroom
-[Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/)
+sportsbook | Dec 28, 2026• CDC Gaming
+[Connecticut denies Kalshi, Novig access to self-exclusion list](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/)
+sportsbook | Dec 28, 2026• CDC Gaming
+[Polymarket bets placed before U.S. strikes on Cuba, report says](https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/)
+crypto casinos | Dec 28, 2026• Giro Games Studio
+[What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/)
+crypto casinos | Dec 28, 2026• Formula Spin
+[Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
+regulation | Dec 28, 2026• CryptoCasinoMedia Newsroom
+[ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/)
 
 ### Trending Topics
 
@@ -47,13 +47,13 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 ### Operator Expansion
 
 [See all](https://cryptocasinomedia.com/press-releases/)
-- [payments | Dec 22, 2026• CryptoCasinoMedia Newsroom Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
-- [payments | Dec 22, 2026• CryptoCasinoMedia Newsroom Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
-- [payments | Dec 22, 2026• CryptoPotato Top Cardano Price Predictions as ADA Rebounds 5% Weekly](https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/)
+- [sportsbook | Dec 27, 2026• CDC Gaming U.S. Supreme Court to decide next steps in New Jersey prediction market case](https://cryptocasinomedia.com/press-releases/us-supreme-court-to-decide-next-steps-in-new-jersey-2026/)
+- [sportsbook | Dec 27, 2026• CDC Gaming AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry](https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/)
+- [sportsbook | Dec 25, 2026• Cryptonews Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8](https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/)
 
 ### Industry Insights & Guides
 
 [See all](https://cryptocasinomedia.com/guides/)
-- [payments | Dec 22, 2026• CryptoSlate Bitcoin’s lending market faces a $319 million liquidation cliff](https://cryptocasinomedia.com/press-releases/bitcoins-lending-market-faces-a-319-million-liquidation-cliff-2026/)
-- [payments | Dec 22, 2026• CryptoPotato Binance Account Closures: What European Users Need to Know](https://cryptocasinomedia.com/press-releases/binance-account-closures-what-european-users-need-to-know-2026/)
-- [payments | Dec 22, 2026• CryptoSlate Coinbase could bring stablecoins to 43 million users without convincing them to own crypto](https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/)
+- [crypto casinos | Dec 25, 2026• ZyCrypto Could Cola.com Become the Next Major Global Online Casino and Crypto Casino Brand?](https://cryptocasinomedia.com/press-releases/could-colacom-become-the-next-major-global-online-2026/)
+- [crypto casinos | Dec 24, 2026• CryptoCasinoMedia Newsroom JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
+- [crypto casinos | Dec 23, 2026• Crypto.news How cryptocurrencies are being integrated into the online casino sector. An analysis by AutomatenspieleX](https://cryptocasinomedia.com/press-releases/how-cryptocurrencies-are-being-integrated-into-the-2026/)

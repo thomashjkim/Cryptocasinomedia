@@ -12,22 +12,22 @@
       "https://www.wikidata.org/wiki/Q113514756"
     ]
   },
-  "updatedAt": "2026-12-29T15:10:23Z",
-  "totalCorpusArticles": 73322,
-  "mentionCount": 703,
-  "corpusSharePct": 0.96,
-  "qoqChangePct": -34.0,
-  "companyOverview": "Polymarket is tracked by CryptoCasinoMedia as a Crypto Prediction Market. Across 73,322 indexed B2B articles (2021-09-14 to 2026-12-20), Polymarket appears in 703 unique releases (0.96% corpus coverage share), concentrated primarily in sportsbook (486), regulation (89), payments (86) and most frequently reported by Sports Handle, CasinoBeats, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -34.0% coverage volume.",
+  "updatedAt": "2026-12-29T20:59:42Z",
+  "totalCorpusArticles": 75233,
+  "mentionCount": 1009,
+  "corpusSharePct": 1.34,
+  "qoqChangePct": -42.6,
+  "companyOverview": "Polymarket is tracked by CryptoCasinoMedia as a Crypto Prediction Market. Across 75,233 indexed B2B articles (2021-09-14 to 2026-12-28), Polymarket appears in 1,009 unique releases (1.34% corpus coverage share), concentrated primarily in sportsbook (792), regulation (89), payments (86) and most frequently reported by Crypto.news, Sports Handle, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -42.6% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2021-09-14",
-    "latest": "2026-12-20"
+    "latest": "2026-12-28"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 486
+      "count": 792
     },
     {
       "category": "regulation",
@@ -49,57 +49,57 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 142
+      "count": 156
     },
     {
       "quarter": "2026-Q3",
-      "count": 215
+      "count": 272
     },
     {
       "quarter": "2026-Q2",
-      "count": 164
+      "count": 221
     },
     {
       "quarter": "2026-Q1",
-      "count": 120
+      "count": 161
     },
     {
       "quarter": "2025-Q4",
-      "count": 30
+      "count": 93
     },
     {
       "quarter": "2025-Q3",
-      "count": 19
+      "count": 52
     },
     {
       "quarter": "2025-Q2",
-      "count": 2
+      "count": 17
     },
     {
       "quarter": "2025-Q1",
-      "count": 2
+      "count": 28
     }
   ],
   "topSources": [
     {
-      "source": "Sports Handle",
-      "count": 150
+      "source": "Crypto.news",
+      "count": 218
     },
     {
-      "source": "CasinoBeats",
-      "count": 123
+      "source": "Sports Handle",
+      "count": 151
     },
     {
       "source": "CDC Gaming",
-      "count": 109
+      "count": 148
     },
     {
-      "source": "Gambling Insider",
-      "count": 61
+      "source": "CasinoBeats",
+      "count": 124
     },
     {
-      "source": "SBC News",
-      "count": 42
+      "source": "CryptoSlate",
+      "count": 63
     }
   ],
   "intelligenceEvents": [
@@ -169,18 +169,38 @@
   "faq": [
     {
       "question": "How frequently is Polymarket covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 703 unique news articles and press releases mentioning Polymarket across its 73,322-article corpus (0.96% share), spanning 2021-09-14 through 2026-12-20."
+      "answer": "CryptoCasinoMedia tracks 1,009 unique news articles and press releases mentioning Polymarket across its 75,233-article corpus (1.34% share), spanning 2021-09-14 through 2026-12-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Polymarket?",
-      "answer": "Across indexed coverage, Polymarket (Crypto Prediction Market) appears most heavily in sportsbook (486), regulation (89), payments (86)."
+      "answer": "Across indexed coverage, Polymarket (Crypto Prediction Market) appears most heavily in sportsbook (792), regulation (89), payments (86)."
     },
     {
       "question": "What is the latest indexed announcement involving Polymarket?",
-      "answer": "The most recent indexed release (2026-12-20) is \"US soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-28) is \"Polymarket bets placed before U.S. strikes on Cuba, report says\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Polymarket bets placed before U.S. strikes on Cuba, report says",
+      "slug": "polymarket-bets-placed-before-us-strikes-on-cuba-2026",
+      "publishedAt": "2026-12-28T21:53:52Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/index.md"
+    },
+    {
+      "title": "Polymarket introduces finer pricing for Bitcoin, Ethereum and five other cryptos",
+      "slug": "polymarket-introduces-finer-pricing-for-bitcoin-2026",
+      "publishedAt": "2026-12-21T10:05:06Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/index.md"
+    },
     {
       "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster",
       "slug": "us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026",
@@ -190,6 +210,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster-2026/index.md"
+    },
+    {
+      "title": "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
+      "slug": "polymarket-faces-nyc-subpoena-threat-after-five-hour-2026",
+      "publishedAt": "2026-12-16T22:08:00Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-faces-nyc-subpoena-threat-after-five-hour-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-faces-nyc-subpoena-threat-after-five-hour-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-faces-nyc-subpoena-threat-after-five-hour-2026/index.md"
     },
     {
       "title": "Gemini often left Polymarket odds out of its explanations after changing election forecasts",
@@ -282,6 +312,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/index.md"
     },
     {
+      "title": "Polymarket’s $1B funding round stalls amid political and competitive pressures",
+      "slug": "polymarkets-1b-funding-round-stalls-amid-political-and-2026",
+      "publishedAt": "2026-12-09T08:03:51Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-amid-political-and-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-amid-political-and-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-amid-political-and-2026/index.md"
+    },
+    {
       "title": "A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo",
       "slug": "a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo-2026",
       "publishedAt": "2026-12-07T19:30:16Z",
@@ -340,46 +380,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-nfl-black-friday-showdown-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-nfl-black-friday-showdown-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-nfl-black-friday-showdown-2026/index.md"
-    },
-    {
-      "title": "Polymarket Promo Code HANDLE: $25 Credit for Broncos vs. Steelers",
-      "slug": "polymarket-promo-code-handle-25-credit-for-broncos-vs-steelers-2026",
-      "publishedAt": "2026-11-27T02:01:38Z",
-      "category": "sportsbook",
-      "sourceName": "Sports Handle",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-broncos-vs-steelers-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-broncos-vs-steelers-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-broncos-vs-steelers-2026/index.md"
-    },
-    {
-      "title": "Polymarket Promo Code HANDLE: $25 Credit for TCU vs. Texas Tech",
-      "slug": "polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026",
-      "publishedAt": "2026-11-26T23:01:39Z",
-      "category": "sportsbook",
-      "sourceName": "Sports Handle",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/index.md"
-    },
-    {
-      "title": "Polymarket Promo Code HANDLE: $25 Credit for Chiefs vs. Bills",
-      "slug": "polymarket-promo-code-handle-25-credit-for-chiefs-vs-bills-2026",
-      "publishedAt": "2026-11-26T20:03:20Z",
-      "category": "payments",
-      "sourceName": "Sports Handle",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-chiefs-vs-bills-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-chiefs-vs-bills-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-chiefs-vs-bills-2026/index.md"
-    },
-    {
-      "title": "Polymarket Promo Code HANDLE: $25 Credit for Bears vs. Lions",
-      "slug": "polymarket-promo-code-handle-25-credit-for-bears-vs-lions-2026",
-      "publishedAt": "2026-11-26T17:02:24Z",
-      "category": "payments",
-      "sourceName": "Sports Handle",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-bears-vs-lions-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-bears-vs-lions-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-bears-vs-lions-2026/index.md"
     }
   ]
 }

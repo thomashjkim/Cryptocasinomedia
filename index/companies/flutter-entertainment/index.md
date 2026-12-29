@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/flutter-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/flutter-entertainment/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/flutter-entertainment/
-- **Indexed Coverage**: 348 articles (0.47% of 73,322-article corpus, 2020-02-05 to 2026-11-16)
+- **Indexed Coverage**: 357 articles (0.47% of 75,233-article corpus, 2020-02-05 to 2026-11-16)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.flutter.com, https://www.wikidata.org/wiki/Q23018725
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Flutter Entertainment is tracked by CryptoCasinoMedia as a Global iGaming & Sportsbook Group. Across 73,322 indexed B2B articles (2020-02-05 to 2026-11-16), Flutter Entertainment appears in 348 unique releases (0.47% corpus coverage share), concentrated primarily in sportsbook (220), crypto-casinos (63), regulation (55) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
+Flutter Entertainment is tracked by CryptoCasinoMedia as a Global iGaming & Sportsbook Group. Across 75,233 indexed B2B articles (2020-02-05 to 2026-11-16), Flutter Entertainment appears in 357 unique releases (0.47% corpus coverage share), concentrated primarily in sportsbook (229), crypto-casinos (63), regulation (55) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Flutter Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 348 unique news articles and press releases mentioning Flutter Entertainment across its 73,322-article corpus (0.47% share), spanning 2020-02-05 through 2026-11-16.
-- **Which iGaming and crypto verticals are most associated with Flutter Entertainment?** Across indexed coverage, Flutter Entertainment (Global iGaming & Sportsbook Group) appears most heavily in sportsbook (220), crypto-casinos (63), regulation (55).
+- **How frequently is Flutter Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 357 unique news articles and press releases mentioning Flutter Entertainment across its 75,233-article corpus (0.47% share), spanning 2020-02-05 through 2026-11-16.
+- **Which iGaming and crypto verticals are most associated with Flutter Entertainment?** Across indexed coverage, Flutter Entertainment (Global iGaming & Sportsbook Group) appears most heavily in sportsbook (229), crypto-casinos (63), regulation (55).
 - **What is the latest indexed announcement involving Flutter Entertainment?** The most recent indexed release (2026-11-16) is "Flutter: FanDuel Predicts making strides, users ‘look a lot like’ sportsbook customers", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (7)
@@ -29,11 +29,11 @@ Flutter Entertainment is tracked by CryptoCasinoMedia as a Global iGaming & Spor
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 220 | 63.2% |
-| crypto-casinos | 63 | 18.1% |
-| regulation | 55 | 15.8% |
+| sportsbook | 229 | 64.1% |
+| crypto-casinos | 63 | 17.6% |
+| regulation | 55 | 15.4% |
 | payments | 7 | 2.0% |
-| sweepstakes | 3 | 0.9% |
+| sweepstakes | 3 | 0.8% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -42,12 +42,12 @@ Flutter Entertainment is tracked by CryptoCasinoMedia as a Global iGaming & Spor
 | 2026-Q3 | 42 |
 | 2026-Q2 | 48 |
 | 2026-Q1 | 30 |
-| 2025-Q4 | 34 |
-| 2025-Q3 | 31 |
-| 2025-Q2 | 25 |
+| 2025-Q4 | 40 |
+| 2025-Q3 | 33 |
+| 2025-Q2 | 26 |
 | 2025-Q1 | 21 |
 
-## Latest Indexed Releases (Top 20 of 348)
+## Latest Indexed Releases (Top 20 of 357)
 - [Flutter: FanDuel Predicts making strides, users ‘look a lot like’ sportsbook customers](https://cryptocasinomedia.com/press-releases/flutter-fanduel-predicts-making-strides-users-look-a-lot-like-sportsbook-custo-2026/) (2026-11-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/flutter-fanduel-predicts-making-strides-users-look-a-lot-like-sportsbook-custo-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/flutter-fanduel-predicts-making-strides-users-look-a-lot-like-sportsbook-custo-2026/index.md)
 - [EU iGaming weekly: Flutter guidance cut, Betfred Classics exit, Greek tax](https://cryptocasinomedia.com/press-releases/eu-igaming-weekly-flutter-guidance-cut-betfred-classics-exit-greek-tax-2026/) (2026-11-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/eu-igaming-weekly-flutter-guidance-cut-betfred-classics-exit-greek-tax-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/eu-igaming-weekly-flutter-guidance-cut-betfred-classics-exit-greek-tax-2026/index.md)
 - [The Gambling Wire: Arkansas Sues Kalshi and VGW Over Alleged Illegal Gambling](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/) (2026-11-05 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/index.md)

@@ -30,7 +30,25 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (63000)
+### Articles & Coverage (64911)
+
+crypto casinos • Source: ZyCrypto • Dec 29, 2026
+
+#### [Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/)
+
+Ripple won final OCC approval for a national trust bank in October 2026, but XRP fell below $1 by mid-November and has yet to reclaim the level.
+
+sportsbook • Source: CDC Gaming • Dec 29, 2026
+
+#### [Kalshi faces U.S. scrutiny over small-business hedging claims](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/)
+
+An admission that Kalshi promoted small businesses that had never placed a hedge has reignited questions about an operation that could prove central to the prediction market operator’s case for its own economic utility. When it comes to unlikely protagonists in the ongoing prediction market wars, no
+
+crypto casinos • Source: CryptoPotato • Dec 29, 2026
+
+#### [Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/)
+
+As if 2026 wasn’t chaotic enough, Haseeb Qureshi now expects 2027 to be another “chaotic year” for the crypto industry. In his latest set of predictions, the Dragonfly managing partner expects Bitcoin to finish 2027 at $80,000, but believes altcoins will outperform BTC by a significant margin.
 
 sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 29, 2026
 
@@ -44,6 +62,30 @@ sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 29, 2026
 
 GoodRefresh won $75,166 on Sunday, December 27, in the $500,000 guaranteed Mini Online Super Series (Mini OSS) Main Event at ACR Poker. The $66...
 
+crypto casinos • Source: CDC Gaming • Dec 28, 2026
+
+#### [OPINION: Dana White blunders with online casino, sportsbook purchase](https://cryptocasinomedia.com/press-releases/opinion-dana-white-blunders-with-online-casino-2026/)
+
+Dana White is notoriously blunt. He deserves the same. So here it is: The UFC’s CEO screwed up. Big time. It happened last week when White announced he bought an international online crypto casino and sportsbook. The timing of the purchase was mind-boggling. Earlier this month, federal prosecutors u
+
+sportsbook • Source: CDC Gaming • Dec 28, 2026
+
+#### [LeBron’s New Gambling Ad Glorifies Never Giving Up](https://cryptocasinomedia.com/press-releases/lebrons-new-gambling-ad-glorifies-never-giving-up-2026/)
+
+“Do you stop or do you come back tomorrow?” LeBron James asked his tens of millions of followers in a new online gambling advertisement posted on Christmas Day. The ad featuring the NBA star makes a subtle but reckless analogy between working hard in sports to overcome adversity and using a so-calle
+
+sportsbook • Source: CDC Gaming • Dec 28, 2026
+
+#### [Connecticut denies Kalshi, Novig access to self-exclusion list](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/)
+
+Connecticut regulators declined to give Kalshi and Novig access to the state’s self-exclusion list and urged both prediction markets to stop offering sports contracts in the state. The two prediction markets sent a letter to the Connecticut Department of Consumer Protection on November 19 seeking th
+
+sportsbook • Source: CDC Gaming • Dec 28, 2026
+
+#### [Polymarket bets placed before U.S. strikes on Cuba, report says](https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/)
+
+Scores of newly created accounts ‌on Polymarket’s offshore prediction-market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba in the early hours of Monday, according to a report by an analytics firm. If substantiated, the report of potentially suspicio
+
 crypto casinos • Source: Giro Games Studio • Dec 28, 2026
 
 #### [What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/)
@@ -56,11 +98,41 @@ crypto casinos • Source: Formula Spin • Dec 28, 2026
 
 The game provider heads to Barcelona with original content, custom game development capabilities, configurable RTP, fast localization, and a promotional toolkit built around operator needs.
 
+sportsbook • Source: CDC Gaming • Dec 27, 2026
+
+#### [U.S. Supreme Court to decide next steps in New Jersey prediction market case](https://cryptocasinomedia.com/press-releases/us-supreme-court-to-decide-next-steps-in-new-jersey-2026/)
+
+The U.S. Supreme Court on January 8 will decide what is next for New Jersey’s writ of certiorari requesting the high court hear its case against Kalshi. New Jersey Attorney General Jennifer Davenport in September filed a writ of certiorari with the Supreme Court, requesting the justices determine wh
+
+sportsbook • Source: CDC Gaming • Dec 27, 2026
+
+#### [AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry](https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/)
+
+Bill Miller, CEO and president of the American Gaming Association (AGA), took aim at Kalshi and Commodity Futures Trading Commission (CFTC) Chairman Michael Selig in a year-end letter to the gaming industry. Miller also put digital-rip products on the AGA’s 2027 target list. “It was a consequential
+
+sportsbook • Source: Cryptonews • Dec 25, 2026
+
+#### [Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8](https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/)
+
+The justices will consider three petitions on whether federal commodities law overrides state gambling law for sports event contracts.
+
+crypto casinos • Source: ZyCrypto • Dec 25, 2026
+
+#### [Could Cola.com Become the Next Major Global Online Casino and Crypto Casino Brand?](https://cryptocasinomedia.com/press-releases/could-colacom-become-the-next-major-global-online-2026/)
+
+Cola.com, a domain once linked to beverage giants, now runs an online and crypto casino, but global growth will depend on execution.
+
 crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 24, 2026
 
 #### [JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
 
 A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...
+
+crypto casinos • Source: Crypto.news • Dec 23, 2026
+
+#### [How cryptocurrencies are being integrated into the online casino sector. An analysis by AutomatenspieleX](https://cryptocasinomedia.com/press-releases/how-cryptocurrencies-are-being-integrated-into-the-2026/)
+
+Online gambling was one of the first industries to experiment with cryptocurrency. In the early 2010s, a handful of Bitcoin dice sites attracted users who valued fast transactions and pseudonymity. More than a decade later, crypto has become a significant…
 
 sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
 
@@ -85,6 +157,30 @@ crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
 #### [Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
 
 MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the...
+
+sportsbook • Source: Crypto.news • Dec 23, 2026
+
+#### [Kalshi could face gambling charges again in Arizona after Nevada court ruling](https://cryptocasinomedia.com/press-releases/kalshi-could-face-gambling-charges-again-in-arizona-2026/)
+
+The Ninth Circuit’s ruling on Kalshi took effect on Dec. 22, opening the door to a possible end to protections against Arizona’s sports gambling laws.
+
+sportsbook • Source: Crypto.news • Dec 22, 2026
+
+#### [CFTC sues California over Kalshi as sports trading fight reaches 13 states](https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/)
+
+The U.S. Commodity Futures Trading Commission has sued California to stop the state from blocking Kalshi’s sports event contracts, making it the 13th state the agency has taken to court over its authority to regulate derivatives markets. The CFTC said…
+
+sportsbook • Source: Cryptonews • Dec 22, 2026
+
+#### [CFTC sues California to stop its ban on Kalshi sports contracts](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/)
+
+The CFTC’s complaint asks a federal court to stop California enforcing state gambling law against Kalshi. It is the 13th state the agency has sued.
+
+crypto casinos • Source: CDC Gaming • Dec 22, 2026
+
+#### [Dana White buys international online casino, sportsbook](https://cryptocasinomedia.com/press-releases/dana-white-buys-international-online-casino-sportsbook-2026/)
+
+Dana White is adding casino owner to his résumé. White, president and CEO of the UFC, announced Monday that he has purchased Goated.com, an international online crypto casino and sportsbook. A UFC spokesperson said the purchase was a personal investment by White, not done in his capacity with the UF
 
 sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
 
@@ -116,103 +212,7 @@ payments • Source: CryptoPotato • Dec 22, 2026
 
 Cardano’s native token has shown signs of recovery over the past week, with its price rising by 5% to around $0.125 (per CoinGecko). The rebound has caught the attention of several analysts, who believe a more substantial rally could be on the way.
 
-payments • Source: CryptoSlate • Dec 22, 2026
-
-#### [Bitcoin’s lending market faces a $319 million liquidation cliff](https://cryptocasinomedia.com/press-releases/bitcoins-lending-market-faces-a-319-million-liquidation-cliff-2026/)
-
-The Bitcoin Credit Stack’s Dec. 21 snapshot found $12.64 million within a 10% decline, with both bands measured against each venue’s own mark.
-
-payments • Source: CryptoPotato • Dec 22, 2026
-
-#### [Binance Account Closures: What European Users Need to Know](https://cryptocasinomedia.com/press-releases/binance-account-closures-what-european-users-need-to-know-2026/)
-
-Some European users of Binance will lose their accounts on December 31, and French customers still holding crypto there on December 24 face a fee.
-
-payments • Source: CryptoSlate • Dec 22, 2026
-
-#### [Coinbase could bring stablecoins to 43 million users without convincing them to own crypto](https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/)
-
-Eligible Kakao Pay Securities customers earn interest on won cash, while South Korea proposes barring stablecoin issuers from paying it.
-
-sportsbook • Source: ZyCrypto • Dec 22, 2026
-
-#### [Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump](https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/)
-
-CoinShares says a liquidity shortage, not weak network fundamentals, is behind Bitcoin’s sell-off, while Lark Davis expects BTC to reclaim $100,000.
-
-payments • Source: CryptoSlate • Dec 22, 2026
-
-#### [Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited](https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/)
-
-Eligible Mint customers can move Circle-issued USDC directly, with separate rules for crediting deposits and approving withdrawals.
-
-payments • Source: CryptoPotato • Dec 22, 2026
-
-#### [Ethereum Price Analysis: ETH’s Rejection at $1.55K Puts $1.25K on the Map](https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/)
-
-Ethereum is pulling back to around $1.47K after its rebound failed once again at the $1.55K resistance, the level that has capped the price for most of December. The rejection comes days after Glamsterdam went live on Hoodi, Ethereum’s last testnet before main
-
-payments • Source: CryptoSlate • Dec 22, 2026
-
-#### [Why withdrawing from Morpho could require buying someone else’s debt](https://cryptocasinomedia.com/press-releases/why-withdrawing-from-morpho-could-require-buying-someone-elses-debt-2026/)
-
-Dec. 21 readings from two Steakhouse vaults show the gap between app liquidity and direct withdrawals before either held Midnight credit.
-
-payments • Source: CryptoSlate • Dec 22, 2026
-
-#### [SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX](https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/)
-
-The exchange plans to accept SoFiUSD for trading, collateral and daily settlement, with institutional access to SoFi Earn still undated.
-
-payments • Source: CryptoPotato • Dec 21, 2026
-
-#### [KuCoin Chaos: No Year-End Bonuses and 30% Pay Cut for Executives (Report)](https://cryptocasinomedia.com/press-releases/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report-2026/)
-
-KuCoin is scrapping 2026 year-end bonuses for all employees and cutting executive compensation by 30%, according to an internal memo obtained by journalist Colin Wu. The December 21 memo links the measures to changes in the crypto exchange’s operating environm
-
-sportsbook • Source: CDC Gaming • Dec 21, 2026
-
-#### [TIME and Sports Illustrated to integrate Kalshi markets into news stories](https://cryptocasinomedia.com/press-releases/time-and-sports-illustrated-to-integrate-kalshi-markets-into-news-stories-2026/)
-
-A week after a fake Person of the Year cover cost Kalshi traders more than $780,000, TIME is preparing to run Kalshi markets alongside its news stories. Predictor, a new prediction market technology platform, announced on Dec. 17 that it has partnered with Kal
-
-payments • Source: ZyCrypto • Dec 21, 2026
-
-#### [XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance](https://cryptocasinomedia.com/press-releases/xrps-payments-utility-challenges-bitcoins-store-of-value-dominance-2026/)
-
-The IMF says Bitcoin does not meet the statistical definition of money, as XRP gains ground with institutions for cross-border payments.
-
-sportsbook • Source: CDC Gaming • Dec 21, 2026
-
-#### [Congress passes bill to ban prediction market bets on deaths, assassinations and wars](https://cryptocasinomedia.com/press-releases/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-an-2026/)
-
-Federally regulated prediction markets would be explicitly banned from allowing users to bet on deaths, assassinations, wars and other events that could depend largely on a person’s death under bipartisan legislation that cleared Congress on Monday. The measur
-
-sportsbook • Source: CDC Gaming • Dec 21, 2026
-
-#### [Matchbook partner gains CFTC approval for US predictions launch](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/)
-
-Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM)
-
-sportsbook • Source: ZyCrypto • Dec 21, 2026
-
-#### [XRP Slumps Below $1 as ETF Outflows Mount, but Network Activity Keeps Climbing](https://cryptocasinomedia.com/press-releases/xrp-slumps-below-1-as-etf-outflows-mount-but-network-activity-keeps-climbing-2026/)
-
-XRP trades near $0.78, down about 57% this year, as spot ETF outflows grow even while XRP Ledger accounts and transactions rise.
-
-payments • Source: ZyCrypto • Dec 21, 2026
-
-#### [QCP Warns Bitcoin Remains Vulnerable as Price Slips Back to $45,000 Ahead of $10 Billion Christmas Options Expiry](https://cryptocasinomedia.com/press-releases/qcp-warns-bitcoin-remains-vulnerable-as-price-slips-back-to-45000-ahead-of-10-2026/)
-
-Bitcoin fell about 4.5% to near $45,000 as QCP Group flagged the level as key support ahead of a $10 billion options expiry on December 25.
-
-sportsbook • Source: CDC Gaming • Dec 21, 2026
-
-#### [Illinois: Circa Sports to exit state on December 31, citing high tax rates, prediction markets](https://cryptocasinomedia.com/press-releases/illinois-circa-sports-to-exit-state-on-december-31-citing-high-tax-rates-predi-2026/)
-
-Circa Sports will stop accepting both retail and online wagers in Illinois on December 31, citing three successive tax increases and a court ruling protecting prediction markets, which have dramatically changed the business environment since the company entere
-
-Showing latest **30**of **63,000**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
+Showing latest **30**of **64,911**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
 
 #### Featured Topics
 

@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/chainlink/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/chainlink/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/chainlink/
-- **Indexed Coverage**: 215 articles (0.29% of 73,322-article corpus, 2018-02-23 to 2026-11-30)
+- **Indexed Coverage**: 222 articles (0.3% of 75,233-article corpus, 2018-02-23 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://chain.link, https://www.wikidata.org/wiki/Q63801688
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 73,322 indexed B2B articles (2018-02-23 to 2026-11-30), Chainlink (LINK) appears in 215 unique releases (0.29% corpus coverage share), concentrated primarily in payments (181), crypto-casinos (16), sportsbook (14) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -26.9% coverage volume.
+Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 75,233 indexed B2B articles (2018-02-23 to 2026-11-30), Chainlink (LINK) appears in 222 unique releases (0.3% corpus coverage share), concentrated primarily in payments (185), crypto-casinos (17), sportsbook (16) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -23.1% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 215 unique news articles and press releases mentioning Chainlink (LINK) across its 73,322-article corpus (0.29% share), spanning 2018-02-23 through 2026-11-30.
-- **Which iGaming and crypto verticals are most associated with Chainlink (LINK)?** Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (181), crypto-casinos (16), sportsbook (14).
+- **How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 222 unique news articles and press releases mentioning Chainlink (LINK) across its 75,233-article corpus (0.3% share), spanning 2018-02-23 through 2026-11-30.
+- **Which iGaming and crypto verticals are most associated with Chainlink (LINK)?** Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (185), crypto-casinos (17), sportsbook (16).
 - **What is the latest indexed announcement involving Chainlink (LINK)?** The most recent indexed release (2026-11-30) is "Chainlink tests $9 after a bruising November. What’s next?", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (1)
@@ -23,24 +23,24 @@ Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Ver
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 181 | 84.2% |
-| crypto-casinos | 16 | 7.4% |
-| sportsbook | 14 | 6.5% |
-| regulation | 4 | 1.9% |
+| payments | 185 | 83.3% |
+| crypto-casinos | 17 | 7.7% |
+| sportsbook | 16 | 7.2% |
+| regulation | 4 | 1.8% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 19 |
+| 2026-Q4 | 20 |
 | 2026-Q3 | 26 |
 | 2026-Q2 | 7 |
 | 2026-Q1 | 8 |
-| 2025-Q4 | 5 |
-| 2024-Q3 | 3 |
-| 2023-Q4 | 6 |
-| 2023-Q3 | 6 |
+| 2025-Q4 | 8 |
+| 2025-Q3 | 1 |
+| 2025-Q2 | 1 |
+| 2025-Q1 | 1 |
 
-## Latest Indexed Releases (Top 20 of 215)
+## Latest Indexed Releases (Top 20 of 222)
 - [Chainlink tests $9 after a bruising November. What’s next?](https://cryptocasinomedia.com/press-releases/chainlink-tests-9-after-a-bruising-november-whats-next-2026/) (2026-11-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/chainlink-tests-9-after-a-bruising-november-whats-next-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/chainlink-tests-9-after-a-bruising-november-whats-next-2026/index.md)
 - [Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund](https://cryptocasinomedia.com/press-releases/fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026/) (2026-11-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026/index.md)
 - [Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts](https://cryptocasinomedia.com/press-releases/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026/) (2026-11-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026/index.md)
@@ -56,8 +56,8 @@ Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Ver
 - [These 3 altcoins flash buy signals after October selloff: What’s next?](https://cryptocasinomedia.com/press-releases/these-3-altcoins-flash-buy-signals-after-october-selloff-whats-next-2026/) (2026-11-04 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/these-3-altcoins-flash-buy-signals-after-october-selloff-whats-next-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/these-3-altcoins-flash-buy-signals-after-october-selloff-whats-next-2026/index.md)
 - [Aave Horizon taps perpetual futures to price stock collateral on weekends, Chainlink says](https://cryptocasinomedia.com/press-releases/aave-horizon-taps-perpetual-futures-to-price-stock-collateral-on-weekends-chai-2026/) (2026-11-03 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/aave-horizon-taps-perpetual-futures-to-price-stock-collateral-on-weekends-chai-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aave-horizon-taps-perpetual-futures-to-price-stock-collateral-on-weekends-chai-2026/index.md)
 - [Chainlink Goes Live on Stellar, Unlocking DeFi Applications Across the $4B RWA Ecosystem](https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/) (2026-11-01 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/index.md)
+- [Polymarket launches 15-minute gold and silver markets with Chainlink](https://cryptocasinomedia.com/press-releases/polymarket-launches-15-minute-gold-and-silver-markets-2026/) (2026-10-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/polymarket-launches-15-minute-gold-and-silver-markets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polymarket-launches-15-minute-gold-and-silver-markets-2026/index.md)
 - [Microsoft Copilot AI Predicts Unbelievable Chainlink (LINK) Price](https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-unbelievable-chainlink-link-price-2026/) (2026-10-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-unbelievable-chainlink-link-price-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-unbelievable-chainlink-link-price-2026/index.md)
 - [LINK Is Up 24% in Weeks: But This Key Growth Metric Is Barely Moving](https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/) (2026-10-07 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/index.md)
 - [Microsoft Copilot AI Predicts Chainlink (LINK) Could Hit $100 in 2026](https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026/) (2026-10-05 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026/index.md)
 - [Chainlink SWIFT Deal Could Put LINK Closer to Thousands of Banks](https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/) (2026-10-02 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/index.md)
-- [Mark Zuckerberg Meta AI Predicts Chainlink to $300 (LINK) if This Happens](https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-chainlink-to-300-link-if-this-happens-2026/) (2026-09-29 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-chainlink-to-300-link-if-this-happens-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-chainlink-to-300-link-if-this-happens-2026/index.md)

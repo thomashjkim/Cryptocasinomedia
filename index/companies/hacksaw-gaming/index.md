@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/hacksaw-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/hacksaw-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/hacksaw-gaming/
-- **Indexed Coverage**: 25 articles (0.03% of 73,322-article corpus, 2020-05-11 to 2026-11-24)
+- **Indexed Coverage**: 25 articles (0.03% of 75,233-article corpus, 2020-05-11 to 2026-11-24)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.hacksawgaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Hacksaw Gaming is tracked by CryptoCasinoMedia as a High-Volatility Slot & Instant Win Studio. Across 73,322 indexed B2B articles (2020-05-11 to 2026-11-24), Hacksaw Gaming appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), regulation (8), sportsbook (5) and most frequently reported by CasinoBeats, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
+Hacksaw Gaming is tracked by CryptoCasinoMedia as a High-Volatility Slot & Instant Win Studio. Across 75,233 indexed B2B articles (2020-05-11 to 2026-11-24), Hacksaw Gaming appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), regulation (8), sportsbook (5) and most frequently reported by CasinoBeats, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Hacksaw Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Hacksaw Gaming across its 73,322-article corpus (0.03% share), spanning 2020-05-11 through 2026-11-24.
+- **How frequently is Hacksaw Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Hacksaw Gaming across its 75,233-article corpus (0.03% share), spanning 2020-05-11 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Hacksaw Gaming?** Across indexed coverage, Hacksaw Gaming (High-Volatility Slot & Instant Win Studio) appears most heavily in crypto-casinos (12), regulation (8), sportsbook (5).
 - **What is the latest indexed announcement involving Hacksaw Gaming?** The most recent indexed release (2026-11-24) is "Hacksaw Gaming goes live in sixth US state", available in HTML, structured data.json, and index.md formats.
 

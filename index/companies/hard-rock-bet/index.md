@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/hard-rock-bet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/hard-rock-bet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/hard-rock-bet/
-- **Indexed Coverage**: 64 articles (0.09% of 73,322-article corpus, 2023-01-04 to 2026-12-15)
+- **Indexed Coverage**: 65 articles (0.09% of 75,233-article corpus, 2023-01-04 to 2026-12-15)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.hardrock.bet, https://www.wikidata.org/wiki/Q123338983
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Hard Rock Bet is tracked by CryptoCasinoMedia as a US Sportsbook, Casino & Hospitality Brand. Across 73,322 indexed B2B articles (2023-01-04 to 2026-12-15), Hard Rock Bet appears in 64 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (31), crypto-casinos (20), regulation (10) and most frequently reported by CasinoBeats, Gambling Insider, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.
+Hard Rock Bet is tracked by CryptoCasinoMedia as a US Sportsbook, Casino & Hospitality Brand. Across 75,233 indexed B2B articles (2023-01-04 to 2026-12-15), Hard Rock Bet appears in 65 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (32), crypto-casinos (20), regulation (10) and most frequently reported by CasinoBeats, Gambling Insider, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Hard Rock Bet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 64 unique news articles and press releases mentioning Hard Rock Bet across its 73,322-article corpus (0.09% share), spanning 2023-01-04 through 2026-12-15.
-- **Which iGaming and crypto verticals are most associated with Hard Rock Bet?** Across indexed coverage, Hard Rock Bet (US Sportsbook, Casino & Hospitality Brand) appears most heavily in sportsbook (31), crypto-casinos (20), regulation (10).
+- **How frequently is Hard Rock Bet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Hard Rock Bet across its 75,233-article corpus (0.09% share), spanning 2023-01-04 through 2026-12-15.
+- **Which iGaming and crypto verticals are most associated with Hard Rock Bet?** Across indexed coverage, Hard Rock Bet (US Sportsbook, Casino & Hospitality Brand) appears most heavily in sportsbook (32), crypto-casinos (20), regulation (10).
 - **What is the latest indexed announcement involving Hard Rock Bet?** The most recent indexed release (2026-12-15) is "Florida: Man faces dozens of charges in $71K debit card fraud case at Seminole Hard Rock casino", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (1)
@@ -23,10 +23,10 @@ Hard Rock Bet is tracked by CryptoCasinoMedia as a US Sportsbook, Casino & Hospi
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 31 | 48.4% |
-| crypto-casinos | 20 | 31.2% |
-| regulation | 10 | 15.6% |
-| payments | 3 | 4.7% |
+| sportsbook | 32 | 49.2% |
+| crypto-casinos | 20 | 30.8% |
+| regulation | 10 | 15.4% |
+| payments | 3 | 4.6% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -37,10 +37,10 @@ Hard Rock Bet is tracked by CryptoCasinoMedia as a US Sportsbook, Casino & Hospi
 | 2026-Q1 | 5 |
 | 2025-Q4 | 6 |
 | 2025-Q3 | 4 |
-| 2025-Q2 | 4 |
+| 2025-Q2 | 5 |
 | 2025-Q1 | 8 |
 
-## Latest Indexed Releases (Top 20 of 64)
+## Latest Indexed Releases (Top 20 of 65)
 - [Florida: Man faces dozens of charges in $71K debit card fraud case at Seminole Hard Rock casino](https://cryptocasinomedia.com/press-releases/florida-man-faces-dozens-of-charges-in-71k-debit-card-fraud-case-at-seminole-h-2026/) (2026-12-15 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/florida-man-faces-dozens-of-charges-in-71k-debit-card-fraud-case-at-seminole-h-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/florida-man-faces-dozens-of-charges-in-71k-debit-card-fraud-case-at-seminole-h-2026/index.md)
 - [Seminole Hard Rock Casino es patrocinador oficial de la ciudad anfitriona de la Copa Mundial de Miami 2026™](https://cryptocasinomedia.com/press-releases/seminole-hard-rock-casino-es-patrocinador-oficial-de-la-ciudad-anfitriona-de-la-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/seminole-hard-rock-casino-es-patrocinador-oficial-de-la-ciudad-anfitriona-de-la-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/seminole-hard-rock-casino-es-patrocinador-oficial-de-la-ciudad-anfitriona-de-la-2026/index.md)
 - [Hard Rock Bet Brings World-Class Sports Betting and Online Casino to Ontario](https://cryptocasinomedia.com/press-releases/hard-rock-bet-brings-world-class-sports-betting-and-online-casino-to-ontario-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/hard-rock-bet-brings-world-class-sports-betting-and-online-casino-to-ontario-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/hard-rock-bet-brings-world-class-sports-betting-and-online-casino-to-ontario-2026/index.md)

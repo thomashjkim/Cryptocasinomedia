@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/nolimit-city/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/nolimit-city/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/nolimit-city/
-- **Indexed Coverage**: 16 articles (0.02% of 73,322-article corpus, 2016-11-16 to 2026-10-23)
+- **Indexed Coverage**: 16 articles (0.02% of 75,233-article corpus, 2016-11-16 to 2026-10-23)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.nolimitcity.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Nolimit City is tracked by CryptoCasinoMedia as a High-Volatility Online Slot Studio. Across 73,322 indexed B2B articles (2016-11-16 to 2026-10-23), Nolimit City appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), regulation (5), sportsbook (2) and most frequently reported by CasinoBeats, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
+Nolimit City is tracked by CryptoCasinoMedia as a High-Volatility Online Slot Studio. Across 75,233 indexed B2B articles (2016-11-16 to 2026-10-23), Nolimit City appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), regulation (5), sportsbook (2) and most frequently reported by CasinoBeats, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Nolimit City covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Nolimit City across its 73,322-article corpus (0.02% share), spanning 2016-11-16 through 2026-10-23.
+- **How frequently is Nolimit City covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Nolimit City across its 75,233-article corpus (0.02% share), spanning 2016-11-16 through 2026-10-23.
 - **Which iGaming and crypto verticals are most associated with Nolimit City?** Across indexed coverage, Nolimit City (High-Volatility Online Slot Studio) appears most heavily in crypto-casinos (9), regulation (5), sportsbook (2).
 - **What is the latest indexed announcement involving Nolimit City?** The most recent indexed release (2026-10-23) is "GI Games Round-up featuring 1spin4win, BGaming and more", available in HTML, structured data.json, and index.md formats.
 

@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fanduel/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fanduel/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/fanduel/
-- **Indexed Coverage**: 345 articles (0.47% of 73,322-article corpus, 2014-09-05 to 2026-12-20)
+- **Indexed Coverage**: 365 articles (0.49% of 75,233-article corpus, 2014-09-05 to 2026-12-20)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.fanduel.com, https://www.wikidata.org/wiki/Q18150985
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-FanDuel is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 73,322 indexed B2B articles (2014-09-05 to 2026-12-20), FanDuel appears in 345 unique releases (0.47% corpus coverage share), concentrated primarily in sportsbook (345) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+FanDuel is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 75,233 indexed B2B articles (2014-09-05 to 2026-12-20), FanDuel appears in 365 unique releases (0.49% corpus coverage share), concentrated primarily in sportsbook (365) and most frequently reported by SBC News, CasinoBeats, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -47.7% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is FanDuel covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 345 unique news articles and press releases mentioning FanDuel across its 73,322-article corpus (0.47% share), spanning 2014-09-05 through 2026-12-20.
-- **Which iGaming and crypto verticals are most associated with FanDuel?** Across indexed coverage, FanDuel (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (345).
+- **How frequently is FanDuel covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 365 unique news articles and press releases mentioning FanDuel across its 75,233-article corpus (0.49% share), spanning 2014-09-05 through 2026-12-20.
+- **Which iGaming and crypto verticals are most associated with FanDuel?** Across indexed coverage, FanDuel (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (365).
 - **What is the latest indexed announcement involving FanDuel?** The most recent indexed release (2026-12-20) is "DraftKings, FanDuel may rethink prediction market spending in January, analysts say", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
@@ -27,21 +27,21 @@ FanDuel is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. A
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 345 | 100.0% |
+| sportsbook | 365 | 100.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 22 |
+| 2026-Q4 | 23 |
 | 2026-Q3 | 44 |
 | 2026-Q2 | 51 |
 | 2026-Q1 | 39 |
-| 2025-Q4 | 32 |
-| 2025-Q3 | 25 |
-| 2025-Q2 | 17 |
+| 2025-Q4 | 43 |
+| 2025-Q3 | 30 |
+| 2025-Q2 | 20 |
 | 2025-Q1 | 10 |
 
-## Latest Indexed Releases (Top 20 of 345)
+## Latest Indexed Releases (Top 20 of 365)
 - [DraftKings, FanDuel may rethink prediction market spending in January, analysts say](https://cryptocasinomedia.com/press-releases/draftkings-fanduel-may-rethink-prediction-market-spending-in-january-analysts-2026/) (2026-12-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/draftkings-fanduel-may-rethink-prediction-market-spending-in-january-analysts-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/draftkings-fanduel-may-rethink-prediction-market-spending-in-january-analysts-2026/index.md)
 - [THE NEWEST "LOVE ISLAND" SLOT HAS ENTERED THE VILLA ON FANDUEL CASINO WITH ARIANA MADIX AS LEAD AMBASSADOR](https://cryptocasinomedia.com/press-releases/the-newest-love-island-slot-has-entered-the-villa-on-fanduel-casino-with-ariana-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-newest-love-island-slot-has-entered-the-villa-on-fanduel-casino-with-ariana-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-newest-love-island-slot-has-entered-the-villa-on-fanduel-casino-with-ariana-2026/index.md)
 - [FanDuel Introduces New Sportsbook Experiences to Give Customers More Value and Choice This NFL Season](https://cryptocasinomedia.com/press-releases/fanduel-introduces-new-sportsbook-experiences-to-give-customers-more-value-and-c-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/fanduel-introduces-new-sportsbook-experiences-to-give-customers-more-value-and-c-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fanduel-introduces-new-sportsbook-experiences-to-give-customers-more-value-and-c-2026/index.md)

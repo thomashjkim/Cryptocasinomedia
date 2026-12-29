@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q16783523"
     ]
   },
-  "updatedAt": "2026-12-29T15:10:23Z",
-  "totalCorpusArticles": 73322,
-  "mentionCount": 3256,
+  "updatedAt": "2026-12-29T20:59:42Z",
+  "totalCorpusArticles": 75233,
+  "mentionCount": 3343,
   "corpusSharePct": 4.44,
-  "qoqChangePct": 8.0,
-  "companyOverview": "Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming Network. Across 73,322 indexed B2B articles (2017-06-24 to 2026-12-22), Ethereum (ETH) appears in 3,256 unique releases (4.44% corpus coverage share), concentrated primarily in payments (2,882), sportsbook (370), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +8.0% coverage volume.",
+  "qoqChangePct": 8.8,
+  "companyOverview": "Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming Network. Across 75,233 indexed B2B articles (2017-06-24 to 2026-12-22), Ethereum (ETH) appears in 3,343 unique releases (4.44% corpus coverage share), concentrated primarily in payments (2,904), sportsbook (380), crypto-casinos (58) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +8.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -27,15 +27,15 @@
   "categoryBreakdown": [
     {
       "category": "payments",
-      "count": 2882
+      "count": 2904
     },
     {
       "category": "sportsbook",
-      "count": 370
+      "count": 380
     },
     {
       "category": "crypto-casinos",
-      "count": 3
+      "count": 58
     },
     {
       "category": "press-releases",
@@ -45,7 +45,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 393
+      "count": 396
     },
     {
       "quarter": "2026-Q3",
@@ -53,45 +53,45 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 162
+      "count": 163
     },
     {
       "quarter": "2026-Q1",
-      "count": 176
+      "count": 177
     },
     {
       "quarter": "2025-Q4",
-      "count": 48
+      "count": 71
     },
     {
-      "quarter": "2024-Q3",
-      "count": 122
+      "quarter": "2025-Q3",
+      "count": 18
     },
     {
-      "quarter": "2024-Q2",
-      "count": 9
+      "quarter": "2025-Q2",
+      "count": 19
     },
     {
-      "quarter": "2023-Q4",
-      "count": 62
+      "quarter": "2025-Q1",
+      "count": 22
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 1897
+      "count": 1915
     },
     {
       "source": "CryptoSlate",
-      "count": 829
+      "count": 839
     },
     {
       "source": "ZyCrypto",
-      "count": 322
+      "count": 350
     },
     {
       "source": "Crypto.news",
-      "count": 106
+      "count": 132
     },
     {
       "source": "DailyCoin",
@@ -130,11 +130,11 @@
   "faq": [
     {
       "question": "How frequently is Ethereum (ETH) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 3,256 unique news articles and press releases mentioning Ethereum (ETH) across its 73,322-article corpus (4.44% share), spanning 2017-06-24 through 2026-12-22."
+      "answer": "CryptoCasinoMedia tracks 3,343 unique news articles and press releases mentioning Ethereum (ETH) across its 75,233-article corpus (4.44% share), spanning 2017-06-24 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ethereum (ETH)?",
-      "answer": "Across indexed coverage, Ethereum (ETH) (Smart Contract & Web3 Gaming Network) appears most heavily in payments (2,882), sportsbook (370), crypto-casinos (3)."
+      "answer": "Across indexed coverage, Ethereum (ETH) (Smart Contract & Web3 Gaming Network) appears most heavily in payments (2,904), sportsbook (380), crypto-casinos (58)."
     },
     {
       "question": "What is the latest indexed announcement involving Ethereum (ETH)?",
@@ -161,6 +161,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/index.md"
+    },
+    {
+      "title": "Polymarket introduces finer pricing for Bitcoin, Ethereum and five other cryptos",
+      "slug": "polymarket-introduces-finer-pricing-for-bitcoin-2026",
+      "publishedAt": "2026-12-21T10:05:06Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/index.md"
     },
     {
       "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
@@ -331,16 +341,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash-2026/index.md"
-    },
-    {
-      "title": "One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue why",
-      "slug": "one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026",
-      "publishedAt": "2026-12-08T21:00:42Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026/index.md"
     }
   ]
 }

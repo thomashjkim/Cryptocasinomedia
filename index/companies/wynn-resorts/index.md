@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wynn-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wynn-resorts/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/wynn-resorts/
-- **Indexed Coverage**: 178 articles (0.24% of 73,322-article corpus, 2015-01-06 to 2026-11-24)
+- **Indexed Coverage**: 181 articles (0.24% of 75,233-article corpus, 2015-01-06 to 2026-11-24)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.wynnresorts.com, https://www.wikidata.org/wiki/Q2595866
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Wynn Resorts is tracked by CryptoCasinoMedia as a Luxury Casino & Integrated Resort Operator. Across 73,322 indexed B2B articles (2015-01-06 to 2026-11-24), Wynn Resorts appears in 178 unique releases (0.24% corpus coverage share), concentrated primarily in regulation (84), crypto-casinos (52), sportsbook (31) and most frequently reported by CDC Gaming, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -38.1% coverage volume.
+Wynn Resorts is tracked by CryptoCasinoMedia as a Luxury Casino & Integrated Resort Operator. Across 75,233 indexed B2B articles (2015-01-06 to 2026-11-24), Wynn Resorts appears in 181 unique releases (0.24% corpus coverage share), concentrated primarily in regulation (84), crypto-casinos (55), sportsbook (31) and most frequently reported by CDC Gaming, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -38.1% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Wynn Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 178 unique news articles and press releases mentioning Wynn Resorts across its 73,322-article corpus (0.24% share), spanning 2015-01-06 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Wynn Resorts?** Across indexed coverage, Wynn Resorts (Luxury Casino & Integrated Resort Operator) appears most heavily in regulation (84), crypto-casinos (52), sportsbook (31).
+- **How frequently is Wynn Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 181 unique news articles and press releases mentioning Wynn Resorts across its 75,233-article corpus (0.24% share), spanning 2015-01-06 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Wynn Resorts?** Across indexed coverage, Wynn Resorts (Luxury Casino & Integrated Resort Operator) appears most heavily in regulation (84), crypto-casinos (55), sportsbook (31).
 - **What is the latest indexed announcement involving Wynn Resorts?** The most recent indexed release (2026-11-24) is "WYNN LAS VEGAS RECEIVES EIGHT AWARDS AT 2026 SOUTHERN NEVADA HOTEL CONCIERGE ASSOCIATION HONORS", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (1)
@@ -23,10 +23,10 @@ Wynn Resorts is tracked by CryptoCasinoMedia as a Luxury Casino & Integrated Res
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| regulation | 84 | 47.2% |
-| crypto-casinos | 52 | 29.2% |
-| sportsbook | 31 | 17.4% |
-| payments | 10 | 5.6% |
+| regulation | 84 | 46.4% |
+| crypto-casinos | 55 | 30.4% |
+| sportsbook | 31 | 17.1% |
+| payments | 10 | 5.5% |
 | sweepstakes | 1 | 0.6% |
 
 ## Quarterly Velocity
@@ -38,10 +38,10 @@ Wynn Resorts is tracked by CryptoCasinoMedia as a Luxury Casino & Integrated Res
 | 2026-Q1 | 23 |
 | 2025-Q4 | 15 |
 | 2025-Q3 | 9 |
-| 2025-Q2 | 15 |
+| 2025-Q2 | 18 |
 | 2025-Q1 | 12 |
 
-## Latest Indexed Releases (Top 20 of 178)
+## Latest Indexed Releases (Top 20 of 181)
 - [WYNN LAS VEGAS RECEIVES EIGHT AWARDS AT 2026 SOUTHERN NEVADA HOTEL CONCIERGE ASSOCIATION HONORS](https://cryptocasinomedia.com/press-releases/wynn-las-vegas-receives-eight-awards-at-2026-southern-nevada-hotel-concierge-ass-2026/) (2026-11-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wynn-las-vegas-receives-eight-awards-at-2026-southern-nevada-hotel-concierge-ass-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wynn-las-vegas-receives-eight-awards-at-2026-southern-nevada-hotel-concierge-ass-2026/index.md)
 - [Wynn Resorts Announces Pricing of Private Offering of $900 Million of Wynn Resorts Finance 6.875% Senior Notes due 2035](https://cryptocasinomedia.com/press-releases/wynn-resorts-announces-pricing-of-private-offering-of-900-million-of-wynn-resort-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/wynn-resorts-announces-pricing-of-private-offering-of-900-million-of-wynn-resort-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wynn-resorts-announces-pricing-of-private-offering-of-900-million-of-wynn-resort-2026/index.md)
 - [CREATOR TV® AND WORLD POKER TOUR® RETURN WITH THE SECOND ANNUAL CREATOR POKER CHAMPIONSHIP AT WYNN LAS VEGAS](https://cryptocasinomedia.com/press-releases/creator-tv-and-world-poker-tour-return-with-the-second-annual-creator-poker-cham-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/creator-tv-and-world-poker-tour-return-with-the-second-annual-creator-poker-cham-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/creator-tv-and-world-poker-tour-return-with-the-second-annual-creator-poker-cham-2026/index.md)

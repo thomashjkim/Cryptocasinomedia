@@ -4,40 +4,40 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kraken/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kraken/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/kraken/
-- **Indexed Coverage**: 157 articles (0.21% of 73,322-article corpus, 2017-10-11 to 2026-12-16)
+- **Indexed Coverage**: 164 articles (0.22% of 75,233-article corpus, 2017-10-11 to 2026-12-16)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.kraken.com, https://www.wikidata.org/wiki/Q16998501
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Kraken is tracked by CryptoCasinoMedia as a Regulated Crypto Exchange & Payment Partner. Across 73,322 indexed B2B articles (2017-10-11 to 2026-12-16), Kraken appears in 157 unique releases (0.21% corpus coverage share), concentrated primarily in payments (121), sportsbook (26), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +190.0% coverage volume.
+Kraken is tracked by CryptoCasinoMedia as a Regulated Crypto Exchange & Payment Partner. Across 75,233 indexed B2B articles (2017-10-11 to 2026-12-16), Kraken appears in 164 unique releases (0.22% corpus coverage share), concentrated primarily in payments (125), sportsbook (29), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +190.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 157 unique news articles and press releases mentioning Kraken across its 73,322-article corpus (0.21% share), spanning 2017-10-11 through 2026-12-16.
-- **Which iGaming and crypto verticals are most associated with Kraken?** Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (121), sportsbook (26), crypto-casinos (5).
+- **How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 164 unique news articles and press releases mentioning Kraken across its 75,233-article corpus (0.22% share), spanning 2017-10-11 through 2026-12-16.
+- **Which iGaming and crypto verticals are most associated with Kraken?** Across indexed coverage, Kraken (Regulated Crypto Exchange & Payment Partner) appears most heavily in payments (125), sportsbook (29), crypto-casinos (5).
 - **What is the latest indexed announcement involving Kraken?** The most recent indexed release (2026-12-16) is "Kraken warns liquidation alerts for its new Bitcoin loans may come too late", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 121 | 77.1% |
-| sportsbook | 26 | 16.6% |
-| crypto-casinos | 5 | 3.2% |
-| regulation | 5 | 3.2% |
+| payments | 125 | 76.2% |
+| sportsbook | 29 | 17.7% |
+| crypto-casinos | 5 | 3.0% |
+| regulation | 5 | 3.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 29 |
 | 2026-Q3 | 10 |
-| 2026-Q2 | 7 |
+| 2026-Q2 | 8 |
 | 2026-Q1 | 5 |
-| 2025-Q4 | 2 |
+| 2025-Q4 | 5 |
+| 2025-Q3 | 2 |
+| 2025-Q1 | 1 |
 | 2024-Q3 | 5 |
-| 2024-Q2 | 1 |
-| 2023-Q4 | 5 |
 
-## Latest Indexed Releases (Top 20 of 157)
+## Latest Indexed Releases (Top 20 of 164)
 - [Kraken warns liquidation alerts for its new Bitcoin loans may come too late](https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/) (2026-12-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/index.md)
 - [Nvidia futures funding can run all weekend on Kraken. Coinbase’s rules pause it](https://cryptocasinomedia.com/press-releases/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026/) (2026-12-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it-2026/index.md)
 - [Kraken’s Tesla and Nvidia futures can cost you money over the weekend](https://cryptocasinomedia.com/press-releases/krakens-tesla-and-nvidia-futures-can-cost-you-money-over-the-weekend-2026/) (2026-12-07 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/krakens-tesla-and-nvidia-futures-can-cost-you-money-over-the-weekend-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/krakens-tesla-and-nvidia-futures-can-cost-you-money-over-the-weekend-2026/index.md)

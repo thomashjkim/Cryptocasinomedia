@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sec/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sec/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sec/
-- **Indexed Coverage**: 776 articles (1.06% of 73,322-article corpus, 2017-03-17 to 2026-12-21)
+- **Indexed Coverage**: 805 articles (1.07% of 75,233-article corpus, 2017-03-17 to 2026-12-21)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.sec.gov, https://www.wikidata.org/wiki/Q953944
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regulator. Across 73,322 indexed B2B articles (2017-03-17 to 2026-12-21), U.S. SEC appears in 776 unique releases (1.06% corpus coverage share), concentrated primarily in payments (601), sportsbook (85), regulation (80) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -6.5% coverage volume.
+U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regulator. Across 75,233 indexed B2B articles (2017-03-17 to 2026-12-21), U.S. SEC appears in 805 unique releases (1.07% corpus coverage share), concentrated primarily in payments (606), sportsbook (96), regulation (80) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -6.5% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is U.S. SEC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 776 unique news articles and press releases mentioning U.S. SEC across its 73,322-article corpus (1.06% share), spanning 2017-03-17 through 2026-12-21.
-- **Which iGaming and crypto verticals are most associated with U.S. SEC?** Across indexed coverage, U.S. SEC (US Securities & Digital Asset Regulator) appears most heavily in payments (601), sportsbook (85), regulation (80).
+- **How frequently is U.S. SEC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 805 unique news articles and press releases mentioning U.S. SEC across its 75,233-article corpus (1.07% share), spanning 2017-03-17 through 2026-12-21.
+- **Which iGaming and crypto verticals are most associated with U.S. SEC?** Across indexed coverage, U.S. SEC (US Securities & Digital Asset Regulator) appears most heavily in payments (606), sportsbook (96), regulation (80).
 - **What is the latest indexed announcement involving U.S. SEC?** The most recent indexed release (2026-12-21) is "What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory… and Zero Gains", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (2)
@@ -24,10 +24,10 @@ U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regu
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 601 | 77.4% |
-| sportsbook | 85 | 11.0% |
-| regulation | 80 | 10.3% |
-| crypto-casinos | 10 | 1.3% |
+| payments | 606 | 75.3% |
+| sportsbook | 96 | 11.9% |
+| regulation | 80 | 9.9% |
+| crypto-casinos | 23 | 2.9% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -35,13 +35,13 @@ U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regu
 | 2026-Q4 | 58 |
 | 2026-Q3 | 62 |
 | 2026-Q2 | 11 |
-| 2026-Q1 | 24 |
-| 2025-Q4 | 9 |
-| 2024-Q3 | 46 |
-| 2024-Q2 | 7 |
-| 2023-Q4 | 62 |
+| 2026-Q1 | 25 |
+| 2025-Q4 | 13 |
+| 2025-Q3 | 7 |
+| 2025-Q2 | 8 |
+| 2025-Q1 | 9 |
 
-## Latest Indexed Releases (Top 20 of 776)
+## Latest Indexed Releases (Top 20 of 805)
 - [What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory… and Zero Gains](https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/) (2026-12-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-2026/index.md)
 - [SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus](https://cryptocasinomedia.com/press-releases/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026/) (2026-12-19 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026/index.md)
 - [SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another](https://cryptocasinomedia.com/press-releases/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-an-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-an-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-an-2026/index.md)

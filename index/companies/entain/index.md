@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/entain/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/entain/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/entain/
-- **Indexed Coverage**: 340 articles (0.46% of 73,322-article corpus, 2020-11-12 to 2026-11-28)
+- **Indexed Coverage**: 341 articles (0.45% of 75,233-article corpus, 2020-11-12 to 2026-11-28)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.entaingroup.com, https://www.wikidata.org/wiki/Q5514848
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Entain is tracked by CryptoCasinoMedia as a Global Sports Betting & Gaming Group. Across 73,322 indexed B2B articles (2020-11-12 to 2026-11-28), Entain appears in 340 unique releases (0.46% corpus coverage share), concentrated primarily in sportsbook (197), regulation (73), crypto-casinos (65) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -55.3% coverage volume.
+Entain is tracked by CryptoCasinoMedia as a Global Sports Betting & Gaming Group. Across 75,233 indexed B2B articles (2020-11-12 to 2026-11-28), Entain appears in 341 unique releases (0.45% corpus coverage share), concentrated primarily in sportsbook (198), regulation (73), crypto-casinos (65) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -55.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 340 unique news articles and press releases mentioning Entain across its 73,322-article corpus (0.46% share), spanning 2020-11-12 through 2026-11-28.
-- **Which iGaming and crypto verticals are most associated with Entain?** Across indexed coverage, Entain (Global Sports Betting & Gaming Group) appears most heavily in sportsbook (197), regulation (73), crypto-casinos (65).
+- **How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 341 unique news articles and press releases mentioning Entain across its 75,233-article corpus (0.45% share), spanning 2020-11-12 through 2026-11-28.
+- **Which iGaming and crypto verticals are most associated with Entain?** Across indexed coverage, Entain (Global Sports Betting & Gaming Group) appears most heavily in sportsbook (198), regulation (73), crypto-casinos (65).
 - **What is the latest indexed announcement involving Entain?** The most recent indexed release (2026-11-28) is "Entain agrees AU$185m AUSTRAC penalty, AU$85m above the sum it set aside", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (2)
@@ -24,8 +24,8 @@ Entain is tracked by CryptoCasinoMedia as a Global Sports Betting & Gaming Group
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 197 | 57.9% |
-| regulation | 73 | 21.5% |
+| sportsbook | 198 | 58.1% |
+| regulation | 73 | 21.4% |
 | crypto-casinos | 65 | 19.1% |
 | payments | 4 | 1.2% |
 | sweepstakes | 1 | 0.3% |
@@ -37,12 +37,12 @@ Entain is tracked by CryptoCasinoMedia as a Global Sports Betting & Gaming Group
 | 2026-Q3 | 47 |
 | 2026-Q2 | 42 |
 | 2026-Q1 | 34 |
-| 2025-Q4 | 22 |
+| 2025-Q4 | 23 |
 | 2025-Q3 | 15 |
 | 2025-Q2 | 23 |
 | 2025-Q1 | 31 |
 
-## Latest Indexed Releases (Top 20 of 340)
+## Latest Indexed Releases (Top 20 of 341)
 - [Entain agrees AU$185m AUSTRAC penalty, AU$85m above the sum it set aside](https://cryptocasinomedia.com/press-releases/entain-agrees-au185m-austrac-penalty-au85m-above-the-sum-it-set-aside-2026/) (2026-11-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/entain-agrees-au185m-austrac-penalty-au85m-above-the-sum-it-set-aside-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/entain-agrees-au185m-austrac-penalty-au85m-above-the-sum-it-set-aside-2026/index.md)
 - [Entain to pay A$185 million civil penalty in Australia](https://cryptocasinomedia.com/press-releases/entain-to-pay-a185-million-civil-penalty-in-australia-2026/) (2026-11-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/entain-to-pay-a185-million-civil-penalty-in-australia-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/entain-to-pay-a185-million-civil-penalty-in-australia-2026/index.md)
 - [Ex-Entain COO takes the top job at Aristocrat Leisure](https://cryptocasinomedia.com/press-releases/ex-entain-coo-takes-the-top-job-at-aristocrat-leisure-2026/) (2026-11-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ex-entain-coo-takes-the-top-job-at-aristocrat-leisure-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ex-entain-coo-takes-the-top-job-at-aristocrat-leisure-2026/index.md)

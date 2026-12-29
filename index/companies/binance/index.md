@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/binance/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/binance/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/binance/
-- **Indexed Coverage**: 1,633 articles (2.23% of 73,322-article corpus, 2017-12-29 to 2026-12-22)
+- **Indexed Coverage**: 1,666 articles (2.21% of 75,233-article corpus, 2017-12-29 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.binance.com, https://www.wikidata.org/wiki/Q47528550
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Binance is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Ecosystem. Across 73,322 indexed B2B articles (2017-12-29 to 2026-12-22), Binance appears in 1,633 unique releases (2.23% corpus coverage share), concentrated primarily in payments (1,327), sportsbook (175), regulation (66) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +189.3% coverage volume.
+Binance is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Ecosystem. Across 75,233 indexed B2B articles (2017-12-29 to 2026-12-22), Binance appears in 1,666 unique releases (2.21% corpus coverage share), concentrated primarily in payments (1,344), sportsbook (180), crypto-casinos (76) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +186.5% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Binance covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,633 unique news articles and press releases mentioning Binance across its 73,322-article corpus (2.23% share), spanning 2017-12-29 through 2026-12-22.
-- **Which iGaming and crypto verticals are most associated with Binance?** Across indexed coverage, Binance (Global Crypto Exchange & Ecosystem) appears most heavily in payments (1,327), sportsbook (175), regulation (66).
+- **How frequently is Binance covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,666 unique news articles and press releases mentioning Binance across its 75,233-article corpus (2.21% share), spanning 2017-12-29 through 2026-12-22.
+- **Which iGaming and crypto verticals are most associated with Binance?** Across indexed coverage, Binance (Global Crypto Exchange & Ecosystem) appears most heavily in payments (1,344), sportsbook (180), crypto-casinos (76).
 - **What is the latest indexed announcement involving Binance?** The most recent indexed release (2026-12-22) is "Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (4)
@@ -26,24 +26,24 @@ Binance is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Ecosystem.
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 1,327 | 81.3% |
-| sportsbook | 175 | 10.7% |
+| payments | 1,344 | 80.7% |
+| sportsbook | 180 | 10.8% |
+| crypto-casinos | 76 | 4.6% |
 | regulation | 66 | 4.0% |
-| crypto-casinos | 65 | 4.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 298 |
-| 2026-Q3 | 103 |
+| 2026-Q3 | 104 |
 | 2026-Q2 | 48 |
 | 2026-Q1 | 66 |
-| 2025-Q4 | 21 |
-| 2024-Q3 | 48 |
-| 2024-Q2 | 4 |
-| 2023-Q4 | 45 |
+| 2025-Q4 | 35 |
+| 2025-Q3 | 6 |
+| 2025-Q2 | 8 |
+| 2025-Q1 | 4 |
 
-## Latest Indexed Releases (Top 20 of 1,633)
+## Latest Indexed Releases (Top 20 of 1,666)
 - [Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/) (2026-12-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/index.md)
 - [Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/) (2026-12-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/index.md)
 - [Binance Account Closures: What European Users Need to Know](https://cryptocasinomedia.com/press-releases/binance-account-closures-what-european-users-need-to-know-2026/) (2026-12-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binance-account-closures-what-european-users-need-to-know-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binance-account-closures-what-european-users-need-to-know-2026/index.md)

@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/codere-online/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/codere-online/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/codere-online/
-- **Indexed Coverage**: 117 articles (0.16% of 73,322-article corpus, 2014-10-27 to 2026-11-13)
+- **Indexed Coverage**: 117 articles (0.16% of 75,233-article corpus, 2014-10-27 to 2026-11-13)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.codereonline.com, https://www.wikidata.org/wiki/Q5776042
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Codere Online is tracked by CryptoCasinoMedia as a Spain & LatAm Regulated iGaming Operator. Across 73,322 indexed B2B articles (2014-10-27 to 2026-11-13), Codere Online appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in crypto-casinos (47), sportsbook (40), regulation (28) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +14.3% coverage volume.
+Codere Online is tracked by CryptoCasinoMedia as a Spain & LatAm Regulated iGaming Operator. Across 75,233 indexed B2B articles (2014-10-27 to 2026-11-13), Codere Online appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in crypto-casinos (47), sportsbook (40), regulation (28) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +14.3% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Codere Online covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Codere Online across its 73,322-article corpus (0.16% share), spanning 2014-10-27 through 2026-11-13.
+- **How frequently is Codere Online covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Codere Online across its 75,233-article corpus (0.16% share), spanning 2014-10-27 through 2026-11-13.
 - **Which iGaming and crypto verticals are most associated with Codere Online?** Across indexed coverage, Codere Online (Spain & LatAm Regulated iGaming Operator) appears most heavily in crypto-casinos (47), sportsbook (40), regulation (28).
 - **What is the latest indexed announcement involving Codere Online?** The most recent indexed release (2026-11-13) is "Codere Online lifts gaming win 30% on Mexico but flags single-digit Q4 growth", available in HTML, structured data.json, and index.md formats.
 

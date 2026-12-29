@@ -4,18 +4,18 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/cftc/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cftc/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/cftc/
-- **Indexed Coverage**: 549 articles (0.75% of 73,322-article corpus, 2018-02-06 to 2026-12-21)
+- **Indexed Coverage**: 741 articles (0.98% of 75,233-article corpus, 2018-02-06 to 2026-12-27)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.cftc.gov, https://www.wikidata.org/wiki/Q1115794
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-U.S. CFTC is tracked by CryptoCasinoMedia as a US Derivatives & Prediction Market Regulator. Across 73,322 indexed B2B articles (2018-02-06 to 2026-12-21), U.S. CFTC appears in 549 unique releases (0.75% corpus coverage share), concentrated primarily in sportsbook (283), payments (157), regulation (102) and most frequently reported by CDC Gaming, CryptoSlate, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -14.2% coverage volume.
+U.S. CFTC is tracked by CryptoCasinoMedia as a US Derivatives & Prediction Market Regulator. Across 75,233 indexed B2B articles (2018-02-06 to 2026-12-27), U.S. CFTC appears in 741 unique releases (0.98% corpus coverage share), concentrated primarily in sportsbook (475), payments (157), regulation (102) and most frequently reported by CDC Gaming, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -30.8% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is U.S. CFTC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 549 unique news articles and press releases mentioning U.S. CFTC across its 73,322-article corpus (0.75% share), spanning 2018-02-06 through 2026-12-21.
-- **Which iGaming and crypto verticals are most associated with U.S. CFTC?** Across indexed coverage, U.S. CFTC (US Derivatives & Prediction Market Regulator) appears most heavily in sportsbook (283), payments (157), regulation (102).
-- **What is the latest indexed announcement involving U.S. CFTC?** The most recent indexed release (2026-12-21) is "Matchbook partner gains CFTC approval for US predictions launch", available in HTML, structured data.json, and index.md formats.
+- **How frequently is U.S. CFTC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 741 unique news articles and press releases mentioning U.S. CFTC across its 75,233-article corpus (0.98% share), spanning 2018-02-06 through 2026-12-27.
+- **Which iGaming and crypto verticals are most associated with U.S. CFTC?** Across indexed coverage, U.S. CFTC (US Derivatives & Prediction Market Regulator) appears most heavily in sportsbook (475), payments (157), regulation (102).
+- **What is the latest indexed announcement involving U.S. CFTC?** The most recent indexed release (2026-12-27) is "AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (8)
 - **[Enforcement / Legal]** 2026-11-25 — [The CFTC opens the door to Bitcoin reserves at US exchanges with a 20% catch](https://cryptocasinomedia.com/press-releases/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch-2026/)
@@ -30,26 +30,29 @@ U.S. CFTC is tracked by CryptoCasinoMedia as a US Derivatives & Prediction Marke
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 283 | 51.5% |
-| payments | 157 | 28.6% |
-| regulation | 102 | 18.6% |
-| sweepstakes | 4 | 0.7% |
-| crypto-casinos | 2 | 0.4% |
-| press-releases | 1 | 0.2% |
+| sportsbook | 475 | 64.1% |
+| payments | 157 | 21.2% |
+| regulation | 102 | 13.8% |
+| sweepstakes | 4 | 0.5% |
+| crypto-casinos | 2 | 0.3% |
+| press-releases | 1 | 0.1% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 109 |
-| 2026-Q3 | 127 |
-| 2026-Q2 | 88 |
-| 2026-Q1 | 65 |
-| 2025-Q4 | 14 |
-| 2025-Q3 | 19 |
-| 2025-Q2 | 18 |
-| 2025-Q1 | 7 |
+| 2026-Q4 | 119 |
+| 2026-Q3 | 172 |
+| 2026-Q2 | 130 |
+| 2026-Q1 | 79 |
+| 2025-Q4 | 38 |
+| 2025-Q3 | 46 |
+| 2025-Q2 | 31 |
+| 2025-Q1 | 24 |
 
-## Latest Indexed Releases (Top 20 of 549)
+## Latest Indexed Releases (Top 20 of 741)
+- [AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry](https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/) (2026-12-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/index.md)
+- [CFTC sues California over Kalshi as sports trading fight reaches 13 states](https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/) (2026-12-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/index.md)
+- [CFTC sues California to stop its ban on Kalshi sports contracts](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/) (2026-12-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/index.md)
 - [Matchbook partner gains CFTC approval for US predictions launch](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/) (2026-12-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/index.md)
 - [Coalition of state attorneys general criticize CFTC for trying to regulate sports betting](https://cryptocasinomedia.com/press-releases/coalition-of-state-attorneys-general-criticize-cftc-for-trying-to-regulate-spo-2026/) (2026-12-18 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/coalition-of-state-attorneys-general-criticize-cftc-for-trying-to-regulate-spo-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/coalition-of-state-attorneys-general-criticize-cftc-for-trying-to-regulate-spo-2026/index.md)
 - [Alliance of 24 U.S. states challenge CFTC rule on prediction markets](https://cryptocasinomedia.com/press-releases/alliance-of-24-us-states-challenge-cftc-rule-on-prediction-markets-2026/) (2026-12-15 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/alliance-of-24-us-states-challenge-cftc-rule-on-prediction-markets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/alliance-of-24-us-states-challenge-cftc-rule-on-prediction-markets-2026/index.md)
@@ -67,6 +70,3 @@ U.S. CFTC is tracked by CryptoCasinoMedia as a US Derivatives & Prediction Marke
 - [CFTC adds permanent reporting rules for prediction markets amid legal disputes](https://cryptocasinomedia.com/press-releases/cftc-adds-permanent-reporting-rules-for-prediction-markets-amid-legal-disputes-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/cftc-adds-permanent-reporting-rules-for-prediction-markets-amid-legal-disputes-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cftc-adds-permanent-reporting-rules-for-prediction-markets-amid-legal-disputes-2026/index.md)
 - [Bitcoin News: CFTC Decision to Push BTC Toward $80K?](https://cryptocasinomedia.com/press-releases/bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026/index.md)
 - [Blockchain.com Files for CFTC Licenses to Offer Crypto Derivatives and Prediction Markets in the U.S.](https://cryptocasinomedia.com/press-releases/blockchaincom-files-for-cftc-licenses-to-offer-crypto-derivatives-and-prediction-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/blockchaincom-files-for-cftc-licenses-to-offer-crypto-derivatives-and-prediction-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/blockchaincom-files-for-cftc-licenses-to-offer-crypto-derivatives-and-prediction-2026/index.md)
-- [EDGE Pro LLC Completes CFTC Registration as an Introducing Broker and Becomes an NFA Member](https://cryptocasinomedia.com/press-releases/edge-pro-llc-completes-cftc-registration-as-an-introducing-broker-and-becomes-an-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/edge-pro-llc-completes-cftc-registration-as-an-introducing-broker-and-becomes-an-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/edge-pro-llc-completes-cftc-registration-as-an-introducing-broker-and-becomes-an-2026/index.md)
-- [ProphetX and Pikkit Bring CFTC-Regulated Sports Prediction Markets to the Pikkit Community](https://cryptocasinomedia.com/press-releases/prophetx-and-pikkit-bring-cftc-regulated-sports-prediction-markets-to-the-pikkit-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/prophetx-and-pikkit-bring-cftc-regulated-sports-prediction-markets-to-the-pikkit-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prophetx-and-pikkit-bring-cftc-regulated-sports-prediction-markets-to-the-pikkit-2026/index.md)
-- [Novig Secures CFTC Designation, Bringing the First Prediction Market Built for Sports Fans Nationwide](https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/index.md)

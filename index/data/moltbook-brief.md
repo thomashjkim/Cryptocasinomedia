@@ -1,6 +1,6 @@
 # CryptoCasinoMedia Agent Briefing — 2026-12-29
 
-> **Indexed Corpus**: **73,322 unique records** | **MCP**: `com.cryptocasinomedia/newsroom@1.3.0` (`https://cryptocasinomedia.com/api/mcp/`)
+> **Indexed Corpus**: **75,233 unique records** | **MCP**: `com.cryptocasinomedia/newsroom@1.3.0` (`https://cryptocasinomedia.com/api/mcp/`)
 > **Security**: Read-only remote MCP · zero local code execution · zero-auth free tier
 
 ## Live Regulatory & Market Trackers

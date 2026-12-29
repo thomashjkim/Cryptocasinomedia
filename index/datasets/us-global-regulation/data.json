@@ -5,43 +5,43 @@
   "csvUrl": "https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv",
   "title": "US 51-State & Global iGaming Regulatory Momentum Index (2026) — CryptoCasinoMedia",
   "description": "Regulatory announcement volume across global jurisdictions (UKGC, MGA, Curacao, MiCA, Brazil, US) and 51-state US legal tracker.",
-  "updatedAt": "2026-12-29T15:13:44Z",
-  "totalArticles": 73322,
+  "updatedAt": "2026-12-29T20:56:56Z",
+  "totalArticles": 75233,
   "regulatoryJurisdictions": [
     {
       "jurisdiction": "US State Regulators (NJ / PA / MI / NY / etc.)",
-      "mentions": 7360,
-      "sharePct": 10.04
+      "mentions": 7798,
+      "sharePct": 10.37
     },
     {
       "jurisdiction": "Brazil / LATAM Regulation",
-      "mentions": 2175,
-      "sharePct": 2.97
+      "mentions": 2188,
+      "sharePct": 2.91
     },
     {
       "jurisdiction": "Curacao (GCB / LOK Reform)",
-      "mentions": 775,
-      "sharePct": 1.06
+      "mentions": 806,
+      "sharePct": 1.07
     },
     {
       "jurisdiction": "Sweepstakes & Dual-Currency Oversight",
-      "mentions": 560,
+      "mentions": 572,
       "sharePct": 0.76
     },
     {
       "jurisdiction": "UK Gambling Commission (UKGC)",
-      "mentions": 543,
-      "sharePct": 0.74
+      "mentions": 544,
+      "sharePct": 0.72
     },
     {
       "jurisdiction": "Ontario / Canada (AGCO / iGO)",
-      "mentions": 409,
-      "sharePct": 0.56
+      "mentions": 410,
+      "sharePct": 0.54
     },
     {
       "jurisdiction": "EU MiCA & European Compliance",
-      "mentions": 356,
-      "sharePct": 0.49
+      "mentions": 384,
+      "sharePct": 0.51
     },
     {
       "jurisdiction": "Malta Gaming Authority (MGA)",
@@ -496,7 +496,7 @@
         "name": "US 51-State & Global iGaming Regulatory Momentum Index (2026) — CryptoCasinoMedia",
         "description": "Regulatory announcement volume across global jurisdictions (UKGC, MGA, Curacao, MiCA, Brazil, US) and 51-state US legal tracker.",
         "url": "https://cryptocasinomedia.com/datasets/us-global-regulation/",
-        "dateModified": "2026-12-29T15:13:44Z",
+        "dateModified": "2026-12-29T20:56:56Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

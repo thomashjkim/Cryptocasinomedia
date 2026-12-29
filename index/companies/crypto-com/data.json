@@ -12,26 +12,30 @@
       "https://www.wikidata.org/wiki/Q65079430"
     ]
   },
-  "updatedAt": "2026-12-29T15:10:23Z",
-  "totalCorpusArticles": 73322,
-  "mentionCount": 137,
-  "corpusSharePct": 0.19,
-  "qoqChangePct": -28.6,
-  "companyOverview": "Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Sports Event Markets. Across 73,322 indexed B2B articles (2020-06-17 to 2026-12-11), Crypto.com appears in 137 unique releases (0.19% corpus coverage share), concentrated primarily in payments (71), sportsbook (65), sweepstakes (1) and most frequently reported by CryptoPotato, CryptoSlate, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -28.6% coverage volume.",
+  "updatedAt": "2026-12-29T20:59:42Z",
+  "totalCorpusArticles": 75233,
+  "mentionCount": 179,
+  "corpusSharePct": 0.24,
+  "qoqChangePct": -19.0,
+  "companyOverview": "Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Sports Event Markets. Across 75,233 indexed B2B articles (2020-06-17 to 2026-12-25), Crypto.com appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (102), payments (74), crypto-casinos (2) and most frequently reported by CryptoPotato, CDC Gaming, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -19.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "payments",
+  "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2020-06-17",
-    "latest": "2026-12-11"
+    "latest": "2026-12-25"
   },
   "categoryBreakdown": [
     {
-      "category": "payments",
-      "count": 71
+      "category": "sportsbook",
+      "count": 102
     },
     {
-      "category": "sportsbook",
-      "count": 65
+      "category": "payments",
+      "count": 74
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
     },
     {
       "category": "sweepstakes",
@@ -41,7 +45,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 15
+      "count": 17
     },
     {
       "quarter": "2026-Q3",
@@ -49,49 +53,49 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 7
+      "count": 9
     },
     {
       "quarter": "2026-Q1",
-      "count": 11
-    },
-    {
-      "quarter": "2025-Q4",
       "count": 13
     },
     {
+      "quarter": "2025-Q4",
+      "count": 35
+    },
+    {
       "quarter": "2025-Q3",
-      "count": 3
+      "count": 6
     },
     {
       "quarter": "2025-Q2",
-      "count": 5
+      "count": 10
     },
     {
-      "quarter": "2024-Q4",
-      "count": 1
+      "quarter": "2025-Q1",
+      "count": 6
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 39
+      "count": 41
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 28
     },
     {
       "source": "CryptoSlate",
-      "count": 24
+      "count": 25
     },
     {
       "source": "CasinoBeats",
       "count": 20
     },
     {
-      "source": "CDC Gaming",
+      "source": "Gaming Intelligence",
       "count": 15
-    },
-    {
-      "source": "Gambling Insider",
-      "count": 9
     }
   ],
   "intelligenceEvents": [],
@@ -100,18 +104,38 @@
   "faq": [
     {
       "question": "How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 137 unique news articles and press releases mentioning Crypto.com across its 73,322-article corpus (0.19% share), spanning 2020-06-17 through 2026-12-11."
+      "answer": "CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Crypto.com across its 75,233-article corpus (0.24% share), spanning 2020-06-17 through 2026-12-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Crypto.com?",
-      "answer": "Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in payments (71), sportsbook (65), sweepstakes (1)."
+      "answer": "Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in sportsbook (102), payments (74), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Crypto.com?",
-      "answer": "The most recent indexed release (2026-12-11) is \"NCLGS urges U.S. Supreme Court review of Crypto.com’s case against Nevada\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-25) is \"Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8",
+      "slug": "supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026",
+      "publishedAt": "2026-12-25T16:12:53Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/index.md"
+    },
+    {
+      "title": "Crypto.com breaks with Kalshi, urges Supreme Court to hear sports prediction market case",
+      "slug": "cryptocom-breaks-with-kalshi-urges-supreme-court-to-2026",
+      "publishedAt": "2026-12-20T08:15:52Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptocom-breaks-with-kalshi-urges-supreme-court-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptocom-breaks-with-kalshi-urges-supreme-court-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptocom-breaks-with-kalshi-urges-supreme-court-to-2026/index.md"
+    },
     {
       "title": "NCLGS urges U.S. Supreme Court review of Crypto.com’s case against Nevada",
       "slug": "nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026",
@@ -291,26 +315,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/index.md"
-    },
-    {
-      "title": "Crypto.com Exchange Expands Institutional Access in MENA Through ZagTrader",
-      "slug": "cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026",
-      "publishedAt": "2026-09-16T13:00:00Z",
-      "category": "payments",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026/index.md"
-    },
-    {
-      "title": "Robinhood expands prediction markets offering with OG.com deal",
-      "slug": "robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026",
-      "publishedAt": "2026-09-10T09:29:27Z",
-      "category": "payments",
-      "sourceName": "Gaming Intelligence",
-      "url": "https://cryptocasinomedia.com/press-releases/robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026/index.md"
     }
   ]
 }

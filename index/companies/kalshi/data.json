@@ -12,22 +12,22 @@
       "https://www.wikidata.org/wiki/Q109535432"
     ]
   },
-  "updatedAt": "2026-12-29T15:10:23Z",
-  "totalCorpusArticles": 73322,
-  "mentionCount": 1134,
-  "corpusSharePct": 1.55,
-  "qoqChangePct": -27.7,
-  "companyOverview": "Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Across 73,322 indexed B2B articles (2025-01-13 to 2026-12-21), Kalshi appears in 1,134 unique releases (1.55% corpus coverage share), concentrated primarily in sportsbook (855), regulation (164), crypto-casinos (63) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -27.7% coverage volume.",
+  "updatedAt": "2026-12-29T20:59:42Z",
+  "totalCorpusArticles": 75233,
+  "mentionCount": 1507,
+  "corpusSharePct": 2.0,
+  "qoqChangePct": -32.7,
+  "companyOverview": "Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Across 75,233 indexed B2B articles (2025-01-06 to 2026-12-29), Kalshi appears in 1,507 unique releases (2.0% corpus coverage share), concentrated primarily in sportsbook (1,228), regulation (164), crypto-casinos (63) and most frequently reported by CDC Gaming, CasinoBeats, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -32.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "2025-01-13",
-    "latest": "2026-12-21"
+    "oldest": "2025-01-06",
+    "latest": "2026-12-29"
   },
   "categoryBreakdown": [
     {
       "category": "sportsbook",
-      "count": 855
+      "count": 1228
     },
     {
       "category": "regulation",
@@ -49,45 +49,49 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 253
+      "count": 284
     },
     {
       "quarter": "2026-Q3",
-      "count": 350
+      "count": 422
     },
     {
       "quarter": "2026-Q2",
-      "count": 217
+      "count": 275
     },
     {
       "quarter": "2026-Q1",
-      "count": 176
+      "count": 201
     },
     {
       "quarter": "2025-Q4",
-      "count": 51
+      "count": 133
     },
     {
       "quarter": "2025-Q3",
-      "count": 38
+      "count": 71
     },
     {
       "quarter": "2025-Q2",
-      "count": 35
+      "count": 84
     },
     {
       "quarter": "2025-Q1",
-      "count": 14
+      "count": 37
     }
   ],
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 301
+      "count": 437
     },
     {
       "source": "CasinoBeats",
-      "count": 223
+      "count": 227
+    },
+    {
+      "source": "Crypto.news",
+      "count": 183
     },
     {
       "source": "Gambling Insider",
@@ -95,11 +99,7 @@
     },
     {
       "source": "Sports Handle",
-      "count": 151
-    },
-    {
-      "source": "iGaming Business",
-      "count": 67
+      "count": 157
     }
   ],
   "intelligenceEvents": [
@@ -199,18 +199,98 @@
   "faq": [
     {
       "question": "How frequently is Kalshi covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 1,134 unique news articles and press releases mentioning Kalshi across its 73,322-article corpus (1.55% share), spanning 2025-01-13 through 2026-12-21."
+      "answer": "CryptoCasinoMedia tracks 1,507 unique news articles and press releases mentioning Kalshi across its 75,233-article corpus (2.0% share), spanning 2025-01-06 through 2026-12-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Kalshi?",
-      "answer": "Across indexed coverage, Kalshi (CFTC-Regulated Prediction Market) appears most heavily in sportsbook (855), regulation (164), crypto-casinos (63)."
+      "answer": "Across indexed coverage, Kalshi (CFTC-Regulated Prediction Market) appears most heavily in sportsbook (1,228), regulation (164), crypto-casinos (63)."
     },
     {
       "question": "What is the latest indexed announcement involving Kalshi?",
-      "answer": "The most recent indexed release (2026-12-21) is \"TIME and Sports Illustrated to integrate Kalshi markets into news stories\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-29) is \"Kalshi faces U.S. scrutiny over small-business hedging claims\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Kalshi faces U.S. scrutiny over small-business hedging claims",
+      "slug": "kalshi-faces-us-scrutiny-over-small-business-hedging-2026",
+      "publishedAt": "2026-12-29T17:55:03Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/index.md"
+    },
+    {
+      "title": "Connecticut denies Kalshi, Novig access to self-exclusion list",
+      "slug": "connecticut-denies-kalshi-novig-access-to-self-2026",
+      "publishedAt": "2026-12-28T21:58:38Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/index.md"
+    },
+    {
+      "title": "U.S. Supreme Court to decide next steps in New Jersey prediction market case",
+      "slug": "us-supreme-court-to-decide-next-steps-in-new-jersey-2026",
+      "publishedAt": "2026-12-27T19:24:32Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/us-supreme-court-to-decide-next-steps-in-new-jersey-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-supreme-court-to-decide-next-steps-in-new-jersey-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-supreme-court-to-decide-next-steps-in-new-jersey-2026/index.md"
+    },
+    {
+      "title": "AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry",
+      "slug": "aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026",
+      "publishedAt": "2026-12-27T17:46:21Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/index.md"
+    },
+    {
+      "title": "Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8",
+      "slug": "supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026",
+      "publishedAt": "2026-12-25T16:12:53Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/index.md"
+    },
+    {
+      "title": "Kalshi could face gambling charges again in Arizona after Nevada court ruling",
+      "slug": "kalshi-could-face-gambling-charges-again-in-arizona-2026",
+      "publishedAt": "2026-12-23T10:58:40Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-could-face-gambling-charges-again-in-arizona-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-could-face-gambling-charges-again-in-arizona-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-could-face-gambling-charges-again-in-arizona-2026/index.md"
+    },
+    {
+      "title": "CFTC sues California over Kalshi as sports trading fight reaches 13 states",
+      "slug": "cftc-sues-california-over-kalshi-as-sports-trading-2026",
+      "publishedAt": "2026-12-22T19:48:45Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/index.md"
+    },
+    {
+      "title": "CFTC sues California to stop its ban on Kalshi sports contracts",
+      "slug": "cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026",
+      "publishedAt": "2026-12-22T16:09:05Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/index.md"
+    },
     {
       "title": "TIME and Sports Illustrated to integrate Kalshi markets into news stories",
       "slug": "time-and-sports-illustrated-to-integrate-kalshi-markets-into-news-stories-2026",
@@ -240,6 +320,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/nebraska-engages-in-flurry-of-litigation-against-prediction-market-operators-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/nebraska-engages-in-flurry-of-litigation-against-prediction-market-operators-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/nebraska-engages-in-flurry-of-litigation-against-prediction-market-operators-2026/index.md"
+    },
+    {
+      "title": "Crypto.com breaks with Kalshi, urges Supreme Court to hear sports prediction market case",
+      "slug": "cryptocom-breaks-with-kalshi-urges-supreme-court-to-2026",
+      "publishedAt": "2026-12-20T08:15:52Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptocom-breaks-with-kalshi-urges-supreme-court-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptocom-breaks-with-kalshi-urges-supreme-court-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptocom-breaks-with-kalshi-urges-supreme-court-to-2026/index.md"
     },
     {
       "title": "Hawaii lawmakers look to crack down on prediction market apps like Kalshi",
@@ -272,6 +362,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/california-attorney-general-files-preliminary-motion-to-block-kalshis-sports-c-2026/index.md"
     },
     {
+      "title": "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
+      "slug": "polymarket-faces-nyc-subpoena-threat-after-five-hour-2026",
+      "publishedAt": "2026-12-16T22:08:00Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-faces-nyc-subpoena-threat-after-five-hour-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-faces-nyc-subpoena-threat-after-five-hour-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-faces-nyc-subpoena-threat-after-five-hour-2026/index.md"
+    },
+    {
       "title": "Kalshi asks U.S. Supreme Court to vacate two appeals court rulings",
       "slug": "kalshi-asks-us-supreme-court-to-vacate-two-appeals-court-rulings-2026",
       "publishedAt": "2026-12-16T18:00:15Z",
@@ -280,6 +380,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/kalshi-asks-us-supreme-court-to-vacate-two-appeals-court-rulings-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-asks-us-supreme-court-to-vacate-two-appeals-court-rulings-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-asks-us-supreme-court-to-vacate-two-appeals-court-rulings-2026/index.md"
+    },
+    {
+      "title": "Kalshi to pay Michigan $150K but sports betting restrictions remain",
+      "slug": "kalshi-to-pay-michigan-150k-but-sports-betting-2026",
+      "publishedAt": "2026-12-16T08:37:10Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/index.md"
     },
     {
       "title": "Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion",
@@ -300,116 +410,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/index.md"
-    },
-    {
-      "title": "New York City Council grills prediction markets on advertising practices, threatens subpoenas",
-      "slug": "new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026",
-      "publishedAt": "2026-12-15T00:37:44Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/index.md"
-    },
-    {
-      "title": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
-      "slug": "top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-ma-2026",
-      "publishedAt": "2026-12-14T15:34:25Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-ma-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-ma-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-ma-2026/index.md"
-    },
-    {
-      "title": "Nebraska sues Kalshi over alleged illegal online gambling",
-      "slug": "nebraska-sues-kalshi-over-alleged-illegal-online-gambling-2026",
-      "publishedAt": "2026-12-11T18:27:36Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/nebraska-sues-kalshi-over-alleged-illegal-online-gambling-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nebraska-sues-kalshi-over-alleged-illegal-online-gambling-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/nebraska-sues-kalshi-over-alleged-illegal-online-gambling-2026/index.md"
-    },
-    {
-      "title": "Spain sanctions 10 illegal gambling firms to tune of €45m",
-      "slug": "spain-sanctions-10-illegal-gambling-firms-to-tune-of-45m-2026",
-      "publishedAt": "2026-12-10T23:59:29Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/spain-sanctions-10-illegal-gambling-firms-to-tune-of-45m-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spain-sanctions-10-illegal-gambling-firms-to-tune-of-45m-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/spain-sanctions-10-illegal-gambling-firms-to-tune-of-45m-2026/index.md"
-    },
-    {
-      "title": "Kalshi, Polymarket to face New York City lawmakers under oath",
-      "slug": "kalshi-polymarket-to-face-new-york-city-lawmakers-under-oath-2026",
-      "publishedAt": "2026-12-09T22:59:28Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/kalshi-polymarket-to-face-new-york-city-lawmakers-under-oath-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-polymarket-to-face-new-york-city-lawmakers-under-oath-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-polymarket-to-face-new-york-city-lawmakers-under-oath-2026/index.md"
-    },
-    {
-      "title": "Kalshi appears to invite CFTC to force it back into banned states",
-      "slug": "kalshi-appears-to-invite-cftc-to-force-it-back-into-banned-states-2026",
-      "publishedAt": "2026-12-09T22:53:28Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/kalshi-appears-to-invite-cftc-to-force-it-back-into-banned-states-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-appears-to-invite-cftc-to-force-it-back-into-banned-states-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-appears-to-invite-cftc-to-force-it-back-into-banned-states-2026/index.md"
-    },
-    {
-      "title": "Polymarket’s $1B Funding Round Stalls as Investors Weigh Kalshi and Political Risk: FT",
-      "slug": "polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026",
-      "publishedAt": "2026-12-09T14:35:24Z",
-      "category": "regulation",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/index.md"
-    },
-    {
-      "title": "How Kalshi is getting around D.C.’s rules for sports betting",
-      "slug": "how-kalshi-is-getting-around-dcs-rules-for-sports-betting-2026",
-      "publishedAt": "2026-12-07T23:27:23Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/how-kalshi-is-getting-around-dcs-rules-for-sports-betting-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-kalshi-is-getting-around-dcs-rules-for-sports-betting-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-kalshi-is-getting-around-dcs-rules-for-sports-betting-2026/index.md"
-    },
-    {
-      "title": "New Jersey attorney general opposes Kalshi seeking delay in U.S. Supreme Court hearing",
-      "slug": "new-jersey-attorney-general-opposes-kalshi-seeking-delay-in-us-supreme-court-h-2026",
-      "publishedAt": "2026-12-07T22:52:17Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-attorney-general-opposes-kalshi-seeking-delay-in-us-supreme-court-h-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-attorney-general-opposes-kalshi-seeking-delay-in-us-supreme-court-h-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-attorney-general-opposes-kalshi-seeking-delay-in-us-supreme-court-h-2026/index.md"
-    },
-    {
-      "title": "Kalshi urges U.S. Supreme Court to wait on New Jersey petition",
-      "slug": "kalshi-urges-us-supreme-court-to-wait-on-new-jersey-petition-2026",
-      "publishedAt": "2026-12-07T20:23:05Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/kalshi-urges-us-supreme-court-to-wait-on-new-jersey-petition-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-urges-us-supreme-court-to-wait-on-new-jersey-petition-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-urges-us-supreme-court-to-wait-on-new-jersey-petition-2026/index.md"
-    },
-    {
-      "title": "Kalshi attorney argues CFTC final rule makes Ninth Circuit ruling moot",
-      "slug": "kalshi-attorney-argues-cftc-final-rule-makes-ninth-circuit-ruling-moot-2026",
-      "publishedAt": "2026-12-06T22:23:02Z",
-      "category": "sportsbook",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/kalshi-attorney-argues-cftc-final-rule-makes-ninth-circuit-ruling-moot-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-attorney-argues-cftc-final-rule-makes-ninth-circuit-ruling-moot-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-attorney-argues-cftc-final-rule-makes-ninth-circuit-ruling-moot-2026/index.md"
     }
   ]
 }

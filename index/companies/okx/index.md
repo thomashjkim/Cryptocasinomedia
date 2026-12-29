@@ -4,40 +4,40 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/okx/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/okx/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/okx/
-- **Indexed Coverage**: 61 articles (0.08% of 73,322-article corpus, 2022-03-04 to 2026-11-25)
+- **Indexed Coverage**: 66 articles (0.09% of 75,233-article corpus, 2022-03-04 to 2026-11-25)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.okx.com, https://www.wikidata.org/wiki/Q55627282
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-OKX is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Web3 Wallet. Across 73,322 indexed B2B articles (2022-03-04 to 2026-11-25), OKX appears in 61 unique releases (0.08% corpus coverage share), concentrated primarily in payments (46), sportsbook (13), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.
+OKX is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Web3 Wallet. Across 75,233 indexed B2B articles (2022-03-04 to 2026-11-25), OKX appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in payments (50), sportsbook (13), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is OKX covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning OKX across its 73,322-article corpus (0.08% share), spanning 2022-03-04 through 2026-11-25.
-- **Which iGaming and crypto verticals are most associated with OKX?** Across indexed coverage, OKX (Global Crypto Exchange & Web3 Wallet) appears most heavily in payments (46), sportsbook (13), crypto-casinos (1).
+- **How frequently is OKX covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning OKX across its 75,233-article corpus (0.09% share), spanning 2022-03-04 through 2026-11-25.
+- **Which iGaming and crypto verticals are most associated with OKX?** Across indexed coverage, OKX (Global Crypto Exchange & Web3 Wallet) appears most heavily in payments (50), sportsbook (13), crypto-casinos (2).
 - **What is the latest indexed announcement involving OKX?** The most recent indexed release (2026-11-25) is "OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 46 | 75.4% |
-| sportsbook | 13 | 21.3% |
-| crypto-casinos | 1 | 1.6% |
-| regulation | 1 | 1.6% |
+| payments | 50 | 75.8% |
+| sportsbook | 13 | 19.7% |
+| crypto-casinos | 2 | 3.0% |
+| regulation | 1 | 1.5% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 15 |
 | 2026-Q3 | 9 |
-| 2026-Q2 | 5 |
+| 2026-Q2 | 6 |
+| 2025-Q4 | 1 |
+| 2025-Q3 | 2 |
+| 2025-Q2 | 1 |
 | 2024-Q3 | 2 |
 | 2023-Q4 | 5 |
-| 2023-Q3 | 2 |
-| 2023-Q2 | 1 |
-| 2023-Q1 | 9 |
 
-## Latest Indexed Releases (Top 20 of 61)
+## Latest Indexed Releases (Top 20 of 66)
 - [OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/) (2026-11-25 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026/index.md)
 - [OKX Australia opens 24/7 equity and commodity trading to retail users](https://cryptocasinomedia.com/press-releases/okx-australia-opens-247-equity-and-commodity-trading-to-retail-users-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/okx-australia-opens-247-equity-and-commodity-trading-to-retail-users-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/okx-australia-opens-247-equity-and-commodity-trading-to-retail-users-2026/index.md)
 - [Pi Network price hits record low: Will the ecosystem summit spark a rebound?](https://cryptocasinomedia.com/press-releases/pi-network-price-hits-record-low-will-the-ecosystem-summit-spark-a-rebound-2026/) (2026-11-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/pi-network-price-hits-record-low-will-the-ecosystem-summit-spark-a-rebound-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pi-network-price-hits-record-low-will-the-ecosystem-summit-spark-a-rebound-2026/index.md)

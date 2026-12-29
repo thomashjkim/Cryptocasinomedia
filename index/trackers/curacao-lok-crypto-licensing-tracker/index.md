@@ -3,8 +3,8 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/curacao-lok-crypto-licensing-tracker/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/curacao-lok-crypto-licensing-tracker/data.json
 - **Category**: Global Licensing & Compliance
-- **Last Updated**: 2026-12-29T15:10:18Z
-- **Tracked Corpus Releases**: 190 (out of 73,322 indexed articles)
+- **Last Updated**: 2026-12-29T21:00:14Z
+- **Tracked Corpus Releases**: 191 (out of 75,233 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
 In 2026, Curacao's National Ordinance for Games of Chance (LOK) replaced the legacy master-sublicense system with direct Curacao Gaming Authority (CGA) B2C/B2B licensing, stricter AML/KYC, and local substance mandates—triggering operator migration toward Anjouan, Tobique, MGA, and newly regulated national markets like Brazil (SPA) and Ontario (iGO).

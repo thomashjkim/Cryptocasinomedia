@@ -15,11 +15,18 @@ Latest updates, compliance standards, and game launches in the crypto casino sec
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [crypto casinos | Dec 29, 2026• ZyCrypto Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet Ripple won final OCC approval for a national trust bank in October 2026, but XRP fell below $1 by mid-November and has yet to reclaim the level.](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/)
+- [crypto casinos | Dec 29, 2026• CryptoPotato Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027 As if 2026 wasn’t chaotic enough, Haseeb Qureshi now expects 2027 to be another “chaotic year” for the crypto industry. In his latest set of predictions, the Dragonfly managing partner expects Bitcoin to finish 2027 at $80,000, but believes altcoins will outperform BTC by a significant margin.](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/)
+- [crypto casinos | Dec 28, 2026• CDC Gaming OPINION: Dana White blunders with online casino, sportsbook purchase Dana White is notoriously blunt. He deserves the same. So here it is: The UFC’s CEO screwed up. Big time. It happened last week when White announced he bought an international online crypto casino and sportsbook. The timing of the purchase was mind-boggling. Earlier this month, federal prosecutors u](https://cryptocasinomedia.com/press-releases/opinion-dana-white-blunders-with-online-casino-2026/)
 - [crypto casinos | Dec 28, 2026• Giro Games Studio What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes A practical four-part checklist from Giro Games Studio for separating mathematics, server-side game logic, art/sound, and browser integration when comparing bespoke HTML5 slot development quotes.](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/)
 - [crypto casinos | Dec 28, 2026• Formula Spin Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027 The game provider heads to Barcelona with original content, custom game development capabilities, configurable RTP, fast localization, and a promotional toolkit built around operator needs.](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
+- [crypto casinos | Dec 25, 2026• ZyCrypto Could Cola.com Become the Next Major Global Online Casino and Crypto Casino Brand? Cola.com, a domain once linked to beverage giants, now runs an online and crypto casino, but global growth will depend on execution.](https://cryptocasinomedia.com/press-releases/could-colacom-become-the-next-major-global-online-2026/)
 - [crypto casinos | Dec 24, 2026• CryptoCasinoMedia Newsroom JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
+- [crypto casinos | Dec 23, 2026• Crypto.news How cryptocurrencies are being integrated into the online casino sector. An analysis by AutomatenspieleX Online gambling was one of the first industries to experiment with cryptocurrency. In the early 2010s, a handful of Bitcoin dice sites attracted users who valued fast transactions and pseudonymity. More than a decade later, crypto has become a significant…](https://cryptocasinomedia.com/press-releases/how-cryptocurrencies-are-being-integrated-into-the-2026/)
 - [crypto casinos | Dec 23, 2026• CryptoCasinoMedia Newsroom Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the...](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
+- [crypto casinos | Dec 22, 2026• CDC Gaming Dana White buys international online casino, sportsbook Dana White is adding casino owner to his résumé. White, president and CEO of the UFC, announced Monday that he has purchased Goated.com, an international online crypto casino and sportsbook. A UFC spokesperson said the purchase was a personal investment by White, not done in his capacity with the UF](https://cryptocasinomedia.com/press-releases/dana-white-buys-international-online-casino-sportsbook-2026/)
 - [crypto casinos | Dec 22, 2026• CryptoCasinoMedia Newsroom Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern (NYSE: BMNR) Bitmine Immersion Technologies, Inc. („Bitmine" oder das „Unternehmen"), ein Unternehmen des Ethereum-Netzwerks, gab heute die...](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/)
+- [crypto casinos | Dec 21, 2026• CryptoPotato ‘Are You Going to Delist Them?’ Brian Armstrong’s Crypto Comments Trigger Awkward Questions Brian Armstrong’s comments about the end of crypto speculation have not gone down well with everyone, particularly those questioning Coinbase’s own role in the market he now appears to be distancing himself from.](https://cryptocasinomedia.com/press-releases/are-you-going-to-delist-them-brian-armstrongs-crypto-2026/)
 - [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune Slots brand with the launch of Wheel of Fortune...](https://cryptocasinomedia.com/press-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026/)
 - [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom Sju vikingar, en tropisk ö: Lodur Casino har premiär för exklusiva LODUR RAID-serien Lodur Casino är stolta över att presentera The Raid of Lodur, en exklusiv live-action-äventyrsserie som väcker deras vikingainspirerade...](https://cryptocasinomedia.com/press-releases/sju-vikingar-en-tropisk-ö-lodur-casino-har-premiär-för-exklusiva-lodur-raid-seri-2026/)
 - [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership Scientific Games and Loto-Québec have extended their longstanding primary instant scratch game partnership for two years. The agreement...](https://cryptocasinomedia.com/press-releases/scientific-games-and-loto-québec-extend-50-year-primary-scratch-game-partnership-2026/)
@@ -28,15 +35,8 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This a
 - [crypto casinos | Dec 17, 2026• PR Newswire / Wiz Khalifa Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together Wiz Khalifa, the multi-platinum selling, GRAMMY and Golden Globe nominated recording artist, is expanding his creative universe with the launch...](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
 - [crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children Palmetto Publishing has released For My Child. Love, Your Doctor Mom, a new book by Mackenzie J. Gwynne, M.D. The book combines a physician...](https://cryptocasinomedia.com/press-releases/palmetto-publishing-releases-mackenzie-j-gwynne-mds-new-guided-journal-for-mothe-2026/)
 - [crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update The New York Stock Exchange (NYSE) provides a daily pre-market update directly from the NYSE Trading Floor. Access today's NYSE Pre-market...](https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/)
-- [crypto casinos | Dec 16, 2026• Formula Spin Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win The latest release from Formula Spin combines Christmas familiarity with coin-collection mechanics, four jackpots, and a dedicated bonus feature.](https://cryptocasinomedia.com/press-releases/formula-spin-santa-hyper-coin-hold-to-win-2026/)
-- [crypto casinos | Dec 12, 2026• PR Newswire / Industry Newsroom Coushatta Casino Resort Names Scott Freeman as New General Manager The Coushatta Tribe of Louisiana is pleased to announce the appointment of Scott Freeman as General Manager of Coushatta Casino Resort. Freeman...](https://cryptocasinomedia.com/press-releases/coushatta-casino-resort-names-scott-freeman-as-new-general-manager-2026/)
-- [crypto casinos | Dec 10, 2026• Ludivion One crypto casino, two modes: Ludivion splits the lobby for gamblers and gamers Casino Mode for players who came for the games, World Mode for players who came for an MMO where standing is earned — Ludivion splits the crypto casino lobby at ludivion.com.](https://cryptocasinomedia.com/press-releases/ludivion-one-crypto-casino-two-modes-gamblers-gamers-2026/)
-- [crypto casinos | Dec 09, 2026• PR Newswire / Industry Newsroom IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino IGT and Everi announced today a multi-year games, systems and FinTech agreement with BlueWater Resort and Casino in Parker, Ariz. The agreement...](https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/)
-- [crypto casinos | Dec 09, 2026• PR Newswire / Industry Newsroom EZ Pooling Lottery Pools Drive More Wins for Arizona Players Arizona players who pool through EZ Pooling, a service of PowerPick, Inc., experience significantly more large wins, including one-number-away...](https://cryptocasinomedia.com/press-releases/ez-pooling-lottery-pools-drive-more-wins-for-arizona-players-2026/)
-- [crypto casinos | Dec 08, 2026• PR Newswire / Industry Newsroom Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia British games analyst and writer Edward Whitmore today announced the official launch of PlayParlor.org, an independent online rules...](https://cryptocasinomedia.com/press-releases/launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026/)
-- [crypto casinos | Dec 07, 2026• Formula Spin / Alea Formula Spin Signs Partnership with Alea Operators who are already integrated with Alea can now add the full Formula Spin portfolio, along with the provider's promo tools.](https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/)
-- [crypto casinos | Dec 07, 2026• PR Newswire / Industry Newsroom BOYD GAMING CORPORATION ANNOUNCES PRIVATE OFFERING OF $500.0 MILLION SENIOR NOTES DUE 2034 AND CONDITIONAL REDEMPTION OF 4.750% SENIOR NOTES DUE 2027 Boyd Gaming Corporation (NYSE: BYD) (the "Company") today announced that it is offering $500.0 million aggregate principal amount of senior...](https://cryptocasinomedia.com/press-releases/boyd-gaming-corporation-announces-private-offering-of-5000-million-senior-notes-2026/)
-Showing page 1 of 527 (**10538**releases)
+- [crypto casinos | Dec 16, 2026• CDC Gaming Amid Rainbet probe: Swedish access alone not enough to apply gambling law, says regulator Sweden’s gambling regulator has told iGB that a casino site being accessible in the country is not enough on its own to bring it under Swedish gambling law, as a prosecutor investigates crypto casino Rainbet. iGB reported earlier today that the preliminary investigation into suspected illegal gambli](https://cryptocasinomedia.com/press-releases/amid-rainbet-probe-swedish-access-alone-not-enough-to-2026/)
+Showing page 1 of 547 (**10936**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+crypto casinos | Dec 29, 2026• ZyCrypto
+
+#### [Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/)
+
+02
+crypto casinos | Dec 29, 2026• CryptoPotato
+
+#### [Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/)
+
+03
+crypto casinos | Dec 28, 2026• CDC Gaming
+
+#### [OPINION: Dana White blunders with online casino, sportsbook purchase](https://cryptocasinomedia.com/press-releases/opinion-dana-white-blunders-with-online-casino-2026/)
+
+04
 crypto casinos | Dec 28, 2026• Giro Games Studio
 
 #### [What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/)
 
-02
+05
 crypto casinos | Dec 28, 2026• Formula Spin
 
 #### [Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
-
-03
-crypto casinos | Dec 24, 2026• CryptoCasinoMedia Newsroom
-
-#### [JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
-
-04
-crypto casinos | Dec 23, 2026• CryptoCasinoMedia Newsroom
-
-#### [Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
-
-05
-crypto casinos | Dec 22, 2026• CryptoCasinoMedia Newsroom
-
-#### [Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/)

@@ -4,16 +4,16 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/playtech/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/playtech/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/playtech/
-- **Indexed Coverage**: 306 articles (0.42% of 73,322-article corpus, 2014-03-05 to 2026-11-23)
+- **Indexed Coverage**: 306 articles (0.41% of 75,233-article corpus, 2014-03-05 to 2026-11-23)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.playtech.com, https://www.wikidata.org/wiki/Q2099015
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Playtech is tracked by CryptoCasinoMedia as a Global iGaming Software Supplier. Across 73,322 indexed B2B articles (2014-03-05 to 2026-11-23), Playtech appears in 306 unique releases (0.42% corpus coverage share), concentrated primarily in sportsbook (113), crypto-casinos (100), regulation (80) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -61.9% coverage volume.
+Playtech is tracked by CryptoCasinoMedia as a Global iGaming Software Supplier. Across 75,233 indexed B2B articles (2014-03-05 to 2026-11-23), Playtech appears in 306 unique releases (0.41% corpus coverage share), concentrated primarily in sportsbook (113), crypto-casinos (100), regulation (80) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -61.9% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Playtech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 306 unique news articles and press releases mentioning Playtech across its 73,322-article corpus (0.42% share), spanning 2014-03-05 through 2026-11-23.
+- **How frequently is Playtech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 306 unique news articles and press releases mentioning Playtech across its 75,233-article corpus (0.41% share), spanning 2014-03-05 through 2026-11-23.
 - **Which iGaming and crypto verticals are most associated with Playtech?** Across indexed coverage, Playtech (Global iGaming Software Supplier) appears most heavily in sportsbook (113), crypto-casinos (100), regulation (80).
 - **What is the latest indexed announcement involving Playtech?** The most recent indexed release (2026-11-23) is "GiG Software brings in Andrew Smith as finance chief", available in HTML, structured data.json, and index.md formats.
 

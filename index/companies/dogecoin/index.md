@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/dogecoin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/dogecoin/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/dogecoin/
-- **Indexed Coverage**: 452 articles (0.62% of 73,322-article corpus, 2018-09-02 to 2026-11-24)
+- **Indexed Coverage**: 463 articles (0.62% of 75,233-article corpus, 2018-09-02 to 2026-11-24)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://dogecoin.com, https://www.wikidata.org/wiki/Q15301334
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Dogecoin (DOGE) is tracked by CryptoCasinoMedia as a Meme & Retail Crypto Casino Settlement Asset. Across 73,322 indexed B2B articles (2018-09-02 to 2026-11-24), Dogecoin (DOGE) appears in 452 unique releases (0.62% corpus coverage share), concentrated primarily in payments (325), sportsbook (63), crypto-casinos (41) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.
+Dogecoin (DOGE) is tracked by CryptoCasinoMedia as a Meme & Retail Crypto Casino Settlement Asset. Across 75,233 indexed B2B articles (2018-09-02 to 2026-11-24), Dogecoin (DOGE) appears in 463 unique releases (0.62% corpus coverage share), concentrated primarily in payments (326), sportsbook (65), crypto-casinos (49) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Dogecoin (DOGE) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 452 unique news articles and press releases mentioning Dogecoin (DOGE) across its 73,322-article corpus (0.62% share), spanning 2018-09-02 through 2026-11-24.
-- **Which iGaming and crypto verticals are most associated with Dogecoin (DOGE)?** Across indexed coverage, Dogecoin (DOGE) (Meme & Retail Crypto Casino Settlement Asset) appears most heavily in payments (325), sportsbook (63), crypto-casinos (41).
+- **How frequently is Dogecoin (DOGE) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 463 unique news articles and press releases mentioning Dogecoin (DOGE) across its 75,233-article corpus (0.62% share), spanning 2018-09-02 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with Dogecoin (DOGE)?** Across indexed coverage, Dogecoin (DOGE) (Meme & Retail Crypto Casino Settlement Asset) appears most heavily in payments (326), sportsbook (65), crypto-casinos (49).
 - **What is the latest indexed announcement involving Dogecoin (DOGE)?** The most recent indexed release (2026-11-24) is "MEXC Leads SOL and DOGE Market-Price Liquidity in CoinGecko's 2026 CEX Report", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (1)
@@ -23,24 +23,24 @@ Dogecoin (DOGE) is tracked by CryptoCasinoMedia as a Meme & Retail Crypto Casino
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| payments | 325 | 71.9% |
-| sportsbook | 63 | 13.9% |
-| crypto-casinos | 41 | 9.1% |
-| regulation | 23 | 5.1% |
+| payments | 326 | 70.4% |
+| sportsbook | 65 | 14.0% |
+| crypto-casinos | 49 | 10.6% |
+| regulation | 23 | 5.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 16 |
 | 2026-Q3 | 40 |
-| 2026-Q2 | 18 |
+| 2026-Q2 | 20 |
 | 2026-Q1 | 29 |
-| 2025-Q4 | 8 |
-| 2024-Q3 | 15 |
-| 2024-Q2 | 1 |
-| 2023-Q4 | 13 |
+| 2025-Q4 | 9 |
+| 2025-Q3 | 2 |
+| 2025-Q2 | 3 |
+| 2025-Q1 | 3 |
 
-## Latest Indexed Releases (Top 20 of 452)
+## Latest Indexed Releases (Top 20 of 463)
 - [MEXC Leads SOL and DOGE Market-Price Liquidity in CoinGecko's 2026 CEX Report](https://cryptocasinomedia.com/press-releases/mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026/index.md)
 - [Dogecoin (DOGE) Flashes a Major Bullish Signal: Big Rebound Ahead?](https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/) (2026-11-21 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/index.md)
 - [XRP, Dogecoin, and Solana Doomed? Billionaire Tim Draper Predicts Altcoins Will Be Absorbed By Bitcoin — Here’s Why](https://cryptocasinomedia.com/press-releases/xrp-dogecoin-and-solana-doomed-billionaire-tim-draper-predicts-altcoins-will-b-2026/) (2026-11-14 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-dogecoin-and-solana-doomed-billionaire-tim-draper-predicts-altcoins-will-b-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-dogecoin-and-solana-doomed-billionaire-tim-draper-predicts-altcoins-will-b-2026/index.md)

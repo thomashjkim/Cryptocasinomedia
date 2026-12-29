@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/coinbase/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/coinbase/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/coinbase/
-- **Indexed Coverage**: 879 articles (1.2% of 73,322-article corpus, 2017-10-11 to 2026-12-22)
+- **Indexed Coverage**: 945 articles (1.26% of 75,233-article corpus, 2017-10-11 to 2026-12-22)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.coinbase.com, https://www.wikidata.org/wiki/Q16987895
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastructure. Across 73,322 indexed B2B articles (2017-10-11 to 2026-12-22), Coinbase appears in 879 unique releases (1.2% corpus coverage share), concentrated primarily in sportsbook (819), payments (56), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +15.3% coverage volume.
+Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastructure. Across 75,233 indexed B2B articles (2017-10-11 to 2026-12-22), Coinbase appears in 945 unique releases (1.26% corpus coverage share), concentrated primarily in sportsbook (847), payments (84), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +14.9% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Coinbase covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 879 unique news articles and press releases mentioning Coinbase across its 73,322-article corpus (1.2% share), spanning 2017-10-11 through 2026-12-22.
-- **Which iGaming and crypto verticals are most associated with Coinbase?** Across indexed coverage, Coinbase (Crypto Exchange & Payment Infrastructure) appears most heavily in sportsbook (819), payments (56), crypto-casinos (1).
+- **How frequently is Coinbase covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 945 unique news articles and press releases mentioning Coinbase across its 75,233-article corpus (1.26% share), spanning 2017-10-11 through 2026-12-22.
+- **Which iGaming and crypto verticals are most associated with Coinbase?** Across indexed coverage, Coinbase (Crypto Exchange & Payment Infrastructure) appears most heavily in sportsbook (847), payments (84), crypto-casinos (11).
 - **What is the latest indexed announcement involving Coinbase?** The most recent indexed release (2026-12-22) is "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (2)
@@ -24,9 +24,9 @@ Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastr
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 819 | 93.2% |
-| payments | 56 | 6.4% |
-| crypto-casinos | 1 | 0.1% |
+| sportsbook | 847 | 89.6% |
+| payments | 84 | 8.9% |
+| crypto-casinos | 11 | 1.2% |
 | industry | 1 | 0.1% |
 | regulation | 1 | 0.1% |
 | sweepstakes | 1 | 0.1% |
@@ -34,19 +34,21 @@ Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastr
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 128 |
-| 2026-Q3 | 111 |
-| 2026-Q2 | 48 |
-| 2026-Q1 | 42 |
-| 2025-Q4 | 14 |
-| 2025-Q3 | 1 |
-| 2024-Q3 | 22 |
-| 2024-Q2 | 3 |
+| 2026-Q4 | 131 |
+| 2026-Q3 | 114 |
+| 2026-Q2 | 53 |
+| 2026-Q1 | 43 |
+| 2025-Q4 | 35 |
+| 2025-Q3 | 13 |
+| 2025-Q2 | 12 |
+| 2025-Q1 | 9 |
 
-## Latest Indexed Releases (Top 20 of 879)
+## Latest Indexed Releases (Top 20 of 945)
 - [Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/) (2026-12-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/index.md)
 - [Coinbase could bring stablecoins to 43 million users without convincing them to own crypto](https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/) (2026-12-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/index.md)
+- [‘Are You Going to Delist Them?’ Brian Armstrong’s Crypto Comments Trigger Awkward Questions](https://cryptocasinomedia.com/press-releases/are-you-going-to-delist-them-brian-armstrongs-crypto-2026/) (2026-12-21 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/are-you-going-to-delist-them-brian-armstrongs-crypto-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/are-you-going-to-delist-them-brian-armstrongs-crypto-2026/index.md)
 - [Armstrong Says Coinbase Is ‘No Longer Just a Crypto Company’ and Bets on AI Agents](https://cryptocasinomedia.com/press-releases/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agen-2026/) (2026-12-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agen-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agen-2026/index.md)
+- [Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad](https://cryptocasinomedia.com/press-releases/coinbase-lists-57-stock-perpetual-futures-for-us-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/coinbase-lists-57-stock-perpetual-futures-for-us-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/coinbase-lists-57-stock-perpetual-futures-for-us-2026/index.md)
 - [Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal](https://cryptocasinomedia.com/press-releases/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal-2026/index.md)
 - [Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes](https://cryptocasinomedia.com/press-releases/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026/) (2026-12-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026/index.md)
 - [Kraken warns liquidation alerts for its new Bitcoin loans may come too late](https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/) (2026-12-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late-2026/index.md)
@@ -62,5 +64,3 @@ Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastr
 - [Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag](https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/) (2026-11-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/index.md)
 - [Eric Weiss Warns AI Is Draining Bitcoin Capital, But Coinbase CEO Brian Armstrong Sees a BTC Rebound Ahead](https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/) (2026-11-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/index.md)
 - [Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell](https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/) (2026-11-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/index.md)
-- [Senator Richard Blumenthal backs Connecticut against Kalshi, Coinbase](https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-backs-connecticut-against-kalshi-coinbase-2026/) (2026-11-29 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-backs-connecticut-against-kalshi-coinbase-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-backs-connecticut-against-kalshi-coinbase-2026/index.md)
-- [Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?](https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/) (2026-11-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday-2026/index.md)

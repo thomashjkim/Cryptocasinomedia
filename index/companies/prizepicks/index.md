@@ -4,17 +4,17 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/prizepicks/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/prizepicks/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/prizepicks/
-- **Indexed Coverage**: 41 articles (0.06% of 73,322-article corpus, 2025-02-03 to 2026-11-23)
+- **Indexed Coverage**: 50 articles (0.07% of 75,233-article corpus, 2025-02-03 to 2026-11-23)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.prizepicks.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-PrizePicks is tracked by CryptoCasinoMedia as a Daily Fantasy Sports & Pick'em Operator. Across 73,322 indexed B2B articles (2025-02-03 to 2026-11-23), PrizePicks appears in 41 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (34), crypto-casinos (4), regulation (3) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +25.0% coverage volume.
+PrizePicks is tracked by CryptoCasinoMedia as a Daily Fantasy Sports & Pick'em Operator. Across 75,233 indexed B2B articles (2025-02-03 to 2026-11-23), PrizePicks appears in 50 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (43), crypto-casinos (4), regulation (3) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +25.0% coverage volume.
 
 ## Direct Answers (AEO Summary)
-- **How frequently is PrizePicks covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 41 unique news articles and press releases mentioning PrizePicks across its 73,322-article corpus (0.06% share), spanning 2025-02-03 through 2026-11-23.
-- **Which iGaming and crypto verticals are most associated with PrizePicks?** Across indexed coverage, PrizePicks (Daily Fantasy Sports & Pick'em Operator) appears most heavily in sportsbook (34), crypto-casinos (4), regulation (3).
+- **How frequently is PrizePicks covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 50 unique news articles and press releases mentioning PrizePicks across its 75,233-article corpus (0.07% share), spanning 2025-02-03 through 2026-11-23.
+- **Which iGaming and crypto verticals are most associated with PrizePicks?** Across indexed coverage, PrizePicks (Daily Fantasy Sports & Pick'em Operator) appears most heavily in sportsbook (43), crypto-casinos (4), regulation (3).
 - **What is the latest indexed announcement involving PrizePicks?** The most recent indexed release (2026-11-23) is "Allwyn’s 19% Q3 revenue rise leans on PrizePicks as margin slips to 32.5%", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
@@ -23,9 +23,9 @@ PrizePicks is tracked by CryptoCasinoMedia as a Daily Fantasy Sports & Pick'em O
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 34 | 82.9% |
-| crypto-casinos | 4 | 9.8% |
-| regulation | 3 | 7.3% |
+| sportsbook | 43 | 86.0% |
+| crypto-casinos | 4 | 8.0% |
+| regulation | 3 | 6.0% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
@@ -34,12 +34,12 @@ PrizePicks is tracked by CryptoCasinoMedia as a Daily Fantasy Sports & Pick'em O
 | 2026-Q3 | 4 |
 | 2026-Q2 | 5 |
 | 2026-Q1 | 6 |
-| 2025-Q4 | 7 |
-| 2025-Q3 | 9 |
+| 2025-Q4 | 13 |
+| 2025-Q3 | 12 |
 | 2025-Q2 | 3 |
 | 2025-Q1 | 2 |
 
-## Latest Indexed Releases (Top 20 of 41)
+## Latest Indexed Releases (Top 20 of 50)
 - [Allwyn’s 19% Q3 revenue rise leans on PrizePicks as margin slips to 32.5%](https://cryptocasinomedia.com/press-releases/allwyns-19-q3-revenue-rise-leans-on-prizepicks-as-margin-slips-to-325-2026/) (2026-11-23 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/allwyns-19-q3-revenue-rise-leans-on-prizepicks-as-margin-slips-to-325-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/allwyns-19-q3-revenue-rise-leans-on-prizepicks-as-margin-slips-to-325-2026/index.md)
 - [PrizePicks Awarded Gaming License in Ohio, Expanding Jurisdictional Footprint](https://cryptocasinomedia.com/press-releases/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026/) (2026-11-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026/index.md)
 - [PrizePicks lobbies on IGRA and online gaming rules](https://cryptocasinomedia.com/press-releases/prizepicks-lobbies-on-igra-and-online-gaming-rules-2026/) (2026-11-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/prizepicks-lobbies-on-igra-and-online-gaming-rules-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prizepicks-lobbies-on-igra-and-online-gaming-rules-2026/index.md)
