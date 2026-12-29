@@ -315,18 +315,34 @@ for item in archive_all:
     json_url_set.add(f"https://cryptocasinomedia.com/press-releases/{item['slug']}/data.json")
 
 json_urls = sorted(json_url_set)
-json_xml_lines = [
-    '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-]
-for j_loc in json_urls:
-    json_xml_lines.append(f'  <url><loc>{j_loc}</loc><lastmod>{latest_date}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>')
-json_xml_lines.append('</urlset>\n')
-with open(json_sitemap_path, "w", encoding="utf-8") as f:
-    f.write("\n".join(json_xml_lines))
-print(f"SUCCESS: sitemaps/json-feeds.xml successfully updated with {len(json_urls)} machine-readable per-page JSON URLs!")
+feed_chunk_size = 5000
+json_feed_defs = []
+for idx in range(0, len(json_urls), feed_chunk_size):
+    part_num = (idx // feed_chunk_size) + 1
+    chunk = json_urls[idx:idx + feed_chunk_size]
+    part_filename = f"json-feeds-{part_num}.xml"
+    part_path = os.path.join(PROJECT_ROOT, "index/sitemaps", part_filename)
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+    ]
+    for j_loc in chunk:
+        lines.append(f'  <url><loc>{j_loc}</loc><lastmod>{latest_date}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>')
+    lines.append('</urlset>\n')
+    with open(part_path, "w", encoding="utf-8") as pf:
+        pf.write("\n".join(lines))
+    json_feed_defs.append((f"https://cryptocasinomedia.com/sitemaps/{part_filename}", part_path))
 
-# 3c-2. Generate Machine-Readable Per-Page Markdown Sitemap (sitemaps/markdown-feeds.xml)
+# Keep sitemaps/json-feeds.xml as a standalone sitemapindex for direct bot visits (no nested reference from sitemap.xml)
+json_idx_lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+for j_url, _ in json_feed_defs:
+    json_idx_lines.append(f'  <sitemap><loc>{j_url}</loc><lastmod>{latest_date}</lastmod></sitemap>')
+json_idx_lines.append('</sitemapindex>\n')
+with open(json_sitemap_path, "w", encoding="utf-8") as f:
+    f.write("\n".join(json_idx_lines))
+print(f"SUCCESS: Split sitemaps/json-feeds-*.xml into {len(json_feed_defs)} files ({len(json_urls)} URLs, <= {feed_chunk_size}/file)!")
+
+# 3c-2. Generate Machine-Readable Per-Page Markdown Sitemap (split <= 5,000 URLs/file)
 # Includes all static index.md files PLUS all Edge-cached archive article index.md endpoints
 md_sitemap_path = os.path.join(PROJECT_ROOT, "index/sitemaps/markdown-feeds.xml")
 md_url_set = set()
@@ -344,16 +360,31 @@ for item in archive_all:
     md_url_set.add(f"https://cryptocasinomedia.com/press-releases/{item['slug']}/index.md")
 
 md_urls = sorted(md_url_set)
-md_xml_lines = [
-    '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-]
-for m_loc in md_urls:
-    md_xml_lines.append(f'  <url><loc>{m_loc}</loc><lastmod>{latest_date}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>')
-md_xml_lines.append('</urlset>\n')
+md_feed_defs = []
+for idx in range(0, len(md_urls), feed_chunk_size):
+    part_num = (idx // feed_chunk_size) + 1
+    chunk = md_urls[idx:idx + feed_chunk_size]
+    part_filename = f"markdown-feeds-{part_num}.xml"
+    part_path = os.path.join(PROJECT_ROOT, "index/sitemaps", part_filename)
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+    ]
+    for m_loc in chunk:
+        lines.append(f'  <url><loc>{m_loc}</loc><lastmod>{latest_date}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>')
+    lines.append('</urlset>\n')
+    with open(part_path, "w", encoding="utf-8") as pf:
+        pf.write("\n".join(lines))
+    md_feed_defs.append((f"https://cryptocasinomedia.com/sitemaps/{part_filename}", part_path))
+
+# Keep sitemaps/markdown-feeds.xml as a standalone sitemapindex for direct bot visits
+md_idx_lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+for m_url, _ in md_feed_defs:
+    md_idx_lines.append(f'  <sitemap><loc>{m_url}</loc><lastmod>{latest_date}</lastmod></sitemap>')
+md_idx_lines.append('</sitemapindex>\n')
 with open(md_sitemap_path, "w", encoding="utf-8") as f:
-    f.write("\n".join(md_xml_lines))
-print(f"SUCCESS: sitemaps/markdown-feeds.xml successfully updated with {len(md_urls)} machine-readable per-page Markdown URLs!")
+    f.write("\n".join(md_idx_lines))
+print(f"SUCCESS: Split sitemaps/markdown-feeds-*.xml into {len(md_feed_defs)} files ({len(md_urls)} URLs, <= {feed_chunk_size}/file)!")
 
 # 3d. Generate Split 500-URL Archive Sitemaps (sitemap-archive-1.xml .. sitemap-archive-N.xml)
 archive_sitemap_defs = []
@@ -378,7 +409,7 @@ for idx in range(0, len(archive_all), chunk_size):
 if archive_sitemap_defs:
     print(f"SUCCESS: Generated {len(archive_sitemap_defs)} split archive sitemaps covering {len(archive_all)} historical wire releases (500 URLs/file)!")
 
-# 4. Generate root sitemap index (sitemap.xml) with clean, high-priority child sitemaps
+# 4. Generate root sitemap index (sitemap.xml) referencing ONLY leaf <urlset> child sitemaps (no nested sitemapindex)
 child_sitemaps_defs = [
     ("https://cryptocasinomedia.com/sitemaps/static.xml", static_sitemap_path),
     ("https://cryptocasinomedia.com/sitemaps/articles.xml", articles_sitemap_path),
@@ -387,9 +418,7 @@ child_sitemaps_defs = [
     ("https://cryptocasinomedia.com/sitemaps/authors.xml", authors_sitemap_path),
     ("https://cryptocasinomedia.com/sitemaps/topics.xml", os.path.join(PROJECT_ROOT, "index/sitemaps/topics.xml")),
     ("https://cryptocasinomedia.com/local-sitemap.xml", os.path.join(PROJECT_ROOT, "index/local-sitemap.xml")),
-    ("https://cryptocasinomedia.com/sitemaps/json-feeds.xml", json_sitemap_path),
-    ("https://cryptocasinomedia.com/sitemaps/markdown-feeds.xml", md_sitemap_path),
-] + archive_sitemap_defs
+] + json_feed_defs + md_feed_defs + archive_sitemap_defs
 
 # Only include news sitemap in index when there are active news articles published within 48h
 if recent_articles:
