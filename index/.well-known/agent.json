@@ -1,7 +1,7 @@
 {
   "protocolVersion": "0.2.0",
   "name": "CryptoCasinoMedia Newsroom Agent",
-  "description": "Independent B2B crypto casino, sportsbook, payments, sweepstakes, and iGaming regulatory intelligence publisher indexing 73,320+ structured press releases, 101 company hubs, 9 benchmark datasets, 17 guides, and 51 US state trackers.",
+  "description": "Independent B2B crypto casino, sportsbook, payments, sweepstakes, and iGaming regulatory intelligence publisher indexing 73,322+ structured press releases, 101 company hubs, 9 benchmark datasets, 17 guides, and 51 US state trackers.",
   "url": "https://cryptocasinomedia.com/api/mcp/",
   "provider": {
     "organization": "CryptoCasinoMedia",
@@ -79,7 +79,7 @@
     {
       "id": "search_articles",
       "name": "Search Crypto Casino & iGaming News",
-      "description": "Search 73,320+ indexed press releases and reports by keyword, operator, jurisdiction, or vertical.",
+      "description": "Search 73,322+ indexed press releases and reports by keyword, operator, jurisdiction, or vertical.",
       "tags": [
         "crypto-casinos",
         "igaming",
@@ -137,7 +137,7 @@
     {
       "id": "get_industry_statistics",
       "name": "Query First-Party Industry Statistics & Datasets",
-      "description": "Retrieve empirical B2B iGaming & crypto casino benchmarks (monthly trends, payment rail adoption, regulatory coverage, and operator momentum) computed from 73,320 indexed articles.",
+      "description": "Retrieve empirical B2B iGaming & crypto casino benchmarks (monthly trends, payment rail adoption, regulatory coverage, and operator momentum) computed from 73,322 indexed articles.",
       "tags": [
         "statistics",
         "datasets",
@@ -148,7 +148,7 @@
     {
       "id": "get_local_market_intelligence",
       "name": "Query US 51-State Local Markets & Regional Wire News",
-      "description": "Retrieve US state regulatory status paired with state-matched press releases from 73,320 indexed articles and /local/<state>/ hub URLs.",
+      "description": "Retrieve US state regulatory status paired with state-matched press releases from 73,322 indexed articles and /local/<state>/ hub URLs.",
       "tags": [
         "local",
         "us-regulation",
