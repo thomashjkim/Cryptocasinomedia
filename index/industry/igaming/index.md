@@ -39,11 +39,11 @@ Operator obligations to detect and protect problem gamblers, including self-excl
 
 ### Latest Coverage
 
+- [sportsbook — Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/)
+- [sportsbook — GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event](https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/)
 - [crypto-casinos — What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/)
 - [crypto-casinos — Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
 - [regulation — ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/)
-- [crypto-casinos — JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
-- [sportsbook — Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
 
 #### Industry Facts
 

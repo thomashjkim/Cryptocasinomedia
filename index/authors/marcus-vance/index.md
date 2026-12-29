@@ -30,7 +30,19 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (62998)
+### Articles & Coverage (63000)
+
+sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 29, 2026
+
+#### [Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/)
+
+ACR Poker Pro Alex Foxen won a career-best $8 million in the WSOP Paradise Super Main Event at Baha Mar. His December 17 victory and WSOP...
+
+sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 29, 2026
+
+#### [GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event](https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/)
+
+GoodRefresh won $75,166 on Sunday, December 27, in the $500,000 guaranteed Mini Online Super Series (Mini OSS) Main Event at ACR Poker. The $66...
 
 crypto casinos • Source: Giro Games Studio • Dec 28, 2026
 
@@ -200,19 +212,7 @@ sportsbook • Source: CDC Gaming • Dec 21, 2026
 
 Circa Sports will stop accepting both retail and online wagers in Illinois on December 31, citing three successive tax increases and a court ruling protecting prediction markets, which have dramatically changed the business environment since the company entere
 
-sportsbook • Source: CDC Gaming • Dec 21, 2026
-
-#### [Kalshi’s $40 billion sports-betting empire faces a Supreme Court reckoning](https://cryptocasinomedia.com/press-releases/kalshis-40-billion-sports-betting-empire-faces-a-supreme-court-reckoning-2026/)
-
-A showdown over sports betting between Kalshi and the state of New Jersey is hurtling towards the Supreme Court, and the case is shaping up to be a blockbuster. Legal observers say it will be one of the most important federalism cases in years. On a business l
-
-payments • Source: CryptoSlate • Dec 21, 2026
-
-#### [Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?](https://cryptocasinomedia.com/press-releases/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove-2026/)
-
-I went back to check what happened to 50 BTC mined in 2009 that moved earlier this month. Sixteen days later, the new output was still unspent.
-
-Showing latest **30**of **62,998**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
+Showing latest **30**of **63,000**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
 
 #### Featured Topics
 

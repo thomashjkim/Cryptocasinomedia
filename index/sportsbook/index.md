@@ -15,6 +15,8 @@ Crypto sports betting, partnership deals, and major global sportsbook news.
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Sportsbook**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap ACR Poker Pro Alex Foxen won a career-best $8 million in the WSOP Paradise Super Main Event at Baha Mar. His December 17 victory and WSOP...](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/)
+- [sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event GoodRefresh won $75,166 on Sunday, December 27, in the $500,000 guaranteed Mini Online Super Series (Mini OSS) Main Event at ACR Poker. The $66...](https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/)
 - [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale HISSHO won the $630 Sunday High Roller on ACR Poker for $58,730 on December 20 and added $4,464.10 for sixth place in the $215 Sunday Special....](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
 - [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker A two-step Survivor Flip qualifier at ACR Poker awards a $250 Day 1 ticket to the 25th Anniversary Grand Finale to players who win both steps....](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
 - [sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom Majority of Congressional Aides Refuse Gambling on Sports Betting As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional...](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)
@@ -34,9 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Sportsbook**. This archi
 - [sportsbook | Dec 20, 2026• CDC Gaming DraftKings, FanDuel may rethink prediction market spending in January, analysts say DraftKings and FanDuel could scale back planned prediction market spending as early as January if the U.S. Supreme Court agrees to hear a case over states’ authority to regulate sports event contracts, according to Bank of America. The decision could help shap](https://cryptocasinomedia.com/press-releases/draftkings-fanduel-may-rethink-prediction-market-spending-in-january-analysts-2026/)
 - [sportsbook | Dec 20, 2026• CDC Gaming New Hampshire bill would classify event contracts as sports betting A newly introduced bill in New Hampshire would explicitly add federally cleared event contracts to the state’s definition of sports betting. New Hampshire Senate Bill 18 is a broader bill focused on threats, bribery, and misconduct involving sports officials,](https://cryptocasinomedia.com/press-releases/new-hampshire-bill-would-classify-event-contracts-as-sports-betting-2026/)
 - [sportsbook | Dec 20, 2026• CryptoSlate The best way to launch a token in 2027 My advice for launching a token in 2027 is to list on fewer exchanges and maintain each one properly. In my experience, two or three well-maintained venues often serve traders better than ten thinly traded ones. Many founders still want to launch as widely as](https://cryptocasinomedia.com/press-releases/the-best-way-to-launch-a-token-in-2027/)
-- [sportsbook | Dec 19, 2026• PR Newswire / Industry Newsroom RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS Resorts World New York City (RWNYC) yesterday officially opened three new amenities at the property, advancing RWNYC's vision for a fully...](https://cryptocasinomedia.com/press-releases/resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026/)
-- [sportsbook | Dec 18, 2026• CDC Gaming Coalition of state attorneys general criticize CFTC for trying to regulate sports betting Ohio Attorney General Andy Wilson was joined by Oklahoma Attorney General Gentner Drummond and several other state attorneys general in criticizing the Commodity Futures Trading Commission (CFTC) for trying to regulate sports betting. Both Wilson and Drummond](https://cryptocasinomedia.com/press-releases/coalition-of-state-attorneys-general-criticize-cftc-for-trying-to-regulate-spo-2026/)
-Showing page 1 of 1247 (**24928**releases)
+Showing page 1 of 1247 (**24930**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
-sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
+sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom
 
-#### [Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
+#### [Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/)
 
 02
-sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
+sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom
 
-#### [Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
+#### [GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event](https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/)
 
 03
 sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
 
-#### [Majority of Congressional Aides Refuse Gambling on Sports Betting](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)
+#### [Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
 
 04
-sportsbook | Dec 22, 2026• CryptoCasinoMedia Newsroom
+sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
 
-#### [ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
+#### [Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
 
 05
-sportsbook | Dec 22, 2026• ZyCrypto
+sportsbook | Dec 23, 2026• CryptoCasinoMedia Newsroom
 
-#### [Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump](https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/)
+#### [Majority of Congressional Aides Refuse Gambling on Sports Betting](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)

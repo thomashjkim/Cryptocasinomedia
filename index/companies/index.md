@@ -1,111 +1,120 @@
-# Crypto Casino & iGaming Company Intelligence Hubs (2026)
+# Crypto Casino & iGaming Company Intelligence (73,320 Articles) — CryptoCasinoMedia
 
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/
-- **Corpus Size**: 73,320 indexed articles
-- **Tracked Entities**: 101
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/
-- **MCP Tool**: `get_company_intelligence`
+- **JSON Endpoint**: https://cryptocasinomedia.com/companies/data.json
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/index.md
+
+> First-party entity intelligence hubs tracking 101 major crypto casino, sportsbook, prediction market, payment rail, and iGaming companies across 73,320 indexed articles.
+
+FIRST-PARTY ENTITY INTELLIGENCE
+
+## Crypto Casino & iGaming Company Intelligence Hubs (2026)
+
+Aggregated mention velocity, vertical distribution, and chronological press release timelines for **101 tracked industry entities**across **73,320 indexed articles**.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/companies/data.csv) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/)
 
 | Company / Entity | Sector Role | Mentions | Share | Top Vertical | Feeds |
 | --- | --- | --- | --- | --- | --- |
-| [Bitcoin (BTC)](https://cryptocasinomedia.com/companies/bitcoin/) | Primary Crypto Casino Settlement Asset | 11,340 | 15.47% | payments | [JSON](https://cryptocasinomedia.com/companies/bitcoin/data.json) · [MD](https://cryptocasinomedia.com/companies/bitcoin/index.md) |
-| [Ethereum (ETH)](https://cryptocasinomedia.com/companies/ethereum/) | Smart Contract & Web3 Gaming Network | 3,256 | 4.44% | payments | [JSON](https://cryptocasinomedia.com/companies/ethereum/data.json) · [MD](https://cryptocasinomedia.com/companies/ethereum/index.md) |
-| [Ripple (XRP)](https://cryptocasinomedia.com/companies/ripple/) | Enterprise Blockchain & Payments | 2,795 | 3.81% | payments | [JSON](https://cryptocasinomedia.com/companies/ripple/data.json) · [MD](https://cryptocasinomedia.com/companies/ripple/index.md) |
-| [Binance](https://cryptocasinomedia.com/companies/binance/) | Global Crypto Exchange & Ecosystem | 1,633 | 2.23% | payments | [JSON](https://cryptocasinomedia.com/companies/binance/data.json) · [MD](https://cryptocasinomedia.com/companies/binance/index.md) |
-| [Kalshi](https://cryptocasinomedia.com/companies/kalshi/) | CFTC-Regulated Prediction Market | 1,134 | 1.55% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/kalshi/data.json) · [MD](https://cryptocasinomedia.com/companies/kalshi/index.md) |
-| [Cardano (ADA)](https://cryptocasinomedia.com/companies/cardano/) | Proof-of-Stake Blockchain Network | 1,094 | 1.49% | payments | [JSON](https://cryptocasinomedia.com/companies/cardano/data.json) · [MD](https://cryptocasinomedia.com/companies/cardano/index.md) |
-| [Solana (SOL)](https://cryptocasinomedia.com/companies/solana/) | High-Throughput Crypto Payment Network | 982 | 1.34% | payments | [JSON](https://cryptocasinomedia.com/companies/solana/data.json) · [MD](https://cryptocasinomedia.com/companies/solana/index.md) |
-| [Coinbase](https://cryptocasinomedia.com/companies/coinbase/) | Crypto Exchange & Payment Infrastructure | 879 | 1.2% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/coinbase/data.json) · [MD](https://cryptocasinomedia.com/companies/coinbase/index.md) |
-| [U.S. SEC](https://cryptocasinomedia.com/companies/sec/) | US Securities & Digital Asset Regulator | 776 | 1.06% | payments | [JSON](https://cryptocasinomedia.com/companies/sec/data.json) · [MD](https://cryptocasinomedia.com/companies/sec/index.md) |
-| [Polymarket](https://cryptocasinomedia.com/companies/polymarket/) | Crypto Prediction Market | 703 | 0.96% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/polymarket/data.json) · [MD](https://cryptocasinomedia.com/companies/polymarket/index.md) |
-| [Tether (USDT)](https://cryptocasinomedia.com/companies/tether/) | Stablecoin Issuer & Payment Rail | 622 | 0.85% | payments | [JSON](https://cryptocasinomedia.com/companies/tether/data.json) · [MD](https://cryptocasinomedia.com/companies/tether/index.md) |
-| [U.S. CFTC](https://cryptocasinomedia.com/companies/cftc/) | US Derivatives & Prediction Market Regulator | 549 | 0.75% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/cftc/data.json) · [MD](https://cryptocasinomedia.com/companies/cftc/index.md) |
-| [evoke (888 / William Hill)](https://cryptocasinomedia.com/companies/evoke-888/) | UK & International Betting Group | 540 | 0.74% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/evoke-888/data.json) · [MD](https://cryptocasinomedia.com/companies/evoke-888/index.md) |
-| [DraftKings](https://cryptocasinomedia.com/companies/draftkings/) | US Sportsbook & iGaming Operator | 502 | 0.68% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/draftkings/data.json) · [MD](https://cryptocasinomedia.com/companies/draftkings/index.md) |
-| [Dogecoin (DOGE)](https://cryptocasinomedia.com/companies/dogecoin/) | Meme & Retail Crypto Casino Settlement Asset | 452 | 0.62% | payments | [JSON](https://cryptocasinomedia.com/companies/dogecoin/data.json) · [MD](https://cryptocasinomedia.com/companies/dogecoin/index.md) |
-| [Circle (USDC)](https://cryptocasinomedia.com/companies/circle/) | Regulated Stablecoin & Payment Rail | 405 | 0.55% | payments | [JSON](https://cryptocasinomedia.com/companies/circle/data.json) · [MD](https://cryptocasinomedia.com/companies/circle/index.md) |
-| [Caesars Entertainment](https://cryptocasinomedia.com/companies/caesars-entertainment/) | US Casino & Sportsbook Operator | 405 | 0.55% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/caesars-entertainment/data.json) · [MD](https://cryptocasinomedia.com/companies/caesars-entertainment/index.md) |
-| [UK Gambling Commission (UKGC)](https://cryptocasinomedia.com/companies/ukgc/) | United Kingdom Gambling Regulatory Authority | 399 | 0.54% | regulation | [JSON](https://cryptocasinomedia.com/companies/ukgc/data.json) · [MD](https://cryptocasinomedia.com/companies/ukgc/index.md) |
-| [Sportradar](https://cryptocasinomedia.com/companies/sportradar/) | Sports Data & Betting Integrity Provider | 358 | 0.49% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/sportradar/data.json) · [MD](https://cryptocasinomedia.com/companies/sportradar/index.md) |
-| [Flutter Entertainment](https://cryptocasinomedia.com/companies/flutter-entertainment/) | Global iGaming & Sportsbook Group | 348 | 0.47% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/flutter-entertainment/data.json) · [MD](https://cryptocasinomedia.com/companies/flutter-entertainment/index.md) |
-| [FanDuel](https://cryptocasinomedia.com/companies/fanduel/) | US Sportsbook & iGaming Operator | 345 | 0.47% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/fanduel/data.json) · [MD](https://cryptocasinomedia.com/companies/fanduel/index.md) |
-| [MGM Resorts](https://cryptocasinomedia.com/companies/mgm-resorts/) | Global Casino & Hospitality Operator | 341 | 0.47% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/mgm-resorts/data.json) · [MD](https://cryptocasinomedia.com/companies/mgm-resorts/index.md) |
-| [Entain](https://cryptocasinomedia.com/companies/entain/) | Global Sports Betting & Gaming Group | 340 | 0.46% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/entain/data.json) · [MD](https://cryptocasinomedia.com/companies/entain/index.md) |
-| [Playtech](https://cryptocasinomedia.com/companies/playtech/) | Global iGaming Software Supplier | 306 | 0.42% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/playtech/data.json) · [MD](https://cryptocasinomedia.com/companies/playtech/index.md) |
-| [SOFTSWISS](https://cryptocasinomedia.com/companies/softswiss/) | Crypto Casino Platform & Aggregator | 289 | 0.39% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/softswiss/data.json) · [MD](https://cryptocasinomedia.com/companies/softswiss/index.md) |
-| [IGT](https://cryptocasinomedia.com/companies/igt/) | Global Gaming & Lottery Technology Supplier | 277 | 0.38% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/igt/data.json) · [MD](https://cryptocasinomedia.com/companies/igt/index.md) |
-| [Stake](https://cryptocasinomedia.com/companies/stake/) | Crypto Casino & Sportsbook | 264 | 0.36% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/stake/data.json) · [MD](https://cryptocasinomedia.com/companies/stake/index.md) |
-| [bet365](https://cryptocasinomedia.com/companies/bet365/) | Global Online Sportsbook & Casino Operator | 263 | 0.36% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/bet365/data.json) · [MD](https://cryptocasinomedia.com/companies/bet365/index.md) |
-| [EveryMatrix](https://cryptocasinomedia.com/companies/everymatrix/) | Modular iGaming B2B Platform Provider | 255 | 0.35% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/everymatrix/data.json) · [MD](https://cryptocasinomedia.com/companies/everymatrix/index.md) |
-| [TRON (TRX)](https://cryptocasinomedia.com/companies/tron/) | High-Volume USDT Stablecoin Settlement Network | 253 | 0.35% | payments | [JSON](https://cryptocasinomedia.com/companies/tron/data.json) · [MD](https://cryptocasinomedia.com/companies/tron/index.md) |
-| [BetMGM](https://cryptocasinomedia.com/companies/betmgm/) | US Sportsbook & Online Casino Operator | 251 | 0.34% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/betmgm/data.json) · [MD](https://cryptocasinomedia.com/companies/betmgm/index.md) |
-| [Betsson Group](https://cryptocasinomedia.com/companies/betsson/) | International Online Casino & Sportsbook | 239 | 0.33% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/betsson/data.json) · [MD](https://cryptocasinomedia.com/companies/betsson/index.md) |
-| [Kambi Group](https://cryptocasinomedia.com/companies/kambi/) | B2B Sportsbook Technology Provider | 233 | 0.32% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/kambi/data.json) · [MD](https://cryptocasinomedia.com/companies/kambi/index.md) |
-| [BetConstruct](https://cryptocasinomedia.com/companies/betconstruct/) | iGaming & Crypto Sportsbook Platform Provider | 224 | 0.31% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/betconstruct/data.json) · [MD](https://cryptocasinomedia.com/companies/betconstruct/index.md) |
-| [Robinhood](https://cryptocasinomedia.com/companies/robinhood/) | Retail Brokerage, Crypto & Event Contracts | 220 | 0.3% | payments | [JSON](https://cryptocasinomedia.com/companies/robinhood/data.json) · [MD](https://cryptocasinomedia.com/companies/robinhood/index.md) |
-| [Chainlink (LINK)](https://cryptocasinomedia.com/companies/chainlink/) | Decentralized Oracle & Verifiable Randomness (VRF) | 215 | 0.29% | payments | [JSON](https://cryptocasinomedia.com/companies/chainlink/data.json) · [MD](https://cryptocasinomedia.com/companies/chainlink/index.md) |
-| [Super Group (Betway)](https://cryptocasinomedia.com/companies/super-group/) | Global Online Sportsbook & Casino Holding (SGHC) | 207 | 0.28% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/super-group/data.json) · [MD](https://cryptocasinomedia.com/companies/super-group/index.md) |
-| [Aristocrat Leisure](https://cryptocasinomedia.com/companies/aristocrat/) | Global Slot, Casino & iGaming Supplier | 207 | 0.28% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/aristocrat/data.json) · [MD](https://cryptocasinomedia.com/companies/aristocrat/index.md) |
-| [Evolution](https://cryptocasinomedia.com/companies/evolution/) | Live Casino & iGaming B2B Supplier | 206 | 0.28% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/evolution/data.json) · [MD](https://cryptocasinomedia.com/companies/evolution/index.md) |
-| [Pragmatic Play](https://cryptocasinomedia.com/companies/pragmatic-play/) | iGaming Slots & Live Casino Supplier | 200 | 0.27% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/pragmatic-play/data.json) · [MD](https://cryptocasinomedia.com/companies/pragmatic-play/index.md) |
-| [Kindred Group (Unibet)](https://cryptocasinomedia.com/companies/kindred-group/) | European Online Gambling Operator | 198 | 0.27% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/kindred-group/data.json) · [MD](https://cryptocasinomedia.com/companies/kindred-group/index.md) |
-| [Play'n GO](https://cryptocasinomedia.com/companies/playn-go/) | Global Regulated Online Casino Slot Supplier | 192 | 0.26% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/playn-go/data.json) · [MD](https://cryptocasinomedia.com/companies/playn-go/index.md) |
-| [NOVOMATIC](https://cryptocasinomedia.com/companies/novomatic/) | European Gaming Technology & Casino Group | 187 | 0.26% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/novomatic/data.json) · [MD](https://cryptocasinomedia.com/companies/novomatic/index.md) |
-| [Wynn Resorts](https://cryptocasinomedia.com/companies/wynn-resorts/) | Luxury Casino & Integrated Resort Operator | 178 | 0.24% | regulation | [JSON](https://cryptocasinomedia.com/companies/wynn-resorts/data.json) · [MD](https://cryptocasinomedia.com/companies/wynn-resorts/index.md) |
-| [Polygon (POL)](https://cryptocasinomedia.com/companies/polygon/) | Ethereum Layer-2 Scaling & Prediction Market Rail | 173 | 0.24% | payments | [JSON](https://cryptocasinomedia.com/companies/polygon/data.json) · [MD](https://cryptocasinomedia.com/companies/polygon/index.md) |
-| [Kraken](https://cryptocasinomedia.com/companies/kraken/) | Regulated Crypto Exchange & Payment Partner | 157 | 0.21% | payments | [JSON](https://cryptocasinomedia.com/companies/kraken/data.json) · [MD](https://cryptocasinomedia.com/companies/kraken/index.md) |
-| [Light & Wonder](https://cryptocasinomedia.com/companies/light-and-wonder/) | Cross-Platform Gaming & iGaming Supplier | 156 | 0.21% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/light-and-wonder/data.json) · [MD](https://cryptocasinomedia.com/companies/light-and-wonder/index.md) |
-| [Litecoin (LTC)](https://cryptocasinomedia.com/companies/litecoin/) | Fast Low-Fee Crypto Casino Payment Rail | 156 | 0.21% | payments | [JSON](https://cryptocasinomedia.com/companies/litecoin/data.json) · [MD](https://cryptocasinomedia.com/companies/litecoin/index.md) |
-| [Genius Sports](https://cryptocasinomedia.com/companies/genius-sports/) | Official Sports Data & Betting Technology | 145 | 0.2% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/genius-sports/data.json) · [MD](https://cryptocasinomedia.com/companies/genius-sports/index.md) |
-| [Crypto.com](https://cryptocasinomedia.com/companies/crypto-com/) | Crypto Exchange, Payments & Sports Event Markets | 137 | 0.19% | payments | [JSON](https://cryptocasinomedia.com/companies/crypto-com/data.json) · [MD](https://cryptocasinomedia.com/companies/crypto-com/index.md) |
-| [Churchill Downs](https://cryptocasinomedia.com/companies/churchill-downs/) | US Racing, Casino & Historical Gaming Operator | 130 | 0.18% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/churchill-downs/data.json) · [MD](https://cryptocasinomedia.com/companies/churchill-downs/index.md) |
-| [Bybit](https://cryptocasinomedia.com/companies/bybit/) | Global Crypto Derivatives & Spot Exchange | 125 | 0.17% | payments | [JSON](https://cryptocasinomedia.com/companies/bybit/data.json) · [MD](https://cryptocasinomedia.com/companies/bybit/index.md) |
-| [Yggdrasil Gaming](https://cryptocasinomedia.com/companies/yggdrasil/) | iGaming Slot Studio & Publishing Network | 122 | 0.17% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/yggdrasil/data.json) · [MD](https://cryptocasinomedia.com/companies/yggdrasil/index.md) |
-| [Malta Gaming Authority (MGA)](https://cryptocasinomedia.com/companies/mga/) | European iGaming Licensing & Regulatory Body | 122 | 0.17% | regulation | [JSON](https://cryptocasinomedia.com/companies/mga/data.json) · [MD](https://cryptocasinomedia.com/companies/mga/index.md) |
-| [PENN Entertainment](https://cryptocasinomedia.com/companies/penn-entertainment/) | US Sportsbook & Casino Operator | 119 | 0.16% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/penn-entertainment/data.json) · [MD](https://cryptocasinomedia.com/companies/penn-entertainment/index.md) |
-| [Codere Online](https://cryptocasinomedia.com/companies/codere-online/) | Spain & LatAm Regulated iGaming Operator | 117 | 0.16% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/codere-online/data.json) · [MD](https://cryptocasinomedia.com/companies/codere-online/index.md) |
-| [Relax Gaming](https://cryptocasinomedia.com/companies/relax-gaming/) | iGaming Aggregator & Slot Studio | 112 | 0.15% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/relax-gaming/data.json) · [MD](https://cryptocasinomedia.com/companies/relax-gaming/index.md) |
-| [Las Vegas Sands](https://cryptocasinomedia.com/companies/las-vegas-sands/) | Global Integrated Resort & Casino Operator | 107 | 0.15% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/las-vegas-sands/data.json) · [MD](https://cryptocasinomedia.com/companies/las-vegas-sands/index.md) |
-| [BGaming](https://cryptocasinomedia.com/companies/bgaming/) | Crypto-Friendly Provably Fair Game Studio | 107 | 0.15% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/bgaming/data.json) · [MD](https://cryptocasinomedia.com/companies/bgaming/index.md) |
-| [NetEnt](https://cryptocasinomedia.com/companies/netent/) | Online Casino Slot & Table Game Studio | 102 | 0.14% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/netent/data.json) · [MD](https://cryptocasinomedia.com/companies/netent/index.md) |
-| [TON / Telegram](https://cryptocasinomedia.com/companies/ton-telegram/) | Telegram Mini-App Casino & TON Blockchain Ecosystem | 101 | 0.14% | payments | [JSON](https://cryptocasinomedia.com/companies/ton-telegram/data.json) · [MD](https://cryptocasinomedia.com/companies/ton-telegram/index.md) |
-| [FDJ UNITED](https://cryptocasinomedia.com/companies/fdj-united/) | European Lottery & Online Gaming Group | 100 | 0.14% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/fdj-united/data.json) · [MD](https://cryptocasinomedia.com/companies/fdj-united/index.md) |
-| [Digitain](https://cryptocasinomedia.com/companies/digitain/) | Sportsbook & iGaming Platform Supplier | 93 | 0.13% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/digitain/data.json) · [MD](https://cryptocasinomedia.com/companies/digitain/index.md) |
-| [Better Collective](https://cryptocasinomedia.com/companies/better-collective/) | Global Digital Sports Media & Betting Affiliate | 85 | 0.12% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/better-collective/data.json) · [MD](https://cryptocasinomedia.com/companies/better-collective/index.md) |
-| [Boyd Gaming](https://cryptocasinomedia.com/companies/boyd-gaming/) | US Regional Casino & Online Gaming Operator | 81 | 0.11% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/boyd-gaming/data.json) · [MD](https://cryptocasinomedia.com/companies/boyd-gaming/index.md) |
-| [Kaizen Gaming (Betano)](https://cryptocasinomedia.com/companies/betano-kaizen/) | Global Sportsbook & Online Casino Operator | 81 | 0.11% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/betano-kaizen/data.json) · [MD](https://cryptocasinomedia.com/companies/betano-kaizen/index.md) |
-| [VGW (Chumba / Luckyland)](https://cryptocasinomedia.com/companies/vgw-holdings/) | US Social & Sweepstakes Casino Operator | 77 | 0.11% | sweepstakes | [JSON](https://cryptocasinomedia.com/companies/vgw-holdings/data.json) · [MD](https://cryptocasinomedia.com/companies/vgw-holdings/index.md) |
-| [Bragg Gaming](https://cryptocasinomedia.com/companies/bragg-gaming/) | iGaming Content, PAM & Turnkey Provider | 76 | 0.1% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/bragg-gaming/data.json) · [MD](https://cryptocasinomedia.com/companies/bragg-gaming/index.md) |
-| [Catena Media](https://cryptocasinomedia.com/companies/catena-media/) | Online Sports Betting & Casino Affiliate | 70 | 0.1% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/catena-media/data.json) · [MD](https://cryptocasinomedia.com/companies/catena-media/index.md) |
-| [Mohegan Gaming](https://cryptocasinomedia.com/companies/mohegan/) | Tribal & International Casino Operator | 69 | 0.09% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/mohegan/data.json) · [MD](https://cryptocasinomedia.com/companies/mohegan/index.md) |
-| [BC.Game](https://cryptocasinomedia.com/companies/bc-game/) | Crypto Casino & Web3 Sportsbook | 68 | 0.09% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/bc-game/data.json) · [MD](https://cryptocasinomedia.com/companies/bc-game/index.md) |
-| [CIRSA](https://cryptocasinomedia.com/companies/cirsa/) | Spain, Italy & LatAm Gaming Operator | 66 | 0.09% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/cirsa/data.json) · [MD](https://cryptocasinomedia.com/companies/cirsa/index.md) |
-| [Hard Rock Bet](https://cryptocasinomedia.com/companies/hard-rock-bet/) | US Sportsbook, Casino & Hospitality Brand | 64 | 0.09% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/hard-rock-bet/data.json) · [MD](https://cryptocasinomedia.com/companies/hard-rock-bet/index.md) |
-| [Red Rock Resorts](https://cryptocasinomedia.com/companies/red-rock-resorts/) | Las Vegas Locals Casino Operator (Station Casinos) | 64 | 0.09% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/red-rock-resorts/data.json) · [MD](https://cryptocasinomedia.com/companies/red-rock-resorts/index.md) |
-| [OKX](https://cryptocasinomedia.com/companies/okx/) | Global Crypto Exchange & Web3 Wallet | 61 | 0.08% | payments | [JSON](https://cryptocasinomedia.com/companies/okx/data.json) · [MD](https://cryptocasinomedia.com/companies/okx/index.md) |
-| [Rush Street Interactive](https://cryptocasinomedia.com/companies/rush-street-interactive/) | US & LatAm Online Casino Operator (BetRivers) | 60 | 0.08% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/rush-street-interactive/data.json) · [MD](https://cryptocasinomedia.com/companies/rush-street-interactive/index.md) |
-| [Endorphina](https://cryptocasinomedia.com/companies/endorphina/) | Online Slot Software Provider | 56 | 0.08% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/endorphina/data.json) · [MD](https://cryptocasinomedia.com/companies/endorphina/index.md) |
-| [Curaçao Gaming Control Board](https://cryptocasinomedia.com/companies/curacao-gcb/) | International Crypto Casino Licensing Authority | 52 | 0.07% | regulation | [JSON](https://cryptocasinomedia.com/companies/curacao-gcb/data.json) · [MD](https://cryptocasinomedia.com/companies/curacao-gcb/index.md) |
-| [Wazdan](https://cryptocasinomedia.com/companies/wazdan/) | iGaming Slot & Engagement Mechanics Provider | 51 | 0.07% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/wazdan/data.json) · [MD](https://cryptocasinomedia.com/companies/wazdan/index.md) |
-| [Fanatics Betting & Gaming](https://cryptocasinomedia.com/companies/fanatics-betting/) | US Sportsbook & iGaming Operator | 44 | 0.06% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/fanatics-betting/data.json) · [MD](https://cryptocasinomedia.com/companies/fanatics-betting/index.md) |
-| [PrizePicks](https://cryptocasinomedia.com/companies/prizepicks/) | Daily Fantasy Sports & Pick'em Operator | 41 | 0.06% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/prizepicks/data.json) · [MD](https://cryptocasinomedia.com/companies/prizepicks/index.md) |
-| [Melco Resorts](https://cryptocasinomedia.com/companies/melco-resorts/) | Macau & Global Integrated Casino Resort Group | 37 | 0.05% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/melco-resorts/data.json) · [MD](https://cryptocasinomedia.com/companies/melco-resorts/index.md) |
-| [Swintt](https://cryptocasinomedia.com/companies/swintt/) | iGaming Slot Content Supplier | 36 | 0.05% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/swintt/data.json) · [MD](https://cryptocasinomedia.com/companies/swintt/index.md) |
-| [Gambling.com Group](https://cryptocasinomedia.com/companies/gambling-com-group/) | iGaming Performance Marketing & Media Group | 36 | 0.05% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/gambling-com-group/data.json) · [MD](https://cryptocasinomedia.com/companies/gambling-com-group/index.md) |
-| [Push Gaming](https://cryptocasinomedia.com/companies/push-gaming/) | Mobile-First iGaming Slot Developer | 33 | 0.05% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/push-gaming/data.json) · [MD](https://cryptocasinomedia.com/companies/push-gaming/index.md) |
-| [SPRIBE](https://cryptocasinomedia.com/companies/spribe/) | Crash Games & Aviator Studio | 28 | 0.04% | regulation | [JSON](https://cryptocasinomedia.com/companies/spribe/data.json) · [MD](https://cryptocasinomedia.com/companies/spribe/index.md) |
-| [Hacksaw Gaming](https://cryptocasinomedia.com/companies/hacksaw-gaming/) | High-Volatility Slot & Instant Win Studio | 25 | 0.03% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/hacksaw-gaming/data.json) · [MD](https://cryptocasinomedia.com/companies/hacksaw-gaming/index.md) |
-| [Games Global](https://cryptocasinomedia.com/companies/games-global/) | Online Casino Content & Progressive Jackpot Supplier | 21 | 0.03% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/games-global/data.json) · [MD](https://cryptocasinomedia.com/companies/games-global/index.md) |
-| [Galaxy Entertainment](https://cryptocasinomedia.com/companies/galaxy-entertainment/) | Macau Casino & Hospitality Group | 20 | 0.03% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/galaxy-entertainment/data.json) · [MD](https://cryptocasinomedia.com/companies/galaxy-entertainment/index.md) |
-| [Betsoft Gaming](https://cryptocasinomedia.com/companies/betsoft/) | 3D Online Casino Slot Supplier | 16 | 0.02% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/betsoft/data.json) · [MD](https://cryptocasinomedia.com/companies/betsoft/index.md) |
-| [Nolimit City](https://cryptocasinomedia.com/companies/nolimit-city/) | High-Volatility Online Slot Studio | 16 | 0.02% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/nolimit-city/data.json) · [MD](https://cryptocasinomedia.com/companies/nolimit-city/index.md) |
-| [Ezugi](https://cryptocasinomedia.com/companies/ezugi/) | Live Dealer Casino Software Provider | 16 | 0.02% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/ezugi/data.json) · [MD](https://cryptocasinomedia.com/companies/ezugi/index.md) |
-| [High 5 Games / Casino](https://cryptocasinomedia.com/companies/high-5-casino/) | Social Casino & Slot Content Provider | 14 | 0.02% | sweepstakes | [JSON](https://cryptocasinomedia.com/companies/high-5-casino/data.json) · [MD](https://cryptocasinomedia.com/companies/high-5-casino/index.md) |
-| [Sportingtech](https://cryptocasinomedia.com/companies/sportingtech/) | Turnkey iGaming & LatAm Platform Supplier | 13 | 0.02% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/sportingtech/data.json) · [MD](https://cryptocasinomedia.com/companies/sportingtech/index.md) |
-| [Underdog](https://cryptocasinomedia.com/companies/underdog-fantasy/) | US Fantasy Sports & Sportsbook Operator | 11 | 0.02% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/underdog-fantasy/data.json) · [MD](https://cryptocasinomedia.com/companies/underdog-fantasy/index.md) |
-| [Roobet](https://cryptocasinomedia.com/companies/roobet/) | Crypto Casino & Entertainment Platform | 11 | 0.02% | payments | [JSON](https://cryptocasinomedia.com/companies/roobet/data.json) · [MD](https://cryptocasinomedia.com/companies/roobet/index.md) |
-| [Rollbit](https://cryptocasinomedia.com/companies/rollbit/) | Crypto Casino & Futures Platform | 7 | 0.01% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/rollbit/data.json) · [MD](https://cryptocasinomedia.com/companies/rollbit/index.md) |
-| [Cloudbet](https://cryptocasinomedia.com/companies/cloudbet/) | Bitcoin & Crypto Sportsbook Operator | 5 | 0.01% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/cloudbet/data.json) · [MD](https://cryptocasinomedia.com/companies/cloudbet/index.md) |
-| [McLuck / B2Services](https://cryptocasinomedia.com/companies/b2services-mcluck/) | US Sweepstakes Casino Operator | 5 | 0.01% | sweepstakes | [JSON](https://cryptocasinomedia.com/companies/b2services-mcluck/data.json) · [MD](https://cryptocasinomedia.com/companies/b2services-mcluck/index.md) |
-| [Bally's Corporation](https://cryptocasinomedia.com/companies/ballys-corporation/) | Omnichannel Casino & Interactive Gaming Operator | 1 | 0.0% | payments | [JSON](https://cryptocasinomedia.com/companies/ballys-corporation/data.json) · [MD](https://cryptocasinomedia.com/companies/ballys-corporation/index.md) |
-| [BitStarz](https://cryptocasinomedia.com/companies/bitstarz/) | Multi-Currency Crypto Online Casino | 1 | 0.0% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/bitstarz/data.json) · [MD](https://cryptocasinomedia.com/companies/bitstarz/index.md) |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 11,340 | 15.47% | payments | .json · .md |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 3,256 | 4.44% | payments | .json · .md |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 2,795 | 3.81% | payments | .json · .md |
+| Binance | Global Crypto Exchange & Ecosystem | 1,633 | 2.23% | payments | .json · .md |
+| Kalshi | CFTC-Regulated Prediction Market | 1,134 | 1.55% | sportsbook | .json · .md |
+| Cardano (ADA) | Proof-of-Stake Blockchain Network | 1,094 | 1.49% | payments | .json · .md |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 982 | 1.34% | payments | .json · .md |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 879 | 1.2% | sportsbook | .json · .md |
+| U.S. SEC | US Securities & Digital Asset Regulator | 776 | 1.06% | payments | .json · .md |
+| Polymarket | Crypto Prediction Market | 703 | 0.96% | sportsbook | .json · .md |
+| Tether (USDT) | Stablecoin Issuer & Payment Rail | 622 | 0.85% | payments | .json · .md |
+| U.S. CFTC | US Derivatives & Prediction Market Regulator | 549 | 0.75% | sportsbook | .json · .md |
+| evoke (888 / William Hill) | UK & International Betting Group | 540 | 0.74% | sportsbook | .json · .md |
+| DraftKings | US Sportsbook & iGaming Operator | 502 | 0.68% | sportsbook | .json · .md |
+| Dogecoin (DOGE) | Meme & Retail Crypto Casino Settlement Asset | 452 | 0.62% | payments | .json · .md |
+| Circle (USDC) | Regulated Stablecoin & Payment Rail | 405 | 0.55% | payments | .json · .md |
+| Caesars Entertainment | US Casino & Sportsbook Operator | 405 | 0.55% | sportsbook | .json · .md |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 399 | 0.54% | regulation | .json · .md |
+| Sportradar | Sports Data & Betting Integrity Provider | 358 | 0.49% | sportsbook | .json · .md |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 348 | 0.47% | sportsbook | .json · .md |
+| FanDuel | US Sportsbook & iGaming Operator | 345 | 0.47% | sportsbook | .json · .md |
+| MGM Resorts | Global Casino & Hospitality Operator | 341 | 0.47% | sportsbook | .json · .md |
+| Entain | Global Sports Betting & Gaming Group | 340 | 0.46% | sportsbook | .json · .md |
+| Playtech | Global iGaming Software Supplier | 306 | 0.42% | sportsbook | .json · .md |
+| SOFTSWISS | Crypto Casino Platform & Aggregator | 289 | 0.39% | sportsbook | .json · .md |
+| IGT | Global Gaming & Lottery Technology Supplier | 277 | 0.38% | crypto-casinos | .json · .md |
+| Stake | Crypto Casino & Sportsbook | 264 | 0.36% | sportsbook | .json · .md |
+| bet365 | Global Online Sportsbook & Casino Operator | 263 | 0.36% | sportsbook | .json · .md |
+| EveryMatrix | Modular iGaming B2B Platform Provider | 255 | 0.35% | sportsbook | .json · .md |
+| TRON (TRX) | High-Volume USDT Stablecoin Settlement Network | 253 | 0.35% | payments | .json · .md |
+| BetMGM | US Sportsbook & Online Casino Operator | 251 | 0.34% | sportsbook | .json · .md |
+| Betsson Group | International Online Casino & Sportsbook | 239 | 0.33% | sportsbook | .json · .md |
+| Kambi Group | B2B Sportsbook Technology Provider | 233 | 0.32% | sportsbook | .json · .md |
+| BetConstruct | iGaming & Crypto Sportsbook Platform Provider | 224 | 0.31% | sportsbook | .json · .md |
+| Robinhood | Retail Brokerage, Crypto & Event Contracts | 220 | 0.3% | payments | .json · .md |
+| Chainlink (LINK) | Decentralized Oracle & Verifiable Randomness (VRF) | 215 | 0.29% | payments | .json · .md |
+| Super Group (Betway) | Global Online Sportsbook & Casino Holding (SGHC) | 207 | 0.28% | sportsbook | .json · .md |
+| Aristocrat Leisure | Global Slot, Casino & iGaming Supplier | 207 | 0.28% | crypto-casinos | .json · .md |
+| Evolution | Live Casino & iGaming B2B Supplier | 206 | 0.28% | crypto-casinos | .json · .md |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 200 | 0.27% | crypto-casinos | .json · .md |
+| Kindred Group (Unibet) | European Online Gambling Operator | 198 | 0.27% | sportsbook | .json · .md |
+| Play'n GO | Global Regulated Online Casino Slot Supplier | 192 | 0.26% | crypto-casinos | .json · .md |
+| NOVOMATIC | European Gaming Technology & Casino Group | 187 | 0.26% | crypto-casinos | .json · .md |
+| Wynn Resorts | Luxury Casino & Integrated Resort Operator | 178 | 0.24% | regulation | .json · .md |
+| Polygon (POL) | Ethereum Layer-2 Scaling & Prediction Market Rail | 173 | 0.24% | payments | .json · .md |
+| Kraken | Regulated Crypto Exchange & Payment Partner | 157 | 0.21% | payments | .json · .md |
+| Light & Wonder | Cross-Platform Gaming & iGaming Supplier | 156 | 0.21% | crypto-casinos | .json · .md |
+| Litecoin (LTC) | Fast Low-Fee Crypto Casino Payment Rail | 156 | 0.21% | payments | .json · .md |
+| Genius Sports | Official Sports Data & Betting Technology | 145 | 0.2% | sportsbook | .json · .md |
+| Crypto.com | Crypto Exchange, Payments & Sports Event Markets | 137 | 0.19% | payments | .json · .md |
+| Churchill Downs | US Racing, Casino & Historical Gaming Operator | 130 | 0.18% | sportsbook | .json · .md |
+| Bybit | Global Crypto Derivatives & Spot Exchange | 125 | 0.17% | payments | .json · .md |
+| Yggdrasil Gaming | iGaming Slot Studio & Publishing Network | 122 | 0.17% | crypto-casinos | .json · .md |
+| Malta Gaming Authority (MGA) | European iGaming Licensing & Regulatory Body | 122 | 0.17% | regulation | .json · .md |
+| PENN Entertainment | US Sportsbook & Casino Operator | 119 | 0.16% | sportsbook | .json · .md |
+| Codere Online | Spain & LatAm Regulated iGaming Operator | 117 | 0.16% | crypto-casinos | .json · .md |
+| Relax Gaming | iGaming Aggregator & Slot Studio | 112 | 0.15% | crypto-casinos | .json · .md |
+| Las Vegas Sands | Global Integrated Resort & Casino Operator | 107 | 0.15% | crypto-casinos | .json · .md |
+| BGaming | Crypto-Friendly Provably Fair Game Studio | 107 | 0.15% | crypto-casinos | .json · .md |
+| NetEnt | Online Casino Slot & Table Game Studio | 102 | 0.14% | crypto-casinos | .json · .md |
+| TON / Telegram | Telegram Mini-App Casino & TON Blockchain Ecosystem | 101 | 0.14% | payments | .json · .md |
+| FDJ UNITED | European Lottery & Online Gaming Group | 100 | 0.14% | sportsbook | .json · .md |
+| Digitain | Sportsbook & iGaming Platform Supplier | 93 | 0.13% | sportsbook | .json · .md |
+| Better Collective | Global Digital Sports Media & Betting Affiliate | 85 | 0.12% | sportsbook | .json · .md |
+| Boyd Gaming | US Regional Casino & Online Gaming Operator | 81 | 0.11% | crypto-casinos | .json · .md |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 81 | 0.11% | sportsbook | .json · .md |
+| VGW (Chumba / Luckyland) | US Social & Sweepstakes Casino Operator | 77 | 0.11% | sweepstakes | .json · .md |
+| Bragg Gaming | iGaming Content, PAM & Turnkey Provider | 76 | 0.1% | crypto-casinos | .json · .md |
+| Catena Media | Online Sports Betting & Casino Affiliate | 70 | 0.1% | crypto-casinos | .json · .md |
+| Mohegan Gaming | Tribal & International Casino Operator | 69 | 0.09% | crypto-casinos | .json · .md |
+| BC.Game | Crypto Casino & Web3 Sportsbook | 68 | 0.09% | sportsbook | .json · .md |
+| CIRSA | Spain, Italy & LatAm Gaming Operator | 66 | 0.09% | sportsbook | .json · .md |
+| Hard Rock Bet | US Sportsbook, Casino & Hospitality Brand | 64 | 0.09% | sportsbook | .json · .md |
+| Red Rock Resorts | Las Vegas Locals Casino Operator (Station Casinos) | 64 | 0.09% | crypto-casinos | .json · .md |
+| OKX | Global Crypto Exchange & Web3 Wallet | 61 | 0.08% | payments | .json · .md |
+| Rush Street Interactive | US & LatAm Online Casino Operator (BetRivers) | 60 | 0.08% | sportsbook | .json · .md |
+| Endorphina | Online Slot Software Provider | 56 | 0.08% | crypto-casinos | .json · .md |
+| Curaçao Gaming Control Board | International Crypto Casino Licensing Authority | 52 | 0.07% | regulation | .json · .md |
+| Wazdan | iGaming Slot & Engagement Mechanics Provider | 51 | 0.07% | crypto-casinos | .json · .md |
+| Fanatics Betting & Gaming | US Sportsbook & iGaming Operator | 44 | 0.06% | sportsbook | .json · .md |
+| PrizePicks | Daily Fantasy Sports & Pick'em Operator | 41 | 0.06% | sportsbook | .json · .md |
+| Melco Resorts | Macau & Global Integrated Casino Resort Group | 37 | 0.05% | crypto-casinos | .json · .md |
+| Swintt | iGaming Slot Content Supplier | 36 | 0.05% | crypto-casinos | .json · .md |
+| Gambling.com Group | iGaming Performance Marketing & Media Group | 36 | 0.05% | crypto-casinos | .json · .md |
+| Push Gaming | Mobile-First iGaming Slot Developer | 33 | 0.05% | crypto-casinos | .json · .md |
+| SPRIBE | Crash Games & Aviator Studio | 28 | 0.04% | regulation | .json · .md |
+| Hacksaw Gaming | High-Volatility Slot & Instant Win Studio | 25 | 0.03% | crypto-casinos | .json · .md |
+| Games Global | Online Casino Content & Progressive Jackpot Supplier | 21 | 0.03% | crypto-casinos | .json · .md |
+| Galaxy Entertainment | Macau Casino & Hospitality Group | 20 | 0.03% | crypto-casinos | .json · .md |
+| Betsoft Gaming | 3D Online Casino Slot Supplier | 16 | 0.02% | crypto-casinos | .json · .md |
+| Nolimit City | High-Volatility Online Slot Studio | 16 | 0.02% | crypto-casinos | .json · .md |
+| Ezugi | Live Dealer Casino Software Provider | 16 | 0.02% | crypto-casinos | .json · .md |
+| High 5 Games / Casino | Social Casino & Slot Content Provider | 14 | 0.02% | sweepstakes | .json · .md |
+| Sportingtech | Turnkey iGaming & LatAm Platform Supplier | 13 | 0.02% | sportsbook | .json · .md |
+| Underdog | US Fantasy Sports & Sportsbook Operator | 11 | 0.02% | sportsbook | .json · .md |
+| Roobet | Crypto Casino & Entertainment Platform | 11 | 0.02% | payments | .json · .md |
+| Rollbit | Crypto Casino & Futures Platform | 7 | 0.01% | crypto-casinos | .json · .md |
+| Cloudbet | Bitcoin & Crypto Sportsbook Operator | 5 | 0.01% | sportsbook | .json · .md |
+| McLuck / B2Services | US Sweepstakes Casino Operator | 5 | 0.01% | sweepstakes | .json · .md |
+| Bally's Corporation | Omnichannel Casino & Interactive Gaming Operator | 1 | 0.0% | payments | .json · .md |
+| BitStarz | Multi-Currency Crypto Online Casino | 1 | 0.0% | crypto-casinos | .json · .md |

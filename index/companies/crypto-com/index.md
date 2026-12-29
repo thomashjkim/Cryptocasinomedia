@@ -1,30 +1,42 @@
-# Crypto.com — Industry Coverage & Market Intelligence (2026)
+# Crypto.com News & Market Intelligence (137 Articles) — CryptoCasinoMedia
 
-- **Entity**: Crypto.com (Crypto Exchange, Payments & Sports Event Markets)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/crypto-com/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/crypto-com/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/crypto-com/
-- **Indexed Coverage**: 137 articles (0.19% of 73,320-article corpus, 2020-06-17 to 2026-12-11)
-- **Primary Vertical**: payments
-- **Official / Wikidata**: https://crypto.com, https://www.wikidata.org/wiki/Q65079430
-- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/crypto-com/index.md
 
-## Executive Company Profile & Coverage Analysis
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Crypto.com (137 indexed articles across 73,320 CryptoCasinoMedia releases).
+
+ENTITY INTELLIGENCE HUB · CRYPTO EXCHANGE, PAYMENTS & SPORTS EVENT MARKETS
+
+## Crypto.com — Industry Coverage & Market Intelligence
+
+Executive Company Profile & Coverage Analysis
+
 Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Sports Event Markets. Across 73,320 indexed B2B articles (2020-06-17 to 2026-12-11), Crypto.com appears in 137 unique releases (0.19% corpus coverage share), concentrated primarily in payments (71), sportsbook (65), sweepstakes (1) and most frequently reported by CryptoPotato, CryptoSlate, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -28.6% coverage volume.
 
-## Direct Answers (AEO Summary)
-- **How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 137 unique news articles and press releases mentioning Crypto.com across its 73,320-article corpus (0.19% share), spanning 2020-06-17 through 2026-12-11.
-- **Which iGaming and crypto verticals are most associated with Crypto.com?** Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in payments (71), sportsbook (65), sweepstakes (1).
-- **What is the latest indexed announcement involving Crypto.com?** The most recent indexed release (2026-12-11) is "NCLGS urges U.S. Supreme Court review of Crypto.com’s case against Nevada", available in HTML, structured data.json, and index.md formats.
+Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-## Coverage by Vertical
+[JSON (data.json)](https://cryptocasinomedia.com/companies/crypto-com/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/crypto-com/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/crypto-com/)
+137
+Indexed Mentions
+0.19%
+Corpus Share (73,320)
+payments
+Primary Vertical
+2026-12-11
+Latest Coverage
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | payments | 71 | 51.8% |
 | sportsbook | 65 | 47.4% |
 | sweepstakes | 1 | 0.7% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 15 |
@@ -36,24 +48,99 @@ Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Spor
 | 2025-Q2 | 5 |
 | 2024-Q4 | 1 |
 
-## Latest Indexed Releases (Top 20 of 137)
-- [NCLGS urges U.S. Supreme Court review of Crypto.com’s case against Nevada](https://cryptocasinomedia.com/press-releases/nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026/) (2026-12-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026/index.md)
-- [Underdog, OG.com sue California to head off prediction markets crackdown](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/) (2026-12-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/index.md)
-- [Nevada gaming regulators ask U.S. Supreme Court to grant review in Crypto.com case](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/) (2026-12-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/index.md)
-- [Connecticut state attorney general urges Yale to exit any gambling site investments](https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/) (2026-12-04 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/index.md)
-- [State attorney general urges Yale to exit any gambling site investments](https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/) (2026-12-04 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/index.md)
-- [SignalMarkets Announces Signal Summit 2026: Watch Election Night Move Markets](https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/index.md)
-- [NCAI seeks tribal support for Supreme Court brief in Crypto.com dispute](https://cryptocasinomedia.com/press-releases/ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026/) (2026-11-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026/index.md)
-- [The Gambling Wire: Missouri Prediction Market Fight Escalates With Robinhood, Polymarket Suits](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/) (2026-11-10 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/index.md)
-- [Is Trump Media selling Bitcoin? 4,259 BTC moved to Crypto.com](https://cryptocasinomedia.com/press-releases/is-trump-media-selling-bitcoin-4259-btc-moved-to-cryptocom-2026/) (2026-11-05 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/is-trump-media-selling-bitcoin-4259-btc-moved-to-cryptocom-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/is-trump-media-selling-bitcoin-4259-btc-moved-to-cryptocom-2026/index.md)
-- [Crypto.com to shut Hong Kong consumer app as exchange licence remains pending](https://cryptocasinomedia.com/press-releases/cryptocom-to-shut-hong-kong-consumer-app-as-exchange-licence-remains-pending-2026/) (2026-11-03 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cryptocom-to-shut-hong-kong-consumer-app-as-exchange-licence-remains-pending-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cryptocom-to-shut-hong-kong-consumer-app-as-exchange-licence-remains-pending-2026/index.md)
-- [Crypto.com’s OG.com launches digital pack-ripping](https://cryptocasinomedia.com/press-releases/cryptocoms-ogcom-launches-digital-pack-ripping-2026/) (2026-11-02 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cryptocoms-ogcom-launches-digital-pack-ripping-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cryptocoms-ogcom-launches-digital-pack-ripping-2026/index.md)
-- [The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/) (2026-10-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/index.md)
-- [Crypto.com names Mohammed Mortajine as chief compliance officer](https://cryptocasinomedia.com/press-releases/cryptocom-names-mohammed-mortajine-as-chief-compliance-officer-2026/) (2026-10-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cryptocom-names-mohammed-mortajine-as-chief-compliance-officer-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cryptocom-names-mohammed-mortajine-as-chief-compliance-officer-2026/index.md)
-- [Crypto.com and Novig sue Missouri over sports event contracts](https://cryptocasinomedia.com/press-releases/cryptocom-and-novig-sue-missouri-over-sports-event-contracts-2026/) (2026-10-19 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/cryptocom-and-novig-sue-missouri-over-sports-event-contracts-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cryptocom-and-novig-sue-missouri-over-sports-event-contracts-2026/index.md)
-- [The Gambling Wire: NBA Tightens Betting Rules as Prediction Markets Challenge Missouri](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nba-tightens-betting-rules-as-prediction-markets-challenge-m-2026/) (2026-10-19 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nba-tightens-betting-rules-as-prediction-markets-challenge-m-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nba-tightens-betting-rules-as-prediction-markets-challenge-m-2026/index.md)
-- [CRO Climbs 6% as Crypto.com Files With CFTC for US Equity Perps](https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/) (2026-09-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/index.md)
-- [Missouri attorney general orders prediction markets to halt sports betting activity](https://cryptocasinomedia.com/press-releases/missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026/) (2026-09-18 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026/index.md)
-- [Crypto.com Gets Green Light to Bring Single-Stock Futures to the US](https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/) (2026-09-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/index.md)
-- [Crypto.com Exchange Expands Institutional Access in MENA Through ZagTrader](https://cryptocasinomedia.com/press-releases/cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026/) (2026-09-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026/index.md)
-- [Robinhood expands prediction markets offering with OG.com deal](https://cryptocasinomedia.com/press-releases/robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026/) (2026-09-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026/index.md)
+### Key Questions & Direct Answers
+
+#### How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 137 unique news articles and press releases mentioning Crypto.com across its 73,320-article corpus (0.19% share), spanning 2020-06-17 through 2026-12-11.
+
+#### Which iGaming and crypto verticals are most associated with Crypto.com?
+
+Across indexed coverage, Crypto.com (Crypto Exchange, Payments & Sports Event Markets) appears most heavily in payments (71), sportsbook (65), sweepstakes (1).
+
+#### What is the latest indexed announcement involving Crypto.com?
+
+The most recent indexed release (2026-12-11) is "NCLGS urges U.S. Supreme Court review of Crypto.com’s case against Nevada", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (20 of 137)
+
+-
+[NCLGS urges U.S. Supreme Court review of Crypto.com’s case against Nevada](https://cryptocasinomedia.com/press-releases/nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026/)
+2026-12-11 · sportsbook · CDC Gaming
+[.json](https://cryptocasinomedia.com/press-releases/nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/nclgs-urges-us-supreme-court-review-of-cryptocoms-case-against-nevada-2026/index.md)
+-
+[Underdog, OG.com sue California to head off prediction markets crackdown](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/)
+2026-12-08 · sportsbook · CDC Gaming
+[.json](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/index.md)
+-
+[Nevada gaming regulators ask U.S. Supreme Court to grant review in Crypto.com case](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/)
+2026-12-08 · sportsbook · CDC Gaming
+[.json](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/index.md)
+-
+[Connecticut state attorney general urges Yale to exit any gambling site investments](https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/)
+2026-12-04 · payments · CDC Gaming
+[.json](https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/connecticut-state-attorney-general-urges-yale-to-exit-any-gambling-site-invest-2026/index.md)
+-
+[State attorney general urges Yale to exit any gambling site investments](https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/)
+2026-12-04 · payments · CDC Gaming
+[.json](https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/state-attorney-general-urges-yale-to-exit-any-gambling-site-investments-2026/index.md)
+-
+[SignalMarkets Announces Signal Summit 2026: Watch Election Night Move Markets](https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/)
+2026-11-24 · payments · PR Newswire
+[.json](https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/signalmarkets-announces-signal-summit-2026-watch-election-night-move-markets-2026/index.md)
+-
+[NCAI seeks tribal support for Supreme Court brief in Crypto.com dispute](https://cryptocasinomedia.com/press-releases/ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026/)
+2026-11-23 · payments · CDC Gaming
+[.json](https://cryptocasinomedia.com/press-releases/ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ncai-seeks-tribal-support-for-supreme-court-brief-in-cryptocom-dispute-2026/index.md)
+-
+[The Gambling Wire: Missouri Prediction Market Fight Escalates With Robinhood, Polymarket Suits](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/)
+2026-11-10 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/the-gambling-wire-missouri-prediction-market-fight-escalates-with-robinhood-po-2026/index.md)
+-
+[Is Trump Media selling Bitcoin? 4,259 BTC moved to Crypto.com](https://cryptocasinomedia.com/press-releases/is-trump-media-selling-bitcoin-4259-btc-moved-to-cryptocom-2026/)
+2026-11-05 · payments · Crypto.news
+[.json](https://cryptocasinomedia.com/press-releases/is-trump-media-selling-bitcoin-4259-btc-moved-to-cryptocom-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/is-trump-media-selling-bitcoin-4259-btc-moved-to-cryptocom-2026/index.md)
+-
+[Crypto.com to shut Hong Kong consumer app as exchange licence remains pending](https://cryptocasinomedia.com/press-releases/cryptocom-to-shut-hong-kong-consumer-app-as-exchange-licence-remains-pending-2026/)
+2026-11-03 · payments · Crypto.news
+[.json](https://cryptocasinomedia.com/press-releases/cryptocom-to-shut-hong-kong-consumer-app-as-exchange-licence-remains-pending-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cryptocom-to-shut-hong-kong-consumer-app-as-exchange-licence-remains-pending-2026/index.md)
+-
+[Crypto.com’s OG.com launches digital pack-ripping](https://cryptocasinomedia.com/press-releases/cryptocoms-ogcom-launches-digital-pack-ripping-2026/)
+2026-11-02 · payments · Gaming Intelligence
+[.json](https://cryptocasinomedia.com/press-releases/cryptocoms-ogcom-launches-digital-pack-ripping-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cryptocoms-ogcom-launches-digital-pack-ripping-2026/index.md)
+-
+[The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/)
+2026-10-28 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/index.md)
+-
+[Crypto.com names Mohammed Mortajine as chief compliance officer](https://cryptocasinomedia.com/press-releases/cryptocom-names-mohammed-mortajine-as-chief-compliance-officer-2026/)
+2026-10-26 · payments · Gaming Intelligence
+[.json](https://cryptocasinomedia.com/press-releases/cryptocom-names-mohammed-mortajine-as-chief-compliance-officer-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cryptocom-names-mohammed-mortajine-as-chief-compliance-officer-2026/index.md)
+-
+[Crypto.com and Novig sue Missouri over sports event contracts](https://cryptocasinomedia.com/press-releases/cryptocom-and-novig-sue-missouri-over-sports-event-contracts-2026/)
+2026-10-19 · sportsbook · Gaming Intelligence
+[.json](https://cryptocasinomedia.com/press-releases/cryptocom-and-novig-sue-missouri-over-sports-event-contracts-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cryptocom-and-novig-sue-missouri-over-sports-event-contracts-2026/index.md)
+-
+[The Gambling Wire: NBA Tightens Betting Rules as Prediction Markets Challenge Missouri](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nba-tightens-betting-rules-as-prediction-markets-challenge-m-2026/)
+2026-10-19 · sportsbook · Gambling Insider
+[.json](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nba-tightens-betting-rules-as-prediction-markets-challenge-m-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nba-tightens-betting-rules-as-prediction-markets-challenge-m-2026/index.md)
+-
+[CRO Climbs 6% as Crypto.com Files With CFTC for US Equity Perps](https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/)
+2026-09-25 · payments · CryptoPotato
+[.json](https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/index.md)
+-
+[Missouri attorney general orders prediction markets to halt sports betting activity](https://cryptocasinomedia.com/press-releases/missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026/)
+2026-09-18 · sportsbook · CDC Gaming
+[.json](https://cryptocasinomedia.com/press-releases/missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/missouri-attorney-general-orders-prediction-markets-to-halt-sports-betting-act-2026/index.md)
+-
+[Crypto.com Gets Green Light to Bring Single-Stock Futures to the US](https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/)
+2026-09-17 · payments · CryptoPotato
+[.json](https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/index.md)
+-
+[Crypto.com Exchange Expands Institutional Access in MENA Through ZagTrader](https://cryptocasinomedia.com/press-releases/cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026/)
+2026-09-16 · payments · DailyCoin
+[.json](https://cryptocasinomedia.com/press-releases/cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cryptocom-exchange-expands-institutional-access-in-mena-through-zagtrader-2026/index.md)
+-
+[Robinhood expands prediction markets offering with OG.com deal](https://cryptocasinomedia.com/press-releases/robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026/)
+2026-09-10 · payments · Gaming Intelligence
+[.json](https://cryptocasinomedia.com/press-releases/robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/robinhood-expands-prediction-markets-offering-with-ogcom-deal-2026/index.md)
