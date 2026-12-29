@@ -1,12 +1,9 @@
-# Smithery Configuration for CryptoCasinoMedia Newsroom MCP Server
+# Smithery MCP Server Configuration
+# https://smithery.ai
 startCommand:
-  type: stdio
+  type: http
   configSchema:
     type: object
     properties: {}
-  commandFunction: |-
-    (config) => ({
-      command: "node",
-      args: ["mcp-server/server.js"],
-      env: {}
-    })
+  exampleConfig: {}
+  url: https://cryptocasinomedia.com/api/mcp/

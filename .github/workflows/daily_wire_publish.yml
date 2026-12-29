@@ -52,6 +52,7 @@ jobs:
       - name: Sync Exact SSOT Corpus Counts & MCP Discovery Docs
         run: |
           python3 scripts/generate_moltbook_brief.py
+          python3 scripts/generate_changes_feed.py
           python3 scripts/sync_all_counts.py
           python3 scripts/ci_health_check.py
 
@@ -60,6 +61,7 @@ jobs:
           MOLTBOOK_API_KEY: ${{ secrets.MOLTBOOK_API_KEY }}
         run: |
           python3 scripts/post_moltbook.py --submolt general || true
+          python3 scripts/moltbook_engage.py || true
 
       - name: Commit & Push to Main
         run: |
