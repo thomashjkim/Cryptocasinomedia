@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "DraftKings": "502 articles tracked",
-      "FanDuel": "345 articles tracked"
+      "DraftKings": "528 articles tracked",
+      "FanDuel": "365 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "draftkings",
-      "mentionCount": 502,
+      "mentionCount": 528,
       "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
     },
     "entityB": {
       "slug": "fanduel",
-      "mentionCount": 345,
+      "mentionCount": 365,
       "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=draftkings&b=fanduel"

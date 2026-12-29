@@ -36,7 +36,7 @@ Arkansas Racing Commission (ARC)
 
 ### LATEST ARKANSAS PRESS RELEASES
 
-86 matched in AR
+88 matched in AR
 regulation | Nov 13, 2026 • CDC Gaming
 [CFTC sues Arkansas as agency defends its jurisdiction over prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-arkansas-as-agency-defends-its-jurisdiction-over-prediction-markets-2026/)
 regulation | Nov 13, 2026 • Focus Gaming News

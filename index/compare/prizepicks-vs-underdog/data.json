@@ -34,19 +34,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "PrizePicks": "41 articles tracked",
-      "Underdog": "11 articles tracked"
+      "PrizePicks": "50 articles tracked",
+      "Underdog": "12 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "prizepicks",
-      "mentionCount": 41,
+      "mentionCount": 50,
       "hubUrl": "https://cryptocasinomedia.com/companies/prizepicks/"
     },
     "entityB": {
       "slug": "underdog-fantasy",
-      "mentionCount": 11,
+      "mentionCount": 12,
       "hubUrl": "https://cryptocasinomedia.com/companies/underdog-fantasy/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=prizepicks&b=underdog-fantasy"

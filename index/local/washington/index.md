@@ -36,7 +36,7 @@ Washington State Gambling Commission (WSGC)
 
 ### LATEST WASHINGTON PRESS RELEASES
 
-635 matched in WA
+668 matched in WA
 payments | Nov 26, 2026 • CryptoPotato
 [Washington’s Crypto Policy Showdown: 3 Battles to Watch, Including the Bitcoin Reserve Bill](https://cryptocasinomedia.com/press-releases/washingtons-crypto-policy-showdown-3-battles-to-watch-including-the-bitcoin-re-2026/)
 crypto casinos | Nov 24, 2026 • CDC Gaming

@@ -36,7 +36,7 @@ Minnesota Alcohol and Gambling Enforcement Division (AGED) / Minnesota Attorney 
 
 ### LATEST MINNESOTA PRESS RELEASES
 
-190 matched in MN
+203 matched in MN
 crypto casinos | Nov 24, 2026 • PR Newswire
 [Scientific Games Technology to Power the Minnesota Lottery's Omnichannel Sales](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/)
 sportsbook | Sep 11, 2026 • Gaming Intelligence
@@ -49,14 +49,14 @@ sportsbook | Aug 13, 2026 • CDC Gaming
 [Minnesota primary election win a springboard as tribes look to keep up prediction pressure](https://cryptocasinomedia.com/press-releases/minnesota-primary-election-win-a-springboard-as-tribes-look-to-keep-up-predict-2026/)
 regulation | Aug 05, 2026 • CDC Gaming
 [Minnesota lawmaker asks NCPG to end ‘unholy alliance’ with Kalshi](https://cryptocasinomedia.com/press-releases/minnesota-lawmaker-asks-ncpg-to-end-unholy-alliance-with-kalshi-2026/)
+sportsbook | Aug 02, 2026 • Crypto.news
+[Minnesota loses first round against Kalshi, Polymarket](https://cryptocasinomedia.com/press-releases/minnesota-loses-first-round-against-kalshi-polymarket-2026/)
 regulation | Jul 30, 2026 • CDC Gaming
 [Minnesota governor bars insider bets by state employees on prediction markets](https://cryptocasinomedia.com/press-releases/minnesota-governor-bars-insider-bets-by-state-employees-on-prediction-markets-2026/)
 regulation | Jul 30, 2026 • Gaming Intelligence
 [Minnesota bans state employees from prediction markets insider trading](https://cryptocasinomedia.com/press-releases/minnesota-bans-state-employees-from-prediction-markets-insider-trading-2026/)
 sportsbook | Jul 29, 2026 • CasinoBeats
 [Minnesota Could Still Enforce Sports Betting Laws on Kalshi & Polymarket, Says Gaming Lawyer](https://cryptocasinomedia.com/press-releases/minnesota-could-still-enforce-sports-betting-laws-on-kalshi-polymarket-says-ga-2026/)
-regulation | Jul 28, 2026 • CDC Gaming
-[Prediction markets still legal in Minnesota, but Kalshi at risk of New York ban](https://cryptocasinomedia.com/press-releases/prediction-markets-still-legal-in-minnesota-but-kalshi-at-risk-of-new-york-ban-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/minnesota/data.json) · [Markdown](https://cryptocasinomedia.com/local/minnesota/index.md)
 

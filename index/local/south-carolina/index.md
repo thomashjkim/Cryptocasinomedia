@@ -36,7 +36,7 @@ South Carolina Attorney General
 
 ### LATEST SOUTH CAROLINA PRESS RELEASES
 
-57 matched in SC
+60 matched in SC
 crypto casinos | Nov 21, 2026 • Sports Handle
 [Kalshi Promo Code HANDLE55: Trade $25, Get $55 for UGA-South Carolina](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-trade-25-get-55-for-uga-south-carolina-2026/)
 payments | Nov 21, 2026 • Sports Handle

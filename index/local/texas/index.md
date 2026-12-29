@@ -36,7 +36,7 @@ Texas Attorney General & Texas Department of Banking
 
 ### LATEST TEXAS PRESS RELEASES
 
-644 matched in TX
+659 matched in TX
 regulation | Nov 29, 2026 • CDC Gaming
 [Oklahoma: Choctaw executive believes it’s too early to make predictions on Texas gambling](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/)
 payments | Nov 29, 2026 • CryptoSlate

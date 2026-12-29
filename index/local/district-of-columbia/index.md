@@ -36,7 +36,7 @@ Office of Lottery and Gaming (OLG)
 
 ### LATEST DISTRICT OF COLUMBIA PRESS RELEASES
 
-274 matched in DC
+289 matched in DC
 sportsbook | Nov 25, 2026 • Gaming Intelligence
 [Washington DC sports wagers top $95 million in October](https://cryptocasinomedia.com/press-releases/washington-dc-sports-wagers-top-95-million-in-october-2026/)
 sportsbook | Oct 15, 2026 • Gaming Intelligence

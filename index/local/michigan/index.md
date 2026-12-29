@@ -36,7 +36,9 @@ Michigan Gaming Control Board (MGCB)
 
 ### LATEST MICHIGAN PRESS RELEASES
 
-661 matched in MI
+678 matched in MI
+sportsbook | Dec 16, 2026 • Crypto.news
+[Kalshi to pay Michigan $150K but sports betting restrictions remain](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/)
 payments | Dec 16, 2026 • CDC Gaming
 [Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/)
 sportsbook | Nov 16, 2026 • Gaming Intelligence
@@ -55,8 +57,6 @@ sportsbook | Oct 29, 2026 • Gaming Intelligence
 [Polymarket to withdraw sports event contracts from Michigan](https://cryptocasinomedia.com/press-releases/polymarket-to-withdraw-sports-event-contracts-from-michigan-2026/)
 sportsbook | Oct 29, 2026 • CDC Gaming
 [Polymarket US agrees to halt sports event contracts in Michigan](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/)
-sweepstakes | Oct 09, 2026 • CasinoBeats
-[Michigan Players Face Gaps on Unlicensed Gambling Sites](https://cryptocasinomedia.com/press-releases/michigan-players-face-gaps-on-unlicensed-gambling-sites-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/michigan/data.json) · [Markdown](https://cryptocasinomedia.com/local/michigan/index.md)
 

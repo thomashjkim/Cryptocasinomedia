@@ -36,7 +36,7 @@ Hawaii Attorney General / Department of Commerce and Consumer Affairs (DCCA)
 
 ### LATEST HAWAII PRESS RELEASES
 
-84 matched in HI
+86 matched in HI
 sportsbook | Dec 18, 2026 • CDC Gaming
 [Hawaii lawmakers look to crack down on prediction market apps like Kalshi](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-look-to-crack-down-on-prediction-market-apps-like-kalshi-2026/)
 sportsbook | Dec 02, 2026 • CDC Gaming

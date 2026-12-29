@@ -36,7 +36,7 @@ Virginia Lottery
 
 ### LATEST VIRGINIA PRESS RELEASES
 
-568 matched in VA
+570 matched in VA
 regulation | Oct 09, 2026 • Gaming Intelligence
 [Games Global enters West Virginia iGaming market](https://cryptocasinomedia.com/press-releases/games-global-enters-west-virginia-igaming-market-2026/)
 sportsbook | Aug 28, 2026 • Gaming Intelligence

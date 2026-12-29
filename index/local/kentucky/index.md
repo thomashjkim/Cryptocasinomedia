@@ -36,7 +36,9 @@ Kentucky Horse Racing Commission (KHRC) / Kentucky Public Protection Cabinet
 
 ### LATEST KENTUCKY PRESS RELEASES
 
-259 matched in KY
+265 matched in KY
+sportsbook | Jun 24, 2026 • Crypto.news
+[CFTC fires back after Kentucky targets Polymarket, Kalshi](https://cryptocasinomedia.com/press-releases/cftc-fires-back-after-kentucky-targets-polymarket-2026/)
 sweepstakes | Jun 18, 2026 • Gambling Insider
 [Kentucky AG Sues Kalshi, Polymarket, VGW Over Alleged Illegal Gambling Operations](https://cryptocasinomedia.com/press-releases/kentucky-ag-sues-kalshi-polymarket-vgw-over-alleged-illegal-gambling-operation-2026/)
 sportsbook | May 12, 2026 • Gambling Insider
@@ -55,8 +57,6 @@ sportsbook | Mar 20, 2026 • Focus Gaming News
 [Kentucky House approves bill to raise minimum age for sports betting](https://cryptocasinomedia.com/press-releases/kentucky-house-approves-bill-to-raise-minimum-age-for-sports-betting-2026/)
 sportsbook | Jan 07, 2026 • Focus Gaming News
 [Kentucky sports betting handle increases in November](https://cryptocasinomedia.com/press-releases/kentucky-sports-betting-handle-increases-in-november-2026/)
-sportsbook | Jan 09, 2025 • iGaming Business
-[Kentucky lawmaker files bill to bring casinos to state, but bidders should pony up](https://cryptocasinomedia.com/press-releases/kentucky-lawmaker-files-bill-to-bring-casinos-to-state-but-bidders-should-pony-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/kentucky/data.json) · [Markdown](https://cryptocasinomedia.com/local/kentucky/index.md)
 

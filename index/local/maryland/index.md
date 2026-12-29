@@ -36,11 +36,15 @@ Maryland State Lottery and Gaming Control Agency (MLGCA)
 
 ### LATEST MARYLAND PRESS RELEASES
 
-309 matched in MD
+330 matched in MD
+sportsbook | Jul 01, 2026 • CDC Gaming
+[Casino lobbyists wrote Maryland gaming regulators’ letter to federal officials: report](https://cryptocasinomedia.com/press-releases/casino-lobbyists-wrote-maryland-gaming-regulators-2026/)
 crypto casinos | Jan 07, 2026 • CDC Gaming
 [Maryland: Horseshoe sees double-digit revenue increase in December, but state down 2.6% overall](https://cryptocasinomedia.com/press-releases/maryland-horseshoe-sees-double-digit-revenue-increase-in-december-but-state-do-2026/)
 sweepstakes | Nov 21, 2025 • CasinoBeats
 [Maryland Sends Second Round of Cease-and-Desist Letters to Chumba & LuckyLand Slots](https://cryptocasinomedia.com/press-releases/maryland-sends-second-round-of-cease-and-desist-letters-to-chumba-luckyland-sl-2025/)
+sportsbook | Nov 21, 2025 • CDC Gaming
+[Maryland regulator latest to warn licensed operators off prediction markets](https://cryptocasinomedia.com/press-releases/maryland-regulator-latest-to-warn-licensed-operators-2025/)
 sportsbook | Nov 20, 2025 • CasinoBeats
 [Maryland Joins Six Other States in Warning Licensees About Prediction Markets](https://cryptocasinomedia.com/press-releases/maryland-joins-six-other-states-in-warning-licensees-about-prediction-markets-2025/)
 regulation | Nov 06, 2025 • CDC Gaming
@@ -49,14 +53,10 @@ crypto casinos | Oct 07, 2025 • CDC Gaming
 [Maryland casinos see revenues decrease 5% year-over-year in September](https://cryptocasinomedia.com/press-releases/maryland-casinos-see-revenues-decrease-5-year-over-year-in-september-2025/)
 crypto casinos | Sep 09, 2025 • CDC Gaming
 [Maryland casinos record 2.1% revenue drop year-over-year in August](https://cryptocasinomedia.com/press-releases/maryland-casinos-record-21-revenue-drop-year-over-year-in-august-2025/)
+sportsbook | Aug 05, 2025 • CDC Gaming
+[Federal district court rules against Kalshi in Maryland sports betting case](https://cryptocasinomedia.com/press-releases/federal-district-court-rules-against-kalshi-in-2025/)
 sportsbook | Aug 04, 2025 • CasinoBeats
 [Maryland Judge Rules Against Kalshi in Potential Landmark Case for Prediction Markets](https://cryptocasinomedia.com/press-releases/maryland-judge-rules-against-kalshi-in-potential-landmark-case-for-prediction-2025/)
-sportsbook | Jun 06, 2025 • CasinoBeats
-[Maryland Federal Court Challenges Kalshi’s Inconsistent Sports Events Contract Claims](https://cryptocasinomedia.com/press-releases/maryland-federal-court-challenges-kalshis-inconsistent-sports-events-contract-2025/)
-payments | Apr 28, 2025 • CasinoBeats
-[Crypto.com Joins Kalshi in Legal Fight Against Maryland Gaming Regulator](https://cryptocasinomedia.com/press-releases/cryptocom-joins-kalshi-in-legal-fight-against-maryland-gaming-regulator-2025/)
-sportsbook | Apr 22, 2025 • CasinoBeats
-[Kalshi Files Lawsuit Against Maryland Lottery After C&D Order](https://cryptocasinomedia.com/press-releases/kalshi-files-lawsuit-against-maryland-lottery-after-cd-order-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/maryland/data.json) · [Markdown](https://cryptocasinomedia.com/local/maryland/index.md)
 

@@ -36,7 +36,7 @@ South Dakota Commission on Gaming (SDCG)
 
 ### LATEST SOUTH DAKOTA PRESS RELEASES
 
-62 matched in SD
+64 matched in SD
 crypto casinos | Oct 30, 2026 • Gaming Intelligence
 [South Dakota reports 11% rise in gambling turnover for September](https://cryptocasinomedia.com/press-releases/south-dakota-reports-11-rise-in-gambling-turnover-for-september-2026/)
 crypto casinos | Oct 28, 2026 • CDC Gaming

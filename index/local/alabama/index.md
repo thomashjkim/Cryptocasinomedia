@@ -36,7 +36,7 @@ Alabama Attorney General / Alabama Securities Commission
 
 ### LATEST ALABAMA PRESS RELEASES
 
-114 matched in AL
+115 matched in AL
 regulation | Nov 09, 2026 • CDC Gaming
 [Alabama-Quassarte faction sues Kalshi to stop PokkeTrades app](https://cryptocasinomedia.com/press-releases/alabama-quassarte-faction-sues-kalshi-to-stop-pokketrades-app-2026/)
 sportsbook | Oct 17, 2026 • Sports Handle

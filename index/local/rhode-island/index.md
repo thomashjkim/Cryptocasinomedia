@@ -36,7 +36,7 @@ Rhode Island Lottery & Department of Business Regulation
 
 ### LATEST RHODE ISLAND PRESS RELEASES
 
-154 matched in RI
+156 matched in RI
 crypto casinos | Nov 03, 2026 • Gaming Intelligence
 [Rhode Island gaming revenue climbs to $51.4 million in September](https://cryptocasinomedia.com/press-releases/rhode-island-gaming-revenue-climbs-to-514-million-in-september-2026/)
 sportsbook | Nov 02, 2026 • Gaming Intelligence

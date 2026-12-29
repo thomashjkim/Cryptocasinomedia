@@ -36,7 +36,7 @@ Oregon State Lottery Commission & Oregon State Police Gaming Division
 
 ### LATEST OREGON PRESS RELEASES
 
-115 matched in OR
+116 matched in OR
 sportsbook | Nov 23, 2026 • CDC Gaming
 [Should Oregon get a cut of prediction market fees? Some lawmakers say yes](https://cryptocasinomedia.com/press-releases/should-oregon-get-a-cut-of-prediction-market-fees-some-lawmakers-say-yes-2026/)
 crypto casinos | Nov 23, 2026 • CDC Gaming

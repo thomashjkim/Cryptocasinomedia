@@ -36,7 +36,7 @@ Wisconsin Department of Administration - Division of Gaming
 
 ### LATEST WISCONSIN PRESS RELEASES
 
-142 matched in WI
+158 matched in WI
 payments | Dec 18, 2026 • PR Newswire / Industry Newsroom
 [FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/)
 crypto casinos | Nov 24, 2026 • PR Newswire

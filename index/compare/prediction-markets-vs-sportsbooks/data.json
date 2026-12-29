@@ -39,19 +39,19 @@
     },
     {
       "dimension": "CCM 60k-Article Corpus Mentions",
-      "Prediction Markets (Kalshi / Polymarket)": "1,134 articles tracked",
-      "Traditional Sportsbooks (DraftKings / FanDuel)": "502 articles tracked"
+      "Prediction Markets (Kalshi / Polymarket)": "1,507 articles tracked",
+      "Traditional Sportsbooks (DraftKings / FanDuel)": "528 articles tracked"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "kalshi",
-      "mentionCount": 1134,
+      "mentionCount": 1507,
       "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
     },
     "entityB": {
       "slug": "draftkings",
-      "mentionCount": 502,
+      "mentionCount": 528,
       "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=kalshi&b=draftkings"

@@ -36,7 +36,7 @@ Oklahoma Indian Gaming Association / Oklahoma Office of Management and Enterpris
 
 ### LATEST OKLAHOMA PRESS RELEASES
 
-224 matched in OK
+228 matched in OK
 regulation | Nov 29, 2026 • CDC Gaming
 [Oklahoma: Choctaw executive believes it’s too early to make predictions on Texas gambling](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/)
 sweepstakes | Oct 29, 2026 • Gambling Insider

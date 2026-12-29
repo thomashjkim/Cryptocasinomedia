@@ -36,7 +36,7 @@ Mississippi Gaming Commission (MGC)
 
 ### LATEST MISSISSIPPI PRESS RELEASES
 
-249 matched in MS
+250 matched in MS
 crypto casinos | Nov 24, 2026 • Gaming Intelligence
 [Mississippi casinos win almost $200 million in October](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-almost-200-million-in-october-2026/)
 sportsbook | Nov 19, 2026 • CDC Gaming

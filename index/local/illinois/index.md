@@ -36,7 +36,7 @@ Illinois Gaming Board (IGB)
 
 ### LATEST ILLINOIS PRESS RELEASES
 
-525 matched in IL
+549 matched in IL
 crypto casinos | Nov 10, 2026 • CDC Gaming
 [Illinois casino revenue increases 10.4% to $182.9 million in October](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-increases-104-to-1829-million-in-october-2026/)
 sportsbook | Oct 25, 2026 • CDC Gaming
@@ -53,10 +53,10 @@ sportsbook | Jul 15, 2026 • CasinoBeats
 [World Cup Fever Passes Prairie State By as Illinois Posts Largest Yearly Drop in Sports Betting](https://cryptocasinomedia.com/press-releases/world-cup-fever-passes-prairie-state-by-as-illinois-posts-largest-yearly-drop-2026/)
 crypto casinos | Jul 13, 2026 • CDC Gaming
 [Illinois casino revenue rises 9.1% to $173.6 million in June](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-91-to-1736-million-in-june-2026/)
+sportsbook | Jun 24, 2026 • Crypto.news
+[Kalshi blasts Illinois sports betting law with fresh lawsuit](https://cryptocasinomedia.com/press-releases/kalshi-blasts-illinois-sports-betting-law-with-fresh-2026/)
 crypto casinos | Jun 11, 2026 • CDC Gaming
 [Illinois casino revenue up 9.2% to $192.8 million in May](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-up-92-to-1928-million-in-may-2026/)
-crypto casinos | May 11, 2026 • CDC Gaming
-[Illinois casino revenue grows 11.3% year-over-year in April to $181 million](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-grows-113-year-over-year-in-april-to-181-million-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/illinois/data.json) · [Markdown](https://cryptocasinomedia.com/local/illinois/index.md)
 

@@ -2,28 +2,28 @@
   "url": "https://cryptocasinomedia.com/brain/",
   "jsonUrl": "https://cryptocasinomedia.com/brain/data.json",
   "mdUrl": "https://cryptocasinomedia.com/brain/index.md",
-  "updatedAt": "2026-12-29T15:10:14Z",
+  "updatedAt": "2026-12-29T21:19:01Z",
   "overallStatus": "HEALTHY",
-  "totalCorpusArticles": 73322,
+  "totalCorpusArticles": 75233,
   "ssotFilesUpdated": [],
   "agentRuns": [
     {
       "agent": "Analyst: Trackers",
       "status": "PASS",
-      "durationSec": 5.5,
-      "note": "- /trackers/igaming-ma-funding-tracker-2026/ (2,272 matched releases, latest: 2026-12-21)"
+      "durationSec": 5.1,
+      "note": "- /trackers/igaming-ma-funding-tracker-2026/ (2,360 matched releases, latest: 2026-12-21)"
     },
     {
       "agent": "Analyst: Companies",
       "status": "PASS",
-      "durationSec": 30.6,
-      "note": "Top 5 entities: Bitcoin (BTC) (11,340), Ethereum (ETH) (3,256), Ripple (XRP) (2,795), Binance (1,633), Kalshi (1,134)"
+      "durationSec": 27.2,
+      "note": "Top 5 entities: Bitcoin (BTC) (11,587), Ethereum (ETH) (3,343), Ripple (XRP) (2,883), Binance (1,666), Kalshi (1,507)"
     },
     {
       "agent": "Analyst: Local 51-State",
       "status": "PASS",
-      "durationSec": 128.6,
-      "note": "SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51 jurisdictions (10,791 matched articles)."
+      "durationSec": 110.8,
+      "note": "SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51 jurisdictions (11,138 matched articles)."
     },
     {
       "agent": "Analyst: Comparisons",
@@ -34,65 +34,65 @@
     {
       "agent": "Analyst: Datasets",
       "status": "PASS",
-      "durationSec": 63.1,
+      "durationSec": 54.2,
       "note": "SUCCESS: Added /datasets/ link to Footer 'Sections' on 0 existing static HTML pages."
     },
     {
       "agent": "Analyst: Agent Feeds",
       "status": "PASS",
-      "durationSec": 1.9,
+      "durationSec": 2.2,
       "note": "SUCCESS: Generated /feed.json (100 items), /data/latest.jsonl (1000 lines), /data/knowledge-graph.json (101 entities, 51 states, 8 datasets, 18 guides)"
     },
     {
       "agent": "MCP & SSOT Sync",
       "status": "PASS",
       "durationSec": 0.0,
-      "note": "Synced 73,322+ across: already up-to-date"
+      "note": "Synced 75,233+ across: already up-to-date"
     },
     {
       "agent": "MCP Docs (/mcp/)",
       "status": "PASS",
-      "durationSec": 1.7,
+      "durationSec": 2.0,
       "note": "SUCCESS: Generated /mcp/ Quickstart page (HTML, data.json, index.md) with 10 tools."
     },
     {
       "agent": "Agent Broadcast (MCP/NLWeb/WebSub)",
       "status": "PASS",
-      "durationSec": 7.7,
+      "durationSec": 6.7,
       "note": "SUCCESS: Agent Broadcast completed — MCP=PASS (tools=10), NLWeb=PASS, Registry=1.3.0, WebSub={'https://pubsubhubbub.appspot.com/': 'HTTP 204', 'https://pubsubhubbub.superfeedr.com/': 'HTTP 204'}"
     },
     {
       "agent": "Growth & Sales Agent",
       "status": "PASS",
-      "durationSec": 1.9,
-      "note": "SUCCESS: Growth Agent generated 7 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/data/growth_brief.md"
+      "durationSec": 2.2,
+      "note": "SUCCESS: Growth Agent generated 8 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/data/growth_brief.md"
     },
     {
       "agent": "Sitemap & llms.txt",
       "status": "PASS",
-      "durationSec": 2.8,
+      "durationSec": 3.3,
       "note": "SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (163921 bytes, 360 articles, 51 state entries)."
     },
     {
       "agent": "Auditor: CI Health Check",
       "status": "PASS",
-      "durationSec": 1.8,
+      "durationSec": 2.2,
       "note": "ALL CHECKS PASSED."
     },
     {
       "agent": "Distribution (Clean IndexNow)",
       "status": "PASS",
-      "durationSec": 0.7,
+      "durationSec": 0.4,
       "note": "HTTP 200 — submitted 17 clean HTML URLs"
     }
   ],
   "signals": {
-    "articlesLast7Days": 23,
-    "articlesPrev30Days": 3256,
+    "articlesLast7Days": 40,
+    "articlesPrev30Days": 3273,
     "categoryTotals": {
-      "payments": 27529,
-      "sportsbook": 24931,
-      "crypto-casinos": 10537,
+      "payments": 28167,
+      "sportsbook": 25806,
+      "crypto-casinos": 10935,
       "regulation": 9701,
       "sweepstakes": 596,
       "press-releases": 24,
@@ -100,67 +100,67 @@
       "industry": 1
     },
     "categoryLast7Days": {
+      "sportsbook": 18,
+      "crypto-casinos": 11,
       "payments": 10,
-      "sportsbook": 7,
-      "crypto-casinos": 5,
       "regulation": 1
     },
     "topEntities": [
       {
         "name": "Bitcoin (BTC)",
         "slug": "bitcoin",
-        "mentions": 11340,
-        "sharePct": 15.47,
+        "mentions": 11587,
+        "sharePct": 15.4,
         "url": "https://cryptocasinomedia.com/companies/bitcoin/"
       },
       {
         "name": "Ethereum (ETH)",
         "slug": "ethereum",
-        "mentions": 3256,
+        "mentions": 3343,
         "sharePct": 4.44,
         "url": "https://cryptocasinomedia.com/companies/ethereum/"
       },
       {
         "name": "Ripple (XRP)",
         "slug": "ripple",
-        "mentions": 2795,
-        "sharePct": 3.81,
+        "mentions": 2883,
+        "sharePct": 3.83,
         "url": "https://cryptocasinomedia.com/companies/ripple/"
       },
       {
         "name": "Binance",
         "slug": "binance",
-        "mentions": 1633,
-        "sharePct": 2.23,
+        "mentions": 1666,
+        "sharePct": 2.21,
         "url": "https://cryptocasinomedia.com/companies/binance/"
       },
       {
         "name": "Kalshi",
         "slug": "kalshi",
-        "mentions": 1134,
-        "sharePct": 1.55,
+        "mentions": 1507,
+        "sharePct": 2.0,
         "url": "https://cryptocasinomedia.com/companies/kalshi/"
       },
       {
         "name": "Cardano (ADA)",
         "slug": "cardano",
-        "mentions": 1094,
-        "sharePct": 1.49,
+        "mentions": 1113,
+        "sharePct": 1.48,
         "url": "https://cryptocasinomedia.com/companies/cardano/"
       },
       {
         "name": "Solana (SOL)",
         "slug": "solana",
-        "mentions": 982,
-        "sharePct": 1.34,
+        "mentions": 1070,
+        "sharePct": 1.42,
         "url": "https://cryptocasinomedia.com/companies/solana/"
       },
       {
-        "name": "Coinbase",
-        "slug": "coinbase",
-        "mentions": 879,
-        "sharePct": 1.2,
-        "url": "https://cryptocasinomedia.com/companies/coinbase/"
+        "name": "Polymarket",
+        "slug": "polymarket",
+        "mentions": 1009,
+        "sharePct": 1.34,
+        "url": "https://cryptocasinomedia.com/companies/polymarket/"
       }
     ],
     "aeoScorecard": {
@@ -169,6 +169,24 @@
       "generatedAt": "2026-12-16T17:49:08Z"
     },
     "latestHeadlines": [
+      {
+        "date": "2026-12-29",
+        "title": "Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet",
+        "category": "crypto-casinos",
+        "url": "https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "Kalshi faces U.S. scrutiny over small-business hedging claims",
+        "category": "sportsbook",
+        "url": "https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027",
+        "category": "crypto-casinos",
+        "url": "https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/"
+      },
       {
         "date": "2026-12-29",
         "title": "Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap",
@@ -183,39 +201,21 @@
       },
       {
         "date": "2026-12-28",
-        "title": "What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes",
+        "title": "OPINION: Dana White blunders with online casino, sportsbook purchase",
         "category": "crypto-casinos",
-        "url": "https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/"
+        "url": "https://cryptocasinomedia.com/press-releases/opinion-dana-white-blunders-with-online-casino-2026/"
       },
       {
         "date": "2026-12-28",
-        "title": "Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027",
-        "category": "crypto-casinos",
-        "url": "https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/"
+        "title": "LeBron’s New Gambling Ad Glorifies Never Giving Up",
+        "category": "sportsbook",
+        "url": "https://cryptocasinomedia.com/press-releases/lebrons-new-gambling-ad-glorifies-never-giving-up-2026/"
       },
       {
         "date": "2026-12-28",
-        "title": "ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win",
-        "category": "regulation",
-        "url": "https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS",
-        "category": "crypto-casinos",
-        "url": "https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale",
+        "title": "Connecticut denies Kalshi, Novig access to self-exclusion list",
         "category": "sportsbook",
-        "url": "https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker",
-        "category": "sportsbook",
-        "url": "https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/"
+        "url": "https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/"
       }
     ]
   }

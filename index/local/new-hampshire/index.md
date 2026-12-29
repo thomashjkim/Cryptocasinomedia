@@ -36,7 +36,7 @@ New Hampshire Lottery Commission (NHLC)
 
 ### LATEST NEW HAMPSHIRE PRESS RELEASES
 
-123 matched in NH
+125 matched in NH
 sportsbook | Dec 20, 2026 • CDC Gaming
 [New Hampshire bill would classify event contracts as sports betting](https://cryptocasinomedia.com/press-releases/new-hampshire-bill-would-classify-event-contracts-as-sports-betting-2026/)
 crypto casinos | Nov 30, 2026 • Gaming Intelligence

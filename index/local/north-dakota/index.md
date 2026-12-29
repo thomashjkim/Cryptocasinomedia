@@ -36,13 +36,15 @@ Office of Attorney General - Gaming Division
 
 ### LATEST NORTH DAKOTA PRESS RELEASES
 
-37 matched in ND
+39 matched in ND
 regulation | Nov 29, 2026 • CDC Gaming
 [Three affiliated tribes’ North Dakota 4 Bears Casino is under investigation by the FBI](https://cryptocasinomedia.com/press-releases/three-affiliated-tribes-north-dakota-4-bears-casino-is-under-investigation-by-2026/)
 payments | Oct 02, 2026 • CryptoPotato
 [North Dakota’s Roughrider Coin Goes Live on Fiserv and Solana](https://cryptocasinomedia.com/press-releases/north-dakotas-roughrider-coin-goes-live-on-fiserv-and-solana-2026/)
 regulation | Sep 16, 2026 • The Daily Hodl
 [North Dakota Woman Seeking $10,000,000 After AI Facial Recognition Error Led to Jail](https://cryptocasinomedia.com/press-releases/north-dakota-woman-seeking-10000000-after-ai-facial-recognition-error-led-to-j-2026/)
+payments | Oct 08, 2025 • Crypto.news
+[North Dakota stakes claim in crypto with Roughrider stablecoin](https://cryptocasinomedia.com/press-releases/north-dakota-stakes-claim-in-crypto-with-roughrider-2025/)
 regulation | Jan 29, 2025 • CasinoBeats
 [North Dakota Bill Seeks to Abolish the State’s Gambling Commission](https://cryptocasinomedia.com/press-releases/north-dakota-bill-seeks-to-abolish-the-states-gambling-commission-2025/)
 sportsbook | Jul 11, 2023 • CDC Gaming
@@ -55,8 +57,6 @@ sportsbook | Jan 10, 2023 • CDC Gaming
 [North Dakota considers legal sports betting outside of tribal casinos](https://cryptocasinomedia.com/press-releases/north-dakota-considers-legal-sports-betting-outside-of-tribal-casinos-2023/)
 payments | Dec 05, 2022 • CDC Gaming
 [North Dakota: Panel keeps electronic pull tab moratorium in place](https://cryptocasinomedia.com/press-releases/north-dakota-panel-keeps-electronic-pull-tab-moratorium-in-place-2022/)
-sportsbook | Dec 02, 2022 • CDC Gaming
-[Gov. Burgum, North Dakota tribes sign gambling compacts](https://cryptocasinomedia.com/press-releases/gov-burgum-north-dakota-tribes-sign-gambling-compacts-2022/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/north-dakota/data.json) · [Markdown](https://cryptocasinomedia.com/local/north-dakota/index.md)
 

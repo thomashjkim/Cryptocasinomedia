@@ -36,7 +36,7 @@ Vermont Department of Liquor and Lottery (DLL)
 
 ### LATEST VERMONT PRESS RELEASES
 
-46 matched in VT
+47 matched in VT
 sportsbook | Nov 20, 2026 • Gaming Intelligence
 [Vermont sports betting down 20% in October](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-down-20-in-october-2026/)
 sportsbook | Oct 19, 2026 • Gaming Intelligence

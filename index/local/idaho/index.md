@@ -36,7 +36,9 @@ Idaho State Lottery Commission / Idaho Attorney General
 
 ### LATEST IDAHO PRESS RELEASES
 
-41 matched in ID
+44 matched in ID
+sportsbook | Oct 15, 2026 • CDC Gaming
+[Kalshi gives Idaho AG’s campaign $5,000 amid betting dispute](https://cryptocasinomedia.com/press-releases/kalshi-gives-idaho-ags-campaign-5000-amid-betting-2026/)
 sportsbook | Sep 03, 2026 • Sports Handle
 [Polymarket Promo Code HANDLE: Get $50 in CFB Bonuses for Idaho vs. Utah (Sept. 3)](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-get-50-in-cfb-bonuses-for-idaho-vs-utah-sept-3-2026/)
 regulation | Sep 03, 2026 • CDC Gaming
@@ -55,8 +57,6 @@ sportsbook | Mar 24, 2026 • iGaming Business
 [Idaho joins 39-state coalition challenging CFTC expansion over sports betting](https://cryptocasinomedia.com/press-releases/idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026/)
 sportsbook | Feb 16, 2026 • CDC Gaming
 [Two sportsbooks open in Nevada, and gaming regulators consider prediction market impact on Super Bowl betting](https://cryptocasinomedia.com/press-releases/two-sportsbooks-open-in-nevada-and-gaming-regulators-consider-prediction-marke-2026/)
-sweepstakes | Jun 25, 2025 • CasinoBeats
-[Sweepstakes Casinos Exit Multiple States Amid Crackdowns in CT, LA, MD, NY, and NV](https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-exit-multiple-states-amid-crackdowns-in-ct-la-md-ny-and-nv-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/idaho/data.json) · [Markdown](https://cryptocasinomedia.com/local/idaho/index.md)
 

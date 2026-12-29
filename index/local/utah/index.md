@@ -36,7 +36,7 @@ Utah Attorney General
 
 ### LATEST UTAH PRESS RELEASES
 
-122 matched in UT
+132 matched in UT
 sportsbook | Dec 11, 2026 • CDC Gaming
 [Utah: Google blocks prediction market ads](https://cryptocasinomedia.com/press-releases/utah-google-blocks-prediction-market-ads-2026/)
 sportsbook | Dec 10, 2026 • CDC Gaming
@@ -53,10 +53,10 @@ regulation | Nov 25, 2026 • Gaming Intelligence
 [Utah moves to dismiss Kalshi criminal case](https://cryptocasinomedia.com/press-releases/utah-moves-to-dismiss-kalshi-criminal-case-2026/)
 sportsbook | Nov 24, 2026 • CryptoPotato
 [177,000 Users Hit as Kalshi Suspends Utah Operations Over Gambling Dispute](https://cryptocasinomedia.com/press-releases/177000-users-hit-as-kalshi-suspends-utah-operations-over-gambling-dispute-2026/)
+sportsbook | Nov 24, 2026 • CDC Gaming
+[Utah moves to drop charges after Kalshi exit](https://cryptocasinomedia.com/press-releases/utah-moves-to-drop-charges-after-kalshi-exit-2026/)
 regulation | Nov 24, 2026 • Crypto.news
 [Kalshi halts prediction market trading in Utah after federal court loss](https://cryptocasinomedia.com/press-releases/kalshi-halts-prediction-market-trading-in-utah-after-federal-court-loss-2026/)
-regulation | Nov 24, 2026 • CDC Gaming
-[After judge signals ‘steep hill’ in regulatory case, Kalshi pauses operations in Utah](https://cryptocasinomedia.com/press-releases/after-judge-signals-steep-hill-in-regulatory-case-kalshi-pauses-operations-in-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/utah/data.json) · [Markdown](https://cryptocasinomedia.com/local/utah/index.md)
 

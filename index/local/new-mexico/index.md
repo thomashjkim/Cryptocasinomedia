@@ -36,7 +36,7 @@ New Mexico Gaming Control Board (NMGCB)
 
 ### LATEST NEW MEXICO PRESS RELEASES
 
-81 matched in NM
+87 matched in NM
 sportsbook | Nov 24, 2026 • CDC Gaming
 [New Mexico tribes win injunction to halt Kalshi’s sports contracts on their land](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-win-injunction-to-halt-kalshis-sports-contracts-on-their-lan-2026/)
 regulation | Oct 22, 2026 • The Daily Hodl

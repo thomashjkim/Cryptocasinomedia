@@ -36,7 +36,7 @@ Montana Department of Justice Gambling Control Division & Montana Lottery
 
 ### LATEST MONTANA PRESS RELEASES
 
-111 matched in MT
+116 matched in MT
 sportsbook | Nov 20, 2026 • Gaming Intelligence
 [Montana sports wagers fall 14% in October](https://cryptocasinomedia.com/press-releases/montana-sports-wagers-fall-14-in-october-2026/)
 sportsbook | Oct 09, 2026 • Gaming Intelligence

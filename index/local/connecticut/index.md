@@ -36,9 +36,13 @@ Connecticut Department of Consumer Protection (DCP) Gaming Division
 
 ### LATEST CONNECTICUT PRESS RELEASES
 
-329 matched in CT
+353 matched in CT
+sportsbook | Dec 28, 2026 • CDC Gaming
+[Connecticut denies Kalshi, Novig access to self-exclusion list](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/)
 sportsbook | Sep 23, 2026 • Sports Handle
 [Connecticut Orders Nine Sports Prediction Markets To Stop](https://cryptocasinomedia.com/press-releases/connecticut-orders-nine-sports-prediction-markets-to-stop-2026/)
+sportsbook | Sep 16, 2026 • Crypto.news
+[Underdog sues Connecticut to block crackdown on sports event contracts](https://cryptocasinomedia.com/press-releases/underdog-sues-connecticut-to-block-crackdown-on-sports-2026/)
 sportsbook | Sep 14, 2026 • CDC Gaming
 [Connecticut orders nine prediction market companies to stop offering sports bets](https://cryptocasinomedia.com/press-releases/connecticut-orders-nine-prediction-market-companies-to-stop-offering-sports-be-2026/)
 sportsbook | Aug 27, 2026 • Gambling Insider
@@ -47,16 +51,12 @@ sportsbook | Aug 11, 2026 • Gambling Insider
 [Connecticut Judge Finds Kalshi Sports Contracts Are Not Swaps, Rejects Preemption Bid](https://cryptocasinomedia.com/press-releases/connecticut-judge-finds-kalshi-sports-contracts-are-not-swaps-rejects-preempti-2026/)
 sportsbook | Aug 10, 2026 • CDC Gaming
 [Connecticut federal court denies Kalshi preliminary injunction motion](https://cryptocasinomedia.com/press-releases/connecticut-federal-court-denies-kalshi-preliminary-injunction-motion-2026/)
-sportsbook | Jul 11, 2025 • CasinoBeats
-[DraftKings Agrees to Return $3M to Connecticut Players Over Misleading Marketing Practices](https://cryptocasinomedia.com/press-releases/draftkings-agrees-to-return-3m-to-connecticut-players-over-misleading-marketin-2025/)
-regulation | May 30, 2025 • CasinoBeats
-[High 5 Games Settles in Connecticut Over Unlicensed Casino Operations](https://cryptocasinomedia.com/press-releases/high-5-games-settles-in-connecticut-over-unlicensed-casino-operations-2025/)
-sweepstakes | May 08, 2025 • CasinoBeats
-[Connecticut Bill to Ban Online Sweepstakes Casinos Heads to Senate](https://cryptocasinomedia.com/press-releases/connecticut-bill-to-ban-online-sweepstakes-casinos-heads-to-senate-2025/)
-sweepstakes | Mar 20, 2025 • iGaming Business
-[Will Connecticut suspension of High 5 Games have spillover effect in other states?](https://cryptocasinomedia.com/press-releases/will-connecticut-suspension-of-high-5-games-have-spillover-effect-in-other-sta-2025/)
-sportsbook | May 22, 2023 • Focus Gaming News
-[Connecticut sports betting handle reaches $126m in April](https://cryptocasinomedia.com/press-releases/connecticut-sports-betting-handle-reaches-126m-in-april-2023/)
+sportsbook | Dec 11, 2025 • CDC Gaming
+[Kalshi fights back against Connecticut lawsuit, wins temporary pause](https://cryptocasinomedia.com/press-releases/kalshi-fights-back-against-connecticut-lawsuit-wins-2025/)
+sportsbook | Dec 04, 2025 • CDC Gaming
+[Connecticut orders prediction markets to stop offering sports contracts](https://cryptocasinomedia.com/press-releases/connecticut-orders-prediction-markets-to-stop-offering-2025/)
+sportsbook | Dec 04, 2025 • Crypto.news
+[Connecticut cracks down on unlicensed sports betting by Kalshi, Robinhood, Crypto.com](https://cryptocasinomedia.com/press-releases/connecticut-cracks-down-on-unlicensed-sports-betting-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/connecticut/data.json) · [Markdown](https://cryptocasinomedia.com/local/connecticut/index.md)
 

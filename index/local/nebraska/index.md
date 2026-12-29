@@ -36,7 +36,7 @@ Nebraska Racing and Gaming Commission (NRGC)
 
 ### LATEST NEBRASKA PRESS RELEASES
 
-103 matched in NE
+104 matched in NE
 sportsbook | Dec 20, 2026 • CDC Gaming
 [Nebraska engages in flurry of litigation against prediction market operators](https://cryptocasinomedia.com/press-releases/nebraska-engages-in-flurry-of-litigation-against-prediction-market-operators-2026/)
 sportsbook | Dec 11, 2026 • CDC Gaming

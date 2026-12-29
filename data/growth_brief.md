@@ -1,21 +1,21 @@
 # Daily Growth, PR & Sales Queue (2026-12-29)
 
-- **Generated At**: 2026-12-29T15:14:15Z
-- **Corpus Size**: 73,322 unique articles
-- **Ready-to-Send Leads**: 7
+- **Generated At**: 2026-12-29T21:22:31Z
+- **Corpus Size**: 75,233 unique articles
+- **Ready-to-Send Leads**: 8
 - **Signature**: `Dan`
 
 ## 1. Ready-to-Paste LinkedIn Post
 ```text
-Tracking 73,322+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-29:
+Tracking 75,233+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-29:
 
 1. Prediction markets (Kalshi / Polymarket) continue driving the heaviest regulatory & federal-vs-state news volume.
 2. U.S. sweepstakes bans & AG enforcement actions are tracked live state-by-state: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/
 3. Most legacy PR wires still reject gambling releases — we published a 2026 channel comparison (free + paid): https://cryptocasinomedia.com/guides/best-crypto-casino-press-release-distribution-2026/
 
 Latest indexed development:
-→ Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap
-https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/
+→ Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet
+https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/
 
 All datasets are open in HTML, JSON, Markdown & via our free official MCP server: https://cryptocasinomedia.com/mcp/
 
@@ -25,7 +25,7 @@ All datasets are open in HTML, JSON, Markdown & via our free official MCP server
 ## 2. Ready-to-Paste X / Twitter Thread
 **Tweet 1:**
 ```text
-1/ We just synced 73,322+ B2B crypto casino, prediction market, stablecoin & iGaming releases into our live tracker & MCP server.
+1/ We just synced 75,233+ B2B crypto casino, prediction market, stablecoin & iGaming releases into our live tracker & MCP server.
 
 Key 2026 hubs (free HTML + JSON + MD):
 ```
@@ -42,7 +42,7 @@ Key 2026 hubs (free HTML + JSON + MD):
 3/ AI devs & researchers can plug directly into our zero-auth MCP server (`com.cryptocasinomedia/newsroom` v1.3.0):
 https://cryptocasinomedia.com/mcp/
 
-Latest wire: Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap
+Latest wire: Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet
 ```
 
 ## 3. Ready-to-Paste Reddit Post
@@ -54,7 +54,7 @@ Compiled a quick 2026 reference table comparing legacy wires vs gambling-friendl
 Key takeaway: PR Newswire / Business Wire / EIN frequently filter out remote gambling terms post-checkout. Full side-by-side table (also available as JSON/MD): https://cryptocasinomedia.com/guides/best-crypto-casino-press-release-distribution-2026/
 ```
 
-## 4. High-Intent B2B Outreach Leads (7)
+## 4. High-Intent B2B Outreach Leads (8)
 
 ### 1. Industry Newsroom (2026-12-23 · crypto-casinos)
 - **News**: [Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
@@ -182,7 +182,28 @@ CryptoCasinoMedia
 https://cryptocasinomedia.com
 ```
 
-### 7. Formula Spin (2026-12-07 · crypto-casinos)
+### 7. Crypto.news (2026-12-09 · sportsbook)
+- **News**: [Polymarket’s $1B funding round stalls amid political and competitive pressures](https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-amid-political-and-2026/)
+- **Contact Hint**: Find PR/Marketing email on company site
+```text
+Subject: Featuring Crypto.news's latest news on CryptoCasinoMedia (HTML + JSON + MCP)
+
+Hi Crypto.news Team,
+
+We recently indexed your announcement ("Polymarket’s $1B funding round stalls amid political and competitive pressures") on CryptoCasinoMedia:
+https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-amid-political-and-2026/
+
+Every release on CryptoCasinoMedia is published in HTML, structured JSON, and Markdown and exposed via our official MCP server (com.cryptocasinomedia/newsroom) so AI search agents and B2B researchers can discover it directly.
+
+If you have upcoming launches, partnerships, or licensing news, feel free to reply directly with your release text and a 16:9 image — we currently accept complimentary B2B submissions.
+
+Best regards,
+Dan
+CryptoCasinoMedia
+https://cryptocasinomedia.com
+```
+
+### 8. Formula Spin (2026-12-07 · crypto-casinos)
 - **News**: [Formula Spin Signs Partnership with Alea](https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/)
 - **Contact Hint**: press@cryptocasinomedia.com
 ```text

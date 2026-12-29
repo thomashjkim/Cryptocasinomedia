@@ -36,7 +36,7 @@ Alaska Department of Law / Division of Banking and Securities
 
 ### LATEST ALASKA PRESS RELEASES
 
-28 matched in AK
+30 matched in AK
 sportsbook | Feb 03, 2026 • CasinoBeats
 [Alaska Online Sports Betting Bill Back Under Consideration](https://cryptocasinomedia.com/press-releases/alaska-online-sports-betting-bill-back-under-consideration-2026/)
 regulation | Jun 09, 2026 • Focus Gaming News
