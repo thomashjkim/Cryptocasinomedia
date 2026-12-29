@@ -15,6 +15,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: daily-wire-publish
+  cancel-in-progress: false
+
 jobs:
   publish_daily_wire:
     runs-on: ubuntu-latest
