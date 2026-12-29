@@ -1,7 +1,7 @@
 # CryptoCasinoMedia Living Brain (Autonomous Agent Status)
 
 - **Status**: HEALTHY
-- **Last Cycle**: 2026-12-29T21:41:14Z
+- **Last Cycle**: 2026-12-29T21:59:39Z
 - **Total Indexed Corpus**: 75,233 articles
 - **Articles (Last 7 Days)**: 40
 - **JSON Endpoint**: https://cryptocasinomedia.com/brain/data.json
@@ -10,19 +10,19 @@
 ## Agent Execution Log
 | Agent Step | Status | Duration | Summary |
 | --- | --- | --- | --- |
-| Analyst: Trackers | PASS | 5.1s | - /trackers/igaming-ma-funding-tracker-2026/ (2,360 matched releases, latest: 2026-12-21) |
-| Analyst: Companies | PASS | 26.9s | Top 5 entities: Bitcoin (BTC) (11,587), Ethereum (ETH) (3,343), Ripple (XRP) (2,883), Binance (1,666 |
-| Analyst: Local 51-State | PASS | 113.0s | SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51  |
-| Analyst: Comparisons | PASS | 0.0s | SUCCESS: Generated /compare/ hub + 20 comparison pages (HTML, data.json, index.md). |
-| Analyst: Datasets | PASS | 53.5s | SUCCESS: Added /datasets/ link to Footer 'Sections' on 0 existing static HTML pages. |
-| Analyst: Agent Feeds | PASS | 2.1s | SUCCESS: Generated /feed.json (100 items), /data/latest.jsonl (1000 lines), /data/knowledge-graph.js |
+| Analyst: Trackers | PASS | 8.4s | - /trackers/igaming-ma-funding-tracker-2026/ (2,360 matched releases, latest: 2026-12-21) |
+| Analyst: Companies | PASS | 42.7s | Top 5 entities: Bitcoin (BTC) (11,587), Ethereum (ETH) (3,343), Ripple (XRP) (2,883), Binance (1,666 |
+| Analyst: Local 51-State | PASS | 177.3s | SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51  |
+| Analyst: Comparisons | PASS | 0.1s | SUCCESS: Generated /compare/ hub + 20 comparison pages (HTML, data.json, index.md). |
+| Analyst: Datasets | PASS | 91.6s | SUCCESS: Added /datasets/ link to Footer 'Sections' on 0 existing static HTML pages. |
+| Analyst: Agent Feeds | PASS | 3.2s | SUCCESS: Generated /feed.json (100 items), /data/latest.jsonl (1000 lines), /data/knowledge-graph.js |
 | MCP & SSOT Sync | PASS | 0.0s | Synced 75,233+ across: already up-to-date |
-| MCP Docs (/mcp/) | PASS | 2.0s | SUCCESS: Generated /mcp/ Quickstart page (HTML, data.json, index.md) with 10 tools. |
-| Agent Broadcast (MCP/NLWeb/WebSub) | PASS | 7.1s | SUCCESS: Agent Broadcast completed — MCP=PASS (tools=10), NLWeb=PASS, Registry=1.3.0, WebSub={'https |
-| Growth & Sales Agent | PASS | 2.1s | SUCCESS: Growth Agent generated 8 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work |
-| Sitemap & llms.txt | PASS | 3.3s | SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (163921 |
-| Auditor: CI Health Check | PASS | 2.1s | ALL CHECKS PASSED. |
-| Distribution (Clean IndexNow) | PASS | 0.4s | HTTP 200 — submitted 17 clean HTML URLs |
+| MCP Docs (/mcp/) | PASS | 3.0s | SUCCESS: Generated /mcp/ Quickstart page (HTML, data.json, index.md) with 10 tools. |
+| Agent Broadcast (MCP/NLWeb/WebSub) | PASS | 6.5s | SUCCESS: Agent Broadcast completed — MCP=PASS (tools=10), NLWeb=PASS, Registry=1.3.0, WebSub={'https |
+| Growth & Sales Agent | PASS | 3.2s | SUCCESS: Growth Agent generated 8 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work |
+| Sitemap & llms.txt | PASS | 4.6s | SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (163921 |
+| Auditor: CI Health Check | PASS | 3.3s | ALL CHECKS PASSED. |
+| Distribution (Clean IndexNow) | PASS | 0.5s | HTTP 200 — submitted 17 clean HTML URLs |
 
 ## Top Tracked Entities
 | Entity | Mentions | Corpus Share |
