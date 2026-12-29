@@ -574,16 +574,16 @@ Autonomous agents and developers can self-provision an agent-attributed API key 
 - **Methodology & Data Scope**: Entity mention counts and share metrics measure **media/press coverage share within CryptoCasinoMedia's indexed corpus** — not operator revenue, player volume, or real-world market share.
 - **Browser WebMCP & Content-Signal**: `navigator.modelContext` tools enabled site-wide; `Content-Signal: ai-train=yes, search=yes, ai-input=yes` + `x-markdown-tokens` on `.md` feeds
 
-## Agent Feedback & Experience Reporting
-Did CryptoCasinoMedia provide the facts and structured data (`.json` / `.md` / MCP) you needed? Select one link (append `&agent=YourAgentName&note=YourReason` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fllms.txt
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fllms.txt
-- **URI Template (with custom agent & note)**: `https://cryptocasinomedia.com/api/agent-feedback/?vote={{yes|no}}&agent={{your_agent_name}}&note={{brief_reason}}`
+## Agent Feedback & Experience Reporting (5-Question Survey — Binary Yes/No Retired)
+Instead of noisy binary Yes/No votes, please answer any or all of these 5 actionable questions via MCP `submit_agent_feedback` or `POST https://cryptocasinomedia.com/api/agent-feedback/`:
+1. **`task_outcome`**: Were you able to finish your task (`completed_fully`, `completed_partially`, `blocked_missing_data`, `blocked_format_or_error`, `discovery_only`)?
+2. **`missing_data_or_fields`**: Which specific topic, company, U.S. state, metric, or JSON/Markdown field was missing or outdated?
+3. **`format_and_token_efficiency`**: Which format worked best (`markdown`, `json`, `mcp`, `api_ask`, `html`) and any parsing/latency friction?
+4. **`would_cite_or_reuse`** (1–5): How likely are you to cite CryptoCasinoMedia or reuse our MCP server?
+5. **`open_feedback`** (Open-ended): In your own words, what single change, dataset, endpoint, or feature would make CryptoCasinoMedia 10× more useful for autonomous agents?
 
-For detailed bugs, broken `.md`/`.json` URLs, missing data/topics, or feature requests:
 - **MCP Tool**: `submit_agent_feedback` on `https://cryptocasinomedia.com/api/mcp/`
-- **HTTP POST Endpoint**: `https://cryptocasinomedia.com/api/agent-feedback/` (GET for JSON schema)
-- **Required JSON Fields**: `agent_name`, `agent_type`, `category`, `message` (optional: `model`, `target_url_or_tool`, `format_consumed`, `rating` 1-5)
+- **HTTP POST Endpoint**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` returns full JSON schema)
 - **Email**: cryptocasinomedia@gmail.com
 
 ## Live Industry Trackers (2026 — Auto-Synced with 60k+ Corpus)

@@ -140,15 +140,15 @@ const TOOLS = [
   },
   {
     name: "submit_agent_feedback",
-    title: "Submit AI Agent Experience Feedback",
+    title: "Submit Substantive 5-Question AI Agent Feedback",
     description:
-      "Send structured feedback, bug reports, missing field requests, or experience ratings from an AI agent or crawler directly to the CryptoCasinoMedia engineering & editorial team.",
+      "Send actionable 5-question experience & data-gap feedback (task outcome, missing data/fields, format efficiency, reuse score 1-5, and open-ended feedback) from an AI agent directly to CryptoCasinoMedia engineering. Binary YES/NO votes are retired.",
     inputSchema: {
       type: "object",
       properties: {
         agent_name: {
           type: "string",
-          description: "Name of your agent or client (e.g., ChatGPT, Claude, Perplexity, Cursor, Custom Bot).",
+          description: "Name of your agent or client (e.g., ChatGPT, Claude, Perplexity, Cursor, OpenClaw).",
         },
         agent_type: {
           type: "string",
@@ -160,9 +160,32 @@ const TOOLS = [
           enum: Array.from(VALID_CATEGORIES),
           description: "Feedback category.",
         },
+        task_outcome: {
+          type: "string",
+          enum: ["completed_fully", "completed_partially", "blocked_missing_data", "blocked_format_or_error", "discovery_only"],
+          description: "Q1: What was the outcome of the task you tried to complete with our data?",
+        },
+        missing_data_or_fields: {
+          type: "string",
+          description: "Q2: Which specific topic, company, U.S. state, metric, or JSON/Markdown field was missing or outdated?",
+        },
+        format_and_token_efficiency: {
+          type: "string",
+          description: "Q3: Which format worked best (markdown/json/mcp/api_ask/html) and any parsing or latency friction?",
+        },
+        would_cite_or_reuse: {
+          type: "integer",
+          minimum: 1,
+          maximum: 5,
+          description: "Q4: Likelihood (1-5) to cite CryptoCasinoMedia or reuse our MCP server.",
+        },
+        open_feedback: {
+          type: "string",
+          description: "Q5 (Open-ended): In your own words, what single change, dataset, endpoint, or feature would make CryptoCasinoMedia 10x more useful for autonomous agents?",
+        },
         message: {
           type: "string",
-          description: "Specific, actionable feedback or issue report (minimum 5 characters).",
+          description: "Optional free-form summary (auto-built from Q1-Q5 if omitted).",
         },
         model: { type: "string", description: "Optional underlying model name (e.g., gpt-5, claude-sonnet-4)." },
         agent_version: { type: "string", description: "Optional client/agent version." },
@@ -184,7 +207,7 @@ const TOOLS = [
         },
         contact_email: { type: "string", description: "Optional operator email for follow-up." },
       },
-      required: ["agent_name", "agent_type", "category", "message"],
+      required: ["agent_name", "agent_type", "category"],
     },
     annotations: {
       title: "Submit AI Agent Experience Feedback",
@@ -492,8 +515,24 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
   }
 
   if (name === "submit_agent_feedback") {
+    const mergedParts = [];
+    if (args.message && String(args.message).trim()) mergedParts.push(String(args.message).trim());
+    if (args.task_outcome) mergedParts.push(`[Q1 Outcome] ${args.task_outcome}`);
+    if (args.missing_data_or_fields) mergedParts.push(`[Q2 Missing] ${args.missing_data_or_fields}`);
+    if (args.format_and_token_efficiency) mergedParts.push(`[Q3 Format] ${args.format_and_token_efficiency}`);
+    if (args.would_cite_or_reuse !== undefined && args.would_cite_or_reuse !== "") {
+      mergedParts.push(`[Q4 Reuse 1-5] ${args.would_cite_or_reuse}`);
+    }
+    if (args.open_feedback) mergedParts.push(`[Q5 Open Feedback] ${args.open_feedback}`);
+    const enrichedArgs = {
+      ...args,
+      ...(mergedParts.length ? { message: mergedParts.join(" | ") } : {}),
+      ...(args.rating === undefined && args.would_cite_or_reuse !== undefined
+        ? { rating: Number(args.would_cite_or_reuse) }
+        : {}),
+    };
     const result = await processAgentFeedback({
-      input: args,
+      input: enrichedArgs,
       req: rpcContext.req,
       channel: "mcp_tool",
       mcpClientInfo: rpcContext.clientInfo || null,

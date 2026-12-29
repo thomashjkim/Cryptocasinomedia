@@ -69,7 +69,7 @@ def build_tools(corpus_label):
         ("compare_entities", "entity_a, entity_b (required)", "Read-only", "Side-by-side coverage comparison of any two tracked entities (e.g., kalshi vs polymarket)."),
         ("query_b2b_intelligence", "dataset (required), q?, year?, jurisdiction?, role?, entity?, limit?", "Read-only", "Query M&A deals, enforcement fines, exec moves, partnerships, 13-yr Pulse Index & co-occurrence graph."),
         ("submit_press_release", "company, contactEmail, headline, category, body, imageUrl?", "Write", "Validate and structure a B2B press release submission payload for editorial review."),
-        ("submit_agent_feedback", "agent_name, agent_type, category, message, rating?", "Write", "Submit structured bug reports, missing-topic gaps, or experience ratings directly to engineering."),
+        ("submit_agent_feedback", "agent_name, agent_type, category, task_outcome?, missing_data_or_fields?, format_and_token_efficiency?, would_cite_or_reuse?, open_feedback?", "Write", "Submit 5-question substantive feedback (including open-ended) directly to engineering. Binary Yes/No retired."),
     ]
 
 MCP_PROMPTS = [
