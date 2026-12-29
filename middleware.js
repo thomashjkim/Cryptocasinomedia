@@ -54,13 +54,16 @@ export default async function middleware(request) {
     headers.set("Access-Control-Allow-Origin", "*");
     headers.set("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
 
-    const linkHeader = mdResp.headers.get("link");
-    if (linkHeader) headers.set("Link", linkHeader);
     const lastMod = mdResp.headers.get("last-modified");
     if (lastMod) headers.set("Last-Modified", lastMod);
 
+    // Note: Link header is attached globally once by vercel.json — do not duplicate it here.
+
     if (request.method === "HEAD") {
-      const tokens = mdResp.headers.get("x-markdown-tokens");
+      const contentLen = parseInt(mdResp.headers.get("content-length") || "0", 10);
+      const tokens =
+        mdResp.headers.get("x-markdown-tokens") ||
+        (contentLen > 0 ? String(Math.max(1, Math.ceil(contentLen / 4))) : null);
       if (tokens) headers.set("x-markdown-tokens", tokens);
       return new Response(null, { status: 200, headers });
     }

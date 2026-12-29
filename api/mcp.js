@@ -856,12 +856,44 @@ async function executeRpcMessage(msg, rpcContext = {}) {
   }
 
   if (method === "ping") return { jsonrpc: "2.0", id, result: {} };
-  if (method === "tools/list") return { jsonrpc: "2.0", id, result: { tools: TOOLS } };
+  if (method === "tools/list") {
+    const toolsWithOutputSchema = TOOLS.map((t) =>
+      t.outputSchema
+        ? t
+        : {
+            ...t,
+            outputSchema: {
+              type: "object",
+              description: `Structured JSON response payload returned by ${t.name}.`,
+              additionalProperties: true,
+            },
+          }
+    );
+    return { jsonrpc: "2.0", id, result: { tools: toolsWithOutputSchema } };
+  }
   if (method === "tools/call") {
+    const toolResult = await handleToolCall(params && params.name, (params && params.arguments) || {}, rpcContext);
+    if (
+      toolResult &&
+      !toolResult.isError &&
+      !toolResult.structuredContent &&
+      Array.isArray(toolResult.content) &&
+      toolResult.content[0] &&
+      typeof toolResult.content[0].text === "string"
+    ) {
+      try {
+        const parsed = JSON.parse(toolResult.content[0].text);
+        if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+          toolResult.structuredContent = parsed;
+        }
+      } catch {
+        // Leave plain-text responses unchanged
+      }
+    }
     return {
       jsonrpc: "2.0",
       id,
-      result: await handleToolCall(params && params.name, (params && params.arguments) || {}, rpcContext),
+      result: toolResult,
     };
   }
   if (method === "prompts/list") return { jsonrpc: "2.0", id, result: { prompts: PROMPTS } };
