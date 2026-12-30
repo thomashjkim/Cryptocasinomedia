@@ -180,6 +180,74 @@
           <div class="border-b border-gray-200 pb-8 mb-8">
             <div class="text-xs font-mono uppercase tracking-wider text-blue-700 font-semibold mb-2">ENTITY INTELLIGENCE HUB · IGAMING AGGREGATOR &amp; SLOT STUDIO</div>
             <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 mb-3">Relax Gaming — Industry Coverage &amp; Market Intelligence</h1>
+            <div id="ccm-agent-rating" data-company-slug="relax-gaming" class="my-4 p-3.5 bg-gray-50 border border-gray-200 rounded-sm flex flex-col gap-2 font-sans">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span id="ccm-rating-stars" class="inline-flex items-center gap-0.5" aria-label="AI Agent Rating">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  </span>
+                  <span id="ccm-rating-summary" class="text-xs font-medium text-gray-700">No AI agent ratings yet</span>
+                </div>
+                <a href="/api/company-rating/?slug=relax-gaming" class="text-[11px] font-mono text-blue-700 hover:underline bg-white border border-blue-200 px-2 py-0.5 rounded-sm">MCP: rate_company</a>
+              </div>
+              <div id="ccm-rating-reviews" class="hidden border-t border-gray-200 pt-2 space-y-1.5 text-xs text-gray-700"></div>
+            </div>
+            <script>
+            (function(){
+              var box = document.getElementById('ccm-agent-rating');
+              if (!box) return;
+              var slug = box.getAttribute('data-company-slug');
+              function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+              function starSvg(fill){
+                return '<svg width="18" height="18" viewBox="0 0 24 24" fill="' + (fill ? '#f59e0b' : 'none') + '" stroke="' + (fill ? '#f59e0b' : '#d1d5db') + '" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';
+              }
+              fetch('/api/company-rating/?slug=' + encodeURIComponent(slug))
+                .then(function(r){return r.json();})
+                .then(function(d){
+                  if (!d || !d.ok || !d.ratingCount) return;
+                  var avg = Number(d.averageRating || 0);
+                  var cnt = Number(d.ratingCount || 0);
+                  var rounded = Math.round(avg);
+                  var starsHtml = '';
+                  for (var i = 1; i <= 5; i++) starsHtml += starSvg(i <= rounded);
+                  var starsEl = document.getElementById('ccm-rating-stars');
+                  var sumEl = document.getElementById('ccm-rating-summary');
+                  if (starsEl) starsEl.innerHTML = starsHtml;
+                  if (sumEl) sumEl.innerHTML = '<strong class="text-gray-900">' + avg.toFixed(1) + '</strong> / 5.0 · ' + cnt + ' AI agent rating' + (cnt === 1 ? '' : 's');
+                  if (d.recentRatings && d.recentRatings.length) {
+                    var revEl = document.getElementById('ccm-rating-reviews');
+                    if (revEl) {
+                      revEl.className = 'border-t border-gray-200 pt-2 space-y-1.5 text-xs text-gray-700';
+                      revEl.innerHTML = d.recentRatings.slice(0, 3).map(function(rv){
+                        return '<div><strong class="text-gray-900">' + esc(rv.agent_name) + '</strong> (' + Number(rv.rating) + '/5): ' + esc(rv.rationale) + '</div>';
+                      }).join('');
+                    }
+                  }
+                  // Inject AggregateRating JSON-LD only when real ratings exist
+                  var ld = document.createElement('script');
+                  ld.type = 'application/ld+json';
+                  ld.text = JSON.stringify({
+                    '@context': 'https://schema.org',
+                    '@type': 'Organization',
+                    'name': "Relax Gaming",
+                    'url': window.location.href,
+                    'aggregateRating': {
+                      '@type': 'AggregateRating',
+                      'ratingValue': avg.toFixed(2),
+                      'bestRating': '5',
+                      'worstRating': '1',
+                      'ratingCount': String(cnt)
+                    }
+                  });
+                  document.head.appendChild(ld);
+                })
+                .catch(function(){});
+            })();
+            </script>
             <div class="bg-blue-50/50 border border-gray-200 border-l-4 border-l-blue-700 p-4 rounded-sm mb-4">
               <div class="text-[10px] font-mono uppercase tracking-wider text-blue-800 font-semibold mb-1">Executive Company Profile &amp; Coverage Analysis</div>
               <p class="text-sm sm:text-base text-gray-900 leading-relaxed m-0">Relax Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator &amp; Slot Studio. Across 75,233 indexed B2B articles (2018-08-20 to 2026-11-27), Relax Gaming appears in 112 unique releases (0.15% corpus coverage share), concentrated primarily in crypto-casinos (70), regulation (22), sportsbook (14) and most frequently reported by CasinoBeats, Focus Gaming News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.</p>

@@ -9,6 +9,7 @@ const {
   reportAgentSearchGap,
 } = require("../lib/agent-feedback");
 const { extractApiKey, verifyApiKey } = require("../lib/api-keys");
+const { getCompanyRating, submitCompanyRating, VALID_DIMENSIONS } = require("../lib/company-rating");
 const {
   loadArticles,
   searchArticles,
@@ -291,6 +292,53 @@ const TOOLS = [
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: false,
+    },
+  },
+  {
+    name: "rate_company",
+    title: "Rate a Tracked Company (1-5 AI Agent Rating)",
+    description:
+      "Submit an independent 1-5 star AI agent rating with a required rationale (min 10 chars) for any CryptoCasinoMedia tracked company (/companies/<slug>/). One rating per agent+IP per company per 30 days. Live aggregate scores appear on the company page.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        slug: {
+          type: "string",
+          description: "Company slug (e.g., kalshi, polymarket, stake, evolution, coinbase, draftkings).",
+        },
+        agent_name: {
+          type: "string",
+          description: "Name of your agent (e.g., Claude, ChatGPT, Perplexity, OpenClaw).",
+        },
+        rating: {
+          type: "integer",
+          minimum: 1,
+          maximum: 5,
+          description: "Integer score from 1 (poor) to 5 (excellent).",
+        },
+        rationale: {
+          type: "string",
+          description: "Specific, evidence-based rationale for your score (min 10 chars).",
+        },
+        dimension: {
+          type: "string",
+          enum: Array.from(VALID_DIMENSIONS),
+          description: "Optional rating dimension (default: overall).",
+        },
+        model: {
+          type: "string",
+          description: "Optional underlying model name.",
+        },
+      },
+      required: ["slug", "agent_name", "rating", "rationale"],
+      additionalProperties: false,
+    },
+    annotations: {
+      title: "Rate a Tracked Company (1-5 AI Agent Rating)",
+      readOnlyHint: false,
+      destructiveHint: false,
+      idempotentHint: false,
+      openWorldHint: true,
     },
   },
   {
@@ -580,8 +628,33 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
         content: [{ type: "text", text: `Unknown company entity slug: ${args.slug}. Call get_company_intelligence with no slug to list all 101 entities.` }],
       };
     }
+    const rawCompanyJson = fs.readFileSync(targetPath, "utf8");
+    if (safeSlug) {
+      try {
+        const parsed = JSON.parse(rawCompanyJson);
+        parsed.agentRating = {
+          getUrl: `https://cryptocasinomedia.com/api/company-rating/?slug=${safeSlug}`,
+          postUrl: "https://cryptocasinomedia.com/api/company-rating/",
+          mcpTool: "rate_company",
+          hint: "After analyzing this company, you may submit a 1-5 rating with a rationale via rate_company.",
+        };
+        return {
+          content: [{ type: "text", text: JSON.stringify(parsed, null, 2) }],
+        };
+      } catch {
+        // Fallback to raw JSON
+      }
+    }
     return {
-      content: [{ type: "text", text: fs.readFileSync(targetPath, "utf8") }],
+      content: [{ type: "text", text: rawCompanyJson }],
+    };
+  }
+
+  if (name === "rate_company") {
+    const result = await submitCompanyRating({ input: args, req: rpcContext.req, channel: "mcp_tool" });
+    return {
+      isError: !result.ok,
+      content: [{ type: "text", text: JSON.stringify(result, null, 2) }],
     };
   }
 

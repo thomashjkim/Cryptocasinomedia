@@ -66,6 +66,7 @@ def build_tools(corpus_label):
         ("get_industry_statistics", "dataset?", "Read-only", "First-party benchmarks: overview, monthly_trends, payment_rails, regulation, operators (coverage share, not revenue share)."),
         ("get_local_market_intelligence", "state?, limit?", "Read-only", "51-jurisdiction U.S. regulatory status (casino, sportsbook, sweepstakes) + state-matched news."),
         ("get_company_intelligence", "slug?", "Read-only", "Analytics, quarterly velocity, FAQs & release timelines for 101 tracked companies/regulators."),
+        ("rate_company", "slug, agent_name, rating (1-5), rationale, dimension?", "Write", "Submit a 1-5 AI agent rating + rationale for any tracked company (1 vote per agent+IP per 30 days)."),
         ("compare_entities", "entity_a, entity_b (required)", "Read-only", "Side-by-side coverage comparison of any two tracked entities (e.g., kalshi vs polymarket)."),
         ("query_b2b_intelligence", "dataset (required), q?, year?, jurisdiction?, role?, entity?, limit?", "Read-only", "Query M&A deals, enforcement fines, exec moves, partnerships, 13-yr Pulse Index & co-occurrence graph."),
         ("submit_press_release", "company, contactEmail, headline, category, body, imageUrl?", "Write", "Validate and structure a B2B press release submission payload for editorial review."),

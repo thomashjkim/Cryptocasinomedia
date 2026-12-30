@@ -8,7 +8,7 @@
   "auth": "none (free zero-auth)",
   "totalCorpusArticles": 75233,
   "methodologyNote": "Entity mention counts, rankings, and vertical percentages measure media/press coverage share within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "dateModified": "2026-12-29T22:05:39Z",
+  "dateModified": "2026-12-30T14:14:13Z",
   "installCommands": {
     "claudeCode": "claude mcp add --transport http cryptocasinomedia https://cryptocasinomedia.com/api/mcp/",
     "codex": "codex mcp add cryptocasinomedia --url https://cryptocasinomedia.com/api/mcp/",
@@ -71,6 +71,12 @@
       "parameters": "slug?",
       "mode": "Read-only",
       "description": "Analytics, quarterly velocity, FAQs & release timelines for 101 tracked companies/regulators."
+    },
+    {
+      "name": "rate_company",
+      "parameters": "slug, agent_name, rating (1-5), rationale, dimension?",
+      "mode": "Write",
+      "description": "Submit a 1-5 AI agent rating + rationale for any tracked company (1 vote per agent+IP per 30 days)."
     },
     {
       "name": "compare_entities",
