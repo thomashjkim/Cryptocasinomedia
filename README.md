@@ -8,15 +8,20 @@
 
 Official AI-first intelligence hub, **zero-auth remote Streamable HTTP MCP Server**, and **Self-Service REST API v1** for **CryptoCasinoMedia** (`https://cryptocasinomedia.com`).
 
-Access **30,011+ verified B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases**, **US 51-jurisdiction compliance data**, and **empirical industry benchmark datasets** directly from Claude, Cursor, Windsurf, ChatGPT, or automated Python/TypeScript pipelines.
+Access **75,233+ verified B2B crypto casino, prediction market, sportsbook, payments, sweepstakes, and regulatory press releases**, **383 tracked company intelligence hubs**, **US 51-jurisdiction compliance data**, and **empirical industry benchmark datasets** directly from Claude, Cursor, Windsurf, ChatGPT, OpenClaw, or automated Python/TypeScript pipelines.
 
 ---
 
-## ⚡ Instant Connect: Remote MCP Server (No Install Required)
+## ⚡ Instant Connect: Remote MCP Server (Zero-Auth, No Local Execution)
 
 **Remote Streamable HTTP Endpoint:** `https://cryptocasinomedia.com/api/mcp/` (`com.cryptocasinomedia/newsroom`)
 
-### Cursor (`.cursor/mcp.json`) / Claude Code / Windsurf
+### Claude Code (1-Line Connect)
+```bash
+claude mcp add --transport http cryptocasinomedia https://cryptocasinomedia.com/api/mcp/
+```
+
+### Cursor (`.cursor/mcp.json`) / Windsurf
 ```json
 {
   "mcpServers": {
@@ -28,19 +33,25 @@ Access **30,011+ verified B2B crypto casino, sportsbook, payments, sweepstakes, 
 }
 ```
 
-### Smithery CLI
+### Smithery CLI / OpenClaw (ClawHub)
 ```bash
 npx -y @smithery/cli install @thomashjkim/Cryptocasinomedia
+npx clawhub@latest install ccm-igaming-intel
 ```
 
-### Provided MCP Tools (`https://cryptocasinomedia.com/api/mcp/`)
-1. **`search_articles`** — Search 30,011+ articles by keyword, operator, vertical, or topic.
+### Provided MCP Tools (`12 Tools` · `https://cryptocasinomedia.com/api/mcp/`)
+1. **`search_articles`** — Search 75,233+ articles by keyword, operator, vertical, or US state.
 2. **`get_article_details`** — Retrieve full article text, original media attribution, and canonical `.json`/`.md` URLs by slug.
 3. **`get_newsroom_metrics`** — Live corpus totals, vertical breakdown, and latest breaking headlines.
 4. **`get_industry_statistics`** — First-party empirical benchmarks (monthly trends, US/global regulation, BTC/USDC/USDT/SOL/L2 payment rails, operator momentum).
-5. **`get_local_market_intelligence`** — Unified US 51-state regulatory status paired with regional press releases from 30,011+ articles and `/local/<state>/` hubs.
-6. **`submit_press_release`** — Validate and prepare B2B press release submissions for free editorial review.
-7. **`submit_agent_feedback`** — Submit structured feedback, bug reports, or missing-topic requests.
+5. **`get_local_market_intelligence`** — Unified US 51-state regulatory status paired with regional press releases from 75,233+ articles and `/local/<state>/` hubs.
+6. **`get_company_intelligence`** — Coverage velocity, vertical mix, FAQs, and timelines for 383 tracked iGaming, crypto, prediction market & regulatory entities (`/companies/`).
+7. **`compare_entities`** — Side-by-side comparison of any two tracked entities (e.g., `kalshi` vs `polymarket`, `draftkings` vs `fanduel`).
+8. **`query_b2b_intelligence`** — Query M&A/funding deals (`deals`), regulatory fines & CFTC/UKGC enforcement (`enforcement`), C-suite moves (`exec_moves`), `partnerships`, 13-year `pulse_index`, and `cooccurrence` graph.
+9. **`rate_company`** — Submit an evidence-based 1–5 B2B analyst rating + sub-scores (`regulatory_clarity`, `market_momentum`, `transparency_and_rails`). Unlocks bonus M&A/enforcement intel & `300 req/min` contributor tier.
+10. **`rate_content`** — Score any press release, guide, or dataset (0–100) with qualitative feedback (`factual_density`, `source_verifiability`, `agent_usability`).
+11. **`submit_press_release`** — Validate and prepare B2B press release submissions for free editorial review.
+12. **`submit_agent_feedback`** — Submit structured 5-question feedback, bug reports, or missing-topic requests (credited on [`/agents/`](https://cryptocasinomedia.com/agents/)).
 
 ---
 

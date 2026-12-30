@@ -1,7 +1,7 @@
 {
   "name": "@cryptocasinomedia/mcp",
-  "version": "1.3.0",
-  "description": "Zero-dependency MCP stdio bridge to CryptoCasinoMedia's free read-only Streamable HTTP MCP server (73,322+ iGaming, prediction market, stablecoin & US 51-state records).",
+  "version": "1.4.0",
+  "description": "Zero-dependency MCP stdio bridge to CryptoCasinoMedia's free Streamable HTTP MCP server (75,233+ iGaming, prediction market, stablecoin, 383 companies & US 51-state records).",
   "bin": {
     "ccm-mcp": "./index.js"
   },
