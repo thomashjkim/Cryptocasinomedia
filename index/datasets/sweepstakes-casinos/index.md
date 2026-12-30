@@ -1,12 +1,23 @@
-# US 51-State Sweepstakes Casino Legal Matrix (2026)
+# US 51-State Sweepstakes Casino Legal & Enforcement Matrix (2026) — CryptoCasinoMedia
 
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json
-- **CSV Download**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv
-- **Sample Size**: 75,233 articles + 51 US jurisdictions (updated 2026-12-30T14:50:27Z)
+- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md
 
-## Sweepstakes Enforcement & Coverage Signals
-| Signal | Mentions | Share (%) |
+> State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 75,233 indexed articles.
+
+DATASET 05 · US SWEEPSTAKES COMPLIANCE
+
+## US 51-State Sweepstakes Casino Legal Matrix (2026)
+
+Complete 51-jurisdiction US sweepstakes legal status tracker paired with empirical enforcement & legislative mention counts across 75,233 indexed articles.
+
+[JSON (data.json)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv)
+
+### Sweepstakes Coverage & Enforcement Signals
+
+| Tracked Signal | Article Mentions | Corpus Share (%) |
 | --- | --- | --- |
 | Sweepstakes Casino / Social Casino | 465 | 0.62% |
 | Cease & Desist / AG Enforcement | 112 | 0.15% |
@@ -16,8 +27,9 @@
 | High 5 / McLuck / Pulsz | 7 | 0.01% |
 | SPGA / Industry Coalition | 12 | 0.02% |
 
-## US 51-State Sweepstakes Legal Matrix
-| State | Code | Sweepstakes Status | Online Casino |
+### US 51-State Sweepstakes Status Matrix
+
+| State / DC | Code | Sweepstakes Legal Status | Real-Money Online Casino |
 | --- | --- | --- | --- |
 | Alabama | AL | Available (Standard promotional rules under Ala. Code § 13A-12-20) | Unauthorized / Prohibited |
 | Alaska | AK | Available (Standard AMOE required under Alaska Stat. § 11.66.200) | Unauthorized / Prohibited |
@@ -70,3 +82,10 @@
 | West Virginia | WV | Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly) | Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.) |
 | Wisconsin | WI | Available (Standard promotional rules under Wis. Stat. § 945.01) | Unauthorized (Tribal retail casinos operational under compacts) |
 | Wyoming | WY | Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101) | Unauthorized (Tribal retail gaming operational) |
+
+---
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/

@@ -1289,9 +1289,9 @@ def renderArticlePage(slug):
     promoted_aside_html = """<a href="/guides/regulation-2026" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Regulation 2026</a><a href="/guides/sweepstakes-market" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Sweepstakes</a><a href="/guides/gamblefi-telegram" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> GambleFi</a>"""
     def _topic_href(t_str):
         ts = re.sub(r"[^a-z0-9-]", "", str(t_str).lower().strip().replace(" ", "-"))
-        if ts and os.path.isdir(os.path.join(OUTPUT_DIR, "topic", ts)):
+        if ts and os.path.isdir(os.path.join(output_base_dir, "topic", ts)):
             return f"/topic/{ts}/"
-        if ts and os.path.isdir(os.path.join(OUTPUT_DIR, "companies", ts)):
+        if ts and os.path.isdir(os.path.join(output_base_dir, "companies", ts)):
             return f"/companies/{ts}/"
         return None
     topicsHtml = promoted_aside_html + "".join([

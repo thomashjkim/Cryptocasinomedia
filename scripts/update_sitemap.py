@@ -457,6 +457,7 @@ for article in published_sorted[:30]:
       <description>{desc_clean}</description>
     </item>""")
 
+rss_items_str = "\n".join(rss_items)
 rss_xml_content = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -465,7 +466,7 @@ rss_xml_content = f"""<?xml version="1.0" encoding="UTF-8"?>
     <description>Official press releases, operator announcements, and B2B news from the crypto casino and iGaming sector.</description>
     <language>en-us</language>
     <atom:link href="https://cryptocasinomedia.com/rss.xml" rel="self" type="application/rss+xml" />
-{"\n".join(rss_items)}
+{rss_items_str}
   </channel>
 </rss>
 """
