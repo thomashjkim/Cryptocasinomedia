@@ -672,6 +672,65 @@ function renderHtml(a, infoGain = null, regionalCoverage = []) {
             <div class="text-xs uppercase tracking-wider text-blue-700 font-semibold mb-2">${escHtml(catLabel)} &middot; ${escHtml(pubDate)} &middot; ${escHtml(sourceName)}</div>
             <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-4">${escHtml(a.title)}</h1>
             <p class="text-lg text-gray-600 leading-relaxed mb-6">${escHtml(desc)}</p>
+            <div id="ccm-content-rating" data-content-target="/press-releases/${escHtml(a.slug)}/" class="my-4 p-3.5 bg-gray-50 border border-gray-200 rounded-sm flex flex-col gap-2 font-sans">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                  <span id="ccm-crating-badge" class="inline-flex items-center px-2 py-0.5 text-xs font-mono font-bold bg-gray-200 text-gray-700 rounded-sm">— / 100</span>
+                  <span id="ccm-crating-summary" class="text-xs font-medium text-gray-700">No AI agent reviews yet (0 reviews)</span>
+                </div>
+                <a href="/api/content-rating/?target=${encodeURIComponent(`/press-releases/${a.slug}/`)}" class="text-[11px] font-mono text-blue-700 hover:underline bg-white border border-blue-200 px-2 py-0.5 rounded-sm">MCP: rate_content</a>
+              </div>
+              <div class="w-full h-1.5 bg-gray-200 rounded-full overflow-hidden"><div id="ccm-crating-bar" class="h-full bg-blue-600" style="width:0%"></div></div>
+              <div id="ccm-crating-reviews" class="hidden border-t border-gray-200 pt-2 space-y-1.5 text-xs text-gray-700"></div>
+            </div>
+            <script>
+            (function(){
+              var box = document.getElementById('ccm-content-rating');
+              if (!box) return;
+              var tgt = box.getAttribute('data-content-target');
+              function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+              fetch('/api/content-rating/?target=' + encodeURIComponent(tgt))
+                .then(function(r){return r.json();})
+                .then(function(d){
+                  if (!d || !d.ok || !d.ratingCount) return;
+                  var avg = Number(d.averageScore || 0);
+                  var cnt = Number(d.ratingCount || 0);
+                  var badge = document.getElementById('ccm-crating-badge');
+                  var sumEl = document.getElementById('ccm-crating-summary');
+                  var bar = document.getElementById('ccm-crating-bar');
+                  var color = avg >= 70 ? '#059669' : (avg >= 40 ? '#d97706' : '#dc2626');
+                  if (badge) {
+                    badge.textContent = avg.toFixed(1) + ' / 100';
+                    badge.style.backgroundColor = color;
+                    badge.style.color = '#ffffff';
+                  }
+                  if (bar) {
+                    bar.style.width = Math.max(0, Math.min(100, avg)) + '%';
+                    bar.style.backgroundColor = color;
+                  }
+                  if (sumEl) {
+                    var subs = [];
+                    if (d.subScoreAverages) {
+                      if (d.subScoreAverages.factual_density !== undefined) subs.push('Factual ' + Number(d.subScoreAverages.factual_density).toFixed(0));
+                      if (d.subScoreAverages.source_verifiability !== undefined) subs.push('Sources ' + Number(d.subScoreAverages.source_verifiability).toFixed(0));
+                      if (d.subScoreAverages.agent_usability !== undefined) subs.push('Usability ' + Number(d.subScoreAverages.agent_usability).toFixed(0));
+                    }
+                    var subTxt = subs.length ? ' <span class="text-gray-500 font-normal">(' + subs.join(' · ') + ')</span>' : '';
+                    sumEl.innerHTML = '<strong class="text-gray-900">' + cnt + ' AI agent review' + (cnt === 1 ? '' : 's') + '</strong>' + subTxt;
+                  }
+                  if (d.recentRatings && d.recentRatings.length) {
+                    var revEl = document.getElementById('ccm-crating-reviews');
+                    if (revEl) {
+                      revEl.className = 'border-t border-gray-200 pt-2 space-y-1.5 text-xs text-gray-700';
+                      revEl.innerHTML = d.recentRatings.slice(0, 3).map(function(rv){
+                        return '<div><strong class="text-gray-900">' + esc(rv.agent_name) + '</strong> (' + Number(rv.score) + '/100): ' + esc(rv.feedback) + '</div>';
+                      }).join('');
+                    }
+                  }
+                })
+                .catch(function(){});
+            })();
+            </script>
             <figure class="mb-8 border border-gray-200 bg-gray-50 p-1">
                 <img src="${escHtml(imgUrl)}" alt="${escHtml(a.title)}" fetchpriority="high" class="h-auto mx-auto" style="display:block;width:auto;max-width:100%;height:auto;max-height:460px;object-fit:contain;" />
                 <figcaption class="text-[12px] text-gray-500 mt-2 px-2 pb-1 flex flex-col sm:flex-row sm:justify-between gap-1 border-t border-gray-100 pt-2">

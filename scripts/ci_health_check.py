@@ -347,6 +347,16 @@ def check_data_and_template_invariants():
     else:
         ok("Zero public pages have noindex (only private /admin/ and /amplifier/)")
 
+    # 7h. Content rating UI widget present in press-releases
+    missing_crating = []
+    for hp in glob.glob(os.path.join(ROOT, "index/press-releases/*/index.html")):
+        if "ccm-content-rating" not in open(hp, encoding="utf-8", errors="ignore").read():
+            missing_crating.append(os.path.basename(os.path.dirname(hp)))
+    if missing_crating:
+        err(f"{len(missing_crating)} press release HTML pages missing #ccm-content-rating: {missing_crating[:5]}")
+    else:
+        ok("All static press release HTML pages embed #ccm-content-rating (0-100 score + review count)")
+
 
 def check_runtime_api_smoke(true_count):
     print("\n8. Live Node.js API & MCP Runtime Smoke Tests")
