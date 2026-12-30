@@ -169,5 +169,22 @@
       "Wheel of Fortune&nbsp;Frenzy is the first in a series of live dealer games planned for release by IGT. Following its Michigan debut, the game is expected to launch across other North American regulated iGaming markets.",
       "For more information on IGT, visit IGT.com,&nbsp;or follow us on LinkedIn&nbsp;and YouTube."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dea-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

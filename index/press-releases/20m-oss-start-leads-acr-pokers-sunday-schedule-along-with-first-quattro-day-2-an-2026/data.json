@@ -169,5 +169,22 @@
       "Separate Day and Evening Series leaderboards offer over $77,000 in added cash prizes and tournament tickets.",
       "The Quattro reaches its first Day 2 Sunday at 2:30 p.m. ET, when bounties become active. Its weekly Mystery PKOs guarantee $50,000 for $33, $20,000 for $5.50 and $5,000 for $1.10. Top mystery bounties are $5,000, $1,500 and $250, respectively. Qualifying stacks combine; the final Sunday Day 1 starts at 12:05 p.m. ET."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

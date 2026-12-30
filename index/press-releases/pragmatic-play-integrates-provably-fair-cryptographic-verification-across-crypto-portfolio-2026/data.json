@@ -169,5 +169,22 @@
       "The studio confirmed that over 150 slot titles and its entire portfolio of crash-style games have already been updated, with live dealer cryptographic verification features slated for deployment in early 2027.",
       "As regulatory bodies increasingly examine algorithmic transparency, industry analysts believe Pragmatic Play's proactive adoption of client-side verification will establish a new benchmark for B2B content suppliers operating in dual fiat-crypto ecosystems."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=pragmatic-play-integrates-provably-fair-cryptographic-verification-across-crypto-portfolio-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

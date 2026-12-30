@@ -176,5 +176,22 @@
       "Industry analysts project that migrating high-volume cashier operations to dedicated app-chains will reduce operational infrastructure costs for major crypto casinos by up to 45 percent over the next fiscal year.",
       "BC.GAME leadership confirmed that developer documentation and software development kits will be made available to select white-label partners in Q1 2027, fostering an interoperable liquidity network across multiple tier-one brands."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=bcgame-integrates-arbitrum-orbit-for-instant-layer-2-stablecoin-settlement-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

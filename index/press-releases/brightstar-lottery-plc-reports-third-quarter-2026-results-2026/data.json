@@ -169,5 +169,22 @@
       "Revenue was $1.78 billion in the year-to-date period of 2026, down 4% versus $1.84 billion in 2025 as increases in product sales and other service revenue were more than offset by increased service revenue amortization and the transition of the UK contract.",
       "Income from continuing operations was $45 million compared to $95 million in the prior-year period, primarily resulting from:"
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=brightstar-lottery-plc-reports-third-quarter-2026-results-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

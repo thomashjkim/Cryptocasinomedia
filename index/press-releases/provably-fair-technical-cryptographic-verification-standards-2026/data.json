@@ -159,5 +159,22 @@
       "Once the round completes, the Server Seed is revealed to the player. The player's client then uses the HMAC-SHA256 protocol to combine the revealed Server Seed, the Client Seed, and the Nonce to generate a cryptographic hex string. The first few bytes of this hex string are converted into a decimal value, which is then mapped to the game outcome (such as a card value or roulette slot). If the calculated hex matches the original hash provided, it is mathematically proven that the outcome was not manipulated.",
       "“Provably Fair 2.0 is the definitive answer to the growing demand for E-E-A-T credibility in digital gaming,” remarked Sophia Chen, Regulatory Editor at CryptoCasinoMedia. “By shifting the verification burden from blind trust in centralized certifiers to absolute cryptographic mathematics, operators can build unshakeable trust with high-roller players and satisfy the rigorous transparency demands of modern international licensing boards.”"
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=provably-fair-technical-cryptographic-verification-standards-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

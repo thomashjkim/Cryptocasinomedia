@@ -167,5 +167,22 @@
       "Most Day 1 flights take about two hours and 20 minutes. Players who advance from multiple flights combine their eligible stacks for Day 2. The final flights start early Monday, December 28.",
       "Day 2 starts Monday at 1:05 p.m. ET, when mystery bounties go live. The player who reveals the $250,000 top bounty receives $125,000 immediately, with the other $125,000 added to that player's visible progressive bounty. Play continues until the final table is set. Finalists return Tuesday, December 29, at 2:05 p.m. ET."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

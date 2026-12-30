@@ -169,5 +169,22 @@
       "Designed with convenience at its core, the Resorts World Bet app allows players to register in minutes, securely manage their accounts, access exclusive promotions and explore an extensive library of online casino games—all through a streamlined mobile interface built for speed and ease of use. The platform also incorporates advanced security measures, responsible gaming tools and a frictionless user experience from registration through gameplay.",
       "Backed by the global Resorts World brand, the mobile app reflects the company's longstanding commitment to innovation, exceptional customer service and responsible gaming while continuing to elevate the online casino experience for New Jersey players. Eligible new players can also take advantage of introductory promotions available through the mobile app, with additional features, exclusive offers and platform enhancements planned throughout the year."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

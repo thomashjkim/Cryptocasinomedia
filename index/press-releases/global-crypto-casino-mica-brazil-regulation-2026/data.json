@@ -177,5 +177,22 @@
       "Brazil regulated iGaming market opened January 2025 and has attracted crypto-native sportsbooks. Industry analysts project $25 to $40 billion in annual volume by 2028.",
       "Advocacy work has intensified in Brussels, Valletta, and Willemstad as the sector engages regulators on MiCA implementation details."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=global-crypto-casino-mica-brazil-regulation-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

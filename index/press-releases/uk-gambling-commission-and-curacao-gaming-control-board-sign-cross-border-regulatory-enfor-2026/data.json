@@ -182,5 +182,22 @@
       "Compliance officers across the crypto casino and Web3 betting sectors are advised to audit their operational footprints immediately. The joint task force will begin active monitoring of cross-border traffic flows starting December 1, 2026.",
       "Legal analysts predict this bilateral agreement will serve as a foundational template for future regulatory cooperation between Caribbean licensing hubs and major European market watchdogs."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=uk-gambling-commission-and-curacao-gaming-control-board-sign-cross-border-regulatory-enfor-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

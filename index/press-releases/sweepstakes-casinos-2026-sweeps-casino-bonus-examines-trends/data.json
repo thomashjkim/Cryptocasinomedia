@@ -177,5 +177,22 @@
       "“Reaching one million daily active users is a proud moment for our team,” said the CEO of VGW, Chumba's parent company. “We will continue to innovate and deliver the best social casino experience to our loyal players across the United States.”",
       "The upcoming expansion will introduce exclusive in-house slot titles and a modernized loyalty system, offering more daily rewards and sweepstakes promotions."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=sweepstakes-casinos-2026-sweeps-casino-bonus-examines-trends",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

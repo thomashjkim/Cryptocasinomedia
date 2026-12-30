@@ -170,5 +170,22 @@
       "\"Stablecoins have achieved undeniable product-market fit as global digital settlement currencies, but institutional holders require deeper on-chain utility and yield opportunities,\" said Carlos Domingo, CEO and Co-Founder of Securitize. \"Acquiring River One equips Securitize to connect scalable digital dollar liquidity directly to premier credit originators worldwide.\"",
       "The transaction is scheduled to close in the fourth quarter of 2026, subject to customary closing conditions and regulatory approvals."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=securitize-to-acquire-river-one-connecting-stablecoin-capital-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -181,5 +181,22 @@
       "Industry analysts note that this vertical integration could trigger a broader wave of tier-1 crypto casinos developing proprietary application layers rather than depending on general-purpose smart contract platforms, particularly as regulatory scrutiny demands greater transparency and auditable on-chain logs.",
       "Rollbit confirmed that the rollout is complete for desktop and mobile web clients, with native application updates scheduled for release across iOS and Android ecosystems by the end of the fourth quarter."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=rollbit-deploys-solana-based-app-chain-to-scale-high-frequency-web3-casino-operations-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

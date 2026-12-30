@@ -169,5 +169,22 @@
       "Two other tournaments on Sunday's OSS schedule exceeded their guarantees. EndlessJew earned $87,853 for first place in the $630 Sunday High Roller, and MatasSembolas collected $35,297 for first place in the $630 Euro Special.",
       "The final $1,050 WSOP Paradise Mega Satellite awarded eight $30,000 packages from 180 entries. ACR Poker added $60,000 to meet the $240,000 guarantee after a $50,000 overlay the previous Sunday."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=themalimauler-wins-first-main-event-of-acr-pokers-20m-oss-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

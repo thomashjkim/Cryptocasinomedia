@@ -167,5 +167,22 @@
       "\"Money apps like Plasma are judged by how quickly they solve a problem for users. Plasma is built for people who rely on dollars every day, and MoonPay Headless Onramps let them fund their accounts without leaving the app. We're proud to provide the infrastructure underneath,\" said Andres Lamothe, Vice President of Partnerships at MoonPay.",
       "To learn more about MoonPay Headless Onramps, visit moonpay.com/business/ramps."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

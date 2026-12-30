@@ -170,5 +170,22 @@
       "The rollout aligns with broader market trends pointing toward the dominance of stablecoins in digital entertainment verticals. By decoupling crypto wagering from the native volatility of assets like Bitcoin and Ethereum, operators can offer predictable treasury management and streamlined accounting practices.",
       "Soft2Bet confirmed that the Layer-2 payment module is immediately available to all existing partners via an API update, with custom SDKs offered for bespoke enterprise implementations looking to tap into burgeoning Web3 liquidity pools across Asia-Pacific and Latin American markets."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=soft2bet-deploys-layer-2-stablecoin-cashier-to-streamline-high-volume-crypto-casino-transa-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

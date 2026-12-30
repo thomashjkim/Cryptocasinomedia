@@ -177,5 +177,22 @@
       "Founded in 2017 by Ed Craven and Bijan Tehrani, Stake has become the de facto benchmark for the crypto casino sector.",
       "Industry analysts note that Stake dominance reflects winner-takes-most dynamics where brand trust and liquidity depth create self-reinforcing competitive moats."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=stake-10-billion-monthly-bets-largest-crypto-casino-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

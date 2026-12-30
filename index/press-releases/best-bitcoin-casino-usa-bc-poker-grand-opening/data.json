@@ -173,5 +173,22 @@
       "The platform's integration of native blockchain rails enables instant settlement, solving one of the most persistent consumer pain points in digital gaming: payout delays. By combining this backend efficiency with a low-barrier entry offer, BC Poker aims to disrupt the incumbent operators.",
       "Players located in permitted regions can access the platform immediately, utilizing Bitcoin and other leading digital assets for seamless liquidity management."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=best-bitcoin-casino-usa-bc-poker-grand-opening",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

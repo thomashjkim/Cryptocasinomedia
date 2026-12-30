@@ -172,5 +172,22 @@
       "Market observers suggest that Cafe Casino is leveraging high-value upfront promotions to capture a dominant share of the shifting online demographic. The real money spins are allocated across specific high-RTP titles, ensuring players experience the platform's premium game suite.",
       "Full cryptographic verification and KYC protocols apply prior to withdrawal, maintaining the operator's strict adherence to industry compliance standards."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=200-no-deposit-bonus-200-free-spins-real-money-cafe-casino",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

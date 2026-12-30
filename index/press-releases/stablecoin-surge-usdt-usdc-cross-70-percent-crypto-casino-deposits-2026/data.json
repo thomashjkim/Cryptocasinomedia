@@ -172,5 +172,22 @@
       "Regulatory compliance has also fueled stablecoin integration. With the full enforcement of the European Union's Markets in Crypto-Assets (MiCA) regulation, operators utilizing compliant E-Money Token (EMT) issuers can maintain formal relationships with European payment processors while guaranteeing transparency and source-of-funds verification.",
       "“Stablecoins have transformed crypto casinos from speculative novelty into mainstream enterprise financial infrastructure,” commented Sophia Chen, Regulatory Editor at CryptoCasinoMedia. “By combining sub-minute settlement with fiat price predictability, operators can attract traditional sportsbook users who previously hesitated to manage volatile crypto assets.”"
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=stablecoin-surge-usdt-usdc-cross-70-percent-crypto-casino-deposits-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

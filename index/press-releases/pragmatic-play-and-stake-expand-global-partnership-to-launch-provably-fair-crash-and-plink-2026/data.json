@@ -176,5 +176,22 @@
       "Both companies confirmed plans to introduce Web3 wallet signature authentication for bonus buy features, enabling decentralized reward distribution without requiring traditional user database lookups.",
       "The partnership underscores the maturation of crypto-focused game development, shifting from unpolished indie titles to studio-grade entertainment backed by rigorous regulatory certification."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=pragmatic-play-and-stake-expand-global-partnership-to-launch-provably-fair-crash-and-plink-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -169,5 +169,22 @@
       "The update also introduces a new re-entry balance tracker that aggregates rebuy histories across multi-flight tournaments, automated bet-slider customizations, and upgraded multi-table tiling performance for high-volume players.",
       "With crypto deposits and payouts operating seamlessly via Bitcoin, Ethereum, and major stablecoins, ACR Poker continues to expand its flagship tournament guarantees heading into the winter championship schedule."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-poker-november-software-release-screenshield-security-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

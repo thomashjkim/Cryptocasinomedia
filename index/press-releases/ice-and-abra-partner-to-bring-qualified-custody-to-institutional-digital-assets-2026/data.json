@@ -168,5 +168,22 @@
       "The alliance directly addresses regulatory mandates for segregated client funds, providing verifiable proof-of-reserves and automated daily audit feeds for corporate participants.",
       "By marrying Wall Street exchange safeguards with agile digital asset rails, the partnership provides a trusted blueprint for corporate cryptocurrency management."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

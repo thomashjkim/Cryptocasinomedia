@@ -170,5 +170,22 @@
       "Distribution will occur via the single Pragmatic Play API, allowing hundreds of tier-1 operator partners to plug the Web3 titles directly into existing lobbies without extra technical integration.",
       "Initial deployment data indicates strong cross-selling performance, particularly among younger demographics accustomed to fast-paced, community-driven multiplayer gambling formats."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=pragmatic-play-secures-multi-jurisdictional-certification-for-provably-fair-web3-crash-mec-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

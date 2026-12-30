@@ -177,5 +177,22 @@
       "The proprietary geofencing technology is fully scalable, allowing VGW compliance teams to instantly update operational boundaries the moment a state gaming commission alters its legal stance.",
       "Competitors in the social casino sector are expected to follow suit, as payment processors increasingly demand proof of strict geographic containment before approving high-risk merchant accounts."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=vgw-holdings-deploys-dynamic-state-geofencing-and-enhanced-kyc-to-navigate-evolving-us-swe-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

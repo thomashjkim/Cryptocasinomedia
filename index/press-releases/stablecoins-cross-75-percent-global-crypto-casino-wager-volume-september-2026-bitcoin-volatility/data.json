@@ -183,5 +183,22 @@
       "Furthermore, the proliferation of Layer-2 rollup rails (including Arbitrum, Optimism, and Base) has driven average gas fees for stablecoin deposits below $0.02, enabling micro-wagering and high-frequency in-play sports betting that was previously economically unviable on Bitcoin’s mainnet.",
       "As global regulators in the EU (under MiCA) and the United States clarify stablecoin reserve requirements, institutional software providers and tier-1 casino operators are standardizing on multi-chain stablecoin liquidity as the permanent backbone of the international digital gaming economy."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=stablecoins-cross-75-percent-global-crypto-casino-wager-volume-september-2026-bitcoin-volatility",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

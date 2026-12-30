@@ -176,5 +176,22 @@
       "The SGA confirmed that third-party independent testing laboratories, including BMM Testlabs and Gaming Laboratories International (GLI), have established certification programs to audit platforms against the new benchmark. Operators achieving full certification will carry the SGA Verified Seal across web and mobile interfaces starting in November 2026.",
       "Industry analysts project that codified compliance will provide much-needed clarity for payment gateways and enterprise affiliates, cementing promotional social gaming as a durable and responsible segment of the North American entertainment landscape."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=us-social-gaming-association-releases-q3-2026-dual-currency-compliance-benchmark-sweepstakes-casinos",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

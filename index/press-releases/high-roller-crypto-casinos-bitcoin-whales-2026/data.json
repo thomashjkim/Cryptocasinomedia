@@ -166,5 +166,22 @@
       "“We are seeing a new class of players who want a premium, high-stakes experience tailored to their digital wealth,” a VIP relations director explained. “Our private suites provide the ultimate level of security, privacy, and gaming depth for high-net-worth individuals.”",
       "The VIP programs also feature physical perks, including luxury travel packages, exclusive event invitations, and specialized cashback terms, creating a comprehensive high-roller ecosystem."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=high-roller-crypto-casinos-bitcoin-whales-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -169,5 +169,22 @@
       "Red Rock's board of directors declared a regular cash dividend of $0.25 per Class A common share, reinforcing the company's commitment to returning capital to shareholders while maintaining a fortress balance sheet.",
       "\"Our third-quarter performance reflects the strength of our Las Vegas operating model, disciplined reinvestment in our properties, and the outstanding dedication of our team members,\" said Stephen Cootey, Executive Vice President and Chief Financial Officer."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=red-rock-resorts-announces-third-quarter-2026-financial-results-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

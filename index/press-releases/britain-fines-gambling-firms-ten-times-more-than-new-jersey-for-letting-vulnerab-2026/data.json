@@ -169,5 +169,22 @@
       "The full dataset and methodology, with links to every regulator decision, are available on request.",
       "About: Founded in 2020, CasinoReviews.net reviews and compares online casinos and publishes daily news coverage of the gambling industry. Its editorial team also produces data-led studies on gambling regulation and player protection, along with interviews with gambling specialists."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=britain-fines-gambling-firms-ten-times-more-than-new-jersey-for-letting-vulnerab-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

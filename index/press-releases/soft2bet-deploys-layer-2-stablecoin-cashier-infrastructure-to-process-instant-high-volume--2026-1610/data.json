@@ -169,5 +169,22 @@
       "The payment gateway also features an automated fiat-to-stablecoin conversion module, enabling traditional players to onboard via open banking APIs while settling the backend ledger entirely in pegged digital currencies.",
       "Soft2Bet confirmed that the upgrade is being rolled out across all proprietary white-label brands immediately, with external API licensing scheduled to open to third-party operators in the first quarter of 2027."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

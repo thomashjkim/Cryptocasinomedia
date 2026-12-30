@@ -169,5 +169,22 @@
       "The $4 million guaranteed Mini OSS runs through December 27 and offers more than $70,000 in added rewards across its Day and Evening leaderboards.",
       "Elsewhere in the Sunday schedule, ChipOllino won $61,530 after a final-table deal in the $300,000 guaranteed Sunday High Roller, and Winda won $42,101 in the $250,000 guaranteed Sunday Moneymaker."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-pokers-sunday-recap-highlights-3137-mini-oss-main-event-entries-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

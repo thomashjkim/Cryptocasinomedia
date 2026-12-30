@@ -170,5 +170,22 @@
       "The company's digital lottery division will showcase high-frequency eInstant titles, unified player account management (PAM) architectures, and real-time responsible gaming telemetry tools currently deployed across leading North American and European lottery jurisdictions.",
       "Scientific Games provides games, technology, analytics, and services to more than 150 lotteries in 50 countries around the world, supporting government beneficiaries and responsible entertainment programs globally."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=scientific-games-brings-player-journey-to-life-world-lottery-summit-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

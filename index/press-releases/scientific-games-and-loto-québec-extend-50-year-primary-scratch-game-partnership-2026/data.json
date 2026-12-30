@@ -167,5 +167,22 @@
       "The company was also awarded a contract to replace Loto-Québec's central gaming system following a competitive bid process involving global lottery technology suppliers. The technology conversion is currently underway.",
       "\"Scientific Games uses our global expertise centered around a data-driven approach that optimizes Loto-Québec's scratch game portfolio to help drive responsible growth. Our team in Montréal is deeply committed to delivering high-performing games produced locally that support Loto- Québec's broader objectives of maximizing revenues for the province and enhancing player engagement,\" said John Schulz, President, North America for Scientific Games."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=scientific-games-and-loto-qu%C3%A9bec-extend-50-year-primary-scratch-game-partnership-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

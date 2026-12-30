@@ -169,5 +169,22 @@
       "The initial installation features progressive reset values ranging from $200,000 to $1.125 million across IGT's latest DiamondRS, MegaTower, and CrystalWheel cabinet designs.",
       "\"Launching the first wide-area progressives in Massachusetts with MGM Springfield marks an exciting milestone as Wheel of Fortune Slots celebrates its 30th anniversary,\" noted Hector Fernandez, IGT Gaming CEO. \"This installation underscores our commitment to delivering top-tier performance for our casino partners.\""
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=igt-and-mgm-springfield-launch-first-wide-area-progressive-jackpots-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

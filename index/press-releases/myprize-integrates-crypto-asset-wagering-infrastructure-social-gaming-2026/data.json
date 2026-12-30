@@ -182,5 +182,22 @@
       "The rollout follows a four-month beta phase during which early users generated over $150 million in aggregate platform volume, demonstrating surging appetite for socialized, transparent on-chain gaming mechanics.",
       "MyPrize confirmed that upcoming Q4 milestones will introduce gasless wallet onboarding via account abstraction (ERC-4337) alongside localized cashier solutions tailored to emerging Latin American and Southeast Asian markets."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=myprize-integrates-crypto-asset-wagering-infrastructure-social-gaming-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

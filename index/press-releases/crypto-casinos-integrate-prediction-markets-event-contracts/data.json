@@ -165,5 +165,22 @@
       "“P2P prediction markets represent the natural evolution of online gambling,” said the Chief Product Officer of a prominent Web3 casino. “Our players want diversification. By allowing them to bet on geopolitical events and macro indicators alongside our live sportsbook, we are capturing a much broader demographic of analytical, market-minded users.”",
       "Industry watchdogs note that these new integrations face complex licensing hurdles, particularly in regions where financial derivatives and event contracts are heavily regulated. However, the use of decentralized protocols continues to accelerate cross-border adoption."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=crypto-casinos-integrate-prediction-markets-event-contracts",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

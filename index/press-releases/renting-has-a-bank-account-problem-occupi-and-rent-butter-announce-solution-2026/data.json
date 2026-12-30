@@ -169,5 +169,22 @@
       "For many renters, the application has two hurdles before anyone looks at their history: a credit score that misses how they manage money, and a payment step built around a checking account. Nearly one in three renter households (30.6%) is unbanked or underbanked, according to the FDIC's 2023 national survey.",
       "Rent Butter adds bank transaction history and credit behavior to eviction, criminal and bankruptcy checks, so operators can approve qualified applicants with thin or no credit files."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

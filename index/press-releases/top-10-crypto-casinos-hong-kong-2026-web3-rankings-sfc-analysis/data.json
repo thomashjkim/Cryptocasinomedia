@@ -162,5 +162,22 @@
       "Why It Ranked #5: Exclusive Live Dealer Lounges with Pragmatic Play & Evolution Gaming Asian Suites. Audited Provably Fair architecture implements verified provably fair RNG, responsive 24/7 localized support, and robust deposit liquidity for players in Hong Kong SAR.",
       "Why It Ranked #6: Hybrid Crypto Derivatives Trading & Non-Custodial Casino Balance Management. Audited Provably Fair architecture implements verified provably fair RNG, responsive 24/7 localized support, and robust deposit liquidity for players in Hong Kong SAR."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=top-10-crypto-casinos-hong-kong-2026-web3-rankings-sfc-analysis",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

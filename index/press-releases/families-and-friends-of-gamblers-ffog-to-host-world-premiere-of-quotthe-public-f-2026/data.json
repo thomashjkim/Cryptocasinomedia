@@ -169,5 +169,22 @@
       "\"This is about more than an industry or a policy debate,\" said Mark Gottlieb, Treasurer of FFOG and PHAI's Executive Director. \"It's about real people, families, and communities—and the importance of coming together to demand change.\"",
       "Following the premiere, participants will have the opportunity to join a live Q&amp;A with leading voices in the gambling reform movement. The discussion will address the expansion of sports betting, its impact on families, and FFOG's work to build a national reform movement."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=families-and-friends-of-gamblers-ffog-to-host-world-premiere-of-quotthe-public-f-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

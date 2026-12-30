@@ -175,5 +175,22 @@
       "The surge in headless social betting has caught the attention of tier-1 institutional platforms. Traditional crypto casino operators are actively developing headless SDKs to convert odds feeds and slot spins into shareable Blinks, creating viral distribution mechanics previously unseen in regulated gambling verticals.",
       "However, consumer protection watchdogs and compliance bodies are raising preliminary questions regarding age verification gating and jurisdiction-based IP fencing within decentralized social embeds, signaling that social micro-wagering will face heightened regulatory scrutiny heading into 2027."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=solana-actions-blinks-social-betting-boom-crypto-casinos-400m-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

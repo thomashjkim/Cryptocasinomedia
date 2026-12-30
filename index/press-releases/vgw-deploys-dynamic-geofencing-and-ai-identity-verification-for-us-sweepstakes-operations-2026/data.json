@@ -176,5 +176,22 @@
       "The rollout has been deployed across the company's flagship properties, including Chumba Casino and Global Poker, with zero discernible latency reported during peak evening user sessions.",
       "Market observers note that smaller sweepstakes operators unable to match VGW's technological compliance outlays may face consolidation or sudden market exits as state Attorneys General ramp up investigations."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=vgw-deploys-dynamic-geofencing-and-ai-identity-verification-for-us-sweepstakes-operations-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

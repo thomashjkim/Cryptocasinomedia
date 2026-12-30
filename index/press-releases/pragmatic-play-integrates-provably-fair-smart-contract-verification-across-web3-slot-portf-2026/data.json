@@ -169,5 +169,22 @@
       "The system is designed to operate agnostically across multiple blockchain mainnets, including Ethereum, Polygon, and Solana, ensuring compatibility with diverse operator backend architectures.",
       "Initial deployment data indicates a significant increase in player trust metrics and session duration among crypto-native demographic segments across major European and Latin American markets."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=pragmatic-play-integrates-provably-fair-smart-contract-verification-across-web3-slot-portf-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

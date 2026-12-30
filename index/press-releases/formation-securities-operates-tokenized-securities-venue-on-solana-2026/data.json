@@ -177,5 +177,22 @@
       "Formation Securities is licensing decentralized market-making architecture from Orca, while partnering with Anchorage Digital Bank, BitGo, Fireblocks, Solflare, Alpaca, and Squads to deliver end-to-end institutional custody and investor access.",
       "\"By establishing a regulatory-compliant venue on Solana, we are modernizing equity markets to match the continuous, borderless speed of global digital commerce,\" said Pat LaVecchia, CEO of Formation Securities."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=formation-securities-operates-tokenized-securities-venue-on-solana-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

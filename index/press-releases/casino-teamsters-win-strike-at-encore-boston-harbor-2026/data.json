@@ -169,5 +169,22 @@
       "The workers at the casino play a critical role in the resort's operations. The bargaining unit includes 211 Teamsters working in the warehouse, horticulture, call center, cage cashier, limousine, dispatch, traffic, valet, and guest experience departments.",
       "\"We proudly stood together as union brothers and sisters and fought for the contract and respect we deserved all along,\" said James Atkins, lead horticulturalist and Local 25 chief steward. \"Now we're proud to be heading back to work, bringing that same solidarity, pride, and commitment to our fellow workers, our guests, and the job every day.\""
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=casino-teamsters-win-strike-at-encore-boston-harbor-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

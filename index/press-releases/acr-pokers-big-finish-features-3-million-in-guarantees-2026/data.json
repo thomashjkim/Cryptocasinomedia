@@ -169,5 +169,22 @@
       "Grand Finale qualifiers include satellites and a two-step Survivor Flip starting at $4.20. The remaining featured flights start at 4:30 p.m. ET on December 20 and 27. On each Sunday, $33 Mega Satellites at 10:05 a.m. and 12:30 p.m. ET precede the featured flight, each guaranteeing 100 seats.",
       "ACR Poker will also increase guarantees on regular tournaments on December 27 and 28. The tournament lobby lists the full schedule, buy-ins and start times."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-pokers-big-finish-features-3-million-in-guarantees-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

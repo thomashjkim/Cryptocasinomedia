@@ -176,5 +176,22 @@
       "The casino's most revered players can now enjoy access to the Resorts World Club, an exclusive, invitation-only casino experience featuring elevated gaming, seven private gaming salons, and dedicated dining. The space offers a first-in-class private and personalized gaming experience unlike any other. Guests have access to personalized service, a dedicated credit office, private guest-service windows, and complimentary VIP parking. The club features luxury slot machines, video poker, and electronic table games, as well as live table games including baccarat, blackjack, craps, single-zero roulette, and double-zero roulette.",
       "The opening of Resorts World Club introduces 45 additional traditional table games, 60 slot machines, 24 electronic table games, and five video poker machines. Together with the debut of the Poker Room, RWNYC's expanded gaming inventory now includes 334 traditional table games, 43 poker tables, and 4,248 slot machines, video poker machines, and electronic table games across the property."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=resorts-world-new-york-city-debuts-lounge-360-resorts-world-club-and-highly-anti-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

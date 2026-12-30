@@ -172,5 +172,22 @@
       "The platform offers 5,000+ games including slots, table games, live dealer, and a full sportsbook.",
       "Celebrity-backed platforms have historically shown strong initial user acquisition, and RealBet crypto-native architecture positions it to capitalize on the shift away from fiat-only platforms."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=realbet-mcgregor-crypto-casino-launch-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

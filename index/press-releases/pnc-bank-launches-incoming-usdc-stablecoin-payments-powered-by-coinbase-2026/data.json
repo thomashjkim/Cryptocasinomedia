@@ -182,5 +182,22 @@
       "\"Our clients increasingly conduct business in real-time global environments where speed, predictability, and efficiency are paramount,\" said Emma Loftus, Head of PNC Treasury Management. \"Enabling incoming stablecoin settlement provides our clients with cutting-edge digital liquidity while keeping funds anchored within their trusted banking infrastructure.\"",
       "The initial deployment is available on a pilot basis to eligible institutional clients, allowing commercial treasurers to accelerate international cash cycles, reduce friction in digital settlements, and explore next-generation payments without holding digital asset inventory."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=pnc-bank-launches-incoming-usdc-stablecoin-payments-powered-by-coinbase-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

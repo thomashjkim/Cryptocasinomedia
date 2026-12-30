@@ -169,5 +169,22 @@
       "During his tenure at the OCC, Stankiewicz also served as Acting Chief Innovation Officer, Technical Expert for Asset Management Policy, and Special Counsel in the Chief Counsel's Office. His work included evaluating national bank charter applications, developing interagency regulatory guidance, examining national banks, and advising on federal banking and securities laws.",
       "Stankiewicz also represented the OCC in international regulatory discussions, contributing to initiatives involving the Financial Stability Board and the Basel Committee on Banking Supervision."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=corgi-hires-former-occ-director-dave-stankiewicz-for-proposed-corgi-bank-na-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

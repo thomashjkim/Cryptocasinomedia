@@ -174,5 +174,22 @@
       "The micro-betting platform is expected to drive record engagement during the upcoming European leg of the racing calendar. Industry experts view this integration as a major step forward for sportsbooks looking to retain tech-savvy Gen Z and millennial demographics.",
       "Stake intends to scale this proprietary technology to other high-speed sports, including basketball and tennis, later this year, paving the way for a more integrated, crypto-native betting experience."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=stake-f1-partnership-sportsbook-expansion-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

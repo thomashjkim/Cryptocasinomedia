@@ -192,5 +192,22 @@
       "The state alleges that payment processors knowingly provided transaction, banking, and redemption rails that facilitated unlawful gambling activity, attempting to hold intermediaries liable under state consumer protection statutes.",
       "Social casinos utilize Gold Coins (purchased for entertainment with no monetary value) and Sweeps Coins (obtained as bonuses or via alternative free entry, redeemable for cash prizes upon meeting playthrough requirements)."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

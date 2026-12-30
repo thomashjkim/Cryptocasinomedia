@@ -177,5 +177,22 @@
       "Transitional timelines are strict. Operators currently running under master licenses have a limited window to register their applications on the GCB portal. Failure to submit complete compliance documents by the deadline will result in immediate license expiration and potential domain blocking by payment processors.",
       "“The era of unregulated offshore gaming is over,” says a senior compliance consultant in Willemstad. “The direct license model brings Curacao closer to European standards, giving operators more credibility with B2B banking partners and tier-one software providers, albeit at the cost of higher operational overhead.”"
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=curacao-gcb-igaming-license-reforms-guide",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

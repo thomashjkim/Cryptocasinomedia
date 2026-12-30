@@ -169,5 +169,22 @@
       "Tier-1 operator partners are slated to receive the infrastructure upgrade via an over-the-air API deployment throughout the fourth quarter. The company confirmed that early adopters have already reported a 14% uplift in player session duration due to the elimination of cashier abandonment caused by pending network confirmations.",
       "Industry analysts note that this technical milestone sets a new benchmark for B2B supplier offerings in the crypto-gambling sector. As competitors scramble to adopt similar scaling solutions, Soft2Bet's first-mover advantage in L2 cashier integration positions the firm to capture significant market share among high-volume crypto-first brands."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-by-95-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

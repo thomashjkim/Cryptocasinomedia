@@ -167,5 +167,22 @@
       "Hunichen earned his second career bracelet in the early hours of December 16. The High Roller Turbo drew 172 entries and awarded $4,212,624 in prizes. He defeated Rodrigo Selouan heads-up; Selouan earned $680,700 for second place.",
       "A critical four-handed double-up helped Hunichen seize the lead. Holding king-jack suited against Andy Dinh's ace-ten, he paired a jack on the flop and improved to two pair. Hunichen later finished the heads-up match with another two-pair hand."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

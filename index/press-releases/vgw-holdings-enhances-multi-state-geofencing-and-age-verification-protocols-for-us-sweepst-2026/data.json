@@ -176,5 +176,22 @@
       "Independent auditing firms have been contracted to review the updated geofencing parameters on a quarterly basis, providing transparent compliance reports to state regulators upon request.",
       "Industry analysts note that this aggressive self-regulation could establish a defacto compliance standard for the broader sweepstakes industry as lawmakers prepare for the 2027 legislative sessions."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=vgw-holdings-enhances-multi-state-geofencing-and-age-verification-protocols-for-us-sweepst-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

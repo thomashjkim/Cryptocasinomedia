@@ -174,5 +174,22 @@
       "Approximately 380 crypto casino operators currently operating under Curacao master licenses have been issued transition notices. Industry estimates suggest 30-40% of these operators—primarily smaller platforms with limited compliance infrastructure—may not complete the direct licensing process. The resulting market consolidation is expected to benefit larger, well-capitalized operators including Stake, BC.GAME, and Rollbit, who already operate extensive internal compliance programs.",
       "The reform also introduces mandatory responsible gambling tools including self-exclusion registries, deposit limit enforcement, and reality check notifications for all Curacao-licensed operators. Non-compliance after September 1, 2026 will result in automatic license suspension. Operators wishing to continue serving markets in Germany, the Netherlands, and Sweden will need to demonstrate Curacao CGL compliance as part of those jurisdictions' recognition processes."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=curacao-igaming-reform-operator-impact-may-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

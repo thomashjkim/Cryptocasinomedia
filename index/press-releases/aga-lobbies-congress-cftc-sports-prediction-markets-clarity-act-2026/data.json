@@ -187,5 +187,22 @@
       "CFTC officials confirmed receipt of the AGA briefing, noting that inter-agency discussions with the Financial Crimes Enforcement Network (FinCEN) and state gaming regulators are ongoing regarding jurisdictional boundaries under the revised Financial Innovation and Market Structure Act.",
       "Congressional hearings on event-contract classification and retail commodities protections are scheduled to convene in Washington in mid-November, where gaming executives, exchange founders, and regulatory scholars will provide public testimony."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=aga-lobbies-congress-cftc-sports-prediction-markets-clarity-act-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

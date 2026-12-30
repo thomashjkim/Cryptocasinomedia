@@ -169,5 +169,22 @@
       "Americans overwhelmingly believe that \"prediction markets\" should be subject to the same licensing, responsible gaming and consumer protection safeguards as state-regulated sportsbooks.",
       "The results also show the dangers of misleading advertising from \"prediction markets\" which claim to offer legal betting in all 50 states, while also describing themselves as investment platforms:"
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=overwhelming-bipartisan-american-agreement-quotprediction-marketquot-sports-bett-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -169,5 +169,22 @@
       "Brightstar also noted significant operational milestones during the quarter, including receiving iCAP Ready accreditation from the National Council on Problem Gambling for its player safety controls.",
       "\"Our third-quarter results validate our strategic focus on expanding digital lottery access while preserving the integrity of retail distribution networks,\" said CEO Arthur Martinez."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=brightstar-lottery-plc-reports-third-quarter-2026-financial-results-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

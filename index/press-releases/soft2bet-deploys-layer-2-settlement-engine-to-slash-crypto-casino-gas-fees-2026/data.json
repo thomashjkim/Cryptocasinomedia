@@ -169,5 +169,22 @@
       "Financial analysts covering the iGaming technology sector project that this infrastructure pivot will increase Soft2Bet's gross gaming revenue (GGR) conversion rates by up to 14% over the next fiscal quarter. Competitors are now under pressure to audit their own legacy cashier stacks to counter the cost advantages enjoyed by operators utilizing the new L2 protocol.",
       "Soft2Bet confirmed that the Layer-2 framework is immediately available to all tier-one white-label partners and API licensees, with custom integration modules slated for release to independent studio partners by the end of the fourth quarter."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -169,5 +169,22 @@
       "Hayward asks whether banking executives can see shifts in economic conditions before they become apparent to the broader market.",
       "\"Look at lending activity, deposit behavior, capital investment and credit quality,\" Stovall explains. \"These can provide valuable insights into business confidence and the financial health of the communities these institutions serve.\""
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

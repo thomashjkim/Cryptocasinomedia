@@ -169,5 +169,22 @@
       "\"Modern sports bettors, particularly crypto-native demographics, require continuous liquidity and instantaneous bet execution,\" said Otto Bonning, Head of Sales at DATA.BET. \"Our report shows that bookmakers who diversify their live feeds beyond tier-1 events unlock higher margins while dampening the revenue shocks associated with unpredictable major tournament results.\"",
       "DATA.BET confirmed that its predictive risk management algorithms and automated player profiling modules helped client sportsbooks reduce odds arbitrage leakage by 42% over the trailing twelve months."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=databet-2026-sportsbook-report-highlights-rapid-expansion-esports-crypto-settlements-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

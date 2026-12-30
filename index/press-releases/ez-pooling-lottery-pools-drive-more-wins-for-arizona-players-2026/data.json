@@ -169,5 +169,22 @@
       "\"Buying one or two tickets…drawing after drawing after drawing…without a win gets very frustrating causing players to quit. Thanks to pooling, our players see winning tickets on a regular basis.\" said Mr. Amada.",
       "First-time Arizona players (21+) can test-drive our service at www.ezpooling.com. EZ Pooling just introduced four new introductory promotions priced between $2 and $5, with no ongoing commitment. Afterward, players can customize their pool choice by selecting the game(s), group size, and spend. PowerPick does all the work buying the tickets,&nbsp;creating and managing the groups. Players just click a button to join."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=ez-pooling-lottery-pools-drive-more-wins-for-arizona-players-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

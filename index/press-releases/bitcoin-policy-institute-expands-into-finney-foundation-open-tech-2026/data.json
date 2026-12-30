@@ -175,5 +175,22 @@
       "Fran Finney, wife of the late Hal Finney, endorsed the transition, noting Hal's lifelong dedication to technology as a tool for human empowerment and liberty.",
       "Upcoming publications will examine zero-knowledge proof applications in commercial commerce and the legal distinction between autonomous software protocols and regulated financial intermediaries."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -170,5 +170,22 @@
       "Industry response to the September deadline has triggered widespread consolidation across the offshore ecosystem. Several mid-sized platforms have already announced infrastructure migrations to hybrid custody solutions, partnering with licensed enterprise custodians including Fireblocks and Copper to satisfy the CGA's rigorous technical standards.",
       "For institutional investors and tier-1 operators, the enforcement is widely viewed as a necessary professionalization of the sector. As global jurisdictions tighten cross-border controls, Curaçao’s proactive push toward auditable solvency provides a defensive moat against international enforcement while reassuring digital asset players worldwide."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=curacao-gaming-authority-enforces-september-2026-crypto-compliance-deadline-wallet-segregation-proof-of-reserves",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

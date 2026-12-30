@@ -169,5 +169,22 @@
       "Day 1A of the Super Main Event begins at noon ET today. Two more starting flights begin at noon ET on Saturday, December 12, and Sunday, December 13. The final day is scheduled for Thursday, December 17.",
       "Last year's WSOP Paradise Super Main Event drew 2,891 entries. Bernhard Binder and Jean-Noel Thorel were the last two players in the field. Binder won their heads-up match to earn the $10 million first prize and the WSOP bracelet."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-pokers-wahoo-son-converts-10-satellite-into-30000-wsop-paradise-package-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

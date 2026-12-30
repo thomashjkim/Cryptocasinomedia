@@ -177,5 +177,22 @@
       "Centralized platforms such as Stake and Roobet also reported historic traffic spikes, with Messi's game-winning assist in the 78th minute generating massive player payouts. Operators noted that the absolute lack of transaction delays on high-performance blockchain settlement layers allowed live sports bettors to hedge their positions instantly as the tension rose.",
       "“This was the single most active day for crypto sports betting we've ever monitored,” said a lead quantitative researcher at a Web3 iGaming analytics firm. “The blend of cultural rivalry and high-stakes drama drove retail and whale participation to unprecedented heights. The liquidity pools handled the massive live volume smoothly, proving that crypto-native betting infrastructure is now fully competitive with traditional banking rails.”"
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=argentina-england-world-cup-clash-crypto-sportsbook-volumes",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

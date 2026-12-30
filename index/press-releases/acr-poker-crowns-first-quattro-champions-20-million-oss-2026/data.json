@@ -169,5 +169,22 @@
       "The festival also marked the competitive debut of ACR Poker's mandatory \"ScreenShield\" player integrity software, ensuring table fairness and eliminating third-party unauthorized HUD overlays.",
       "\"The Quattro launch exceeded our most optimistic expectations, proving that players crave structured, multi-tier bounty tournaments with guaranteed competitive integrity,\" said ACR Pro Chris Moneymaker."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-poker-crowns-first-quattro-champions-20-million-oss-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

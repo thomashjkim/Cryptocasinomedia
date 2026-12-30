@@ -169,5 +169,22 @@
       "Tier-1 gaming operators in São Paulo and Rio de Janeiro have responded positively to the clarity, noting that standardizing digital asset custody alongside Brazil's instantaneous PIX payment rail eliminates grey-market volatility while enabling friction-free customer verification. Institutional custody providers, including Fireblocks and BitGo, have already launched dedicated compliance adapters configured for the Brazilian regulatory pipeline.",
       "Federal inspectors will begin technical infrastructure audits on October 15, 2026. Platforms demonstrating full compliance with Normative Instruction No. 1,482 will receive certified compliance seals, reinforcing Brazil's position as one of the world's largest, most sophisticated regulated digital gaming economies."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=brazil-spa-final-technical-crypto-compliance-directive-licensed-operators-q4-2026-audits",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

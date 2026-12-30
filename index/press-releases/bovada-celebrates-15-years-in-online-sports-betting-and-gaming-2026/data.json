@@ -169,5 +169,22 @@
       "That evolution extends to how Bovada has built and maintained relationships with its players. Since launching its Rewards program in August 2017, the brand has introduced points-based rewards, dedicated VIP services, personalized offers and player recognition programs, supported by 24/7 customer service. Beyond the gaming platform, Bovada has expanded its engagement with fans through original sports entertainment content, partnerships with sports personalities, social channels and community initiatives.",
       "As Bovada enters its next chapter, the brand remains focused on advancing its platform, responding to changing player expectations and building on the relationships it has established since 2011."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=bovada-celebrates-15-years-in-online-sports-betting-and-gaming-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

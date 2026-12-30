@@ -167,5 +167,22 @@
       "Boyd Gaming Corporation (NYSE: BYD) today reported financial results for the third quarter ended September 30, 2026. Keith Smith, President and Chief ...",
       "Boyd Gaming Corporation (NYSE: BYD) announced that the conference call to review the Company&#39;s third-quarter 2026 results will take place on..."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=boyd-gaming-announces-quarterly-dividend-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

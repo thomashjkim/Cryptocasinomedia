@@ -179,5 +179,22 @@
       "Industry analysts view this move as a strategic hedge against the slower-than-expected rollout of traditional real-money online casino regulations in several US states. Sweepstakes casinos have emerged as a multi-billion dollar alternative, providing a highly effective acquisition funnel for mainstream gaming operators.",
       "The new platform is built with rigorous geographical geofencing, robust age verification systems, and advanced responsible social gaming features. Flutter hopes to capture significant market share in this high-growth sector by leveraging its existing marketing scale and proprietary gaming libraries."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=flutter-entertainment-social-casino-expansion",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -169,5 +169,22 @@
       "The $50,000 High Roller PLO drew 88 entries and paid 14 places. Benny Glaser eliminated Foxen in eighth place, and Biao Ding went on to win the event on December 7 for $1,160,640 and his first bracelet.",
       "Foxen entered WSOP Paradise third in the Player of the Year standings, 29 points behind the leader. As of December 8, he leads Naoya Kihara and defending Player of the Year Shaun Deeb. The competition offers $1 million in prizes to the top 100 finishers, with the new Binion Cup awarded to the overall winner."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-poker-pro-alex-foxen-reaches-two-final-tables-at-wsop-paradise-in-holdem-and-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

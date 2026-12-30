@@ -165,5 +165,22 @@
       "“Education is the best defense against security threats in Web3,” said the lead editor of the guide. “By providing new users with clear, actionable advice on how to buy and store crypto safely, we can ensure a more secure and enjoyable gaming experience.”",
       "Industry stakeholders have praised the initiative as a necessary step toward mainstream adoption and enhanced consumer security in the Web3 entertainment space."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=crypto-casino-releases-2026-guide-buy-cryptocurrency-safely",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

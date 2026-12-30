@@ -168,5 +168,22 @@
       "Fiat-collateralized tokens like USDT and USDC currently dominate market share, with decentralized and algorithmic counterparts capturing growing volume in specialized DeFi protocols.",
       "Regionally, North America and Asia-Pacific continue to command the highest transaction volume, supported by clearer regulatory standards under European MiCA and U.S. stablecoin legislative initiatives."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=polaris-market-research-stablecoins-market-surges-409-billion-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

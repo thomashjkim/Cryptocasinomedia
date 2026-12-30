@@ -170,5 +170,22 @@
       "The initiative arrives alongside Bybit's expansion of unified trading accounts, enabling collateral cross-margining between spot tokens, options, and tokenized commodity indices.",
       "\"Our goal is to build accessible, transparent trading tools that democratize professional strategies while equipping users with institutional-grade risk buffers,\" said Joan Han, Sales and Marketing Director at Bybit."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=bybit-copy-trading-protection-vouchers-tradfi-crypto-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

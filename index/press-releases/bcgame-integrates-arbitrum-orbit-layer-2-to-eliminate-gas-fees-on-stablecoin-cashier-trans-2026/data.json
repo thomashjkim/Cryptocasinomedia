@@ -176,5 +176,22 @@
       "Industry analysts project that eliminating gas friction will drive a 35% increase in average player deposit frequency, particularly among users accustomed to traditional fiat payment processing rails.",
       "The rollout precedes BC.GAME's planned Q4 developer conference, where the company will open its L2 software development kit (SDK) to third-party game studios wishing to deploy provably fair smart contracts with zero native gas overhead."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=bcgame-integrates-arbitrum-orbit-layer-2-to-eliminate-gas-fees-on-stablecoin-cashier-trans-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

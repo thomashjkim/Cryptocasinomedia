@@ -159,5 +159,22 @@
       "“Casino liquidity pools are offering some of the most stable and high-yielding opportunities in DeFi today,” a yield optimization strategist explained. “By providing the liquidity that backs the casino's bankroll, users can earn consistent returns derived from gaming activity.”",
       "While the strategy carries risks related to smart contract security and platform performance, the high APYs and direct wallet control have attracted significant capital from decentralized finance participants."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=metamask-casino-staking-programs-defi-yield-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

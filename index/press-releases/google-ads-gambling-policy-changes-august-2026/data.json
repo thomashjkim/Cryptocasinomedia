@@ -165,5 +165,22 @@
       "Website publishers utilizing Google Ad Manager have been advised to review their brand safety controls. With programmatic barriers lowered, publishers may see an immediate influx of gambling and social casino creatives, requiring manual blocking filters and category exclusions if they wish to restrict betting-related promotions on their properties.",
       "Following the programmatic expansion, Google will implement a major shift in how bidding targets are calculated beginning August 17, 2026. Rather than treating target metrics as strict daily minimum thresholds, Target CPA (Cost Per Acquisition) and Target ROAS (Return on Ad Spend) parameters will become fluid goals evaluated over a rolling 30-day window. In practice, if a campaign has surplus budget, Google's bidding algorithm will automatically purchase additional ad volume to bridge performance gaps, a change that marketing analysts warn could lead to increased overall ad spend and temporary localized drops in ROAS if left unmanaged."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=google-ads-gambling-policy-changes-august-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

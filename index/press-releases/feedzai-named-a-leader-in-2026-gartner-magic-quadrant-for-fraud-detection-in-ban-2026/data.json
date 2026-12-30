@@ -169,5 +169,22 @@
       "The Gartner recognition caps another year of innovation from Feedzai. In 2026, the company introduced and expanded capabilities across foundation models, network intelligence, and agentic AI, including:",
       "To learn more about Feedzai's recognition in the 2026 Gartner Magic Quadrant for Fraud Detection in Banking Payments and access the report, visit feedzai.com."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-ban-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

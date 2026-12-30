@@ -182,5 +182,22 @@
       "Stake.us confirmed that the transition to the enhanced verification platform has been executed seamlessly with minimal disruption to active user gameplay. Customer support operations have been scaled up concurrently to assist players through the brief re-verification workflow.",
       "Industry stakeholders anticipate that other major sweepstakes operators will be forced to adopt similar technological safeguards as state regulators increasingly demand verifiable proof of geographic integrity and player identity."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=stakeus-introduces-enhanced-state-geofencing-and-biometric-verification-to-satisfy-strict--2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

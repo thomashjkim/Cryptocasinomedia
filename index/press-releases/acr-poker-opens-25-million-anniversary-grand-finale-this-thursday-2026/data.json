@@ -169,5 +169,22 @@
       "Day 2 starts Monday, December 28, at 1:05 p.m. ET, when bounties go live. Day 2 plays down to the final table, which starts Tuesday, December 29, at 2:05 p.m. ET.",
       "On an eligible knockout, the player who scores it receives half of the mystery prize immediately. The other half is added to that player's visible progressive bounty. Any progressive bounty already on the eliminated player is split the same way."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

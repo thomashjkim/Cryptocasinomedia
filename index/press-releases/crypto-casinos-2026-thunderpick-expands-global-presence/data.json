@@ -173,5 +173,22 @@
       "Unlike many platforms that only focus on basic slots and table games, Thunderpick combines esports betting with a full online bitcoin casino experience. This hybrid structure makes it more dynamic than standard platforms, appealing heavily to the modern digital asset bettor.",
       "The platform's advanced infrastructure ensures that withdrawals are processed on the blockchain almost instantaneously, addressing one of the most critical pain points in the online gambling industry."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=crypto-casinos-2026-thunderpick-expands-global-presence",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

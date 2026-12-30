@@ -173,5 +173,22 @@
       "Instant Casino has established itself as one of the fastest-paying operators in the industry, and this update solidifies its competitive advantage. The platform offers a curated list of high-RTP slots, classic table games, and major sports betting markets.",
       "The 10% cashback is calculated automatically every Monday and credited directly to players' real-money balances, ready for immediate withdrawal."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=instant-casino-cashback-instant-withdrawal-no-kyc-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -172,5 +172,22 @@
       "“We are seeing a rise in offshore platforms using prediction markets as a backdoor to offer unregulated derivatives trading,” stated a regulatory legal counsel. “These sites lack the required customer protections and transaction oversight, creating a high-risk environment for retail participants.”",
       "Legal experts suggest that operators failing to restrict US and EU users from prediction contracts will face domain blocking and asset freezes, forcing top crypto casinos to implement stricter geofencing and KYC measures."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=regulators-scrutimize-unlicensed-crypto-prediction-betting",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

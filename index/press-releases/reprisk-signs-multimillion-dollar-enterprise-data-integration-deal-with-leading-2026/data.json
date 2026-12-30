@@ -169,5 +169,22 @@
       "\"Trustworthy AI starts before a model produces an answer,\" said Nizar Ghoula, SVP, Head of Data Science and Operations of RepRisk. He continued, \"It starts with knowing where to look, accessing sources lawfully, and applying a consistent methodology. Pairing human-verified data with specialized models gives us speed and scale without sacrificing context, accurate entity matching, or traceability. Ultimately, banks need data they can verify, understand, and confidently integrate into their own systems.\"",
       "Under the deal, daily company and country data feeds are delivered through a single point of ingestion and routed to internal tools and dashboards for licensed teams. The scope covers corporate and institutional banking, asset management, and supporting group functions, helping connect business conduct risk insights with the processes in which clients, counterparties, investments, and transactions are assessed."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -169,5 +169,22 @@
       "\"As cybersecurity expectations rise, our stakeholders expect credible, validated assurance,\" said&nbsp;Lamara De Brouwer, Co-Founder and CTO at XY.AI, \"Achieving HITRUST Certification reinforces our ongoing commitment to protecting data, managing risk, and maintaining the trust of those we serve.\"",
       "\"Earning&nbsp;HITRUST Certification demonstrates XY.AI commitment to managing information risk and protecting sensitive data through a rigorous, proven assurance process,\" said Gregory Webb, CEO at HITRUST. \"This achievement reflects the organization's proactive approach to cybersecurity and trust.\""
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=xyai-achieves-hitrust-e1-certification-demonstrating-commitment-to-cybersecurity-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

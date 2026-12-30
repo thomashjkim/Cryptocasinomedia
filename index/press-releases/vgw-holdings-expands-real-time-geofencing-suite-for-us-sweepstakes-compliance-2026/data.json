@@ -176,5 +176,22 @@
       "The rollout coincides with a broader industry consolidation trend, where institutional investors are heavily favoring sweepstakes operators with proven, auditable geofencing controls over those relying on basic IP-lookup tables.",
       "VGW confirmed that the new geofence parameters have been successfully integrated across all desktop and mobile web platforms, with native app updates rolling out via iOS and Android marketplaces over the coming weeks."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=vgw-holdings-expands-real-time-geofencing-suite-for-us-sweepstakes-compliance-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

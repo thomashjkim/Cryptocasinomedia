@@ -169,5 +169,22 @@
       "All rules, printable sheets, and digital tabletop tools are available immediately at no cost in English, Danish, Dutch, German, Italian, Norwegian, Spanish, and Swedish at https://playparlor.org.",
       "About PlayParlor.orgFounded by British games analyst and writer Edward Whitmore, PlayParlor.org is an independent tabletop rules encyclopedia and game-night companion. Featuring over 60 classic card, dice, and board game rulebooks alongside offline scorekeepers, printable reference cards, and ad-free solo browser games, PlayParlor.org helps households around the world learn, teach, and play traditional games without gambling distractions."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=launch-of-playparlororg-a-multilingual-gambling-free-home-tabletop-rules-encyclo-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

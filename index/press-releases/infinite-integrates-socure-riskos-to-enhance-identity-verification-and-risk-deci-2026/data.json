@@ -169,5 +169,22 @@
       "Infinite ingests raw enrichment signals from RiskOS including fraud scores, watchlist reason codes, verification confidence levels, entity resolution data, and feeds them into a three-phase compliance pipeline: pre-hook rules handle the deterministic decisions like if there are sanctions matches, then block or if missing a Tax ID Number, then request info; AI agents continuously evaluate the subjective decisions like if this UBO structure is legitimate, and whether this business model makes sense given the jurisdiction; and post-hook actions execute the outcome like approve, escalate, or generate a targeted request for information.",
       "The result is a compliance workflow in which Socure provides identity, fraud, screening, and risk intelligence, while Infinite orchestrates the AI-driven case management, rules, and customer-facing decisions."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

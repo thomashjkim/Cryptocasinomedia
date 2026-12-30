@@ -173,5 +173,22 @@
       "Formula Spin is an iGaming game provider that creates online casino titles combining distinctive concepts, engaging gameplay, and mechanics that resonate with players. Alongside its growing portfolio, the company offers operators promotional tools, including tournaments, Free Spins, daily promotions, and more. With a focus on branded and exclusive game development, Formula Spin continues to expand its reach across the global iGaming market.",
       "For more information, visit <a href=\"https://www.formulaspin.com/\" target=\"_blank\" rel=\"noopener noreferrer\">www.formulaspin.com</a>."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=formula-spin-santa-hyper-coin-hold-to-win-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

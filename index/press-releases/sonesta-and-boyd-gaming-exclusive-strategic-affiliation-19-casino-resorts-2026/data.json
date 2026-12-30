@@ -170,5 +170,22 @@
       "\"This affiliation represents an exciting next step in Sonesta's asset-right, franchise-focused growth strategy,\" said Keith Pierce, Co-Chief Executive Officer of Sonesta International Hotels. \"By aligning with Boyd, we are creating meaningful new avenues to serve our guests and expand our distribution footprint in high-demand markets where travelers seek full-service resort entertainment and casino gaming experiences.\"",
       "\"Boyd's nationwide portfolio of casino entertainment destinations is built upon over 50 years of best-in-class guest service, strong player relationships and best-in-market amenities,\" said Keith Smith, President and Chief Executive Officer of Boyd Gaming. \"Our exclusive affiliation with Sonesta provides a compelling opportunity to broaden our customer base across the country by introducing millions of Sonesta users to Boyd's hospitality and gaming brand.\""
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=sonesta-and-boyd-gaming-exclusive-strategic-affiliation-19-casino-resorts-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -184,5 +184,22 @@
       "The new payment rail is designed to handle high transaction throughput, supporting immediate cash-outs and instant gaming payouts. Market indicators suggest that stablecoins will comprise over 70% of all crypto-gambling volume by the end of 2026.",
       "Following the technical integration, BC.GAME plans to roll out specialized low-fee promotions to encourage players to adopt USDC as their primary deposit and withdrawal method."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=bc-game-coinbase-usdc-native-settlements-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

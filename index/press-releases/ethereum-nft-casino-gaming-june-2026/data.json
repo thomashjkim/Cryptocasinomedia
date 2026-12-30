@@ -168,5 +168,22 @@
       "Institutional capital has taken notice. Three Ethereum casino protocols completed Series A fundraising rounds in Q2 2026 totaling $87 million, with investors including a16z crypto, Paradigm, and Framework Ventures. The capital is being deployed into game studio partnerships, smart contract auditing, and player acquisition campaigns targeting the estimated 28 million Ethereum wallet holders who have not yet engaged with on-chain gaming.",
       "Regulatory considerations remain the primary constraint on mass adoption. The UK Gambling Commission issued guidance in April 2026 clarifying that NFT casino assets may qualify as gambling products under the Gambling Act 2005 if they confer a monetary advantage in games of chance. Operators are advised to apply for formal rulings before launching NFT-integrated gaming products in licensed UK jurisdictions."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=ethereum-nft-casino-gaming-june-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

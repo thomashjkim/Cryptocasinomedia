@@ -165,5 +165,22 @@
       "Additionally, the regulations impose strict rules on player bonuses, advertising guidelines, and responsible gaming features. Unlicensed operators targeting Brazilian IPs face immediate IP-blocking measures and restrictions on payment processing. Consequently, foreign crypto operators are forming strategic partnerships with local financial gateways and regulatory advisors to bridge their stablecoin payment rails with fiat-compliant Pix gateways.",
       "“Brazil's regulatory launch represents a significant operational challenge but an even larger opportunity,” noted Sophia Chen, Regulatory Editor. “Operators who successfully establish local compliance structures, implement CPF-linked Pix verification, and respect advertising rules will gain access to one of the most active and loyal digital entertainment markets in the world, while securing long-term compliance legitimacy.”"
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=brazil-new-regulated-igaming-compliance-payment-rules-crypto-operators",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

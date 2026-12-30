@@ -176,5 +176,22 @@
       "\"Our VIP community values speed, precision, and zero friction above all else,\" stated a Cloudbet executive spokesperson. \"With our upgraded cashier architecture, high-volume players can execute major positions and cash out instantly without exchange spreads eroding their returns.\"",
       "Cloudbet confirmed that its zero-fee deposit program for all major stablecoins is effective immediately across all active jurisdictions."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=cloudbet-expands-institutional-crypto-sportsbook-cashier-zero-slippage-stablecoins-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

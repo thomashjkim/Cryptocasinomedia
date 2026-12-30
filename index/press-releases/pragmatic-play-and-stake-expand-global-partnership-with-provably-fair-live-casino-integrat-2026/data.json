@@ -176,5 +176,22 @@
       "Regulatory bodies in several European jurisdictions have monitored the pilot phase closely, evaluating how cryptographic verification tools can complement traditional regulatory oversight frameworks.",
       "The expanded portfolio goes live immediately across Stake's global platform domains, supported by joint marketing initiatives and high-stakes network tournaments."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=pragmatic-play-and-stake-expand-global-partnership-with-provably-fair-live-casino-integrat-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

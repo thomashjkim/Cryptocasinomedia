@@ -171,5 +171,22 @@
       "“GambleFi is democratizing the casino industry,” a Web3 venture capitalist remarked. “By allowing players to 'become the house' and earn yield from the platform's revenue, we are seeing a complete redesign of online gaming incentives.”",
       "The sector's growth is supported by advancements in layer-2 blockchain networks, which have reduced transaction costs and improved game speed, making decentralized casinos highly competitive."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=gamblefi-growth-decentralized-casinos-profit-sharing-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

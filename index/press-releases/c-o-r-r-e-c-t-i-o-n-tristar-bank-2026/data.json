@@ -169,5 +169,22 @@
       "\"I love doing this and helping people,\" he said. And while he may have years of practice, he's not keen on being called an expert at putting the boxes together. He prefers to call himself experienced.",
       "\"Mistakes are going to happen, but the mistakes teach us how to solve the problems,\" he said."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=c-o-r-r-e-c-t-i-o-n-tristar-bank-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -168,5 +168,22 @@
       "Paxos oversees regulatory compliance and asset-backing for USDG, while EDX delivers non-custodial exchange matching that eliminates conflict of interest between exchange operators and proprietary desks.",
       "Industry participants anticipate that institutional liquidity pooling across tier-one venues will significantly tighten bid-ask spreads for cross-border stablecoin remittance."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

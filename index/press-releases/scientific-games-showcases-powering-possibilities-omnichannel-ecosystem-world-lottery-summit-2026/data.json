@@ -170,5 +170,22 @@
       "The showcase also features high-profile licensed entertainment franchises spanning MONOPOLY™, UNO™, and Frida Kahlo, alongside Scientific Games' enhanced \"Healthy Play\" responsible gaming framework integrated across digital cashier workflows.",
       "\"Our team is honored to present our vision for the future of global lottery entertainment in Sydney,\" said Dan Flynn, newly appointed Chief Executive Officer of Scientific Games. \"By connecting world-class game content with seamless omnichannel retail and mobile architectures, we empower government-sponsored lotteries to maximize funding for critical community causes.\""
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=scientific-games-showcases-powering-possibilities-omnichannel-ecosystem-world-lottery-summit-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

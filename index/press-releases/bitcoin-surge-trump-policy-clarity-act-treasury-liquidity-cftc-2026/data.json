@@ -167,5 +167,22 @@
       "The CLARITY Act addresses the decade-long jurisdictional ambiguity between federal regulators by establishing clear statutory definitions for digital commodities versus investment contracts. By creating a definitive boundary, the legislation offers institutional trading venues, decentralized finance protocols, and market makers the legal certainty required to expand order books and launch novel structured products in the United States.",
       "Beyond domestic policy announcements, macroeconomic liquidity has provided crucial fuel for the rally. Recent tactical decisions by the U.S. Treasury Department regarding debt issuance and Treasury bill management have unexpectedly eased broader financial conditions."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=bitcoin-surge-trump-policy-clarity-act-treasury-liquidity-cftc-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

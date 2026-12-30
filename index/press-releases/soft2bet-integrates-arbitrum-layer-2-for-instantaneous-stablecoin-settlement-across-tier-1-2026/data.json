@@ -169,5 +169,22 @@
       "Regulatory alignment remains a cornerstone of the rollout, with automated KYC and transaction monitoring layers embedded directly into the smart contract routing mechanics to satisfy evolving cross-border compliance mandates.",
       "Soft2Bet confirmed that all white-label partners and turnkey licensees will have immediate access to the updated L2 gateway beginning this quarter, with zero required integration downtime for existing user accounts."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=soft2bet-integrates-arbitrum-layer-2-for-instantaneous-stablecoin-settlement-across-tier-1-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

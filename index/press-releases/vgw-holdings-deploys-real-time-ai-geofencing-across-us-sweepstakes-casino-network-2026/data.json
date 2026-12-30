@@ -176,5 +176,22 @@
       "Operators utilizing VGW's white-label infrastructure have praised the update, noting it drastically minimizes exposure to class-action litigation regarding unlawful internet gambling in non-permissive U.S. states.",
       "VGW confirmed that the software rollout was completed ahead of schedule across all iOS, Android, and web-based portals with zero reported disruption to legitimate player accounts in approved states."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=vgw-holdings-deploys-real-time-ai-geofencing-across-us-sweepstakes-casino-network-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

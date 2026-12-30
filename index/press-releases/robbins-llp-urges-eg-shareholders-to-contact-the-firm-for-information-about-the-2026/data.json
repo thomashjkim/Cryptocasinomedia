@@ -169,5 +169,22 @@
       "(a) Everest remained materially exposed to and concentrated in casualty risks subject to escalating claim costs, including business defendants claimed Everest had reduced or exited;",
       "(b) Everest had inadequately priced portions of that business;"
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

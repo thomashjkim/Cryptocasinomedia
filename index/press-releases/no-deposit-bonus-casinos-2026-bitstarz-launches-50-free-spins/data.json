@@ -172,5 +172,22 @@
       "The new promotional model allows players to win real money with zero upfront financial risk. The 50 free spins are credited immediately upon registration, allowing new players to explore BitStarz's library of over 4,000 games.",
       "The operator continues to support a vast array of digital assets and fiat bridges, maintaining its position as one of the most technologically advanced platforms in the global market."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=no-deposit-bonus-casinos-2026-bitstarz-launches-50-free-spins",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

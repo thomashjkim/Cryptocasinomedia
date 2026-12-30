@@ -176,5 +176,22 @@
       "“Stablecoins have removed the friction of crypto price volatility from the sports betting experience,” commented a payment officer at a top Web3 casino. “Bettors want to know exactly how much they are wagering and winning in fiat-equivalent terms, without worrying about asset price swings during the match.”",
       "This trend is encouraging major sportsbooks to offer stablecoin-exclusive yield and staking incentives. As the tournament continues, stablecoin settlements are expected to establish a new standard for online gaming transaction networks."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=stablecoin-settlements-dominate-world-cup-betting-deposits",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

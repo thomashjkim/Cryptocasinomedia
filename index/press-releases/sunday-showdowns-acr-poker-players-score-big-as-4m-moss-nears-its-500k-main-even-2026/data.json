@@ -167,5 +167,22 @@
       "The three Quattro Mystery PKO tournaments awarded $100,000 across 8,505 entries. In the $33 event, ayyappa1963 collected $10,265.48, including $4,338.27 in bounties.",
       "In two MOSS events, MaharishiDas won the $16.50 Sunday Splash for $5,893.60 and oscar1815 earned $9,724.20 for winning the $33 MOSS Sunday Smash. The tournaments drew a combined 4,838 entries."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

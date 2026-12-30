@@ -169,5 +169,22 @@
       "Each evening is built around those three questions: what agents will demand of the data layer, what it costs to be ready, and how to move from the systems teams run today.",
       "To see how Cockroach Continuum, the Agentic Database Cloud, runs a whole database estate as one system, visit the Continuum page&nbsp;or start building for free."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=cockroach-labs-brings-cockroach-connect-to-mumbai-and-bengaluru-as-indian-banks-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

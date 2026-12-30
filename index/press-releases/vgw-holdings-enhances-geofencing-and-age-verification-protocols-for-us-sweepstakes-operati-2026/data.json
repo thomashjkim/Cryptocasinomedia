@@ -177,5 +177,22 @@
       "The system update also introduces mandatory spending limits and self-exclusion triggers tailored specifically to Gold Coin and Sweeps Coin play sessions, giving users greater control over their engagement.",
       "Industry analysts expect competing sweepstakes operators to swiftly adopt comparable technological safeguards over the coming quarter to avoid facing coordinated regulatory enforcement actions."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=vgw-holdings-enhances-geofencing-and-age-verification-protocols-for-us-sweepstakes-operati-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

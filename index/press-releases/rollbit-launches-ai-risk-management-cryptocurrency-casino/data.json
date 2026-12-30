@@ -174,5 +174,22 @@
       "Rollbit's automated risk protocols are also designed to trigger personalized responsible gaming interventions, suggesting cool-off periods for players demonstrating highly erratic betting patterns. The initiative highlights how Web3 casinos are utilizing artificial intelligence to resolve compliance and operational challenges.",
       "As crypto casinos scale to accommodate institutional-sized wagers, advanced risk-mitigation technology is becoming an industry standard for maintaining market confidence and platform stability."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=rollbit-launches-ai-risk-management-cryptocurrency-casino",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

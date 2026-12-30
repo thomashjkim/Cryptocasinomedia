@@ -169,5 +169,22 @@
       "Institutional liquidity providers backing Soft2Bet's backend treasury management systems have reported increased confidence in liquidity routing, citing the deterministic finality provided by Layer-2 execution environments.",
       "The upgrade is immediately available to all current B2B licensees across regulated European and Latin American jurisdictions, with zero downtime reported during the migration of existing player database ledgers."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=soft2bet-integrates-arbitrum-l2-rails-to-scale-high-frequency-crypto-casino-transactions-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

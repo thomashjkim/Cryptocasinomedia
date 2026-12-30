@@ -180,5 +180,22 @@
       "Management reaffirmed that all held digital assets are stored in multi-signature institutional custody with qualified trust custodians.",
       "The corporate treasury yields continuous passive cash flow through staking rewards, funding further data center expansions and next-generation ASIC deployments."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

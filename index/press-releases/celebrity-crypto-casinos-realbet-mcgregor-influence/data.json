@@ -172,5 +172,22 @@
       "“Having Conor McGregor on board is a game-changer for the industry,” a RealBet spokesperson commented. “His global appeal and entrepreneurial drive have helped us introduce crypto betting to millions of mainstream sports fans.”",
       "The success of RealBet has prompted other operators to seek high-profile athletic and entertainment partnerships, signaling a shift toward celebrity-driven marketing strategies in 2026."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=celebrity-crypto-casinos-realbet-mcgregor-influence",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

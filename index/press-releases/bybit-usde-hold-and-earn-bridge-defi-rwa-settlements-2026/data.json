@@ -168,5 +168,22 @@
       "Ethena's protocol maintains peg stability through automated short futures positions offsetting physical spot token reserves, mitigating single-counterparty banking exposure.",
       "The program reflects surging demand among corporate crypto balance sheets for yield-bearing transactional cashiers."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

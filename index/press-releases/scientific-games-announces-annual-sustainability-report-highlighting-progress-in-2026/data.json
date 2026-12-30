@@ -169,5 +169,22 @@
       "Key highlights of the Scientific Games 2025 Sustainability Report include:",
       "Benefiting Communities: The company's award-winning urban farm at its Montréal campus produced approximately 15 tons of fresh fruits and vegetables, helping provide more than 150,000 meals and 2,600 food baskets for vulnerable local residents. Scientific Games also launched the SG Tech Project at its global headquarters in Metro Atlanta, donating gently used, refurbished devices to local schools to expand classroom technology access, extend equipment life and reduce electronic waste."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=scientific-games-announces-annual-sustainability-report-highlighting-progress-in-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

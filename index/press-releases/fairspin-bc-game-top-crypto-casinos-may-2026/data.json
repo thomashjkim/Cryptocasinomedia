@@ -172,5 +172,22 @@
       "BC.Game stands out for provably fair originals covering crash, keno, coin flip, and mines. New games are added every week with over 150 supported coins and MetaMask wallet integration.",
       "The May 2026 rankings reflect a market where differentiation comes from game depth and VIP structure rather than bonus size alone."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=fairspin-bc-game-top-crypto-casinos-may-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

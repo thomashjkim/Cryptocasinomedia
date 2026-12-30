@@ -169,5 +169,22 @@
       "The standings count each player's 15 best scores from open live bracelet events at WSOP Europe, Las Vegas and Paradise. The scoring formula accounts for buy-in, field size and finishing position, with extra weight for top-nine finishes.",
       "Foxen is pursuing his first WSOP Player of the Year title. He placed seventh in 2017 and ninth in 2022, the year he won the first of his four WSOP bracelets. That win came in the $250,000 Super High Roller and paid $4,563,700. He won the Global Poker Index Player of the Year title in 2018 and 2019."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-poker-pro-alex-foxen-new-leader-in-2026-wsop-player-of-the-year-race-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

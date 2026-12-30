@@ -177,5 +177,22 @@
       "Furthermore, TON's high transaction throughput (TPS) and low network fees make it uniquely suited for micro-betting and in-play sportsbooks. During major live sporting events, where odds update every few seconds, players can authorize wagers instantly on-chain without facing high network congestion or transaction overhead common to older layer-1 blockchains, preserving a high-quality user experience.",
       "“Telegram Mini-Apps coupled with TON settlement represent a paradigm shift in player acquisition,” commented Marcus Vance, Lead iGaming Analyst. “By removing app store download friction and integrating native non-custodial wallets, operators are experiencing conversion rates up to 40% higher than traditional web-based platforms, setting a new standard for mobile gaming distribution.”"
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=ton-wallet-integration-on-chain-settlement-telegram-sportsbooks",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

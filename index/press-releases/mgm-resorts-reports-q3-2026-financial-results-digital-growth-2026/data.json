@@ -176,5 +176,22 @@
       "The company's digital business, including BetMGM and LeoVegas international operations, generated significant margin expansion as proprietary sports betting engines and automated payments drove higher player lifetime values.",
       "MGM continued its disciplined capital allocation policy, repurchasing approximately 12 million shares of common stock during the quarter while advancing construction on MGM Osaka in Japan."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

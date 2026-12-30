@@ -165,5 +165,22 @@
       "Under the new directives, ISPs and financial institutions in compliant jurisdictions will be mandated to block access and fiat-onramps to non-compliant crypto casinos. Operators holding licenses in Curacao and Anjouan are under particular pressure to upgrade their compliance frameworks immediately.",
       "Top-tier operators like BC.Game and Stake have already begun preemptively rolling out mandatory biometric verification for high-roller accounts to ensure uninterrupted service during the World Cup, separating themselves from the risky unregulated tier of the market."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=world-cup-2026-crypto-sportsbook-compliance",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

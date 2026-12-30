@@ -162,5 +162,22 @@
       "Why It Ranked #5: Institutional-Grade Custody Security & Award-Winning Private Concierge Service. Audited Provably Fair architecture implements verified provably fair RNG, responsive 24/7 localized support, and robust deposit liquidity for players in Dubai, UAE.",
       "Why It Ranked #6: Ultra-High-Stakes Live Salon Privé Baccarat and European Roulette from Evolution Gaming. Audited Provably Fair architecture implements verified provably fair RNG, responsive 24/7 localized support, and robust deposit liquidity for players in Dubai, UAE."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=top-10-crypto-casinos-dubai-uae-2026-luxury-rankings-gcgra-guide",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

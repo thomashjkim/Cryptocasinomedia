@@ -176,5 +176,22 @@
       "Asher Genoot, CEO of Hut 8, said: \"Our customer's decision to entrust us with the development and construction of this infrastructure reflects confidence in Hut 8's ability to rapidly deliver new AI capacity.\"",
       "MARA Holdings, Inc. (NASDAQ: MARA)&nbsp;announced&nbsp;on November 30 that it has completed its acquisition of Long Ridge Energy &amp; Power LLC from FTAI Infrastructure Inc. The deal adds a 505-megawatt combined-cycle natural gas power generation facility and more than 1,600 contiguous acres with access to power, water, fiber and rail, increasing MARA's owned power generation capacity by over 300%."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=two-ai-leases-worth-35-billion-show-how-far-bitcoin-miners-have-moved-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

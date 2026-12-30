@@ -182,5 +182,22 @@
       "“What we are seeing is the financialization of sports fandom,” remarked a DeFi prediction market analyst. “Bettors are realizing that they can treat their sports predictions as tradeable assets. The liquidity on Polymarket for World Cup matches has surpassed many small cap token pairs, offering unparalleled execution speeds.”",
       "This volume surge is prompting major crypto sportsbooks to explore hybrid integrations, combining traditional bookmaker services with order-book prediction interfaces to prevent customer churn to decentralized platforms."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=polymarket-kalshi-prediction-markets-rival-crypto-sportsbooks",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

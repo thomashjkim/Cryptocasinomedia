@@ -178,5 +178,22 @@
       "Mega Dice was the first fully licensed casino to offer games directly through Telegram, and this latest update expands its capabilities. The casino boasts a selection of over 5,000 titles from top-tier providers like Evolution Gaming and Pragmatic Play.",
       "The staking program is open to all DICE holders, with no minimum lock-up periods, ensuring maximum liquidity for retail participants."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=mega-dice-licensed-telegram-casino-dice-staking-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

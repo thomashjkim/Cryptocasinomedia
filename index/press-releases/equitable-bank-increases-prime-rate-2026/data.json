@@ -169,5 +169,22 @@
       "We provide personal and commercial banking services to Canadian households and businesses through everyday banking, tailored&nbsp;lending&nbsp;and connected payments, while fueling competition and choice in Canadian banking. Through our subsidiaries, we also offer home and auto insurance, estate and trust services, credit union&nbsp;solutions&nbsp;and alternative asset management.&nbsp;",
       "To learn more, visit&nbsp;eqb.investorroom.com&nbsp;and&nbsp;eqbank.ca, or connect with us on Instagram, Facebook&nbsp;or LinkedIn."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=equitable-bank-increases-prime-rate-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

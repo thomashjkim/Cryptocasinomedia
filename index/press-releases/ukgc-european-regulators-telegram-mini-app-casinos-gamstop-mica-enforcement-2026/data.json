@@ -179,5 +179,22 @@
       "\"Technology cannot be used as an evasive cloak to circumvent consumer protection statutes and money laundering directives,\" said a UKGC compliance spokesperson. \"Operators who exploit messaging platforms to target vulnerable individuals who have registered for self-exclusion will face decisive enforcement, including payment blocking and ISP domain seizures.\"",
       "Regulators have issued formal requests to Telegram Messenger Inc. demanding proactive algorithmic filtering and immediate de-indexing of identified illegal gambling bots, signaling a major jurisdictional showdown between decentralized messaging ecosystems and European sovereign regulators."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=ukgc-european-regulators-telegram-mini-app-casinos-gamstop-mica-enforcement-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

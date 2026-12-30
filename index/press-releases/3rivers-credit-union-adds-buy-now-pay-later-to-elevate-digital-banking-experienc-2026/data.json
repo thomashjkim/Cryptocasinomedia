@@ -169,5 +169,22 @@
       "\"Our mission is financial wellness in our community, and part of that is giving members more control over how they manage their spending,\" said Tim Boggs Flores, AVP of Digital Experience at 3Rivers. \"With this new option, members can plan ahead or pay over time on eligible purchases, with clear terms and from a credit union they already know.\"",
       "3Rivers partnered with equipifi, a BNPL platform built for banks and credit unions, to launch the program. The solution is embedded in 3Rivers' secure digital banking environment, and members are supported by the same 3Rivers team they work with today."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experienc-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

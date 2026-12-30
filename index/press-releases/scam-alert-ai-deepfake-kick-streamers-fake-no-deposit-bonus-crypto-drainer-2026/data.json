@@ -162,5 +162,22 @@
       "\"This represents a critical evolution from crude copycat domains to real-time interactive AI fraud,\" said Marcus Vance, Senior Security Analyst at CryptoCasinoMedia. \"The attackers are weaponizing the high trust that young retail gamblers place in streaming personalities. Under no circumstances will a legitimate licensed crypto casino require an unlimited token spending approval to credit a promotional bonus.\"",
       "CryptoCasinoMedia strongly advises all digital asset holders to revoke active token approvals using trusted tools such as Revoke.cash, verify domain SSL certificates and official social handles before connecting Web3 wallets, and report deepfake streaming channels to platform moderators immediately."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=scam-alert-ai-deepfake-kick-streamers-fake-no-deposit-bonus-crypto-drainer-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

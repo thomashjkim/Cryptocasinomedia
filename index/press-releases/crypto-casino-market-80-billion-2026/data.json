@@ -166,5 +166,22 @@
       "Crypto now accounts for around 15% of all iGaming payments globally according to SOFTSWISS, which processes transactions across more than 500 operator brands. Total crypto bet value grew 18.7% in 2024.",
       "Few financial sectors have scaled this quickly with this little oversight, and the gap is now hard to ignore as MiCA enforcement timelines approach."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=crypto-casino-market-80-billion-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

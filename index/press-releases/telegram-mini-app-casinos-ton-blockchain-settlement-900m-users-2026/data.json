@@ -181,5 +181,22 @@
       "Despite aggressive commercial momentum, regulatory compliance remains a focal point for European and Latin American operators. Leading compliance technology providers have responded by deploying automated server-to-server geofencing APIs and zero-knowledge age verification plugins specifically tailored for the Telegram Mini-App execution sandbox.",
       "As Telegram expands its global user footprint past 950 million monthly active users, analysts project that social messaging gaming rails will account for more than 28% of all decentralized crypto casino transactions before the end of 2027."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=telegram-mini-app-casinos-ton-blockchain-settlement-900m-users-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

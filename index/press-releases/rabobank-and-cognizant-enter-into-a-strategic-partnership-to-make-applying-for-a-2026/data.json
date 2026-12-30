@@ -169,5 +169,22 @@
       "From a partnership in the Netherlands to an offering for Europe",
       "Rabobank and Cognizant have worked together for more than 20 years. Under this agreement, they are bringing together their expertise in technology, service delivery, and mortgage processes. The agreement reflects the direction Cognizant is taking with its clients: moving from supporting operations to taking responsibility for their delivery and running them through bounded workflows. Bounded workflows are built on four principles: structured inputs, measurable outcomes, high transaction volumes and short feedback loops. Mortgage processing fits this model well, and it lets AI be applied within clearly defined limits and under human oversight. Cognizant plans to offer this approach via its new Mortgage Utility to other lenders in Europe. The goal is to help lenders simplify their processes, improve service, and respond to changes in the market."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-a-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

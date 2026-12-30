@@ -178,5 +178,22 @@
       "Industry analysts point out that Telegram-based gambling is the fastest-growing subsector in iGaming, driven by the convenience of self-custody wallet integrations and the lack of complex verification procedures. The launch is expected to significantly increase TGC utility and overall active player counts.",
       "The platform operates under a Curacao eGaming license and utilizes provably fair technology to ensure transparent gaming outcomes for all users worldwide."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=tg-casino-telegram-web3-integration-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

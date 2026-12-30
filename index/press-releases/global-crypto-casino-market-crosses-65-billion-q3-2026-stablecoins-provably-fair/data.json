@@ -162,5 +162,22 @@
       "While Western markets face tightened regulatory scrutiny, explosive growth continues across Latin America, Southeast Asia, and Eastern Europe, where mobile-first crypto casinos provide reliable hedging against domestic currency volatility.",
       "With the broader global online gambling market approaching $140 billion, crypto-native and hybrid platforms now capture nearly half of all cross-border digital betting transactions worldwide."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=global-crypto-casino-market-crosses-65-billion-q3-2026-stablecoins-provably-fair",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

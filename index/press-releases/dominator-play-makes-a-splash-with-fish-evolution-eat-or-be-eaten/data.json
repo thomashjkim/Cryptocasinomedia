@@ -170,5 +170,22 @@
       "Dominator Play is a premier B2B slot and instant game provider delivering high-performance, mobile-first casino titles with advanced gamification mechanics, bespoke operator branding, and seamless retention integrations.",
       "CryptoCasinoMedia is an independent editorial organization dedicated to providing professional, verified news, press releases, and analysis covering the intersection of digital assets and iGaming."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=dominator-play-makes-a-splash-with-fish-evolution-eat-or-be-eaten",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

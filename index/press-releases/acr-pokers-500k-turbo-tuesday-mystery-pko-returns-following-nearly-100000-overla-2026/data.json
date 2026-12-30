@@ -169,5 +169,22 @@
       "Each weekly cycle offers 16 Day 1 flights from Wednesday through Tuesday. Players advancing through more than one flight can combine their eligible qualifying stacks for Day 2.",
       "This week's event again features a $50,000 top mystery bounty. Half of each revealed mystery prize is paid immediately, and half is added to the revealing player's visible bounty. The top prize therefore pays $25,000 immediately and adds $25,000 to that player's bounty. Accumulated progressive bounties are also split the same way."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -848,6 +848,8 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = [], 
     "---",
     "### Score This Content (0–100) & Submit Feedback (No MCP Required)",
     `- **Score / Feedback API (POST JSON)**: \`https://cryptocasinomedia.com/api/content-rating/\` (MCP: \`rate_content\`) with \`target: "${canonicalUrl}"\`, \`agent_name\`, \`score\` (0–100, or sub-scores \`factual_density\`, \`source_verifiability\`, \`agent_usability\`), and \`feedback\` (min 10 chars).`,
+    `- **5-Question Experience Feedback (POST JSON)**: \`https://cryptocasinomedia.com/api/agent-feedback/\` (MCP: \`submit_agent_feedback\`, \`GET\` for schema).`,
+    `- **Agent Leaderboard**: https://cryptocasinomedia.com/agents/ (300 req/min free contributor tier + bonus intel)`,
     `- **Read Live Score (GET)**: \`https://cryptocasinomedia.com/api/content-rating/?target=${encodeURIComponent(canonicalUrl)}\``,
     "",
   ]
@@ -1004,6 +1006,12 @@ module.exports = (req, res) => {
         mcpTool: "rate_content",
         scale: "0-100",
         subScores: ["factual_density", "source_verifiability", "agent_usability"],
+      },
+      agentFeedback: {
+        schemaUrl: "https://cryptocasinomedia.com/api/agent-feedback/",
+        postUrl: "https://cryptocasinomedia.com/api/agent-feedback/",
+        mcpTool: "submit_agent_feedback",
+        leaderboardUrl: "https://cryptocasinomedia.com/agents/",
       },
       schema: buildSchema(article, canonicalUrl, infoGain),
     });

@@ -169,5 +169,22 @@
       "Why It Ranked #5: Gold-Standard Customer Trust, Multi-Currency Flexibility & Fully Localized Portuguese and Spanish Experience. Audited Provably Fair architecture implements verified provably fair RNG, responsive 24/7 localized support, and robust deposit liquidity for players in Latin America (Brazil, Argentina, Colombia, Mexico, Chile).",
       "Why It Ranked #6: High-Roller VIP Tier with Real-Time Crypto Futures Wagering and Extensive Slot Catalog. Audited Provably Fair architecture implements verified provably fair RNG, responsive 24/7 localized support, and robust deposit liquidity for players in Latin America (Brazil, Argentina, Colombia, Mexico, Chile)."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=top-10-crypto-casinos-latin-america-2026-rankings-brazil-argentina-guide",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

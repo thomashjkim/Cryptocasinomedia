@@ -165,5 +165,22 @@
       "“We cannot allow the enthusiasm of the World Cup to be exploited by unregulated operators,” declared a representative of the European Gaming and Betting Association. “Platforms that accept anonymous crypto wagers without standard consumer protection audits will face domain blocking and legal prosecution.”",
       "In contrast, licensed crypto-native casinos that comply with Curacao’s updated regulatory guidelines are distancing themselves from unregulated actors, actively implementing geo-blocking and strict AML controls to secure their operations during the tournament's high-stakes knockout phase."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=world-cup-2026-crypto-gambling-compliance-taskforce",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

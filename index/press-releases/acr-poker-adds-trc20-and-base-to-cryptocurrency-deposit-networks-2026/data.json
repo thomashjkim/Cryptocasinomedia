@@ -175,5 +175,22 @@
       "The enhancements arrive in tandem with the room's flagship $20 Million GTD Online Super Series (OSS) Quattro tournament festival.",
       "ACR Poker continues to support over 60 cryptocurrencies, reinforcing its status as the most versatile digital currency gaming room in the world."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -177,5 +177,22 @@
       "While TON commands the majority of native Telegram wallet volume, multi-chain operators have integrated Solana payment rails to capture high-velocity SOL wagering liquidity. Analysts note that Telegram's built-in user base of over 900 million active users provides an unmatched distribution flywheel for crypto casinos competing against legacy web operators.",
       "\"Telegram Mini Apps are redefining iGaming distribution,\" noted Marcus Vance, Senior iGaming Analyst at CryptoCasinoMedia. \"By eliminating web redirection and complex wallet approvals, Telegram casinos achieve user conversion rates that traditional online casinos cannot match. This model is rapidly becoming a core pillar of modern GambleFi.\""
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=telegram-mini-app-crypto-casino-wager-volume-500m-ton-solana-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

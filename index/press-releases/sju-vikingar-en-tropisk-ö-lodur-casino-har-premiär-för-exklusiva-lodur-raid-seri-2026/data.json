@@ -167,5 +167,22 @@
       "The Raid of Lodur&nbsp;hämtar inspiration från Lodurs egna äventyr slotspel, och återskapar element från spelet i en verklig miljö. Och det bästa av allt? Äventyret på skärmen kan bli ditt eget. Du kan hoppa rakt in i händelsernas centrum genom att även spela Lodur-spelet, som innehåller över 110 unika temabaserade öar – allt från nordiska landskap till cyberpunkstäder och kusliga kyrkogårdar.",
       "Premiären av The Raid of Lodur&nbsp;markerar ett nytt kapitel för Lodur Casino när de utökar sitt speluniversum till ett bredare \"titta-och-spela\"-ekosystem för underhållning. Genom att föra samman originalinnehåll och interaktivt spelande på en och samma plattform ger Lodur publiken ett nytt sätt att fördjupa sig i sin fornnordiskt inspirerade värld."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=sju-vikingar-en-tropisk-%C3%B6-lodur-casino-har-premi%C3%A4r-f%C3%B6r-exklusiva-lodur-raid-seri-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -169,5 +169,22 @@
       "Foxen moved all in from the button for 6.1 million with A♦4♦&nbsp;on the final hand. Vogelsang called with 8♠8♦&nbsp;and won on a K♦&nbsp;K♥&nbsp;2♠&nbsp;Q♠&nbsp;10♦&nbsp;board.",
       "Foxen also earned $131,200 for eighth in the $50,000 Pot-Limit Omaha High Roller at WSOP Paradise."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=acr-poker-pro-alex-foxen-takes-second-in-250000-wsop-paradise-pro-am-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

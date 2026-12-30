@@ -177,5 +177,22 @@
       "The redesignation marks another milestone in a banner year for the resort, which celebrated its 40th anniversary and earned Property of the Year honors at the 2026 Global Gaming Awards Americas, while sister property Palms Casino Resort in Las Vegas also swept top honors.",
       "Yaamava' features over 7,500 slot machines, five high-limit gaming rooms, luxury retail shops, award-winning fine dining including The Pines Modern Steakhouse, and an elevated pool deck with Forbes Four-Star luxury accommodations just 70 miles from downtown Los Angeles."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

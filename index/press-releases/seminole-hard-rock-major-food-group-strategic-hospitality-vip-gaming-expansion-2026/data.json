@@ -176,5 +176,22 @@
       "The expansion comes as Seminole Hard Rock continues to report record gaming volumes across its South Florida properties following the successful rollout of full in-person craps, roulette, and retail sports betting under the historic Seminole Tribal Gaming Compact.",
       "Construction on the dedicated VIP salons is scheduled to begin in early 2027, featuring bespoke architectural finishes, private high-limit cage cashiers, and dedicated sommelier service."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

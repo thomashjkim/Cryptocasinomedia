@@ -182,5 +182,22 @@
       "GiG's compliance division is currently conducting comprehensive audits of over eighty white-label brands, reviewing anti-money laundering controls and source-of-wealth declarations for high-net-worth crypto depositors.",
       "The tightening regulatory perimeter is expected to accelerate consolidation within the crypto casino sector, driving independent operators either toward fully compliant European jurisdictions like Malta and Gibraltar or out of the market entirely."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=eu-markets-in-crypto-assets-mica-enforcement-forces-curacao-licensees-to-overhaul-licensin-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

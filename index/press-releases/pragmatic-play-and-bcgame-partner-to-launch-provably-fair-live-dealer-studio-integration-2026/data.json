@@ -176,5 +176,22 @@
       "Regulatory bodies in several emerging jurisdictions have praised the initiative, highlighting it as a robust model for consumer protection and fair-play validation in digital asset gaming environments.",
       "Both companies confirmed plans to showcase the joint technology integration at the upcoming ICE iGaming summit, highlighting future developments in decentralized random number generation."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=pragmatic-play-and-bcgame-partner-to-launch-provably-fair-live-dealer-studio-integration-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

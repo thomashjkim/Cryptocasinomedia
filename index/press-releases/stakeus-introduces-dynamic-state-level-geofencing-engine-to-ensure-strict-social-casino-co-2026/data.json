@@ -181,5 +181,22 @@
       "Stake.us continues to work alongside independent auditing firms to certify its promotional mechanics, ensuring absolute transparency regarding no-purchase-necessary entry routes.",
       "The geofencing update is live across all web and mobile-optimized interfaces, establishing a stringent new operational baseline for sweepstakes operators navigating the complex American legal landscape."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=stakeus-introduces-dynamic-state-level-geofencing-engine-to-ensure-strict-social-casino-co-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

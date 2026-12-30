@@ -174,5 +174,22 @@
       "The GCB's new guidelines outline specific reserve-ratio requirements for crypto casinos, mandating that digital asset holdings match player balances on a 1-to-1 ratio at all times. Regulatory audits will now be conducted bi-annually, leveraging decentralized ledger data to automate compliance verification.",
       "This structural evolution marks a significant step forward for the global iGaming ecosystem, as Curaçao transitions away from its decades-old master licensing model. Industry experts predict this regulatory clarity will attract institutional investment and major tier-one operators into the web3 gaming space by the end of 2026."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=curacao-gcb-transition-framework-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

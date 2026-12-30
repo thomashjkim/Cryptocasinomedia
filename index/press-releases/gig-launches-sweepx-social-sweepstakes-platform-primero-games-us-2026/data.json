@@ -177,5 +177,22 @@
       "The turnkey architecture features a comprehensive API integration suite, allowing operators to deploy thousands of certified HTML5 sweepstakes slots, live social dealer feeds, and proprietary crash games alongside instant cryptocurrency and ACH redemption cashier rails.",
       "GiG confirmed that the SweepX platform has completed independent regulatory audits and technical certifications with major testing laboratories, ensuring algorithmic randomness, provably fair mechanics, and rigorous consumer protection safeguards across all active deployment territories."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=gig-launches-sweepx-social-sweepstakes-platform-primero-games-us-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

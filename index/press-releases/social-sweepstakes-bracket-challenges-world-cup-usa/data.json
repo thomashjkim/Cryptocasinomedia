@@ -172,5 +172,22 @@
       "“The sweepstakes model provides a legal, safe way for fans across the entire US to engage in World Cup prediction games,” said the marketing director of a leading sweepstakes portal. “By adding crypto redemption options, we are bridging the gap between traditional social gaming and Web3 finance.”",
       "The bracket challenges are also helping platforms gain massive user growth. Analysts project that social sweepstakes casinos will see record-breaking revenues during June and July, making them one of the most profitable sectors of iGaming in 2026."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=social-sweepstakes-bracket-challenges-world-cup-usa",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

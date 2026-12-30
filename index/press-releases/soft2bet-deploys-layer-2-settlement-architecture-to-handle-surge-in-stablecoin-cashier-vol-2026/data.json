@@ -170,5 +170,22 @@
       "The deployment is immediately available to all existing white-label and turnkey partners utilizing Soft2Bet's MEGA platform ecosystem. Subsequent roadmap updates slated for the first quarter of 2027 will introduce native support for decentralized identity (DID) verification directly within the payment flow.",
       "Industry analysts project that stablecoin iGaming transactions will surpass $150 billion in annualized global throughput by the end of 2027, positioning infrastructure providers like Soft2Bet at the vanguard of Web3 financial integration."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=soft2bet-deploys-layer-2-settlement-architecture-to-handle-surge-in-stablecoin-cashier-vol-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

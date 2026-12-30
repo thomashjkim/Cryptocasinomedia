@@ -174,5 +174,22 @@
       "Stake’s new betting interface is natively integrated with its multi-chain wallet infrastructure, allowing near-zero latency payouts via stablecoins and major cryptocurrencies. Safety controls, such as automated cooling-off periods and limit adjustments based on betting patterns, are also integrated directly into the smart contracts.",
       "The rollout represents a broader trend of crypto-first sportsbooks investing heavily in proprietary, in-house tech stacks rather than relying on third-party white-label providers. The feature is scheduled to roll out to global markets, where permitted under local sports wagering licenses, starting this week."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=stake-formula-one-predictive-wagering-integration",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

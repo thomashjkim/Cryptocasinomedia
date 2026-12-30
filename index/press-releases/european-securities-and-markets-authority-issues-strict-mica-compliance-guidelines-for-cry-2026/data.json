@@ -181,5 +181,22 @@
       "The regulation also standardizes player protection mechanisms, requiring integrated loss-limit protocols and mandatory source-of-wealth checks tied directly to authenticated crypto-wallet identifiers.",
       "Industry stakeholders are holding emergency briefing sessions this week to review the operational reporting requirements, with final compliance grace periods expiring at the end of the fiscal year."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=european-securities-and-markets-authority-issues-strict-mica-compliance-guidelines-for-cry-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

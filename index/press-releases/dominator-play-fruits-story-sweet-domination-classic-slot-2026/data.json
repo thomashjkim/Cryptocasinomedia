@@ -178,5 +178,22 @@
       "Familiar enough to catch players' attention and fresh enough to keep their interest, Fruits Story: Sweet Domination gives online casinos a title that works hard both on the casino floor and behind the numbers.",
       "About Dominator Play: Dominator Play is an iGaming content provider focused on delivering branded & bespoke games, commercially proven mechanics, and flexible solutions for operators worldwide. Combining creativity, best practices in mobile gamedev, and industry expertise, the studio develops products that connect with broad audiences and align with emerging trends."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=dominator-play-fruits-story-sweet-domination-classic-slot-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

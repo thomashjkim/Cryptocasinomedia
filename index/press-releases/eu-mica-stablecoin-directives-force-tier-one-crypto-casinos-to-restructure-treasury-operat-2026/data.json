@@ -176,5 +176,22 @@
       "The regulatory certainty provided by MiCA is projected to accelerate institutional investment into regulated European crypto-iGaming ventures throughout 2027 and beyond.",
       "Operators failing to audit their blockchain asset holdings risk immediate license suspension and asset freezes under European Anti-Money Laundering Directive (AMLD) enforcement actions."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=eu-mica-stablecoin-directives-force-tier-one-crypto-casinos-to-restructure-treasury-operat-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

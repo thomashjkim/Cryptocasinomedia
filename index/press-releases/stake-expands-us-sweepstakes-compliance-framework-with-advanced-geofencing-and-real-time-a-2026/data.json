@@ -182,5 +182,22 @@
       "The platform continues to maintain a strict 'no purchase necessary' alternative entry method, ensuring compliance with federal promotional marketing laws while upgrading the operational transparency of its prize redemption mechanics.",
       "Stake plans to open its compliance architecture to independent third-party auditing firms on a quarterly basis, publishing transparency reports detailing geofencing block rates and KYC compliance metrics to build trust with state regulators."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=stake-expands-us-sweepstakes-compliance-framework-with-advanced-geofencing-and-real-time-a-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

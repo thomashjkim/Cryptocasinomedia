@@ -169,5 +169,22 @@
       "The expansion features redesigned premium club lounges, expanded bar concepts, and frictionless digital cashier stations that complement Mohegan's expanding online sports betting and gaming footprint.",
       "Construction is planned in strategic phases to maintain uninterrupted event programming as Mohegan Sun prepares to celebrate major milestone entertainment residencies throughout 2027."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=mohegan-sun-arena-embarks-on-30-million-transformation-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

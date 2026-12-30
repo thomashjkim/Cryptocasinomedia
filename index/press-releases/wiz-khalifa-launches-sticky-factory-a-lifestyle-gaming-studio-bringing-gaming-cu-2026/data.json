@@ -169,5 +169,22 @@
       "Through Apple Health and Google Fit integrations, players can participate in step-based challenges and track their progress across select activities. Completed challenges can unlock sweepstakes entries and in-game credits, adding another layer of participation and friendly competition.",
       "Sticky Factory will launch a limited Wiz Khalifa's Game Pass Founder Edition on December 17, giving early supporters the chance to reserve preferred usernames, access exclusive founder perks and unlock sweepstakes opportunities. Available as a one-time purchase with a two-year standard membership, the Founder Edition also includes ad-free gameplay, merchandise discounts and more."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

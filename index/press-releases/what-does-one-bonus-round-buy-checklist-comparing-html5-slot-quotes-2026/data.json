@@ -179,5 +179,22 @@
       "Background & Technical References",
       "For a line-by-line production budget breakdown, see Giro Games Studio’s 2026 cost guide: https://girogames.com/blog/casino-game-development-cost-2026/. For technical guidance on verifying whether an interrupted round has been recorded, see: https://girogames.com/blog/unity-slot-round-recovery/. Cover illustration credited to Giro Games Studio."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -168,5 +168,22 @@
       "EFICYENT executives will participate in specialized roundtables focusing on regulatory compliance, risk mitigation, and continuous clearing infrastructure.",
       "The showcase reflects ongoing modernization across institutional treasury desks striving to eliminate legacy settlement frictions and enhance transactional visibility."
     ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=eficyent-to-join-banks-and-fintech-companies-at-singapore-fintech-festival-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }
