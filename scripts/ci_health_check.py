@@ -357,6 +357,29 @@ def check_data_and_template_invariants():
     else:
         ok("All static press release HTML pages embed #ccm-content-rating (0-100 score + review count)")
 
+    # 7i. All static press-release data.json & index.md include contentRating + agentFeedback
+    missing_pr_json = []
+    missing_pr_md = []
+    for dp in glob.glob(os.path.join(ROOT, "index/press-releases/*/data.json")):
+        slug_d = os.path.basename(os.path.dirname(dp))
+        try:
+            dj = json.load(open(dp, encoding="utf-8"))
+            if "contentRating" not in dj or "agentFeedback" not in dj:
+                missing_pr_json.append(slug_d)
+        except Exception:
+            missing_pr_json.append(slug_d)
+        mp = os.path.join(os.path.dirname(dp), "index.md")
+        if os.path.exists(mp):
+            mt = open(mp, encoding="utf-8", errors="ignore").read()
+            if "api/content-rating/" not in mt or "api/agent-feedback/" not in mt:
+                missing_pr_md.append(slug_d)
+    if missing_pr_json:
+        err(f"{len(missing_pr_json)} press release data.json missing contentRating/agentFeedback: {missing_pr_json[:5]}")
+    elif missing_pr_md:
+        err(f"{len(missing_pr_md)} press release index.md missing content-rating/agent-feedback: {missing_pr_md[:5]}")
+    else:
+        ok("All static press release data.json & index.md include contentRating + agentFeedback")
+
 
 def check_runtime_api_smoke(true_count):
     print("\n8. Live Node.js API & MCP Runtime Smoke Tests")
