@@ -10,7 +10,7 @@
     "officialUrl": "https://www.williamhill.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 439,
   "corpusSharePct": 0.58,
@@ -338,6 +338,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/caesars-to-expand-formula-1-betting-products-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/caesars-to-expand-formula-1-betting-products-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/caesars-to-expand-formula-1-betting-products-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=william-hill",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 439,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "evoke",
+      "name": "evoke (888 Holdings)",
+      "role": "Global Online Betting Group",
+      "coMentions": 41,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 23,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 20,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "betfred",
+      "name": "Betfred",
+      "role": "UK Independent Bookmaker",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "dge-nevada",
+      "name": "Nevada Gaming Control Board",
+      "role": "NV Gaming Regulator (NGCB)",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
     }
   ]
 }

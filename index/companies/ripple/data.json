@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q16203966"
     ]
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 2883,
   "corpusSharePct": 3.83,
@@ -396,6 +396,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ripple",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 626,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 395,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 196,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 179,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 173,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 166,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "ripple-rlusd",
+      "name": "RLUSD",
+      "role": "Ripple Enterprise USD Stablecoin",
+      "coMentions": 105,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 51,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 51,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 51,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
     }
   ]
 }

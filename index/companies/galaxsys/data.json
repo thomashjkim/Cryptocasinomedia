@@ -10,7 +10,7 @@
     "officialUrl": "https://galaxsys.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 54,
   "corpusSharePct": 0.07,
@@ -313,6 +313,89 @@
       "url": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-slot-portfolio-with-launch-of-coin-rush-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-slot-portfolio-with-launch-of-coin-rush-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-slot-portfolio-with-launch-of-coin-rush-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=galaxsys",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "yggdrasil",
+      "name": "Yggdrasil Gaming",
+      "role": "iGaming Slot Studio & Publishing Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "1xbet",
+      "name": "1xBet",
+      "role": "International Online Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/1xbet/"
+    },
+    {
+      "slug": "digitain",
+      "name": "Digitain",
+      "role": "Sportsbook & iGaming Platform Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
+    },
+    {
+      "slug": "softswiss",
+      "name": "SOFTSWISS",
+      "role": "Crypto Casino Platform & Aggregator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
+    },
+    {
+      "slug": "spelinspektionen",
+      "name": "Swedish Gambling Authority",
+      "role": "Sweden iGaming Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spelinspektionen/"
+    },
+    {
+      "slug": "pariplay",
+      "name": "Pariplay (Wizard Games)",
+      "role": "iGaming Aggregation Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pariplay/"
     }
   ]
 }

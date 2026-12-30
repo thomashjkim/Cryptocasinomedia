@@ -10,7 +10,7 @@
     "officialUrl": "https://21shares.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 42,
   "corpusSharePct": 0.06,
@@ -313,6 +313,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/21shares-integrates-chainlink-proof-of-reserve-to-boost-transparency-of-ethere-2024/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/21shares-integrates-chainlink-proof-of-reserve-to-boost-transparency-of-ethere-2024/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/21shares-integrates-chainlink-proof-of-reserve-to-boost-transparency-of-ethere-2024/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=21shares",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 18,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "zcash",
+      "name": "Zcash (ZEC)",
+      "role": "Privacy-Preserving Cryptocurrency",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    },
+    {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
+      "slug": "ark-invest",
+      "name": "ARK Invest",
+      "role": "Innovation & Crypto Asset Manager",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ark-invest/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://www.gate.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 15,
   "corpusSharePct": 0.02,
@@ -247,6 +247,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/binance-kraken-and-gateio-were-called-by-the-ny-attorney-general-what-does-it-2018/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-kraken-and-gateio-were-called-by-the-ny-attorney-general-what-does-it-2018/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-kraken-and-gateio-were-called-by-the-ny-attorney-general-what-does-it-2018/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=gate-io",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
+    },
+    {
+      "slug": "bitget",
+      "name": "Bitget",
+      "role": "Global Crypto Exchange & Copy Trading",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitget/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "kucoin",
+      "name": "KuCoin",
+      "role": "Global Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kucoin/"
+    },
+    {
+      "slug": "coinmarketcap",
+      "name": "CoinMarketCap",
+      "role": "Crypto Price & Market Cap Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinmarketcap/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://novig.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 185,
   "corpusSharePct": 0.25,
@@ -326,6 +326,96 @@
       "url": "https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=novig",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    },
+    {
+      "slug": "prophetx",
+      "name": "ProphetX",
+      "role": "Peer-to-Peer Sports Betting Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/prophetx/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "ic360",
+      "name": "IC360 (U.S. Integrity)",
+      "role": "Sports Betting Integrity Monitoring",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ic360/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://paxos.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 36,
   "corpusSharePct": 0.05,
@@ -324,6 +324,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/binance-reserves-lost-23b-following-busd-debacle-2023/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-reserves-lost-23b-following-busd-debacle-2023/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-reserves-lost-23b-following-busd-debacle-2023/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=paxos",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "paypal",
+      "name": "PayPal (PYUSD)",
+      "role": "Global Payments & PYUSD Stablecoin",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "litecoin",
+      "name": "Litecoin (LTC)",
+      "role": "Fast Low-Fee Crypto Casino Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://betway.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 179,
   "corpusSharePct": 0.24,
@@ -313,6 +313,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/bookies-corner-bet365-betway-and-betfair-prep-for-most-important-two-weeks-of-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/bookies-corner-bet365-betway-and-betfair-prep-for-most-important-two-weeks-of-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/bookies-corner-bet365-betway-and-betfair-prep-for-most-important-two-weeks-of-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=betway",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 179,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "coral-uk",
+      "name": "BoyleSports",
+      "role": "Irish & UK Sportsbook Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral-uk/"
+    },
+    {
+      "slug": "dgoj",
+      "name": "DGOJ (Spain)",
+      "role": "Spanish Gambling Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dgoj/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "skycity",
+      "name": "SkyCity Entertainment",
+      "role": "NZ & Australia Casino Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/skycity/"
+    },
+    {
+      "slug": "playn-go",
+      "name": "Play'n GO",
+      "role": "Global Regulated Online Casino Slot Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
     }
   ]
 }

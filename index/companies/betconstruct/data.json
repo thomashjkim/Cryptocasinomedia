@@ -10,7 +10,7 @@
     "officialUrl": "https://www.betconstruct.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 224,
   "corpusSharePct": 0.3,
@@ -322,6 +322,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/harmony-predictstreet-by-betconstruct-ai-comes-to-life-in-yerevan-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/harmony-predictstreet-by-betconstruct-ai-comes-to-life-in-yerevan-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/harmony-predictstreet-by-betconstruct-ai-comes-to-life-in-yerevan-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=betconstruct",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "pragmatic-play",
+      "name": "Pragmatic Play",
+      "role": "iGaming Slots & Live Casino Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    },
+    {
+      "slug": "gli",
+      "name": "Gaming Laboratories International (GLI)",
+      "role": "Global Gaming Testing & Certification",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gli/"
+    },
+    {
+      "slug": "entain-cee",
+      "name": "STS Gaming",
+      "role": "Polish Sportsbook Leader (Entain)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain-cee/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "betano-kaizen",
+      "name": "Kaizen Gaming (Betano)",
+      "role": "Global Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    },
+    {
+      "slug": "playn-go",
+      "name": "Play'n GO",
+      "role": "Global Regulated Online Casino Slot Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
+    },
+    {
+      "slug": "ibf",
+      "name": "IBIA",
+      "role": "International Betting Integrity Assoc.",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
     }
   ]
 }

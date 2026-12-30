@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q131723"
     ]
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 11587,
   "corpusSharePct": 15.4,
@@ -405,6 +405,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-ru-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=bitcoin",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1096,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 626,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "strategy",
+      "name": "Strategy (MicroStrategy)",
+      "role": "Corporate Bitcoin Treasury Company",
+      "coMentions": 391,
+      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 345,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 226,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 224,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 203,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 184,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 168,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 159,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
     }
   ]
 }

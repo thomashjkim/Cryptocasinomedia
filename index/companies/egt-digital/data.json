@@ -10,7 +10,7 @@
     "officialUrl": "https://egt-digital.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 70,
   "corpusSharePct": 0.09,
@@ -316,6 +316,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/egt-digital-becomes-official-sponsor-of-pfc-ludogorets-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-becomes-official-sponsor-of-pfc-ludogorets-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-becomes-official-sponsor-of-pfc-ludogorets-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=egt-digital",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "egt",
+      "name": "Euro Games Technology (EGT)",
+      "role": "Global Casino Equipment & iGaming",
+      "coMentions": 39,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt/"
+    },
+    {
+      "slug": "pagcor",
+      "name": "PAGCOR (Philippines)",
+      "role": "Philippine Amusement & Gaming Corp",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pagcor/"
+    },
+    {
+      "slug": "betano-kaizen",
+      "name": "Kaizen Gaming (Betano)",
+      "role": "Global Sportsbook & Online Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "pascal-gaming",
+      "name": "Pascal Gaming",
+      "role": "Casino & Instant Game Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pascal-gaming/"
+    },
+    {
+      "slug": "superbet",
+      "name": "Superbet Group",
+      "role": "CEE & Brazil Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "bwin",
+      "name": "bwin",
+      "role": "European Sportsbook Brand (Entain)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bwin/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "netgame",
+      "name": "Amusnet",
+      "role": "Global iGaming Solutions Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netgame/"
     }
   ]
 }

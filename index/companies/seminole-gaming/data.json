@@ -10,7 +10,7 @@
     "officialUrl": "https://www.seminolegaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 76,
   "corpusSharePct": 0.1,
@@ -348,6 +348,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=seminole-gaming",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "hard-rock-bet",
+      "name": "Hard Rock Bet",
+      "role": "US Sportsbook, Casino & Hospitality Brand",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hard-rock-bet/"
+    },
+    {
+      "slug": "aristocrat",
+      "name": "Aristocrat Leisure",
+      "role": "Global Slot, Casino & iGaming Supplier",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "aga",
+      "name": "American Gaming Association",
+      "role": "US Gaming Industry Trade Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
+    },
+    {
+      "slug": "light-and-wonder",
+      "name": "Light & Wonder",
+      "role": "Cross-Platform Gaming & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
     }
   ]
 }

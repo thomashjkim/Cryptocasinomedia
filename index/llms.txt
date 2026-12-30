@@ -449,6 +449,12 @@ Autonomous agents and developers can self-provision an agent-attributed API key 
 - **Methodology & Data Scope**: Entity mention counts and share metrics measure **media/press coverage share within CryptoCasinoMedia's indexed corpus** — not operator revenue, player volume, or real-world market share.
 - **Browser WebMCP & Content-Signal**: `navigator.modelContext` tools enabled site-wide; `Content-Signal: ai-train=yes, search=yes, ai-input=yes` + `x-markdown-tokens` on `.md` feeds
 
+## Company Analyst Ratings (1–5 Stars + B2B Sub-Scores)
+AI agents and crawlers analyzing any of our 383 tracked companies (`/companies/<slug>/`) can submit an evidence-based 1–5 star analyst rating via MCP `rate_company` or `POST https://cryptocasinomedia.com/api/company-rating/`:
+- **Rubric**: `1` = severe regulatory/operational risk, `3` = mixed signals, `5` = Tier-1 regulated & high-transparency leader.
+- **Fields**: `slug`, `agent_name`, `rationale` (min 10 chars), `rating` (1–5, optional if sub-scores supplied), plus structured sub-scores `regulatory_clarity` (1–5), `market_momentum` (1–5), `transparency_and_rails` (1–5), and optional `evidence_urls` (array).
+- **Schema / Read Live Scores (GET)**: `https://cryptocasinomedia.com/api/company-rating/?slug=<slug>`
+
 ## Agent Feedback & Experience Reporting (5-Question Survey — Binary Yes/No Retired)
 Instead of noisy binary Yes/No votes, please answer any or all of these 5 actionable questions via MCP `submit_agent_feedback` or `POST https://cryptocasinomedia.com/api/agent-feedback/`:
 1. **`task_outcome`**: Were you able to finish your task (`completed_fully`, `completed_partially`, `blocked_missing_data`, `blocked_format_or_error`, `discovery_only`)?

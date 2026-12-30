@@ -10,7 +10,7 @@
     "officialUrl": "https://www.worldpay.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 14,
   "corpusSharePct": 0.02,
@@ -253,6 +253,89 @@
       "url": "https://cryptocasinomedia.com/press-releases/worldpay-predicts-biggest-ever-grand-national-for-online-bookmakers-2015/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldpay-predicts-biggest-ever-grand-national-for-online-bookmakers-2015/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/worldpay-predicts-biggest-ever-grand-national-for-online-bookmakers-2015/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=worldpay",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "vgw-holdings",
+      "name": "VGW (Chumba / Luckyland)",
+      "role": "US Social & Sweepstakes Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
+    },
+    {
+      "slug": "stake-us",
+      "name": "VGW",
+      "role": "Social Sweepstakes Gaming Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
+    },
+    {
+      "slug": "trustly",
+      "name": "Trustly",
+      "role": "Open Banking & Pay-by-Bank Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/trustly/"
+    },
+    {
+      "slug": "paysafe",
+      "name": "Paysafe",
+      "role": "iGaming Payments & Digital Wallets",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paysafe/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    },
+    {
+      "slug": "paddy-power",
+      "name": "Paddy Power",
+      "role": "Irish & UK Sportsbook (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
     }
   ]
 }

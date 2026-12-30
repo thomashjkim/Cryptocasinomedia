@@ -10,7 +10,7 @@
     "officialUrl": "https://www.agco.ca",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 59,
   "corpusSharePct": 0.08,
@@ -313,6 +313,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/pointsbet-faces-ontario-suspension-over-jontay-porter-bets-what-would-us-regul-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/pointsbet-faces-ontario-suspension-over-jontay-porter-bets-what-would-us-regul-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/pointsbet-faces-ontario-suspension-over-jontay-porter-bets-what-would-us-regul-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=agco",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "pointsbet",
+      "name": "PointsBet",
+      "role": "Sports Betting Operator",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pointsbet/"
+    },
+    {
+      "slug": "bf-gaming",
+      "name": "BETER",
+      "role": "Next-Gen Betting Content & Esports",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bf-gaming/"
+    },
+    {
+      "slug": "pragmatic-play",
+      "name": "Pragmatic Play",
+      "role": "iGaming Slots & Live Casino Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    },
+    {
+      "slug": "relax-gaming",
+      "name": "Relax Gaming",
+      "role": "iGaming Aggregator & Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
+    },
+    {
+      "slug": "netgame",
+      "name": "Amusnet",
+      "role": "Global iGaming Solutions Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netgame/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "rubyplay",
+      "name": "RubyPlay",
+      "role": "B2B iGaming Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rubyplay/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "ic360",
+      "name": "IC360 (U.S. Integrity)",
+      "role": "Sports Betting Integrity Monitoring",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ic360/"
+    },
+    {
+      "slug": "merkur",
+      "name": "Merkur Gaming",
+      "role": "German Gaming & Casino Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/merkur/"
     }
   ]
 }

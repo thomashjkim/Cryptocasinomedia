@@ -10,7 +10,7 @@
     "officialUrl": "https://pyth.network",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 11,
   "corpusSharePct": 0.01,
@@ -211,6 +211,82 @@
       "url": "https://cryptocasinomedia.com/press-releases/new-solana-based-oracle-protocol-aims-to-supply-defi-feeds-across-ethereum-ter-2021/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-solana-based-oracle-protocol-aims-to-supply-defi-feeds-across-ethereum-ter-2021/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/new-solana-based-oracle-protocol-aims-to-supply-defi-feeds-across-ethereum-ter-2021/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=pyth",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
     }
   ]
 }

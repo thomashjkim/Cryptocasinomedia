@@ -10,7 +10,7 @@
     "officialUrl": "https://peterandsons.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 29,
   "corpusSharePct": 0.04,
@@ -324,6 +324,89 @@
       "url": "https://cryptocasinomedia.com/press-releases/octavian-lab-opens-doors-for-peter-sons-in-italy-2024/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/octavian-lab-opens-doors-for-peter-sons-in-italy-2024/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/octavian-lab-opens-doors-for-peter-sons-in-italy-2024/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=peter-and-sons",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "light-and-wonder",
+      "name": "Light & Wonder",
+      "role": "Cross-Platform Gaming & iGaming Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "yggdrasil",
+      "name": "Yggdrasil Gaming",
+      "role": "iGaming Slot Studio & Publishing Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
+    },
+    {
+      "slug": "white-hat-gaming",
+      "name": "White Hat Gaming",
+      "role": "Turnkey iGaming Platform & PAM",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/white-hat-gaming/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    },
+    {
+      "slug": "push-gaming",
+      "name": "Push Gaming",
+      "role": "Mobile-First iGaming Slot Developer",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/push-gaming/"
+    },
+    {
+      "slug": "relax-gaming",
+      "name": "Relax Gaming",
+      "role": "iGaming Aggregator & Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
     }
   ]
 }

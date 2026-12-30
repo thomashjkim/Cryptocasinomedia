@@ -10,7 +10,7 @@
     "officialUrl": "https://www.hacksawgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 25,
   "corpusSharePct": 0.03,
@@ -320,6 +320,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/slot-selection-hacksaw-gaming-igt-sg-digital-and-yggdrasil-2021/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/slot-selection-hacksaw-gaming-igt-sg-digital-and-yggdrasil-2021/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/slot-selection-hacksaw-gaming-igt-sg-digital-and-yggdrasil-2021/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=hacksaw-gaming",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "betrivers",
+      "name": "BetRivers (Rush Street)",
+      "role": "US Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "pragmatic-play",
+      "name": "Pragmatic Play",
+      "role": "iGaming Slots & Live Casino Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "blueprint-gaming",
+      "name": "Blueprint Gaming",
+      "role": "UK & Global Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blueprint-gaming/"
+    },
+    {
+      "slug": "synot-group",
+      "name": "SYNOT Group",
+      "role": "International Gaming Holding",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/synot-group/"
+    },
+    {
+      "slug": "isle-of-man",
+      "name": "Isle of Man GSC",
+      "role": "Gaming Supervision Commission",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
+    },
+    {
+      "slug": "igt",
+      "name": "IGT",
+      "role": "Global Gaming & Lottery Technology Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
+    },
+    {
+      "slug": "yggdrasil",
+      "name": "Yggdrasil Gaming",
+      "role": "iGaming Slot Studio & Publishing Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
     }
   ]
 }

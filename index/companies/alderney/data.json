@@ -10,7 +10,7 @@
     "officialUrl": "https://www.gamblingcontrol.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 17,
   "corpusSharePct": 0.02,
@@ -279,6 +279,82 @@
       "url": "https://cryptocasinomedia.com/press-releases/new-appointments-at-agcc-2014/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-appointments-at-agcc-2014/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/new-appointments-at-agcc-2014/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=alderney",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    },
+    {
+      "slug": "greentube",
+      "name": "Greentube",
+      "role": "Novomatic Digital Gaming Division",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/greentube/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "isle-of-man",
+      "name": "Isle of Man GSC",
+      "role": "Gaming Supervision Commission",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
+    },
+    {
+      "slug": "microgaming",
+      "name": "Microgaming",
+      "role": "iGaming Software & Slot Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/microgaming/"
+    },
+    {
+      "slug": "evolution",
+      "name": "Evolution",
+      "role": "Live Casino & iGaming B2B Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
     }
   ]
 }

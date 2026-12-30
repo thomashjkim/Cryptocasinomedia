@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q63801688"
     ]
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 222,
   "corpusSharePct": 0.3,
@@ -326,6 +326,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=chainlink",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 66,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 49,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 38,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 11,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
+      "slug": "avalanche",
+      "name": "Avalanche (AVAX)",
+      "role": "Subnet & Institutional Blockchain",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://sportsbet.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 25,
   "corpusSharePct": 0.03,
@@ -301,6 +301,47 @@
       "url": "https://cryptocasinomedia.com/press-releases/true-lab-and-hub88-unite-in-perfect-partnership-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/true-lab-and-hub88-unite-in-perfect-partnership-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/true-lab-and-hub88-unite-in-perfect-partnership-2020/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=sportsbet-io",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "bitcasino",
+      "name": "Bitcasino.io",
+      "role": "Crypto Casino Operator (Yolo Group)",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcasino/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
     }
   ]
 }

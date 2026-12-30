@@ -10,7 +10,7 @@
     "officialUrl": "https://altenar.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 113,
   "corpusSharePct": 0.15,
@@ -330,6 +330,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/antonis-karakousis-altenar-sbc-summit-lisbon-is-a-valuable-opportunity-to-unde-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/antonis-karakousis-altenar-sbc-summit-lisbon-is-a-valuable-opportunity-to-unde-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/antonis-karakousis-altenar-sbc-summit-lisbon-is-a-valuable-opportunity-to-unde-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=alternar",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    },
+    {
+      "slug": "greentube",
+      "name": "Greentube",
+      "role": "Novomatic Digital Gaming Division",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/greentube/"
+    },
+    {
+      "slug": "gibraltar",
+      "name": "Gibraltar Gambling Division",
+      "role": "Gibraltar Licensing Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gibraltar/"
+    },
+    {
+      "slug": "finnplay",
+      "name": "Finnplay",
+      "role": "Regulated iGaming Platform (Open Platform)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/finnplay/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "pokerstars",
+      "name": "PokerStars",
+      "role": "Global Online Poker Operator (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pokerstars/"
+    },
+    {
+      "slug": "ibf",
+      "name": "IBIA",
+      "role": "International Betting Integrity Assoc.",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
+    },
+    {
+      "slug": "pragmatic-solutions",
+      "name": "Pragmatic Solutions",
+      "role": "PAM Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-solutions/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://www.aspireglobal.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 28,
   "corpusSharePct": 0.04,
@@ -305,6 +305,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/geographical-expansion-key-as-aspire-global-issues-further-pariplay-praise-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/geographical-expansion-key-as-aspire-global-issues-further-pariplay-praise-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/geographical-expansion-key-as-aspire-global-issues-further-pariplay-praise-2020/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=aspire-global",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "btobet",
+      "name": "BtoBet",
+      "role": "Sportsbook Platform (NeoGames)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/btobet/"
+    },
+    {
+      "slug": "pariplay",
+      "name": "Pariplay (Wizard Games)",
+      "role": "iGaming Aggregation Platform",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pariplay/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "neogames",
+      "name": "NeoGames",
+      "role": "iLottery & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/neogames/"
+    },
+    {
+      "slug": "spilmyndigheden",
+      "name": "Danish Gambling Authority",
+      "role": "Denmark iGaming Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spilmyndigheden/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "stakelogic",
+      "name": "Stakelogic",
+      "role": "Slots & Live Casino Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stakelogic/"
+    },
+    {
+      "slug": "sbtech",
+      "name": "SBTech",
+      "role": "Sportsbook & Betting Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sbtech/"
+    },
+    {
+      "slug": "playn-go",
+      "name": "Play'n GO",
+      "role": "Global Regulated Online Casino Slot Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
     }
   ]
 }

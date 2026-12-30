@@ -10,7 +10,7 @@
     "officialUrl": "https://superbet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 62,
   "corpusSharePct": 0.08,
@@ -313,6 +313,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/superbet-igamings-cyber-threat-surface-has-grown-and-changed-shape-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/superbet-igamings-cyber-threat-surface-has-grown-and-changed-shape-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/superbet-igamings-cyber-threat-surface-has-grown-and-changed-shape-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=superbet",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    },
+    {
+      "slug": "egba",
+      "name": "EGBA",
+      "role": "European Gaming & Betting Assoc.",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egba/"
+    },
+    {
+      "slug": "comtrade",
+      "name": "Comtrade Gaming",
+      "role": "iGaming Platform & Enterprise Tech",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/comtrade/"
+    },
+    {
+      "slug": "bgaming",
+      "name": "BGaming",
+      "role": "Crypto-Friendly Provably Fair Game Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/"
+    },
+    {
+      "slug": "egt-digital",
+      "name": "EGT Digital",
+      "role": "iGaming Platform & Content Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt-digital/"
+    },
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "boongo",
+      "name": "3 Oaks Gaming",
+      "role": "Hold & Win Slot Distributor",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/boongo/"
+    },
+    {
+      "slug": "betmgm",
+      "name": "BetMGM",
+      "role": "US Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
+    },
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
     }
   ]
 }

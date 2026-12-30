@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q5737422"
     ]
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 66,
   "corpusSharePct": 0.09,
@@ -326,6 +326,82 @@
       "url": "https://cryptocasinomedia.com/press-releases/cirsa-grows-first-half-revenue-to-126-billion-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/cirsa-grows-first-half-revenue-to-126-billion-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/cirsa-grows-first-half-revenue-to-126-billion-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=cirsa",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "lottomatica",
+      "name": "Lottomatica",
+      "role": "Italian Gaming & Betting Leader",
+      "coMentions": 18,
+      "hubUrl": "https://cryptocasinomedia.com/companies/lottomatica/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "codere-online",
+      "name": "Codere Online",
+      "role": "Spain & LatAm Regulated iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/codere-online/"
+    },
+    {
+      "slug": "zitro",
+      "name": "Zitro",
+      "role": "Bingo & Video Slot Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zitro/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
     }
   ]
 }

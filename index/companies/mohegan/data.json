@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q6893787"
     ]
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 69,
   "corpusSharePct": 0.09,
@@ -319,6 +319,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/mohegan-second-quarter-profit-boosted-by-record-digital-performance-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/mohegan-second-quarter-profit-boosted-by-record-digital-performance-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/mohegan-second-quarter-profit-boosted-by-record-digital-performance-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=mohegan",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "aristocrat",
+      "name": "Aristocrat Leisure",
+      "role": "Global Slot, Casino & iGaming Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
+    },
+    {
+      "slug": "igt",
+      "name": "IGT",
+      "role": "Global Gaming & Lottery Technology Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
+    },
+    {
+      "slug": "foxwoods",
+      "name": "Foxwoods Resort Casino",
+      "role": "Tribal Integrated Resort",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/foxwoods/"
+    },
+    {
+      "slug": "betfred",
+      "name": "Betfred",
+      "role": "UK Independent Bookmaker",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
+    },
+    {
+      "slug": "inspired-entertainment",
+      "name": "Inspired Entertainment",
+      "role": "Virtual Sports & Gaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/inspired-entertainment/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "evolution",
+      "name": "Evolution",
+      "role": "Live Casino & iGaming B2B Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
+    },
+    {
+      "slug": "evoke",
+      "name": "evoke (888 Holdings)",
+      "role": "Global Online Betting Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke/"
     }
   ]
 }

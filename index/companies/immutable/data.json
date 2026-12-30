@@ -10,7 +10,7 @@
     "officialUrl": "https://www.immutable.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 18,
   "corpusSharePct": 0.02,
@@ -281,6 +281,54 @@
       "url": "https://cryptocasinomedia.com/press-releases/steemit-censoring-users-on-immutable-social-media-blockchains-front-end-2019/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/steemit-censoring-users-on-immutable-social-media-blockchains-front-end-2019/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/steemit-censoring-users-on-immutable-social-media-blockchains-front-end-2019/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=immutable",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    },
+    {
+      "slug": "mastercard",
+      "name": "Mastercard",
+      "role": "Global Card Network & Crypto Rails",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
     }
   ]
 }

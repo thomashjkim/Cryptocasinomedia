@@ -10,7 +10,7 @@
     "officialUrl": "https://sgla.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 6,
   "corpusSharePct": 0.01,
@@ -129,6 +129,54 @@
       "url": "https://cryptocasinomedia.com/press-releases/vgw-and-sweepstakes-peers-launch-sgla-to-advocate-for-social-gaming-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-and-sweepstakes-peers-launch-sgla-to-advocate-for-social-gaming-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-and-sweepstakes-peers-launch-sgla-to-advocate-for-social-gaming-2025/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=sgf",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "spgs",
+      "name": "SPGA",
+      "role": "Social & Promotional Games Assoc.",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spgs/"
+    },
+    {
+      "slug": "vgw-holdings",
+      "name": "VGW (Chumba / Luckyland)",
+      "role": "US Social & Sweepstakes Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
+    },
+    {
+      "slug": "stake-us",
+      "name": "VGW",
+      "role": "Social Sweepstakes Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
     }
   ]
 }

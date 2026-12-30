@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q28135484"
     ]
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 233,
   "corpusSharePct": 0.31,
@@ -327,6 +327,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/kambi-sets-sights-on-on-demand-sportsbook-of-the-future-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-sets-sights-on-on-demand-sportsbook-of-the-future-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/kambi-sets-sights-on-on-demand-sportsbook-of-the-future-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=kambi",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    },
+    {
+      "slug": "abios",
+      "name": "Abios",
+      "role": "Esports Data & Odds Provider (Kambi)",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/abios/"
+    },
+    {
+      "slug": "fdj-united",
+      "name": "FDJ UNITED",
+      "role": "European Lottery & Online Gaming Group",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fdj-united/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "allwyn",
+      "name": "Allwyn",
+      "role": "Multinational Lottery Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/allwyn/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "churchill-downs",
+      "name": "Churchill Downs",
+      "role": "US Racing, Casino & Historical Gaming Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
+    },
+    {
+      "slug": "superbet",
+      "name": "Superbet Group",
+      "role": "CEE & Brazil Sportsbook Group",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
+    },
+    {
+      "slug": "red-rock-resorts",
+      "name": "Red Rock Resorts",
+      "role": "Las Vegas Locals Casino Operator (Station Casinos)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/"
+    },
+    {
+      "slug": "station-casinos",
+      "name": "Station Casinos (Red Rock)",
+      "role": "Las Vegas Locals Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/station-casinos/"
     }
   ]
 }

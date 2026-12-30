@@ -10,7 +10,7 @@
     "officialUrl": "https://www.btobet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 59,
   "corpusSharePct": 0.08,
@@ -313,6 +313,89 @@
       "url": "https://cryptocasinomedia.com/press-releases/online-casino-revenues-in-germany-to-reach-33bn-by-2024/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/online-casino-revenues-in-germany-to-reach-33bn-by-2024/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/online-casino-revenues-in-germany-to-reach-33bn-by-2024/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=btobet",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "aspire-global",
+      "name": "Aspire Global",
+      "role": "iGaming Platform (Aristocrat)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aspire-global/"
+    },
+    {
+      "slug": "neogames",
+      "name": "NeoGames",
+      "role": "iLottery & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/neogames/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "oddsin",
+      "name": "Oddin.gg",
+      "role": "Esports Betting & Data Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/oddsin/"
+    },
+    {
+      "slug": "tvbet",
+      "name": "TVBET",
+      "role": "Live Streaming Casino Games",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tvbet/"
+    },
+    {
+      "slug": "high-5-casino",
+      "name": "High 5 Games / Casino",
+      "role": "Social Casino & Slot Content Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/high-5-casino/"
     }
   ]
 }

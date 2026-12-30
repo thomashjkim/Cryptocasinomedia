@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q109535432"
     ]
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 1507,
   "corpusSharePct": 2.0,
@@ -410,6 +410,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=kalshi",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 277,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 186,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 73,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "coMentions": 43,
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 37,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 29,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 24,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "dge-nevada",
+      "name": "Nevada Gaming Control Board",
+      "role": "NV Gaming Regulator (NGCB)",
+      "coMentions": 23,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 16,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "aga",
+      "name": "American Gaming Association",
+      "role": "US Gaming Industry Trade Body",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
     }
   ]
 }

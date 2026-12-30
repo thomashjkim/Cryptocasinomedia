@@ -10,7 +10,7 @@
     "officialUrl": "https://pancakeswap.finance",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 24,
   "corpusSharePct": 0.03,
@@ -301,6 +301,96 @@
       "url": "https://cryptocasinomedia.com/press-releases/pancakeswap-continues-cook-rivals-as-daily-transactions-close-on-2m-2021/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-continues-cook-rivals-as-daily-transactions-close-on-2m-2021/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-continues-cook-rivals-as-daily-transactions-close-on-2m-2021/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=pancakeswap",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "avalanche",
+      "name": "Avalanche (AVAX)",
+      "role": "Subnet & Institutional Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
+    },
+    {
+      "slug": "chainalysis",
+      "name": "Chainalysis",
+      "role": "Blockchain Analytics & AML Compliance",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainalysis/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://aave.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 130,
   "corpusSharePct": 0.17,
@@ -313,6 +313,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/aave-user-loses-305000-after-across-protocol-website-hijack-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-user-loses-305000-after-across-protocol-website-hijack-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-user-loses-305000-after-across-protocol-website-hijack-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=aave",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 22,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 16,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    },
+    {
+      "slug": "standard-chartered",
+      "name": "Standard Chartered",
+      "role": "Global Bank & Crypto Research",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/standard-chartered/"
+    },
+    {
+      "slug": "fca-uk",
+      "name": "UK FCA",
+      "role": "Financial Conduct Authority (UK)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fca-uk/"
     }
   ]
 }

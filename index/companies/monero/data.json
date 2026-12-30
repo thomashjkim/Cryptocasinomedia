@@ -10,7 +10,7 @@
     "officialUrl": "https://www.getmonero.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 76,
   "corpusSharePct": 0.1,
@@ -313,6 +313,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/hackers-exploit-macos-screen-sharing-bug-to-mine-monero-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/hackers-exploit-macos-screen-sharing-bug-to-mine-monero-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/hackers-exploit-macos-screen-sharing-bug-to-mine-monero-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=monero",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 29,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "zcash",
+      "name": "Zcash (ZEC)",
+      "role": "Privacy-Preserving Cryptocurrency",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    },
+    {
+      "slug": "kucoin",
+      "name": "KuCoin",
+      "role": "Global Crypto Exchange",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kucoin/"
+    },
+    {
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
+    },
+    {
+      "slug": "revolut",
+      "name": "Revolut",
+      "role": "Global Neobank & Crypto Super-App",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/revolut/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     }
   ]
 }

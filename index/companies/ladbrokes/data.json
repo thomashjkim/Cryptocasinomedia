@@ -10,7 +10,7 @@
     "officialUrl": "https://www.ladbrokes.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 335,
   "corpusSharePct": 0.45,
@@ -313,6 +313,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/ex-ballys-and-aristocrat-counsel-sheila-bangalore-joins-entain-board-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ex-ballys-and-aristocrat-counsel-sheila-bangalore-joins-entain-board-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ex-ballys-and-aristocrat-counsel-sheila-bangalore-joins-entain-board-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ladbrokes",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "role": "UK Sportsbook & Casino (Entain)",
+      "coMentions": 78,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 44,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 24,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 23,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "paddy-power",
+      "name": "Paddy Power",
+      "role": "Irish & UK Sportsbook (Flutter)",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    },
+    {
+      "slug": "coral-uk",
+      "name": "BoyleSports",
+      "role": "Irish & UK Sportsbook Operator",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral-uk/"
+    },
+    {
+      "slug": "betfred",
+      "name": "Betfred",
+      "role": "UK Independent Bookmaker",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "cirsa",
+      "name": "CIRSA",
+      "role": "Spain, Italy & LatAm Gaming Operator",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cirsa/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
     }
   ]
 }

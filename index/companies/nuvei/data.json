@@ -10,7 +10,7 @@
     "officialUrl": "https://www.nuvei.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 12,
   "corpusSharePct": 0.02,
@@ -225,6 +225,68 @@
       "url": "https://cryptocasinomedia.com/press-releases/nuvei-gains-approval-to-process-betting-transactions-in-indiana-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuvei-gains-approval-to-process-betting-transactions-in-indiana-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/nuvei-gains-approval-to-process-betting-transactions-in-indiana-2020/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=nuvei",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "mastercard",
+      "name": "Mastercard",
+      "role": "Global Card Network & Crypto Rails",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
+    },
+    {
+      "slug": "okx",
+      "name": "OKX",
+      "role": "Global Crypto Exchange & Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
+    },
+    {
+      "slug": "ledger",
+      "name": "Ledger",
+      "role": "Hardware Crypto Wallet Security",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ledger/"
+    },
+    {
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
     }
   ]
 }

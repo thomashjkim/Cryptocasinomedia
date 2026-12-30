@@ -10,7 +10,7 @@
     "officialUrl": "https://www.microgaming.co.uk",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 80,
   "corpusSharePct": 0.11,
@@ -309,6 +309,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/microgaming-unites-with-lisa-lowe-centre-to-boost-wellbeing-2018/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-unites-with-lisa-lowe-centre-to-boost-wellbeing-2018/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-unites-with-lisa-lowe-centre-to-boost-wellbeing-2018/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=microgaming",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "isle-of-man",
+      "name": "Isle of Man GSC",
+      "role": "Gaming Supervision Commission",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "hacksaw-gaming",
+      "name": "Hacksaw Gaming",
+      "role": "High-Volatility Slot & Instant Win Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hacksaw-gaming/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "alderney",
+      "name": "Alderney GCC",
+      "role": "Alderney Gambling Control Commission",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alderney/"
+    },
+    {
+      "slug": "stakelogic",
+      "name": "Stakelogic",
+      "role": "Slots & Live Casino Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stakelogic/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
     }
   ]
 }

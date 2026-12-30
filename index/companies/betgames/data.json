@@ -10,7 +10,7 @@
     "officialUrl": "https://betgames.tv",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 34,
   "corpusSharePct": 0.05,
@@ -309,6 +309,89 @@
       "url": "https://cryptocasinomedia.com/press-releases/betgamestv-titles-available-to-ultraplay-b2c-clients-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-titles-available-to-ultraplay-b2c-clients-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-titles-available-to-ultraplay-b2c-clients-2020/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=betgames",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "tvbet",
+      "name": "TVBET",
+      "role": "Live Streaming Casino Games",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tvbet/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    },
+    {
+      "slug": "entain-cee",
+      "name": "STS Gaming",
+      "role": "Polish Sportsbook Leader (Entain)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain-cee/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "sbtech",
+      "name": "SBTech",
+      "role": "Sportsbook & Betting Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sbtech/"
+    },
+    {
+      "slug": "microgaming",
+      "name": "Microgaming",
+      "role": "iGaming Software & Slot Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/microgaming/"
     }
   ]
 }

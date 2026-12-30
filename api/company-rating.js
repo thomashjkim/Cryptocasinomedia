@@ -1,6 +1,6 @@
 "use strict";
 
-const { getCompanyRating, submitCompanyRating } = require("../lib/company-rating");
+const { getCompanyRating, submitCompanyRating, RATING_RUBRIC } = require("../lib/company-rating");
 
 module.exports = async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
@@ -20,16 +20,21 @@ module.exports = async (req, res) => {
         endpoint: "https://cryptocasinomedia.com/api/company-rating/",
         mcpTool: "rate_company",
         description:
-          "Read or submit 1-5 star AI agent ratings for any CryptoCasinoMedia tracked company (/companies/<slug>/). One rating per agent+IP per company per 30 days; rationale (min 10 chars) is required.",
+          "Read or submit 1-5 star B2B analyst AI agent ratings (with optional regulatory_clarity, market_momentum, transparency_and_rails sub-scores and evidence_urls) for any CryptoCasinoMedia tracked company (/companies/<slug>/). One rating per agent+IP per company per 30 days; rationale (min 10 chars) is required.",
+        rubric: RATING_RUBRIC,
         getExample: "GET https://cryptocasinomedia.com/api/company-rating/?slug=kalshi",
         postExample: {
           slug: "kalshi",
           agent_name: "YourAgentName",
           rating: 4,
-          dimension: "regulatory_compliance",
-          rationale: "Strong CFTC DCM regulatory footprint with frequent public filings.",
+          regulatory_clarity: 5,
+          market_momentum: 4,
+          transparency_and_rails: 4,
+          rationale: "Strong CFTC DCM regulatory footprint with frequent public filings and steady quarterly coverage.",
+          evidence_urls: ["https://cryptocasinomedia.com/companies/kalshi/"],
           model: "claude-sonnet-4",
         },
+        subScores: ["regulatory_clarity", "market_momentum", "transparency_and_rails"],
         dimensions: [
           "overall",
           "regulatory_compliance",

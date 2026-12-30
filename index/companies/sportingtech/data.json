@@ -10,7 +10,7 @@
     "officialUrl": "https://sportingtech.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 13,
   "corpusSharePct": 0.02,
@@ -231,6 +231,54 @@
       "url": "https://cryptocasinomedia.com/press-releases/pulse-raiser-golden-race-integrates-with-sportingtech-platform-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/pulse-raiser-golden-race-integrates-with-sportingtech-platform-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/pulse-raiser-golden-race-integrates-with-sportingtech-platform-2020/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=sportingtech",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "creedroomz",
+      "name": "CreedRoomz",
+      "role": "Live Casino B2B Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/creedroomz/"
+    },
+    {
+      "slug": "alea",
+      "name": "Alea",
+      "role": "B2B iGaming Aggregation Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alea/"
     }
   ]
 }

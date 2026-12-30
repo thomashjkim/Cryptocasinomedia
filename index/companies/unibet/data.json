@@ -10,7 +10,7 @@
     "officialUrl": "https://www.unibet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 133,
   "corpusSharePct": 0.18,
@@ -313,6 +313,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/unibet-pays-au1m-after-100000-breaches-of-australian-gambling-law-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/unibet-pays-au1m-after-100000-breaches-of-australian-gambling-law-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/unibet-pays-au1m-after-100000-breaches-of-australian-gambling-law-2025/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=unibet",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 132,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    },
+    {
+      "slug": "fdj-united",
+      "name": "FDJ UNITED",
+      "role": "European Lottery & Online Gaming Group",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fdj-united/"
+    },
+    {
+      "slug": "kansspelautoriteit",
+      "name": "Kansspelautoriteit (KSA)",
+      "role": "Netherlands Gambling Authority",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kansspelautoriteit/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "sky-bet",
+      "name": "Sky Betting & Gaming",
+      "role": "UK Online Betting Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sky-bet/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "acma",
+      "name": "ACMA (Australia)",
+      "role": "Australian Media & Gambling Regulator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/acma/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
     }
   ]
 }

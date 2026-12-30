@@ -10,7 +10,7 @@
     "officialUrl": "https://www.riotplatforms.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 15,
   "corpusSharePct": 0.02,
@@ -235,6 +235,68 @@
       "url": "https://cryptocasinomedia.com/press-releases/riot-platforms-bitcoin-production-hits-ath-in-january-2023/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-bitcoin-production-hits-ath-in-january-2023/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-bitcoin-production-hits-ath-in-january-2023/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=riot-platforms",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "mara-holdings",
+      "name": "MARA Holdings",
+      "role": "Public Bitcoin Mining Company",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mara-holdings/"
+    },
+    {
+      "slug": "cleanspark",
+      "name": "CleanSpark",
+      "role": "Public Bitcoin Mining Company",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cleanspark/"
+    },
+    {
+      "slug": "bitgo",
+      "name": "BitGo",
+      "role": "Institutional Crypto Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitgo/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
     }
   ]
 }

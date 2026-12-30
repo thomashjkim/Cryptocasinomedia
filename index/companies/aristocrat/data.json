@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q4790944"
     ]
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 207,
   "corpusSharePct": 0.28,
@@ -370,6 +370,103 @@
       "url": "https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=aristocrat",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "light-and-wonder",
+      "name": "Light & Wonder",
+      "role": "Cross-Platform Gaming & iGaming Supplier",
+      "coMentions": 27,
+      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
+    },
+    {
+      "slug": "neogames",
+      "name": "NeoGames",
+      "role": "iLottery & iGaming Supplier",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/neogames/"
+    },
+    {
+      "slug": "seminole-gaming",
+      "name": "Seminole Gaming",
+      "role": "Tribal Casino & Hard Rock Owner",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/seminole-gaming/"
+    },
+    {
+      "slug": "igt",
+      "name": "IGT",
+      "role": "Global Gaming & Lottery Technology Supplier",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "mohegan",
+      "name": "Mohegan Gaming",
+      "role": "Tribal & International Casino Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mohegan/"
+    },
+    {
+      "slug": "everi",
+      "name": "Everi Holdings",
+      "role": "Casino Gaming & FinTech Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everi/"
+    },
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "ainsworth",
+      "name": "Ainsworth Game Technology",
+      "role": "Slot Machine & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ainsworth/"
     }
   ]
 }

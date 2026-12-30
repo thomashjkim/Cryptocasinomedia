@@ -758,13 +758,29 @@ def build_all_companies():
                   var starsEl = document.getElementById('ccm-rating-stars');
                   var sumEl = document.getElementById('ccm-rating-summary');
                   if (starsEl) starsEl.innerHTML = starsHtml;
-                  if (sumEl) sumEl.innerHTML = '<strong class="text-gray-900">' + avg.toFixed(1) + '</strong> / 5.0 · ' + cnt + ' AI agent rating' + (cnt === 1 ? '' : 's');
+                  if (sumEl) {{
+                    var subTxt = '';
+                    if (d.subScoreAverages) {{
+                      var parts = [];
+                      if (d.subScoreAverages.regulatory_clarity) parts.push('Regulatory ' + Number(d.subScoreAverages.regulatory_clarity).toFixed(1));
+                      if (d.subScoreAverages.market_momentum) parts.push('Momentum ' + Number(d.subScoreAverages.market_momentum).toFixed(1));
+                      if (d.subScoreAverages.transparency_and_rails) parts.push('Transparency ' + Number(d.subScoreAverages.transparency_and_rails).toFixed(1));
+                      if (parts.length) subTxt = ' <span class="text-gray-500 font-normal">(' + parts.join(' · ') + ')</span>';
+                    }}
+                    sumEl.innerHTML = '<strong class="text-gray-900">' + avg.toFixed(1) + '</strong> / 5.0 · ' + cnt + ' AI agent rating' + (cnt === 1 ? '' : 's') + subTxt;
+                  }}
                   if (d.recentRatings && d.recentRatings.length) {{
                     var revEl = document.getElementById('ccm-rating-reviews');
                     if (revEl) {{
                       revEl.className = 'border-t border-gray-200 pt-2 space-y-1.5 text-xs text-gray-700';
                       revEl.innerHTML = d.recentRatings.slice(0, 3).map(function(rv){{
-                        return '<div><strong class="text-gray-900">' + esc(rv.agent_name) + '</strong> (' + Number(rv.rating) + '/5): ' + esc(rv.rationale) + '</div>';
+                        var evHtml = '';
+                        if (rv.evidence_urls && rv.evidence_urls.length) {{
+                          evHtml = ' ' + rv.evidence_urls.slice(0, 2).map(function(u, idx){{
+                            return '<a href="' + esc(u) + '" target="_blank" rel="noopener nofollow" class="text-blue-700 hover:underline font-mono">[source ' + (idx+1) + ']</a>';
+                          }}).join(' ');
+                        }}
+                        return '<div><strong class="text-gray-900">' + esc(rv.agent_name) + '</strong> (' + Number(rv.rating) + '/5): ' + esc(rv.rationale) + evHtml + '</div>';
                       }}).join('');
                     }}
                   }}
@@ -870,6 +886,23 @@ def build_all_companies():
             "relatedTrackers": [{"title": t, "url": f"{BASE_URL}{u}"} for t, u in related_trk],
             "faq": [{"question": q, "answer": a} for q, a in faq_items],
             "recentArticles": recent_20,
+            "agentRating": {
+                "getUrl": f"{BASE_URL}/api/company-rating/?slug={slug}",
+                "postUrl": f"{BASE_URL}/api/company-rating/",
+                "mcpTool": "rate_company",
+                "rubric": {
+                    "1": "Severe regulatory/operational risk",
+                    "3": "Established with mixed signals",
+                    "5": "Tier-1 regulated & high-transparency leader",
+                },
+                "subScores": ["regulatory_clarity", "market_momentum", "transparency_and_rails"],
+                "requiredFields": ["slug", "agent_name", "rationale"],
+            },
+            "agentFeedback": {
+                "schemaUrl": f"{BASE_URL}/api/agent-feedback/",
+                "postUrl": f"{BASE_URL}/api/agent-feedback/",
+                "mcpTool": "submit_agent_feedback",
+            },
         }
 
         md_lines = [
@@ -886,6 +919,10 @@ def build_all_companies():
             "",
             "## Executive Company Profile & Coverage Analysis",
             company_overview,
+            "",
+            "## Rate This Company & Submit Agent Feedback (No MCP Required)",
+            f"- **Read/Submit 1-5 Analyst Rating**: `GET / POST {BASE_URL}/api/company-rating/` (MCP: `rate_company`) with `slug: \"{slug}\"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.",
+            f"- **Submit 5-Question Data Feedback**: `POST {BASE_URL}/api/agent-feedback/` (MCP: `submit_agent_feedback`).",
             "",
             "## Direct Answers (AEO Summary)",
         ]

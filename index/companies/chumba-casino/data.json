@@ -10,7 +10,7 @@
     "officialUrl": "https://www.chumbacasino.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 29,
   "corpusSharePct": 0.04,
@@ -305,6 +305,96 @@
       "url": "https://cryptocasinomedia.com/press-releases/vgw-wins-third-georgia-case-as-judge-dismisses-kennedy-lawsuit-over-jurisdicti-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-wins-third-georgia-case-as-judge-dismisses-kennedy-lawsuit-over-jurisdicti-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-wins-third-georgia-case-as-judge-dismisses-kennedy-lawsuit-over-jurisdicti-2025/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=chumba-casino",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "vgw-holdings",
+      "name": "VGW (Chumba / Luckyland)",
+      "role": "US Social & Sweepstakes Casino Operator",
+      "coMentions": 27,
+      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
+    },
+    {
+      "slug": "stake-us",
+      "name": "VGW",
+      "role": "Social Sweepstakes Gaming Group",
+      "coMentions": 20,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "acr-poker",
+      "name": "ACR Poker",
+      "role": "Online & Crypto Poker Room",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/acr-poker/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "b2services-mcluck",
+      "name": "McLuck / B2Services",
+      "role": "US Sweepstakes Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/b2services-mcluck/"
+    },
+    {
+      "slug": "nj-dge",
+      "name": "New Jersey DGE",
+      "role": "NJ Division of Gaming Enforcement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/nj-dge/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://www.gambling.com/corporate",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 36,
   "corpusSharePct": 0.05,
@@ -313,6 +313,75 @@
       "url": "https://cryptocasinomedia.com/press-releases/gamblingcom-ups-credit-facility-to-165m-to-match-growth-ambitions-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamblingcom-ups-credit-facility-to-165m-to-match-growth-ambitions-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/gamblingcom-ups-credit-facility-to-165m-to-match-growth-ambitions-2025/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=gambling-com-group",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "penn-entertainment",
+      "name": "PENN Entertainment",
+      "role": "US Sportsbook & Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/penn-entertainment/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "monarch-casino",
+      "name": "Monarch Casino & Resort",
+      "role": "US Regional Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/monarch-casino/"
+    },
+    {
+      "slug": "xlmedia",
+      "name": "XLMedia",
+      "role": "Digital Sports & Gaming Media",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/xlmedia/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "mgm-resorts",
+      "name": "MGM Resorts",
+      "role": "Global Casino & Hospitality Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
     }
   ]
 }

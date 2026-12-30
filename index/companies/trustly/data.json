@@ -10,7 +10,7 @@
     "officialUrl": "https://www.trustly.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 14,
   "corpusSharePct": 0.02,
@@ -253,6 +253,96 @@
       "url": "https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=trustly",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "vgw-holdings",
+      "name": "VGW (Chumba / Luckyland)",
+      "role": "US Social & Sweepstakes Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
+    },
+    {
+      "slug": "stake-us",
+      "name": "VGW",
+      "role": "Social Sweepstakes Gaming Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
+    },
+    {
+      "slug": "worldpay",
+      "name": "Worldpay",
+      "role": "Enterprise Payment Processor",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/worldpay/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "hard-rock-bet",
+      "name": "Hard Rock Bet",
+      "role": "US Sportsbook, Casino & Hospitality Brand",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hard-rock-bet/"
+    },
+    {
+      "slug": "softswiss",
+      "name": "SOFTSWISS",
+      "role": "Crypto Casino Platform & Aggregator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
+    },
+    {
+      "slug": "pinnacle",
+      "name": "Pinnacle",
+      "role": "Sharp Odds Sportsbook & Esports Book",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pinnacle/"
+    },
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
+    },
+    {
+      "slug": "finnplay",
+      "name": "Finnplay",
+      "role": "Regulated iGaming Platform (Open Platform)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/finnplay/"
     }
   ]
 }

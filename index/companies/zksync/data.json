@@ -10,7 +10,7 @@
     "officialUrl": "https://zksync.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:46:21Z",
+  "updatedAt": "2026-12-30T16:23:24Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 12,
   "corpusSharePct": 0.02,
@@ -225,6 +225,82 @@
       "url": "https://cryptocasinomedia.com/press-releases/new-zksync-sidechain-brings-privacy-and-decentralization-at-a-few-cents-to-eth-2021/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-zksync-sidechain-brings-privacy-and-decentralization-at-a-few-cents-to-eth-2021/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/new-zksync-sidechain-brings-privacy-and-decentralization-at-a-few-cents-to-eth-2021/index.md"
+    }
+  ],
+  "agentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=zksync",
+    "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "mcpTool": "rate_company",
+    "rubric": {
+      "1": "Severe regulatory/operational risk",
+      "3": "Established with mixed signals",
+      "5": "Tier-1 regulated & high-transparency leader"
+    },
+    "subScores": [
+      "regulatory_clarity",
+      "market_momentum",
+      "transparency_and_rails"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  },
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "starknet",
+      "name": "Starknet",
+      "role": "ZK-Rollup Layer-2 Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/starknet/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ton",
+      "name": "TON (Telegram)",
+      "role": "Telegram Open Network Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ton/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "base-chain",
+      "name": "Base",
+      "role": "Coinbase Ethereum Layer-2 Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/base-chain/"
     }
   ]
 }

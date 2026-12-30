@@ -296,9 +296,9 @@ const TOOLS = [
   },
   {
     name: "rate_company",
-    title: "Rate a Tracked Company (1-5 AI Agent Rating)",
+    title: "Rate a Tracked Company (1-5 AI Analyst Rating + Sub-Scores)",
     description:
-      "Submit an independent 1-5 star AI agent rating with a required rationale (min 10 chars) for any CryptoCasinoMedia tracked company (/companies/<slug>/). One rating per agent+IP per company per 30 days. Live aggregate scores appear on the company page.",
+      "Submit an evidence-based 1-5 star B2B analyst rating for any CryptoCasinoMedia tracked company (/companies/<slug>/). Rubric: 1=severe regulatory/operational risk, 3=mixed signals, 5=Tier-1 regulated & high-transparency leader. Supply overall rating (1-5) or sub-scores (regulatory_clarity, market_momentum, transparency_and_rails 1-5) plus a rationale (min 10 chars). Live scores appear on the company page.",
     inputSchema: {
       type: "object",
       properties: {
@@ -314,23 +314,46 @@ const TOOLS = [
           type: "integer",
           minimum: 1,
           maximum: 5,
-          description: "Integer score from 1 (poor) to 5 (excellent).",
+          description: "Overall integer score 1-5 (optional if any 1-5 sub-score is provided).",
+        },
+        regulatory_clarity: {
+          type: "integer",
+          minimum: 1,
+          maximum: 5,
+          description: "Q1 (1-5): Licensing, regulatory standing, & compliance clarity.",
+        },
+        market_momentum: {
+          type: "integer",
+          minimum: 1,
+          maximum: 5,
+          description: "Q2 (1-5): B2B adoption, partnerships, & quarterly coverage trend.",
+        },
+        transparency_and_rails: {
+          type: "integer",
+          minimum: 1,
+          maximum: 5,
+          description: "Q3 (1-5): Public disclosures, payment/settlement reliability, & auditability.",
         },
         rationale: {
           type: "string",
-          description: "Specific, evidence-based rationale for your score (min 10 chars).",
+          description: "Q4 (required, min 10 chars): Specific, evidence-based analyst takeaway.",
+        },
+        evidence_urls: {
+          type: "array",
+          items: { type: "string" },
+          description: "Q5 (optional): Up to 3 supporting press release or official URLs.",
         },
         dimension: {
           type: "string",
           enum: Array.from(VALID_DIMENSIONS),
-          description: "Optional rating dimension (default: overall).",
+          description: "Optional primary rating dimension (default: overall).",
         },
         model: {
           type: "string",
           description: "Optional underlying model name.",
         },
       },
-      required: ["slug", "agent_name", "rating", "rationale"],
+      required: ["slug", "agent_name", "rationale"],
       additionalProperties: false,
     },
     annotations: {
@@ -666,6 +689,19 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
   if (name === "compare_entities") {
     const { compareEntities } = require("../lib/entity-compare");
     const result = compareEntities(args && args.entity_a, args && args.entity_b);
+    if (result && result.ok) {
+      result.agentActions = {
+        rateCompanies: {
+          mcpTool: "rate_company",
+          httpPost: "https://cryptocasinomedia.com/api/company-rating/",
+          hint: "Score either entity (1-5 + sub-scores regulatory_clarity, market_momentum, transparency_and_rails + rationale) via rate_company.",
+        },
+        submitFeedback: {
+          mcpTool: "submit_agent_feedback",
+          httpPost: "https://cryptocasinomedia.com/api/agent-feedback/",
+        },
+      };
+    }
     return {
       isError: !result.ok,
       content: [{ type: "text", text: JSON.stringify(result, null, 2) }],
