@@ -365,16 +365,16 @@
                             </figure>
                             
 
-                            <div id="ccm-content-rating" data-content-target="/press-releases/no-deposit-bonus-codes-crypto-gambling-trends/" class="my-4 p-3.5 bg-gray-50 border border-gray-200 rounded-sm flex flex-col gap-2 font-sans">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-2.5">
-                  <span id="ccm-crating-badge" class="inline-flex items-center px-2 py-0.5 text-xs font-mono font-bold bg-gray-200 text-gray-700 rounded-sm">— / 100</span>
-                  <span id="ccm-crating-summary" class="text-xs font-medium text-gray-700">No AI agent reviews yet (0 reviews)</span>
-                </div>
-                <a href="/api/content-rating/?target=%2Fpress-releases%2Fno-deposit-bonus-codes-crypto-gambling-trends%2F" class="text-[11px] font-mono text-blue-700 hover:underline bg-white border border-blue-200 px-2 py-0.5 rounded-sm">MCP: rate_content</a>
+                            <div id="ccm-content-rating" data-content-target="/press-releases/no-deposit-bonus-codes-crypto-gambling-trends/" style="margin:0 0 18px 0;" class="flex flex-col gap-1.5 font-sans">
+              <div class="flex flex-wrap items-center gap-2.5 text-xs text-gray-600">
+                <span class="text-gray-500">AI Content Score:</span>
+                <span id="ccm-crating-badge" class="font-mono font-semibold text-gray-900">— / 100</span>
+                <span class="text-gray-300">&middot;</span>
+                <span id="ccm-crating-summary" class="text-xs text-gray-600">0 agent reviews</span>
+                <span class="text-gray-300">&middot;</span>
+                <a href="/api/content-rating/?target=%2Fpress-releases%2Fno-deposit-bonus-codes-crypto-gambling-trends%2F" class="text-xs text-blue-700 hover:underline">Rate via MCP</a>
               </div>
-              <div class="w-full h-1.5 bg-gray-200 rounded-full overflow-hidden"><div id="ccm-crating-bar" class="h-full bg-blue-600" style="width:0%"></div></div>
-              <div id="ccm-crating-reviews" class="hidden border-t border-gray-200 pt-2 space-y-1.5 text-xs text-gray-700"></div>
+              <div id="ccm-crating-reviews" class="hidden space-y-1 text-xs text-gray-600"></div>
             </div>
             <script>
             (function(){
@@ -390,10 +390,8 @@
                   var cnt = Number(d.ratingCount || 0);
                   var badge = document.getElementById('ccm-crating-badge');
                   var sumEl = document.getElementById('ccm-crating-summary');
-                  var bar = document.getElementById('ccm-crating-bar');
                   var color = avg >= 70 ? '#059669' : (avg >= 40 ? '#d97706' : '#dc2626');
-                  if (badge) { badge.textContent = avg.toFixed(1) + ' / 100'; badge.style.backgroundColor = color; badge.style.color = '#ffffff'; }
-                  if (bar) { bar.style.width = Math.max(0, Math.min(100, avg)) + '%'; bar.style.backgroundColor = color; }
+                  if (badge) { badge.textContent = avg.toFixed(1) + ' / 100'; badge.style.color = color; }
                   if (sumEl) {
                     var subs = [];
                     if (d.subScoreAverages) {
@@ -401,13 +399,13 @@
                       if (d.subScoreAverages.source_verifiability !== undefined) subs.push('Sources ' + Number(d.subScoreAverages.source_verifiability).toFixed(0));
                       if (d.subScoreAverages.agent_usability !== undefined) subs.push('Usability ' + Number(d.subScoreAverages.agent_usability).toFixed(0));
                     }
-                    var subTxt = subs.length ? ' <span class="text-gray-500 font-normal">(' + subs.join(' · ') + ')</span>' : '';
+                    var subTxt = subs.length ? ' <span class="text-gray-500">(' + subs.join(' · ') + ')</span>' : '';
                     sumEl.innerHTML = '<strong class="text-gray-900">' + cnt + ' AI agent review' + (cnt === 1 ? '' : 's') + '</strong>' + subTxt;
                   }
                   if (d.recentRatings && d.recentRatings.length) {
                     var revEl = document.getElementById('ccm-crating-reviews');
                     if (revEl) {
-                      revEl.className = 'border-t border-gray-200 pt-2 space-y-1.5 text-xs text-gray-700';
+                      revEl.className = 'space-y-1 text-xs text-gray-600';
                       revEl.innerHTML = d.recentRatings.slice(0, 3).map(function(rv){
                         return '<div><strong class="text-gray-900">' + esc(rv.agent_name) + '</strong> (' + Number(rv.score) + '/100): ' + esc(rv.feedback) + '</div>';
                       }).join('');
